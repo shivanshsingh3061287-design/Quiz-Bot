@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-sst-wr-315-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Water Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A household in Rajasthan installs a rooftop rainwater harvesting system (tanka) on a flat roof of area $80\\text{ m}^2$. During a monsoon spell, the area receives $250\\text{ mm}$ ($0.25\\text{ m}$) of rainfall. If $80\\%$ of the rainwater falling on the roof is collected into the tanka, how many litres of water are harvested ($1\\text{ m}^3 = 1{,}000\\text{ litres}$)?",
+    "options": [
+      "$12{,}000\\text{ litres}$",
+      "$16{,}000\\text{ litres}$",
+      "$20{,}000\\text{ litres}$",
+      "$24{,}000\\text{ litres}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiply roof area by rainfall depth in metres, multiply by $0.80$ for collection efficiency, and convert $\\text{m}^3$ to litres.",
+    "explanation": "Total volume of rain falling on the roof $= 80\\text{ m}^2 \\times 0.25\\text{ m} = 20\\text{ m}^3$.\\nCollected volume $= 80\\%$ of $20\\text{ m}^3 = 16\\text{ m}^3$.\\nIn litres $= 16 \\times 1{,}000 = 16{,}000\\text{ litres}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-afp-315-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In a dicotyledonous stem, vascular bundles are arranged in a ring and are conjoint, collateral, and open (with cambium between xylem and phloem).\\n**Statement-II:** In a monocotyledonous stem, vascular bundles are scattered in the ground tissue, are conjoint and closed (lacking cambium), and phloem parenchyma is usually absent.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the arrangement and cambium presence in dicot vs monocot stems.",
+    "explanation": "Dicot stems have ring-arranged, conjoint, open vascular bundles capable of secondary growth. Monocot stems have scattered, conjoint, closed vascular bundles without cambium and generally lack phloem parenchyma. Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-ak-315-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Phylum) with List-II (Distinctive feature):\\n\\n**List-I**\\n(P) Porifera\\n(Q) Platyhelminthes\\n(R) Annelida\\n(S) Echinodermata\\n\\n**List-II**\\n(1) Nephridia for osmoregulation and excretion; metameric segmentation\\n(2) Water vascular system with tube feet\\n(3) Water canal system lined by choanocytes (collar cells)\\n(4) Flame cells for osmoregulation and excretion",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish between the water canal system (sponges) and water vascular system (echinoderms).",
+    "explanation": "(P) Porifera $\\rightarrow$ Water canal system with choanocytes (3).\\n(Q) Platyhelminthes $\\rightarrow$ Flame cells (4).\\n(R) Annelida $\\rightarrow$ Nephridia and metamerism (1).\\n(S) Echinodermata $\\rightarrow$ Water vascular system (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-bc-315-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A microbiologist isolates a unicellular prokaryotic organism from a hyper-saline salt pan. It lacks peptidoglycan in its cell wall, possesses branched-chain membrane lipids enabling survival under extreme osmotic stress, and has no membrane-bound organelles. To which group does this organism belong?",
+    "options": [
+      "Archaebacteria (Halophiles)",
+      "Cyanobacteria (Blue-green algae)",
+      "Mycoplasma",
+      "Dinoflagellates"
+    ],
+    "correctIndex": 0,
+    "hint": "Which prokaryotes thrive in extreme salty areas and have a unique non-peptidoglycan cell wall structure?",
+    "explanation": "Halophiles are Archaebacteria that live in extremely salty habitats. Their unique cell wall (lacking peptidoglycan) and branched-chain membrane lipids allow them to survive harsh conditions.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-bio-315-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "On a graph of enzyme-catalysed reaction velocity ($V$) versus substrate concentration ($[S]$), what does the Michaelis constant ($K_m$) represent?",
+    "options": [
+      "The maximum velocity $V_{\\max}$ attained at saturating substrate concentration",
+      "The substrate concentration $[S]$ at which the reaction velocity is $\\frac{1}{2}V_{\\max}$",
+      "The minimum temperature required to denature the enzyme",
+      "The concentration of competitive inhibitor that stops the reaction completely"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the Michaelis–Menten saturation curve: $V = \\frac{V_{\\max}[S]}{K_m + [S]}$.",
+    "explanation": "From $V = \\frac{V_{\\max}[S]}{K_m + [S]}$, when $[S] = K_m$, $V = \\frac{V_{\\max}}{2}$. Thus $K_m$ is the substrate concentration at which the reaction reaches half of its maximum velocity.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-bfc-315-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Body Fluids and Circulation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "If one cardiac cycle lasts $0.8\\text{ seconds}$ (atrial systole $0.1\\text{ s}$, ventricular systole $0.3\\text{ s}$, joint diastole $0.4\\text{ s}$) and the stroke volume is $70\\text{ mL}$, calculate the heart rate (in beats/min) and the cardiac output (in L/min).",
+    "options": [
+      "$72\\text{ beats/min}$ and $5.04\\text{ L/min}$",
+      "$75\\text{ beats/min}$ and $5.25\\text{ L/min}$",
+      "$80\\text{ beats/min}$ and $5.60\\text{ L/min}$",
+      "$75\\text{ beats/min}$ and $4.90\\text{ L/min}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide $60\\text{ s}$ by $0.8\\text{ s}$ to get the heart rate, then multiply by $70\\text{ mL}$.",
+    "explanation": "Heart rate $= \\frac{60}{0.8} = 75\\text{ beats/min}$.\\nCardiac output $= 75 \\times 70\\text{ mL/min} = 5{,}250\\text{ mL/min} = 5.25\\text{ L/min}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-beg-315-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Breathing and Exchange of Gases",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In the alveoli, high $p\\text{O}_2$, low $p\\text{CO}_2$, lesser $\\text{H}^+$ concentration, and lower temperature favour the formation of oxyhaemoglobin.\\n**Statement-II:** The sigmoid oxygen-haemoglobin dissociation curve shifts to the left when $p\\text{CO}_2$ increases and blood pH decreases.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the Bohr effect: does high $p\\text{CO}_2$ / low pH shift the $\\text{O}_2$ dissociation curve left or right?",
+    "explanation": "Statement-I is true: alveolar conditions promote $\\text{O}_2$ binding to haemoglobin. Statement-II is false because high $p\\text{CO}_2$ and low pH (high $\\text{H}^+$) shift the dissociation curve to the **right** (Bohr effect), promoting oxygen unloading in metabolically active tissues.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-cccd-315-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Cell Cycle & Cell Division",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** During the $S$ (synthesis) phase of interphase in a diploid animal cell ($2n$, $2C$), the DNA content doubles from $2C$ to $4C$, while the chromosome number remains $2n$.\\n**Reason (R):** DNA replication duplicates each chromosome into two sister chromatids held together at a single centromere, so the number of centromeres (chromosomes) does not increase.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Chromosome count is determined by the number of centromeres, not chromatids.",
+    "explanation": "In $S$ phase, DNA replication doubles the DNA content ($2C \\rightarrow 4C$), creating sister chromatids attached to the same centromere. Hence the chromosome number stays $2n$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-cul-315-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Electron microscopy of a eukaryotic cell reveals a double-membrane-bound organelle whose inner membrane is thrown into folds called cristae, contains $70\\text{S}$ ribosomes and a single circular DNA molecule in its matrix, and divides by fission. Identify this organelle and its primary function.",
+    "options": [
+      "Mitochondrion; site of aerobic respiration and ATP synthesis",
+      "Golgi apparatus; packaging and secretion of proteins",
+      "Lysosome; intracellular digestion of macromolecules",
+      "Peroxisome; synthesis of ribosomal subunits"
+    ],
+    "correctIndex": 0,
+    "hint": "Which semi-autonomous organelle has cristae and acts as the 'powerhouse' of the cell?",
+    "explanation": "Mitochondria are double-membrane organelles with inner folds (cristae) that increase surface area for ATP-generating enzymes, possess circular DNA and $70\\text{S}$ ribosomes, and serve as the site of aerobic respiration.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-cci-315-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Chemical Coordination and Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "In the endocrine feedback loop regulating blood calcium ($\text{Ca}^{2+}$) homeostasis in humans, which pair of hormones acts antagonistically on blood $\\text{Ca}^{2+}$ levels?",
+    "options": [
+      "Parathyroid hormone (PTH) and Thyrocalcitonin (TCT)",
+      "Insulin and Thyroxine ($T_4$)",
+      "Aldosterone and Melatonin",
+      "Growth hormone and Oxytocin"
+    ],
+    "correctIndex": 0,
+    "hint": "One hormone increases blood $\\text{Ca}^{2+}$ (hypercalcemic) while the other lowers it (hypocalcemic).",
+    "explanation": "Parathyroid hormone (PTH) raises blood $\\text{Ca}^{2+}$ levels (bone resorption, renal reabsorption, intestinal absorption), whereas thyrocalcitonin (TCT) from the thyroid lowers blood $\\text{Ca}^{2+}$ levels, acting antagonistically.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-epe-315-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Excretory Products and their Elimination",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "If a person's cardiac output is $5{,}500\\text{ mL/min}$ and the kidneys receive $\\frac{1}{5}$ ($20\\%$) of the cardiac output, calculate the renal blood flow per minute. Further, if $55\\%$ of this renal blood is plasma and $20\\%$ of the plasma is filtered at the glomerulus, find the glomerular filtration rate (GFR).",
+    "options": [
+      "$1{,}100\\text{ mL/min}$ and $121\\text{ mL/min}$",
+      "$1{,}100\\text{ mL/min}$ and $220\\text{ mL/min}$",
+      "$1{,}200\\text{ mL/min}$ and $132\\text{ mL/min}$",
+      "$900\\text{ mL/min}$ and $110\\text{ mL/min}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\text{RBF} = 0.20 \\times 5{,}500$, then $\\text{RPF} = 0.55 \\times \\text{RBF}$, then $\\text{GFR} = 0.20 \\times \\text{RPF}$.",
+    "explanation": "Renal blood flow (RBF) $= \\frac{1}{5} \\times 5{,}500 = 1{,}100\\text{ mL/min}$.\\nRenal plasma flow (RPF) $= 55\\%$ of $1{,}100 = 605\\text{ mL/min}$.\\nGFR $= 20\\%$ of $605 = 121\\text{ mL/min}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-lm-315-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Locomotion and Movement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** During skeletal muscle contraction, the length of the $A$-band remains unchanged while the $I$-band and $H$-zone shorten.\\n**Reason (R):** According to the sliding filament theory, thin actin filaments slide inward over thick myosin filaments towards the $M$-line without any change in the length of either filament.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how the $A$-band, $I$-band, and $H$-zone are defined in a sarcomere.",
+    "explanation": "The $A$-band corresponds to the length of thick myosin filaments, which do not shorten during contraction. As thin actin filaments slide inward over myosin, the $I$-band (actin-only region) and $H$-zone (myosin-only central region) shorten. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-mfp-315-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In an epigynous flower (such as guava, cucumber, and ray florets of sunflower), the margin of the thalamus grows upward enclosing the ovary completely and fusing with it, so the ovary is inferior.\\n**Statement-II:** In pea and bean flowers, the aestivation of petals is vexillary (papilionaceous), where the largest posterior petal (standard) overlaps two lateral wings, which in turn overlap the two smallest anterior petals (keel).",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the NCERT examples of epigynous flowers and the structure of vexillary aestivation in Fabaceae.",
+    "explanation": "Both Statement-I (epigynous/inferior ovary in guava, cucumber, sunflower ray florets) and Statement-II (vexillary aestivation in Fabaceae like pea and bean) are accurate NCERT descriptions.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-ncc-315-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Neural Control and Coordination",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A neuron's axonal membrane is at its resting potential ($-70\\text{ mV}$). When a threshold stimulus is applied at a site $X$, voltage-gated $\\text{Na}^+$ channels open rapidly and the membrane potential reverses so the interior becomes positively charged. What is this phase called, and which ion movement immediately restores the negative resting potential inside (repolarisation)?",
+    "options": [
+      "Depolarisation; rapid efflux (outflow) of $\\text{K}^+$ ions",
+      "Hyperpolarisation; rapid influx of $\\text{Cl}^-$ ions",
+      "Depolarisation; rapid influx of $\\text{Ca}^{2+}$ ions",
+      "Repolarisation; rapid influx of $\\text{Na}^+$ ions"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the sequential opening of voltage-gated $\\text{Na}^+$ and $\\text{K}^+$ channels during an action potential.",
+    "explanation": "Rapid influx of $\\text{Na}^+$ causes **depolarisation** (generating an action potential). Immediately afterward, $\\text{Na}^+$ channels close and voltage-gated $\\text{K}^+$ channels open, causing rapid **efflux of $\\text{K}^+$** ions that restores the negative intracellular potential (repolarisation).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-php-315-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In the Hatch and Slack ($\\text{C}_4$) pathway occurring in plants with Kranz anatomy (such as maize and sugarcane), which enzyme in the mesophyll cells fixes atmospheric $\\text{CO}_2$ into oxaloacetic acid, and in which cells does the Calvin ($\\text{C}_3$) cycle operate?",
+    "options": [
+      "PEP carboxylase (PEPcase) in mesophyll cells; Calvin cycle operates in bundle sheath cells",
+      "RuBisCO in mesophyll cells; Calvin cycle operates in mesophyll cells",
+      "PEP carboxylase (PEPcase) in bundle sheath cells; Calvin cycle operates in mesophyll cells",
+      "RuBisCO in bundle sheath cells; $\\text{C}_4$ acid synthesis occurs in bundle sheath cells"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that mesophyll cells of $\\text{C}_4$ plants lack RuBisCO and use PEPcase instead.",
+    "explanation": "In $\\text{C}_4$ plants, mesophyll cells contain PEPcase (lacking RuBisCO) to fix $\\text{CO}_2$ with PEP into OAA (4C), which is transported to bundle sheath cells. Bundle sheath cells are rich in RuBisCO and carry out the Calvin cycle with minimal photorespiration.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

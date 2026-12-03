@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9_gm_pgr_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the sum of all exterior angles of any convex polygon, taking one exterior angle at each vertex in order?",
+    "options": [
+      "$180^\\circ$",
+      "$360^\\circ$",
+      "$540^\\circ$",
+      "Depends on the number of sides $n$"
+    ],
+    "correctIndex": 1,
+    "hint": "Walking completely around any convex polygon makes one full turn.",
+    "explanation": "Regardless of the number of sides, the sum of the measures of the exterior angles of any convex polygon is always $360^\\circ$.",
+    "source": "Class 9 Ganita Manjari — Polygons & Geometric Reasoning"
+  },
+  {
+    "id": "cbse9_gm_poly_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the degree of a non-zero constant polynomial (such as $p(x) = 5$)?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$5$",
+      "Not defined"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $5 = 5x^0$; note that the degree of the zero polynomial ($0$) is not defined, whereas a non-zero constant has a definite degree.",
+    "explanation": "A non-zero constant polynomial can be written as $c x^0$, so its degree is $0$. (Only the zero polynomial has an undefined degree.)",
+    "source": "NCERT Class 9 Mathematics, Ch. 2 (Polynomials)"
+  },
+  {
+    "id": "cbse9_gm_quad_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the sum of all four interior angles of any quadrilateral?",
+    "options": [
+      "$180^\\circ$",
+      "$270^\\circ$",
+      "$360^\\circ$",
+      "$540^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Drawing one diagonal divides a quadrilateral into $2$ triangles.",
+    "explanation": "A diagonal splits any quadrilateral into two triangles, each having angle sum $180^\\circ$, so the total interior angle sum is $2 \\times 180^\\circ = 360^\\circ$.",
+    "source": "NCERT Class 9 Mathematics, Ch. 8 (Quadrilaterals)"
+  },
+  {
+    "id": "cbse9_gm_stat_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which graphical representation displays continuous grouped frequency distributions using adjacent rectangles with no gaps between them?",
+    "options": [
+      "Bar graph",
+      "Histogram",
+      "Pie chart",
+      "Pictograph"
+    ],
+    "correctIndex": 1,
+    "hint": "Bar graphs have gaps between bars for discrete categories, whereas this chart is used for continuous class intervals.",
+    "explanation": "A **histogram** represents continuous grouped data with adjacent rectangles whose bases correspond to class intervals and areas are proportional to frequencies.",
+    "source": "NCERT Class 9 Mathematics, Ch. 12 (Statistics)"
+  },
+  {
+    "id": "cbse9_gm_sav_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the volume of a right circular cone of base radius $r$ and vertical height $h$?",
+    "options": [
+      "$\\pi r^2 h$",
+      "$\\frac{1}{3}\\pi r^2 h$",
+      "$\\frac{2}{3}\\pi r^2 h$",
+      "$\\pi r l$"
+    ],
+    "correctIndex": 1,
+    "hint": "The volume of a cone is one-third the volume of a cylinder with the same base radius and height.",
+    "explanation": "The volume of a right circular cone is $V = \\frac{1}{3}\\pi r^2 h$.",
+    "source": "NCERT Class 9 Mathematics, Ch. 11 (Surface Areas and Volumes)"
+  },
+  {
+    "id": "cbse9_gm_tri_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following is **not** a valid criterion for proving congruence of two triangles?",
+    "options": [
+      "SAS",
+      "ASA",
+      "SSS",
+      "AAA"
+    ],
+    "correctIndex": 3,
+    "hint": "Two equilateral triangles of different side lengths have all three angles equal ($60^\\circ$ each), yet they are not congruent.",
+    "explanation": "AAA (Angle-Angle-Angle) only guarantees that two triangles are *similar*, not necessarily congruent (equal in size).",
+    "source": "NCERT Class 9 Mathematics, Ch. 7 (Triangles)"
+  },
+  {
+    "id": "cbse9_hin_ap_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "अपठित पद्यांश (काव्यांश) पर आधारित प्रश्नों के उत्तर देते समय पंक्तियों का अर्थ किस आधार पर समझना चाहिए?",
+    "options": [
+      "केवल तुकबंदी और छंद की संख्या गिनकर",
+      "कविता के संदर्भ, केंद्रीय भाव और प्रतीकात्मक अर्थ को समझकर",
+      "शब्दों का केवल विपरीत अर्थ मानकर",
+      "प्रत्येक पंक्ति को अलग-अलग बिना प्रसंग के पढ़कर"
+    ],
+    "correctIndex": 1,
+    "hint": "काव्य में कई बार शब्दों का लाक्षणिक या प्रतीकात्मक अर्थ मुख्य होता है।",
+    "explanation": "अपठित पद्यांश को हल करते समय पूरी कविता के संदर्भ, केंद्रीय भाव तथा प्रतीकात्मक/लाक्षणिक अर्थ को समझकर उत्तर देना चाहिए।",
+    "source": "CBSE Class 9 Hindi Course B (अपठित पद्यांश)"
+  },
+  {
+    "id": "cbse9_hin_vakya_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "\"सूर्य पूर्व दिशा से उदय होता है।\" — अर्थ के आधार पर यह किस प्रकार का वाक्य है?",
+    "options": [
+      "निषेधवाचक वाक्य",
+      "विधानवाचक वाक्य",
+      "प्रश्नवाचक वाक्य",
+      "विस्मयादिबोधक वाक्य"
+    ],
+    "correctIndex": 1,
+    "hint": "इस वाक्य में किसी बात या क्रिया के होने की सामान्य सूचना दी जा रही है।",
+    "explanation": "जिस वाक्य से किसी कार्य के होने या किसी स्थिति की सामान्य जानकारी का बोध हो, उसे **विधानवाचक वाक्य** कहते हैं।",
+    "source": "CBSE Class 9 Hindi व्याकरण (अर्थ के आधार पर वाक्य भेद)"
+  },
+  {
+    "id": "cbse9_hin_gadya_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "गद्य एवं काव्य खंड",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "रहीम के दोहे \"रहिमन धागा प्रेम का, मत तोड़ो चटकाय\" के अनुसार प्रेम का धागा टूटने पर क्या होता है?",
+    "options": [
+      "वह पहले से अधिक मज़बूत हो जाता है",
+      "वह फिर नहीं जुड़ता, और जुड़ने पर भी उसमें गाँठ पड़ जाती है",
+      "वह स्वयं ही नया रूप ले लेता है",
+      "उसका रंग बदल जाता है"
+    ],
+    "correctIndex": 1,
+    "hint": "\"टूटे से फिर ना मिले, मिले गाँठ परि जाय।\"",
+    "explanation": "रहीम कहते हैं कि प्रेम रूपी धागे को झटके से नहीं तोड़ना चाहिए, क्योंकि एक बार टूट जाने पर वह जुड़ता नहीं और यदि जुड़ भी जाए तो उसमें गाँठ (मनमुटाव) पड़ जाती है।",
+    "source": "NCERT Class 9 Hindi (स्पर्श भाग-1), पाठ 9 (रहीम के दोहे)"
+  },
+  {
+    "id": "cbse9_hin_vyak_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "व्याकरण — उपसर्ग, प्रत्यय एवं समास",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "'सामाजिक' शब्द में 'समाज' मूल शब्द के साथ कौन-सा प्रत्यय लगा है?",
+    "options": [
+      "ईक",
+      "इक",
+      "आक",
+      "क"
+    ],
+    "correctIndex": 1,
+    "hint": "इस प्रत्यय के जुड़ने पर आदि स्वर 'अ' का 'आ' में परिवर्तन होता है (समाज + ____ = सामाजिक)।",
+    "explanation": "'समाज' में 'इक' प्रत्यय जोड़ने पर आदि स्वर की वृद्धि होकर 'सामाजिक' शब्द बनता है।",
+    "source": "CBSE Class 9 Hindi व्याकरण (प्रत्यय)"
+  },
+  {
+    "id": "cbse9_kav_gvt_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Kaveri",
+    "chapter": "Grammar & Voice Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Choose the correct passive voice form of the sentence: \"They are painting the wall.\"",
+    "options": [
+      "The wall was painted by them.",
+      "The wall is painted by them.",
+      "The wall is being painted by them.",
+      "The wall has been painted by them."
+    ],
+    "correctIndex": 2,
+    "hint": "Present continuous active (`are painting`) uses `is/am/are + being + past participle` in passive voice.",
+    "explanation": "The present continuous active sentence \"They are painting the wall\" transforms into \"The wall is being painted by them.\"",
+    "source": "Class 9 Kaveri — Grammar & Voice Transformation"
+  },
+  {
+    "id": "cbse9_kav_ppa_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Kaveri",
+    "chapter": "Prose & Poetry Analysis",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In Subramania Bharati's poem *Wind* (translated by A. K. Ramanujan), how does the poet suggest we make friends with the wind?",
+    "options": [
+      "By begging the wind to blow softly",
+      "By building strong homes, firming the body, and making the heart steadfast",
+      "By closing all windows permanently",
+      "By avoiding going outdoors"
+    ],
+    "correctIndex": 1,
+    "hint": "The wind blows out weak fires, but makes strong fires roar and flourish.",
+    "explanation": "The poet advises us to build strong homes, join doors firmly, practise to firm the body, and make the heart steadfast so that the wind becomes our friend.",
+    "source": "NCERT Class 9 English (Beehive), Poem 2 (Wind)"
+  },
+  {
+    "id": "cbse9_kav_rci_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Kaveri",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "How does **skimming** differ from **scanning** while reading a passage?",
+    "options": [
+      "Skimming is reading quickly for the overall gist, whereas scanning is looking quickly for specific facts or keywords",
+      "Skimming is memorising every word, whereas scanning is reading aloud",
+      "Skimming is only for poetry, whereas scanning is only for tables",
+      "There is no difference; both mean slow, word-by-word reading"
+    ],
+    "correctIndex": 0,
+    "hint": "You skim a chapter to get the main idea, and scan a timetable to find a particular train time.",
+    "explanation": "**Skimming** gives the general overview or main idea of a text quickly, whereas **scanning** locates specific details (such as a date, name, or figure) rapidly.",
+    "source": "Class 9 Kaveri — Reading Comprehension & Inference"
+  },
+  {
+    "id": "cbse9_kav_rs_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Kaveri",
+    "chapter": "Reported Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Convert into indirect (reported) speech: She said to me, \"Do you like music?\"",
+    "options": [
+      "She asked me if I like music.",
+      "She asked me if I liked music.",
+      "She told me that I liked music.",
+      "She asked me did I like music."
+    ],
+    "correctIndex": 1,
+    "hint": "Yes/No questions use `if/whether`, drop `do`, shift simple present to simple past, and use statement word order.",
+    "explanation": "Reporting a Yes/No question after `said to` becomes `asked me if/whether`, with `do you like` shifting to `I liked`: \"She asked me if I liked music.\"",
+    "source": "Class 9 Kaveri — Reported Speech"
+  },
+  {
+    "id": "cbse9_kav_svcd_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Kaveri",
+    "chapter": "Subject-Verb Concord & Determiners",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Choose the correct verb to complete the sentence: \"Either Ravi or his brothers ____ responsible for the delay.\"",
+    "options": [
+      "is",
+      "was",
+      "are",
+      "has"
+    ],
+    "correctIndex": 2,
+    "hint": "When two subjects are joined by `either ... or`, the verb agrees with the subject closer to it (`his brothers`).",
+    "explanation": "By the rule of proximity in `either ... or` constructions, the verb agrees with the nearer subject `his brothers` (plural), so `are` is correct.",
+    "source": "Class 9 Kaveri — Subject-Verb Concord & Determiners"
+  }
+]

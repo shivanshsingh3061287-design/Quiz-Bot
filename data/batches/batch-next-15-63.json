@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_p_ow_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the time period $T$ of a simple pendulum of length $L$ executing small oscillations at a place where the acceleration due to gravity is $g$?",
+    "options": [
+      "$T = 2\\pi\\sqrt{\\frac{g}{L}}$",
+      "$T = 2\\pi\\sqrt{\\frac{L}{g}}$",
+      "$T = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{L}}$",
+      "$T = 2\\pi\\frac{L}{g}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Time period increases with the square root of the pendulum's length.",
+    "explanation": "For small angular amplitudes, the time period of a simple pendulum is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, independent of the mass of the bob.",
+    "source": "NCERT Class 11 Physics, Chapter 13 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_p_pbm_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of the coefficient of viscosity ($\\eta$)?",
+    "options": [
+      "$\\text{N m}^{-2}$",
+      "$\\text{N s m}^{-2}$ (or $\\text{Pa s}$)",
+      "$\\text{N m}^{-1}$",
+      "$\\text{kg m s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "From $\\eta = \\frac{\\text{Shear stress}}{\\text{Velocity gradient}} = \\frac{F/A}{v/l}$.",
+    "explanation": "Since $\\eta = \\frac{F/A}{v/l}$, its SI unit is $\\frac{\\text{N}/\\text{m}^2}{\\text{s}^{-1}} = \\text{N s m}^{-2}$ or $\\text{Pa s}$.",
+    "source": "NCERT Class 11 Physics, Chapter 9 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_p_tkt_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "For a monatomic ideal gas, what is the adiabatic ratio $\\gamma = \\frac{C_p}{C_v}$?",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{7}{5}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{9}{7}$"
+    ],
+    "correctIndex": 2,
+    "hint": "A monatomic gas has $3$ translational degrees of freedom, so $C_v = \\frac{3}{2}R$ and $C_p = \\frac{5}{2}R$.",
+    "explanation": "For a monatomic ideal gas, $C_v = \\frac{3}{2}R$ and $C_p = C_v + R = \\frac{5}{2}R$, giving $\\gamma = \\frac{C_p}{C_v} = \\frac{5}{3}$.",
+    "source": "NCERT Class 11 Physics, Chapter 12 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_p_um_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the dimensional formula of force?",
+    "options": [
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-1}]$",
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^2\\text{T}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^{-1}\\text{T}^{-2}]$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use Force $=$ mass $\\times$ acceleration.",
+    "explanation": "Force $= \\text{mass} \\times \\text{acceleration}$, so its dimensional formula is $[\\text{M}] \\times [\\text{L}\\text{T}^{-2}] = [\\text{M}^1\\text{L}^1\\text{T}^{-2}]$.",
+    "source": "NCERT Class 11 Physics, Chapter 1 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_p_wep_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "How many watts are equivalent to $1\\text{ horsepower}$ ($1\\text{ hp}$)?",
+    "options": [
+      "$100\\text{ W}$",
+      "$550\\text{ W}$",
+      "$746\\text{ W}$",
+      "$1000\\text{ W}$"
+    ],
+    "correctIndex": 2,
+    "hint": "It is a standard British engineering unit of power slightly under $0.75\\text{ kW}$.",
+    "explanation": "One mechanical horsepower ($1\\text{ hp}$) is equal to $746\\text{ W}$.",
+    "source": "NCERT Class 11 Physics, Chapter 5 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_eng_apdi_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Select the correct passive form of the sentence: \"The chef prepared a delicious meal.\"",
+    "options": [
+      "A delicious meal is prepared by the chef.",
+      "A delicious meal was prepared by the chef.",
+      "A delicious meal has been prepared by the chef.",
+      "A delicious meal was being prepared by the chef."
+    ],
+    "correctIndex": 1,
+    "hint": "Simple past active (`prepared`) converts to `was/were + past participle`.",
+    "explanation": "In simple past tense, the active structure (Subject + $V_2$ + Object) changes in passive voice to (Object + `was/were` + $V_3$ + `by` + Subject): \"A delicious meal was prepared by the chef.\"",
+    "source": "SSC-CGL English Comprehension syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_eng_essi_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Select the grammatically correct sentence:",
+    "options": [
+      "He is senior than me by two years.",
+      "He is senior to me by two years.",
+      "He is more senior than me by two years.",
+      "He is senior from me by two years."
+    ],
+    "correctIndex": 1,
+    "hint": "Latin comparative adjectives ending in `-ior` (`senior`, `junior`, `superior`, `inferior`) take a specific preposition instead of `than`.",
+    "explanation": "Adjectives ending in `-ior` such as `senior`, `junior`, `superior`, and `inferior` are followed by the preposition `to` (never `than`) and do not take `more`.",
+    "source": "SSC-CGL English Grammar syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_eng_iow_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Select the most appropriate meaning of the idiom **\"To spill the beans\"**:",
+    "options": [
+      "To waste food carelessly",
+      "To reveal a secret accidentally or prematurely",
+      "To start a heated argument",
+      "To work tirelessly without rest"
+    ],
+    "correctIndex": 1,
+    "hint": "Think of letting confidential information slip out.",
+    "explanation": "The idiom **\"to spill the beans\"** means to reveal secret or confidential information, often accidentally or prematurely.",
+    "source": "SSC-CGL English Vocabulary syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_ga_gs_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which vitamin is essential for normal blood clotting (coagulation) in the human body?",
+    "options": [
+      "Vitamin A",
+      "Vitamin $\\text{B}_{12}$",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "correctIndex": 3,
+    "hint": "Its name comes from the German word *Koagulation*.",
+    "explanation": "Vitamin K is essential for the synthesis of clotting factors (such as prothrombin) in the liver, making it crucial for blood coagulation.",
+    "source": "SSC-CGL General Science syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_ga_ge_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which is the longest river flowing through India (with a total length of about $2525\\text{ km}$)?",
+    "options": [
+      "Godavari",
+      "Ganga",
+      "Yamuna",
+      "Narmada"
+    ],
+    "correctIndex": 1,
+    "hint": "Originating from the Gangotri glacier as the Bhagirathi, it flows into the Bay of Bengal.",
+    "explanation": "The Ganga is the longest river of India ($2525\\text{ km}$), whereas Godavari ($1465\\text{ km}$) is the longest Peninsular river.",
+    "source": "SSC-CGL General Awareness / Geography syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_ga_hc_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "In which year was the Battle of Plassey fought between the British East India Company (led by Robert Clive) and Nawab Siraj-ud-Daulah of Bengal?",
+    "options": [
+      "$1757$",
+      "$1761$",
+      "$1764$",
+      "$1857$"
+    ],
+    "correctIndex": 0,
+    "hint": "It took place on 23 June in the mid-18th century, seven years before the Battle of Buxar.",
+    "explanation": "The Battle of Plassey was fought on 23 June 1757, resulting in the defeat of Siraj-ud-Daulah and establishing British East India Company dominance in Bengal.",
+    "source": "SSC-CGL General Awareness / History syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_ga_ie_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which institution replaced the Planning Commission of India on 1 January 2015?",
+    "options": [
+      "Finance Commission",
+      "NITI Aayog",
+      "SEBI",
+      "NABARD"
+    ],
+    "correctIndex": 1,
+    "hint": "Its full form is National Institution for Transforming India.",
+    "explanation": "NITI Aayog (National Institution for Transforming India) was established on 1 January 2015, replacing the Planning Commission as the Government of India's policy think tank.",
+    "source": "SSC-CGL General Awareness / Indian Economy syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_ga_ip_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which Article of the Constitution of India abolishes 'untouchability' and forbids its practice in any form?",
+    "options": [
+      "Article $14$",
+      "Article $17$",
+      "Article $21$",
+      "Article $32$"
+    ],
+    "correctIndex": 1,
+    "hint": "It falls under the Right to Equality (Articles $14\\text{–}18$).",
+    "explanation": "Article 17 of the Indian Constitution abolishes 'untouchability' and declares that the enforcement of any disability arising out of it shall be an offence punishable in accordance with law.",
+    "source": "SSC-CGL General Awareness / Indian Polity syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_ga_sgk_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "In which Indian state is Kaziranga National Park, famous for its population of the Indian one-horned rhinoceros, located?",
+    "options": [
+      "West Bengal",
+      "Assam",
+      "Manipur",
+      "Odisha"
+    ],
+    "correctIndex": 1,
+    "hint": "It lies along the floodplains of the Brahmaputra River in Northeast India.",
+    "explanation": "Kaziranga National Park, a UNESCO World Heritage Site renowned for the great Indian one-horned rhinoceros, is located in Assam.",
+    "source": "SSC-CGL Static GK syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_gi_br_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A woman walks $4\\text{ km}$ due East, then turns left and walks $3\\text{ km}$ due North. What is the shortest distance between her starting point and her final position?",
+    "options": [
+      "$5\\text{ km}$",
+      "$6\\text{ km}$",
+      "$7\\text{ km}$",
+      "$12\\text{ km}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Pythagoras theorem to the right-angled triangle formed.",
+    "explanation": "Her displacements are $4\\text{ km}$ East and $3\\text{ km}$ North (perpendicular). By Pythagoras theorem, shortest distance $= \\sqrt{4^2 + 3^2} = \\sqrt{16 + 9} = \\sqrt{25} = 5\\text{ km}$.",
+    "source": "SSC-CGL General Intelligence syllabus (pattern-based)"
+  }
+]

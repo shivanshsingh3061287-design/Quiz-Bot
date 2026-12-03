@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-chem-dfb-397-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "How many moles of $\\text{KMnO}_4$ are required to completely oxidize $1\\text{ mole}$ of ferrous oxalate ($\\text{FeC}_2\\text{O}_4$) in acidic medium ($\\text{H}_2\\text{SO}_4$)?",
+    "options": [
+      "$0.6\\text{ mol}$",
+      "$0.4\\text{ mol}$",
+      "$0.2\\text{ mol}$",
+      "$1.0\\text{ mol}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Both $\\text{Fe}^{2+} \\rightarrow \\text{Fe}^{3+}$ ($1e^-$) and $\\text{C}_2\\text{O}_4^{2-} \\rightarrow 2\\text{CO}_2$ ($2e^-$) are oxidized, giving $\\text{FeC}_2\\text{O}_4$ a total $n$-factor of $3$.",
+    "explanation": "In acidic medium, $\\text{MnO}_4^-$ reduces to $\\text{Mn}^{2+}$ ($n$-factor $= 5$). One mole of $\\text{FeC}_2\\text{O}_4$ loses $1\\text{ mol } e^-$ from $\\text{Fe}^{2+}$ and $2\\text{ mol } e^-$ from $\\text{C}_2\\text{O}_4^{2-}$, so its $n$-factor is $3$. Equating equivalents: $n_{\\text{KMnO}_4} \\times 5 = 1 \\times 3 \\implies n_{\\text{KMnO}_4} = 0.6\\text{ mol}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-eq-397-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Sparingly soluble salt) with List-II (Solubility product $K_{sp}$ in terms of molar solubility $S$):\nList-I:\n(A) $\\text{AgCl}$\n(B) $\\text{PbCl}_2$\n(C) $\\text{Al(OH)}_3$\n(D) $\\text{Ca}_3(\\text{PO}_4)_2$\nList-II:\n(I) $4S^3$\n(II) $108S^5$\n(III) $S^2$\n(IV) $27S^4$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "For $A_x B_y$, $K_{sp} = x^x y^y S^{x+y}$.",
+    "explanation": "Using $K_{sp} = x^x y^y S^{x+y}$: $\\text{AgCl}$ ($1:1$) gives $S^2$ (III); $\\text{PbCl}_2$ ($1:2$) gives $4S^3$ (I); $\\text{Al(OH)}_3$ ($1:3$) gives $27S^4$ (IV); and $\\text{Ca}_3(\\text{PO}_4)_2$ ($3:2$) gives $3^3 \\cdot 2^2 S^5 = 108S^5$ (II).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-hc-397-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: Terminal alkynes such as propyne ($\\text{CH}_3\\text{C}\\equiv\\text{CH}$) react with $\\text{NaNH}_2$ in liquid $\\text{NH}_3$ to form sodium alkynides because the $sp$-hybridized carbon has $50\\%$ $s$-character and high electronegativity.\nStatement-II: Partial catalytic hydrogenation of internal alkynes using Lindlar's catalyst ($\\text{Pd/CaCO}_3$ poisoned with quinoline) yields *cis*-alkenes, whereas reduction with $\\text{Na}$ in liquid $\\text{NH}_3$ yields *trans*-alkenes.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the acidity of terminal alkynes ($sp$ C–H) and stereoselectivity of Lindlar vs. Birch alkyne reductions.",
+    "explanation": "High $s$-character ($50\\%$) stabilizes the acetylide carbanion, making terminal alkynes acidic toward $\\text{NaNH}_2$ (Statement-I is true). Lindlar's catalyst gives syn-addition (*cis*-alkene) while $\\text{Na/liq. NH}_3$ gives anti-addition (*trans*-alkene) (Statement-II is true).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-och-397-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Named organic reaction) with List-II (Reagent / Transformation):\nList-I:\n(A) Finkelstein reaction\n(B) Swarts reaction\n(C) Wurtz reaction\n(D) Sandmeyer reaction\nList-II:\n(I) Heating alkyl chloride/bromide with $\\text{AgF}$ or $\\text{Hg}_2\\text{F}_2$ to form alkyl fluoride\n(II) $\\text{ArN}_2^+\\text{Cl}^- + \\text{Cu}_2\\text{Cl}_2/\\text{HCl} \\rightarrow \\text{Ar–Cl} + \\text{N}_2$\n(III) $\\text{R–Cl/Br} + \\text{NaI} \\xrightarrow{\\text{dry acetone}} \\text{R–I} + \\text{NaX}\\downarrow$\n(IV) $2\\text{R–X} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{R–R} + 2\\text{NaX}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish halogen-exchange reactions (Finkelstein for iodide, Swarts for fluoride), alkane coupling (Wurtz), and diazonium substitution (Sandmeyer).",
+    "explanation": "Finkelstein prepares alkyl iodides in dry acetone (III); Swarts prepares alkyl fluorides (I); Wurtz couples alkyl halides with $\\text{Na}$ in dry ether (IV); and Sandmeyer converts arenediazonium salts to aryl halides using $\\text{Cu(I)}$ salts (II).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-onoc-397-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: Propanoic acid ($\\text{CH}_3\\text{CH}_2\\text{COOH}$), which possesses $\\alpha$-hydrogen atoms, is treated with $\\text{Cl}_2$ in the presence of a small amount of red phosphorus, followed by hydrolysis with water, to yield $2$-chloropropanoic acid. Which named reaction does this represent?",
+    "options": [
+      "Hell–Volhard–Zelinsky (HVZ) reaction",
+      "Cannizzaro reaction",
+      "Hoffmann bromamide degradation",
+      "Rosenmund reduction"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the $\\alpha$-halogenation of carboxylic acids using $\\text{X}_2 / \\text{red P}$.",
+    "explanation": "Carboxylic acids with $\\alpha$-hydrogens undergo $\\alpha$-halogenation when treated with $\\text{Cl}_2$ or $\\text{Br}_2$ in the presence of red phosphorus followed by water—this is the Hell–Volhard–Zelinsky (HVZ) reaction.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-pb-397-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Using VSEPR theory, what are the hybridization of iodine and the molecular geometry of $\\text{IF}_7$?",
+    "options": [
+      "$sp^3d^3$ hybridization; pentagonal bipyramidal geometry with $72^\\circ$ equatorial and $90^\\circ$ axial angles",
+      "$sp^3d^2$ hybridization; octahedral geometry with all $90^\\circ$ bond angles",
+      "$sp^3d^3$ hybridization; capped octahedral geometry",
+      "$sp^3d$ hybridization; trigonal bipyramidal geometry"
+    ],
+    "correctIndex": 0,
+    "hint": "Iodine has $7$ valence electrons forming $7$ $\\text{I–F}$ bonds and $0$ lone pairs.",
+    "explanation": "With $7$ bond pairs and $0$ lone pairs, iodine in $\\text{IF}_7$ is $sp^3d^3$ hybridized, adopting a pentagonal bipyramidal structure ($5$ equatorial bonds at $72^\\circ$ and $2$ axial bonds at $90^\\circ$ to the equatorial plane).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-pboc-397-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: Steam distillation separates steam-volatile, water-immiscible organic liquids (such as aniline from an aniline–water mixture) at a temperature lower than the normal boiling point of water because the mixture boils when $p_{\\text{water}} + p_{\\text{organic}} = p_{\\text{atm}}$.\nStatement-II: In the Dumas method for nitrogen estimation, an organic compound is heated with $\\text{CuO}$ in a $\\text{CO}_2$ atmosphere to convert nitrogen into free $\\text{N}_2$ gas, which is collected over aqueous $\\text{KOH}$ solution.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the principle of steam distillation and how $\\text{CO}_2$ is absorbed by $\\text{KOH}$ in Dumas nitrogen estimation.",
+    "explanation": "In steam distillation, combined vapour pressures reach atmospheric pressure below $373\\text{ K}$ (Statement-I is true). In Dumas method, $\\text{CO}_2$ is absorbed by $\\text{KOH}$ in the nitrometer, leaving pure $\\text{N}_2$ volume to be measured (Statement-II is true).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-re-397-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "During the electrolysis of concentrated aqueous $\\text{NaCl}$ solution (brine) using inert platinum electrodes, what are the principal gaseous products liberated at the cathode and the anode respectively?",
+    "options": [
+      "$\\text{H}_2(g)$ at the cathode and $\\text{Cl}_2(g)$ at the anode",
+      "$\\text{Na}(s)$ at the cathode and $\\text{Cl}_2(g)$ at the anode",
+      "$\\text{H}_2(g)$ at the cathode and $\\text{O}_2(g)$ at the anode",
+      "$\\text{O}_2(g)$ at the cathode and $\\text{H}_2(g)$ at the anode"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare reduction potentials of $\\text{H}_2\\text{O}$ vs. $\\text{Na}^+$ at the cathode, and account for $\\text{O}_2$ overpotential at the anode.",
+    "explanation": "At the cathode, $\\text{H}_2\\text{O}$ is reduced more easily than $\\text{Na}^+$ to give $\\text{H}_2(g)$. At the anode, due to high overpotential for $\\text{O}_2$ evolution, $\\text{Cl}^-$ is oxidized preferentially to give $\\text{Cl}_2(g)$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-sol-397-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: A binary mixture of ethanol and acetone exhibits a positive deviation from Raoult's law ($\\Delta H_{\\text{mix}} > 0$, $\\Delta V_{\\text{mix}} > 0$) because acetone disrupts hydrogen bonding between ethanol molecules.\nStatement-II: Liquid pairs showing large positive deviation from Raoult's law form minimum-boiling azeotropes at a specific intermediate composition.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect weaker $\\text{A–B}$ interactions ($+$ve deviation) with higher total vapour pressure and lower boiling point.",
+    "explanation": "Adding acetone breaks ethanol–ethanol H-bonds, weakening intermolecular attractions and causing positive deviation (Statement-I is true). Higher vapour pressure than ideal results in a minimum-boiling azeotrope (Statement-II is true).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-sbcc-397-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): Molality ($m$) of a solution is independent of temperature, whereas molarity ($M$) varies with temperature.\nReason (R): Molality is defined as moles of solute per kilogram of solvent (which depends only on mass), whereas molarity is defined as moles of solute per litre of solution (whose volume changes with temperature).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare mass-based vs. volume-based concentration terms under thermal expansion.",
+    "explanation": "Mass is invariant with temperature while solution volume expands upon heating; thus molality is temperature-independent while molarity decreases slightly with rising temperature. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-td-397-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): The entropy of a pure, perfectly crystalline substance approaches zero as temperature approaches absolute zero ($0\\text{ K}$).\nReason (R): At $0\\text{ K}$, a perfect crystal has only one accessible microstate ($W = 1$), so by Boltzmann's entropy formula $S = k_B \\ln W = 0$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Third Law of Thermodynamics and its statistical mechanics interpretation.",
+    "explanation": "The Third Law of Thermodynamics states that a perfect crystal at $0\\text{ K}$ has zero entropy because it exists in a single ordered microstate ($W = 1$, $\\ln 1 = 0$). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-bt-397-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Using the binomial expansion $(1 + x)^n = \\sum_{r=0}^{n} \\binom{n}{r} x^r$, evaluate the weighted alternating sum $\\sum_{r=0}^{10} (-1)^r \\binom{10}{r} 3^r$.",
+    "options": [
+      "$1024$",
+      "$-1024$",
+      "$4^{10}$",
+      "$0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $(-1)^r \\binom{10}{r} 3^r = \\binom{10}{r} (-3)^r$ and substitute $x = -3$, $n = 10$.",
+    "explanation": "$\\sum_{r=0}^{10} \\binom{10}{r} (-3)^r = (1 - 3)^{10} = (-2)^{10} = 2^{10} = 1024$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-cnqe-397-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "If $z = \\frac{1 + i\\sqrt{3}}{1 - i\\sqrt{3}}$, what is the value of $z^3 + \\bar{z}^3$?",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$0$",
+      "$1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $1 \\pm i\\sqrt{3} = 2e^{\\pm i\\pi/3}$ to simplify $z$ into polar form.",
+    "explanation": "Since $1 + i\\sqrt{3} = 2e^{i\\pi/3}$ and $1 - i\\sqrt{3} = 2e^{-i\\pi/3}$, we get $z = e^{i 2\\pi/3} = \\omega$. Therefore $z^3 = e^{i 2\\pi} = 1$ and $\\bar{z}^3 = 1$, so $z^3 + \\bar{z}^3 = 1 + 1 = 2$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-cg-397-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Match List-I (Conic section equation) with List-II (Characteristic):\nList-I:\n(A) $y^2 = 12x$\n(B) $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$\n(C) $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$\n(D) $x^2 + y^2 - 4x + 6y - 3 = 0$\nList-II:\n(I) Ellipse with $e = \\frac{4}{5}$ and foci $(\\pm 4, 0)$\n(II) Circle with centre $(2, -3)$ and radius $4$\n(III) Parabola with $e = 1$ and focus $(3, 0)$\n(IV) Hyperbola with $e = \\frac{5}{3}$ and foci $(\\pm 5, 0)$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $a, e$ for parabola, ellipse, and hyperbola, and complete the square for the circle.",
+    "explanation": "(A) $4a = 12 \\implies a = 3$, focus $(3, 0)$ (III). (B) $c = \\sqrt{25 - 9} = 4 \\implies e = \\frac{4}{5}$ (I). (C) $c = \\sqrt{9 + 16} = 5 \\implies e = \\frac{5}{3}$ (IV). (D) $(x - 2)^2 + (y + 3)^2 = 16$, radius $4$ (II).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-di-397-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Evaluate the definite integral $I = \\int_{0}^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{8}$",
+      "$\\pi$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $\\int_{0}^{a} f(x)\\,dx = \\int_{0}^{a} f(a - x)\\,dx$ and add the two integrals.",
+    "explanation": "Replacing $x$ with $\\frac{\\pi}{2} - x$ gives $I = \\int_{0}^{\\pi/2} \\frac{\\sqrt{\\cos x}}{\\sqrt{\\cos x} + \\sqrt{\\sin x}}\\,dx$. Adding both integrals gives $2I = \\int_{0}^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\implies I = \\frac{\\pi}{4}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

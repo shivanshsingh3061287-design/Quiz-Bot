@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c10_hi_rvb_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Hindi (Course A / B)",
+    "chapter": "रचना के आधार पर वाक्य भेद",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "\"सूर्योदय हुआ और कुहासा जाता रहा\" — रचना के आधार पर यह किस प्रकार का वाक्य है?",
+    "options": [
+      "सरल वाक्य",
+      "संयुक्त वाक्य",
+      "मिश्र वाक्य",
+      "आज्ञावाचक वाक्य"
+    ],
+    "correctIndex": 1,
+    "hint": "दो स्वतंत्र उपवाक्य 'और' समानाधिकरण समुच्चयबोधक अव्यय से जुड़े हैं।",
+    "explanation": "जब दो या दो से अधिक स्वतंत्र उपवाक्य 'और', 'तथा', 'एवं', 'परंतु', 'किंतु' आदि समानाधिकरण योजकों से जुड़े हों, तो वह संयुक्त वाक्य कहलाता है।",
+    "source": "NCERT हिंदी व्याकरण, कक्षा 10 (pattern-based)"
+  },
+  {
+    "id": "c10_hi_vach_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Hindi (Course A / B)",
+    "chapter": "वाच्य एवं पद परिचय",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "\"मुझसे अब चला नहीं जाता\" — इस वाक्य में कौन-सा वाच्य है?",
+    "options": [
+      "कर्तृवाच्य",
+      "कर्मवाच्य",
+      "भाववाच्य",
+      "इनमें से कोई नहीं"
+    ],
+    "correctIndex": 2,
+    "hint": "यहाँ क्रिया अकर्मक है, एकवचन पुल्लिंग अन्य पुरुष में है और असमर्थता का भाव प्रकट हो रहा है।",
+    "explanation": "जिस वाक्य में कर्ता या कर्म की नहीं बल्कि भाव (क्रिया के अर्थ) की प्रधानता हो और अकर्मक क्रिया का प्रयोग हो, वहाँ भाववाच्य होता है—जैसे 'मुझसे अब चला नहीं जाता'।",
+    "source": "NCERT हिंदी व्याकरण, कक्षा 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_arc_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Areas Related to Circles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What is the area of a quadrant of a circle whose circumference is $22\\text{ cm}$? (Take $\\pi = \\frac{22}{7}$)",
+    "options": [
+      "$\\frac{77}{2}\\text{ cm}^2$",
+      "$\\frac{77}{4}\\text{ cm}^2$",
+      "$\\frac{77}{8}\\text{ cm}^2$",
+      "$\\frac{77}{16}\\text{ cm}^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "First find the radius from $2\\pi r = 22$, then compute $\\frac{1}{4}\\pi r^2$.",
+    "explanation": "$2\\pi r = 22 \\implies 2 \\times \\frac{22}{7} \\times r = 22 \\implies r = \\frac{7}{2}\\text{ cm}$. Area of quadrant $= \\frac{1}{4}\\pi r^2 = \\frac{1}{4} \\times \\frac{22}{7} \\times \\frac{7}{2} \\times \\frac{7}{2} = \\frac{77}{8}\\text{ cm}^2$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_ap_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Arithmetic Progressions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the sum of the first $10$ positive integers?",
+    "options": [
+      "$45$",
+      "$50$",
+      "$55$",
+      "$60$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $S_n = \\frac{n(n + 1)}{2}$ with $n = 10$.",
+    "explanation": "The first $10$ positive integers form an AP with $a = 1, l = 10, n = 10$. $S_{10} = \\frac{10(1 + 10)}{2} = 55$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_circ_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Circles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "A tangent $PQ$ at a point $P$ of a circle of radius $5\\text{ cm}$ meets a line through the centre $O$ at a point $Q$ such that $OQ = 13\\text{ cm}$. What is the length of $PQ$?",
+    "options": [
+      "$8\\text{ cm}$",
+      "$12\\text{ cm}$",
+      "$\\sqrt{194}\\text{ cm}$",
+      "$10\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The radius $OP$ is perpendicular to the tangent $PQ$ at the point of contact $P$.",
+    "explanation": "Since $OP \\perp PQ$, $\\triangle OPQ$ is right-angled at $P$. By Pythagoras' theorem, $PQ = \\sqrt{OQ^2 - OP^2} = \\sqrt{13^2 - 5^2} = \\sqrt{169 - 25} = \\sqrt{144} = 12\\text{ cm}$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_cg_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What are the coordinates of the midpoint of the line segment joining $A(2, -6)$ and $B(4, 8)$?",
+    "options": [
+      "$(3, 1)$",
+      "$(6, 2)$",
+      "$(1, 3)$",
+      "$(3, 7)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the midpoint formula $\\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$.",
+    "explanation": "Midpoint $= \\left(\\frac{2 + 4}{2}, \\frac{-6 + 8}{2}\\right) = \\left(\\frac{6}{2}, \\frac{2}{2}\\right) = (3, 1)$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_trig_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Introduction to Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the value of $\\sin^2 30^\\circ + \\cos^2 30^\\circ$?",
+    "options": [
+      "$0$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply the fundamental Pythagorean identity $\\sin^2\\theta + \\cos^2\\theta = 1$.",
+    "explanation": "By the trigonometric identity $\\sin^2\\theta + \\cos^2\\theta = 1$ for any angle $\\theta$, $\\sin^2 30^\\circ + \\cos^2 30^\\circ = \\left(\\frac{1}{2}\\right)^2 + \\left(\\frac{\\sqrt{3}}{2}\\right)^2 = \\frac{1}{4} + \\frac{3}{4} = 1$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_pair_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Solve the pair of linear equations: $x + y = 14$ and $x - y = 4$.",
+    "options": [
+      "$x = 8, y = 6$",
+      "$x = 9, y = 5$",
+      "$x = 10, y = 4$",
+      "$x = 7, y = 7$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add the two equations to eliminate $y$.",
+    "explanation": "Adding $x + y = 14$ and $x - y = 4$ gives $2x = 18 \\implies x = 9$. Substituting $x = 9$ into $x + y = 14$ gives $y = 5$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_poly_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which of the following is a quadratic polynomial whose sum of zeroes is $-3$ and product of zeroes is $2$?",
+    "options": [
+      "$x^2 - 3x + 2$",
+      "$x^2 + 3x + 2$",
+      "$x^2 + 3x - 2$",
+      "$x^2 - 3x - 2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $p(x) = x^2 - (\\text{Sum of zeroes})x + (\\text{Product of zeroes})$.",
+    "explanation": "With $\\alpha + \\beta = -3$ and $\\alpha\\beta = 2$, the quadratic polynomial is $x^2 - (-3)x + 2 = x^2 + 3x + 2$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_prob_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "If the probability of an event $E$ is $P(E) = 0.05$, what is the probability of the complementary event 'not $E$'?",
+    "options": [
+      "$0.05$",
+      "$0.50$",
+      "$0.95$",
+      "$1.05$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $P(E) + P(\\overline{E}) = 1$.",
+    "explanation": "Since $P(E) + P(\\text{not } E) = 1$, we have $P(\\text{not } E) = 1 - 0.05 = 0.95$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_qe_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the discriminant $D$ of the quadratic equation $2x^2 - 4x + 3 = 0$, and what is the nature of its roots?",
+    "options": [
+      "$D = 40$, two distinct real roots",
+      "$D = 0$, two equal real roots",
+      "$D = -8$, no real roots",
+      "$D = 8$, two distinct real roots"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $D = b^2 - 4ac$ with $a = 2, b = -4, c = 3$.",
+    "explanation": "$D = (-4)^2 - 4(2)(3) = 16 - 24 = -8$. Since $D < 0$, the equation has no real roots.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_rn_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Given that $\\text{HCF}(306, 657) = 9$, what is $\\text{LCM}(306, 657)$?",
+    "options": [
+      "$22338$",
+      "$22383$",
+      "$23328$",
+      "$20104$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{HCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$.",
+    "explanation": "$\\text{LCM}(306, 657) = \\frac{306 \\times 657}{9} = 34 \\times 657 = 22338$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_sat_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "A kite is flying at a vertical height of $60\\text{ m}$ above the ground. The taut string attached to the kite is tied to a point on the ground, making an angle of $60^\\circ$ with the ground. What is the length of the string?",
+    "options": [
+      "$30\\sqrt{3}\\text{ m}$",
+      "$40\\sqrt{3}\\text{ m}$",
+      "$60\\sqrt{3}\\text{ m}$",
+      "$120\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\sin 60^\\circ = \\frac{\\text{height}}{\\text{length of string}}$.",
+    "explanation": "Let $L$ be the length of the string. $\\sin 60^\\circ = \\frac{60}{L} \\implies \\frac{\\sqrt{3}}{2} = \\frac{60}{L} \\implies L = \\frac{120}{\\sqrt{3}} = 40\\sqrt{3}\\text{ m}$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_stat_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which of the following is the correct empirical relationship among Mean, Median, and Mode?",
+    "options": [
+      "$3\\text{ Mean} = \\text{Mode} + 2\\text{ Median}$",
+      "$3\\text{ Median} = \\text{Mode} + 2\\text{ Mean}$",
+      "$2\\text{ Median} = \\text{Mode} + 3\\text{ Mean}$",
+      "$\\text{Mode} = 2\\text{ Median} - 3\\text{ Mean}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Mode is approximately equal to $3\\text{ Median} - 2\\text{ Mean}$.",
+    "explanation": "The empirical relationship among the three measures of central tendency is $3\\text{ Median} = \\text{Mode} + 2\\text{ Mean}$ (equivalently, $\\text{Mode} = 3\\text{ Median} - 2\\text{ Mean}$).",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  },
+  {
+    "id": "c10_m_sav_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Two cubes each of volume $64\\text{ cm}^3$ are joined end to end. What is the total surface area of the resulting cuboid?",
+    "options": [
+      "$128\\text{ cm}^2$",
+      "$160\\text{ cm}^2$",
+      "$192\\text{ cm}^2$",
+      "$144\\text{ cm}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the side $a$ of each cube from $a^3 = 64$, then form a cuboid of dimensions $2a \\times a \\times a$.",
+    "explanation": "Side of each cube $a = \\sqrt[3]{64} = 4\\text{ cm}$. Joining two cubes end to end forms a cuboid with $l = 8\\text{ cm}, b = 4\\text{ cm}, h = 4\\text{ cm}$. Total surface area $= 2(lb + bh + hl) = 2(32 + 16 + 32) = 160\\text{ cm}^2$.",
+    "source": "NCERT Mathematics Class 10 (pattern-based)"
+  }
+]

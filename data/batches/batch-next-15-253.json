@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_phy_dnrm_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "According to Planck's quantum theory, what is the energy $E$ of a single photon of frequency $\\nu$?",
+    "options": [
+      "$E = \\frac{h}{\\nu}$",
+      "$E = h\\nu$",
+      "$E = h\\nu^2$",
+      "$E = \\frac{\\nu}{h}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Energy of a photon is directly proportional to its frequency $\\nu$, with Planck's constant $h$ as proportionality constant.",
+    "explanation": "Each quantum (photon) of electromagnetic radiation of frequency $\\nu$ carries energy $E = h\\nu$, where $h$ is Planck's constant.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 11 (Dual Nature of Radiation and Matter)"
+  },
+  {
+    "id": "cbse12_phy_ecf_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "According to Coulomb's law, how does the magnitude of the electrostatic force $F$ between two stationary point charges vary with the distance $r$ between them?",
+    "options": [
+      "$F \\propto r$",
+      "$F \\propto \\frac{1}{r}$",
+      "$F \\propto \\frac{1}{r^2}$",
+      "$F \\propto r^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Coulomb's law is an inverse-square law, just like Newton's law of gravitation.",
+    "explanation": "Coulomb's law states that $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$, so the electrostatic force is inversely proportional to the square of the distance ($F \\propto \\frac{1}{r^2}$).",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 1 (Electric Charges and Fields)"
+  },
+  {
+    "id": "cbse12_phy_emi_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of magnetic flux ($\\Phi_B$)?",
+    "options": [
+      "Tesla ($\\text{T}$)",
+      "Weber ($\\text{Wb}$)",
+      "Henry ($\\text{H}$)",
+      "Gauss ($\\text{G}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "$1\\text{ unit} = 1\\text{ T}\\cdot\\text{m}^2$, named after German physicist Wilhelm Eduard Weber.",
+    "explanation": "The SI unit of magnetic flux $\\Phi_B = \\vec{B}\\cdot\\vec{A}$ is the **weber** ($\\text{Wb}$), where $1\\text{ Wb} = 1\\text{ T}\\cdot\\text{m}^2$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 6 (Electromagnetic Induction)"
+  },
+  {
+    "id": "cbse12_phy_emw_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "In a plane electromagnetic wave propagating in vacuum, what is the angle between the electric field vector $\\vec{E}$ and the magnetic field vector $\\vec{B}$?",
+    "options": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Electric field, magnetic field, and direction of wave propagation are mutually perpendicular.",
+    "explanation": "In an electromagnetic wave, $\\vec{E}$, $\\vec{B}$, and the direction of propagation are mutually perpendicular; hence the angle between $\\vec{E}$ and $\\vec{B}$ is $90^\\circ$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 8 (Electromagnetic Waves)"
+  },
+  {
+    "id": "cbse12_phy_epc_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the angle between an equipotential surface and the electric field lines at any point on the surface?",
+    "options": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "No work is done in moving a test charge along an equipotential surface ($\\Delta W = q\\vec{E}\\cdot d\\vec{l} = 0$).",
+    "explanation": "For any displacement $d\\vec{l}$ along an equipotential surface, $dV = -\\vec{E}\\cdot d\\vec{l} = 0$, which means the electric field $\\vec{E}$ is always normal ($90^\\circ$) to the equipotential surface.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 2 (Electrostatic Potential and Capacitance)"
+  },
+  {
+    "id": "cbse12_phy_mm_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "According to Gauss's law for magnetism, what is the net magnetic flux $\\Phi_B$ through any closed surface?",
+    "options": [
+      "$\\mu_0 m$",
+      "$\\frac{m}{\\mu_0}$",
+      "$0$",
+      "Infinite"
+    ],
+    "correctIndex": 2,
+    "hint": "Isolated magnetic monopoles do not exist; magnetic field lines always form closed continuous loops.",
+    "explanation": "Gauss's law for magnetism states that the net magnetic flux through any closed surface is always zero ($\\oint \\vec{B}\\cdot d\\vec{S} = 0$), reflecting the non-existence of magnetic monopoles.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 5 (Magnetism and Matter)"
+  },
+  {
+    "id": "cbse12_phy_mcm_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the trajectory of a charged particle entering a uniform magnetic field with its velocity perpendicular to the magnetic field ($\\theta = 90^\\circ$)?",
+    "options": [
+      "A straight line",
+      "A parabola",
+      "A circle",
+      "A hyperbola"
+    ],
+    "correctIndex": 2,
+    "hint": "The magnetic force $qvB$ acts perpendicular to velocity and provides the centripetal force.",
+    "explanation": "When $\\vec{v} \\perp \\vec{B}$, the magnetic force $qvB$ is constant in magnitude and always perpendicular to $\\vec{v}$, acting as a centripetal force and producing a circular path.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 4 (Moving Charges and Magnetism)"
+  },
+  {
+    "id": "cbse12_phy_nuclei_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What are nuclides having the same mass number ($A$) but different atomic numbers ($Z$) called?",
+    "options": [
+      "Isotopes",
+      "Isobars",
+      "Isotones",
+      "Isomers"
+    ],
+    "correctIndex": 1,
+    "hint": "Isotopes have the same $Z$; isotones have the same neutron number $N$.",
+    "explanation": "Nuclides with the same mass number $A$ and different atomic numbers $Z$ (for example, ${}^{3}_{1}\\text{H}$ and ${}^{3}_{2}\\text{He}$) are called **isobars**.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 13 (Nuclei)"
+  },
+  {
+    "id": "cbse12_phy_ro_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which optical phenomenon is responsible for the transmission of light signals through optical fibres?",
+    "options": [
+      "Diffraction",
+      "Total internal reflection",
+      "Polarisation",
+      "Scattering"
+    ],
+    "correctIndex": 1,
+    "hint": "The core of an optical fibre has a higher refractive index than the surrounding cladding.",
+    "explanation": "Optical fibres work on the principle of **total internal reflection** (TIR): light entering the high-index core at angles greater than the critical angle undergoes repeated TIR along the fibre with minimal loss.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 9 (Ray Optics and Optical Instruments)"
+  },
+  {
+    "id": "cbse12_phy_semi_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "How does a pure (intrinsic) semiconductor behave at absolute zero temperature ($T = 0\\text{ K}$)?",
+    "options": [
+      "As a superconductor",
+      "As a good metallic conductor",
+      "As a perfect insulator",
+      "As an $n$-type semiconductor"
+    ],
+    "correctIndex": 2,
+    "hint": "At $0\\text{ K}$, all valence electrons remain bound in covalent bonds and the conduction band is completely empty.",
+    "explanation": "At $T = 0\\text{ K}$, no thermal energy is available to break covalent bonds, so the valence band is completely filled and the conduction band is empty, making an intrinsic semiconductor behave as a perfect insulator.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 14 (Semiconductor Electronics)"
+  },
+  {
+    "id": "cbse12_phy_wo_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which wave phenomenon demonstrates that light waves are transverse in nature?",
+    "options": [
+      "Interference",
+      "Diffraction",
+      "Polarisation",
+      "Refraction"
+    ],
+    "correctIndex": 2,
+    "hint": "Longitudinal waves (such as sound waves in air) cannot exhibit this phenomenon.",
+    "explanation": "Only transverse waves can be polarised; therefore, the phenomenon of **polarisation** proves that light waves are transverse in nature.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 10 (Wave Optics)"
+  },
+  {
+    "id": "cbse9_exp_am_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the molecular mass of water ($\\text{H}_2\\text{O}$)? (Atomic masses: $\\text{H} = 1\\text{ u}$, $\\text{O} = 16\\text{ u}$)",
+    "options": [
+      "$16\\text{ u}$",
+      "$17\\text{ u}$",
+      "$18\\text{ u}$",
+      "$20\\text{ u}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Sum the atomic masses of $2$ hydrogen atoms and $1$ oxygen atom.",
+    "explanation": "Molecular mass of $\\text{H}_2\\text{O} = 2(1\\text{ u}) + 1(16\\text{ u}) = 18\\text{ u}$.",
+    "source": "NCERT Class 9 Science, Ch. 3 (Atoms and Molecules)"
+  },
+  {
+    "id": "cbse9_exp_flm_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of force?",
+    "options": [
+      "Joule ($\\text{J}$)",
+      "Pascal ($\\text{Pa}$)",
+      "Newton ($\\text{N}$)",
+      "Watt ($\\text{W}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "$1\\text{ unit} = 1\\text{ kg}\\cdot\\text{m/s}^2$.",
+    "explanation": "The SI unit of force is the **newton** ($\\text{N}$), where $1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}^2$.",
+    "source": "NCERT Class 9 Science, Ch. 8 (Force and Laws of Motion)"
+  },
+  {
+    "id": "cbse9_exp_fwsm_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In which class of lever is the fulcrum positioned between the effort and the load (for example, a seesaw or a pair of scissors)?",
+    "options": [
+      "Class 1 (First-class) lever",
+      "Class 2 (Second-class) lever",
+      "Class 3 (Third-class) lever",
+      "Inclined plane"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember FLE for what is in the middle: Class 1 = Fulcrum, Class 2 = Load, Class 3 = Effort.",
+    "explanation": "In a **Class 1 (first-class) lever**, the fulcrum lies between the effort and the load, as in a seesaw, crowbar, or pair of scissors.",
+    "source": "Class 9 Exploration — Force, Work & Simple Machines"
+  },
+  {
+    "id": "cbse9_exp_grav_12",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Approximately how does the weight of an object on the surface of the Moon compare with its weight on the surface of the Earth?",
+    "options": [
+      "$6$ times its weight on Earth",
+      "$\\frac{1}{6}$ of its weight on Earth",
+      "Equal to its weight on Earth",
+      "Zero"
+    ],
+    "correctIndex": 1,
+    "hint": "The acceleration due to gravity on the Moon is about one-sixth of that on Earth.",
+    "explanation": "Because the Moon's surface gravity is roughly $\\frac{1}{6}$ of Earth's surface gravity, an object's weight on the Moon is about $\\frac{1}{6}$ of its weight on Earth.",
+    "source": "NCERT Class 9 Science, Ch. 9 (Gravitation)"
+  }
+]

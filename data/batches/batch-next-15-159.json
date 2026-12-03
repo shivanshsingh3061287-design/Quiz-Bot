@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_phy_mpf_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to Pascal's law, when external pressure is applied to any part of an enclosed fluid at rest, it is transmitted:",
+    "options": [
+      "Only in the downward direction",
+      "Undiminished and equally in all directions",
+      "Inversely proportional to depth",
+      "Only perpendicular to the base"
+    ],
+    "correctIndex": 1,
+    "hint": "Hydraulic lifts and hydraulic brakes operate on this principle.",
+    "explanation": "Pascal's law states that if the pressure at any point in an enclosed fluid at rest is changed, the change is transmitted undiminished to every portion of the fluid and to the walls of the containing vessel.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  },
+  {
+    "id": "cbse11_phy_mps_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to Hooke's law, for small deformations (within the proportional limit), stress is:",
+    "options": [
+      "Inversely proportional to strain",
+      "Directly proportional to strain",
+      "Equal to the square of strain",
+      "Independent of strain"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\text{Stress} = k \\times \\text{Strain}$, where $k$ is the modulus of elasticity.",
+    "explanation": "Hooke's law states that within the elastic/proportional limit, stress is directly proportional to strain ($\\frac{\\text{Stress}}{\\text{Strain}} = \\text{constant}$).",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Solids"
+  },
+  {
+    "id": "cbse11_phy_mp_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the magnitude of the resultant of two vectors $\\vec{A}$ and $\\vec{B}$ of equal magnitude $P$ acting at an angle of $90^\\circ$ to each other?",
+    "options": [
+      "$P$",
+      "$\\sqrt{2}P$",
+      "$2P$",
+      "$0$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$ with $\\theta = 90^\\circ$.",
+    "explanation": "Since $\\cos 90^\\circ = 0$, $R = \\sqrt{P^2 + P^2} = \\sqrt{2P^2} = \\sqrt{2}P$.",
+    "source": "NCERT Class 11 Physics — Motion in a Plane"
+  },
+  {
+    "id": "cbse11_phy_msl_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What physical quantity does the area under a velocity-time ($v\\text{-}t$) graph represent?",
+    "options": [
+      "Acceleration",
+      "Displacement",
+      "Speed",
+      "Force"
+    ],
+    "correctIndex": 1,
+    "hint": "The slope of a $v\\text{-}t$ graph gives acceleration, while the integral $\\int v\\,dt$ gives...",
+    "explanation": "The area under the velocity-time curve between $t_1$ and $t_2$ equals $\\int_{t_1}^{t_2} v\\,dt$, which represents the displacement of the object during that time interval.",
+    "source": "NCERT Class 11 Physics — Motion in a Straight Line"
+  },
+  {
+    "id": "cbse11_phy_osc_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "If the length of a simple pendulum is made $4$ times its original length, how does its time period change?",
+    "options": [
+      "It becomes half",
+      "It remains the same",
+      "It doubles",
+      "It becomes four times"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $T = 2\\pi\\sqrt{\\frac{L}{g}}$, so $T \\propto \\sqrt{L}$.",
+    "explanation": "Since $T \\propto \\sqrt{L}$, increasing $L$ to $4L$ gives $T' = 2\\pi\\sqrt{\\frac{4L}{g}} = 2T$. Thus, the time period doubles.",
+    "source": "NCERT Class 11 Physics — Oscillations"
+  },
+  {
+    "id": "cbse11_phy_sprm_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to the law of conservation of angular momentum, if the net external torque acting on a system of particles is zero, then:",
+    "options": [
+      "Its linear velocity is zero",
+      "Its total angular momentum remains constant",
+      "Its moment of inertia is always zero",
+      "Its angular acceleration is infinite"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$.",
+    "explanation": "Since $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$, if $\\vec{\\tau}_{\\text{ext}} = 0$, then $\\frac{d\\vec{L}}{dt} = 0$, meaning the total angular momentum $\\vec{L}$ of the system is conserved (constant).",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "cbse11_phy_tpm_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which mode of heat transfer does NOT require any intervening material medium and can take place through vacuum?",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Advection"
+    ],
+    "correctIndex": 2,
+    "hint": "Heat from the Sun reaches Earth across empty space through this mechanism.",
+    "explanation": "Thermal radiation transfers energy in the form of electromagnetic waves and requires no material medium, allowing heat from the Sun to reach Earth through vacuum.",
+    "source": "NCERT Class 11 Physics — Thermal Properties of Matter"
+  },
+  {
+    "id": "cbse11_phy_td_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "According to the First Law of Thermodynamics, if $200\\text{ J}$ of heat is supplied to a system and the system does $80\\text{ J}$ of work, what is the change in internal energy ($\\Delta U$) of the system?",
+    "options": [
+      "$80\\text{ J}$",
+      "$120\\text{ J}$",
+      "$200\\text{ J}$",
+      "$280\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\Delta Q = \\Delta U + \\Delta W$.",
+    "explanation": "By the First Law of Thermodynamics, $\\Delta Q = \\Delta U + \\Delta W \\implies 200 = \\Delta U + 80 \\implies \\Delta U = 120\\text{ J}$.",
+    "source": "NCERT Class 11 Physics — Thermodynamics"
+  },
+  {
+    "id": "cbse11_phy_um_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "How many significant figures are present in the measurement $0.002308\\text{ m}$?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$7$"
+    ],
+    "correctIndex": 1,
+    "hint": "Leading zeroes before the first non-zero digit are not significant, whereas zeroes between non-zero digits are significant.",
+    "explanation": "For a number less than $1$, the zeroes on the right of the decimal point but to the left of the first non-zero digit ($0.00$) are not significant. The digits $2, 3, 0, 8$ are significant, giving $4$ significant figures.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "cbse11_phy_wav_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which of the following is an example of a longitudinal wave?",
+    "options": [
+      "Light waves in vacuum",
+      "Transverse waves on a stretched guitar string",
+      "Sound waves in air",
+      "X-rays"
+    ],
+    "correctIndex": 2,
+    "hint": "In a longitudinal wave, the medium particles oscillate parallel to the direction of wave propagation.",
+    "explanation": "Sound waves in air propagate via compressions and rarefactions where air molecules oscillate parallel to the direction of wave propagation, making them longitudinal waves.",
+    "source": "NCERT Class 11 Physics — Waves"
+  },
+  {
+    "id": "cbse11_phy_wep_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the work done by the centripetal force on a particle moving in a uniform circular path?",
+    "options": [
+      "Positive",
+      "Negative",
+      "Zero",
+      "Equal to $\\frac{mv^2}{r}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The centripetal force is always perpendicular to the instantaneous displacement of the particle.",
+    "explanation": "Since the centripetal force acts radially inward and is always perpendicular ($90^\\circ$) to the tangential displacement, $W = Fs\\cos 90^\\circ = 0$.",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "cbse12_bio_bc_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which tropical rainforest is famously known as the 'lungs of the planet' because of its vast biodiversity and oxygen production?",
+    "options": [
+      "Western Ghats",
+      "Amazon Rainforest",
+      "Himalayan Alpine Forests",
+      "Sundarbans Mangroves"
+    ],
+    "correctIndex": 1,
+    "hint": "It is located in South America and is home to millions of species.",
+    "explanation": "The Amazon Rainforest in South America is often called the 'lungs of the planet' because it harbours millions of species and contributes substantially to global photosynthesis.",
+    "source": "NCERT Class 12 Biology — Biodiversity and Conservation"
+  },
+  {
+    "id": "cbse12_bio_ba_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the full form of ELISA, a widely used diagnostic test for AIDS based on antigen-antibody interaction?",
+    "options": [
+      "Enzyme Linked Immuno-Sorbent Assay",
+      "Enzyme Linked Immunological Serum Analysis",
+      "Electrophoretic Linked Immuno-Sorbent Assay",
+      "Endonuclease Linked Immuno-Sorbent Assay"
+    ],
+    "correctIndex": 0,
+    "hint": "It uses an enzyme-linked antibody to detect the presence of specific antigens or antibodies.",
+    "explanation": "ELISA stands for Enzyme Linked Immuno-Sorbent Assay, which is based on the principle of antigen-antibody interaction.",
+    "source": "NCERT Class 12 Biology — Biotechnology and its Applications"
+  },
+  {
+    "id": "cbse12_bio_bpp_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In Polymerase Chain Reaction (PCR), which thermostable DNA polymerase is used so that it remains active during high-temperature denaturation of double-stranded DNA?",
+    "options": [
+      "*E. coli* DNA polymerase I",
+      "*Taq* polymerase (isolated from *Thermus aquaticus*)",
+      "RNA polymerase II",
+      "Reverse transcriptase"
+    ],
+    "correctIndex": 1,
+    "hint": "It is isolated from a thermophilic bacterium found in hot springs.",
+    "explanation": "PCR uses a thermostable DNA polymerase (*Taq* polymerase) isolated from the bacterium *Thermus aquaticus*, which remains active during the high-temperature denaturation step.",
+    "source": "NCERT Class 12 Biology — Biotechnology: Principles and Processes"
+  },
+  {
+    "id": "cbse12_bio_eco_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to Lindeman's 10% law, approximately what percentage of energy is transferred from one trophic level to the next higher trophic level in a grazing food chain?",
+    "options": [
+      "$1\\%$",
+      "$10\\%$",
+      "$50\\%$",
+      "$90\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "The remaining $90\\%$ is lost during respiration and metabolic activities or as heat.",
+    "explanation": "The number of trophic levels in the grazing food chain is restricted as the transfer of energy follows the $10\\%$ law — only $10\\%$ of the energy is transferred to each trophic level from the lower trophic level.",
+    "source": "NCERT Class 12 Biology — Ecosystem"
+  }
+]

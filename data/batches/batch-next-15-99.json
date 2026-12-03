@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_phy_nuc_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the energy equivalent of $1\\text{ unified atomic mass unit}$ ($1\\text{ u}$) according to Einstein's mass-energy relation?",
+    "options": [
+      "$0.511\\text{ MeV}$",
+      "$931.5\\text{ MeV}$",
+      "$13.6\\text{ MeV}$",
+      "$1.022\\text{ MeV}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $E = \\Delta m c^2$ with $1\\text{ u} = 1.6605 \\times 10^{-27}\\text{ kg}$.",
+    "explanation": "Converting $1\\text{ u} = 1.6605 \\times 10^{-27}\\text{ kg}$ via $E = mc^2$ yields approximately $1.4924 \\times 10^{-10}\\text{ J} \\approx 931.5\\text{ MeV}$.",
+    "source": "NCERT Class 12 Physics — Nuclei"
+  },
+  {
+    "id": "cbse12_phy_rooi_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Total internal reflection occurs when a ray of light travels from:",
+    "options": [
+      "A rarer medium to a denser medium at any angle",
+      "A denser medium to a rarer medium with angle of incidence greater than the critical angle",
+      "A denser medium to a rarer medium with angle of incidence less than the critical angle",
+      "A rarer medium to a denser medium with angle of incidence equal to $90^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Both the direction of propagation (denser $\\rightarrow$ rarer) and the angle condition ($i > i_c$) must hold.",
+    "explanation": "Total internal reflection takes place only when light travels from an optically denser medium to an optically rarer medium and the angle of incidence exceeds the critical angle ($i > i_c$).",
+    "source": "NCERT Class 12 Physics — Ray Optics and Optical Instruments"
+  },
+  {
+    "id": "cbse12_phy_se_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which dopant element can be added to pure silicon ($\\text{Si}$) to obtain an $n$-type extrinsic semiconductor?",
+    "options": [
+      "Boron ($\\text{B}$)",
+      "Indium ($\\text{In}$)",
+      "Phosphorus ($\\text{P}$)",
+      "Aluminium ($\\text{Al}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "An $n$-type semiconductor requires a pentavalent (Group 15) donor impurity.",
+    "explanation": "Doping tetravalent silicon with a pentavalent impurity such as Phosphorus ($\\text{P}$) or Arsenic ($\\text{As}$) provides extra conduction electrons, forming an $n$-type semiconductor.",
+    "source": "NCERT Class 12 Physics — Semiconductor Electronics"
+  },
+  {
+    "id": "cbse12_phy_wo_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "According to Huygens' principle, every point on a given wavefront acts as a source of:",
+    "options": [
+      "Stationary nodes",
+      "Secondary wavelets spreading out at the speed of the wave in that medium",
+      "Reflected rays only",
+      "Diffracted electrons"
+    ],
+    "correctIndex": 1,
+    "hint": "The new wavefront at a later time is the forward envelope of these secondary disturbances.",
+    "explanation": "Huygens' principle states that each point on a wavefront acts as a fresh source of secondary wavelets that travel outward at the speed of light in that medium; their common tangent envelope forms the new wavefront.",
+    "source": "NCERT Class 12 Physics — Wave Optics"
+  },
+  {
+    "id": "cbse9_exp_am_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the correct chemical formula of aluminium oxide?",
+    "options": [
+      "$\\text{AlO}$",
+      "$\\text{AlO}_2$",
+      "$\\text{Al}_2\\text{O}_3$",
+      "$\\text{Al}_3\\text{O}_2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Aluminium ion is $\\text{Al}^{3+}$ and oxide ion is $\\text{O}^{2-}$.",
+    "explanation": "Crossing the valencies of $\\text{Al}^{3+}$ (valency $3$) and $\\text{O}^{2-}$ (valency $2$) gives the neutral formula $\\text{Al}_2\\text{O}_3$.",
+    "source": "NCERT Class 9 Science — Atoms and Molecules"
+  },
+  {
+    "id": "cbse9_exp_flm_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which physical quantity is a direct measure of the inertia of an object?",
+    "options": [
+      "Velocity",
+      "Mass",
+      "Acceleration",
+      "Displacement"
+    ],
+    "correctIndex": 1,
+    "hint": "Heavier objects offer greater resistance to any change in their state of rest or motion.",
+    "explanation": "Inertia is the natural tendency of an object to resist a change in its state of motion or rest, and the mass of an object is the quantitative measure of its inertia.",
+    "source": "NCERT Class 9 Science — Force and Laws of Motion"
+  },
+  {
+    "id": "cbse9_exp_fwsm_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A porter lifts luggage of mass $15\\text{ kg}$ from the ground and places it on his head $1.5\\text{ m}$ above the ground. Taking $g = 10\\text{ m s}^{-2}$, what is the work done by him on the luggage?",
+    "options": [
+      "$22.5\\text{ J}$",
+      "$150\\text{ J}$",
+      "$225\\text{ J}$",
+      "$300\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $W = mgh$.",
+    "explanation": "Work done against gravity is $W = mgh = 15\\text{ kg} \\times 10\\text{ m s}^{-2} \\times 1.5\\text{ m} = 225\\text{ J}$.",
+    "source": "NCERT Class 9 Science — Work and Energy"
+  },
+  {
+    "id": "cbse9_exp_grav_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If the mass of an object on Earth is $60\\text{ kg}$, what will be its mass on the Moon?",
+    "options": [
+      "$10\\text{ kg}$",
+      "$60\\text{ kg}$",
+      "$360\\text{ kg}$",
+      "$0\\text{ kg}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Unlike weight, mass is an intrinsic property of matter and does not depend on local gravity.",
+    "explanation": "The mass of an object remains constant everywhere in the universe, so it is still $60\\text{ kg}$ on the Moon (only its weight becomes one-sixth).",
+    "source": "NCERT Class 9 Science — Gravitation"
+  },
+  {
+    "id": "cbse9_exp_ifr_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the cropping pattern of growing two or more crops simultaneously on the same field in a definite row pattern called?",
+    "options": [
+      "Mixed cropping",
+      "Inter-cropping",
+      "Crop rotation",
+      "Monoculture"
+    ],
+    "correctIndex": 1,
+    "hint": "For example, alternating a few rows of soyabean with a few rows of maize.",
+    "explanation": "Inter-cropping involves growing two or more crops simultaneously on the same field in a definite row pattern (such as $1:1$ or $2:2$ rows) to maximize nutrient utilization and prevent pests from spreading.",
+    "source": "NCERT Class 9 Science — Improvement in Food Resources"
+  },
+  {
+    "id": "cbse9_exp_mpn_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the change of a substance directly from the solid state to the gaseous state without passing through the liquid state called?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Sublimation",
+      "Fusion"
+    ],
+    "correctIndex": 2,
+    "hint": "Camphor and naphthalene balls undergo this change at room temperature or on gentle heating.",
+    "explanation": "Sublimation is the direct transition of a solid into a gas without becoming a liquid (e.g., camphor, dry ice, ammonium chloride).",
+    "source": "NCERT Class 9 Science — Matter in Our Surroundings"
+  },
+  {
+    "id": "cbse9_exp_mot_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "An object travels $18\\text{ m}$ in $4\\text{ s}$ and then another $18\\text{ m}$ in $2\\text{ s}$. What is the average speed of the object?",
+    "options": [
+      "$4.5\\text{ m s}^{-1}$",
+      "$6.0\\text{ m s}^{-1}$",
+      "$6.75\\text{ m s}^{-1}$",
+      "$9.0\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Average speed $= \\frac{\\text{Total distance}}{\\text{Total time}}$.",
+    "explanation": "Total distance $= 18 + 18 = 36\\text{ m}$, and total time $= 4 + 2 = 6\\text{ s}$. Therefore, average speed $= \\frac{36\\text{ m}}{6\\text{ s}} = 6.0\\text{ m s}^{-1}$.",
+    "source": "NCERT Class 9 Science — Motion"
+  },
+  {
+    "id": "cbse9_exp_snd_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which characteristic of a sound wave determines its pitch?",
+    "options": [
+      "Amplitude",
+      "Frequency",
+      "Speed",
+      "Loudness"
+    ],
+    "correctIndex": 1,
+    "hint": "Higher pitch corresponds to a shriller sound, such as a whistle compared to a drum.",
+    "explanation": "The pitch of a sound depends on the frequency of vibration of the source; higher frequency produces a higher-pitched sound, whereas amplitude determines loudness.",
+    "source": "NCERT Class 9 Science — Sound"
+  },
+  {
+    "id": "cbse9_exp_sa_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Who discovered the neutron in 1932?",
+    "options": [
+      "J.J. Thomson",
+      "Ernest Rutherford",
+      "James Chadwick",
+      "Niels Bohr"
+    ],
+    "correctIndex": 2,
+    "hint": "He discovered this neutral subatomic particle inside the atomic nucleus.",
+    "explanation": "In 1932, James Chadwick discovered the neutron, a subatomic particle with no net electric charge and a mass nearly equal to that of a proton.",
+    "source": "NCERT Class 9 Science — Structure of the Atom"
+  },
+  {
+    "id": "cbse9_exp_ful_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which cell organelle is known as the 'suicide bag' of the cell because it contains powerful digestive enzymes capable of breaking down cellular waste or the cell itself when damaged?",
+    "options": [
+      "Ribosome",
+      "Lysosome",
+      "Vacuole",
+      "Plastid"
+    ],
+    "correctIndex": 1,
+    "hint": "These membrane-bound sacs are filled with hydrolytic enzymes synthesized by the rough endoplasmic reticulum.",
+    "explanation": "Lysosomes contain powerful digestive enzymes. When a cell gets damaged, lysosomes may burst and digest their own cell, earning them the name 'suicide bags'.",
+    "source": "NCERT Class 9 Science — The Fundamental Unit of Life"
+  },
+  {
+    "id": "cbse9_exp_tis_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which complex permanent plant tissue is responsible for transporting water and dissolved minerals vertically from the roots to the stem and leaves?",
+    "options": [
+      "Phloem",
+      "Xylem",
+      "Collenchyma",
+      "Parenchyma"
+    ],
+    "correctIndex": 1,
+    "hint": "It consists of tracheids, vessels, xylem parenchyma, and xylem fibres.",
+    "explanation": "Xylem conducts water and minerals upward from the roots to aerial parts of the plant, whereas phloem transports prepared food.",
+    "source": "NCERT Class 9 Science — Tissues"
+  }
+]

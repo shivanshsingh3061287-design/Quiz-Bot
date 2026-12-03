@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_chem_rr_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the oxidation number of chromium ($\\text{Cr}$) in potassium dichromate ($\\text{K}_2\\text{Cr}_2\\text{O}_7$)?",
+    "options": [
+      "$+3$",
+      "$+4$",
+      "$+6$",
+      "$+7$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $+1$ for $\\text{K}$ and $-2$ for $\\text{O}$ in a neutral compound.",
+    "explanation": "Let the oxidation number of $\\text{Cr}$ be $x$. Then $2(+1) + 2x + 7(-2) = 0 \\implies 2x - 12 = 0 \\implies x = +6$.",
+    "source": "NCERT Class 11 Chemistry — Redox Reactions"
+  },
+  {
+    "id": "cbse11_chem_sbcc_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 40,
+    "question": "What is the molality of a solution prepared by dissolving $18\\text{ g}$ of glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$, molar mass $= 180\\text{ g mol}^{-1}$) in $500\\text{ g}$ of water?",
+    "options": [
+      "$0.1\\text{ m}$",
+      "$0.2\\text{ m}$",
+      "$0.5\\text{ m}$",
+      "$1.0\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Molality $m = \\frac{\\text{moles of solute}}{\\text{mass of solvent in kg}}$.",
+    "explanation": "Moles of glucose $= \\frac{18\\text{ g}}{180\\text{ g mol}^{-1}} = 0.1\\text{ mol}$. Mass of water $= 500\\text{ g} = 0.5\\text{ kg}$. Therefore, molality $= \\frac{0.1}{0.5} = 0.2\\text{ m}$.",
+    "source": "NCERT Class 11 Chemistry — Some Basic Concepts of Chemistry"
+  },
+  {
+    "id": "cbse11_chem_sa_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the maximum number of electrons that can be accommodated in the $M$-shell ($n = 3$)?",
+    "options": [
+      "$8$",
+      "$18$",
+      "$32$",
+      "$9$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the formula $2n^2$ for the maximum electron capacity of a shell.",
+    "explanation": "For the $M$-shell, $n = 3$. The maximum number of electrons is $2n^2 = 2(3)^2 = 18$ (distributed across $3s$, $3p$, and $3d$ subshells).",
+    "source": "NCERT Class 11 Chemistry — Structure of Atom"
+  },
+  {
+    "id": "cbse11_chem_td_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "At constant temperature and pressure, a process or chemical reaction is spontaneous if the Gibbs energy change ($\\Delta G$) satisfies which condition?",
+    "options": [
+      "$\\Delta G > 0$",
+      "$\\Delta G = 0$",
+      "$\\Delta G < 0$",
+      "$\\Delta G = \\Delta H$"
+    ],
+    "correctIndex": 2,
+    "hint": "Spontaneity at constant $T$ and $P$ corresponds to a decrease in Gibbs free energy.",
+    "explanation": "At constant temperature and pressure, $\\Delta G < 0$ indicates a spontaneous process, $\\Delta G > 0$ indicates a non-spontaneous process, and $\\Delta G = 0$ indicates equilibrium.",
+    "source": "NCERT Class 11 Chemistry — Thermodynamics"
+  },
+  {
+    "id": "cbse11_cs_ctp_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What will be the output of the following Python slicing expression?\n`[10, 20, 30, 40, 50][1:4]`",
+    "options": [
+      "`[10, 20, 30, 40]`",
+      "`[20, 30, 40]`",
+      "`[20, 30, 40, 50]`",
+      "`[30, 40]`"
+    ],
+    "correctIndex": 1,
+    "hint": "In Python slicing `list[start:stop]`, `start` is inclusive and `stop` is exclusive.",
+    "explanation": "Index `1` is `20`, index `2` is `30`, and index `3` is `40` (index `4` is excluded). Hence, the result is `[20, 30, 40]`.",
+    "source": "NCERT Class 11 Computer Science — Lists in Python"
+  },
+  {
+    "id": "cbse11_cs_cso_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the binary representation of the decimal number $25$?",
+    "options": [
+      "$(10011)_2$",
+      "$(11001)_2$",
+      "$(11010)_2$",
+      "$(10101)_2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Express $25$ as a sum of powers of $2$: $16 + 8 + 1$.",
+    "explanation": "$25 = 1\\times 2^4 + 1\\times 2^3 + 0\\times 2^2 + 0\\times 2^1 + 1\\times 2^0 = (11001)_2$.",
+    "source": "NCERT Class 11 Computer Science — Encoding Schemes and Number System"
+  },
+  {
+    "id": "cbse11_cs_sle_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the term for presenting someone else's ideas, text, or code as your own without proper credit or permission?",
+    "options": [
+      "Phishing",
+      "Plagiarism",
+      "Firewall",
+      "Encryption"
+    ],
+    "correctIndex": 1,
+    "hint": "It is a violation of academic and intellectual property ethics.",
+    "explanation": "Plagiarism is the act of using another person's words, ideas, or creative work and passing them off as one's own without acknowledging the original source.",
+    "source": "NCERT Class 11 Computer Science — Societal Impacts"
+  },
+  {
+    "id": "cbse11_eng_gtct_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "Choose the most appropriate tense form to complete the sentence:\n\"By the time the train arrived at the platform, the passengers ______ for nearly an hour.\"",
+    "options": [
+      "are waiting",
+      "have been waiting",
+      "had been waiting",
+      "will wait"
+    ],
+    "correctIndex": 2,
+    "hint": "The action of waiting began before another past action ('arrived') and continued up to it.",
+    "explanation": "The past perfect continuous tense ('had been waiting') is used for an ongoing action that started in the past and continued up to a specific past event ('the train arrived').",
+    "source": "CBSE Class 11 English Core — Tenses"
+  },
+  {
+    "id": "cbse11_eng_hs_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In Khushwant Singh's *The Portrait of a Lady*, how did the sparrows express their grief over the grandmother's death?",
+    "options": [
+      "They chirped loudly throughout the night.",
+      "They sat silently around her body and took no notice of the bread crumbs.",
+      "They flew away from the courtyard and never returned.",
+      "They pecked at the wooden shroud."
+    ],
+    "correctIndex": 1,
+    "hint": "Earlier, feeding the sparrows had been the happiest half-hour of her day.",
+    "explanation": "Thousands of sparrows sat scattered on the verandah floor in complete silence, refusing to eat the bread crumbs thrown by the author's mother, and flew away quietly when her corpse was carried off.",
+    "source": "NCERT Class 11 Hornbill — The Portrait of a Lady"
+  },
+  {
+    "id": "cbse11_eng_rcnm_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In standard CBSE note-making format, which of the following practices should be avoided?",
+    "options": [
+      "Using recognizable abbreviations and a key",
+      "Organizing ideas into headings and subheadings",
+      "Writing long, complete grammatical sentences",
+      "Using consistent indentation or numbering"
+    ],
+    "correctIndex": 2,
+    "hint": "Notes are meant to be concise records of key points, not full paragraphs.",
+    "explanation": "Standard note-making uses concise phrases, headings, subheadings, consistent numbering/indentation, and standard abbreviations—not long, complete sentences.",
+    "source": "CBSE Class 11 English Core — Note-Making"
+  },
+  {
+    "id": "cbse11_math_bt_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "How many terms are there in the binomial expansion of $(2x + 3y)^7$?",
+    "options": [
+      "$6$",
+      "$7$",
+      "$8$",
+      "$9$"
+    ],
+    "correctIndex": 2,
+    "hint": "The expansion of $(a + b)^n$ for a positive integer $n$ has $n + 1$ terms.",
+    "explanation": "For a positive integer exponent $n = 7$, the expansion of $(2x + 3y)^7$ contains $n + 1 = 7 + 1 = 8$ terms.",
+    "source": "NCERT Class 11 Mathematics — Binomial Theorem"
+  },
+  {
+    "id": "cbse11_math_cnqe_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "What is the multiplicative inverse of the complex number $z = 3 - 4i$?",
+    "options": [
+      "$\\frac{3}{25} + \\frac{4}{25}i$",
+      "$\\frac{3}{25} - \\frac{4}{25}i$",
+      "$\\frac{3}{7} + \\frac{4}{7}i$",
+      "$\\frac{4}{25} + \\frac{3}{25}i$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $z^{-1} = \\frac{\\bar{z}}{|z|^2}$.",
+    "explanation": "Here $\\bar{z} = 3 + 4i$ and $|z|^2 = 3^2 + (-4)^2 = 9 + 16 = 25$. Thus, $z^{-1} = \\frac{3 + 4i}{25} = \\frac{3}{25} + \\frac{4}{25}i$.",
+    "source": "NCERT Class 11 Mathematics — Complex Numbers and Quadratic Equations"
+  },
+  {
+    "id": "cbse11_math_cs_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What are the coordinates of the focus of the parabola $y^2 = 12x$?",
+    "options": [
+      "$(0, 3)$",
+      "$(3, 0)$",
+      "$(-3, 0)$",
+      "$(12, 0)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare with the standard equation $y^2 = 4ax$, whose focus is $(a, 0)$.",
+    "explanation": "Comparing $y^2 = 12x$ with $y^2 = 4ax$ gives $4a = 12 \\implies a = 3$. Hence, the focus is at $(3, 0)$.",
+    "source": "NCERT Class 11 Mathematics — Conic Sections"
+  },
+  {
+    "id": "cbse11_math_3d_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In which octant does the point $(-2, 4, -5)$ lie?",
+    "options": [
+      "II",
+      "IV",
+      "VI",
+      "VIII"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the signs $(x, y, z) = (-, +, -)$ in the standard 3D octant table.",
+    "explanation": "In the 3D coordinate system, points with signs $(-, +, -)$—i.e., $x < 0, y > 0, z < 0$—lie in Octant VI.",
+    "source": "NCERT Class 11 Mathematics — Introduction to Three Dimensional Geometry"
+  },
+  {
+    "id": "cbse11_math_ld_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{\\sin 5x}{x}$.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$5$",
+      "$\\frac{1}{5}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Rewrite as $5 \\cdot \\frac{\\sin 5x}{5x}$ and use $\\lim_{\\theta \\to 0} \\frac{\\sin \\theta}{\\theta} = 1$.",
+    "explanation": "$\\lim_{x \\to 0} \\frac{\\sin 5x}{x} = 5 \\lim_{x \\to 0} \\frac{\\sin 5x}{5x} = 5 \\times 1 = 5$.",
+    "source": "NCERT Class 11 Mathematics — Limits and Derivatives"
+  }
+]

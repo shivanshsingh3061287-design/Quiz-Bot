@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-math-3dg-368-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): If a line makes angles $90^\\circ$, $135^\\circ$, and $45^\\circ$ with the positive $x$-, $y$-, and $z$-axes respectively, then its direction cosines are $\\left(0, -\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$.\nReason (R): The direction cosines $(l, m, n)$ of a line making angles $\\alpha, \\beta, \\gamma$ with the coordinate axes are $(\\cos\\alpha, \\cos\\beta, \\cos\\gamma)$, satisfying $l^2 + m^2 + n^2 = 1$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $\\cos 90^\\circ$, $\\cos 135^\\circ$, and $\\cos 45^\\circ$.",
+    "explanation": "$l = \\cos 90^\\circ = 0$, $m = \\cos 135^\\circ = -\\frac{1}{\\sqrt{2}}$, $n = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$, and $0^2 + \\left(-\\frac{1}{\\sqrt{2}}\\right)^2 + \\left(\\frac{1}{\\sqrt{2}}\\right)^2 = 1$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-vec-368-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Find the area of the parallelogram whose adjacent sides are represented by the vectors $\\vec{a} = \\hat{i} - \\hat{j} + 3\\hat{k}$ and $\\vec{b} = 2\\hat{i} - 7\\hat{j} + \\hat{k}$.",
+    "options": [
+      "$15\\sqrt{2}$ sq. units",
+      "$\\frac{15\\sqrt{2}}{2}$ sq. units",
+      "$30\\sqrt{2}$ sq. units",
+      "$5\\sqrt{14}$ sq. units"
+    ],
+    "correctIndex": 0,
+    "hint": "Area of a parallelogram with adjacent sides $\\vec{a}$ and $\\vec{b}$ is $|\\vec{a} \\times \\vec{b}|$.",
+    "explanation": "$\\vec{a} \\times \\vec{b} = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 1 & -1 & 3 \\\\ 2 & -7 & 1 \\end{vmatrix} = (-1 + 21)\\hat{i} - (1 - 6)\\hat{j} + (-7 + 2)\\hat{k} = 20\\hat{i} + 5\\hat{j} - 5\\hat{k}$.\nArea $= |\\vec{a} \\times \\vec{b}| = \\sqrt{20^2 + 5^2 + (-5)^2} = \\sqrt{450} = 15\\sqrt{2}$ sq. units.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-ac-368-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A series $LCR$ circuit with $R = 30\\,\\Omega$, $X_L = 80\\,\\Omega$, and $X_C = 40\\,\\Omega$ is connected across an AC supply of $V_{\\text{rms}} = 250\\text{ V}$. Calculate the impedance $Z$ of the circuit and the average power $P$ dissipated.",
+    "options": [
+      "$Z = 50\\,\\Omega;\\ P = 750\\text{ W}$",
+      "$Z = 50\\,\\Omega;\\ P = 1250\\text{ W}$",
+      "$Z = 70\\,\\Omega;\\ P = 500\\text{ W}$",
+      "$Z = 30\\,\\Omega;\\ P = 750\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, then $I_{\\text{rms}} = V_{\\text{rms}} / Z$, and $P = I_{\\text{rms}}^2 R$.",
+    "explanation": "- Impedance: $Z = \\sqrt{30^2 + (80 - 40)^2} = \\sqrt{900 + 1600} = 50\\,\\Omega$.\n- RMS current: $I_{\\text{rms}} = \\frac{250}{50} = 5\\text{ A}$.\n- Average power: $P = I_{\\text{rms}}^2 R = 5^2 \\times 30 = 750\\text{ W}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-atoms-368-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A hydrogen atom in its ground state ($n = 1$, $E_1 = -13.6\\text{ eV}$, Bohr radius $r_1 = 0.53\\text{ \\AA}$) absorbs a photon of energy $12.75\\text{ eV}$ and transitions to an excited state $n$. Find the principal quantum number $n$ and the radius $r_n$ of this excited orbit.",
+    "options": [
+      "$n = 4;\\ r_4 = 8.48\\text{ \\AA}$",
+      "$n = 3;\\ r_3 = 4.77\\text{ \\AA}$",
+      "$n = 4;\\ r_4 = 2.12\\text{ \\AA}$",
+      "$n = 5;\\ r_5 = 13.25\\text{ \\AA}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $E_n = -13.6 + 12.75 = -0.85\\text{ eV}$, solve $E_n = -13.6 / n^2$, then use $r_n = n^2 r_1$.",
+    "explanation": "- $E_n = -13.6 + 12.75 = -0.85\\text{ eV}$.\n- Since $E_n = -\\frac{13.6}{n^2} = -0.85$, $n^2 = \\frac{13.6}{0.85} = 16 \\implies n = 4$.\n- Orbit radius: $r_4 = n^2 r_1 = 16 \\times 0.53 = 8.48\\text{ \\AA}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-ce-368-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the DC circuit rules and relations in List I with their underlying laws/formulas in List II:\n\nList I:\n(P) Kirchhoff's Junction Rule ($\\sum I = 0$)\n(Q) Kirchhoff's Loop Rule ($\\sum \\Delta V = 0$)\n(R) Terminal voltage of a discharging cell ($E, r$)\n(S) Two identical cells ($E, r$) connected in parallel\n\nList II:\n(1) $V = E - Ir$\n(2) $E_{\\text{eq}} = E,\\ r_{\\text{eq}} = \\frac{r}{2}$\n(3) Conservation of electric charge\n(4) Conservation of energy",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-4, R-2, S-1",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Junction rule reflects charge conservation; loop rule reflects energy conservation.",
+    "explanation": "- (P) Junction rule: conservation of charge $\\rightarrow$ (3).\n- (Q) Loop rule: conservation of energy $\\rightarrow$ (4).\n- (R) Discharging cell terminal voltage: $V = E - Ir$ $\\rightarrow$ (1).\n- (S) Identical cells in parallel: $E_{\\text{eq}} = E$, $r_{\\text{eq}} = r/2$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-dnrm-368-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: An electron (mass $m_e$) and a proton (mass $m_p \\approx 1836\\,m_e$) are accelerated from rest through the same potential difference $V$. What is the ratio of their de Broglie wavelengths $\\lambda_e : \\lambda_p$?",
+    "options": [
+      "$\\sqrt{m_p / m_e} : 1$ (electron has the longer wavelength)",
+      "$\\sqrt{m_e / m_p} : 1$ (proton has the longer wavelength)",
+      "$1 : 1$ (both have equal wavelengths)",
+      "$m_p / m_e : 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lambda = \\frac{h}{\\sqrt{2mqV}}$ with equal $|q| = e$ and equal $V$.",
+    "explanation": "Since $\\lambda = \\frac{h}{\\sqrt{2meV}}$, for identical $e$ and $V$ we have $\\lambda \\propto \\frac{1}{\\sqrt{m}}$. Therefore, $\\frac{\\lambda_e}{\\lambda_p} = \\sqrt{\\frac{m_p}{m_e}} \\approx 42.85 : 1$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-ecf-368-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): An electric dipole placed in a **uniform** electric field $\\vec{E}$ experiences zero net translational force, though it experiences a torque $\\vec{\\tau} = \\vec{p} \\times \\vec{E}$ whenever $\\vec{p}$ is not aligned with $\\vec{E}$.\nReason (R): In a uniform electric field, the forces $+q\\vec{E}$ and $-q\\vec{E}$ on the two charges are equal in magnitude and opposite in direction, giving $\\vec{F}_{\\text{net}} = \\vec{0}$, while their lines of action are separated to form a couple.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast a uniform field (zero net force, pure torque) with a non-uniform field (both net force and torque).",
+    "explanation": "In a uniform field $\\vec{E}$, $+q\\vec{E} + (-q\\vec{E}) = \\vec{0}$, so there is no net force; however, the two equal, opposite forces act at different points and create a torque $\\tau = pE\\sin\\theta$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-emi-368-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: A metallic rod of length $L = 1.0\\text{ m}$ rotates at a steady angular speed $\\omega = 40\\text{ rad/s}$ about one end in a plane perpendicular to a uniform magnetic field $B = 0.5\\text{ T}$. Calculate the motional EMF induced between the two ends of the rod.",
+    "options": [
+      "$10\\text{ V}$",
+      "$20\\text{ V}$",
+      "$5\\text{ V}$",
+      "$40\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the rotational motional EMF formula $\\varepsilon = \\frac{1}{2}B\\omega L^2$.",
+    "explanation": "The motional EMF induced across a rod rotating perpendicular to a uniform magnetic field about one end is:\n$\\varepsilon = \\frac{1}{2}B\\omega L^2 = \\frac{1}{2}(0.5)(40)(1.0)^2 = 10\\text{ V}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-emw-368-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Arrange the following four regions of the electromagnetic spectrum in **increasing order of wavelength** (shortest to longest):",
+    "options": [
+      "X-rays < Ultraviolet < Infrared < Microwaves",
+      "Microwaves < Infrared < Ultraviolet < X-rays",
+      "Ultraviolet < X-rays < Infrared < Microwaves",
+      "X-rays < Infrared < Ultraviolet < Microwaves"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember the order from highest frequency/shortest wavelength (gamma, X-rays, UV, visible, IR, microwaves, radio).",
+    "explanation": "In order of increasing wavelength (decreasing frequency): X-rays ($\\sim 10^{-10}\\text{ m}$) $<$ Ultraviolet ($\\sim 10^{-8}\\text{ m}$) $<$ Infrared ($\\sim 10^{-5}\\text{ m}$) $<$ Microwaves ($\\sim 10^{-2}\\text{ m}$).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-epc-368-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding equipotential surfaces:\nStatement-I: Zero work is done in moving a test charge $q_0$ between any two points on an equipotential surface.\nStatement-II: On an equipotential surface, the potential difference $\\Delta V = 0$ (so $W = q_0\\Delta V = 0$), and the electric field $\\vec{E}$ is always perpendicular to the surface.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $W = q_0(V_B - V_A)$ and $dV = -\\vec{E}\\cdot d\\vec{r}$.",
+    "explanation": "Because every point on an equipotential surface has the same potential ($\\Delta V = 0$), $W = q_0\\Delta V = 0$ and $\\vec{E}\\cdot d\\vec{r} = 0$ along the surface, meaning $\\vec{E}$ is normal to the surface everywhere. Both statements are true.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-mm-368-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: A bar magnet of magnetic dipole moment $M = 2.0\\text{ A}\\cdot\\text{m}^2$ is placed in a uniform magnetic field $B = 0.25\\text{ T}$. Calculate the work done in rotating the magnet slowly from its position of **stable equilibrium** ($\\theta_1 = 0^\\circ$) to its position of **unstable equilibrium** ($\\theta_2 = 180^\\circ$).",
+    "options": [
+      "$1.0\\text{ J}$",
+      "$0.5\\text{ J}$",
+      "$0.25\\text{ J}$",
+      "$2.0\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $W = MB(\\cos\\theta_1 - \\cos\\theta_2)$ with $\\theta_1 = 0^\\circ$ and $\\theta_2 = 180^\\circ$.",
+    "explanation": "$W = MB(\\cos 0^\\circ - \\cos 180^\\circ) = MB(1 - (-1)) = 2MB = 2(2.0)(0.25) = 1.0\\text{ J}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-mcm-368-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A moving-coil galvanometer of coil resistance $G = 15\\,\\Omega$ gives full-scale deflection for a current $I_g = 4\\text{ mA}$. How should it be converted into an **ammeter** of range $0$ to $6\\text{ A}$?",
+    "options": [
+      "Connect a $10\\text{ m}\\Omega$ ($0.01\\,\\Omega$) shunt resistor in parallel with the galvanometer",
+      "Connect a $10\\text{ m}\\Omega$ ($0.01\\,\\Omega$) resistor in series with the galvanometer",
+      "Connect a $1485\\,\\Omega$ resistor in series with the galvanometer",
+      "Connect a $15\\,\\Omega$ shunt resistor in parallel with the galvanometer"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $S = \\frac{I_g G}{I - I_g}$ in parallel for an ammeter.",
+    "explanation": "To convert a galvanometer into an ammeter, a low resistance (shunt $S$) is connected in parallel:\n$S = \\frac{I_g G}{I - I_g} = \\frac{0.004 \\times 15}{6 - 0.004} = \\frac{0.060}{5.996} \\approx 0.010\\,\\Omega = 10\\text{ m}\\Omega$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-nuc-368-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Using the empirical nuclear radius relation $R = R_0 A^{1/3}$, what is the ratio of the nuclear radii of ${}_{13}^{27}\\text{Al}$ and ${}_{52}^{125}\\text{Te}$, and what is the ratio of their nuclear densities?",
+    "options": [
+      "Radius ratio $= 3 : 5$; Density ratio $= 1 : 1$",
+      "Radius ratio $= 3 : 5$; Density ratio $= 27 : 125$",
+      "Radius ratio $= 9 : 25$; Density ratio $= 1 : 1$",
+      "Radius ratio $= 1 : 1$; Density ratio $= 3 : 5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $(27/125)^{1/3}$ and remember that nuclear density is independent of mass number $A$.",
+    "explanation": "- Radius ratio: $\\frac{R_{\\text{Al}}}{R_{\\text{Te}}} = \\left(\\frac{27}{125}\\right)^{1/3} = \\frac{3}{5}$.\n- Nuclear density $\\rho \\propto \\frac{A}{R^3} = \\frac{A}{R_0^3 A} = \\frac{1}{R_0^3}$ is independent of $A$, so the density ratio is $1 : 1$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-ray-368-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): An astronomical refracting telescope uses an objective lens of large focal length and large aperture, combined with an eyepiece of small focal length.\nReason (R): In normal adjustment, the magnifying power is $m = \\frac{f_o}{f_e}$, while a large objective aperture collects more light to form bright, well-resolved images of faint distant objects.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check how $f_o$, $f_e$, and aperture diameter affect magnification and resolving/light-gathering power.",
+    "explanation": "A large $f_o$ and small $f_e$ maximise magnifying power $m = f_o / f_e$, and a large objective aperture increases both light-gathering power and resolving power. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phys-semi-368-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In the energy-band diagram of solids at $T = 0\\text{ K}$, how are **metals**, **semiconductors**, and **insulators** distinguished by their valence band (VB), conduction band (CB), and forbidden energy gap ($E_g$)?",
+    "options": [
+      "Metals: overlapping VB and CB ($E_g \\approx 0$); Semiconductors: small $E_g < 3\\text{ eV}$; Insulators: large $E_g > 3\\text{ eV}$",
+      "Metals: large $E_g > 3\\text{ eV}$; Semiconductors: $E_g \\approx 0$; Insulators: small $E_g < 3\\text{ eV}$",
+      "Both semiconductors and insulators have overlapping VB and CB",
+      "Metals have $E_g \\approx 1.1\\text{ eV}$ while semiconductors have $E_g = 0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the band gap ranges for conductors, $\\text{Si}/\\text{Ge}$ ($\\sim 0.7\\text{--}1.1\\text{ eV}$), and diamond ($> 5\\text{ eV}$).",
+    "explanation": "In metals, the conduction and valence bands overlap ($E_g \\approx 0$). In semiconductors, $E_g$ is small ($< 3\\text{ eV}$, e.g., $1.1\\text{ eV}$ for $\\text{Si}$). In insulators, $E_g$ is large ($> 3\\text{ eV}$, e.g., $\\sim 5.4\\text{ eV}$ for diamond).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

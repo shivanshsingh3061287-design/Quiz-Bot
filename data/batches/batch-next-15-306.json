@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jm-math-pc-306-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "Find the number of $5$-digit numbers divisible by $4$ that can be formed using the digits $0, 1, 2, 3, 4, 5$ without repetition.",
+    "options": [
+      "120",
+      "144",
+      "156",
+      "168"
+    ],
+    "correctIndex": 1,
+    "hint": "Split into two cases based on whether $0$ appears in the last two digits (which must form a multiple of $4$).",
+    "explanation": "A number is divisible by $4$ iff its last two digits form a number divisible by $4$. From $\\{0, 1, 2, 3, 4, 5\\}$ with distinct digits, the valid endings are $04, 20, 40, 12, 24, 32, 52$.\\n\\nCase 1 (last two digits contain $0$: $04, 20, 40$): There are $3$ such endings. The remaining $4$ digits are all non-zero, so the first three places can be filled in ${}^4P_3 = 24$ ways. Count $= 3 \\times 24 = 72$.\\n\\nCase 2 (last two digits do not contain $0$: $12, 24, 32, 52$): There are $4$ such endings. The remaining $4$ digits include $0$, so the first place has $3$ choices, the second has $3$, and the third has $2$. Count $= 4 \\times (3 \\times 3 \\times 2) = 72$.\\n\\nTotal $= 72 + 72 = 144$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-qeb-306-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "Match List-I with List-II:\\n\\n**List-I**\\n(P) Number of real roots of $x^2 - 5|x| + 6 = 0$\\n(Q) Number of real roots of $|x|^2 - 3|x| - 4 = 0$\\n(R) Value of $k$ for which $x^2 - 6x + k = 0$ has equal roots\\n(S) Sum of squares of the roots of $x^2 - 4x + 3 = 0$\\n\\n**List-II**\\n(1) $9$\\n(2) $4$\\n(3) $10$\\n(4) $2$",
+    "options": [
+      "P-2, Q-4, R-1, S-3",
+      "P-4, Q-2, R-1, S-3",
+      "P-2, Q-1, R-4, S-3",
+      "P-3, Q-4, R-1, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $t = |x| \\ge 0$ for (P) and (Q), use discriminant $D = 0$ for (R), and use $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$ for (S).",
+    "explanation": "(P) $(|x| - 2)(|x| - 3) = 0 \\Rightarrow |x| = 2, 3 \\Rightarrow x = \\pm 2, \\pm 3$, giving $4$ real roots $\\rightarrow$ (2).\\n(Q) $(|x| - 4)(|x| + 1) = 0 \\Rightarrow |x| = 4$ (since $|x| \\ge 0$) $\\Rightarrow x = \\pm 4$, giving $2$ real roots $\\rightarrow$ (4).\\n(R) $D = 36 - 4k = 0 \\Rightarrow k = 9$ $\\rightarrow$ (1).\\n(S) $\\alpha^2 + \\beta^2 = 4^2 - 2(3) = 10$ $\\rightarrow$ (3).\\nThus P-2, Q-4, R-1, S-3.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-seq-306-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 150,
+    "question": "Match List-I with List-II:\\n\\n**List-I**\\n(P) $1 + \\frac{1}{2} + \\frac{1}{4} + \\frac{1}{8} + \\cdots \\infty$\\n(Q) $\\sum_{r=1}^{10} (2r - 1)$\\n(R) $\\sum_{r=1}^{5} r^2$\\n(S) $\\sum_{r=1}^{6} r$\\n\\n**List-II**\\n(1) $55$\\n(2) $21$\\n(3) $2$\\n(4) $100$",
+    "options": [
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-2, Q-4, R-1, S-3"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $S_\\infty = \\frac{a}{1-r}$ for the infinite GP and standard summation formulas for $\\sum r$ and $\\sum r^2$.",
+    "explanation": "(P) $S_\\infty = \\frac{1}{1 - 1/2} = 2$ $\\rightarrow$ (3).\\n(Q) Sum of first $10$ odd natural numbers $= 10^2 = 100$ $\\rightarrow$ (4).\\n(R) $\\frac{5 \\times 6 \\times 11}{6} = 55$ $\\rightarrow$ (1).\\n(S) $\\frac{6 \\times 7}{2} = 21$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-srf-306-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "Let $A = \\{1, 2, 3, 4\\}$. Let $N_1$ be the number of onto functions from $A$ to $A$, and let $N_2$ be the number of relations on $A$ that are both reflexive and symmetric. Find the value of $N_1 + N_2$.",
+    "options": [
+      "72",
+      "80",
+      "88",
+      "96"
+    ],
+    "correctIndex": 2,
+    "hint": "An onto function from a finite set to itself is a bijection; a reflexive and symmetric relation fixes diagonal pairs and independently chooses each unordered off-diagonal pair.",
+    "explanation": "1. Every onto function $f: A \\to A$ on a finite set of size $4$ is a bijection, so $N_1 = 4! = 24$.\\n2. For a relation on $A$ to be reflexive, all $4$ diagonal pairs $(i, i)$ must be included. For it to be symmetric, each of the $\\binom{4}{2} = 6$ unordered off-diagonal pairs $\\{i, j\\}$ is either included as both $(i,j), (j,i)$ or excluded. Hence $N_2 = 2^6 = 64$.\\n3. Therefore, $N_1 + N_2 = 24 + 64 = 88$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-sp-306-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 150,
+    "question": "In a two-stage probability tree model, Bag I contains $3$ red and $4$ black balls, while Bag II contains $5$ red and $6$ black balls. A bag is chosen at random (with equal probability) and one ball is drawn from it, which turns out to be red. What is the probability that the ball was drawn from Bag II?",
+    "options": [
+      "$\\frac{33}{68}$",
+      "$\\frac{35}{68}$",
+      "$\\frac{15}{34}$",
+      "$\\frac{19}{34}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Bayes' theorem along the two branches leading to a red ball.",
+    "explanation": "Let $B_1, B_2$ denote choosing Bag I and Bag II respectively, with $P(B_1) = P(B_2) = \\frac{1}{2}$.\\n$P(R \\mid B_1) = \\frac{3}{7}$ and $P(R \\mid B_2) = \\frac{5}{11}$.\\nBy Bayes' theorem:\\n$$P(B_2 \\mid R) = \\frac{\\frac{1}{2} \\cdot \\frac{5}{11}}{\\frac{1}{2} \\cdot \\frac{3}{7} + \\frac{1}{2} \\cdot \\frac{5}{11}} = \\frac{5/11}{3/7 + 5/11} = \\frac{35}{33 + 35} = \\frac{35}{68}.$$",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-3d-306-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "Find the shortest distance between the skew lines $\\frac{x - 1}{2} = \\frac{y - 2}{3} = \\frac{z - 3}{4}$ and $\\frac{x - 2}{3} = \\frac{y - 4}{4} = \\frac{z - 5}{5}$.",
+    "options": [
+      "$\\frac{1}{\\sqrt{6}}$",
+      "$\\frac{2}{\\sqrt{6}}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\sqrt{6}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|}$.",
+    "explanation": "Here $\\vec{a}_1 = (1, 2, 3)$, $\\vec{b}_1 = (2, 3, 4)$ and $\\vec{a}_2 = (2, 4, 5)$, $\\vec{b}_2 = (3, 4, 5)$.\\nThus $\\vec{a}_2 - \\vec{a}_1 = (1, 2, 2)$.\\n$$\\vec{b}_1 \\times \\vec{b}_2 = \\begin{vmatrix} \\hat{i} & \\hat{j} & \\hat{k} \\\\ 2 & 3 & 4 \\\\ 3 & 4 & 5 \\end{vmatrix} = -\\hat{i} + 2\\hat{j} - \\hat{k}.$$\\nHence $|\\vec{b}_1 \\times \\vec{b}_2| = \\sqrt{(-1)^2 + 2^2 + (-1)^2} = \\sqrt{6}$, and $(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2) = 1(-1) + 2(2) + 2(-1) = 1$.\\nTherefore, $d = \\frac{1}{\\sqrt{6}}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-trig-306-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "**Assertion (A):** For $\\theta \\in \\left(0, \\frac{\\pi}{2}\\right)$, $\\sin(\\cos\\theta) < \\cos(\\sin\\theta)$.\\n**Reason (R):** For all $x \\in \\left(0, \\frac{\\pi}{2}\\right)$, $\\sin x + \\cos x \\le \\sqrt{2} < \\frac{\\pi}{2}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $\\cos(\\sin\\theta)$ as $\\sin\\left(\\frac{\\pi}{2} - \\sin\\theta\\right)$ and use the monotonicity of $\\sin$ on $\\left(0, \\frac{\\pi}{2}\\right)$.",
+    "explanation": "For $x \\in \\left(0, \\frac{\\pi}{2}\\right)$, $\\sin x + \\cos x = \\sqrt{2}\\sin\\left(x + \\frac{\\pi}{4}\\right) \\le \\sqrt{2} < \\frac{\\pi}{2}$, so (R) is true.\\nThis implies $\\cos\\theta < \\frac{\\pi}{2} - \\sin\\theta$. Since both $0 < \\cos\\theta$ and $\\frac{\\pi}{2} - \\sin\\theta < \\frac{\\pi}{2}$ lie in $\\left(0, \\frac{\\pi}{2}\\right)$ where $\\sin$ is strictly increasing, we get $\\sin(\\cos\\theta) < \\sin\\left(\\frac{\\pi}{2} - \\sin\\theta\\right) = \\cos(\\sin\\theta)$. Thus (A) is true and (R) correctly explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-vec-306-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "Let $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$, $\\vec{b} = \\hat{i} - \\hat{j} + 2\\hat{k}$, and $\\vec{c} = 2\\hat{i} + \\hat{j} - \\hat{k}$. Match List-I with List-II:\\n\\n**List-I**\\n(P) $|\\vec{a}|^2$\\n(Q) $\\vec{a} \\cdot \\vec{b}$\\n(R) $[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$\\n(S) Scalar projection of $\\vec{c}$ on $\\vec{a}$\\n\\n**List-II**\\n(1) $7$\\n(2) $\\frac{2}{\\sqrt{3}}$\\n(3) $3$\\n(4) $2$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-4, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute the scalar triple product via a $3 \\times 3$ determinant and the scalar projection as $\\frac{\\vec{c} \\cdot \\vec{a}}{|\\vec{a}|}$.",
+    "explanation": "(P) $|\\vec{a}|^2 = 1^2 + 1^2 + 1^2 = 3$ $\\rightarrow$ (3).\\n(Q) $\\vec{a} \\cdot \\vec{b} = 1(1) + 1(-1) + 1(2) = 2$ $\\rightarrow$ (4).\\n(R) $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = \\det\\begin{pmatrix}1 & 1 & 1\\\\ 1 & -1 & 2\\\\ 2 & 1 & -1\\end{pmatrix} = 1(1-2) - 1(-1-4) + 1(1+2) = 7$ $\\rightarrow$ (1).\\n(S) $\\frac{\\vec{c}\\cdot\\vec{a}}{|\\vec{a}|} = \\frac{2 + 1 - 1}{\\sqrt{3}} = \\frac{2}{\\sqrt{3}}$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-ce-306-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "A potentiometer wire of length $100\\text{ cm}$ and resistance $10\\ \\Omega$ is connected in series with an ideal $2\\text{ V}$ battery and a $10\\ \\Omega$ resistor. A secondary cell of emf $E_x$ and internal resistance $r$ balances at $60\\text{ cm}$ on open circuit, and at $50\\text{ cm}$ when shunted by a $5\\ \\Omega$ resistor. Find $(E_x, r)$.",
+    "options": [
+      "$0.60\\text{ V},\\ 1.0\\ \\Omega$",
+      "$0.60\\text{ V},\\ 2.0\\ \\Omega$",
+      "$1.20\\text{ V},\\ 1.0\\ \\Omega$",
+      "$0.50\\text{ V},\\ 1.5\\ \\Omega$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the potential gradient $k = \\frac{I R_{\\text{wire}}}{L}$, then use $E_x = k l_1$ and $r = R_{\\text{shunt}}\\left(\\frac{l_1}{l_2} - 1\\right)$.",
+    "explanation": "Current in the primary circuit: $I = \\frac{2}{10 + 10} = 0.1\\text{ A}$.\\nPotential drop across the $100\\text{ cm}$ wire $= 0.1 \\times 10 = 1\\text{ V}$, so potential gradient $k = \\frac{1}{100} = 0.01\\text{ V/cm}$.\\nOpen-circuit emf: $E_x = k l_1 = 0.01 \\times 60 = 0.60\\text{ V}$.\\nInternal resistance: $r = R_{\\text{shunt}}\\left(\\frac{l_1}{l_2} - 1\\right) = 5\\left(\\frac{60}{50} - 1\\right) = 1.0\\ \\Omega$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-dnan-306-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "**Assertion (A):** In a photoelectric experiment, if the intensity of incident monochromatic light (above the threshold frequency) is doubled while keeping its frequency constant, the stopping potential remains unchanged.\\n**Reason (R):** The maximum kinetic energy of emitted photoelectrons depends only on the frequency of incident radiation and the work function of the metal, not on the intensity.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Einstein's photoelectric equation: $eV_0 = K_{\\max} = h\\nu - \\phi_0$.",
+    "explanation": "By Einstein's photoelectric equation, $eV_0 = K_{\\max} = h\\nu - \\phi_0$, where $V_0$ is the stopping potential, $\\nu$ is the frequency, and $\\phi_0$ is the work function. Increasing intensity increases the number of photons per second (and thus photocurrent), but does not change $h\\nu$, so $K_{\\max}$ and $V_0$ remain unchanged. Both (A) and (R) are true and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-emw-306-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A plane electromagnetic wave of frequency $25\\text{ MHz}$ travels in free space along the $+x$-direction. At a particular point in space and time, the electric field is $\\vec{E} = 6.3\\,\\hat{j}\\text{ V/m}$. Find the magnetic field vector $\\vec{B}$ at that point ($c = 3 \\times 10^8\\text{ m/s}$).",
+    "options": [
+      "$2.1 \\times 10^{-8}\\,\\hat{k}\\text{ T}$",
+      "$-2.1 \\times 10^{-8}\\,\\hat{k}\\text{ T}$",
+      "$1.89 \\times 10^{9}\\,\\hat{k}\\text{ T}$",
+      "$2.1 \\times 10^{-8}\\,\\hat{i}\\text{ T}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $B = E/c$ for the magnitude and $\\hat{E} \\times \\hat{B} = \\hat{c}$ for the direction.",
+    "explanation": "Magnitude: $B = \\frac{E}{c} = \\frac{6.3}{3 \\times 10^8} = 2.1 \\times 10^{-8}\\text{ T}$.\\nDirection: The wave propagates along $\\hat{i} = \\hat{E} \\times \\hat{B} = \\hat{j} \\times \\hat{B}$, which requires $\\hat{B} = \\hat{k}$.\\nThus $\\vec{B} = 2.1 \\times 10^{-8}\\,\\hat{k}\\text{ T}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-ed-306-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "**Assertion (A):** A Zener diode is operated in the reverse-bias breakdown region when used as a DC voltage regulator.\\n**Reason (R):** In the Zener breakdown region, a large change in reverse current produces only a negligible change in the voltage across the diode.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider the $I$-$V$ characteristic of a Zener diode in reverse breakdown.",
+    "explanation": "In reverse breakdown, the Zener diode maintains a nearly constant voltage $V_Z$ across its terminals even when the reverse current varies over a wide range. This property directly enables it to regulate the load voltage when connected in reverse bias. Thus both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-elec-306-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "**Statement-I:** If a point charge $+q$ is placed at the centre of an uncharged spherical conducting shell of inner radius $a$ and outer radius $b$, the electric field inside the conducting material ($a < r < b$) is zero.\\n**Statement-II:** The induced charge on the outer surface of the shell is $-q$, and the electric field outside the shell ($r > b$) is zero.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply Gauss's law for $a < r < b$ and charge conservation on the initially uncharged shell.",
+    "explanation": "Statement-I is true because in electrostatic equilibrium the electric field inside the bulk of a conductor ($a < r < b$) is always zero.\\nBy Gauss's law, the inner surface ($r = a$) acquires an induced charge $-q$. Since the shell is initially uncharged, charge conservation requires $+q$ on the outer surface ($r = b$), producing a non-zero field $E = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r^2}$ for $r > b$. Hence Statement-II is false.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-emi-306-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "**Assertion (A):** At resonance in a series $LCR$ circuit, the impedance of the circuit is purely resistive and equals $R$, and the current is in phase with the applied AC voltage.\\n**Reason (R):** At the resonant angular frequency $\\omega_0 = \\frac{1}{\\sqrt{LC}}$, the inductive reactance $X_L$ equals the capacitive reactance $X_C$, making the net reactance $X_L - X_C = 0$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $Z = \\sqrt{R^2 + (X_L - X_C)^2}$ and $\\tan\\phi = \\frac{X_L - X_C}{R}$.",
+    "explanation": "At $\\omega_0 = \\frac{1}{\\sqrt{LC}}$, $X_L = \\omega_0 L = \\frac{1}{\\omega_0 C} = X_C$, so $X_L - X_C = 0$. Consequently, $Z = \\sqrt{R^2 + 0} = R$ and $\\tan\\phi = 0 \\Rightarrow \\phi = 0$. Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-kinb-306-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "A particle is projected from horizontal ground with speed $20\\text{ m/s}$ at an angle $30^\\circ$ above the horizontal ($g = 10\\text{ m/s}^2$). Match List-I with List-II:\\n\\n**List-I**\\n(P) Time of flight (in s)\\n(Q) Maximum height reached (in m)\\n(R) Horizontal range (in m)\\n(S) Speed at the highest point (in m/s)\\n\\n**List-II**\\n(1) $5$\\n(2) $20\\sqrt{3}$\\n(3) $2$\\n(4) $10\\sqrt{3}$",
+    "options": [
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-1, R-2, S-4",
+      "P-1, Q-3, R-2, S-4",
+      "P-3, Q-2, R-1, S-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $T = \\frac{2u\\sin\\theta}{g}$, $H = \\frac{u^2\\sin^2\\theta}{2g}$, $R = \\frac{u^2\\sin 2\\theta}{g}$, and $v_{\\text{top}} = u\\cos\\theta$.",
+    "explanation": "(P) $T = \\frac{2(20)\\sin 30^\\circ}{10} = 2\\text{ s}$ $\\rightarrow$ (3).\\n(Q) $H = \\frac{400 \\times (1/2)^2}{2 \\times 10} = 5\\text{ m}$ $\\rightarrow$ (1).\\n(R) $R = \\frac{400 \\sin 60^\\circ}{10} = 20\\sqrt{3}\\text{ m}$ $\\rightarrow$ (2).\\n(S) $v_{\\text{top}} = 20\\cos 30^\\circ = 10\\sqrt{3}\\text{ m/s}$ $\\rightarrow$ (4).\\nThus P-3, Q-1, R-2, S-4.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

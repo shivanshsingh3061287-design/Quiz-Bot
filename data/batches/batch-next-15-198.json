@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10_math_poly_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If $\\alpha$ and $\\beta$ are the zeroes of the quadratic polynomial $p(x) = x^2 - 7x + 10$, what is the value of $\\alpha + \\beta$?",
+    "options": [
+      "$-7$",
+      "$7$",
+      "$10$",
+      "$-10$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $ax^2 + bx + c$, the sum of zeroes is $-\\frac{b}{a}$.",
+    "explanation": "Comparing $x^2 - 7x + 10$ with $ax^2 + bx + c$, we have $a = 1$ and $b = -7$. Thus, $\\alpha + \\beta = -\\frac{b}{a} = -\\frac{-7}{1} = 7$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 2 (Polynomials)"
+  },
+  {
+    "id": "cbse10_math_prob_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "A fair six-sided die is thrown once. What is the probability of getting a prime number?",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "correctIndex": 2,
+    "hint": "List the prime numbers between $1$ and $6$ (remember $1$ is neither prime nor composite).",
+    "explanation": "The sample space is $\\{1, 2, 3, 4, 5, 6\\}$ ($6$ outcomes). The prime numbers are $\\{2, 3, 5\\}$ ($3$ favourable outcomes). Probability $= \\frac{3}{6} = \\frac{1}{2}$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 14 (Probability)"
+  },
+  {
+    "id": "cbse10_math_qe_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "For what value(s) of $k$ does the quadratic equation $2x^2 + kx + 3 = 0$ have two equal real roots?",
+    "options": [
+      "$\\pm\\sqrt{6}$",
+      "$\\pm 2\\sqrt{6}$",
+      "$\\pm 6$",
+      "$\\pm 4$"
+    ],
+    "correctIndex": 1,
+    "hint": "A quadratic equation has two equal real roots when the discriminant $D = b^2 - 4ac = 0$.",
+    "explanation": "Setting $D = k^2 - 4(2)(3) = 0$ gives $k^2 = 24 \\implies k = \\pm\\sqrt{24} = \\pm 2\\sqrt{6}$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 4 (Quadratic Equations)"
+  },
+  {
+    "id": "cbse10_math_rn_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Given that $\\text{HCF}(306, 657) = 9$, find $\\text{LCM}(306, 657)$.",
+    "options": [
+      "$22338$",
+      "$21338$",
+      "$22438$",
+      "$20338$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the identity $\\text{HCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$.",
+    "explanation": "$\\text{LCM}(306, 657) = \\frac{306 \\times 657}{9} = 34 \\times 657 = 22338$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 1 (Real Numbers)"
+  },
+  {
+    "id": "cbse10_math_sat_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "A vertical tower stands on level ground. From a point on the ground $15\\text{ m}$ away from the foot of the tower, the angle of elevation of its top is $60^\\circ$. What is the height of the tower?",
+    "options": [
+      "$15\\text{ m}$",
+      "$15\\sqrt{3}\\text{ m}$",
+      "$5\\sqrt{3}\\text{ m}$",
+      "$30\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\tan 60^\\circ = \\frac{\\text{height}}{\\text{distance from foot}}$.",
+    "explanation": "$\\tan 60^\\circ = \\frac{h}{15} \\implies \\sqrt{3} = \\frac{h}{15} \\implies h = 15\\sqrt{3}\\text{ m}$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 9 (Some Applications of Trigonometry)"
+  },
+  {
+    "id": "cbse10_math_stat_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the empirical relationship between mean, median, and mode?",
+    "options": [
+      "$\\text{Mode} = 2\\,\\text{Median} - 3\\,\\text{Mean}$",
+      "$\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$",
+      "$\\text{Mean} = 3\\,\\text{Median} - 2\\,\\text{Mode}$",
+      "$\\text{Median} = 3\\,\\text{Mode} - 2\\,\\text{Mean}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$.",
+    "explanation": "The empirical relationship among the three measures of central tendency is $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$, or $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 13 (Statistics)"
+  },
+  {
+    "id": "cbse10_math_sav_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "A cone of height $24\\text{ cm}$ and base radius $6\\text{ cm}$ made of modelling clay is reshaped into a solid sphere. What is the radius of the sphere?",
+    "options": [
+      "$4\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$8\\text{ cm}$",
+      "$12\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equate the volume of the cone ($\\frac{1}{3}\\pi r^2 h$) to the volume of the sphere ($\\frac{4}{3}\\pi R^3$).",
+    "explanation": "Equating volumes: $\\frac{4}{3}\\pi R^3 = \\frac{1}{3}\\pi (6)^2 (24) \\implies 4R^3 = 36 \\times 24 = 864 \\implies R^3 = 216 \\implies R = 6\\text{ cm}$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 12 (Surface Areas and Volumes)"
+  },
+  {
+    "id": "cbse10_math_tri_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "In $\\triangle ABC$, $DE \\parallel BC$ where $D$ lies on $AB$ and $E$ lies on $AC$. If $AD = 1.5\\text{ cm}$, $DB = 3\\text{ cm}$, and $AE = 1\\text{ cm}$, what is the length of $EC$?",
+    "options": [
+      "$1.5\\text{ cm}$",
+      "$2\\text{ cm}$",
+      "$2.5\\text{ cm}$",
+      "$3\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the Basic Proportionality Theorem (Thales's Theorem): $\\frac{AD}{DB} = \\frac{AE}{EC}$.",
+    "explanation": "Since $DE \\parallel BC$, by BPT: $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies \\frac{1.5}{3} = \\frac{1}{EC} \\implies \\frac{1}{2} = \\frac{1}{EC} \\implies EC = 2\\text{ cm}$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 6 (Triangles)"
+  },
+  {
+    "id": "cbse10_sci_cre_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which type of chemical reaction occurs when calcium oxide ($\\text{CaO}$) reacts vigorously with water to form slaked lime ($\\text{Ca(OH)}_2$) with the release of heat?",
+    "options": [
+      "Decomposition reaction",
+      "Combination reaction",
+      "Double displacement reaction",
+      "Photochemical reaction"
+    ],
+    "correctIndex": 1,
+    "hint": "Two reactants combine to form a single product.",
+    "explanation": "In $\\text{CaO}(s) + \\text{H}_2\\text{O}(l) \\to \\text{Ca(OH)}_2(aq) + \\text{Heat}$, two reactants combine to form a single product, making it an exothermic combination reaction.",
+    "source": "NCERT Class 10 Science, Ch. 1 (Chemical Reactions and Equations)"
+  },
+  {
+    "id": "cbse10_sci_lrr_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which type of mirror is preferred as a rear-view mirror in vehicles because it always forms an erect, diminished image and provides a wider field of view?",
+    "options": [
+      "Concave mirror",
+      "Convex mirror",
+      "Plane mirror",
+      "Parabolic concave mirror"
+    ],
+    "correctIndex": 1,
+    "hint": "This mirror curves outwards and diverges parallel rays.",
+    "explanation": "A convex mirror always forms a virtual, erect, and diminished image regardless of object distance, giving drivers a wider field of view.",
+    "source": "NCERT Class 10 Science, Ch. 9 (Light — Reflection and Refraction)"
+  },
+  {
+    "id": "cbse10_sst_ds_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which of the following economic activities belongs to the Tertiary (Service) sector?",
+    "options": [
+      "Dairy farming",
+      "Cotton textile weaving",
+      "Banking and transport services",
+      "Iron ore mining"
+    ],
+    "correctIndex": 2,
+    "hint": "The tertiary sector provides services that support primary and secondary activities rather than producing physical goods.",
+    "explanation": "Dairy farming and mining are primary activities, textile weaving is a secondary (manufacturing) activity, and banking and transport are tertiary (service) activities.",
+    "source": "NCERT Class 10 Economics, Ch. 2 (Sectors of the Indian Economy)"
+  },
+  {
+    "id": "cbse10_sst_fwr_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In which year was 'Project Tiger' launched in India to conserve the dwindling tiger population?",
+    "options": [
+      "1952",
+      "1973",
+      "1986",
+      "1992"
+    ],
+    "correctIndex": 1,
+    "hint": "It was launched a year after the Wildlife (Protection) Act of 1972.",
+    "explanation": "Project Tiger was launched by the Government of India in 1973 as one of the world's most well-publicised wildlife conservation campaigns.",
+    "source": "NCERT Class 10 Geography, Ch. 2 (Forest and Wildlife Resources)"
+  },
+  {
+    "id": "cbse10_sst_grc_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What fraction of seats in local government bodies (Panchayats and Municipalities) in India are constitutionally reserved for women?",
+    "options": [
+      "One-fourth",
+      "One-third",
+      "One-half",
+      "Two-thirds"
+    ],
+    "correctIndex": 1,
+    "hint": "This reservation was mandated by the 73rd and 74th Constitutional Amendments.",
+    "explanation": "Under the 73rd and 74th Amendments to the Constitution of India, at least one-third of all seats in Panchayats and Municipalities are reserved for women.",
+    "source": "NCERT Class 10 Democratic Politics-II, Ch. 3 (Gender, Religion and Caste)"
+  },
+  {
+    "id": "cbse10_sst_gie_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What does a 'trade barrier' refer to in international trade?",
+    "options": [
+      "A subsidy paid to domestic exporters",
+      "A tax or restriction imposed by a government on imports to regulate foreign trade",
+      "An agreement to eliminate all customs duties",
+      "A loan granted by the World Bank"
+    ],
+    "correctIndex": 1,
+    "hint": "Governments use tariffs or quotas to control what and how much enters the country.",
+    "explanation": "A trade barrier (such as an import tax/tariff or quota) is a restriction set by a government to increase or decrease foreign trade and decide what kinds of goods enter the country.",
+    "source": "NCERT Class 10 Economics, Ch. 4 (Globalisation and the Indian Economy)"
+  },
+  {
+    "id": "cbse10_sst_mi_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which Indian city has emerged as the 'Electronic Capital of India' due to its major hub of IT and electronics industries?",
+    "options": [
+      "Hyderabad",
+      "Pune",
+      "Bengaluru",
+      "Chennai"
+    ],
+    "correctIndex": 2,
+    "hint": "It is the capital of Karnataka.",
+    "explanation": "Bengaluru has emerged as the electronic capital of India, hosting a major concentration of electronics and information technology industries.",
+    "source": "NCERT Class 10 Geography, Ch. 6 (Manufacturing Industries)"
+  }
+]

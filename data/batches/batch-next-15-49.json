@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_p_rot_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "When no net external torque acts on a system of particles, which physical quantity of the system remains conserved?",
+    "options": [
+      "Total kinetic energy",
+      "Total angular momentum",
+      "Moment of inertia",
+      "Angular acceleration"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$.",
+    "explanation": "According to the conservation of angular momentum, if the net external torque $\\vec{\\tau}_{\\text{ext}} = 0$, then $\\frac{d\\vec{L}}{dt} = 0$, so the total angular momentum $\\vec{L}$ of the system remains constant.",
+    "source": "NCERT Class 11 Physics, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c11_p_tpm_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to Wien's displacement law for blackbody radiation, how is the wavelength $\\lambda_m$ at which intensity is maximum related to the absolute temperature $T$ of the blackbody?",
+    "options": [
+      "$\\lambda_m \\propto T$",
+      "$\\lambda_m \\propto T^4$",
+      "$\\lambda_m T = \\text{constant}$",
+      "$\\lambda_m \\propto \\sqrt{T}$"
+    ],
+    "correctIndex": 2,
+    "hint": "As a body gets hotter, the peak of its emission spectrum shifts to shorter wavelengths.",
+    "explanation": "Wien's displacement law states that the wavelength $\\lambda_m$ corresponding to maximum energy emission is inversely proportional to the absolute temperature $T$, i.e., $\\lambda_m T = \\text{constant}$.",
+    "source": "NCERT Class 11 Physics, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c11_p_td_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the efficiency $\\eta$ of a reversible Carnot engine operating between a hot reservoir at $600\\text{ K}$ and a cold reservoir at $300\\text{ K}$?",
+    "options": [
+      "$25\\%$",
+      "$50\\%$",
+      "$66.7\\%$",
+      "$75\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\eta = 1 - \\frac{T_2}{T_1}$.",
+    "explanation": "For a Carnot engine, $\\eta = 1 - \\frac{T_2}{T_1} = 1 - \\frac{300}{600} = 1 - 0.5 = 0.5$, or $50\\%$.",
+    "source": "NCERT Class 11 Physics, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_um_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "How many significant figures are present in the measurement $0.00450\\text{ m}$?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Leading zeros to the left of the first non-zero digit are not significant, while trailing zeros after a decimal point are significant.",
+    "explanation": "In $0.00450\\text{ m}$, the leading zeros ($0.00$) are not significant, whereas the digits $4$, $5$, and the trailing zero $0$ are significant, giving $3$ significant figures.",
+    "source": "NCERT Class 11 Physics, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c11_p_wv_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In an organ pipe closed at one end and open at the other, which harmonics are present?",
+    "options": [
+      "Only even harmonics",
+      "Only odd harmonics",
+      "All integral harmonics",
+      "Only the fundamental frequency"
+    ],
+    "correctIndex": 1,
+    "hint": "The closed end is always a node and the open end is an antinode, so the frequencies are $(2n + 1)\\frac{v}{4L}$.",
+    "explanation": "In a pipe closed at one end, the allowed normal-mode frequencies are $\\nu_n = (2n + 1)\\frac{v}{4L}$ for $n = 0, 1, 2, \\dots$, meaning only odd harmonics ($1, 3, 5, \\dots$) are present.",
+    "source": "NCERT Class 11 Physics, Chapter 14 (pattern-based)"
+  },
+  {
+    "id": "c11_p_wep_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A body of mass $2\\text{ kg}$ is moving with a speed of $5\\text{ m s}^{-1}$. What is its kinetic energy?",
+    "options": [
+      "$5\\text{ J}$",
+      "$10\\text{ J}$",
+      "$25\\text{ J}$",
+      "$50\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $K = \\frac{1}{2}mv^2$.",
+    "explanation": "Kinetic energy $K = \\frac{1}{2}mv^2 = \\frac{1}{2} \\times 2 \\times 5^2 = 25\\text{ J}$.",
+    "source": "NCERT Class 11 Physics, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c12_b_bc_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In the species–area relationship $\\log S = \\log C + Z\\log A$ described by Alexander von Humboldt, what is the typical range of the regression coefficient $Z$ regardless of taxonomic group or region?",
+    "options": [
+      "$0.01$ to $0.05$",
+      "$0.1$ to $0.2$",
+      "$0.6$ to $1.2$",
+      "$1.5$ to $2.0$"
+    ],
+    "correctIndex": 1,
+    "hint": "Only for very large areas like entire continents does $Z$ become much steeper ($0.6$ to $1.2$).",
+    "explanation": "Ecologists have discovered that the value of $Z$ lies in the range of $0.1$ to $0.2$ regardless of the taxonomic group or the region (for example, plants in Britain, birds in California, or molluscs in New York State).",
+    "source": "NCERT Class 12 Biology, Chapter 13 (pattern-based)"
+  },
+  {
+    "id": "c12_b_ba_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "The first clinical gene therapy, given in 1990 to a 4-year-old girl, was used to treat the deficiency of which enzyme?",
+    "options": [
+      "Alpha-1-antitrypsin",
+      "Adenosine deaminase (ADA)",
+      "Phenylalanine hydroxylase",
+      "Glucose-6-phosphate dehydrogenase"
+    ],
+    "correctIndex": 1,
+    "hint": "This enzyme is crucial for the immune system to function.",
+    "explanation": "The first clinical gene therapy was given in 1990 to a 4-year-old girl with adenosine deaminase (ADA) deficiency, an enzyme crucial for the proper functioning of the immune system.",
+    "source": "NCERT Class 12 Biology, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c12_b_bpp_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which thermostable DNA polymerase, isolated from the bacterium *Thermus aquaticus*, is used in the Polymerase Chain Reaction (PCR)?",
+    "options": [
+      "DNA ligase",
+      "Taq polymerase",
+      "EcoRI",
+      "Reverse transcriptase"
+    ],
+    "correctIndex": 1,
+    "hint": "It remains active during the high-temperature denaturation step of PCR.",
+    "explanation": "Taq polymerase is a thermostable DNA polymerase isolated from *Thermus aquaticus*; it remains active during the high-temperature denaturation of double-stranded DNA in PCR.",
+    "source": "NCERT Class 12 Biology, Chapter 9 (pattern-based)"
+  },
+  {
+    "id": "c12_b_eco_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which ecological pyramid is always upright and can never be inverted in any natural ecosystem?",
+    "options": [
+      "Pyramid of numbers",
+      "Pyramid of biomass",
+      "Pyramid of energy",
+      "Both pyramid of biomass and pyramid of numbers"
+    ],
+    "correctIndex": 2,
+    "hint": "Some energy is always lost as heat at each step when flowing from one trophic level to the next.",
+    "explanation": "The pyramid of energy is always upright because when energy flows from a particular trophic level to the next trophic level, some energy is always lost as heat at each step.",
+    "source": "NCERT Class 12 Biology, Chapter 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_ev_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Who experimentally demonstrated in 1953 that amino acids could be formed by passing electric discharge through a closed flask containing $\\text{CH}_4$, $\\text{H}_2$, $\\text{NH}_3$, and water vapour at $800^\\circ\\text{C}$?",
+    "options": [
+      "Charles Darwin",
+      "S.L. Miller",
+      "Hugo de Vries",
+      "Louis Pasteur"
+    ],
+    "correctIndex": 1,
+    "hint": "His experiment provided experimental support for Oparin and Haldane's theory of chemical evolution.",
+    "explanation": "In 1953, S.L. Miller, an American scientist, created similar conditions in a laboratory scale using $\\text{CH}_4$, $\\text{H}_2$, $\\text{NH}_3$, and water vapour at $800^\\circ\\text{C}$ with electric discharge and observed the formation of amino acids.",
+    "source": "NCERT Class 12 Biology, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c12_b_hhd_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Which diagnostic test is commonly used to confirm typhoid fever caused by *Salmonella typhi*?",
+    "options": [
+      "ELISA test",
+      "Widal test",
+      "Mantoux test",
+      "PCR test for HIV"
+    ],
+    "correctIndex": 1,
+    "hint": "Named after Georges-Fernand Widal.",
+    "explanation": "Typhoid fever, caused by the pathogenic bacterium *Salmonella typhi*, can be confirmed by the Widal test.",
+    "source": "NCERT Class 12 Biology, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c12_b_hr_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Rapid secretion of which hormone reaches its peak in the middle of the menstrual cycle (around day 14) to induce rupture of the Graafian follicle and ovulation?",
+    "options": [
+      "Progesterone",
+      "Luteinising hormone (LH)",
+      "Oxytocin",
+      "Prolactin"
+    ],
+    "correctIndex": 1,
+    "hint": "This rapid rise is commonly referred to as the 'LH surge'.",
+    "explanation": "Rapid secretion of LH leading to its maximum level during the mid-cycle (LH surge) induces rupture of the Graafian follicle and thereby the release of the ovum (ovulation).",
+    "source": "NCERT Class 12 Biology, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c12_b_mhw_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is a free-living nitrogen-fixing bacterium in soil that enriches its nitrogen content?",
+    "options": [
+      "*Azotobacter*",
+      "*Lactobacillus*",
+      "*Saccharomyces cerevisiae*",
+      "*Trichoderma polysporum*"
+    ],
+    "correctIndex": 0,
+    "hint": "Unlike *Rhizobium*, it fixes atmospheric nitrogen without forming root nodules.",
+    "explanation": "*Azospirillum* and *Azotobacter* are free-living bacteria in the soil that can fix atmospheric nitrogen, enriching the nitrogen content of the soil.",
+    "source": "NCERT Class 12 Biology, Chapter 8 (pattern-based)"
+  },
+  {
+    "id": "c12_b_mbi_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In the *lac* operon of *Escherichia coli*, which enzyme is coded by the structural gene *z*?",
+    "options": [
+      "Permease",
+      "Transacetylase",
+      "Beta-galactosidase",
+      "RNA polymerase"
+    ],
+    "correctIndex": 2,
+    "hint": "It hydrolyses the disaccharide lactose into galactose and glucose.",
+    "explanation": "In the *lac* operon, the *z* gene codes for beta-galactosidase ($\\beta$-gal), which hydrolyses lactose into galactose and glucose; *y* codes for permease, and *a* codes for transacetylase.",
+    "source": "NCERT Class 12 Biology, Chapter 5 (pattern-based)"
+  }
+]

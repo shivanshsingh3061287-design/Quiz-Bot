@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_qa_rmp_09",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Two numbers are in the ratio $3 : 5$. If $9$ is subtracted from each, the new numbers are in the ratio $12 : 23$. What is the smaller number?",
+    "options": [
+      "$27$",
+      "$33$",
+      "$45$",
+      "$55$"
+    ],
+    "correctIndex": 1,
+    "hint": "Let the numbers be $3x$ and $5x$, then solve $\\frac{3x - 9}{5x - 9} = \\frac{12}{23}$.",
+    "explanation": "Cross-multiplying $\\frac{3x - 9}{5x - 9} = \\frac{12}{23}$ gives $69x - 207 = 60x - 108 \\implies 9x = 99 \\implies x = 11$. Hence, the smaller number is $3 \\times 11 = 33$.",
+    "source": "SSC-CGL Quantitative Aptitude (Ratio and Proportion)"
+  },
+  {
+    "id": "ssc_qa_sci_09",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the compound interest on ₹$10,000$ for $2$ years at $10\\%$ per annum, compounded annually?",
+    "options": [
+      "₹$2,000$",
+      "₹$2,100$",
+      "₹$2,200$",
+      "₹$2,400$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $A = P\\left(1 + \\frac{R}{100}\\right)^T$ and $\\text{CI} = A - P$.",
+    "explanation": "Amount $A = 10000 \\left(1 + \\frac{10}{100}\\right)^2 = 10000 \\times 1.21 = ₹12,100$. Compound interest $= 12,100 - 10,000 = ₹2,100$.",
+    "source": "SSC-CGL Quantitative Aptitude (Compound Interest)"
+  },
+  {
+    "id": "ssc_qa_tw_09",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "$A$ can complete a piece of work in $12$ days and $B$ can complete the same work in $24$ days. In how many days can $A$ and $B$ together complete the work?",
+    "options": [
+      "$6$ days",
+      "$8$ days",
+      "$10$ days",
+      "$18$ days"
+    ],
+    "correctIndex": 1,
+    "hint": "Add their 1-day work rates: $\\frac{1}{12} + \\frac{1}{24}$.",
+    "explanation": "Together, their 1-day work is $\\frac{1}{12} + \\frac{1}{24} = \\frac{2 + 1}{24} = \\frac{3}{24} = \\frac{1}{8}$. Thus, they complete the work in $8$ days.",
+    "source": "SSC-CGL Quantitative Aptitude (Time & Work)"
+  },
+  {
+    "id": "ssc_qa_tsd_09",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "A car travels a distance of $240\\text{ km}$ at $60\\text{ km/h}$ and returns along the same route at $40\\text{ km/h}$. What is its average speed for the entire round trip?",
+    "options": [
+      "$45\\text{ km/h}$",
+      "$48\\text{ km/h}$",
+      "$50\\text{ km/h}$",
+      "$52\\text{ km/h}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For two equal distances covered at speeds $v_1$ and $v_2$, average speed is $\\frac{2v_1 v_2}{v_1 + v_2}$.",
+    "explanation": "Average speed $= \\frac{2 \\times 60 \\times 40}{60 + 40} = \\frac{4800}{100} = 48\\text{ km/h}$.",
+    "source": "SSC-CGL Quantitative Aptitude (Time, Speed & Distance)"
+  },
+  {
+    "id": "ssc_qa_th_09",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "If $\\sin\\theta + \\cos\\theta = \\sqrt{2}\\cos\\theta$ ($0^\\circ < \\theta < 90^\\circ$), what is the value of $\\tan\\theta$?",
+    "options": [
+      "$\\sqrt{2} + 1$",
+      "$\\sqrt{2} - 1$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide both sides of the equation by $\\cos\\theta$.",
+    "explanation": "Dividing by $\\cos\\theta$ gives $\\tan\\theta + 1 = \\sqrt{2} \\implies \\tan\\theta = \\sqrt{2} - 1$.",
+    "source": "SSC-CGL Quantitative Aptitude (Trigonometry)"
+  },
+  {
+    "id": "upsc_csat_bndi_09",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "What is the remainder when $2^{31}$ is divided by $5$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "hint": "Look at the cyclicity of powers of $2$ modulo $5$: $2^1, 2^2, 2^3, 2^4$.",
+    "explanation": "Since $2^4 = 16 \\equiv 1 \\pmod{5}$, we write $2^{31} = (2^4)^7 \\times 2^3 \\equiv 1^7 \\times 8 \\equiv 3 \\pmod{5}$.",
+    "source": "UPSC-Prelims CSAT Paper II (Basic Numeracy)"
+  },
+  {
+    "id": "upsc_csat_clr_09",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Statement: 'All solar-powered devices reduce reliance on fossil fuels, though their manufacturing still involves some carbon emissions.' Which of the following is the most logical inference from the statement?",
+    "options": [
+      "Solar-powered devices cause more emissions than coal power plants",
+      "Solar-powered devices lower fossil fuel dependence even though their production is not carbon-free",
+      "Manufacturing solar devices requires no electricity or raw materials",
+      "Fossil fuels will be completely replaced within a year"
+    ],
+    "correctIndex": 1,
+    "hint": "Stay strictly within what the statement supports without exaggerating.",
+    "explanation": "The statement directly supports that solar-powered devices reduce reliance on fossil fuels while still having some carbon footprint during manufacturing.",
+    "source": "UPSC-Prelims CSAT Paper II (Logical Reasoning)"
+  },
+  {
+    "id": "upsc_gs_amac_09",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which rock-cut cave complex in Maharashtra houses the monolithic Kailasanatha (Kailasa) Temple excavated from top to bottom under Rashtrakuta patronage?",
+    "options": [
+      "Ajanta Caves",
+      "Ellora Caves",
+      "Elephanta Caves",
+      "Karle Caves"
+    ],
+    "correctIndex": 1,
+    "hint": "It is Cave 16 of a UNESCO World Heritage site near Chhatrapati Sambhajinagar (Aurangabad), patronised by Krishna I.",
+    "explanation": "The Kailasa Temple (Cave 16) at Ellora was carved out of a single basalt rock under the Rashtrakuta king Krishna I in the 8th century CE.",
+    "source": "UPSC-Prelims GS Paper I (Indian Art & Culture)"
+  },
+  {
+    "id": "upsc_gs_ce_09",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which multilateral grouping formally expanded in January 2024 to include Egypt, Ethiopia, Iran, and the United Arab Emirates?",
+    "options": [
+      "G20",
+      "BRICS",
+      "SCO",
+      "BIMSTEC"
+    ],
+    "correctIndex": 1,
+    "hint": "Its original members are Brazil, Russia, India, China, and South Africa.",
+    "explanation": "In January 2024, BRICS expanded beyond its five original members (Brazil, Russia, India, China, South Africa) to induct Egypt, Ethiopia, Iran, and the UAE.",
+    "source": "UPSC-Prelims GS Paper I (International Relations & Current Affairs)"
+  },
+  {
+    "id": "upsc_gs_ge_09",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which international treaty specifically focuses on the conservation and sustainable ('wise') use of wetlands?",
+    "options": [
+      "Basel Convention",
+      "Ramsar Convention",
+      "Stockholm Convention",
+      "Vienna Convention"
+    ],
+    "correctIndex": 1,
+    "hint": "It was adopted in 1971 in an Iranian city on the Caspian Sea.",
+    "explanation": "The Ramsar Convention on Wetlands (1971) is an intergovernmental treaty providing the framework for the conservation and wise use of wetlands and their resources.",
+    "source": "UPSC-Prelims GS Paper I (Environment & Ecology)"
+  },
+  {
+    "id": "upsc_gs_iesd_09",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "In Indian monetary policy, what does the 'Repo Rate' refer to?",
+    "options": [
+      "The rate at which commercial banks lend to retail borrowers",
+      "The rate at which the Reserve Bank of India lends short-term funds to commercial banks against government securities",
+      "The minimum percentage of deposits banks must hold as cash with themselves",
+      "The interest rate paid on long-term infrastructure bonds"
+    ],
+    "correctIndex": 1,
+    "hint": "Banks sell approved securities to the RBI with an agreement to repurchase them.",
+    "explanation": "The Repo (Repurchase Option) Rate is the policy interest rate at which the RBI provides short-term liquidity to commercial banks against collateral of eligible government securities.",
+    "source": "UPSC-Prelims GS Paper I (Indian Economy)"
+  },
+  {
+    "id": "upsc_gs_ip_09",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which Schedule of the Constitution of India deals with the allocation of seats in the Rajya Sabha to the States and Union Territories?",
+    "options": [
+      "Second Schedule",
+      "Fourth Schedule",
+      "Seventh Schedule",
+      "Tenth Schedule"
+    ],
+    "correctIndex": 1,
+    "hint": "Second covers emoluments, Seventh covers legislative lists, and Tenth covers anti-defection.",
+    "explanation": "The Fourth Schedule of the Indian Constitution specifies the allocation of seats in the Council of States (Rajya Sabha) to each State and Union Territory.",
+    "source": "UPSC-Prelims GS Paper I (Indian Polity)"
+  },
+  {
+    "id": "upsc_gs_mih_09",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Who presided over the historic 1929 Lahore Session of the Indian National Congress where the 'Purna Swaraj' resolution was passed?",
+    "options": [
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Subhas Chandra Bose",
+      "Sardar Vallabhbhai Patel"
+    ],
+    "correctIndex": 1,
+    "hint": "He hoisted the tricolour on the banks of the River Ravi on 31 December 1929.",
+    "explanation": "Jawaharlal Nehru presided over the December 1929 Lahore Session of the INC, which formalised the demand for Purna Swaraj (Complete Independence).",
+    "source": "UPSC-Prelims GS Paper I (Modern Indian History)"
+  },
+  {
+    "id": "upsc_gs_st_09",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the primary application of the CRISPR-Cas9 technology in biotechnology?",
+    "options": [
+      "Amplifying RNA molecules through thermal cycling",
+      "Precise, targeted editing of DNA sequences in living organisms",
+      "Separating proteins by electric charge",
+      "Measuring atmospheric greenhouse gas concentrations"
+    ],
+    "correctIndex": 1,
+    "hint": "It acts like programmable 'molecular scissors' guided by RNA.",
+    "explanation": "CRISPR-Cas9 is a gene-editing tool that uses a guide RNA to direct the Cas9 enzyme to a specific DNA sequence for targeted cleavage and modification.",
+    "source": "UPSC-Prelims GS Paper I (Science & Technology)"
+  },
+  {
+    "id": "cbse10_eng_drs_10",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Choose the correct determiner to complete the sentence: 'There is very _____ water left in the jug, so we should refill it.'",
+    "options": [
+      "few",
+      "little",
+      "many",
+      "several"
+    ],
+    "correctIndex": 1,
+    "hint": "'Water' is an uncountable noun, and the context indicates scarcity.",
+    "explanation": "'Little' is used with uncountable nouns ('water') to denote a very small or insufficient quantity, whereas 'few', 'many', and 'several' are used with plural countable nouns.",
+    "source": "CBSE Class 10 English Grammar (Determiners)"
+  }
+]

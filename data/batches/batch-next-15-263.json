@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_phy_emwo_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which is the correct Lens Maker's formula for a thin lens of refractive index $n$ placed in air ($n_{\\text{air}} = 1$) with radii of curvature $R_1$ and $R_2$?",
+    "options": [
+      "$\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} + \\frac{1}{R_2}\\right)$",
+      "$\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$",
+      "$\\frac{1}{f} = (n + 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$",
+      "$f = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the sign-convention result for refraction at two spherical surfaces of a thin lens.",
+    "explanation": "The Lens Maker's formula for a thin lens in air is $\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 9 (Ray Optics and Optical Instruments)"
+  },
+  {
+    "id": "neet_phy_ed_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which logic gate is formed when the output of an OR gate is fed into the input of a NOT gate?",
+    "options": [
+      "AND gate",
+      "NAND gate",
+      "NOR gate",
+      "XOR gate"
+    ],
+    "correctIndex": 2,
+    "hint": "NOT + OR gives a universal gate whose Boolean expression is $Y = \\overline{A + B}$.",
+    "explanation": "An OR gate followed by a NOT gate produces a **NOR gate** ($Y = \\overline{A + B}$), which is one of the two universal logic gates.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 14 (Semiconductor Electronics)"
+  },
+  {
+    "id": "neet_phy_elec_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of electric field intensity ($\\vec{E}$)?",
+    "options": [
+      "$\\text{N}\\cdot\\text{C}$",
+      "$\\text{N/C}$",
+      "$\\text{J/C}$",
+      "$\\text{C/m}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Electric field is defined as electrostatic force per unit positive test charge ($\\vec{E} = \\frac{\\vec{F}}{q}$).",
+    "explanation": "Since $\\vec{E} = \\frac{\\vec{F}}{q}$, its SI unit is newton per coulomb ($\\text{N/C}$), which is equivalent to $\\text{V/m}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 1 (Electric Charges and Fields)"
+  },
+  {
+    "id": "neet_phy_emiac_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In a purely inductive alternating-current circuit, what is the phase relationship between the current and the applied voltage?",
+    "options": [
+      "Current leads voltage by $\\frac{\\pi}{2}$",
+      "Current lags behind voltage by $\\frac{\\pi}{2}$",
+      "Current and voltage are in phase",
+      "Current lags behind voltage by $\\pi$"
+    ],
+    "correctIndex": 1,
+    "hint": "In an inductor, self-induced back emf opposes the change in current.",
+    "explanation": "In a purely inductive AC circuit, the current lags behind the applied voltage by a phase angle of $\\frac{\\pi}{2}$ radians ($90^\\circ$).",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 7 (Alternating Current)"
+  },
+  {
+    "id": "neet_phy_grav_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "According to Kepler's Third Law (Law of Periods), how is the orbital time period $T$ of a planet around the Sun related to the semi-major axis $a$ of its elliptical orbit?",
+    "options": [
+      "$T \\propto a$",
+      "$T^2 \\propto a^3$",
+      "$T^3 \\propto a^2$",
+      "$T \\propto a^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "The square of the time period of revolution is proportional to the cube of the semi-major axis.",
+    "explanation": "Kepler's Third Law states that $T^2 \\propto a^3$, where $T$ is the orbital period and $a$ is the semi-major axis of the elliptical orbit.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 7 (Gravitation)"
+  },
+  {
+    "id": "neet_phy_kin_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "For a projectile launched from level ground with a fixed initial speed $u$ (neglecting air resistance), at what angle of projection $\\theta$ is the horizontal range maximum?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Horizontal range is $R = \\frac{u^2 \\sin(2\\theta)}{g}$; maximize $\\sin(2\\theta)$.",
+    "explanation": "Range $R = \\frac{u^2\\sin(2\\theta)}{g}$ is maximum when $\\sin(2\\theta) = 1 \\implies 2\\theta = 90^\\circ \\implies \\theta = 45^\\circ$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 3 (Motion in a Plane)"
+  },
+  {
+    "id": "neet_phy_lom_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "If the net external force acting on an isolated system of particles is zero, which quantity of the system is necessarily conserved?",
+    "options": [
+      "Total kinetic energy",
+      "Total linear momentum",
+      "Total potential energy",
+      "Total speed of each particle"
+    ],
+    "correctIndex": 1,
+    "hint": "Use Newton's Second Law in momentum form: $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{P}}{dt}$.",
+    "explanation": "Since $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{P}}{dt}$, when $\\vec{F}_{\\text{ext}} = \\vec{0}$, the total linear momentum $\\vec{P}$ of the isolated system remains constant.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 4 (Laws of Motion)"
+  },
+  {
+    "id": "neet_phy_mecm_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the magnitude of the magnetic force per unit length between two infinitely long parallel straight wires carrying steady currents $I_1$ and $I_2$, separated by distance $d$ in vacuum?",
+    "options": [
+      "$\\frac{\\mu_0 I_1 I_2}{4\\pi d}$",
+      "$\\frac{\\mu_0 I_1 I_2}{2\\pi d}$",
+      "$\\frac{\\mu_0 I_1 I_2}{2 d}$",
+      "$\\frac{\\mu_0 I_1 I_2}{\\pi d^2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The magnetic field due to wire 1 at wire 2 is $B_1 = \\frac{\\mu_0 I_1}{2\\pi d}$, and force per unit length on wire 2 is $I_2 B_1$.",
+    "explanation": "The magnetic force per unit length between two parallel current-carrying conductors is $f = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$ (attractive if currents are in the same direction, repulsive if opposite).",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 4 (Moving Charges and Magnetism)"
+  },
+  {
+    "id": "neet_phy_msprb_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of angular momentum ($L$)?",
+    "options": [
+      "$\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}$",
+      "$\\text{kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-1}$",
+      "$\\text{kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-2}$",
+      "$\\text{N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\vec{L} = \\vec{r} \\times \\vec{p}$ (distance $\\times$ linear momentum).",
+    "explanation": "Angular momentum $L = r p \\sin\\theta$ has SI unit $\\text{m} \\times (\\text{kg}\\cdot\\text{m}\\cdot\\text{s}^{-1}) = \\text{kg}\\cdot\\text{m}^2\\cdot\\text{s}^{-1}$ (also $\\text{J}\\cdot\\text{s}$).",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 6 (System of Particles and Rotational Motion)"
+  },
+  {
+    "id": "neet_phy_ow_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Two sound waves of frequencies $256\\text{ Hz}$ and $260\\text{ Hz}$ superpose at a point. What is the beat frequency heard?",
+    "options": [
+      "$2\\text{ Hz}$",
+      "$4\\text{ Hz}$",
+      "$8\\text{ Hz}$",
+      "$258\\text{ Hz}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Beat frequency equals $|\\nu_1 - \\nu_2|$.",
+    "explanation": "The beat frequency is $\\nu_{\\text{beat}} = |\\nu_1 - \\nu_2| = |260 - 256| = 4\\text{ Hz}$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 14 (Waves)"
+  },
+  {
+    "id": "neet_phy_pbm_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which physical property of a liquid is primarily responsible for the rise of water in a narrow glass capillary tube?",
+    "options": [
+      "Viscosity",
+      "Surface tension",
+      "Bulk modulus",
+      "Thermal conductivity"
+    ],
+    "correctIndex": 1,
+    "hint": "The capillary rise height is given by $h = \\frac{2S\\cos\\theta}{\\rho g r}$.",
+    "explanation": "Capillary rise occurs because of **surface tension** ($S$) and adhesive forces between water and glass, producing a pressure difference across the curved meniscus.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 9 (Mechanical Properties of Fluids)"
+  },
+  {
+    "id": "neet_phy_tkt_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is Mayer's relation between the molar specific heat capacities $C_P$ and $C_V$ of an ideal gas?",
+    "options": [
+      "$C_P + C_V = R$",
+      "$C_P - C_V = R$",
+      "$\\frac{C_P}{C_V} = R$",
+      "$C_V - C_P = R$"
+    ],
+    "correctIndex": 1,
+    "hint": "At constant pressure, extra heat is needed to perform expansion work $P\\Delta V = R\\Delta T$ per mole.",
+    "explanation": "For $1\\text{ mole}$ of an ideal gas, Mayer's relation is $C_P - C_V = R$, where $R$ is the universal gas constant.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 11 (Thermodynamics)"
+  },
+  {
+    "id": "neet_phy_um_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "How many base (fundamental) physical quantities are defined in the International System of Units (SI)?",
+    "options": [
+      "$3$",
+      "$5$",
+      "$7$",
+      "$9$"
+    ],
+    "correctIndex": 2,
+    "hint": "They are length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity.",
+    "explanation": "The SI system consists of **$7$** base quantities: metre, kilogram, second, ampere, kelvin, mole, and candela.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 1 (Units and Measurements)"
+  },
+  {
+    "id": "neet_phy_wep_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "According to the Work-Energy Theorem, the net work done by all forces acting on a particle equals the change in its:",
+    "options": [
+      "Potential energy",
+      "Kinetic energy",
+      "Linear momentum",
+      "Acceleration"
+    ],
+    "correctIndex": 1,
+    "hint": "Mathematically, $W_{\\text{net}} = K_f - K_i$.",
+    "explanation": "The Work-Energy Theorem states that the change in kinetic energy of a particle is equal to the work done on it by the net force: $\\Delta K = W_{\\text{net}}$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 5 (Work, Energy and Power)"
+  },
+  {
+    "id": "ssc_eng_apdi_12",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Select the correct indirect (reported) speech form of: He said, \"Honesty is the best policy.\"",
+    "options": [
+      "He said that honesty was the best policy.",
+      "He said that honesty is the best policy.",
+      "He said that honesty had been the best policy.",
+      "He says that honesty was the best policy."
+    ],
+    "correctIndex": 1,
+    "hint": "Universal truths, proverbs, and habitual facts do not undergo tense backshift in indirect speech.",
+    "explanation": "Because \"Honesty is the best policy\" is a proverb/universal truth, its present tense remains unchanged in indirect speech: \"He said that honesty is the best policy.\"",
+    "source": "SSC-CGL English — Direct & Indirect Speech"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-bio-ge-400-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: In a population in Hardy–Weinberg equilibrium, if the frequency of the recessive allele ($q$) is $0.3$, the frequency of heterozygous carriers ($2pq$) is $0.42$.\nStatement-II: Down's syndrome is caused by trisomy of chromosome $21$, resulting in a total of $47$ chromosomes in affected individuals.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $p + q = 1$ to find $p = 0.7$ and compute $2pq$; recall the chromosomal basis of Down's syndrome.",
+    "explanation": "Since $q = 0.3$, $p = 1 - 0.3 = 0.7$, so heterozygote frequency $2pq = 2(0.7)(0.3) = 0.42$ (Statement-I is true). Down's syndrome arises from an extra copy of chromosome $21$ ($2n + 1 = 47$, Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-hp-400-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Hormone) with List-II (Primary physiological action):\nList-I:\n(A) Melatonin (pineal gland)\n(B) Parathyroid hormone (PTH)\n(C) Oxytocin\n(D) Aldosterone\nList-II:\n(I) Hypercalcemic hormone that increases blood $\\text{Ca}^{2+}$ levels\n(II) Stimulates $\\text{Na}^+$ and water reabsorption and $\\text{K}^+$ excretion in renal tubules\n(III) Regulates the $24$-hour diurnal (sleep–wake) rhythm of the body\n(IV) Stimulates vigorous uterine contractions during childbirth and milk ejection",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match pineal, parathyroid, neurohypophyseal, and adrenal cortical hormones to their target actions.",
+    "explanation": "Melatonin regulates circadian sleep–wake cycles (III); PTH raises blood calcium (I); oxytocin drives parturition and milk ejection (IV); and aldosterone acts on renal tubules for $\\text{Na}^+$ reabsorption (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-mbi-400-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a eukaryotic transcription unit, the DNA **coding strand** has the sequence `5'-ATGCGATCGTAG-3'`. What is the nucleotide sequence of the mRNA transcribed from the complementary template strand?",
+    "options": [
+      "`5'-AUGCGAUCGUAG-3'`",
+      "`5'-UACGCUAGCAUC-3'`",
+      "`3'-AUGCGAUCGUAG-5'`",
+      "`5'-GAUGCUAUCGUA-3'`"
+    ],
+    "correctIndex": 0,
+    "hint": "The mRNA transcript has the same $5' \\rightarrow 3'$ sequence as the coding strand, except `U` replaces `T`.",
+    "explanation": "Because the template strand is complementary to the coding strand and RNA polymerase synthesizes mRNA in the $5' \\rightarrow 3'$ direction complementary to the template, the resulting mRNA matches the coding strand with `U` in place of `T`: `5'-AUGCGAUCGUAG-3'`.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-php-400-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "In the $\\text{C}_4$ (Hatch and Slack) pathway, how many additional $\\text{ATP}$ molecules (compared to the $\\text{C}_3$ cycle) are consumed per $\\text{CO}_2$ fixed to regenerate PEP from pyruvate in mesophyll cells, and what is the total $\\text{ATP}$ and $\\text{NADPH}$ requirement per glucose molecule synthesized?",
+    "options": [
+      "$2$ additional $\\text{ATP}$ per $\\text{CO}_2$; $30\\text{ ATP}$ and $12\\text{ NADPH}$ per glucose",
+      "$1$ additional $\\text{ATP}$ per $\\text{CO}_2$; $24\\text{ ATP}$ and $12\\text{ NADPH}$ per glucose",
+      "$2$ additional $\\text{ATP}$ per $\\text{CO}_2$; $18\\text{ ATP}$ and $12\\text{ NADPH}$ per glucose",
+      "$3$ additional $\\text{ATP}$ per $\\text{CO}_2$; $36\\text{ ATP}$ and $18\\text{ NADPH}$ per glucose"
+    ],
+    "correctIndex": 0,
+    "hint": "Converting pyruvate back to PEP costs $2$ ATP equivalents per $\\text{CO}_2$, on top of the $3$ ATP + $2$ NADPH of the Calvin cycle.",
+    "explanation": "Regenerating PEP from pyruvate in mesophyll cells requires $2$ extra ATP per $\\text{CO}_2$ fixed, bringing the total to $3 + 2 = 5\\text{ ATP}$ and $2\\text{ NADPH}$ per $\\text{CO}_2$. For $1$ glucose ($6\\text{ CO}_2$), $\\text{C}_4$ plants consume $6 \\times 5 = 30\\text{ ATP}$ and $6 \\times 2 = 12\\text{ NADPH}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ppg-400-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Plant growth regulator) with List-II (Characteristic physiological effect):\nList-I:\n(A) Auxin (IAA)\n(B) Gibberellin ($\\text{GA}_3$)\n(C) Cytokinin\n(D) Abscisic acid (ABA)\nList-II:\n(I) Promotes bolting in rosette plants and internode elongation in sugarcane\n(II) Stress hormone; induces stomatal closure and seed dormancy\n(III) Causes apical dominance and initiates rooting in stem cuttings\n(IV) Counteracts apical dominance and delays leaf senescence",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match each of the four major phytohormones with its hallmark NCERT physiological role.",
+    "explanation": "Auxin promotes apical dominance and rooting (III); gibberellins promote bolting and stem elongation (I); cytokinins promote lateral shoot growth and delay senescence (IV); and ABA mediates stress responses like stomatal closure (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-rep-400-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a typical $7$-celled, $8$-nucleate mature angiosperm embryo sac (*Polygonum* type), how are the $8$ nuclei distributed across the micropylar, central, and chalazal regions?",
+    "options": [
+      "$3$ nuclei in the egg apparatus (micropylar), $2$ polar nuclei in the central cell, and $3$ nuclei in antipodal cells (chalazal)",
+      "$2$ nuclei in the egg apparatus, $3$ polar nuclei in the central cell, and $3$ antipodal nuclei",
+      "$3$ nuclei in the egg apparatus, $1$ nucleus in the central cell, and $4$ antipodal nuclei",
+      "$1$ nucleus in the egg apparatus, $2$ polar nuclei in the central cell, and $5$ antipodal nuclei"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the egg cell + $2$ synergids at the micropylar end, polar nuclei in the central cell, and antipodals at the chalazal end.",
+    "explanation": "A mature embryo sac has $3$ cells ($1$ egg + $2$ synergids, $3$ nuclei) at the micropylar end, $1$ central cell containing $2$ polar nuclei, and $3$ antipodal cells ($3$ nuclei) at the chalazal end—totalling $7$ cells and $8$ nuclei.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-soap-400-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: In a transverse section of a dicot root, endodermal cells show suberin thickenings called Casparian strips on their radial and tangential walls. What is the primary physiological role of the Casparian strip?",
+    "options": [
+      "It blocks apoplastic water movement at the endodermis, forcing selective symplastic entry across the plasma membrane into the vascular cylinder",
+      "It facilitates rapid gaseous diffusion between the root cortex and soil air",
+      "It stores starch grains exclusively in the outer epiblema",
+      "It converts radial vascular bundles into conjoint collateral bundles"
+    ],
+    "correctIndex": 0,
+    "hint": "Suberin is water-impermeable and forces water/minerals to pass through living endodermal protoplasts.",
+    "explanation": "Because suberin in the Casparian strip is impervious to water, it blocks passive apoplastic flow between cell walls at the endodermis, ensuring water and mineral ions enter the stele selectively through the symplast.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-bpc-400-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "During qualitative inorganic salt analysis, adding dilute $\\text{H}_2\\text{SO}_4$ to a white salt produces brisk effervescence of a colourless, odourless gas that turns lime water milky; passing excess gas clears the milkiness. Identify the anion and the soluble product formed in excess gas.",
+    "options": [
+      "$\\text{CO}_3^{2-}$ (carbonate); soluble $\\text{Ca(HCO}_3)_2$",
+      "$\\text{SO}_3^{2-}$ (sulphite); insoluble $\\text{CaSO}_4$",
+      "$\\text{S}^{2-}$ (sulphide); black $\\text{CaS}$",
+      "$\\text{NO}_2^-$ (nitrite); brown $\\text{NO}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "The colourless, odourless gas is $\\text{CO}_2$, which forms $\\text{CaCO}_3$ initially and $\\text{Ca(HCO}_3)_2$ in excess.",
+    "explanation": "Carbonate salts react with dilute $\\text{H}_2\\text{SO}_4$ to evolve $\\text{CO}_2$, turning lime water milky via $\\text{CaCO}_3(s)$; excess $\\text{CO}_2$ converts insoluble $\\text{CaCO}_3$ into soluble calcium bicarbonate, $\\text{Ca(HCO}_3)_2$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cb-400-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Using Molecular Orbital Theory (MOT), what are the bond orders and magnetic behaviours of $\\text{N}_2$, $\\text{O}_2$, and $\\text{O}_2^{2-}$ respectively?",
+    "options": [
+      "$\\text{N}_2$: $3.0$ (diamagnetic); $\\text{O}_2$: $2.0$ (paramagnetic); $\\text{O}_2^{2-}$: $1.0$ (diamagnetic)",
+      "$\\text{N}_2$: $3.0$ (paramagnetic); $\\text{O}_2$: $2.0$ (diamagnetic); $\\text{O}_2^{2-}$: $1.5$ (paramagnetic)",
+      "$\\text{N}_2$: $2.5$ (diamagnetic); $\\text{O}_2$: $2.0$ (paramagnetic); $\\text{O}_2^{2-}$: $2.0$ (diamagnetic)",
+      "$\\text{N}_2$: $3.0$ (diamagnetic); $\\text{O}_2$: $1.5$ (paramagnetic); $\\text{O}_2^{2-}$: $1.0$ (paramagnetic)"
+    ],
+    "correctIndex": 0,
+    "hint": "Count electrons ($14$, $16$, $18$) and note that adding $2$ electrons to $\\text{O}_2$ fills both $\\pi^*_{2p}$ orbitals.",
+    "explanation": "$\\text{N}_2$ ($14e^-$) has bond order $3.0$ with all electrons paired (diamagnetic). $\\text{O}_2$ ($16e^-$) has $2$ unpaired electrons in $\\pi^*_{2p}$ with bond order $2.0$ (paramagnetic). $\\text{O}_2^{2-}$ ($18e^-$) fills $\\pi^*_{2p}$ completely, giving bond order $\\frac{10 - 8}{2} = 1.0$ and diamagnetism.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ck-400-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: A catalyst increases the rate of a chemical reaction by providing an alternative pathway with a lower activation energy ($E_a$), without changing the enthalpy change ($\\Delta H$) or Gibbs energy change ($\\Delta G$).\nStatement-II: A catalyst accelerates both forward and reverse reactions to the same extent, allowing equilibrium to be reached faster without altering the equilibrium constant ($K_{\\text{eq}}$).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how a catalyst modifies the reaction energy profile and equilibrium attainment.",
+    "explanation": "A catalyst lowers $E_a$ for both forward and backward steps equally while leaving thermodynamic state functions ($\\Delta H, \\Delta G$) and $K_{\\text{eq}}$ unchanged. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ct-400-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Thermodynamic concept / relation) with List-II (Example / Formula):\nList-I:\n(A) Intensive property\n(B) Extensive property\n(C) Relation between $\\Delta H$ and $\\Delta U$ for an ideal-gas reaction\n(D) Relation between $\\Delta G^\\circ$ and equilibrium constant $K$\nList-II:\n(I) Mass, volume, enthalpy, internal energy\n(II) $\\Delta G^\\circ = -RT\\ln K$\n(III) Temperature, density, molar heat capacity\n(IV) $\\Delta H = \\Delta U + \\Delta n_g RT$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish size-independent (intensive) from size-dependent (extensive) properties and recall standard $\\Delta H, \\Delta G^\\circ$ equations.",
+    "explanation": "Temperature and density are intensive (III); mass, volume, and enthalpy are extensive (I); $\\Delta H = \\Delta U + \\Delta n_g RT$ (IV); and $\\Delta G^\\circ = -RT\\ln K$ (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cc-400-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "An octahedral complex $[\\text{Ma}_4\\text{b}_2]$ (such as $[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]^+$) exhibits geometrical isomerism. How are its *cis* and *trans* isomers distinguished, and which isomer is optically active?",
+    "options": [
+      "In *cis*, the two $\\text{b}$ ligands are at $90^\\circ$, whereas in *trans* they are at $180^\\circ$; neither isomer is optically active",
+      "In *cis*, the two $\\text{b}$ ligands are at $180^\\circ$, and the *cis* isomer is optically active",
+      "Both *cis* and *trans* isomers are optically active and form enantiomeric pairs",
+      "Only the *trans* isomer is optically active because it lacks a centre of symmetry"
+    ],
+    "correctIndex": 0,
+    "hint": "Check for a plane of symmetry in both *cis*-$[\\text{Ma}_4\\text{b}_2]$ and *trans*-$[\\text{Ma}_4\\text{b}_2]$.",
+    "explanation": "In *cis*-$[\\text{Ma}_4\\text{b}_2]$ the two $\\text{b}$ ligands occupy adjacent ($90^\\circ$) positions, while in *trans* they are opposite ($180^\\circ$). Both geometrical isomers possess planes of symmetry, so neither is optically active.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-hon-400-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Organic identification test) with List-II (Positive observation / substrate):\nList-I:\n(A) Lucas test ($\\text{conc. HCl} + \\text{anhydrous ZnCl}_2$)\n(B) Iodoform test ($\\text{I}_2 + \\text{NaOH}$)\n(C) Carbylamine test ($\\text{CHCl}_3 + \\text{alc. KOH}$)\n(D) Neutral $\\text{FeCl}_3$ test\nList-II:\n(I) Yellow precipitate of $\\text{CHI}_3$ with $\\text{CH}_3\\text{CO–}$ or $\\text{CH}_3\\text{CH(OH)–}$ groups\n(II) Violet colouration with phenol\n(III) Immediate turbidity with $3^\\circ$ alcohols; turbidity in $\\sim 5\\text{ min}$ with $2^\\circ$ alcohols\n(IV) Foul-smelling isocyanide formed exclusively by $1^\\circ$ amines",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match the classic NCERT functional-group tests for alcohols, methyl ketones, primary amines, and phenols.",
+    "explanation": "Lucas test distinguishes $1^\\circ, 2^\\circ, 3^\\circ$ alcohols (III); iodoform gives yellow $\\text{CHI}_3$ (I); carbylamine detects $1^\\circ$ amines via foul-smelling isocyanides (IV); and neutral $\\text{FeCl}_3$ gives a violet colour with phenol (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ocph-400-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case Study: $2$-Methylbut-$2$-ene ($(\\text{CH}_3)_2\\text{C}=\\text{CHCH}_3$) undergoes hydroboration–oxidation ($\\text{B}_2\\text{H}_6/\\text{THF}$ followed by $\\text{H}_2\\text{O}_2/\\text{OH}^-$). What is the major alcohol product formed and the regioselectivity of the reaction?",
+    "options": [
+      "$3$-methylbutan-$2$-ol (anti-Markovnikov *syn*-addition of $\\text{H}_2\\text{O}$)",
+      "$2$-methylbutan-$2$-ol (Markovnikov addition of $\\text{H}_2\\text{O}$)",
+      "$2$-methylbutan-$1$-ol (rearranged product)",
+      "$3$-methylbutan-$2$-one (oxidation product)"
+    ],
+    "correctIndex": 0,
+    "hint": "In hydroboration–oxidation, $-\\text{OH}$ attaches to the less substituted alkene carbon without carbocation rearrangement.",
+    "explanation": "Hydroboration–oxidation proceeds via *syn* anti-Markovnikov addition of $\\text{H}_2\\text{O}$ across the double bond, placing $-\\text{OH}$ on the less substituted $\\text{C}3$ carbon of $2$-methylbut-$2$-ene to yield $3$-methylbutan-$2$-ol.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-pdf-400-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: Zinc ($\\text{Zn}$), cadmium ($\\text{Cd}$), and mercury ($\\text{Hg}$) are not regarded as true transition elements because neither their ground-state atoms nor their common $+2$ ions possess an incompletely filled $d$-subshell.\nStatement-II: Among halogens, the bond dissociation enthalpy follows the order $\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2$, as $\\text{F}_2$ has a weaker bond than $\\text{Cl}_2$ and $\\text{Br}_2$ due to strong lone-pair–lone-pair repulsion across the short $\\text{F–F}$ bond.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the $d^{10}$ configuration of Group 12 elements and the anomalous $\\text{F–F}$ bond enthalpy.",
+    "explanation": "$\\text{Zn}, \\text{Cd}, \\text{Hg}$ have filled $d^{10}$ configurations in both $0$ and $+2$ states (Statement-I is true), and compact $\\text{F}_2$ suffers strong inter-electronic lone-pair repulsion, lowering its bond dissociation enthalpy below $\\text{Cl}_2$ and $\\text{Br}_2$ (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

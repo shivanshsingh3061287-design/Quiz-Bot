@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_phy_kin_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A ball is thrown vertically upwards with a velocity of $20\\text{ m/s}$ from the ground. Taking $g = 10\\text{ m/s}^2$, what is the maximum height reached by the ball?",
+    "options": [
+      "$10\\text{ m}$",
+      "$20\\text{ m}$",
+      "$40\\text{ m}$",
+      "$80\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v^2 = u^2 - 2gh$ with $v = 0$ at the highest point.",
+    "explanation": "At maximum height, final velocity $v = 0$. Using $v^2 = u^2 - 2gH$, we get $H = \\frac{u^2}{2g} = \\frac{20^2}{2 \\times 10} = \\frac{400}{20} = 20\\text{ m}$.",
+    "source": "NCERT Class 11 Physics — Motion in a Straight Line"
+  },
+  {
+    "id": "neet_phy_lm_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A block of mass $5\\text{ kg}$ rests on a rough horizontal surface with coefficient of static friction $\\mu_s = 0.4$. Taking $g = 10\\text{ m/s}^2$, what is the maximum static friction force that can act on the block?",
+    "options": [
+      "$2\\text{ N}$",
+      "$10\\text{ N}$",
+      "$20\\text{ N}$",
+      "$50\\text{ N}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $f_{s,\\max} = \\mu_s N = \\mu_s mg$.",
+    "explanation": "Normal reaction $N = mg = 5 \\times 10 = 50\\text{ N}$. Maximum static friction $f_{s,\\max} = \\mu_s N = 0.4 \\times 50 = 20\\text{ N}$.",
+    "source": "NCERT Class 11 Physics — Laws of Motion"
+  },
+  {
+    "id": "neet_phy_mecm_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the magnitude of the magnetic field at the centre of a circular coil of radius $R$ carrying current $I$ and having $N$ closely wound turns?",
+    "options": [
+      "$\\frac{\\mu_0 N I}{2R}$",
+      "$\\frac{\\mu_0 N I}{2\\pi R}$",
+      "$\\frac{\\mu_0 I}{2R}$",
+      "$\\frac{\\mu_0 N I}{4\\pi R}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For a single circular loop ($N = 1$), the field at the centre is $\\frac{\\mu_0 I}{2R}$.",
+    "explanation": "By the Biot-Savart law, the magnetic field at the centre of a circular coil of $N$ turns and radius $R$ carrying current $I$ is $B = \\frac{\\mu_0 N I}{2R}$.",
+    "source": "NCERT Class 12 Physics — Moving Charges and Magnetism"
+  },
+  {
+    "id": "neet_phy_msprb_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the moment of inertia of a uniform solid sphere of mass $M$ and radius $R$ about an axis passing through its diameter?",
+    "options": [
+      "$\\frac{1}{2}MR^2$",
+      "$\\frac{2}{5}MR^2$",
+      "$\\frac{2}{3}MR^2$",
+      "$MR^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\frac{2}{3}MR^2$ is for a hollow spherical shell, whereas a solid sphere has mass concentrated closer to the centre.",
+    "explanation": "The moment of inertia of a uniform solid sphere of mass $M$ and radius $R$ about any diameter is $I = \\frac{2}{5}MR^2$.",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "neet_phy_ow_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the time period $T$ of a simple pendulum of length $L$ for small oscillations where the acceleration due to gravity is $g$?",
+    "options": [
+      "$2\\pi\\sqrt{\\frac{g}{L}}$",
+      "$2\\pi\\sqrt{\\frac{L}{g}}$",
+      "$\\frac{1}{2\\pi}\\sqrt{\\frac{L}{g}}$",
+      "$\\pi\\sqrt{\\frac{L}{g}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the dimensions: $\\sqrt{\\frac{L}{g}}$ has dimensions of time.",
+    "explanation": "For small angular displacements, the time period of a simple pendulum is $T = 2\\pi\\sqrt{\\frac{L}{g}}$.",
+    "source": "NCERT Class 11 Physics — Oscillations"
+  },
+  {
+    "id": "neet_phy_pbm_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to Bernoulli's principle for an ideal, incompressible, non-viscous fluid in steady streamline flow, which quantity remains constant along a streamline?",
+    "options": [
+      "$P + \\rho v^2 + \\rho g h$",
+      "$P + \\frac{1}{2}\\rho v^2 + \\rho g h$",
+      "$P - \\frac{1}{2}\\rho v^2 + \\rho g h$",
+      "$\\frac{1}{2}\\rho v^2 - \\rho g h$"
+    ],
+    "correctIndex": 1,
+    "hint": "It represents the sum of pressure energy, kinetic energy, and potential energy per unit volume.",
+    "explanation": "Bernoulli's equation states that along a streamline, $P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{constant}$.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  },
+  {
+    "id": "neet_phy_tkt_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the efficiency ($\\eta$) of a Carnot engine operating between a hot reservoir at $T_1 = 600\\text{ K}$ and a cold reservoir at $T_2 = 300\\text{ K}$?",
+    "options": [
+      "$25\\%$",
+      "$33.3\\%$",
+      "$50\\%$",
+      "$75\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\eta = 1 - \\frac{T_2}{T_1}$.",
+    "explanation": "The Carnot efficiency is $\\eta = 1 - \\frac{T_2}{T_1} = 1 - \\frac{300}{600} = 1 - 0.5 = 0.5$, which is $50\\%$.",
+    "source": "NCERT Class 11 Physics — Thermodynamics"
+  },
+  {
+    "id": "neet_phy_um_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which of the following pairs of physical quantities has the SAME dimensional formula?",
+    "options": [
+      "Force and Pressure",
+      "Work and Torque",
+      "Momentum and Energy",
+      "Power and Work"
+    ],
+    "correctIndex": 1,
+    "hint": "Both quantities in the correct pair have dimensions $[\\text{M L}^2 \\text{T}^{-2}]$.",
+    "explanation": "Work ($F \\cdot d$) and Torque ($r \\times F$) both have the dimensional formula $[\\text{M L}^2 \\text{T}^{-2}]$.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "neet_phy_wep_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "An electric motor lifts a $100\\text{ kg}$ load vertically to a height of $10\\text{ m}$ in $5\\text{ s}$. Taking $g = 10\\text{ m/s}^2$, what is the average power delivered by the motor?",
+    "options": [
+      "$500\\text{ W}$",
+      "$1000\\text{ W}$",
+      "$2000\\text{ W}$",
+      "$5000\\text{ W}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Power $= \\frac{\\text{Work done}}{\\text{Time}} = \\frac{mgh}{t}$.",
+    "explanation": "Work done $W = mgh = 100 \\times 10 \\times 10 = 10000\\text{ J}$. Average power $P = \\frac{W}{t} = \\frac{10000\\text{ J}}{5\\text{ s}} = 2000\\text{ W}$.",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "ssc_eng_apdi_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Select the option that expresses the given sentence in passive voice:\n\"Someone has stolen my bicycle.\"",
+    "options": [
+      "My bicycle was stolen by someone.",
+      "My bicycle has been stolen.",
+      "My bicycle had been stolen.",
+      "My bicycle is being stolen."
+    ],
+    "correctIndex": 1,
+    "hint": "Present perfect active ('has stolen') converts to 'has/have been + past participle', and vague agents like 'someone' are usually omitted.",
+    "explanation": "In passive voice, present perfect tense ('has stolen') becomes 'has been stolen'. Indefinite agents like 'someone' are omitted when the agent is unknown or unimportant.",
+    "source": "SSC-CGL English Comprehension — Active and Passive Voice"
+  },
+  {
+    "id": "ssc_eng_essi_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 25,
+    "question": "Identify the segment in the sentence that contains a grammatical error:\n\"No sooner did the train arrive at the station than the passengers rush towards the doors.\"",
+    "options": [
+      "No sooner did",
+      "the train arrive at the station",
+      "than the passengers rush",
+      "towards the doors"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the tense consistency between the first clause ('did ... arrive') and the second clause.",
+    "explanation": "Because the sentence describes a past event ('did the train arrive'), the verb in the 'than' clause must also be in the simple past tense ('rushed' instead of 'rush').",
+    "source": "SSC-CGL English Comprehension — Error Spotting"
+  },
+  {
+    "id": "ssc_eng_iowc_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Select the most appropriate meaning of the idiom: **'To bite the bullet'**.",
+    "options": [
+      "To eat very quickly",
+      "To face a difficult or unpleasant situation with courage and determination",
+      "To start a heated argument",
+      "To give up easily"
+    ],
+    "correctIndex": 1,
+    "hint": "It originates from wounded soldiers enduring painful procedures without anaesthesia.",
+    "explanation": "'To bite the bullet' means to accept and face a difficult, painful, or unpleasant situation bravely and without complaining.",
+    "source": "SSC-CGL English Comprehension — Idioms and Phrases"
+  },
+  {
+    "id": "ssc_ga_gs_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which blood group is known as the 'universal donor' for red blood cell transfusions because its RBCs lack A, B, and Rh antigens?",
+    "options": [
+      "AB+",
+      "AB-",
+      "O-",
+      "A+"
+    ],
+    "correctIndex": 2,
+    "hint": "Absence of A, B, and Rh(D) antigens prevents agglutination by recipient antibodies.",
+    "explanation": "O-negative ($\\text{O}^-$) red blood cells lack A, B, and Rh(D) antigens on their surface, making $\\text{O}^-$ the universal red blood cell donor.",
+    "source": "SSC-CGL General Awareness — General Science (Biology)"
+  },
+  {
+    "id": "ssc_ga_ge_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which is the largest freshwater lake in India (located in Jammu & Kashmir)?",
+    "options": [
+      "Chilika Lake",
+      "Wular Lake",
+      "Sambhar Lake",
+      "Loktak Lake"
+    ],
+    "correctIndex": 1,
+    "hint": "Chilika is a brackish water lagoon and Sambhar is an inland saltwater lake.",
+    "explanation": "Wular Lake, located in Bandipora district of Jammu & Kashmir and fed by the Jhelum River, is the largest freshwater lake in India.",
+    "source": "SSC-CGL General Awareness — Indian Geography"
+  },
+  {
+    "id": "ssc_ga_hc_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Who was the founder of the Maurya Empire in ancient India?",
+    "options": [
+      "Ashoka",
+      "Bindusara",
+      "Chandragupta Maurya",
+      "Samudragupta"
+    ],
+    "correctIndex": 2,
+    "hint": "He overthrew the Nanda dynasty with the guidance of Chanakya (Kautilya).",
+    "explanation": "Chandragupta Maurya founded the Maurya Empire around 321 BCE after overthrowing the Nanda dynasty, with the mentorship of Kautilya (Chanakya).",
+    "source": "SSC-CGL General Awareness — Ancient Indian History"
+  }
+]

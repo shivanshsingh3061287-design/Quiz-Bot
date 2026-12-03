@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c12_p_mcm_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the magnitude of the magnetic force on a charge $q$ moving with velocity $\\vec{v}$ at an angle $\\theta$ to a uniform magnetic field $\\vec{B}$?",
+    "options": [
+      "$qvB\\cos\\theta$",
+      "$qvB\\sin\\theta$",
+      "$\\frac{qvB}{\\sin\\theta}$",
+      "$qB\\sin\\theta$"
+    ],
+    "correctIndex": 1,
+    "hint": "The magnetic Lorentz force is given by the cross product $\\vec{F} = q(\\vec{v} \\times \\vec{B})$.",
+    "explanation": "Since $\\vec{F} = q(\\vec{v} \\times \\vec{B})$, the magnitude of the magnetic force is $F = qvB\\sin\\theta$, which is zero when the charge moves parallel or anti-parallel to $\\vec{B}$ ($\\theta = 0^\\circ$ or $180^\\circ$).",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_nuc_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "How does the radius $R$ of an atomic nucleus vary with its mass number $A$?",
+    "options": [
+      "$R \\propto A$",
+      "$R \\propto A^{1/2}$",
+      "$R \\propto A^{1/3}$",
+      "$R \\propto A^{2/3}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Nuclear volume ($\\frac{4}{3}\\pi R^3$) is directly proportional to the mass number $A$.",
+    "explanation": "The empirical formula for nuclear radius is $R = R_0 A^{1/3}$ (where $R_0 \\approx 1.2 \\times 10^{-15}\\text{ m}$), which implies nuclear density is approximately constant and independent of $A$.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ro_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "For total internal reflection (TIR) to occur, light must travel from:",
+    "options": [
+      "An optically rarer medium to a denser medium at any angle of incidence",
+      "An optically denser medium to a rarer medium at an angle of incidence greater than the critical angle",
+      "An optically denser medium to a rarer medium at an angle of incidence less than the critical angle",
+      "An optically rarer medium to a denser medium at an angle of incidence equal to $90^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "TIR requires the refracted ray to bend away from the normal and exceed $90^\\circ$.",
+    "explanation": "Total internal reflection occurs when two conditions are met: (1) light travels from an optically denser medium to a rarer medium, and (2) the angle of incidence in the denser medium exceeds the critical angle ($i > i_c$).",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_semi_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which type of dopant impurity is added to pure silicon (Group 14) to form an $n$-type extrinsic semiconductor?",
+    "options": [
+      "Trivalent impurity (Group 13, such as Boron)",
+      "Pentavalent impurity (Group 15, such as Phosphorus)",
+      "Divalent impurity (Group 12, such as Zinc)",
+      "Noble gas impurity (Group 18, such as Argon)"
+    ],
+    "correctIndex": 1,
+    "hint": "An $n$-type semiconductor has extra free electrons (negative charge carriers) donated by the impurity atom.",
+    "explanation": "Doping pure silicon (tetravalent) with a pentavalent impurity (Group 15 elements such as P, As, or Sb) provides one extra free electron per dopant atom, creating an $n$-type semiconductor where electrons are the majority carriers.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_wo_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In Young's double-slit experiment (YDSE) using monochromatic light of wavelength $\\lambda$, if the slit separation is $d$ and the screen is at distance $D$ ($D \\gg d$), what is the fringe width $\\beta$?",
+    "options": [
+      "$\\beta = \\frac{\\lambda d}{D}$",
+      "$\\beta = \\frac{\\lambda D}{d}$",
+      "$\\beta = \\frac{dD}{\\lambda}$",
+      "$\\beta = \\frac{D}{2\\lambda d}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Fringe width increases when wavelength $\\lambda$ or screen distance $D$ increases, and decreases when slit separation $d$ increases.",
+    "explanation": "In Young's double-slit experiment, the distance between two successive bright (or dark) fringes is the fringe width $\\beta = \\frac{\\lambda D}{d}$.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c9_s_am_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What does the Law of Conservation of Mass state about a chemical reaction?",
+    "options": [
+      "Total mass of products is always greater than that of reactants",
+      "Mass can neither be created nor destroyed in a chemical reaction",
+      "Mass is always lost as heat during a chemical reaction",
+      "Total mass depends only on the volume of the container"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare the total mass of reactants before the reaction with the total mass of products after the reaction in a closed vessel.",
+    "explanation": "Proposed by Antoine Lavoisier, the Law of Conservation of Mass states that mass can neither be created nor destroyed in a chemical reaction; the total mass of reactants equals the total mass of products.",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_s_flm_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the SI unit of force, defined as the force that produces an acceleration of $1\\text{ m/s}^2$ in an object of mass $1\\text{ kg}$?",
+    "options": [
+      "Joule ($\\text{J}$)",
+      "Newton ($\\text{N}$)",
+      "Pascal ($\\text{Pa}$)",
+      "Watt ($\\text{W}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "It is named after Sir Isaac Newton ($1\\text{ N} = 1\\text{ kg}\\cdot\\text{m/s}^2$).",
+    "explanation": "From Newton's Second Law ($F = ma$), the SI unit of force is $\\text{kg}\\cdot\\text{m/s}^2$, which is called the Newton ($\\text{N}$).",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_s_gr_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "An object has a mass of $60\\text{ kg}$ on the surface of the Earth. What will its mass be on the surface of the Moon?",
+    "options": [
+      "$10\\text{ kg}$",
+      "$60\\text{ kg}$",
+      "$360\\text{ kg}$",
+      "$0\\text{ kg}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish carefully between mass (amount of matter) and weight (gravitational force).",
+    "explanation": "Mass is a measure of the inertia (quantity of matter) of an object and remains constant everywhere in the universe. Therefore, its mass on the Moon is still $60\\text{ kg}$ (even though its weight becomes $\\frac{1}{6}$th of its weight on Earth).",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_s_ifr_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which of the following is a Kharif crop grown during the rainy season (June to October) in India?",
+    "options": [
+      "Wheat",
+      "Gram",
+      "Paddy (Rice)",
+      "Mustard"
+    ],
+    "correctIndex": 2,
+    "hint": "Wheat, gram, and mustard are Rabi (winter) crops.",
+    "explanation": "Kharif crops are grown in the rainy season from June to October and include paddy (rice), soyabean, pigeon pea, maize, cotton, green gram, and black gram. Wheat, gram, and mustard are Rabi crops.",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_s_mot_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What physical quantity is represented by the slope of a velocity-time ($v$-$t$) graph?",
+    "options": [
+      "Displacement",
+      "Acceleration",
+      "Distance travelled",
+      "Speed"
+    ],
+    "correctIndex": 1,
+    "hint": "Slope equals $\\frac{\\Delta v}{\\Delta t}$ (rate of change of velocity).",
+    "explanation": "The slope of a velocity-time graph gives $\\frac{\\Delta v}{\\Delta t}$, which is the acceleration of the moving object. (The area under the $v$-$t$ graph gives displacement.)",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_s_snd_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Through which of the following can sound waves NOT travel?",
+    "options": [
+      "Steel",
+      "Water",
+      "Air",
+      "Vacuum"
+    ],
+    "correctIndex": 3,
+    "hint": "Sound is a mechanical wave that requires a material medium for propagation.",
+    "explanation": "Sound is a mechanical wave and needs a material medium (solid, liquid, or gas) to propagate. It cannot travel through a vacuum.",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_s_sa_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "According to the Bohr-Bury $2n^2$ rule, what is the maximum number of electrons that can be accommodated in the $M$-shell ($n = 3$) of an atom?",
+    "options": [
+      "$2$",
+      "$8$",
+      "$18$",
+      "$32$"
+    ],
+    "correctIndex": 2,
+    "hint": "Substitute $n = 3$ into $2n^2$.",
+    "explanation": "For the $M$-shell, $n = 3$. Using the formula $2n^2$, the maximum number of electrons is $2 \\times 3^2 = 2 \\times 9 = 18$.",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_s_ful_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which cell organelle contains powerful digestive enzymes capable of breaking down organic material and is known as the 'suicide bag' of a cell?",
+    "options": [
+      "Ribosome",
+      "Lysosome",
+      "Plastid",
+      "Golgi apparatus"
+    ],
+    "correctIndex": 1,
+    "hint": "When the cell gets damaged, this organelle may burst and its enzymes digest its own cell.",
+    "explanation": "Lysosomes are membrane-bound sacs filled with digestive enzymes made by the RER. During cellular disturbance or damage, lysosomes may burst and digest their own cell, earning them the name 'suicide bags' of a cell.",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_s_tis_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which complex permanent tissue in plants is primarily responsible for transporting water and minerals vertically from the roots to the rest of the plant?",
+    "options": [
+      "Phloem",
+      "Xylem",
+      "Parenchyma",
+      "Collenchyma"
+    ],
+    "correctIndex": 1,
+    "hint": "Phloem transports food from leaves; this tissue transports water and minerals.",
+    "explanation": "Xylem consists of tracheids, vessels, xylem parenchyma, and xylem fibres, and is responsible for the upward transport of water and minerals from roots to aerial parts.",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_s_we_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the commercial unit of electrical energy, equal to $3.6 \\times 10^6\\text{ J}$?",
+    "options": [
+      "Watt ($\\text{W}$)",
+      "Kilowatt-hour ($\\text{kWh}$)",
+      "Joule ($\\text{J}$)",
+      "Newton-metre ($\\text{N}\\cdot\\text{m}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Calculate $1000\\text{ W} \\times 3600\\text{ s}$.",
+    "explanation": "One kilowatt-hour ($1\\text{ kWh}$) is the energy used in one hour at the rate of $1000\\text{ J/s}$ ($1\\text{ kW}$): $1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J}$.",
+    "source": "NCERT Science Class 9 (pattern-based)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_chem_hh_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which of the following alkyl halides undergoes an $\\text{S}_\\text{N}1$ reaction fastest?",
+    "options": [
+      "$\\text{CH}_3\\text{Cl}$",
+      "$\\text{CH}_3\\text{CH}_2\\text{Cl}$",
+      "$(\\text{CH}_3)_2\\text{CHCl}$",
+      "$(\\text{CH}_3)_3\\text{CCl}$"
+    ],
+    "correctIndex": 3,
+    "hint": "The rate of an $\\text{S}_\\text{N}1$ reaction depends on the stability of the intermediate carbocation formed.",
+    "explanation": "In $\\text{S}_\\text{N}1$ reactions, reactivity increases with the stability of the carbocation intermediate ($3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$). Therefore, the tertiary halide $(\\text{CH}_3)_3\\text{CCl}$ reacts fastest.",
+    "source": "NCERT Class 12 Chemistry — Haloalkanes and Haloarenes"
+  },
+  {
+    "id": "cbse12_chem_sol_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "For a dilute solution containing a non-volatile solute, what is the relation for relative lowering of vapour pressure according to Raoult's law (where $x_1$ is the mole fraction of solvent and $x_2$ is the mole fraction of solute)?",
+    "options": [
+      "$\\frac{p_1^\\circ - p_1}{p_1^\\circ} = x_1$",
+      "$\\frac{p_1^\\circ - p_1}{p_1^\\circ} = x_2$",
+      "$p_1 = p_1^\\circ x_2$",
+      "$\\Delta T_b = K_b \\cdot x_2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Relative lowering of vapour pressure equals the mole fraction of the solute.",
+    "explanation": "By Raoult's law, $p_1 = p_1^\\circ x_1 = p_1^\\circ (1 - x_2)$, which rearranges to $\\frac{p_1^\\circ - p_1}{p_1^\\circ} = x_2$.",
+    "source": "NCERT Class 12 Chemistry — Solutions"
+  },
+  {
+    "id": "cbse12_chem_df_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 30,
+    "question": "What is the spin-only magnetic moment ($\\mu$) of an $\\text{Fe}^{2+}$ ion (atomic number $Z = 26$) in Bohr Magnetons ($\\text{BM}$)?",
+    "options": [
+      "$1.73\\text{ BM}$",
+      "$2.83\\text{ BM}$",
+      "$4.90\\text{ BM}$",
+      "$5.92\\text{ BM}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Count the number of unpaired electrons $n$ in the $3d^6$ configuration and use $\\mu = \\sqrt{n(n + 2)}\\text{ BM}$.",
+    "explanation": "$\\text{Fe}$ ($Z = 26$) has configuration $[\\text{Ar}]3d^6 4s^2$, so $\\text{Fe}^{2+}$ has $[\\text{Ar}]3d^6$, which contains $n = 4$ unpaired electrons. Thus, $\\mu = \\sqrt{4(4 + 2)} = \\sqrt{24} \\approx 4.90\\text{ BM}$.",
+    "source": "NCERT Class 12 Chemistry — The d- and f-Block Elements"
+  },
+  {
+    "id": "cbse12_cs_dssn_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which linear data structure follows the LIFO (Last In, First Out) principle?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Linked List",
+      "Binary Tree"
+    ],
+    "correctIndex": 1,
+    "hint": "Insertion (`push`) and deletion (`pop`) both occur at the same end (`top`).",
+    "explanation": "A Stack follows the LIFO (Last In, First Out) principle, meaning the element inserted last is the first one to be removed.",
+    "source": "NCERT Class 12 Computer Science — Stack"
+  },
+  {
+    "id": "cbse12_cs_dmsql_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In SQL, which clause is used to filter groups created by the `GROUP BY` clause?",
+    "options": [
+      "`WHERE`",
+      "`HAVING`",
+      "`ORDER BY`",
+      "`DISTINCT`"
+    ],
+    "correctIndex": 1,
+    "hint": "`WHERE` filters individual rows before grouping, whereas this clause filters aggregated groups.",
+    "explanation": "In SQL, the `HAVING` clause is used to place conditions on groups formed by `GROUP BY` (typically involving aggregate functions like `COUNT`, `SUM`, or `AVG`).",
+    "source": "NCERT Class 12 Computer Science — Structured Query Language (SQL)"
+  },
+  {
+    "id": "cbse12_cs_efhp_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In Python file handling, which file mode opens a text file for appending data at the end without overwriting existing content, and creates the file if it does not exist?",
+    "options": [
+      "`'r'`",
+      "`'w'`",
+      "`'a'`",
+      "`'x'`"
+    ],
+    "correctIndex": 2,
+    "hint": "`'w'` truncates/overwrites the file, whereas this mode stands for 'append'.",
+    "explanation": "Opening a file in `'a'` (append) mode places the file pointer at the end of the file so new data is added without erasing existing data, and creates a new file if it does not exist.",
+    "source": "NCERT Class 12 Computer Science — File Handling in Python"
+  },
+  {
+    "id": "cbse12_eng_fpp_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In Alphonse Daudet's *The Last Lesson*, why was M. Hamel wearing his special green coat, frilled shirt, and embroidered black silk cap?",
+    "options": [
+      "It was his birthday.",
+      "It was in honour of his last French lesson before the German order took effect.",
+      "The Mayor of the village was visiting the school.",
+      "It was Prize Distribution Day."
+    ],
+    "correctIndex": 1,
+    "hint": "He normally wore those fine Sunday clothes only on inspection and prize days.",
+    "explanation": "M. Hamel wore his fine Sunday clothes in honour of his last French lesson, as an order had come from Berlin to teach only German in the schools of Alsace and Lorraine.",
+    "source": "NCERT Class 12 English (Flamingo) — The Last Lesson"
+  },
+  {
+    "id": "cbse12_eng_rccw_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In a formal job application letter (CBSE Class 12 English Core), what is standardly enclosed along with the cover letter?",
+    "options": [
+      "A character certificate from a neighbour",
+      "A detailed Bio-data / Resume (Curriculum Vitae)",
+      "A bank passbook copy",
+      "A book review"
+    ],
+    "correctIndex": 1,
+    "hint": "It lists the applicant's personal details, educational qualifications, work experience, and references.",
+    "explanation": "A job application in CBSE Class 12 English Core consists of two parts: a formal cover letter and an enclosed Bio-data / Curriculum Vitae (Resume).",
+    "source": "CBSE Class 12 English Core — Creative Writing Skills (Job Application)"
+  },
+  {
+    "id": "cbse12_eng_vis_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In Kalki's *The Tiger King*, how did the Maharaja of Pratibandapuram ultimately meet his death?",
+    "options": [
+      "He was killed by the hundredth live tiger in the forest.",
+      "A tiny sliver from a roughly carved wooden toy tiger pierced his right hand and caused a fatal infection.",
+      "He died peacefully of old age in his palace.",
+      "He was assassinated by his Dewan."
+    ],
+    "correctIndex": 1,
+    "hint": "Irony: he had survived ninety-nine real tigers, only to be killed by a toy.",
+    "explanation": "The hundredth tiger actually survived the Maharaja's bullet (having only fainted). Later, while playing with a cheap wooden toy tiger bought for his son's birthday, a tiny sliver pierced his hand, causing a suppurating sore that led to his death.",
+    "source": "NCERT Class 12 English (Vistas) — The Tiger King"
+  },
+  {
+    "id": "cbse12_math_ad_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the rate of change of the area of a circle with respect to its radius $r$ when $r = 5\\text{ cm}$.",
+    "options": [
+      "$5\\pi\\text{ cm}^2/\\text{cm}$",
+      "$10\\pi\\text{ cm}^2/\\text{cm}$",
+      "$25\\pi\\text{ cm}^2/\\text{cm}$",
+      "$2\\pi\\text{ cm}^2/\\text{cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Differentiate $A = \\pi r^2$ with respect to $r$ and substitute $r = 5$.",
+    "explanation": "Area $A = \\pi r^2 \\implies \\frac{dA}{dr} = 2\\pi r$. At $r = 5\\text{ cm}$, $\\frac{dA}{dr} = 2\\pi(5) = 10\\pi\\text{ cm}^2/\\text{cm}$.",
+    "source": "NCERT Class 12 Mathematics — Application of Derivatives"
+  },
+  {
+    "id": "cbse12_math_ai_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Find the area of the region bounded by the curve $y = x^2$, the $x$-axis, and the lines $x = 1$ and $x = 2$.",
+    "options": [
+      "$\\frac{7}{3}$ sq. units",
+      "$\\frac{8}{3}$ sq. units",
+      "$3$ sq. units",
+      "$\\frac{5}{3}$ sq. units"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\int_1^2 x^2\\,dx$.",
+    "explanation": "Required area $= \\int_1^2 x^2\\,dx = \\left[\\frac{x^3}{3}\\right]_1^2 = \\frac{2^3 - 1^3}{3} = \\frac{8 - 1}{3} = \\frac{7}{3}$ sq. units.",
+    "source": "NCERT Class 12 Mathematics — Application of Integrals"
+  },
+  {
+    "id": "cbse12_math_cd_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find $\\frac{dy}{dx}$ if $y = \\sin(x^2 + 5)$.",
+    "options": [
+      "$\\cos(x^2 + 5)$",
+      "$2x\\cos(x^2 + 5)$",
+      "$-2x\\cos(x^2 + 5)$",
+      "$2\\cos(x^2 + 5)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the chain rule: $\\frac{d}{dx}[\\sin(u)] = \\cos(u)\\cdot \\frac{du}{dx}$.",
+    "explanation": "Using the chain rule, $\\frac{dy}{dx} = \\cos(x^2 + 5) \\cdot \\frac{d}{dx}(x^2 + 5) = 2x\\cos(x^2 + 5)$.",
+    "source": "NCERT Class 12 Mathematics — Continuity and Differentiability"
+  },
+  {
+    "id": "cbse12_math_det_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $A$ is a square matrix of order $3$ and $|A| = 4$, what is the value of $|2A|$?",
+    "options": [
+      "$8$",
+      "$16$",
+      "$24$",
+      "$32$"
+    ],
+    "correctIndex": 3,
+    "hint": "For a square matrix $A$ of order $n$, $|kA| = k^n |A|$.",
+    "explanation": "Since $A$ is of order $n = 3$, $|2A| = 2^3 |A| = 8 \\times 4 = 32$.",
+    "source": "NCERT Class 12 Mathematics — Determinants"
+  },
+  {
+    "id": "cbse12_math_de_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the order and degree of the differential equation $\\left(\\frac{d^2 y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^2 + y = 0$.",
+    "options": [
+      "Order $2$, Degree $3$",
+      "Order $3$, Degree $2$",
+      "Order $2$, Degree $2$",
+      "Order $1$, Degree $3$"
+    ],
+    "correctIndex": 0,
+    "hint": "Order is the highest derivative present, and degree is the highest power of that highest-order derivative.",
+    "explanation": "The highest-order derivative in the equation is $\\frac{d^2 y}{dx^2}$, so the order is $2$. Since the equation is a polynomial in derivatives and the power of $\\frac{d^2 y}{dx^2}$ is $3$, the degree is $3$.",
+    "source": "NCERT Class 12 Mathematics — Differential Equations"
+  },
+  {
+    "id": "cbse12_math_int_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Evaluate: $\\int_0^1 \\frac{1}{1 + x^2}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\pi$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall that $\\int \\frac{1}{1 + x^2}\\,dx = \\tan^{-1} x + C$.",
+    "explanation": "$\\int_0^1 \\frac{1}{1 + x^2}\\,dx = [\\tan^{-1} x]_0^1 = \\tan^{-1}(1) - \\tan^{-1}(0) = \\frac{\\pi}{4} - 0 = \\frac{\\pi}{4}$.",
+    "source": "NCERT Class 12 Mathematics — Integrals"
+  }
+]

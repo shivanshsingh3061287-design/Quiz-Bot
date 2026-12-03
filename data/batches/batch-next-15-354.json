@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-bio-mbi-354-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In the *lac* operon of *E. coli*, the presence of lactose switches the operon ON.\nReason (R): Lactose (allolactose) acts as an inducer by binding to the repressor protein (synthesised by the $i$ gene) and inactivating it, thereby allowing RNA polymerase access to the promoter to transcribe the structural genes ($z, y, a$).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall negative regulation of the *lac* operon by the $i$ gene repressor.",
+    "explanation": "In the absence of an inducer, the repressor protein binds to the operator and blocks transcription. When lactose is present, it binds to the repressor and inactivates it, preventing operator binding and switching the *lac* operon ON. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-php-354-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding $\\text{C}_4$ plants (such as maize and sugarcane):\nStatement-I: Photorespiration is negligible in $\\text{C}_4$ plants because they possess a mechanism that concentrates $\\text{CO}_2$ at the active site of RuBisCO in bundle sheath cells.\nStatement-II: The $\\text{C}_4$ acid formed in mesophyll cells is transported to bundle sheath cells and decarboxylated to release $\\text{CO}_2$, ensuring that RuBisCO functions almost exclusively as a carboxylase rather than an oxygenase.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Kranz anatomy and how the $\\text{C}_4$ pathway suppresses RuBisCO's oxygenase activity.",
+    "explanation": "In $\\text{C}_4$ plants, PEPcase fixes $\\text{CO}_2$ in mesophyll cells into a $\\text{C}_4$ acid, which moves into thick-walled bundle sheath cells and releases $\\text{CO}_2$ around RuBisCO. This high local $\\text{CO}_2$ concentration minimises photorespiration. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ppg-354-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A farmer sprays a synthetic auxin (2,4-D) on a wheat field infested with broad-leaved dicot weeds, and a tea-garden manager trims (decapitates) the shoot tips of tea plants to obtain denser, bushy foliage. Which pair of physiological principles explains these two agricultural practices?",
+    "options": [
+      "2,4-D selectively kills dicot weeds while sparing mature monocot wheat; decapitation removes apical dominance to promote lateral bud growth",
+      "2,4-D selectively kills monocots while sparing dicots; decapitation induces bolting via gibberellins",
+      "2,4-D acts as an ethylene inhibitor; decapitation promotes root dormancy",
+      "2,4-D closes stomata via abscisic acid; decapitation induces vernalisation"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the agricultural applications of auxins (2,4-D herbicide and apical dominance).",
+    "explanation": "2,4-D is a synthetic auxin widely used as a selective herbicide to kill broad-leaved dicotyledonous weeds without affecting mature monocotyledonous crops like wheat. In tea plantations, removing the apical bud (decapitation) eliminates auxin-mediated apical dominance, allowing lateral buds to grow into bushy branches.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-rep-354-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a mature $7$-celled, $8$-nucleate angiosperm embryo sac (*Polygonum* type), how are the cells and nuclei arranged from the micropylar end to the chalazal end?",
+    "options": [
+      "$3$ cells (egg $+ 2$ synergids) at the micropylar end, $1$ central cell with $2$ polar nuclei, and $3$ antipodal cells at the chalazal end",
+      "$3$ antipodals at the micropylar end, $1$ central cell with $1$ nucleus, and $3$ egg cells at the chalazal end",
+      "$2$ cells at the micropylar end, $2$ central cells with $2$ nuclei each, and $3$ antipodals at the chalazal end",
+      "$1$ egg cell at the micropylar end, $4$ polar nuclei in the central cell, and $3$ synergids at the chalazal end"
+    ],
+    "correctIndex": 0,
+    "hint": "Count cells ($3 + 1 + 3 = 7$) and nuclei ($3 + 2 + 3 = 8$).",
+    "explanation": "In a typical mature angiosperm embryo sac: the micropylar end contains the egg apparatus ($1$ egg cell $+ 2$ synergids $= 3$ cells, $3$ nuclei), the middle holds $1$ large central cell with $2$ polar nuclei ($1$ cell, $2$ nuclei), and the chalazal end has $3$ antipodal cells ($3$ cells, $3$ nuclei).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-soap-354-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a cross-section of a dicot stem, $20$ vascular bundles are arranged in a ring. Each vascular bundle initially contains $8$ primary xylem vessels. If secondary growth from the vascular cambium adds $3$ times as many secondary xylem vessels per bundle as the original primary xylem vessels, what is the total number of xylem vessels across all $20$ bundles?",
+    "options": [
+      "640",
+      "480",
+      "160",
+      "320"
+    ],
+    "correctIndex": 0,
+    "hint": "Total vessels per bundle $= \\text{primary} + (3 \\times \\text{primary})$, then multiply by $20$ bundles.",
+    "explanation": "- Primary xylem vessels per bundle $= 8$.\n- Secondary xylem vessels added per bundle $= 3 \\times 8 = 24$.\n- Total xylem vessels per bundle $= 8 + 24 = 32$.\n- Across $20$ vascular bundles: $20 \\times 32 = 640$ xylem vessels.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-bpc-354-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "How many chiral (asymmetric) carbon atoms are present in the open-chain structure of D-(+)-glucose and in the cyclic Haworth structure of $\\alpha$-D-(+)-glucopyranose, respectively?",
+    "options": [
+      "$4$ in open-chain; $5$ in cyclic $\\alpha$-D-glucopyranose",
+      "$5$ in open-chain; $4$ in cyclic $\\alpha$-D-glucopyranose",
+      "$4$ in open-chain; $4$ in cyclic $\\alpha$-D-glucopyranose",
+      "$3$ in open-chain; $5$ in cyclic $\\alpha$-D-glucopyranose"
+    ],
+    "correctIndex": 0,
+    "hint": "In open-chain glucose, $\\text{C1}$ ($-\\text{CHO}$) is achiral; upon cyclisation, $\\text{C1}$ becomes an asymmetric anomeric carbon.",
+    "explanation": "- In open-chain D-(+)-glucose, $\\text{C2, C3, C4,}$ and $\\text{C5}$ are chiral ($4$ chiral carbons), while $\\text{C1}$ ($-\\text{CHO}$) and $\\text{C6}$ ($-\\text{CH}_2\\text{OH}$) are achiral.\n- Upon hemiacetal ring formation into $\\alpha$-D-(+)-glucopyranose, $\\text{C1}$ also becomes chiral, giving $5$ chiral carbons ($\\text{C1}$ through $\\text{C5}$).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cb-354-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Consider the species $\\text{NH}_4^+$, $\\text{NH}_3$, $\\text{H}_2\\text{O}$, and $\\text{SF}_4$. Arrange $\\text{NH}_4^+$, $\\text{NH}_3$, and $\\text{H}_2\\text{O}$ in decreasing order of their $\\text{H}-\\text{X}-\\text{H}$ bond angles, and identify the hybridisation and molecular shape of $\\text{SF}_4$.",
+    "options": [
+      "$\\text{NH}_4^+ > \\text{NH}_3 > \\text{H}_2\\text{O}$; $\\text{SF}_4$ is $sp^3d$, see-saw",
+      "$\\text{H}_2\\text{O} > \\text{NH}_3 > \\text{NH}_4^+$; $\\text{SF}_4$ is $sp^3$, tetrahedral",
+      "$\\text{NH}_3 > \\text{NH}_4^+ > \\text{H}_2\\text{O}$; $\\text{SF}_4$ is $sp^3d$, T-shaped",
+      "$\\text{NH}_4^+ > \\text{H}_2\\text{O} > \\text{NH}_3$; $\\text{SF}_4$ is $sp^3d^2$, square planar"
+    ],
+    "correctIndex": 0,
+    "hint": "More lone pairs on an $sp^3$ central atom compress the bond angle; $\\text{SF}_4$ has $4$ bond pairs and $1$ lone pair.",
+    "explanation": "- In $\\text{NH}_4^+$ ($0$ lone pairs), $\\text{NH}_3$ ($1$ lone pair), and $\\text{H}_2\\text{O}$ ($2$ lone pairs), increasing lone-pair–bond-pair repulsion decreases the bond angle: $109.5^\\circ > 107^\\circ > 104.5^\\circ$.\n- In $\\text{SF}_4$, sulphur has $4$ bond pairs and $1$ lone pair (steric number $5$, $sp^3d$ hybridisation), giving a **see-saw** shape.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ck-354-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding reaction half-lives ($t_{1/2}$):\nStatement-I: For a zero-order reaction, the half-life $t_{1/2} = \\frac{[A]_0}{2k}$ is directly proportional to the initial reactant concentration $[A]_0$.\nStatement-II: For a first-order reaction, the half-life $t_{1/2} = \\frac{0.693}{k}$ is independent of the initial reactant concentration $[A]_0$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the general dependence $t_{1/2} \\propto [A]_0^{1-n}$ for an $n$-th order reaction.",
+    "explanation": "From $t_{1/2} \\propto [A]_0^{1-n}$: for $n = 0$ (zero-order), $t_{1/2} = \\frac{[A]_0}{2k} \\propto [A]_0^1$; for $n = 1$ (first-order), $t_{1/2} = \\frac{\\ln 2}{k} \\propto [A]_0^0$ (independent of $[A]_0$). Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ct-354-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Calculate the standard enthalpy of combustion of methane ($\\text{CH}_4(g)$) at $298\\text{ K}$ given:\n$\\Delta_f H^\\circ[\\text{CH}_4(g)] = -74.8\\text{ kJ mol}^{-1}$, $\\Delta_f H^\\circ[\\text{CO}_2(g)] = -393.5\\text{ kJ mol}^{-1}$, and $\\Delta_f H^\\circ[\\text{H}_2\\text{O}(l)] = -285.8\\text{ kJ mol}^{-1}$.",
+    "options": [
+      "$-890.3\\text{ kJ mol}^{-1}$",
+      "$-604.5\\text{ kJ mol}^{-1}$",
+      "$+890.3\\text{ kJ mol}^{-1}$",
+      "$-1039.9\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$ and use $\\Delta_r H^\\circ = \\sum \\Delta_f H^\\circ(\\text{products}) - \\sum \\Delta_f H^\\circ(\\text{reactants})$.",
+    "explanation": "For $\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$ (with $\\Delta_f H^\\circ[\\text{O}_2] = 0$):\n$\\Delta_c H^\\circ = [-393.5 + 2(-285.8)] - [-74.8] = [-393.5 - 571.6] + 74.8 = -965.1 + 74.8 = -890.3\\text{ kJ mol}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cc-354-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Werner's coordination theory:\nStatement-I: Primary valencies are ionisable and correspond to the oxidation state of the central metal, whereas secondary valencies are non-ionisable and correspond to the coordination number.\nStatement-II: When $1\\text{ mol}$ of $[\\text{Co(NH}_3)_5\\text{Cl}]\\text{Cl}_2$ is treated with excess aqueous $\\text{AgNO}_3$, $2\\text{ mol}$ of $\\text{AgCl}$ precipitate are formed.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the ionisable chloride counter-ions outside the coordination sphere in $[\\text{Co(NH}_3)_5\\text{Cl}]\\text{Cl}_2$.",
+    "explanation": "According to Werner's theory, primary valencies are ionisable (oxidation state) and secondary valencies are non-ionisable (coordination number). In $[\\text{Co(NH}_3)_5\\text{Cl}]\\text{Cl}_2$, two $\\text{Cl}^-$ ions lie outside the coordination sphere and ionise in water to precipitate $2\\text{ mol}$ of $\\text{AgCl}$ with excess $\\text{AgNO}_3$. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-honc-354-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "When $1\\text{ mol}$ of diethyl ether ($\\text{C}_2\\text{H}_5\\text{OC}_2\\text{H}_5$) is heated with excess concentrated $\\text{HI}$, how many moles of ethyl iodide ($\\text{C}_2\\text{H}_5\\text{I}$) and water ($\\text{H}_2\\text{O}$) are formed?",
+    "options": [
+      "$2\\text{ mol}$ $\\text{C}_2\\text{H}_5\\text{I}$ and $1\\text{ mol}$ $\\text{H}_2\\text{O}$",
+      "$1\\text{ mol}$ $\\text{C}_2\\text{H}_5\\text{I}$ and $1\\text{ mol}$ $\\text{C}_2\\text{H}_5\\text{OH}$",
+      "$2\\text{ mol}$ $\\text{C}_2\\text{H}_5\\text{I}$ and $2\\text{ mol}$ $\\text{H}_2\\text{O}$",
+      "$1\\text{ mol}$ $\\text{C}_2\\text{H}_5\\text{I}$ and $1\\text{ mol}$ $\\text{H}_2\\text{O}$"
+    ],
+    "correctIndex": 0,
+    "hint": "With excess $\\text{HI}$ on heating, the intermediate ethanol also reacts with $\\text{HI}$ to form ethyl iodide and water.",
+    "explanation": "The balanced reaction of diethyl ether with excess hot concentrated $\\text{HI}$ is:\n$\\text{C}_2\\text{H}_5\\text{OC}_2\\text{H}_5 + 2\\text{HI} \\xrightarrow{\\Delta} 2\\text{C}_2\\text{H}_5\\text{I} + \\text{H}_2\\text{O}$.\nThus $2\\text{ mol}$ of $\\text{C}_2\\text{H}_5\\text{I}$ and $1\\text{ mol}$ of $\\text{H}_2\\text{O}$ are produced.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ocph-354-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Reductive ozonolysis ($\\text{O}_3$, followed by $\\text{Zn}/\\text{H}_2\\text{O}$) of $1\\text{ mol}$ of an alkene $X$ ($\\text{C}_5\\text{H}_{10}$) produces $1\\text{ mol}$ of propanone ($\\text{CH}_3\\text{COCH}_3$) and $1\\text{ mol}$ of ethanal ($\\text{CH}_3\\text{CHO}$). Identify the IUPAC name of $X$.",
+    "options": [
+      "2-Methylbut-2-ene",
+      "2-Methylbut-1-ene",
+      "Pent-2-ene",
+      "3-Methylbut-1-ene"
+    ],
+    "correctIndex": 0,
+    "hint": "Remove the two oxygen atoms from the carbonyl products and join the two carbonyl carbons with a $\\text{C}=\\text{C}$ double bond.",
+    "explanation": "Joining the carbonyl carbons of propanone ($(\\text{CH}_3)_2\\text{C}=\\text{O}$) and ethanal ($\\text{O}=\\text{CHCH}_3$) with a double bond gives $(\\text{CH}_3)_2\\text{C}=\\text{CHCH}_3$, whose IUPAC name is **2-methylbut-2-ene**.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ppdf-354-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The first ionisation enthalpy of nitrogen ($Z = 7$) is greater than that of oxygen ($Z = 8$).\nReason (R): Nitrogen has an exactly half-filled $2p^3$ subshell ($1s^2 2s^2 2p^3$) with extra stability, whereas oxygen ($2p^4$) experiences inter-electronic repulsion in a doubly occupied $2p$ orbital.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $2p$ electron configurations of $\\text{N}$ ($2p^3$) and $\\text{O}$ ($2p^4$).",
+    "explanation": "Nitrogen ($1s^2 2s^2 2p^3$) has a symmetrical, half-filled $2p$ subshell with high exchange energy, making electron removal harder than from oxygen ($1s^2 2s^2 2p^4$), where removing one electron relieves pairing repulsion and yields a stable half-filled $2p^3$ ion. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-rre-354-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the chemical species in List I with the oxidation number of the specified central atom in List II:\n\nList I:\n(P) $\\text{Mn}$ in $\\text{KMnO}_4$\n(Q) $\\text{Cr}$ in $\\text{K}_2\\text{Cr}_2\\text{O}_7$\n(R) $\\text{N}$ in $\\text{HNO}_3$\n(S) $\\text{Cl}$ in $\\text{HClO}_2$\n\nList II:\n(1) $+3$\n(2) $+5$\n(3) $+7$\n(4) $+6$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-4, Q-3, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-2, Q-4, R-3, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{O} = -2$, $\\text{H} = +1$, and $\\text{K} = +1$.",
+    "explanation": "- (P) $\\text{KMnO}_4$: $+1 + x + 4(-2) = 0 \\implies x = +7$ $\\rightarrow$ (3).\n- (Q) $\\text{K}_2\\text{Cr}_2\\text{O}_7$: $2(+1) + 2x + 7(-2) = 0 \\implies x = +6$ $\\rightarrow$ (4).\n- (R) $\\text{HNO}_3$: $+1 + x + 3(-2) = 0 \\implies x = +5$ $\\rightarrow$ (2).\n- (S) $\\text{HClO}_2$: $+1 + x + 2(-2) = 0 \\implies x = +3$ $\\rightarrow$ (1).\nHence P-3, Q-4, R-2, S-1.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-se-354-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding ionic equilibrium:\nStatement-I: Adding aqueous $\\text{NaCl}$ to a saturated aqueous solution of sparingly soluble $\\text{AgCl}$ decreases the solubility of $\\text{AgCl}$.\nStatement-II: By the common-ion effect (an application of Le Chatelier's principle), increasing $[\\text{Cl}^-]$ shifts the equilibrium $\\text{AgCl}(s) \\rightleftharpoons \\text{Ag}^+(aq) + \\text{Cl}^-(aq)$ backward so that $K_{sp} = [\\text{Ag}^+][\\text{Cl}^-]$ remains constant at a fixed temperature.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about how adding a common ion ($\text{Cl}^-$) affects $[\\text{Ag}^+]$ when $K_{sp}$ is constant.",
+    "explanation": "Since $K_{sp} = [\\text{Ag}^+][\\text{Cl}^-]$ depends only on temperature, adding $\\text{NaCl}$ raises $[\\text{Cl}^-]$ and forces the dissolution equilibrium backward, precipitating $\\text{AgCl}$ and lowering its molar solubility. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

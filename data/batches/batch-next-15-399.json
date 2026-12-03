@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-phy-ed-399-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "A screw gauge has a pitch of $0.5\\text{ mm}$ and $50$ divisions on its circular scale. With the jaws closed, the zero of the circular scale lies $4$ divisions below the reference line (positive zero error). While measuring a wire's diameter, the main scale reads $2\\text{ mm}$ and the $28\\text{th}$ circular division coincides with the reference line. What is the true diameter of the wire?",
+    "options": [
+      "$2.24\\text{ mm}$",
+      "$2.32\\text{ mm}$",
+      "$2.28\\text{ mm}$",
+      "$2.20\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate least count $\\text{LC} = \\frac{0.5}{50}\\text{ mm}$, subtract positive zero error from observed reading.",
+    "explanation": "Least count $\\text{LC} = \\frac{0.5\\text{ mm}}{50} = 0.01\\text{ mm}$. Positive zero error $= +4 \\times 0.01 = +0.04\\text{ mm}$. Observed reading $= 2 + 28(0.01) = 2.28\\text{ mm}$. True diameter $= 2.28 - 0.04 = 2.24\\text{ mm}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-es-399-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): The electrostatic field inside a charge-free cavity carved out of a conductor is identically zero, regardless of the cavity's shape or any external electric field.\nReason (R): In electrostatic equilibrium, all excess charge resides on the outer surface of the conductor, making the conductor and its charge-free cavity an equipotential region ($\\vec{E} = -\\nabla V = \\vec{0}$).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall electrostatic shielding inside a conductor's cavity.",
+    "explanation": "Induced surface charges on the outer conductor surface cancel external fields inside the conductor, keeping the entire conductor and any charge-free cavity at constant potential with $\\vec{E} = \\vec{0}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-emi-399-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Electromagnetic / AC quantity) with List-II (Expression):\nList-I:\n(A) Self-inductance of a long solenoid ($N$ turns, length $l$, cross-section $A$)\n(B) Magnetic energy stored in an inductor $L$ carrying current $I$\n(C) Resonant angular frequency of a series $LCR$ circuit\n(D) Quality factor ($Q$-factor) of a series $LCR$ circuit\nList-II:\n(I) $\\frac{1}{2} L I^2$\n(II) $\\frac{1}{R}\\sqrt{\\frac{L}{C}}$\n(III) $\\frac{\\mu_0 N^2 A}{l}$\n(IV) $\\frac{1}{\\sqrt{LC}}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match solenoid inductance, inductor energy, resonance frequency, and $Q = \\frac{\\omega_0 L}{R}$.",
+    "explanation": "Solenoid inductance is $\\frac{\\mu_0 N^2 A}{l}$ (III); magnetic energy is $\\frac{1}{2}LI^2$ (I); resonant $\\omega_0 = \\frac{1}{\\sqrt{LC}}$ (IV); and $Q = \\frac{\\omega_0 L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$ (II).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-kin-399-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements for two projectiles launched from level ground with identical speed $u$ at complementary angles $\\theta$ and $(90^\\circ - \\theta)$:\nStatement-I: Both projectiles achieve the same horizontal range $R = \\frac{u^2 \\sin(2\\theta)}{g}$.\nStatement-II: The sum of their maximum heights $H_1 + H_2$ equals $\\frac{u^2}{2g}$, independent of $\\theta$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\sin(180^\\circ - 2\\theta) = \\sin(2\\theta)$ and $\\sin^2\\theta + \\cos^2\\theta = 1$.",
+    "explanation": "Since $\\sin[2(90^\\circ - \\theta)] = \\sin(2\\theta)$, both projectiles have equal range (Statement-I is true). Adding their maximum heights gives $H_1 + H_2 = \\frac{u^2(\\sin^2\\theta + \\cos^2\\theta)}{2g} = \\frac{u^2}{2g}$ (Statement-II is true).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-mag-399-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Magnetic system) with List-II (Formula):\nList-I:\n(A) Magnetic field at the centre of a circular coil ($N$ turns, radius $R$, current $I$)\n(B) Magnetic field at distance $r$ from an infinitely long straight wire (current $I$)\n(C) Magnetic field inside a long solenoid ($n$ turns per unit length, current $I$)\n(D) Cyclotron angular frequency of charge $q$, mass $m$ in uniform $B$\nList-II:\n(I) $\\frac{\\mu_0 I}{2\\pi r}$\n(II) $\\frac{qB}{m}$\n(III) $\\frac{\\mu_0 N I}{2R}$\n(IV) $\\mu_0 n I$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Biot–Savart and Ampere's law formulas and cyclotron frequency $\\omega = \\frac{qB}{m}$.",
+    "explanation": "Circular coil centre: $\\frac{\\mu_0 N I}{2R}$ (III); long straight wire: $\\frac{\\mu_0 I}{2\\pi r}$ (I); long solenoid interior: $\\mu_0 n I$ (IV); cyclotron angular frequency: $\\frac{qB}{m}$ (II).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-opt-399-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "Case Study: In Young's double-slit experiment with $\\lambda = 600\\text{ nm}$, slit separation $d = 1.0\\text{ mm}$, and screen distance $D = 1.5\\text{ m}$, a thin glass plate of refractive index $\\mu = 1.5$ and thickness $t = 6.0\\,\\mu\\text{m}$ is placed in front of one slit. By how many fringe widths (and distance) does the central bright fringe shift?",
+    "options": [
+      "$5$ fringe widths ($4.5\\text{ mm}$)",
+      "$3$ fringe widths ($2.7\\text{ mm}$)",
+      "$10$ fringe widths ($9.0\\text{ mm}$)",
+      "$2.5$ fringe widths ($2.25\\text{ mm}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Number of fringe shifts $= \\frac{(\\mu - 1)t}{\\lambda}$ and fringe width $\\beta = \\frac{\\lambda D}{d}$.",
+    "explanation": "The extra optical path introduced is $(\\mu - 1)t = (1.5 - 1)(6.0\\,\\mu\\text{m}) = 3.0\\,\\mu\\text{m} = 3{,}000\\text{ nm}$. The number of fringe shifts is $\\frac{3{,}000}{600} = 5$. With $\\beta = \\frac{600 \\times 10^{-9} \\times 1.5}{10^{-3}} = 0.9\\text{ mm}$, the shift is $5 \\times 0.9 = 4.5\\text{ mm}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-ow-399-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case Study: A tuning fork of unknown frequency $f$ produces $4\\text{ beats/s}$ when sounded together with a standard $256\\text{ Hz}$ tuning fork. When the prongs of the unknown fork are slightly filed (increasing its frequency), the beat frequency increases to $6\\text{ beats/s}$. What was the original frequency $f$ of the unknown fork?",
+    "options": [
+      "$260\\text{ Hz}$",
+      "$252\\text{ Hz}$",
+      "$262\\text{ Hz}$",
+      "$250\\text{ Hz}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Filing reduces mass and raises frequency; check whether $260\\text{ Hz}$ or $252\\text{ Hz}$ moves farther from $256\\text{ Hz}$ when increased.",
+    "explanation": "Initially $|f - 256| = 4 \\implies f = 260\\text{ Hz}$ or $252\\text{ Hz}$. Filing raises $f$: if $f = 252\\text{ Hz}$, raising it moves closer to $256\\text{ Hz}$ (decreasing beats); if $f = 260\\text{ Hz}$, raising it moves farther from $256\\text{ Hz}$, increasing beats to $6\\text{ beats/s}$. Hence $f = 260\\text{ Hz}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-psl-399-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Fluid mechanics law / formula) with List-II (Expression):\nList-I:\n(A) Excess pressure inside a spherical soap bubble (radius $R$, surface tension $T$)\n(B) Excess pressure inside a spherical liquid drop in air\n(C) Stokes' viscous drag on a sphere of radius $r$ at speed $v$\n(D) Bernoulli's equation along a streamline\nList-II:\n(I) $\\frac{2T}{R}$\n(II) $P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{constant}$\n(III) $\\frac{4T}{R}$\n(IV) $6\\pi\\eta r v$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Note that a soap bubble has two free liquid–air surfaces while a liquid drop has one.",
+    "explanation": "Soap bubble excess pressure is $\\frac{4T}{R}$ (III); liquid drop excess pressure is $\\frac{2T}{R}$ (I); Stokes' law is $6\\pi\\eta r v$ (IV); and Bernoulli's equation is $P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$ (II).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-wep-399-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A position-dependent force $F(x) = (4x + 2)\\text{ N}$ acts on a particle along the $x$-axis, moving it from $x = 1\\text{ m}$ to $x = 4\\text{ m}$. Using the area under the force–displacement graph (or integration), calculate the work done by the force.",
+    "options": [
+      "$36\\text{ J}$",
+      "$40\\text{ J}$",
+      "$24\\text{ J}$",
+      "$18\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $W = \\int_{1}^{4} (4x + 2)\\,dx$ or compute the trapezoid area between $F(1) = 6\\text{ N}$ and $F(4) = 18\\text{ N}$.",
+    "explanation": "$W = \\int_{1}^{4} (4x + 2)\\,dx = [2x^2 + 2x]_{1}^{4} = (32 + 8) - (2 + 2) = 40 - 4 = 36\\text{ J}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-bhw-399-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: In malaria, the rupture of red blood cells is associated with the release of a toxic substance called haemozoin, which causes the recurring chill and high fever.\nStatement-II: Typhoid fever caused by *Salmonella typhi* is routinely confirmed by the Widal test.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the malarial toxin released upon RBC lysis and the serological test for typhoid.",
+    "explanation": "Haemozoin released during RBC rupture triggers malarial chills and fever every $3$–$4$ days (Statement-I is true), and the Widal test confirms typhoid fever (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-bta-399-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Biotechnology milestone / tool) with List-II (Description):\nList-I:\n(A) ADA deficiency gene therapy (1990)\n(B) ELISA\n(C) Rosie (1997)\n(D) Biopiracy\nList-II:\n(I) Diagnostic technique based on antigen–antibody interaction\n(II) Unauthorized exploitation of bio-resources by multinational companies without compensatory payment\n(III) First clinical gene therapy using a retroviral vector in a $4$-year-old girl\n(IV) First transgenic cow producing human $\\alpha$-lactalbumin-enriched milk ($2.4\\text{ g/L}$)",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match the 1990 gene therapy trial, ELISA principle, transgenic cow Rosie, and biopiracy.",
+    "explanation": "ADA deficiency was treated by the first clinical gene therapy (III); ELISA uses antigen–antibody binding (I); Rosie produced $\\alpha$-lactalbumin-enriched milk (IV); and biopiracy is unauthorized use of bio-resources (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-csf-399-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "During Pachytene of Prophase I in meiosis, crossing over occurs between non-sister chromatids of homologous chromosomes. Which enzyme mediates this process, and what X-shaped structures become visible later during Diplotene?",
+    "options": [
+      "Recombinase enzyme; chiasmata",
+      "DNA ligase enzyme; synaptonemal complex",
+      "Helicase enzyme; kinetochores",
+      "Topoisomerase enzyme; centromeres"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the enzyme-mediated recombination in Pachytene and the X-shaped sites seen after synaptonemal complex dissolution in Diplotene.",
+    "explanation": "Crossing over in Pachytene is mediated by the enzyme recombinase; in Diplotene, dissolution of the synaptonemal complex reveals X-shaped crossover sites called chiasmata.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-dlw-399-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Plant / Algal group) with List-II (Pigments & Stored food / Feature):\nList-I:\n(A) Chlorophyceae (Green algae)\n(B) Phaeophyceae (Brown algae)\n(C) Rhodophyceae (Red algae)\n(D) Pteridophytes\nList-II:\n(I) Chlorophyll $a, c$, fucoxanthin; stored food: mannitol and laminarin\n(II) First terrestrial plants to possess vascular tissues (xylem and phloem)\n(III) Chlorophyll $a, b$; stored food: starch\n(IV) Chlorophyll $a, d$, phycoerythrin; stored food: floridean starch",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match algal classes by major pigments and reserve food, and identify the first vascular land plants.",
+    "explanation": "Chlorophyceae store starch with Chl $a, b$ (III); Phaeophyceae store mannitol/laminarin with fucoxanthin (I); Rhodophyceae store floridean starch with phycoerythrin (IV); and Pteridophytes are the first vascular land plants (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ee-399-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: In marine or pond ecosystems, the pyramid of biomass is generally inverted because the standing crop biomass of phytoplankton is far smaller than that of the fishes/zooplankton they support.\nStatement-II: The pyramid of energy is always upright in every ecosystem because energy flows unidirectionally and some energy is inevitably lost as heat at each trophic transfer.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the shapes of ecological pyramids of biomass (aquatic) and energy (universal).",
+    "explanation": "Fast-reproducing phytoplankton can sustain a larger standing biomass of consumers, inverting the aquatic biomass pyramid (Statement-I is true), whereas energy pyramids are always upright due to thermodynamic heat loss at each trophic level (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ep-399-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The descending limb of the Loop of Henle is permeable to water but almost impermeable to electrolytes, concentrating the filtrate as it moves downward.\nStatement-II: The ascending limb of the Loop of Henle is impermeable to water but allows transport of electrolytes ($\\text{NaCl}$) into the medullary interstitium, diluting the filtrate as it ascends.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the differential permeability of the descending vs. ascending limbs in the counter-current mechanism.",
+    "explanation": "Water leaves the descending limb by osmosis (concentrating filtrate, Statement-I is true), whereas $\\text{NaCl}$ leaves the water-impermeable ascending limb (diluting filtrate and maintaining medullary hyperosmolarity, Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

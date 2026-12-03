@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10_math_rn_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Find the LCM of $12$, $15$, and $21$ by the prime factorisation method.",
+    "options": [
+      "$210$",
+      "$420$",
+      "$60$",
+      "$1260$"
+    ],
+    "correctIndex": 1,
+    "hint": "Write each number as a product of prime powers and take the highest power of every prime factor.",
+    "explanation": "$12 = 2^2 \\times 3$, $15 = 3 \\times 5$, and $21 = 3 \\times 7$. Therefore, $\\text{LCM}(12, 15, 21) = 2^2 \\times 3 \\times 5 \\times 7 = 420$.",
+    "source": "NCERT Class 10 Mathematics — Real Numbers"
+  },
+  {
+    "id": "cbse10_math_sat_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A tower stands vertically on the ground. From a point on the ground, which is $15\\text{ m}$ away from the foot of the tower, the angle of elevation of the top of the tower is found to be $60^\\circ$. Find the height of the tower.",
+    "options": [
+      "$15\\text{ m}$",
+      "$15\\sqrt{3}\\text{ m}$",
+      "$5\\sqrt{3}\\text{ m}$",
+      "$30\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\tan 60^\\circ = \\frac{\\text{Height of tower}}{\\text{Distance from foot}}$.",
+    "explanation": "Let $h$ be the height of the tower. Then $\\tan 60^\\circ = \\frac{h}{15} \\implies \\sqrt{3} = \\frac{h}{15} \\implies h = 15\\sqrt{3}\\text{ m}$.",
+    "source": "NCERT Class 10 Mathematics — Some Applications of Trigonometry"
+  },
+  {
+    "id": "cbse10_math_stat_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Using the empirical relationship between the three measures of central tendency, if the Mean of a data set is $25$ and the Median is $26$, what is the Mode?",
+    "options": [
+      "$24$",
+      "$27$",
+      "$28$",
+      "$29$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $3\\text{ Median} = \\text{Mode} + 2\\text{ Mean}$.",
+    "explanation": "Using the empirical relationship $\\text{Mode} = 3\\text{ Median} - 2\\text{ Mean} = 3(26) - 2(25) = 78 - 50 = 28$.",
+    "source": "NCERT Class 10 Mathematics — Statistics"
+  },
+  {
+    "id": "cbse10_math_sav_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "A solid is in the shape of a cone standing on a hemisphere with both their radii being equal to $1\\text{ cm}$ and the height of the cone is equal to its radius ($1\\text{ cm}$). Find the volume of the solid in terms of $\\pi$.",
+    "options": [
+      "$\\frac{\\pi}{3}\\text{ cm}^3$",
+      "$\\frac{2\\pi}{3}\\text{ cm}^3$",
+      "$\\pi\\text{ cm}^3$",
+      "$2\\pi\\text{ cm}^3$"
+    ],
+    "correctIndex": 2,
+    "hint": "Add the volume of the cone ($\\frac{1}{3}\\pi r^2 h$) and the volume of the hemisphere ($\\frac{2}{3}\\pi r^3$).",
+    "explanation": "Volume $= \\frac{1}{3}\\pi r^2 h + \\frac{2}{3}\\pi r^3 = \\frac{1}{3}\\pi (1)^2(1) + \\frac{2}{3}\\pi (1)^3 = \\frac{\\pi}{3} + \\frac{2\\pi}{3} = \\pi\\text{ cm}^3$.",
+    "source": "NCERT Class 10 Mathematics — Surface Areas and Volumes"
+  },
+  {
+    "id": "cbse10_math_tri_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In $\\triangle ABC$, $DE \\parallel BC$ such that $AD = 2\\text{ cm}$, $DB = 3\\text{ cm}$, and $AE = 4\\text{ cm}$. Find $EC$.",
+    "options": [
+      "$4\\text{ cm}$",
+      "$5\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$8\\text{ cm}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply the Basic Proportionality Theorem (Thales' Theorem): $\\frac{AD}{DB} = \\frac{AE}{EC}$.",
+    "explanation": "Since $DE \\parallel BC$, by Basic Proportionality Theorem, $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies \\frac{2}{3} = \\frac{4}{EC} \\implies EC = \\frac{4 \\times 3}{2} = 6\\text{ cm}$.",
+    "source": "NCERT Class 10 Mathematics — Triangles"
+  },
+  {
+    "id": "cbse10_sci_cre_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which of the following gases is flushed into bags of chips by manufacturers to prevent them from getting oxidised (rancidity)?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen",
+      "Chlorine"
+    ],
+    "correctIndex": 1,
+    "hint": "It is an unreactive gas that makes up about $78\\%$ of Earth's atmosphere.",
+    "explanation": "Chips manufacturers usually flush bags of chips with nitrogen gas (an inert/unreactive gas at room temperature) to prevent fats and oils in the chips from getting oxidised and turning rancid.",
+    "source": "NCERT Class 10 Science — Chemical Reactions and Equations"
+  },
+  {
+    "id": "cbse10_sci_lrr_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 40,
+    "question": "An object is placed at a distance of $10\\text{ cm}$ in front of a convex mirror of focal length $15\\text{ cm}$. Find the position of the image.",
+    "options": [
+      "$6\\text{ cm}$ behind the mirror",
+      "$6\\text{ cm}$ in front of the mirror",
+      "$30\\text{ cm}$ behind the mirror",
+      "$30\\text{ cm}$ in front of the mirror"
+    ],
+    "correctIndex": 0,
+    "hint": "Using the New Cartesian Sign Convention for a convex mirror, $u = -10\\text{ cm}$ and $f = +15\\text{ cm}$.",
+    "explanation": "By the mirror formula, $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f} \\implies \\frac{1}{v} = \\frac{1}{15} - \\frac{1}{-10} = \\frac{1}{15} + \\frac{1}{10} = \\frac{5}{30} = \\frac{1}{6} \\implies v = +6\\text{ cm}$. The positive sign shows the image is $6\\text{ cm}$ behind the mirror.",
+    "source": "NCERT Class 10 Science — Light: Reflection and Refraction"
+  },
+  {
+    "id": "cbse10_sst_ds_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which criterion is used by the World Bank in its World Development Reports to classify countries as rich or low-income?",
+    "options": [
+      "Human Development Index (HDI)",
+      "Per Capita Income",
+      "Literacy Rate",
+      "Life Expectancy at Birth"
+    ],
+    "correctIndex": 1,
+    "hint": "It is calculated by dividing the total income of a country by its total population.",
+    "explanation": "The World Bank uses Per Capita Income (average income) as the main criterion in its World Development Reports to classify countries into high-income and low-income categories.",
+    "source": "NCERT Class 10 Economics — Development"
+  },
+  {
+    "id": "cbse10_sst_fwr_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which movement in the Himalayas is famous for successfully resisting deforestation and demonstrating community afforestation with indigenous species?",
+    "options": [
+      "Narmada Bachao Andolan",
+      "Chipko Movement",
+      "Silent Valley Movement",
+      "Appiko Movement"
+    ],
+    "correctIndex": 1,
+    "hint": "Villagers hugged trees to prevent contractors from cutting them down.",
+    "explanation": "The famous Chipko Movement in the Himalayas not only successfully resisted deforestation in several areas but also showed that community afforestation with indigenous species can be enormously successful.",
+    "source": "NCERT Class 10 Geography — Forest and Wildlife Resources"
+  },
+  {
+    "id": "cbse10_sst_grc_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In India, what proportion of seats are reserved for women in local self-government bodies (Panchayats and Municipalities)?",
+    "options": [
+      "One-fourth",
+      "One-third",
+      "One-half",
+      "Two-thirds"
+    ],
+    "correctIndex": 1,
+    "hint": "This constitutional provision was introduced through the 73rd and 74th Constitutional Amendments.",
+    "explanation": "Under the 73rd and 74th Constitutional Amendments, at least one-third of all seats in local government bodies — in Panchayats and Municipalities — are reserved for women.",
+    "source": "NCERT Class 10 Political Science — Gender, Religion and Caste"
+  },
+  {
+    "id": "cbse10_sst_gie_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Removing barriers or restrictions set by the government on foreign trade and foreign investment is known as:",
+    "options": [
+      "Nationalisation",
+      "Liberalisation",
+      "Collectivisation",
+      "Protectionism"
+    ],
+    "correctIndex": 1,
+    "hint": "India adopted this policy along with privatisation and globalisation in 1991.",
+    "explanation": "Liberalisation refers to removing government-imposed trade barriers or restrictions so that goods can be imported and exported easily and foreign companies can set up factories and offices.",
+    "source": "NCERT Class 10 Economics — Globalisation and the Indian Economy"
+  },
+  {
+    "id": "cbse10_sst_mi_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which city is known as the 'Electronic Capital of India'?",
+    "options": [
+      "Hyderabad",
+      "Pune",
+      "Bengaluru",
+      "Chennai"
+    ],
+    "correctIndex": 2,
+    "hint": "It is the capital of Karnataka and a major hub for India's IT and electronics industry.",
+    "explanation": "Bengaluru has emerged as the Electronic Capital of India, with major concentrations of software technology parks and electronics manufacturing.",
+    "source": "NCERT Class 10 Geography — Manufacturing Industries"
+  },
+  {
+    "id": "cbse10_sst_mer_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which is the finest quality of iron ore with a very high content of iron up to $70\\%$ and excellent magnetic qualities?",
+    "options": [
+      "Hematite",
+      "Magnetite",
+      "Limonite",
+      "Siderite"
+    ],
+    "correctIndex": 1,
+    "hint": "Its name comes from its strong magnetic properties, making it especially valuable in the electrical industry.",
+    "explanation": "Magnetite is the finest iron ore with a very high content of iron up to $70\\%$. It has excellent magnetic qualities, especially valuable in the electrical industry.",
+    "source": "NCERT Class 10 Geography — Minerals and Energy Resources"
+  },
+  {
+    "id": "cbse10_sst_mc_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In India, which institution issues currency notes on behalf of the Central Government?",
+    "options": [
+      "State Bank of India",
+      "Reserve Bank of India",
+      "Ministry of Finance",
+      "NITI Aayog"
+    ],
+    "correctIndex": 1,
+    "hint": "It is India's central bank.",
+    "explanation": "As per Indian law, the Reserve Bank of India (RBI) issues currency notes on behalf of the Central Government, and no other individual or organisation is allowed to issue currency.",
+    "source": "NCERT Class 10 Economics — Money and Credit"
+  },
+  {
+    "id": "cbse10_sst_ne_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Who hosted the Congress of Vienna in 1815?",
+    "options": [
+      "Giuseppe Mazzini",
+      "Otto von Bismarck",
+      "Duke Metternich",
+      "Napoleon Bonaparte"
+    ],
+    "correctIndex": 2,
+    "hint": "He was the Austrian Chancellor.",
+    "explanation": "In 1815, representatives of the European powers — Britain, Russia, Prussia, and Austria — met at Vienna to draw up a settlement for Europe. The Congress was hosted by the Austrian Chancellor, Duke Metternich.",
+    "source": "NCERT Class 10 History — The Rise of Nationalism in Europe"
+  }
+]

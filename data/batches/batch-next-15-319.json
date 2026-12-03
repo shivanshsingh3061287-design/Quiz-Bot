@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-phy-um-319-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A physical quantity $P$ is related to four observables $a, b, c,$ and $d$ as $P = \\frac{a^3 b^2}{\\sqrt{c}\\,d}$. The percentage errors of measurement in $a, b, c,$ and $d$ are $1\\%$, $3\\%$, $4\\%$, and $2\\%$ respectively. Calculate the maximum percentage error in $P$.",
+    "options": [
+      "10%",
+      "11%",
+      "13%",
+      "15%"
+    ],
+    "correctIndex": 2,
+    "hint": "Combine fractional errors using $\\frac{\\Delta P}{P} = 3\\frac{\\Delta a}{a} + 2\\frac{\\Delta b}{b} + \\frac{1}{2}\\frac{\\Delta c}{c} + \\frac{\\Delta d}{d}$.",
+    "explanation": "Maximum percentage error in $P$:\\n$$\\frac{\\Delta P}{P} \\times 100\\% = 3(1\\%) + 2(3\\%) + \\frac{1}{2}(4\\%) + 1(2\\%) = 3\\% + 6\\% + 2\\% + 2\\% = 13\\%.$$",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wav-319-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In a stationary wave on a stretched string fixed at both ends, all particles within the same loop (between two consecutive nodes) vibrate in phase, whereas particles in adjacent loops vibrate with a phase difference of $\\pi$ radians.\\n**Statement-II:** In a standing wave, there is no net transfer of energy across any node.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Examine $y(x,t) = 2A\\sin(kx)\\cos(\\omega t)$ for sign changes across nodes and energy flow.",
+    "explanation": "In $y(x,t) = 2A\\sin(kx)\\cos(\\omega t)$, $\\sin(kx)$ keeps the same sign within one loop (all points in phase) and flips sign across a node (phase difference $\\pi$). Since nodes remain permanently at rest, no energy crosses a node. Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wep-319-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I with List-II:\\n\\n**List-I**\\n(P) Elastic collision\\n(Q) Perfectly inelastic collision\\n(R) Conservative force\\n(S) Instantaneous power\\n\\n**List-II**\\n(1) Work done around any closed path is zero\\n(2) $\\vec{F} \\cdot \\vec{v}$\\n(3) Both linear momentum and total kinetic energy are conserved ($e = 1$)\\n(4) Colliding bodies stick together after impact ($e = 0$)",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Match each mechanics concept with its defining property or formula.",
+    "explanation": "(P) Elastic collision conserves both momentum and KE ($e=1$) $\\rightarrow$ (3).\\n(Q) Perfectly inelastic collision has bodies sticking together ($e=0$) $\\rightarrow$ (4).\\n(R) Conservative force does zero work in a closed loop $\\rightarrow$ (1).\\n(S) Instantaneous power $P = \\vec{F} \\cdot \\vec{v}$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bc-319-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A conservation biologist compares two strategies to protect a critically endangered endemic orchid: (i) protecting its entire native tropical forest ecosystem, and (ii) cryopreserving its seeds and pollen in a seed bank and botanical garden. Which terms classify strategies (i) and (ii) respectively?",
+    "options": [
+      "(i) *In-situ* conservation; (ii) *Ex-situ* conservation",
+      "(i) *Ex-situ* conservation; (ii) *In-situ* conservation",
+      "Both (i) and (ii) are *in-situ* conservation",
+      "Both (i) and (ii) are *ex-situ* conservation"
+    ],
+    "correctIndex": 0,
+    "hint": "*In-situ* means on-site (within the natural habitat), while *ex-situ* means off-site.",
+    "explanation": "Protecting a species in its natural habitat (biosphere reserves, national parks, sacred groves) is *in-situ* conservation, whereas preserving gametes, seeds, or organisms outside their natural habitat (seed banks, cryopreservation, botanical gardens) is *ex-situ* conservation.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-ba-319-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "During the maturation of proinsulin into functional human insulin, which structural change occurs, and how did Eli Lilly (1983) produce recombinant human insulin?",
+    "options": [
+      "The C-peptide is removed from proinsulin; Eli Lilly expressed A and B chains separately in *E. coli* plasmids and joined them via disulphide bonds",
+      "The A-peptide is removed from proinsulin; Eli Lilly expressed B and C chains together in yeast",
+      "The B-peptide is removed from proinsulin; Eli Lilly joined A and C chains via peptide bonds",
+      "No peptide is removed; proinsulin is directly active in human blood"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three polypeptide stretches (A, B, and C) in proinsulin.",
+    "explanation": "Proinsulin contains an extra C-peptide that is cleaved off during maturation, leaving A and B chains linked by disulphide bridges. Eli Lilly synthesised DNA sequences for chains A and B separately, produced them in *E. coli*, and combined them via disulphide bonds.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bpp-319-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "During Polymerase Chain Reaction (PCR), starting with $1$ double-stranded DNA template molecule and assuming $100\\%$ amplification efficiency per cycle, how many DNA molecules are present at the end of $10$ cycles, and what is the minimum number of cycles required to exceed $1{,}000{,}000$ ($10^6$) copies?",
+    "options": [
+      "$1{,}024$ copies; $20$ cycles",
+      "$512$ copies; $20$ cycles",
+      "$1{,}024$ copies; $19$ cycles",
+      "$2{,}048$ copies; $21$ cycles"
+    ],
+    "correctIndex": 0,
+    "hint": "Each PCR cycle doubles the number of DNA molecules: $N = 2^n$.",
+    "explanation": "After $n = 10$ cycles: $2^{10} = 1{,}024$ copies.\\nSince $2^{19} = 524{,}288 < 10^6$ and $2^{20} = 1{,}048{,}576 > 10^6$, a minimum of $20$ cycles is needed to exceed $10^6$ copies.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-eco-319-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Decomposition of detritus is faster when detritus is rich in nitrogen and water-soluble sugars, and slower when it is rich in lignin and chitin.\\n**Reason (R):** Warm and moist environmental conditions favour microbial activity and enzymatic breakdown of detritus, whereas low temperatures and anaerobiosis inhibit decomposition.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 1,
+    "hint": "Note that (A) describes the chemical composition of detritus, while (R) describes climatic factors.",
+    "explanation": "Both (A) and (R) are true NCERT statements about factors controlling decomposition rate. However, (R) describes climatic conditions (temperature, moisture, oxygen) rather than explaining why nitrogen/sugar-rich detritus decomposes faster than lignin/chitin-rich detritus.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-evo-319-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In England before industrialisation (1850s), white-winged moths (*Biston betularia*) outnumbered dark melanic moths on lichen-covered tree trunks. After industrialisation (1920s), soot darkened tree bark and killed lichens, resulting in dark-winged moths becoming far more numerous than white-winged moths. Which evolutionary mechanism does this classic case illustrate?",
+    "options": [
+      "Natural selection (industrial melanism)",
+      "Adaptive radiation",
+      "Genetic drift (founder effect)",
+      "Convergent evolution"
+    ],
+    "correctIndex": 0,
+    "hint": "Predators spotted the moths that failed to camouflage against the changed background.",
+    "explanation": "In a mixed population, individuals better camouflaged against predators survived and reproduced more successfully—a textbook example of directional **natural selection** (industrial melanism).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hhd-319-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A patient presents with sustained high fever ($39^\\circ\\text{C}\\text{–}40^\\circ\\text{C}$), weakness, stomach pain, constipation, headache, and loss of appetite. A **Widal test** confirms the diagnosis. Identify the causative pathogen and its primary mode of transmission.",
+    "options": [
+      "*Salmonella typhi*; transmitted through contaminated food and water",
+      "*Streptococcus pneumoniae*; transmitted through respiratory droplets",
+      "*Plasmodium vivax*; transmitted by female *Anopheles* mosquito",
+      "*Wuchereria bancrofti*; transmitted by *Culex* mosquito"
+    ],
+    "correctIndex": 0,
+    "hint": "The Widal test is the standard diagnostic test for typhoid fever.",
+    "explanation": "Typhoid fever is caused by the bacterium *Salmonella typhi*, which enters the small intestine through contaminated food and water and is confirmed by the Widal test.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hr-319-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the $28$-day human menstrual cycle, a rapid surge in which pituitary hormone around day $14$ induces rupture of the mature Graafian follicle and release of the ovum (ovulation)?",
+    "options": [
+      "Follicle Stimulating Hormone (FSH)",
+      "Luteinising Hormone (LH)",
+      "Progesterone",
+      "Oxytocin"
+    ],
+    "correctIndex": 1,
+    "hint": "This mid-cycle peak is famously called the 'LH surge'.",
+    "explanation": "Rapid secretion of Luteinising Hormone (LH) leading to its maximum level during the mid-cycle (day 14)—the LH surge—induces rupture of the Graafian follicle and ovulation.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mhw-319-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "An anaerobic biogas digester processing cattle dung slurry produces $40\\text{ m}^3$ of biogas per day. If the biogas contains $65\\%$ methane ($\\text{CH}_4$), $30\\%$ $\\text{CO}_2$, and $5\\%$ other gases by volume, calculate the total volume of methane produced in $7$ days.",
+    "options": [
+      "$156\\text{ m}^3$",
+      "$182\\text{ m}^3$",
+      "$196\\text{ m}^3$",
+      "$280\\text{ m}^3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find $65\\%$ of $40\\text{ m}^3$ for one day's methane, then multiply by $7$.",
+    "explanation": "Daily methane production $= 0.65 \\times 40 = 26\\text{ m}^3/\\text{day}$.\\nIn $7$ days $= 26 \\times 7 = 182\\text{ m}^3$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mbi-319-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** In the *lac* operon of *E. coli*, the structural genes (*lacZ*, *lacY*, *lacA*) are switched ON when lactose is present in the growth medium.\\n**Reason (R):** Lactose (in the form of allolactose) acts as an inducer by binding to the repressor protein, inactivating it so it cannot bind to the operator and allowing RNA polymerase to transcribe the structural genes.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Jacob and Monod's inducible operon model.",
+    "explanation": "In the presence of an inducer (lactose/allolactose), the repressor is inactivated by interaction with the inducer, freeing the operator so RNA polymerase can access the promoter and transcribe *lacZ, lacY, lacA*. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-op-319-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A pond had $40$ lotus plants last year. Through reproduction, $12$ new lotus plants were added this year, while $4$ plants died. Calculate the birth rate (per lotus per year), the death rate (per lotus per year), and the net population at the end of the year.",
+    "options": [
+      "Birth rate $0.30$, Death rate $0.10$, Net population $48$",
+      "Birth rate $0.25$, Death rate $0.10$, Net population $48$",
+      "Birth rate $0.30$, Death rate $0.12$, Net population $46$",
+      "Birth rate $0.40$, Death rate $0.10$, Net population $52$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide births and deaths by the initial population ($40$).",
+    "explanation": "Birth rate $= \\frac{12}{40} = 0.30$ offspring per lotus per year.\\nDeath rate $= \\frac{4}{40} = 0.10$ individuals per lotus per year.\\nNet population $= 40 + 12 - 4 = 48$ lotus plants.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-piv-319-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Haemophilia is an X-linked recessive disorder that is much more frequently expressed in human males than in females.\\n**Reason (R):** Males are hemizygous ($XY$) with only one X chromosome, so a single recessive haemophilia allele expresses the trait, whereas females ($XX$) must inherit the recessive allele on both X chromosomes to express the disease.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the sex-chromosome genotypes of males ($XY$) and females ($XX$).",
+    "explanation": "Because males have only one X chromosome, there is no normal allele on a second X chromosome to mask the recessive haemophilia allele. Females with one mutant allele are unaffected carriers. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-rh-319-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A couple is unable to conceive because the male partner has a very low sperm count (oligospermia), while the female partner has normal ovulatory and uterine function. Which Assisted Reproductive Technology (ART) procedure involves directly injecting a single sperm into the cytoplasm of an ovum in the laboratory to form an embryo?",
+    "options": [
+      "GIFT (Gamete Intra Fallopian Transfer)",
+      "ZIFT (Zygote Intra Fallopian Transfer)",
+      "ICSI (Intracytoplasmic Sperm Injection)",
+      "IUD (Intrauterine Device)"
+    ],
+    "correctIndex": 2,
+    "hint": "Look for the ART technique specifically designed for severe male-factor infertility where a sperm is injected directly into the egg.",
+    "explanation": "ICSI (Intracytoplasmic Sperm Injection) is a specialised ART procedure in which a single sperm is directly injected into the ovum in vitro to achieve fertilisation when sperm count or motility is very low.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

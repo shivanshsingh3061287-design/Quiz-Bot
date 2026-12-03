@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-phys-wo-369-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a single-slit diffraction experiment, monochromatic light of wavelength $\\lambda = 600\\text{ nm}$ is incident normally on a slit of width $a = 0.2\\text{ mm}$, and the pattern is observed on a screen $D = 2.0\\text{ m}$ away. Calculate the angular width and linear width of the central diffraction maximum.",
+    "options": [
+      "Angular width $= 6.0 \\times 10^{-3}\\text{ rad}$; Linear width $= 12\\text{ mm}$",
+      "Angular width $= 3.0 \\times 10^{-3}\\text{ rad}$; Linear width $= 6\\text{ mm}$",
+      "Angular width $= 6.0 \\times 10^{-3}\\text{ rad}$; Linear width $= 6\\text{ mm}$",
+      "Angular width $= 1.5 \\times 10^{-3}\\text{ rad}$; Linear width $= 3\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Angular width of the central maximum is $\\frac{2\\lambda}{a}$ and its linear width is $\\frac{2\\lambda D}{a}$.",
+    "explanation": "- Angular width of central maximum: $2\\theta_1 = \\frac{2\\lambda}{a} = \\frac{2 \\times 600 \\times 10^{-9}}{0.2 \\times 10^{-3}} = 6.0 \\times 10^{-3}\\text{ rad}$.\n- Linear width: $w = 2\\theta_1 D = (6.0 \\times 10^{-3}) \\times 2.0 = 1.2 \\times 10^{-2}\\text{ m} = 12\\text{ mm}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-am-369-02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Calculate the molar mass of ammonium sulphate $[(\\text{NH}_4)_2\\text{SO}_4]$ and the percentage by mass of nitrogen in it. (Atomic masses: $\\text{N} = 14\\text{ u}$, $\\text{H} = 1\\text{ u}$, $\\text{S} = 32\\text{ u}$, $\\text{O} = 16\\text{ u}$).",
+    "options": [
+      "$132\\text{ g mol}^{-1}$; $21.21\\%$ nitrogen",
+      "$132\\text{ g mol}^{-1}$; $10.61\\%$ nitrogen",
+      "$114\\text{ g mol}^{-1}$; $24.56\\%$ nitrogen",
+      "$140\\text{ g mol}^{-1}$; $20.00\\%$ nitrogen"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum $2(14 + 4) + 32 + 4(16)$ for the molar mass, then divide $28$ by the total.",
+    "explanation": "- Molar mass of $(\\text{NH}_4)_2\\text{SO}_4 = 2(14 + 4 \\times 1) + 32 + 4(16) = 36 + 32 + 64 = 132\\text{ g mol}^{-1}$.\n- Mass of nitrogen in $1\\text{ mol} = 2 \\times 14 = 28\\text{ g}$.\n- Percentage of nitrogen $= \\frac{28}{132} \\times 100\\% \\approx 21.21\\%$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-flm-369-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the dynamical concepts in List I with their mathematical expressions in List II:\n\nList I:\n(P) Linear momentum ($p$)\n(Q) Rate of change of momentum\n(R) Conservation of linear momentum (two colliding bodies, no external force)\n(S) Recoil velocity of a gun ($M$) firing a bullet ($m, v$)\n\nList II:\n(1) $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2$\n(2) $-\\frac{mv}{M}$\n(3) $mv$ (SI unit: $\\text{kg m s}^{-1}$)\n(4) Net external force ($F$)",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-4, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "By Newton's third law, gun momentum $+Mv$ and bullet momentum $+mv$ sum to zero.",
+    "explanation": "- (P) Linear momentum: $p = mv$ $\\rightarrow$ (3).\n- (Q) Rate of change of momentum: $F = \\Delta p / \\Delta t$ $\\rightarrow$ (4).\n- (R) Conservation of momentum: $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2$ $\\rightarrow$ (1).\n- (S) Gun recoil velocity: $V = -\\frac{mv}{M}$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-fwsm-369-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: A worker uses an ideal lever of total length $2.4\\text{ m}$ (with the fulcrum placed $0.4\\text{ m}$ from the load) to lift a stone of weight $1000\\text{ N}$. Calculate the mechanical advantage (MA) of the lever and the minimum effort required.",
+    "options": [
+      "$\\text{MA} = 5$; Effort $= 200\\text{ N}$",
+      "$\\text{MA} = 6$; Effort $= 166.7\\text{ N}$",
+      "$\\text{MA} = 4$; Effort $= 250\\text{ N}$",
+      "$\\text{MA} = 0.2$; Effort $= 5000\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Effort arm $= 2.4 - 0.4 = 2.0\\text{ m}$; $\\text{MA} = \\frac{\\text{Effort arm}}{\\text{Load arm}}$.",
+    "explanation": "- Load arm $= 0.4\\text{ m}$; Effort arm $= 2.4 - 0.4 = 2.0\\text{ m}$.\n- Mechanical Advantage: $\\text{MA} = \\frac{2.0}{0.4} = 5$.\n- Minimum Effort $= \\frac{\\text{Load}}{\\text{MA}} = \\frac{1000}{5} = 200\\text{ N}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-grav-369-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding buoyancy and flotation:\nStatement-I: By Archimedes' principle, a body immersed fully or partially in a fluid experiences an upward buoyant force equal to the weight of the fluid displaced by it.\nStatement-II: A solid object floats in a liquid if its average density is less than or equal to the density of the liquid, because the weight of the displaced liquid balances the object's weight.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the downward weight of an object with the maximum upward buoyant force when fully submerged.",
+    "explanation": "Archimedes' principle states that upward thrust equals the weight of displaced fluid. When an object's density is less than or equal to the fluid's density, it displaces a weight of fluid equal to its own weight and floats. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-ifr-369-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding composite fish culture:\nStatement-I: Composite fish culture stocks five or six compatible fish species with different feeding habits in a single pond so that they do not compete for food and utilise all food zones.\nStatement-II: In a composite fish pond, *Catla* is a surface feeder, *Rohu* feeds in the middle zone, *Mrigal* and common carp are bottom feeders, and grass carp feeds on aquatic weeds.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the feeding zones (surface, middle, bottom, weeds) of Indian and exotic carps.",
+    "explanation": "Composite fish culture maximises pond yield by combining species with non-overlapping feeding niches (*Catla* at surface, *Rohu* in middle zone, *Mrigal* and common carp at bottom, grass carp on weeds). Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-mpn-369-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding change of state:\nStatement-I: During the melting of ice at $0^\\circ\\text{C}$ ($273\\text{ K}$) and $1\\text{ atm}$, the temperature remains constant until all ice melts, even though heat is continuously supplied.\nStatement-II: The heat energy absorbed (latent heat of fusion) is used to overcome intermolecular forces of attraction between particles rather than increasing their average kinetic energy.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Temperature reflects average kinetic energy of particles, while latent heat changes potential energy/state.",
+    "explanation": "During a phase change like melting, absorbed thermal energy (latent heat of fusion) breaks intermolecular bonds without raising average kinetic energy, so the temperature remains steady at $0^\\circ\\text{C}$ until melting is complete. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-mot-369-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A car starts from rest and accelerates uniformly at $2\\text{ m/s}^2$ for $10\\text{ s}$, then travels at constant velocity for the next $20\\text{ s}$, and finally decelerates uniformly to rest in $5\\text{ s}$. Calculate the total distance covered by the car.",
+    "options": [
+      "$550\\text{ m}$",
+      "$500\\text{ m}$",
+      "$600\\text{ m}$",
+      "$450\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the peak speed $v = at = 20\\text{ m/s}$, then add distances in the three phases (or compute the area of the trapezium in the $v$-$t$ graph).",
+    "explanation": "- Phase 1 ($0\\text{--}10\\text{ s}$): $v = 2 \\times 10 = 20\\text{ m/s}$; $s_1 = \\frac{1}{2}(2)(10)^2 = 100\\text{ m}$.\n- Phase 2 ($10\\text{--}30\\text{ s}$): $s_2 = 20 \\times 20 = 400\\text{ m}$.\n- Phase 3 ($30\\text{--}35\\text{ s}$): $s_3 = \\frac{20 + 0}{2} \\times 5 = 50\\text{ m}$.\n- Total distance $= 100 + 400 + 50 = 550\\text{ m}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-snd-369-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding echoes in air at $22^\\circ\\text{C}$ (speed of sound $= 344\\text{ m/s}$, persistence of hearing $= 0.1\\text{ s}$):\nStatement-I: The minimum distance of the reflecting obstacle from the sound source to hear a distinct echo is $17.2\\text{ m}$.\nStatement-II: Because the sound travels to the obstacle and back (total distance $2d$) in at least $0.1\\text{ s}$, $2d = 344 \\times 0.1 = 34.4\\text{ m} \\implies d = 17.2\\text{ m}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember to divide the round-trip distance $34.4\\text{ m}$ by $2$.",
+    "explanation": "For a distinct echo, the reflected sound must reach the ear at least $0.1\\text{ s}$ after the original sound. With $v = 344\\text{ m/s}$, round-trip distance $2d = 344 \\times 0.1 = 34.4\\text{ m}$, so minimum one-way distance $d = 17.2\\text{ m}$. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-atom-369-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: Naturally occurring chlorine consists of two isotopes: ${}_{17}^{35}\\text{Cl}$ ($75\\%$ abundance) and ${}_{17}^{37}\\text{Cl}$ ($25\\%$ abundance). Calculate the average atomic mass of chlorine.",
+    "options": [
+      "$35.5\\text{ u}$",
+      "$36.0\\text{ u}$",
+      "$35.2\\text{ u}$",
+      "$36.5\\text{ u}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the weighted average: $35(0.75) + 37(0.25)$.",
+    "explanation": "Average atomic mass $= \\left(35 \\times \\frac{75}{100}\\right) + \\left(37 \\times \\frac{25}{100}\\right) = 26.25 + 9.25 = 35.5\\text{ u}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-cell-369-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the eukaryotic cell organelles in List I with their key features/functions in List II:\n\nList I:\n(P) Mitochondria\n(Q) Lysosomes\n(R) Golgi apparatus\n(S) Plastids (Chloroplasts)\n\nList II:\n(1) Packaging, modification, and dispatch of cellular materials; forms lysosomes\n(2) Site of photosynthesis; contains chlorophyll and its own DNA/ribosomes\n(3) Powerhouse of the cell; synthesises ATP and has its own DNA/ribosomes\n(4) Membrane-bound sacs of digestive enzymes (\"suicidal bags\")",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-2, Q-4, R-1, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Mitochondria generate ATP; lysosomes contain hydrolytic enzymes.",
+    "explanation": "- (P) Mitochondria: ATP synthesis, own DNA/ribosomes $\\rightarrow$ (3).\n- (Q) Lysosomes: digestive enzymes (\"suicidal bags\") $\\rightarrow$ (4).\n- (R) Golgi apparatus: packaging and dispatch $\\rightarrow$ (1).\n- (S) Chloroplasts: photosynthesis $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-tis-369-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding muscular tissues:\nStatement-I: Cardiac muscle cells are cylindrical, branched, and uninucleate, showing rhythmic involuntary contraction and relaxation throughout life without fatigue.\nStatement-II: In contrast, skeletal (striated) muscle cells are long, cylindrical, unbranched, and multinucleate, and are under voluntary control.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the branching, number of nuclei, and voluntary/involuntary nature of cardiac versus skeletal muscle.",
+    "explanation": "Cardiac muscle fibres are branched and uninucleate (involuntary), whereas skeletal muscle fibres are unbranched and multinucleate (voluntary). Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-we-369-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): An object of mass $m$ falling freely from height $H$ under gravity (neglecting air resistance) has constant total mechanical energy ($K + U = mgH$) at every point during its fall.\nReason (R): As the object descends by $\\Delta h$, its gravitational potential energy decreases by $mg\\Delta h$ while its kinetic energy increases by the exact same amount $mg\\Delta h$, conserving mechanical energy.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the law of conservation of mechanical energy during free fall.",
+    "explanation": "During free fall without air resistance, potential energy lost ($mg\\Delta h$) is completely converted into kinetic energy gained ($\\frac{1}{2}mv^2$), keeping $K + U = mgH$ constant. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-circ-369-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: In a cyclic quadrilateral $ABCD$, the opposite angles are $\\angle A = (2x + 10)^\\circ$ and $\\angle C = (3x - 30)^\\circ$. Find the value of $x$ and the measures of $\\angle A$ and $\\angle C$.",
+    "options": [
+      "$x = 40;\\ \\angle A = 90^\\circ,\\ \\angle C = 90^\\circ$",
+      "$x = 36;\\ \\angle A = 82^\\circ,\\ \\angle C = 98^\\circ$",
+      "$x = 42;\\ \\angle A = 94^\\circ,\\ \\angle C = 86^\\circ$",
+      "$x = 32;\\ \\angle A = 74^\\circ,\\ \\angle C = 106^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Opposite angles of a cyclic quadrilateral are supplementary ($\\angle A + \\angle C = 180^\\circ$).",
+    "explanation": "Since $\\angle A + \\angle C = 180^\\circ$:\n$(2x + 10) + (3x - 30) = 180 \\implies 5x - 20 = 180 \\implies 5x = 200 \\implies x = 40$.\nSubstituting $x = 40$ gives $\\angle A = 2(40) + 10 = 90^\\circ$ and $\\angle C = 3(40) - 30 = 90^\\circ$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-cg-369-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Cartesian coordinates:\nStatement-I: The perpendicular distance of the point $P(-5, 7)$ from the $x$-axis is $7$ units, and its perpendicular distance from the $y$-axis is $5$ units.\nStatement-II: For any point $(x, y)$ in the Cartesian plane, its distance from the $x$-axis is $|y|$ and its distance from the $y$-axis is $|x|$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Distance from an axis is always non-negative and equals the absolute value of the *other* coordinate.",
+    "explanation": "For $P(-5, 7)$, the perpendicular distance from the $x$-axis is $|y| = |7| = 7$ units, and from the $y$-axis is $|x| = |-5| = 5$ units. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

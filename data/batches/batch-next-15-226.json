@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_phy_grav_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the approximate escape speed from the surface of the Earth?",
+    "options": [
+      "$7.9\\text{ km/s}$",
+      "$9.8\\text{ km/s}$",
+      "$11.2\\text{ km/s}$",
+      "$16.7\\text{ km/s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $v_e = \\sqrt{2gR_E}$ with $g \\approx 9.8\\text{ m/s}^2$ and $R_E \\approx 6.4 \\times 10^6\\text{ m}$.",
+    "explanation": "For Earth, $v_e = \\sqrt{2gR_E} \\approx \\sqrt{2 \\times 9.8 \\times 6.4 \\times 10^6} \\approx 11.2 \\times 10^3\\text{ m/s} = 11.2\\text{ km/s}$.",
+    "source": "NCERT Class 11 Physics, Ch. 7 (Gravitation)"
+  },
+  {
+    "id": "cbse11_phy_kt_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "How many degrees of freedom does a rigid diatomic gas molecule (such as $\\text{N}_2$ or $\\text{O}_2$) possess at room temperature?",
+    "options": [
+      "$3$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "correctIndex": 1,
+    "hint": "Count $3$ translational degrees of freedom plus rotational degrees of freedom about two perpendicular axes.",
+    "explanation": "A rigid diatomic molecule has $3$ translational degrees of freedom and $2$ rotational degrees of freedom, giving a total of $5$ degrees of freedom.",
+    "source": "NCERT Class 11 Physics, Ch. 12 (Kinetic Theory)"
+  },
+  {
+    "id": "cbse11_phy_lom_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "The impulse of a net force acting on a body over a time interval is equal to the:",
+    "options": [
+      "Change in kinetic energy",
+      "Change in linear momentum",
+      "Rate of change of acceleration",
+      "Work done per unit time"
+    ],
+    "correctIndex": 1,
+    "hint": "Impulse $J = \\int F\\,dt = \\int dp$.",
+    "explanation": "By the impulse-momentum theorem, impulse $\\vec{J} = \\vec{F}_{\\text{avg}} \\Delta t = \\Delta \\vec{p}$ (the change in linear momentum of the body).",
+    "source": "NCERT Class 11 Physics, Ch. 4 (Laws of Motion)"
+  },
+  {
+    "id": "cbse11_phy_mpf_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of surface tension?",
+    "options": [
+      "$\\text{N/m}^2$",
+      "$\\text{N/m}$",
+      "$\\text{N}\\cdot\\text{m}$",
+      "$\\text{Pa}\\cdot\\text{s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Surface tension is defined as force per unit length.",
+    "explanation": "Surface tension is force per unit length acting on a liquid surface, so its SI unit is $\\text{N/m}$ (equivalently $\\text{J/m}^2$).",
+    "source": "NCERT Class 11 Physics, Ch. 9 (Mechanical Properties of Fluids)"
+  },
+  {
+    "id": "cbse11_phy_mps_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Within the elastic limit, what does Hooke's law state about stress and strain?",
+    "options": [
+      "Stress is inversely proportional to strain",
+      "Stress is directly proportional to strain",
+      "Stress is independent of strain",
+      "Stress is proportional to the square of strain"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $\\text{Stress} = k \\times \\text{Strain}$, where $k$ is the modulus of elasticity.",
+    "explanation": "Hooke's law states that for small deformations within the elastic limit, stress is directly proportional to strain.",
+    "source": "NCERT Class 11 Physics, Ch. 8 (Mechanical Properties of Solids)"
+  },
+  {
+    "id": "cbse11_phy_mp_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the magnitude of the centripetal acceleration of a particle moving along a circular path of radius $r$ with uniform speed $v$?",
+    "options": [
+      "$\\frac{v}{r}$",
+      "$\\frac{v^2}{r}$",
+      "$\\frac{v^2}{r^2}$",
+      "$v r$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the dimensions: acceleration must have units of $\\text{m/s}^2$.",
+    "explanation": "In uniform circular motion of radius $r$ at speed $v$, the centripetal acceleration is directed towards the centre with magnitude $a_c = \\frac{v^2}{r}$.",
+    "source": "NCERT Class 11 Physics, Ch. 3 (Motion in a Plane)"
+  },
+  {
+    "id": "cbse11_phy_msl_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "A stone is dropped from rest from the top of a tall tower. Taking $g = 10\\text{ m/s}^2$, what is its speed after $3\\text{ s}$?",
+    "options": [
+      "$15\\text{ m/s}$",
+      "$30\\text{ m/s}$",
+      "$45\\text{ m/s}$",
+      "$90\\text{ m/s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v = u + g t$ with $u = 0$.",
+    "explanation": "With $u = 0$, $g = 10\\text{ m/s}^2$, and $t = 3\\text{ s}$, the speed is $v = 0 + 10 \\times 3 = 30\\text{ m/s}$.",
+    "source": "NCERT Class 11 Physics, Ch. 2 (Motion in a Straight Line)"
+  },
+  {
+    "id": "cbse11_phy_osc_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the time period $T$ of oscillation of a block of mass $m$ attached to a massless spring of spring constant $k$?",
+    "options": [
+      "$2\\pi\\sqrt{\\frac{k}{m}}$",
+      "$2\\pi\\sqrt{\\frac{m}{k}}$",
+      "$\\frac{1}{2\\pi}\\sqrt{\\frac{m}{k}}$",
+      "$2\\pi\\frac{m}{k}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Angular frequency is $\\omega = \\sqrt{\\frac{k}{m}}$ and $T = \\frac{2\\pi}{\\omega}$.",
+    "explanation": "Since $\\omega = \\sqrt{\\frac{k}{m}}$, the time period is $T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{m}{k}}$.",
+    "source": "NCERT Class 11 Physics, Ch. 13 (Oscillations)"
+  },
+  {
+    "id": "cbse11_phy_sprm_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Where does the centre of mass of a uniform thin circular ring lie?",
+    "options": [
+      "On the circumference of the ring",
+      "At the geometric centre of the ring",
+      "Halfway between the centre and the circumference",
+      "Above the plane of the ring"
+    ],
+    "correctIndex": 1,
+    "hint": "By symmetry, the centre of mass does not have to lie inside the material of the body.",
+    "explanation": "Due to radial symmetry, the centre of mass of a uniform circular ring lies at its geometric centre, even though no mass is physically present at that point.",
+    "source": "NCERT Class 11 Physics, Ch. 6 (System of Particles and Rotational Motion)"
+  },
+  {
+    "id": "cbse11_phy_tpm_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which mode of heat transfer does NOT require any material medium?",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Advection"
+    ],
+    "correctIndex": 2,
+    "hint": "Heat from the Sun reaches the Earth through the vacuum of space by this mechanism.",
+    "explanation": "Thermal radiation transfers heat via electromagnetic waves and requires no intervening material medium, unlike conduction and convection.",
+    "source": "NCERT Class 11 Physics, Ch. 10 (Thermal Properties of Matter)"
+  },
+  {
+    "id": "cbse11_phy_th_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which law of thermodynamics defines the concept of thermal equilibrium and temperature?",
+    "options": [
+      "Zeroth Law of Thermodynamics",
+      "First Law of Thermodynamics",
+      "Second Law of Thermodynamics",
+      "Third Law of Thermodynamics"
+    ],
+    "correctIndex": 0,
+    "hint": "It states that if systems A and B are each in thermal equilibrium with C, they are in thermal equilibrium with each other.",
+    "explanation": "The Zeroth Law of Thermodynamics establishes thermal equilibrium as a transitive relation and leads directly to the definition of temperature.",
+    "source": "NCERT Class 11 Physics, Ch. 11 (Thermodynamics)"
+  },
+  {
+    "id": "cbse11_phy_um_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which of the following is one of the seven fundamental (base) SI units?",
+    "options": [
+      "Newton ($\\text{N}$)",
+      "Joule ($\\text{J}$)",
+      "Kelvin ($\\text{K}$)",
+      "Watt ($\\text{W}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Newton, Joule, and Watt are derived SI units.",
+    "explanation": "Kelvin ($\\text{K}$), the SI unit of thermodynamic temperature, is one of the seven SI base units, whereas Newton, Joule, and Watt are derived units.",
+    "source": "NCERT Class 11 Physics, Ch. 1 (Units and Measurements)"
+  },
+  {
+    "id": "cbse11_phy_wav_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the speed $v$ of a transverse wave travelling along a stretched string of linear mass density $\\mu$ under tension $T$?",
+    "options": [
+      "$v = \\sqrt{\\frac{\\mu}{T}}$",
+      "$v = \\sqrt{\\frac{T}{\\mu}}$",
+      "$v = \\frac{T}{\\mu}$",
+      "$v = T\\mu$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the dimensions: $\\frac{T}{\\mu}$ has units of $\\frac{\\text{kg}\\cdot\\text{m/s}^2}{\\text{kg/m}} = \\text{m}^2/\\text{s}^2$.",
+    "explanation": "The speed of a transverse wave on a stretched string is $v = \\sqrt{\\frac{T}{\\mu}}$.",
+    "source": "NCERT Class 11 Physics, Ch. 14 (Waves)"
+  },
+  {
+    "id": "cbse11_phy_wep_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "In a perfectly elastic collision between two bodies, which of the following quantities are conserved?",
+    "options": [
+      "Only linear momentum",
+      "Only kinetic energy",
+      "Both total linear momentum and total kinetic energy",
+      "Neither linear momentum nor kinetic energy"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare elastic collisions with inelastic collisions, where kinetic energy is not conserved.",
+    "explanation": "In a perfectly elastic collision (with no external impulses), both total linear momentum and total kinetic energy of the system are conserved.",
+    "source": "NCERT Class 11 Physics, Ch. 5 (Work, Energy and Power)"
+  },
+  {
+    "id": "cbse12_bio_bc_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which of the following is an example of *ex-situ* (off-site) conservation of biodiversity?",
+    "options": [
+      "National parks",
+      "Wildlife sanctuaries",
+      "Biosphere reserves",
+      "Seed banks and botanical gardens"
+    ],
+    "correctIndex": 3,
+    "hint": "*Ex-situ* conservation protects threatened plants or animals outside their natural habitat.",
+    "explanation": "National parks, wildlife sanctuaries, and biosphere reserves are *in-situ* conservation methods, whereas seed banks, zoological parks, and botanical gardens are *ex-situ* conservation methods.",
+    "source": "NCERT Class 12 Biology, Ch. 13 (Biodiversity and Conservation)"
+  }
+]

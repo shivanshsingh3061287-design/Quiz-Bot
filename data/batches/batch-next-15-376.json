@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-phy-es-376-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "A parallel-plate air capacitor of capacitance $C_0 = 6\\,\\mu\\text{F}$ is charged to a potential difference of $100\\text{ V}$ and then disconnected from the battery. A dielectric slab of dielectric constant $K = 3$ is inserted to completely fill the space between the plates. What is the loss in electrostatic energy of the capacitor?",
+    "options": [
+      "$20\\text{ mJ}$",
+      "$10\\text{ mJ}$",
+      "$30\\text{ mJ}$",
+      "$60\\text{ mJ}$"
+    ],
+    "correctIndex": 0,
+    "hint": "With the battery disconnected, charge $Q$ remains constant, so $U = \\frac{Q^2}{2C}$ decreases by a factor of $K$.",
+    "explanation": "Initial stored energy is $U_i = \\frac{1}{2} C_0 V_0^2 = \\frac{1}{2} (6 \\times 10^{-6})(100)^2 = 30\\text{ mJ}$. After disconnecting the battery, charge $Q$ is conserved while capacitance becomes $C = K C_0 = 3C_0$. Thus final energy is $U_f = \\frac{Q^2}{2K C_0} = \\frac{U_i}{K} = \\frac{30}{3} = 10\\text{ mJ}$. The energy lost is $\\Delta U = 30 - 10 = 20\\text{ mJ}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-emi-376-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 110,
+    "question": "Case Study: A series $LCR$ circuit with $R = 30\\,\\Omega$, $L = 0.2\\text{ H}$, and $C = 62.5\\,\\mu\\text{F}$ is connected across an AC source of rms voltage $200\\text{ V}$ and angular frequency $\\omega = 200\\text{ rad/s}$. Calculate the average power dissipated in the circuit.",
+    "options": [
+      "$480\\text{ W}$",
+      "$800\\text{ W}$",
+      "$640\\text{ W}$",
+      "$320\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $X_L = \\omega L$, $X_C = \\frac{1}{\\omega C}$, impedance $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, and $P = I_{\\text{rms}}^2 R$.",
+    "explanation": "Here $X_L = 200 \\times 0.2 = 40\\,\\Omega$ and $X_C = \\frac{1}{200 \\times 62.5 \\times 10^{-6}} = 80\\,\\Omega$. The impedance is $Z = \\sqrt{30^2 + (40 - 80)^2} = \\sqrt{900 + 1600} = 50\\,\\Omega$. Thus $I_{\\text{rms}} = \\frac{200}{50} = 4\\text{ A}$, and the average power dissipated is $P = I_{\\text{rms}}^2 R = 4^2 \\times 30 = 480\\text{ W}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-kin-376-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements for a particle moving along a straight line with constant acceleration whose velocity changes uniformly from $+10\\text{ m/s}$ to $-10\\text{ m/s}$ in $4\\text{ s}$:\nStatement-I: The average speed of the particle over this $4\\text{ s}$ interval is $5\\text{ m/s}$.\nStatement-II: The magnitude of the average velocity of the particle over this $4\\text{ s}$ interval is $5\\text{ m/s}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between total distance travelled (for average speed) and net displacement (for average velocity).",
+    "explanation": "The particle comes to rest at $t = 2\\text{ s}$ ($a = -5\\text{ m/s}^2$). It travels $+10\\text{ m}$ in $[0, 2]\\text{ s}$ and $-10\\text{ m}$ in $[2, 4]\\text{ s}$. Total distance is $20\\text{ m}$, so average speed $= \\frac{20}{4} = 5\\text{ m/s}$ (Statement-I is true). Net displacement is $+10 - 10 = 0\\text{ m}$, so average velocity is $0\\text{ m/s}$ (Statement-II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-mag-376-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 100,
+    "question": "A circular coil of $50$ turns and radius $10\\text{ cm}$ carries a steady current of $2\\text{ A}$. It is placed in a uniform magnetic field of $0.5\\text{ T}$ such that the plane of the coil makes an angle of $30^\\circ$ with the direction of the magnetic field. What is the magnitude of the magnetic torque acting on the coil?",
+    "options": [
+      "$\\frac{\\sqrt{3}\\pi}{4}\\text{ N}\\cdot\\text{m}$",
+      "$\\frac{\\pi}{4}\\text{ N}\\cdot\\text{m}$",
+      "$\\frac{\\sqrt{3}\\pi}{2}\\text{ N}\\cdot\\text{m}$",
+      "$\\frac{\\pi}{2}\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that $\\tau = NIAB\\sin\\theta$, where $\\theta$ is the angle between $\\vec{B}$ and the normal to the coil's plane.",
+    "explanation": "Area of the coil is $A = \\pi (0.1)^2 = 0.01\\pi\\text{ m}^2$. Since the plane makes $30^\\circ$ with $\\vec{B}$, the normal to the plane makes $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$ with $\\vec{B}$. Thus $\\tau = NIAB\\sin 60^\\circ = 50 \\times 2 \\times 0.01\\pi \\times 0.5 \\times \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{3}\\pi}{4}\\text{ N}\\cdot\\text{m}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-opt-376-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: In Young's double-slit experiment, if the entire apparatus is immersed in a transparent liquid of refractive index $\\mu > 1$, the fringe width decreases by a factor of $\\mu$.\nStatement-II: When monochromatic light enters glass from air, its frequency decreases by a factor equal to the refractive index of glass.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall $\\beta = \\frac{\\lambda D}{d}$ and check which wave parameter remains invariant across a medium boundary.",
+    "explanation": "In a medium of refractive index $\\mu$, wavelength becomes $\\lambda' = \\frac{\\lambda}{\\mu}$, so fringe width $\\beta' = \\frac{\\lambda' D}{d} = \\frac{\\beta}{\\mu}$, making Statement-I true. Frequency depends only on the source and remains unchanged during refraction, making Statement-II false.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-ow-376-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: When a simple pendulum oscillates inside an elevator accelerating upwards, its time period decreases compared to its value when the elevator is at rest.\nStatement-II: For a particle executing SHM of amplitude $A$, its kinetic energy equals its potential energy at a displacement of $\\frac{A}{2}$ from the mean position.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $g_{\\text{eff}} = g + a$ for the upward-accelerating elevator and equate $\\frac{1}{2}k(A^2 - x^2) = \\frac{1}{2}kx^2$.",
+    "explanation": "In an upward-accelerating elevator, $g_{\\text{eff}} = g + a > g$, so $T' = 2\\pi\\sqrt{\\frac{L}{g + a}} < T$ (Statement-I is true). In SHM, $K = U \\implies \\frac{1}{2}k(A^2 - x^2) = \\frac{1}{2}kx^2 \\implies x = \\pm \\frac{A}{\\sqrt{2}} \\neq \\frac{A}{2}$ (Statement-II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-psl-376-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Case Study: A metallic wire of length $2\\text{ m}$ and uniform cross-sectional area $1\\text{ mm}^2$ is stretched by a tensile load of $200\\text{ N}$. Given that Young's modulus of the wire material is $Y = 2 \\times 10^{11}\\text{ N/m}^2$, what is the elastic potential energy stored in the wire?",
+    "options": [
+      "$0.2\\text{ J}$",
+      "$0.4\\text{ J}$",
+      "$0.1\\text{ J}$",
+      "$2.0\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the extension $\\Delta L = \\frac{FL}{AY}$ and use $U = \\frac{1}{2} F \\Delta L$.",
+    "explanation": "With $A = 1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$, the extension is $\\Delta L = \\frac{FL}{AY} = \\frac{200 \\times 2}{10^{-6} \\times 2 \\times 10^{11}} = 2 \\times 10^{-3}\\text{ m}$. The elastic potential energy stored is $U = \\frac{1}{2} F \\Delta L = \\frac{1}{2} \\times 200 \\times 2 \\times 10^{-3} = 0.2\\text{ J}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-wep-376-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: In a one-dimensional elastic collision between two bodies of equal mass where one body is initially at rest, the two bodies exchange their velocities.\nStatement-II: For a conservative force in one dimension, $F = -\\frac{dU}{dx}$, and the work done by the force over any closed path is zero.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply conservation of momentum and kinetic energy for $m_1 = m_2$ with $u_2 = 0$, and recall the definition of conservative forces.",
+    "explanation": "For an elastic head-on collision with $m_1 = m_2$ and $u_2 = 0$, momentum and kinetic energy conservation yield $v_1 = 0$ and $v_2 = u_1$, so velocities are exchanged (Statement-I is true). A conservative force is the negative gradient of potential energy and performs zero net work over any closed loop (Statement-II is true).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-bhw-376-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a sewage treatment plant, secondary biological treatment reduces the Biochemical Oxygen Demand (BOD) of $1000\\text{ L}$ of wastewater from $450\\text{ mg/L}$ to $18\\text{ mg/L}$. What is the percentage reduction in BOD and the total mass of oxygen demand removed from this volume of effluent?",
+    "options": [
+      "$96\\%$ and $432\\text{ g}$",
+      "$94\\%$ and $432\\text{ g}$",
+      "$96\\%$ and $450\\text{ g}$",
+      "$92\\%$ and $418\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $\\frac{\\text{BOD}_i - \\text{BOD}_f}{\\text{BOD}_i} \\times 100\\%$ and multiply the BOD drop per litre by $1000\\text{ L}$.",
+    "explanation": "The reduction in BOD concentration is $450 - 18 = 432\\text{ mg/L}$. The percentage reduction is $\\frac{432}{450} \\times 100\\% = 96\\%$. Across $1000\\text{ L}$, total oxygen demand removed $= 432\\text{ mg/L} \\times 1000\\text{ L} = 432{,}000\\text{ mg} = 432\\text{ g}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-bta-376-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: In Bt cotton, the CryIAc and CryIIAb genes from *Bacillus thuringiensis* encode inactive protoxins that are converted into active toxins in the alkaline pH of the insect midgut, creating pores in epithelial cells.\nStatement-II: In RNA interference (RNAi) against *Meloidogyne incognita*, *Agrobacterium* vectors introduce nematode-specific genes into tobacco plants to produce both sense and antisense RNA, forming dsRNA that silences the specific mRNA of the nematode.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Review the mechanism of Bt toxin activation and RNAi-mediated pest resistance in NCERT Class 12 Biotechnology.",
+    "explanation": "CryIAc and CryIIAb control cotton bollworms; their protoxins solubilize and activate in the alkaline gut pH, forming pores in midgut epithelial cells (Statement-I is true). For *Meloidogyne incognita*, *Agrobacterium*-mediated introduction of nematode-specific genes produces complementary sense and antisense RNA that form dsRNA and trigger RNAi silencing (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-csf-376-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: A diploid cell of an organism has $2n = 16$ chromosomes and $2C$ DNA content in the $G_1$ phase. It undergoes DNA replication in the $S$ phase and then enters meiosis. What will be the chromosome number and DNA content per daughter cell at the end of Meiosis I and at the end of Meiosis II, respectively?",
+    "options": [
+      "$8$ chromosomes, $2C$ DNA (after Meiosis I) and $8$ chromosomes, $1C$ DNA (after Meiosis II)",
+      "$16$ chromosomes, $2C$ DNA (after Meiosis I) and $8$ chromosomes, $1C$ DNA (after Meiosis II)",
+      "$8$ chromosomes, $4C$ DNA (after Meiosis I) and $8$ chromosomes, $2C$ DNA (after Meiosis II)",
+      "$8$ chromosomes, $1C$ DNA (after Meiosis I) and $4$ chromosomes, $1C$ DNA (after Meiosis II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Track the $S$ phase ($2n=16, 4C$), reductional division in Meiosis I, and equational separation of chromatids in Meiosis II.",
+    "explanation": "After $S$ phase, the cell has $16$ chromosomes ($4C$ DNA). Meiosis I separates homologous chromosomes, halving both chromosome number ($n = 8$) and DNA content ($2C$) per daughter cell. Meiosis II separates sister chromatids, keeping chromosome number at $8$ while halving DNA content to $1C$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-dlw-376-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: In Basidiomycetes, basidiospores are produced exogenously on the basidium, whereas in Ascomycetes, ascospores are produced endogenously inside sac-like asci.\nStatement-II: Viroids, discovered by T.O. Diener, are infectious agents smaller than viruses that consist of free low-molecular-weight RNA without a protein coat.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the mode of spore formation in Ascomycetes vs Basidiomycetes and the structure of viroids in Biological Classification.",
+    "explanation": "Basidiospores form exogenously on the basidium after karyogamy and meiosis, whereas ascospores form endogenously inside asci (Statement-I is true). Viroids were discovered by T.O. Diener (1971) as free low-molecular-weight RNA lacking a protein coat (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ee-376-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "In a terrestrial ecosystem, if primary producers store $20{,}000\\text{ J}$ of energy as Net Primary Productivity (NPP), how much energy will be available to the tertiary consumers according to Lindeman's $10\\%$ law?",
+    "options": [
+      "$20\\text{ J}$",
+      "$200\\text{ J}$",
+      "$2\\text{ J}$",
+      "$2{,}000\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply a $10\\%$ transfer at each step: Producers $\\rightarrow$ Primary $\\rightarrow$ Secondary $\\rightarrow$ Tertiary consumers.",
+    "explanation": "Starting with $20{,}000\\text{ J}$ in producers, primary consumers receive $10\\%$ ($2{,}000\\text{ J}$), secondary consumers receive $10\\%$ of that ($200\\text{ J}$), and tertiary consumers receive $10\\%$ of secondary consumers' energy, which is $20\\text{ J}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ep-376-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Case Study: A healthy adult produces roughly $180\\text{ L}$ of glomerular filtrate per day but excretes only $1.5\\text{ L}$ of urine. A patient with a normal glomerular filtration rate ($125\\text{ mL/min}$) has a genetic defect that eliminates Aquaporin-2 responsiveness to ADH (vasopressin) in the collecting ducts. Which condition will directly result?",
+    "options": [
+      "Excretion of large volumes of dilute (hypotonic) urine due to failure of facultative water reabsorption in the collecting duct",
+      "Excretion of concentrated (hypertonic) urine due to increased $\\text{Na}^+$ reabsorption in the PCT",
+      "Complete cessation of glomerular filtration (anuria)",
+      "Increased glucose reabsorption in the Loop of Henle leading to glycosuria"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the role of ADH (vasopressin) in facultative water reabsorption in the DCT and collecting duct.",
+    "explanation": "ADH facilitates facultative water reabsorption in the distal convoluted tubule and collecting duct. Without ADH-mediated Aquaporin-2 insertion, water is not reabsorbed in the collecting duct, causing excretion of large volumes of dilute (hypotonic) urine (nephrogenic diabetes insipidus).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ge-376-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a human pedigree chart, an affected father and an unaffected mother have all daughters affected and all sons unaffected. Furthermore, an affected heterozygous mother and an unaffected father pass the trait to $50\\%$ of their sons and $50\\%$ of their daughters. Which inheritance pattern does this pedigree show?",
+    "options": [
+      "X-linked dominant",
+      "X-linked recessive",
+      "Autosomal dominant",
+      "Autosomal recessive"
+    ],
+    "correctIndex": 0,
+    "hint": "Note that an affected father transmits his $X$ chromosome only to his daughters and never to his sons.",
+    "explanation": "An affected father ($X^A Y$) passes his $X^A$ chromosome to all daughters (so all daughters are affected) and his $Y$ chromosome to all sons (so no sons are affected). An affected heterozygous mother ($X^A X^a$) passes $X^A$ to half of her sons and half of her daughters. This is the hallmark of X-linked dominant inheritance.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

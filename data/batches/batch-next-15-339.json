@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-bio-php-339-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "In a $\\text{C}_4$ plant (such as maize), fixing $1\\text{ molecule}$ of $\\text{CO}_2$ requires $2\\text{ ATP}$ in the mesophyll cells (to regenerate PEP) in addition to the $3\\text{ ATP}$ and $2\\text{ NADPH}$ consumed in the Calvin cycle inside the bundle sheath cells. Calculate the total $\\text{ATP}$ and $\\text{NADPH}$ required by a $\\text{C}_4$ plant to synthesise $1\\text{ molecule}$ of glucose.",
+    "options": [
+      "$18\\text{ ATP}$ and $12\\text{ NADPH}$",
+      "$30\\text{ ATP}$ and $12\\text{ NADPH}$",
+      "$24\\text{ ATP}$ and $12\\text{ NADPH}$",
+      "$36\\text{ ATP}$ and $24\\text{ NADPH}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add $2\\text{ ATP}$ (mesophyll) $+ 3\\text{ ATP}$ (bundle sheath) per $\\text{CO}_2$, then multiply by $6\\text{ CO}_2$ for $1$ glucose.",
+    "explanation": "Per $\\text{CO}_2$ fixed in a $\\text{C}_4$ plant: $2 + 3 = 5\\text{ ATP}$ and $2\\text{ NADPH}$.\\nFor $1$ molecule of glucose ($6\\text{ CO}_2$): $6 \\times 5 = 30\\text{ ATP}$ and $6 \\times 2 = 12\\text{ NADPH}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-pgd-339-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Growth and Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Spraying gibberellins (such as $\\text{GA}_3$) on sugarcane crops increases stem length and sugar yield per acre, and also induces bolting in rosette plants like beet and cabbage.\\n**Reason (R):** Gibberellins stimulate internodal elongation in genetically dwarf and rosette-habit stems just prior to flowering.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the agricultural applications of gibberellins from NCERT Plant Growth and Development.",
+    "explanation": "Gibberellins promote dramatic internodal elongation, increasing sugarcane stem length (storing more sugar) and causing bolting in rosette plants. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-pk-339-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Plant group / Algal class) with List-II (Major pigments & Stored food / Feature):\\n\\n**List-I**\\n(P) Chlorophyceae (Green algae)\\n(Q) Phaeophyceae (Brown algae)\\n(R) Rhodophyceae (Red algae)\\n(S) Bryophytes (Mosses)\\n\\n**List-II**\\n(1) Chlorophyll $a, d$, phycoerythrin; Floridean starch\\n(2) Dominant haploid gametophyte with protonema and leafy stage\\n(3) Chlorophyll $a, b$; Starch\\n(4) Chlorophyll $a, c$, fucoxanthin; Mannitol and laminarin",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the NCERT comparative table of algal classes.",
+    "explanation": "(P) Chlorophyceae $\\rightarrow$ Chl $a, b$; starch (3).\\n(Q) Phaeophyceae $\\rightarrow$ Chl $a, c$, fucoxanthin; mannitol & laminarin (4).\\n(R) Rhodophyceae $\\rightarrow$ Chl $a, d$, phycoerythrin; Floridean starch (1).\\n(S) Mosses $\\rightarrow$ Protonema & leafy gametophyte (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-rp-339-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Respiration in Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In the mitochondrial Electron Transport System (ETS), which enzyme complex transfers electrons directly to molecular oxygen ($\\text{O}_2$, the terminal electron acceptor) to form water, and which complexes actively pump protons ($\\text{H}^+$) across the inner mitochondrial membrane?",
+    "options": [
+      "Cytochrome $c$ oxidase (Complex IV) reduces $\\text{O}_2$; Complexes I, III, and IV pump $\\text{H}^+$",
+      "Succinate dehydrogenase (Complex II) reduces $\\text{O}_2$; Complexes I, II, and III pump $\\text{H}^+$",
+      "NADH dehydrogenase (Complex I) reduces $\\text{O}_2$; Complexes II and IV pump $\\text{H}^+$",
+      "ATP synthase (Complex V) reduces $\\text{O}_2$; Complexes I, II, III, and IV pump $\\text{H}^+$"
+    ],
+    "correctIndex": 0,
+    "hint": "Complex II does NOT pump protons, and Complex IV contains cytochromes $a, a_3$ and two copper centres.",
+    "explanation": "Complex IV (cytochrome $c$ oxidase) passes electrons from cytochrome $c$ to $\\text{O}_2$ to form $\\text{H}_2\\text{O}$. During electron flow, Complexes I, III, and IV pump $\\text{H}^+$ from the matrix to the intermembrane space.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-soa-339-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In *Rana tigrina* (frog), the vascular system includes two special venous portal connections. Which organs are connected by the **hepatic portal vein** and the **renal portal vein** respectively?",
+    "options": [
+      "Hepatic portal vein: intestine to liver; Renal portal vein: lower parts of the body to kidneys",
+      "Hepatic portal vein: heart to lungs; Renal portal vein: liver to intestine",
+      "Hepatic portal vein: kidneys to liver; Renal portal vein: brain to heart",
+      "Hepatic portal vein: skin to heart; Renal portal vein: lungs to kidneys"
+    ],
+    "correctIndex": 0,
+    "hint": "'Hepatic' refers to the liver and 'renal' refers to the kidneys.",
+    "explanation": "In frogs, the **hepatic portal system** carries nutrient-rich venous blood from the intestine to the liver, while the **renal portal system** carries venous blood from the lower body to the kidneys.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-lw-339-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A botanical museum catalogues $120$ herbarium specimens across three Families: Solanaceae ($45$ specimens, $3$ genera), Fabaceae ($45$ specimens, $3$ genera), and Liliaceae ($30$ specimens, $2$ genera). If each genus in this collection contains $5$ distinct species, how many distinct species are represented in total, and what is the average number of specimens per species?",
+    "options": [
+      "$40$ species; $3$ specimens per species",
+      "$40$ species; $4$ specimens per species",
+      "$24$ species; $5$ specimens per species",
+      "$30$ species; $4$ specimens per species"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum the genera ($3 + 3 + 2$), multiply by $5$ species per genus, and divide $120$ specimens by total species.",
+    "explanation": "Total genera $= 3 + 3 + 2 = 8$.\\nTotal distinct species $= 8 \\times 5 = 40$.\\nAverage specimens per species $= \\frac{120}{40} = 3$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-cbms-339-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Molecule) with List-II (Hybridisation & VSEPR shape):\\n\\n**List-I**\\n(P) $\\text{SF}_6$\\n(Q) $\\text{PCl}_5$\\n(R) $\\text{SF}_4$\\n(S) $\\text{ClF}_3$\\n\\n**List-II**\\n(1) $sp^3d$, See-saw ($4$ BP, $1$ LP)\\n(2) $sp^3d$, T-shaped ($3$ BP, $2$ LP)\\n(3) $sp^3d^2$, Octahedral ($6$ BP, $0$ LP)\\n(4) $sp^3d$, Trigonal bipyramidal ($5$ BP, $0$ LP)",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Count bond pairs and lone pairs around the central atom for each hypervalent molecule.",
+    "explanation": "(P) $\\text{SF}_6$ ($6$ BP, $0$ LP) $\\rightarrow$ $sp^3d^2$, Octahedral (3).\\n(Q) $\\text{PCl}_5$ ($5$ BP, $0$ LP) $\\rightarrow$ $sp^3d$, Trigonal bipyramidal (4).\\n(R) $\\text{SF}_4$ ($4$ BP, $1$ LP) $\\rightarrow$ $sp^3d$, See-saw (1).\\n(S) $\\text{ClF}_3$ ($3$ BP, $2$ LP) $\\rightarrow$ $sp^3d$, T-shaped (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-cep-339-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "The first four successive ionisation enthalpies ($\\Delta_i H_1$ to $\\Delta_i H_4$) of a Period 3 element $X$ are $577$, $1817$, $2745$, and $11577\\text{ kJ/mol}$ respectively. Identify element $X$ and explain the sharp jump between $\\Delta_i H_3$ and $\\Delta_i H_4$.",
+    "options": [
+      "Aluminium ($\\text{Al}$); removing the $4^{\\text{th}}$ electron disrupts the stable noble-gas $[\\text{Ne}]$ core",
+      "Magnesium ($\\text{Mg}$); removing the $4^{\\text{th}}$ electron disrupts the $[\\text{Ne}]$ core",
+      "Silicon ($\\text{Si}$); removing the $4^{\\text{th}}$ electron disrupts the $3p$ subshell",
+      "Sodium ($\\text{Na}$); removing the $4^{\\text{th}}$ electron disrupts the $2s$ subshell"
+    ],
+    "correctIndex": 0,
+    "hint": "A huge jump between the $3^{\\text{rd}}$ and $4^{\\text{th}}$ ionisation enthalpies indicates $3$ valence electrons.",
+    "explanation": "The dramatic jump after $\\Delta_i H_3$ shows $X$ has $3$ valence electrons ($[\\text{Ne}]\\,3s^2 3p^1$), which is **Aluminium ($\\text{Al}$)**. Removing the $4^{\\text{th}}$ electron breaks into the tightly bound $[\\text{Ne}]$ noble-gas core.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-eq-339-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** In the Haber process $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$ ($\\Delta H = -92.4\\text{ kJ/mol}$), increasing the total pressure at constant temperature increases the equilibrium yield of ammonia.\\n**Reason (R):** According to Le Chatelier's principle, increasing pressure shifts a gaseous equilibrium towards the side with fewer moles of gas ($\\Delta n_g = 2 - 4 = -2 < 0$).",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the number of gaseous moles on the reactant side ($4$) and product side ($2$).",
+    "explanation": "Since $4$ moles of gaseous reactants form $2$ moles of gaseous $\\text{NH}_3$, high pressure favours the forward reaction by Le Chatelier's principle. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-hc-339-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Identify the major stereoisomeric products when **but-2-yne** ($\\text{CH}_3\\text{–C}\\equiv\\text{C–CH}_3$) is partially hydrogenated using:\\n(i) $\\text{H}_2$ with **Lindlar's catalyst** ($\\text{Pd}/\\text{BaSO}_4$ poisoned with quinoline)\\n(ii) **$\\text{Na}$ in liquid $\\text{NH}_3$**",
+    "options": [
+      "(i) *cis*-But-2-ene; (ii) *trans*-But-2-ene",
+      "(i) *trans*-But-2-ene; (ii) *cis*-But-2-ene",
+      "Both (i) and (ii) yield *cis*-But-2-ene",
+      "Both (i) and (ii) yield butane"
+    ],
+    "correctIndex": 0,
+    "hint": "Lindlar's catalyst gives *syn*-addition, whereas $\\text{Na}$/liq. $\\text{NH}_3$ gives *anti*-addition.",
+    "explanation": "Catalytic hydrogenation with Lindlar's catalyst adds $\\text{H}_2$ *syn* across the triple bond to give ***cis*-but-2-ene**, whereas dissolving-metal reduction with $\\text{Na}/\\text{liq. NH}_3$ proceeds via *anti*-addition to give ***trans*-but-2-ene**.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-ocbp-339-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 150,
+    "question": "In Kjeldahl's method for nitrogen estimation, the ammonia evolved from $0.50\\text{ g}$ of an organic compound was absorbed in $50\\text{ mL}$ of $0.25\\text{ M}$ $\\text{H}_2\\text{SO}_4$. The residual acid required $30\\text{ mL}$ of $0.50\\text{ M}$ $\\text{NaOH}$ for complete neutralisation. Calculate the percentage of nitrogen in the compound.",
+    "options": [
+      "14%",
+      "21%",
+      "28%",
+      "35%"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute milliequivalents of $\\text{H}_2\\text{SO}_4$ ($50 \\times 0.25 \\times 2 = 25$), subtract meq of $\\text{NaOH}$ ($30 \\times 0.50 = 15$), and use $\\%\\text{N} = \\frac{1.4 \\times \\text{meq of }\\text{NH}_3}{w}$.",
+    "explanation": "Total meq of $\\text{H}_2\\text{SO}_4$ taken $= 50 \\times (0.25 \\times 2) = 25\\text{ meq}$.\\nMeq of $\\text{NaOH}$ used $= 30 \\times 0.50 = 15\\text{ meq}$.\\nMeq of $\\text{NH}_3$ absorbed $= 25 - 15 = 10\\text{ meq}$.\\n$$\\%\\text{N} = \\frac{1.4 \\times 10}{0.50} = 28\\%.$$",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-rr-339-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Hydrogen peroxide ($\\text{H}_2\\text{O}_2$) can act as both an oxidising agent and a reducing agent.\\n**Reason (R):** In $\\text{H}_2\\text{O}_2$, oxygen is in the intermediate oxidation state of $-1$, which can decrease to $-2$ (forming $\\text{H}_2\\text{O}$) or increase to $0$ (forming $\\text{O}_2$).",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the possible oxidation states of oxygen: $-2, -1, 0$.",
+    "explanation": "Because oxygen in $\\text{H}_2\\text{O}_2$ has oxidation number $-1$ (intermediate between $-2$ and $0$), it can be reduced to $\\text{H}_2\\text{O}$ (acting as an oxidant) or oxidised to $\\text{O}_2$ (acting as a reductant). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-sbcc-339-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Calculate the molarity ($M$) of an aqueous $\\text{NaOH}$ solution prepared by dissolving $20\\text{ g}$ of $\\text{NaOH}$ (molar mass $= 40\\text{ g/mol}$) in water to make $250\\text{ mL}$ of solution, and find the volume of this $\\text{NaOH}$ solution required to completely neutralise $100\\text{ mL}$ of $0.5\\text{ M}$ $\\text{H}_2\\text{SO}_4$.",
+    "options": [
+      "$2.0\\text{ M}$ and $50\\text{ mL}$",
+      "$2.0\\text{ M}$ and $25\\text{ mL}$",
+      "$1.0\\text{ M}$ and $100\\text{ mL}$",
+      "$0.5\\text{ M}$ and $50\\text{ mL}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that $\\text{H}_2\\text{SO}_4$ is dibasic ($2\\text{NaOH} + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{Na}_2\\text{SO}_4 + 2\\text{H}_2\\text{O}$).",
+    "explanation": "Moles of $\\text{NaOH} = \\frac{20}{40} = 0.5\\text{ mol}$ in $0.25\\text{ L}$, so $M_{\\text{NaOH}} = \\frac{0.5}{0.25} = 2.0\\text{ M}$.\\nFor neutralisation, $N_1 V_1 = N_2 V_2$: $2.0 \\times V_1 = (2 \\times 0.5) \\times 100 \\Rightarrow V_1 = 50\\text{ mL}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-sa-339-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Quantum number) with List-II (Property determined):\\n\\n**List-I**\\n(P) Principal quantum number ($n$)\\n(Q) Azimuthal quantum number ($l$)\\n(R) Magnetic orbital quantum number ($m_l$)\\n(S) Electron spin quantum number ($m_s$)\\n\\n**List-II**\\n(1) Spatial orientation of the orbital\\n(2) Spin orientation of the electron ($+\\frac{1}{2}$ or $-\\frac{1}{2}$)\\n(3) Size and main energy level of the shell\\n(4) Three-dimensional shape of the subshell/orbital",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the roles of $n, l, m_l,$ and $m_s$.",
+    "explanation": "(P) $n$ $\\rightarrow$ Shell size and energy (3).\\n(Q) $l$ $\\rightarrow$ Orbital shape (4).\\n(R) $m_l$ $\\rightarrow$ Spatial orientation (1).\\n(S) $m_s$ $\\rightarrow$ Electron spin (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-td-339-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Using the bond enthalpies at $298\\text{ K}$: $\\text{H–H} = 436\\text{ kJ/mol}$, $\\text{Cl–Cl} = 242\\text{ kJ/mol}$, and $\\text{H–Cl} = 431\\text{ kJ/mol}$, calculate the standard enthalpy change ($\\Delta_r H^\\circ$) for the reaction:\\n$$\\text{H}_2(g) + \\text{Cl}_2(g) \\longrightarrow 2\\text{HCl}(g)$$",
+    "options": [
+      "$-184\\text{ kJ/mol}$",
+      "$+184\\text{ kJ/mol}$",
+      "$-247\\text{ kJ/mol}$",
+      "$+247\\text{ kJ/mol}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\Delta_r H^\\circ = \\sum \\text{Bond Enthalpies (Reactants)} - \\sum \\text{Bond Enthalpies (Products)}$.",
+    "explanation": "$$\\Delta_r H^\\circ = [\\text{BE}(\\text{H–H}) + \\text{BE}(\\text{Cl–Cl})] - 2\\,\\text{BE}(\\text{H–Cl}) = (436 + 242) - 2(431) = 678 - 862 = -184\\text{ kJ/mol}.$$",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

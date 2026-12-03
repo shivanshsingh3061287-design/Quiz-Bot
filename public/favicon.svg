@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="qbGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#qbGrad)"/>
+  <path d="M32 14L17 22.5V39.5L32 48L47 39.5V22.5L32 14Z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 48V31" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M47 22.5L32 31L17 22.5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="31" r="3" fill="#38BDF8"/>
+</svg>

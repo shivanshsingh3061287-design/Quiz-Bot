@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_phy_ecf_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of electric flux ($\\Phi_E$)?",
+    "options": [
+      "$\\text{N}\\cdot\\text{m}\\cdot\\text{C}^{-1}$",
+      "$\\text{N}\\cdot\\text{m}^2\\cdot\\text{C}^{-1}$",
+      "$\\text{N}\\cdot\\text{C}^{-1}$",
+      "$\\text{J}\\cdot\\text{C}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Electric flux is defined as $\\Phi_E = \\vec{E}\\cdot\\Delta\\vec{S}$, where $E$ has unit $\\text{N/C}$ and area $S$ has unit $\\text{m}^2$.",
+    "explanation": "Since electric field $E$ has SI unit $\\text{N}\\cdot\\text{C}^{-1}$ and area $S$ has SI unit $\\text{m}^2$, electric flux $\\Phi_E = E\\Delta S\\cos\\theta$ has SI unit $\\text{N}\\cdot\\text{m}^2\\cdot\\text{C}^{-1}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 1 (Electric Charges and Fields)"
+  },
+  {
+    "id": "cbse12_phy_emi_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Lenz's law of electromagnetic induction is a direct consequence of the law of conservation of:",
+    "options": [
+      "Electric charge",
+      "Linear momentum",
+      "Energy",
+      "Angular momentum"
+    ],
+    "correctIndex": 2,
+    "hint": "Mechanical work must be done against the opposing magnetic force to induce electrical energy in the circuit.",
+    "explanation": "Lenz's law states that the polarity of induced emf tends to oppose the change in magnetic flux that produced it; mechanical work done against this opposition is converted into electrical energy, upholding conservation of energy.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 6 (Electromagnetic Induction)"
+  },
+  {
+    "id": "cbse12_phy_emw_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which region of the electromagnetic spectrum is commonly used in radar systems for aircraft navigation?",
+    "options": [
+      "Gamma rays",
+      "Ultraviolet rays",
+      "Microwaves",
+      "Radio waves of wavelength $> 100\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "hint": "These short-wavelength waves (between $0.1\\text{ m}$ and $1\\text{ mm}$) are produced by klystrons, magnetrons, and Gunn diodes.",
+    "explanation": "Due to their short wavelengths, microwaves are suitable for radar systems used in aircraft navigation and speed guns.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 8 (Electromagnetic Waves)"
+  },
+  {
+    "id": "cbse12_phy_epc_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Two identical capacitors, each of capacitance $C$, are connected in series. What is their equivalent capacitance?",
+    "options": [
+      "$2C$",
+      "$C$",
+      "$\\frac{C}{2}$",
+      "$\\frac{C}{4}$"
+    ],
+    "correctIndex": 2,
+    "hint": "For capacitors in series, $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C_1} + \\frac{1}{C_2}$.",
+    "explanation": "In series combination, $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C} + \\frac{1}{C} = \\frac{2}{C}$, which gives $C_{\\text{eq}} = \\frac{C}{2}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 2 (Electrostatic Potential and Capacitance)"
+  },
+  {
+    "id": "cbse12_phy_mm_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which class of magnetic materials has a small, negative magnetic susceptibility ($\\chi < 0$) and is weakly repelled by a magnetic field?",
+    "options": [
+      "Paramagnetic",
+      "Ferromagnetic",
+      "Diamagnetic",
+      "Superparamagnetic"
+    ],
+    "correctIndex": 2,
+    "hint": "Examples include bismuth, copper, water, and silicon.",
+    "explanation": "Diamagnetic substances have a small negative susceptibility ($-1 \\le \\chi < 0$) and tend to move from stronger to weaker parts of an external magnetic field.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 5 (Magnetism and Matter)"
+  },
+  {
+    "id": "cbse12_phy_mcm_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the magnetic force $\\vec{F}$ acting on a point charge $q$ moving with velocity $\\vec{v}$ in a magnetic field $\\vec{B}$?",
+    "options": [
+      "$\\vec{F} = q(\\vec{B} \\times \\vec{v})$",
+      "$\\vec{F} = q(\\vec{v} \\times \\vec{B})$",
+      "$\\vec{F} = q(\\vec{v} \\cdot \\vec{B})$",
+      "$\\vec{F} = \\frac{q\\vec{v}}{B}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The force is perpendicular to both $\\vec{v}$ and $\\vec{B}$, and its direction follows the right-hand rule from $\\vec{v}$ to $\\vec{B}$.",
+    "explanation": "The magnetic Lorentz force on a moving charge $q$ is $\\vec{F} = q(\\vec{v} \\times \\vec{B})$, with magnitude $qvB\\sin\\theta$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 4 (Moving Charges and Magnetism)"
+  },
+  {
+    "id": "cbse12_phy_nuclei_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "How does the radius $R$ of an atomic nucleus depend on its mass number $A$?",
+    "options": [
+      "$R \\propto A$",
+      "$R \\propto A^{1/2}$",
+      "$R \\propto A^{1/3}$",
+      "$R \\propto A^3$"
+    ],
+    "correctIndex": 2,
+    "hint": "Nuclear volume $\\frac{4}{3}\\pi R^3$ is proportional to the number of nucleons $A$.",
+    "explanation": "Since nuclear density is nearly constant for all nuclei, nuclear volume $\\propto A \\implies R^3 \\propto A \\implies R = R_0 A^{1/3}$, where $R_0 \\approx 1.2 \\times 10^{-15}\\text{ m}$.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 13 (Nuclei)"
+  },
+  {
+    "id": "cbse12_phy_ro_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the focal length of a thin convex lens of power $+2.5\\text{ D}$?",
+    "options": [
+      "$+25\\text{ cm}$",
+      "$+40\\text{ cm}$",
+      "$+50\\text{ cm}$",
+      "$+250\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $P = \\frac{1}{f\\text{ (in m)}}$.",
+    "explanation": "Power $P = \\frac{1}{f}$, so $f = \\frac{1}{2.5}\\text{ m} = 0.4\\text{ m} = +40\\text{ cm}$.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 9 (Ray Optics and Optical Instruments)"
+  },
+  {
+    "id": "cbse12_phy_semi_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which pentavalent dopant can be added to pure silicon to obtain an $n$-type semiconductor?",
+    "options": [
+      "Boron ($\\text{B}$)",
+      "Indium ($\\text{In}$)",
+      "Phosphorus ($\\text{P}$)",
+      "Aluminium ($\\text{Al}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "An $n$-type semiconductor requires a Group 15 (pentavalent) donor element.",
+    "explanation": "Pentavalent (Group 15) elements such as phosphorus ($\\text{P}$), arsenic ($\\text{As}$), or antimony ($\\text{Sb}$) donate extra free electrons to silicon, forming an $n$-type semiconductor.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 14 (Semiconductor Electronics)"
+  },
+  {
+    "id": "cbse12_phy_wo_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In Young's double-slit experiment, if the distance $D$ between the slits and the screen is doubled while keeping slit separation $d$ and wavelength $\\lambda$ unchanged, what happens to the fringe width $\\beta$?",
+    "options": [
+      "It becomes half",
+      "It remains unchanged",
+      "It doubles",
+      "It becomes four times"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the fringe width formula $\\beta = \\frac{\\lambda D}{d}$.",
+    "explanation": "Since fringe width is $\\beta = \\frac{\\lambda D}{d}$, $\\beta$ is directly proportional to $D$. Doubling $D$ doubles the fringe width $\\beta$.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 10 (Wave Optics)"
+  },
+  {
+    "id": "cbse9_exp_am_11",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the chemical formula of calcium hydroxide (slaked lime)?",
+    "options": [
+      "$\\text{CaOH}$",
+      "$\\text{Ca(OH)}_2$",
+      "$\\text{Ca}_2\\text{OH}$",
+      "$\\text{CaO}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Calcium ion has valency $+2$ ($\\text{Ca}^{2+}$) and hydroxide ion has valency $-1$ ($\\text{OH}^-$).",
+    "explanation": "Crossing the valencies of $\\text{Ca}^{2+}$ and $\\text{OH}^-$ gives the chemical formula $\\text{Ca(OH)}_2$.",
+    "source": "NCERT Class 9 Science, Ch. 3 (Atoms and Molecules)"
+  },
+  {
+    "id": "cbse9_exp_flm_11",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of linear momentum ($p = mv$)?",
+    "options": [
+      "$\\text{kg}\\cdot\\text{m/s}^2$",
+      "$\\text{kg}\\cdot\\text{m/s}$",
+      "$\\text{N}\\cdot\\text{m}$",
+      "$\\text{m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiply the SI unit of mass ($\\text{kg}$) by the SI unit of velocity ($\\text{m/s}$).",
+    "explanation": "Momentum $p = mv$ is the product of mass ($\\text{kg}$) and velocity ($\\text{m/s}$), so its SI unit is $\\text{kg}\\cdot\\text{m/s}$.",
+    "source": "NCERT Class 9 Science, Ch. 8 (Force and Laws of Motion)"
+  },
+  {
+    "id": "cbse9_exp_fwsm_11",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "A simple machine lifts a load of $200\\text{ N}$ when an effort of $50\\text{ N}$ is applied. What is its mechanical advantage?",
+    "options": [
+      "$0.25$",
+      "$2$",
+      "$4$",
+      "$150$"
+    ],
+    "correctIndex": 2,
+    "hint": "Mechanical Advantage ($\\text{MA}$) equals $\\frac{\\text{Load}}{\\text{Effort}}$.",
+    "explanation": "Mechanical Advantage is $\\text{MA} = \\frac{\\text{Load}}{\\text{Effort}} = \\frac{200\\text{ N}}{50\\text{ N}} = 4$.",
+    "source": "Class 9 Exploration — Force, Work & Simple Machines"
+  },
+  {
+    "id": "cbse9_exp_grav_11",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the weight of an object of mass $10\\text{ kg}$ on the surface of the Earth (take $g = 9.8\\text{ m/s}^2$)?",
+    "options": [
+      "$9.8\\text{ N}$",
+      "$10\\text{ N}$",
+      "$98\\text{ N}$",
+      "$100\\text{ kg}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $W = m \\times g$.",
+    "explanation": "Weight is given by $W = mg = 10\\text{ kg} \\times 9.8\\text{ m/s}^2 = 98\\text{ N}$.",
+    "source": "NCERT Class 9 Science, Ch. 9 (Gravitation)"
+  },
+  {
+    "id": "cbse9_exp_ifr_11",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which of the following is a rabi crop grown in India during the winter season (November to April)?",
+    "options": [
+      "Paddy (rice)",
+      "Maize",
+      "Wheat",
+      "Soyabean"
+    ],
+    "correctIndex": 2,
+    "hint": "Paddy, maize, and soyabean are kharif crops grown during the rainy season.",
+    "explanation": "Wheat, gram, pea, mustard, and linseed are rabi crops grown in the winter season (November to April), whereas paddy, maize, and soyabean are kharif crops.",
+    "source": "NCERT Class 9 Science, Ch. 12 (Improvement in Food Resources)"
+  }
+]

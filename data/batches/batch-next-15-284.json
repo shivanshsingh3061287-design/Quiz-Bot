@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_phy_opt_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "An astronomical refracting telescope in normal adjustment (final image formed at infinity) has an objective lens of focal length $f_o = 150\\text{ cm}$ and an eyepiece of focal length $f_e = 5.0\\text{ cm}$. Calculate the angular magnifying power $|M|$ and the tube length $L$ of the telescope.",
+    "options": [
+      "$|M| = 30$, $L = 155\\text{ cm}$",
+      "$|M| = 30$, $L = 145\\text{ cm}$",
+      "$|M| = 25$, $L = 155\\text{ cm}$",
+      "$|M| = 36$, $L = 150\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In normal adjustment, $|M| = \\frac{f_o}{f_e}$ and $L = f_o + f_e$.",
+    "explanation": "For an astronomical telescope in normal adjustment, the angular magnification magnitude is $|M| = \\frac{f_o}{f_e} = \\frac{150}{5.0} = 30$, and the distance between the objective and eyepiece (tube length) is $L = f_o + f_e = 150 + 5.0 = 155\\text{ cm}$.",
+    "source": "PYQ-Pattern (JEE-Main Physics — Optics)"
+  },
+  {
+    "id": "jee_phy_ow_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In simple harmonic motion (SHM), the total mechanical energy remains constant ($E = \\frac{1}{2}m\\omega^2 A^2$), while the kinetic energy oscillates at twice the frequency of the displacement.\\nReason (R): For $x = A\\sin(\\omega t)$, the kinetic energy $K = \\frac{1}{2}m\\omega^2 A^2 \\cos^2(\\omega t) = \\frac{1}{4}m\\omega^2 A^2(1 + \\cos 2\\omega t)$ varies with angular frequency $2\\omega$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Use the trigonometric identity $\\cos^2(\\omega t) = \\frac{1 + \\cos(2\\omega t)}{2}$.",
+    "explanation": "During one complete oscillation of displacement (period $T$), kinetic energy reaches its maximum twice (at each pass through the mean position), corresponding to frequency $2f$ and angular frequency $2\\omega$ as shown by $K = \\frac{1}{4}m\\omega^2 A^2(1 + \\cos 2\\omega t)$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Physics — Oscillations & Waves)"
+  },
+  {
+    "id": "jee_phy_psl_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding viscous flow:\\nStatement I: A small spherical ball falling freely through a viscous fluid attains a terminal velocity $v_t$ proportional to $r^2$, where $r$ is the radius of the sphere.\\nStatement II: At terminal velocity, the net downward force (weight minus upthrust) balances the Stokes' viscous drag $6\\pi\\eta r v_t$, giving $v_t = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Equate $\\frac{4}{3}\\pi r^3(\\rho - \\sigma)g = 6\\pi\\eta r v_t$.",
+    "explanation": "Both statements are true. Balancing net downward weight $\\frac{4}{3}\\pi r^3(\\rho - \\sigma)g$ against Stokes' drag $6\\pi\\eta r v_t$ yields $v_t = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$, confirming $v_t \\propto r^2$.",
+    "source": "PYQ-Pattern (JEE-Main Physics — Properties of Solids & Liquids)"
+  },
+  {
+    "id": "jee_phy_wep_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Mechanical Principle / Collision) with List II (Governing Property):\\nList I:\\n(A) Elastic collision in 1D\\n(B) Perfectly inelastic collision\\n(C) Work-Energy Theorem\\n(D) Conservative force field\\n\\nList II:\\n(I) Linear momentum is conserved; colliding bodies stick together ($e = 0$)\\n(II) $\\vec{F} = -\\nabla U$ and work done around any closed loop is zero\\n(III) Both linear momentum and total kinetic energy are conserved ($e = 1$)\\n(IV) $W_{\\text{net}} = \\Delta K$, valid for both conservative and non-conservative forces",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the coefficient of restitution $e = 1$ vs $e = 0$ and the universal validity of $W_{\\text{net}} = \\Delta K$.",
+    "explanation": "Elastic collisions conserve both momentum and kinetic energy with $e = 1$ (A-III); perfectly inelastic collisions stick bodies together with $e = 0$ (B-I); the Work-Energy Theorem $W_{\\text{net}} = \\Delta K$ holds for all forces (C-IV); and conservative forces derive from a potential $\\vec{F} = -\\nabla U$ with zero closed-loop work (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Physics — Work, Energy & Power)"
+  },
+  {
+    "id": "neet_bio_bhw_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case-Based Data: An ELISA-confirmed patient presents with prolonged fever, chronic diarrhoea, significant weight loss, and a severely depleted CD4+ helper T-lymphocyte count. Which enzyme enables the causative retrovirus (HIV) to synthesise viral DNA from its RNA genome inside host macrophages and T-helper cells?",
+    "options": [
+      "Reverse transcriptase",
+      "RNA-dependent RNA polymerase",
+      "DNA ligase",
+      "Restriction endonuclease"
+    ],
+    "correctIndex": 0,
+    "hint": "Retroviruses convert single-stranded RNA into complementary DNA (cDNA) upon entering the host cell.",
+    "explanation": "HIV is a retrovirus containing an ssRNA genome and the enzyme **reverse transcriptase** (RNA-dependent DNA polymerase), which synthesises viral DNA from viral RNA. This viral DNA is then incorporated into the host cell genome to direct new viral particle production.",
+    "source": "PYQ-Pattern (NEET-UG Biology — Human Health and Disease)"
+  },
+  {
+    "id": "neet_bio_ba_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "In the cloning vector `pBR322` diagram, a foreign DNA fragment is ligated at the `BamH I` restriction site located within the tetracycline resistance gene (`tet^R`), while the ampicillin resistance gene (`amp^R`) remains intact. How are recombinant transformants distinguished from non-recombinant transformants?",
+    "options": [
+      "Recombinants grow on ampicillin-containing medium but fail to grow on tetracycline-containing medium, whereas non-recombinants grow on both",
+      "Recombinants grow on tetracycline-containing medium but fail to grow on ampicillin-containing medium",
+      "Recombinants fail to grow on both ampicillin and tetracycline media",
+      "Recombinants grow on both ampicillin and tetracycline media, whereas non-recombinants die on both"
+    ],
+    "correctIndex": 0,
+    "hint": "Inserting foreign DNA into `tet^R` causes insertional inactivation of tetracycline resistance.",
+    "explanation": "Ligation at `BamH I` disrupts the `tet^R` gene (insertional inactivation), so recombinant bacteria lose tetracycline resistance while retaining ampicillin resistance (`amp^R`). Thus recombinants grow on ampicillin plates but die when replica-plated onto tetracycline plates, whereas non-recombinants with intact `pBR322` grow on both.",
+    "source": "PYQ-Pattern (NEET-UG Biology — Biotechnology)"
+  },
+  {
+    "id": "neet_bio_csf_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A diploid cell has $2n = 16$ chromosomes and $2C$ DNA content during the $G_1$ phase of the cell cycle. Calculate the chromosome number and DNA content in this cell at the $G_2$ phase, and in each daughter cell immediately after Meiosis I, respectively.",
+    "options": [
+      "$16$ chromosomes, $4C$ at $G_2$; $8$ chromosomes, $2C$ after Meiosis I",
+      "$32$ chromosomes, $4C$ at $G_2$; $16$ chromosomes, $2C$ after Meiosis I",
+      "$16$ chromosomes, $2C$ at $G_2$; $8$ chromosomes, $1C$ after Meiosis I",
+      "$32$ chromosomes, $4C$ at $G_2$; $8$ chromosomes, $1C$ after Meiosis I"
+    ],
+    "correctIndex": 0,
+    "hint": "DNA replication in S phase doubles DNA content ($2C \\to 4C$) without increasing chromosome (centromere) number.",
+    "explanation": "During S phase, DNA content doubles from $2C$ to $4C$ while chromosome number remains $2n = 16$ (each chromosome now has two sister chromatids), so $G_2$ has $16$ chromosomes and $4C$ DNA. Meiosis I is reductional, halving both chromosome number and DNA per cell to $n = 8$ chromosomes and $2C$ DNA.",
+    "source": "PYQ-Pattern (NEET-UG Biology — Cell Cycle and Cell Division)"
+  },
+  {
+    "id": "neet_bio_dlw_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Bryophytes are often referred to as the \"amphibians of the plant kingdom\".\\nReason (R): Although bryophytes live on damp soil, they depend on external water for sexual reproduction because their flagellated antherozoids must swim to reach the archegonium.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why mosses and liverworts cannot complete their life cycle in completely dry habitats.",
+    "explanation": "Bryophytes inhabit terrestrial moist environments but require water for the movement of biflagellate male gametes (antherozoids) to the egg in the archegonium—analogous to amphibians needing water to breed. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG Biology — Plant Kingdom)"
+  },
+  {
+    "id": "neet_bio_ee_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Population Interaction) with List II (Sign Convention & Example):\\nList I:\\n(A) Mutualism\\n(B) Commensalism\\n(C) Amensalism\\n(D) Parasitism\\n\\nList II:\\n(I) $(+, 0)$; Orchid growing as an epiphyte on a mango branch\\n(II) $(+, -)$; *Cuscuta* (dodder) growing on a hedge plant\\n(III) $(+, +)$; Lichens and mycorrhizae\\n(IV) $(-, 0)$; *Penicillium* inhibiting bacteria via penicillin",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Here $+$ denotes benefit, $-$ denotes harm, and $0$ denotes neutral effect.",
+    "explanation": "Mutualism benefits both species $(+, +)$ as in lichens (A-III); commensalism benefits one without affecting the other $(+, 0)$ as in epiphytic orchids (B-I); amensalism harms one while the other is unaffected $(-, 0)$ (C-IV); and parasitism benefits the parasite at the host's expense $(+, -)$ (D-II).",
+    "source": "PYQ-Pattern (NEET-UG Biology — Organisms and Populations)"
+  },
+  {
+    "id": "neet_bio_ep_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Nephron Segment) with List II (Primary Physiological Role):\\nList I:\\n(A) Proximal Convoluted Tubule (PCT)\\n(B) Descending limb of Loop of Henle\\n(C) Ascending limb of Loop of Henle\\n(D) Collecting duct\\n\\nList II:\\n(I) Permeable to water but almost impermeable to electrolytes, concentrating the filtrate\\n(II) Allows passage of small amounts of urea into medullary interstitium to maintain osmolarity\\n(III) Reabsorbs nearly all essential nutrients and $70\\text{–}80\\%$ of electrolytes and water\\n(IV) Impermeable to water but allows active or passive transport of electrolytes",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the opposite permeabilities of the descending and ascending limbs of Henle's loop.",
+    "explanation": "PCT performs bulk reabsorption of $70\\text{–}80\\%$ of water and electrolytes plus nutrients (A-III); the descending limb is water-permeable (B-I); the ascending limb is water-impermeable and transports electrolytes (C-IV); and the collecting duct recycles small amounts of urea into the medullary interstitium (D-II).",
+    "source": "PYQ-Pattern (NEET-UG Biology — Excretory Products and their Elimination)"
+  },
+  {
+    "id": "neet_bio_ge_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case-Based Data: In a large randomly mating population in Hardy-Weinberg equilibrium ($p^2 + 2pq + q^2 = 1$), the frequency of individuals expressing an autosomal recessive trait ($aa$) is $0.09$ ($9\\%$). What is the percentage of heterozygous carriers ($Aa$) in this population?",
+    "options": [
+      "$42\\%$",
+      "$21\\%$",
+      "$49\\%$",
+      "$30\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $q = \\sqrt{0.09}$, then $p = 1 - q$, and compute $2pq$.",
+    "explanation": "Given $q^2 = 0.09$, the recessive allele frequency is $q = \\sqrt{0.09} = 0.30$. Hence $p = 1 - 0.30 = 0.70$. The frequency of heterozygous carriers ($2pq$) is $2 \\times 0.70 \\times 0.30 = 0.42$, or $42\\%$.",
+    "source": "PYQ-Pattern (NEET-UG Biology — Evolution)"
+  },
+  {
+    "id": "neet_bio_hp_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "On the sigmoid oxygen-haemoglobin dissociation curve ($\\text{O}_2$ saturation vs $p\\text{O}_2$), which set of physiological conditions in metabolically active tissues causes a **rightward shift** (Bohr effect), favouring $\\text{O}_2$ release from oxyhaemoglobin?",
+    "options": [
+      "Low $p\\text{O}_2$, high $p\\text{CO}_2$, high $\\text{H}^+$ concentration (low pH), and higher temperature",
+      "High $p\\text{O}_2$, low $p\\text{CO}_2$, low $\\text{H}^+$ concentration (high pH), and lower temperature",
+      "High $p\\text{O}_2$, high $p\\text{CO}_2$, low $\\text{H}^+$ concentration, and lower temperature",
+      "Low $p\\text{O}_2$, low $p\\text{CO}_2$, low $\\text{H}^+$ concentration, and lower temperature"
+    ],
+    "correctIndex": 0,
+    "hint": "Active tissues produce $\\text{CO}_2$, $\\text{H}^+$ (lactic/carbonic acid), and heat.",
+    "explanation": "In metabolically active tissues, low $p\\text{O}_2$, elevated $p\\text{CO}_2$, increased $\\text{H}^+$ (lower pH), and higher temperature all shift the oxygen-haemoglobin dissociation curve to the right, promoting $\\text{O}_2$ unloading.",
+    "source": "PYQ-Pattern (NEET-UG Biology — Breathing and Exchange of Gases)"
+  },
+  {
+    "id": "neet_bio_mbi_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A double-stranded B-DNA molecule has a total length of $680\\text{ nm}$ (rise per base pair $= 0.34\\text{ nm}$). If $30\\%$ of its total nitrogenous bases are adenine ($\\text{A}$), calculate the number of guanine ($\\text{G}$) bases and the total number of hydrogen bonds between $\\text{G}$ and $\\text{C}$ in this DNA molecule.",
+    "options": [
+      "$800$ guanine bases and $2400$ $\\text{G}\\equiv\\text{C}$ hydrogen bonds",
+      "$400$ guanine bases and $1200$ $\\text{G}\\equiv\\text{C}$ hydrogen bonds",
+      "$800$ guanine bases and $1600$ $\\text{G}\\equiv\\text{C}$ hydrogen bonds",
+      "$1200$ guanine bases and $3600$ $\\text{G}\\equiv\\text{C}$ hydrogen bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Total base pairs $= \\frac{680}{0.34} = 2000\\text{ bp}$ ($4000$ total bases); apply Chargaff's rule and $3$ H-bonds per $\\text{G}\\equiv\\text{C}$ pair.",
+    "explanation": "Total base pairs $= \\frac{680\\text{ nm}}{0.34\\text{ nm/bp}} = 2000\\text{ bp}$, which equals $4000$ nucleotides/bases. By Chargaff's rule, $\\%\\text{A} = \\%\\text{T} = 30\\%$, leaving $40\\%$ for $\\text{G} + \\text{C}$, so $\\%\\text{G} = \\%\\text{C} = 20\\%$. Thus guanine bases $= 20\\% \\times 4000 = 800$ (forming $800$ $\\text{G}\\equiv\\text{C}$ pairs), and $\\text{G}\\equiv\\text{C}$ hydrogen bonds $= 800 \\times 3 = 2400$.",
+    "source": "PYQ-Pattern (NEET-UG Biology — Molecular Basis of Inheritance)"
+  },
+  {
+    "id": "neet_bio_php_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In $\\text{C}_4$ plants such as maize and sugarcane, photorespiration is virtually absent, resulting in higher photosynthetic productivity.\\nReason (R): $\\text{C}_4$ plants possess Kranz anatomy and pump $\\text{C}_4$ acids into bundle-sheath cells, maintaining a high $\\text{CO}_2$ concentration around RuBisCO so it functions predominantly as a carboxylase.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how bundle-sheath cells concentrate $\\text{CO}_2$ to suppress RuBisCO's oxygenase activity.",
+    "explanation": "In $\\text{C}_4$ plants, PEPcase in mesophyll cells fixes $\\text{CO}_2$ into $\\text{C}_4$ acids that are decarboxylated in bundle-sheath cells, saturating RuBisCO with $\\text{CO}_2$ and suppressing wasteful photorespiration. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG Biology — Photosynthesis in Higher Plants)"
+  },
+  {
+    "id": "neet_bio_ppg_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding plant growth regulators (PGRs):\\nStatement I: Abscisic acid (ABA) is called the \"stress hormone\" because it stimulates stomatal closure under water stress and increases plant tolerance to various stresses.\\nStatement II: Gibberellins promote bolting (internode elongation just prior to flowering) in rosette plants such as beet and cabbage, and delay senescence in fruits.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Check the physiological roles of ABA and gibberellic acid ($\\text{GA}_3$) in NCERT Class 11 Plant Growth and Development.",
+    "explanation": "Both statements are true. ABA mediates stress responses including stomatal closure and seed dormancy, while gibberellins induce bolting in rosette plants and delay fruit senescence to extend marketability.",
+    "source": "PYQ-Pattern (NEET-UG Biology — Plant Growth and Development)"
+  }
+]

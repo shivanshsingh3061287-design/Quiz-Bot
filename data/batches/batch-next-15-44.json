@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c10_m_tri_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "If $\\triangle ABC \\sim \\triangle PQR$ with $\\angle A = 47^\\circ$ and $\\angle Q = 83^\\circ$, what is the measure of $\\angle C$?",
+    "options": [
+      "$47^\\circ$",
+      "$50^\\circ$",
+      "$83^\\circ$",
+      "$130^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Corresponding angles of similar triangles are equal, so $\\angle B = \\angle Q$.",
+    "explanation": "Since $\\triangle ABC \\sim \\triangle PQR$, corresponding angles are equal: $\\angle B = \\angle Q = 83^\\circ$. By the angle sum property in $\\triangle ABC$, $\\angle C = 180^\\circ - (\\angle A + \\angle B) = 180^\\circ - (47^\\circ + 83^\\circ) = 50^\\circ$.",
+    "source": "NCERT Class 10 Mathematics, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c10_sci_cre_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "When an aqueous solution of barium chloride ($\\text{BaCl}_2$) is mixed with an aqueous solution of sodium sulphate ($\\text{Na}_2\\text{SO}_4$), a white precipitate is formed. Which of the following correctly identifies the precipitate and the type of reaction?",
+    "options": [
+      "$\\text{NaCl}$, displacement reaction",
+      "$\\text{BaSO}_4$, double displacement reaction",
+      "$\\text{BaSO}_4$, decomposition reaction",
+      "$\\text{NaCl}$, combination reaction"
+    ],
+    "correctIndex": 1,
+    "hint": "The two ionic compounds exchange their ions to form an insoluble white solid.",
+    "explanation": "The reaction is $\\text{BaCl}_2(aq) + \\text{Na}_2\\text{SO}_4(aq) \\rightarrow \\text{BaSO}_4(s) + 2\\text{NaCl}(aq)$. Barium sulphate ($\\text{BaSO}_4$) forms as a white precipitate, and since ions are exchanged between the reactants, it is a double displacement reaction.",
+    "source": "NCERT Class 10 Science, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c10_sci_lrr_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "A convex lens has a focal length of $25\\text{ cm}$. What is its power in dioptres ($\\text{D}$)?",
+    "options": [
+      "$-4\\text{ D}$",
+      "$-0.04\\text{ D}$",
+      "$+0.04\\text{ D}$",
+      "$+4\\text{ D}$"
+    ],
+    "correctIndex": 3,
+    "hint": "Convert focal length to metres first, and remember a convex lens has positive focal length.",
+    "explanation": "For a convex lens, $f = +25\\text{ cm} = +0.25\\text{ m}$. Power $P = \\frac{1}{f(\\text{m})} = \\frac{1}{+0.25} = +4\\text{ D}$.",
+    "source": "NCERT Class 10 Science, Chapter 9 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_ds_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following measures is commonly used to compare the average income of different countries while accounting for differences in total population?",
+    "options": [
+      "Gross Domestic Product (GDP)",
+      "Per capita income",
+      "Literacy rate",
+      "Net Attendance Ratio"
+    ],
+    "correctIndex": 1,
+    "hint": "It is calculated by dividing a country's total income by its total population.",
+    "explanation": "Per capita income (average income) is the total income of a country divided by its total population, making it useful for comparing countries with different population sizes.",
+    "source": "NCERT Class 10 Economics, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_fwr_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which community in Rajasthan is well known for protecting blackbuck, nilgai, and peacocks as an integral part of their community traditions?",
+    "options": [
+      "Gond community",
+      "Bishnoi community",
+      "Santhal community",
+      "Bhil community"
+    ],
+    "correctIndex": 1,
+    "hint": "Villages of this community in Rajasthan treat these animals as part of their community and nobody harms them.",
+    "explanation": "Around Bishnoi villages in Rajasthan, herds of blackbuck (chinkara), nilgai, and peacocks can be seen as an integral part of the community and are protected by local tradition.",
+    "source": "NCERT Class 10 Geography, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_grc_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What does the term 'sexual division of labour' refer to?",
+    "options": [
+      "Equal sharing of household and office work between men and women",
+      "A system where work inside the home is done or organised by women while men work outside",
+      "Reservation of seats for women in Parliament and State Legislatures",
+      "Legal prohibition of wage discrimination based on caste"
+    ],
+    "correctIndex": 1,
+    "hint": "It describes traditional gender-based assignment of domestic versus outside work.",
+    "explanation": "Sexual division of labour is a system in which all work inside the home is either done by the women of the family, or organised by them through domestic helpers, while men generally work outside the home.",
+    "source": "NCERT Class 10 Political Science, Chapter 3 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_gie_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is the most common route for investments by Multi-National Corporations (MNCs) in countries around the world?",
+    "options": [
+      "Setting up new factories only in rural areas",
+      "Buying up local companies and then expanding production",
+      "Lending money directly to small farmers",
+      "Imposing import tariffs on foreign goods"
+    ],
+    "correctIndex": 1,
+    "hint": "MNCs with huge wealth can easily acquire existing domestic firms.",
+    "explanation": "The most common route for MNC investments is to buy up local companies (such as Cargill Foods buying Parakh Foods in India) and then expand production using their global resources.",
+    "source": "NCERT Class 10 Economics, Chapter 4 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_mi_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is classified as a 'basic or key industry' because all other heavy, medium, and light industries depend on it for their machinery?",
+    "options": [
+      "Sugar industry",
+      "Iron and steel industry",
+      "Jute textile industry",
+      "Paper industry"
+    ],
+    "correctIndex": 1,
+    "hint": "It provides the primary metal needed to manufacture machines, tools, and construction materials.",
+    "explanation": "The iron and steel industry is the basic industry since all other industries—heavy, medium, and light—depend on it for their machinery and raw materials.",
+    "source": "NCERT Class 10 Geography, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_mer_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which mineral, used as the primary ore of aluminium, is formed by the decomposition of surface rocks and the removal of soluble constituents?",
+    "options": [
+      "Mica",
+      "Bauxite",
+      "Limestone",
+      "Gypsum"
+    ],
+    "correctIndex": 1,
+    "hint": "It is a clay-like substance from which alumina and later aluminium are obtained.",
+    "explanation": "Bauxite is a clay-like substance from which alumina and later aluminium are obtained; its deposits are formed by the decomposition of a wide variety of rocks rich in aluminium silicates.",
+    "source": "NCERT Class 10 Geography, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_mc_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In India, which institution issues currency notes on behalf of the Central Government and supervises the functioning of formal sources of loans?",
+    "options": [
+      "State Bank of India (SBI)",
+      "Ministry of Finance",
+      "Reserve Bank of India (RBI)",
+      "NABARD"
+    ],
+    "correctIndex": 2,
+    "hint": "It is India's central bank.",
+    "explanation": "The Reserve Bank of India (RBI) issues currency notes on behalf of the Central Government and supervises the functioning of formal credit institutions such as commercial banks.",
+    "source": "NCERT Class 10 Economics, Chapter 3 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_ne_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which treaty signed in 1832 recognised Greece as an independent nation?",
+    "options": [
+      "Treaty of Vienna",
+      "Treaty of Versailles",
+      "Treaty of Constantinople",
+      "Treaty of Frankfurt"
+    ],
+    "correctIndex": 2,
+    "hint": "Named after the capital of the Ottoman Empire.",
+    "explanation": "The Greek War of Independence ended with the Treaty of Constantinople of 1832, which formally recognised Greece as an independent nation.",
+    "source": "NCERT Class 10 History, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_ni_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in India",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Why did Mahatma Gandhi decide to withdraw the Non-Cooperation Movement in February 1922?",
+    "options": [
+      "The British government granted immediate Dominion Status to India",
+      "The Chauri Chaura incident convinced him that the movement was turning violent",
+      "The Khilafat issue was resolved by the Ottoman Sultan",
+      "The Simon Commission arrived in India to negotiate independence"
+    ],
+    "correctIndex": 1,
+    "hint": "A peaceful demonstration in Gorakhpur turned into a violent clash with the police.",
+    "explanation": "At Chauri Chaura in Gorakhpur, a peaceful demonstration in a bazaar turned into a violent clash with the police, leading Mahatma Gandhi to call a halt to the Non-Cooperation Movement in February 1922.",
+    "source": "NCERT Class 10 History, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_od_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Outcomes of Democracy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following best reflects the democratic outcome of transparency in decision-making?",
+    "options": [
+      "Decisions are taken secretly and quickly without public debate",
+      "Decisions follow established norms and procedures so citizens can examine how they were made",
+      "Rulers are exempt from periodic elections and public scrutiny",
+      "Economic inequality is automatically eliminated within five years"
+    ],
+    "correctIndex": 1,
+    "hint": "Citizens have the right and the means to examine the process of decision-making.",
+    "explanation": "In a democracy, decisions are based on norms and procedures, giving citizens the right and the means to examine the process of decision-making; this is known as transparency.",
+    "source": "NCERT Class 10 Political Science, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_pp_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Political Parties",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What are the three main components of a political party?",
+    "options": [
+      "The legislature, the executive, and the judiciary",
+      "The leaders, the active members, and the followers",
+      "The Election Commission, the voters, and the media",
+      "The Prime Minister, the Cabinet, and the Governors"
+    ],
+    "correctIndex": 1,
+    "hint": "Think of the internal hierarchy of people who form and support a party.",
+    "explanation": "A political party has three components: the leaders, the active members, and the followers.",
+    "source": "NCERT Class 10 Political Science, Chapter 4 (pattern-based)"
+  },
+  {
+    "id": "c10_sst_psf_03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Power Sharing & Federalism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is an example of horizontal distribution of power in a democracy?",
+    "options": [
+      "Power shared between the Union Government and State Governments",
+      "Power shared among the legislature, executive, and judiciary",
+      "Power shared between state governments and local panchayats",
+      "Power shared exclusively by a single central authority"
+    ],
+    "correctIndex": 1,
+    "hint": "Different organs of government are placed at the same level to exercise different powers.",
+    "explanation": "Horizontal distribution of power refers to power shared among different organs of government—such as the legislature, executive, and judiciary—placed at the same level, creating a system of checks and balances.",
+    "source": "NCERT Class 10 Political Science, Chapter 1 (pattern-based)"
+  }
+]

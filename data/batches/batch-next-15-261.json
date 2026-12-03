@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_phy_ow_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "In a standing (stationary) wave of wavelength $\\lambda$, what is the distance between two consecutive nodes?",
+    "options": [
+      "$\\frac{\\lambda}{4}$",
+      "$\\frac{\\lambda}{2}$",
+      "$\\lambda$",
+      "$2\\lambda$"
+    ],
+    "correctIndex": 1,
+    "hint": "Nodes occur where $\\sin(kx) = 0$, i.e., $kx = n\\pi$ with $k = \\frac{2\\pi}{\\lambda}$.",
+    "explanation": "In a stationary wave, consecutive nodes are separated by half a wavelength, i.e., $\\frac{\\lambda}{2}$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 14 (Waves)"
+  },
+  {
+    "id": "jeem_phy_psl_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "According to Stokes' law, what is the viscous drag force $F$ acting on a small sphere of radius $r$ moving with velocity $v$ through a fluid of coefficient of viscosity $\\eta$?",
+    "options": [
+      "$F = 2\\pi\\eta r v$",
+      "$F = 4\\pi\\eta r v$",
+      "$F = 6\\pi\\eta r v$",
+      "$F = 8\\pi\\eta r^2 v$"
+    ],
+    "correctIndex": 2,
+    "hint": "This formula is used to derive the terminal velocity of a falling sphere in a viscous fluid.",
+    "explanation": "Stokes' law states that the viscous retarding force on a small sphere moving through a viscous medium is $F = 6\\pi\\eta r v$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 9 (Mechanical Properties of Fluids)"
+  },
+  {
+    "id": "jeem_phy_wep_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the elastic potential energy stored in an ideal spring of spring constant $k$ stretched by a displacement $x$ from its equilibrium position?",
+    "options": [
+      "$kx$",
+      "$\\frac{1}{2}kx$",
+      "$\\frac{1}{2}kx^2$",
+      "$kx^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Integrate the restoring force magnitude $F = kx$ from $0$ to $x$.",
+    "explanation": "Work done against the spring force is $U(x) = \\int_0^x kx'\\,dx' = \\frac{1}{2}kx^2$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 5 (Work, Energy and Power)"
+  },
+  {
+    "id": "neet_bio_bhw_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which protozoan parasite causes amoebiasis (amoebic dysentery) in the large intestine of humans?",
+    "options": [
+      "*Plasmodium vivax*",
+      "*Entamoeba histolytica*",
+      "*Ascaris lumbricoides*",
+      "*Wuchereria bancrofti*"
+    ],
+    "correctIndex": 1,
+    "hint": "Houseflies act as mechanical carriers that transmit this parasite from faeces to food and water.",
+    "explanation": "*Entamoeba histolytica* is a protozoan parasite in the large intestine of humans that causes amoebiasis (amoebic dysentery).",
+    "source": "NCERT Class 12 Biology, Ch. 7 (Human Health and Disease)"
+  },
+  {
+    "id": "neet_bio_biotech_app_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What was the name of the first transgenic cow (produced in 1997) that yielded human protein-enriched milk containing human alpha-lactalbumin?",
+    "options": [
+      "Dolly",
+      "Rosie",
+      "Tracy",
+      "Molly"
+    ],
+    "correctIndex": 1,
+    "hint": "Dolly was the first cloned sheep; this transgenic cow produced milk containing $2.4\\text{ g/L}$ of human alpha-lactalbumin.",
+    "explanation": "In 1997, the first transgenic cow, **Rosie**, produced human protein-enriched milk ($2.4\\text{ g/L}$) containing human alpha-lactalbumin, nutritionally more balanced for human babies than natural cow milk.",
+    "source": "NCERT Class 12 Biology, Ch. 10 (Biotechnology and its Applications)"
+  },
+  {
+    "id": "neet_bio_csf_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What are the sedimentation coefficients of eukaryotic cytoplasmic ribosomes and their two subunits?",
+    "options": [
+      "$70\\text{S}$ ($50\\text{S}$ and $30\\text{S}$)",
+      "$80\\text{S}$ ($60\\text{S}$ and $40\\text{S}$)",
+      "$80\\text{S}$ ($50\\text{S}$ and $30\\text{S}$)",
+      "$70\\text{S}$ ($40\\text{S}$ and $30\\text{S}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Prokaryotic ribosomes are $70\\text{S}$ ($50\\text{S} + 30\\text{S}$), while eukaryotic cytoplasmic ribosomes are larger.",
+    "explanation": "Eukaryotic cytoplasmic ribosomes are **$80\\text{S}$**, composed of a large **$60\\text{S}$** subunit and a small **$40\\text{S}$** subunit.",
+    "source": "NCERT Class 11 Biology, Ch. 8 (Cell: The Unit of Life)"
+  },
+  {
+    "id": "neet_bio_dlw_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the mutually beneficial symbiotic association between fungi and the roots of higher plants called?",
+    "options": [
+      "Lichen",
+      "Mycorrhiza",
+      "Haustoria",
+      "Rhizobium"
+    ],
+    "correctIndex": 1,
+    "hint": "Lichens are symbiotic associations between algae and fungi, whereas this association involves fungi and plant roots (e.g., *Pinus*).",
+    "explanation": "**Mycorrhiza** is a symbiotic association between a fungus and the roots of higher plants, where the fungus helps absorb phosphorus and water while the plant supplies carbohydrates.",
+    "source": "NCERT Class 11 Biology, Ch. 2 (Biological Classification)"
+  },
+  {
+    "id": "neet_bio_ee_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which ecological pyramid is **always** upright and can never be inverted in any ecosystem?",
+    "options": [
+      "Pyramid of numbers",
+      "Pyramid of biomass",
+      "Pyramid of energy",
+      "Both pyramid of numbers and pyramid of biomass"
+    ],
+    "correctIndex": 2,
+    "hint": "When energy flows from one trophic level to the next, some energy is always lost as heat at each step.",
+    "explanation": "The **pyramid of energy** is always upright because energy is always lost as heat at each trophic transfer, so lower trophic levels always contain more energy than higher ones.",
+    "source": "NCERT Class 12 Biology, Ch. 12 (Ecosystem)"
+  },
+  {
+    "id": "neet_bio_ep_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the approximate Glomerular Filtration Rate (GFR) in a healthy adult human?",
+    "options": [
+      "$12.5\\text{ mL/minute}$",
+      "$125\\text{ mL/minute}$",
+      "$500\\text{ mL/minute}$",
+      "$1800\\text{ mL/minute}$"
+    ],
+    "correctIndex": 1,
+    "hint": "This corresponds to approximately $180\\text{ litres}$ of filtrate formed per day.",
+    "explanation": "In a healthy individual, the Glomerular Filtration Rate (GFR) is approximately **$125\\text{ mL/minute}$**, i.e., $180\\text{ litres per day}$.",
+    "source": "NCERT Class 11 Biology, Ch. 16 (Excretory Products and their Elimination)"
+  },
+  {
+    "id": "neet_bio_ge_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Who proposed the Chromosomal Theory of Inheritance in 1902 along with Theodor Boveri?",
+    "options": [
+      "Thomas Hunt Morgan",
+      "Walter Sutton",
+      "Gregor Mendel",
+      "Alfred Sturtevant"
+    ],
+    "correctIndex": 1,
+    "hint": "They noted that the behaviour of chromosomes was parallel to the behaviour of Mendelian genes.",
+    "explanation": "**Walter Sutton and Theodor Boveri** noted that the behaviour of chromosomes during meiosis paralleled the segregation and independent assortment of genes, formulating the Chromosomal Theory of Inheritance.",
+    "source": "NCERT Class 12 Biology, Ch. 4 (Principles of Inheritance and Variation)"
+  },
+  {
+    "id": "neet_bio_hp_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the standard normal blood pressure (systolic / diastolic) of a healthy adult human?",
+    "options": [
+      "$100 / 60\\text{ mm Hg}$",
+      "$120 / 80\\text{ mm Hg}$",
+      "$140 / 90\\text{ mm Hg}$",
+      "$80 / 120\\text{ mm Hg}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The higher value is systolic (pumping) pressure and the lower value is diastolic (resting) pressure.",
+    "explanation": "Normal human blood pressure is **$120/80\\text{ mm Hg}$**, where $120\\text{ mm Hg}$ is systolic pressure and $80\\text{ mm Hg}$ is diastolic pressure.",
+    "source": "NCERT Class 11 Biology, Ch. 15 (Body Fluids and Circulation)"
+  },
+  {
+    "id": "neet_bio_mbi_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In the Meselson and Stahl experiment (1958) demonstrating semiconservative DNA replication in *E. coli*, which heavy isotope of nitrogen was used?",
+    "options": [
+      "${}^{14}\\text{N}$",
+      "${}^{15}\\text{N}$",
+      "${}^{32}\\text{P}$",
+      "${}^{35}\\text{S}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is a non-radioactive heavy isotope separated from normal ${}^{14}\\text{N}$-DNA by $\\text{CsCl}$ density gradient centrifugation.",
+    "explanation": "Matthew Meselson and Franklin Stahl grew *E. coli* in a medium containing ${}^{15}\\text{NH}_4\\text{Cl}$ (${}^{15}\\text{N}$ is the heavy isotope of nitrogen) to distinguish parental and newly synthesised DNA strands.",
+    "source": "NCERT Class 12 Biology, Ch. 5 (Molecular Basis of Inheritance)"
+  },
+  {
+    "id": "neet_bio_php_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Where inside the chloroplast do the light reactions (photochemical phase) of photosynthesis occur?",
+    "options": [
+      "Stroma",
+      "Outer membrane",
+      "Membrane system (thylakoids / grana)",
+      "Intermembrane space"
+    ],
+    "correctIndex": 2,
+    "hint": "The stroma is the site of enzymatic dark reactions (Calvin cycle), while chlorophyll pigments are embedded in internal membranes.",
+    "explanation": "Within the chloroplast, the membrane system (grana and stroma lamellae/thylakoids) traps light energy and synthesizes ATP and NADPH during the light reactions.",
+    "source": "NCERT Class 11 Biology, Ch. 11 (Photosynthesis in Higher Plants)"
+  },
+  {
+    "id": "neet_bio_ppg_12",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which plant growth regulator is commonly called the 'stress hormone' because it stimulates the closure of stomata under water stress?",
+    "options": [
+      "Auxin",
+      "Cytokinin",
+      "Abscisic acid (ABA)",
+      "Gibberellic acid"
+    ],
+    "correctIndex": 2,
+    "hint": "It also promotes seed dormancy and acts as an antagonist to gibberellic acid.",
+    "explanation": "**Abscisic acid (ABA)** stimulates the closure of stomata and increases plant tolerance to various kinds of stresses, so it is called the stress hormone.",
+    "source": "NCERT Class 11 Biology, Ch. 13 (Plant Growth and Development)"
+  },
+  {
+    "id": "neet_bio_rep_12",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the ploidy of the Primary Endosperm Nucleus (PEN) formed after triple fusion in a typical angiosperm?",
+    "options": [
+      "Haploid ($n$)",
+      "Diploid ($2n$)",
+      "Triploid ($3n$)",
+      "Tetraploid ($4n$)"
+    ],
+    "correctIndex": 2,
+    "hint": "One haploid male gamete ($n$) fuses with two haploid polar nuclei ($n + n$) in the central cell.",
+    "explanation": "During triple fusion, one haploid male gamete ($n$) fuses with the two polar nuclei ($n + n$) located in the central cell to produce a **triploid ($3n$)** Primary Endosperm Nucleus (PEN).",
+    "source": "NCERT Class 12 Biology, Ch. 1 (Sexual Reproduction in Flowering Plants)"
+  }
+]

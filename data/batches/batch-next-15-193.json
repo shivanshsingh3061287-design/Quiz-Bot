@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_chem_ck_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "For a first-order reaction with rate constant $k = 0.693\\text{ min}^{-1}$, what is the half-life ($t_{1/2}$) of the reaction?",
+    "options": [
+      "$0.5\\text{ min}$",
+      "$1.0\\text{ min}$",
+      "$2.0\\text{ min}$",
+      "$1.44\\text{ min}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $t_{1/2} = \\frac{0.693}{k}$ for a first-order reaction.",
+    "explanation": "For a first-order reaction, $t_{1/2} = \\frac{\\ln 2}{k} \\approx \\frac{0.693}{0.693} = 1.0\\text{ min}$.",
+    "source": "NEET-UG Chemistry Syllabus (Chemical Kinetics)"
+  },
+  {
+    "id": "neet_chem_ct_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "For an isothermal reversible expansion of an ideal gas, what is the change in internal energy ($\\Delta U$)?",
+    "options": [
+      "$\\Delta U > 0$",
+      "$\\Delta U < 0$",
+      "$\\Delta U = 0$",
+      "$\\Delta U = -w$"
+    ],
+    "correctIndex": 2,
+    "hint": "The internal energy of an ideal gas depends solely on temperature.",
+    "explanation": "Since the process is isothermal ($\\Delta T = 0$) and the internal energy $U$ of an ideal gas is a function of temperature only, $\\Delta U = 0$.",
+    "source": "NEET-UG Chemistry Syllabus (Thermodynamics)"
+  },
+  {
+    "id": "neet_chem_cc_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the coordination number of platinum in the complex $[\\text{Pt}(\\text{en})_2\\text{Cl}_2]$?",
+    "options": [
+      "$2$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "correctIndex": 2,
+    "hint": "Ethylenediamine ($\\text{en}$) is a bidentate ligand, while $\\text{Cl}^-$ is monodentate.",
+    "explanation": "Each $\\text{en}$ ligand forms $2$ coordinate bonds ($2 \\times 2 = 4$) and each $\\text{Cl}^-$ forms $1$ coordinate bond ($2 \\times 1 = 2$). Thus, the coordination number of $\\text{Pt}$ is $4 + 2 = 6$.",
+    "source": "NEET-UG Chemistry Syllabus (Coordination Compounds)"
+  },
+  {
+    "id": "neet_chem_hon_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which reagent oxidises a primary alcohol cleanly to an aldehyde without further oxidation to a carboxylic acid?",
+    "options": [
+      "Acidified $\\text{KMnO}_4$",
+      "Pyridinium chlorochromate (PCC)",
+      "Alkaline $\\text{KMnO}_4$",
+      "Hot concentrated $\\text{HNO}_3$"
+    ],
+    "correctIndex": 1,
+    "hint": "This mild oxidising agent is used in an anhydrous solvent like $\\text{CH}_2\\text{Cl}_2$.",
+    "explanation": "Pyridinium chlorochromate (PCC) in dichloromethane is a mild, selective oxidising agent that converts primary alcohols to aldehydes without over-oxidising them to carboxylic acids.",
+    "source": "NEET-UG Chemistry Syllabus (Alcohols, Phenols and Ethers)"
+  },
+  {
+    "id": "neet_chem_ocph_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which conformation of ethane has the lowest potential energy and maximum stability?",
+    "options": [
+      "Eclipsed conformation",
+      "Staggered conformation",
+      "Skew conformation",
+      "Boat conformation"
+    ],
+    "correctIndex": 1,
+    "hint": "In this conformation, the $\\text{C}-\\text{H}$ bonds of adjacent carbons are as far apart as possible, minimising torsional strain.",
+    "explanation": "In the staggered conformation of ethane, the hydrogen atoms on adjacent carbons are maximally separated (dihedral angle $60^\\circ$), resulting in minimum repulsive interactions and maximum stability.",
+    "source": "NEET-UG Chemistry Syllabus (Hydrocarbons)"
+  },
+  {
+    "id": "neet_chem_ppdf_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which of the following $3d$-series transition metal ions is colourless in aqueous solution?",
+    "options": [
+      "$\\text{Ti}^{3+}$",
+      "$\\text{V}^{3+}$",
+      "$\\text{Sc}^{3+}$",
+      "$\\text{Cu}^{2+}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Colour in transition metal ions arises from $d$-$d$ electronic transitions requiring partially filled $d$-orbitals.",
+    "explanation": "$\\text{Sc}^{3+}$ ($Z = 21$) has the configuration $[\\text{Ar}]3d^0$ with no $d$-electrons, so $d$-$d$ transitions cannot occur and it is colourless in aqueous solution.",
+    "source": "NEET-UG Chemistry Syllabus (d- and f-Block Elements)"
+  },
+  {
+    "id": "neet_chem_rre_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "During the electrolysis of dilute aqueous $\\text{H}_2\\text{SO}_4$ using inert platinum electrodes, which gas is liberated at the cathode?",
+    "options": [
+      "Oxygen ($\\text{O}_2$)",
+      "Hydrogen ($\\text{H}_2$)",
+      "Sulfur dioxide ($\\text{SO}_2$)",
+      "Hydrogen sulfide ($\\text{H}_2\\text{S}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Reduction takes place at the cathode.",
+    "explanation": "At the cathode, $\\text{H}^+$ ions undergo reduction: $2\\text{H}^+(aq) + 2e^- \\to \\text{H}_2(g)$, liberating hydrogen gas.",
+    "source": "NEET-UG Chemistry Syllabus (Electrochemistry)"
+  },
+  {
+    "id": "neet_chem_se_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the pH of a $10^{-3}\\text{ M}$ aqueous solution of $\\text{HCl}$ at $298\\text{ K}$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$11$"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\text{HCl}$ is a strong monoprotic acid, so $[\\text{H}^+] = 10^{-3}\\text{ M}$.",
+    "explanation": "For a $10^{-3}\\text{ M}$ $\\text{HCl}$ solution, $[\\text{H}_3\\text{O}^+] = 10^{-3}\\text{ M}$. Thus $\\text{pH} = -\\log_{10}(10^{-3}) = 3$.",
+    "source": "NEET-UG Chemistry Syllabus (Equilibrium)"
+  },
+  {
+    "id": "neet_chem_sbcc_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "How many moles of $\\text{CO}_2$ are present in $22\\text{ g}$ of carbon dioxide? (Molar mass of $\\text{CO}_2 = 44\\text{ g/mol}$)",
+    "options": [
+      "$0.25\\text{ mol}$",
+      "$0.5\\text{ mol}$",
+      "$1.0\\text{ mol}$",
+      "$2.0\\text{ mol}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Number of moles $= \\frac{\\text{Given mass}}{\\text{Molar mass}}$.",
+    "explanation": "$n = \\frac{22\\text{ g}}{44\\text{ g/mol}} = 0.5\\text{ mol}$.",
+    "source": "NEET-UG Chemistry Syllabus (Some Basic Concepts of Chemistry)"
+  },
+  {
+    "id": "neet_chem_sa_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which spectral series of the hydrogen atom lies in the visible region of the electromagnetic spectrum?",
+    "options": [
+      "Lyman series",
+      "Balmer series",
+      "Paschen series",
+      "Brackett series"
+    ],
+    "correctIndex": 1,
+    "hint": "Transitions ending at $n_1 = 2$ produce this series.",
+    "explanation": "The Balmer series ($n_1 = 2, n_2 = 3, 4, \\dots$) lies in the visible region, whereas the Lyman series is in the UV and Paschen/Brackett/Pfund are in the infrared region.",
+    "source": "NEET-UG Chemistry Syllabus (Structure of Atom)"
+  },
+  {
+    "id": "neet_phy_ce_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Two resistors of $6\\,\\Omega$ and $3\\,\\Omega$ are connected in parallel. What is their equivalent resistance?",
+    "options": [
+      "$2\\,\\Omega$",
+      "$4.5\\,\\Omega$",
+      "$9\\,\\Omega$",
+      "$18\\,\\Omega$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$.",
+    "explanation": "For two resistors in parallel, $R_{\\text{eq}} = \\frac{R_1 R_2}{R_1 + R_2} = \\frac{6 \\times 3}{6 + 3} = \\frac{18}{9} = 2\\,\\Omega$.",
+    "source": "NEET-UG Physics Syllabus (Current Electricity)"
+  },
+  {
+    "id": "neet_phy_dnan_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "If the half-life of a radioactive sample is $10\\text{ days}$, what fraction of the original sample remains undecayed after $30\\text{ days}$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{16}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the number of half-lives $n = \\frac{t}{T_{1/2}}$, then use $\\frac{N}{N_0} = \\left(\\frac{1}{2}\\right)^n$.",
+    "explanation": "Number of half-lives $n = \\frac{30}{10} = 3$. Therefore, the remaining fraction is $\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$.",
+    "source": "NEET-UG Physics Syllabus (Nuclei)"
+  },
+  {
+    "id": "neet_phy_emwo_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which optical phenomenon directly confirms the transverse nature of light waves?",
+    "options": [
+      "Interference",
+      "Diffraction",
+      "Polarisation",
+      "Refraction"
+    ],
+    "correctIndex": 2,
+    "hint": "Longitudinal waves such as sound in air cannot exhibit this phenomenon.",
+    "explanation": "Interference, diffraction, and refraction occur in both longitudinal and transverse waves, whereas polarisation occurs only in transverse waves, confirming the transverse nature of light.",
+    "source": "NEET-UG Physics Syllabus (Wave Optics)"
+  },
+  {
+    "id": "neet_phy_ed_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In an $n$-type semiconductor, which of the following constitute the majority charge carriers?",
+    "options": [
+      "Holes",
+      "Electrons",
+      "Protons",
+      "Positive donor ions"
+    ],
+    "correctIndex": 1,
+    "hint": "An $n$-type semiconductor is formed by doping with pentavalent donor impurities.",
+    "explanation": "Doping pure silicon or germanium with pentavalent atoms donates extra free electrons, making electrons the majority charge carriers ($n_e \\gg n_h$).",
+    "source": "NEET-UG Physics Syllabus (Semiconductor Electronics)"
+  },
+  {
+    "id": "neet_phy_elec_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the electrostatic potential at the midpoint of the line joining an electric dipole ($+q$ and $-q$)?",
+    "options": [
+      "$\\frac{2kq}{r}$",
+      "$\\frac{kq}{r^2}$",
+      "Zero",
+      "$\\frac{kp}{r^2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The midpoint is equidistant from both $+q$ and $-q$.",
+    "explanation": "At the midpoint (and everywhere on the equatorial plane of a dipole), the positive potential from $+q$ and the negative potential from $-q$ are equal in magnitude and opposite in sign, so $V = 0$.",
+    "source": "NEET-UG Physics Syllabus (Electrostatic Potential and Capacitance)"
+  }
+]

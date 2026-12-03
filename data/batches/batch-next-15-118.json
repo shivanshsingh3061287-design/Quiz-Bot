@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_phy_mp_06",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "A particle moves in a circular path of radius $2\\text{ m}$ at a constant speed of $4\\text{ m s}^{-1}$. What is the magnitude of its centripetal acceleration?",
+    "options": [
+      "$2\\text{ m s}^{-2}$",
+      "$4\\text{ m s}^{-2}$",
+      "$8\\text{ m s}^{-2}$",
+      "$16\\text{ m s}^{-2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $a_c = \\frac{v^2}{r}$.",
+    "explanation": "Centripetal acceleration is $a_c = \\frac{v^2}{r} = \\frac{4^2}{2} = \\frac{16}{2} = 8\\text{ m s}^{-2}$.",
+    "source": "NCERT Class 11 Physics — Motion in a Plane"
+  },
+  {
+    "id": "cbse11_phy_msl_06",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A car starts from rest and accelerates uniformly at $2\\text{ m s}^{-2}$ for $6\\text{ s}$. What is its velocity at the end of $6\\text{ s}$?",
+    "options": [
+      "$3\\text{ m s}^{-1}$",
+      "$6\\text{ m s}^{-1}$",
+      "$12\\text{ m s}^{-1}$",
+      "$36\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $v = u + at$ with $u = 0$.",
+    "explanation": "With $u = 0$, $a = 2\\text{ m s}^{-2}$, and $t = 6\\text{ s}$, the final velocity is $v = 0 + 2 \\times 6 = 12\\text{ m s}^{-1}$.",
+    "source": "NCERT Class 11 Physics — Motion in a Straight Line"
+  },
+  {
+    "id": "cbse11_phy_osc_06",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "For a particle executing simple harmonic motion with amplitude $A$ and angular frequency $\\omega$, what is the magnitude of its maximum acceleration?",
+    "options": [
+      "$\\omega A$",
+      "$\\omega^2 A$",
+      "$\\frac{\\omega^2}{A}$",
+      "$\\omega A^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "In SHM, $a(t) = -\\omega^2 x(t)$ and $|x|_{\\max} = A$.",
+    "explanation": "Since $a = -\\omega^2 x$, the acceleration magnitude is maximum at the extreme positions ($|x| = A$), giving $a_{\\max} = \\omega^2 A$.",
+    "source": "NCERT Class 11 Physics — Oscillations"
+  },
+  {
+    "id": "cbse11_phy_sprm_06",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which equation correctly expresses the relationship between net external torque $\\vec{\\tau}$ and angular momentum $\\vec{L}$ of a particle or system of particles?",
+    "options": [
+      "$\\vec{\\tau} = \\vec{L} \\times \\vec{r}$",
+      "$\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$",
+      "$\\vec{L} = \\frac{d\\vec{\\tau}}{dt}$",
+      "$\\vec{\\tau} = \\vec{L} \\cdot \\vec{\\omega}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the rotational analogue of Newton's second law $\\vec{F} = \\frac{d\\vec{p}}{dt}$.",
+    "explanation": "The time rate of change of angular momentum of a system of particles equals the net external torque acting on it: $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$.",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "cbse11_phy_tpm_06",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of specific heat capacity ($s$)?",
+    "options": [
+      "$\\text{J K}^{-1}$",
+      "$\\text{J kg}^{-1}\\text{ K}^{-1}$",
+      "$\\text{J mol}^{-1}\\text{ K}^{-1}$",
+      "$\\text{W m}^{-1}\\text{ K}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "From $Q = m s \\Delta T$, solve for $s = \\frac{Q}{m \\Delta T}$.",
+    "explanation": "Specific heat capacity is $s = \\frac{\\Delta Q}{m \\Delta T}$, so its SI unit is $\\text{J kg}^{-1}\\text{ K}^{-1}$.",
+    "source": "NCERT Class 11 Physics — Thermal Properties of Matter"
+  },
+  {
+    "id": "cbse11_phy_td_06",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the efficiency of an ideal Carnot heat engine operating between a hot reservoir at $600\\text{ K}$ and a cold reservoir at $300\\text{ K}$?",
+    "options": [
+      "$25\\%$",
+      "$50\\%$",
+      "$66.7\\%$",
+      "$75\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\eta = 1 - \\frac{T_2}{T_1}$ with temperatures in Kelvin.",
+    "explanation": "Carnot efficiency $\\eta = 1 - \\frac{T_2}{T_1} = 1 - \\frac{300}{600} = 0.50 = 50\\%$.",
+    "source": "NCERT Class 11 Physics — Thermodynamics"
+  },
+  {
+    "id": "cbse11_phy_um_06",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which of the following is NOT one of the seven SI base (fundamental) units?",
+    "options": [
+      "Kelvin ($\\text{K}$)",
+      "Mole ($\\text{mol}$)",
+      "Candela ($\\text{cd}$)",
+      "Newton ($\\text{N}$)"
+    ],
+    "correctIndex": 3,
+    "hint": "The seven SI base units are m, kg, s, A, K, mol, and cd.",
+    "explanation": "Newton ($\\text{N} = \\text{kg m s}^{-2}$) is a derived SI unit for force, whereas Kelvin, Mole, and Candela are SI base units.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "cbse11_phy_wav_06",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the distance between two consecutive nodes in a stationary (standing) wave of wavelength $\\lambda$?",
+    "options": [
+      "$\\frac{\\lambda}{4}$",
+      "$\\frac{\\lambda}{2}$",
+      "$\\lambda$",
+      "$2\\lambda$"
+    ],
+    "correctIndex": 1,
+    "hint": "Half a wavelength fits between adjacent zero-amplitude points.",
+    "explanation": "In a standing wave, the distance between two successive nodes (or two successive antinodes) is $\\frac{\\lambda}{2}$, while the distance between a node and the adjacent antinode is $\\frac{\\lambda}{4}$.",
+    "source": "NCERT Class 11 Physics — Waves"
+  },
+  {
+    "id": "cbse11_phy_wep_06",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "One kilowatt-hour ($1\\text{ kWh}$) is equal to how many joules?",
+    "options": [
+      "$3.6 \\times 10^3\\text{ J}$",
+      "$3.6 \\times 10^5\\text{ J}$",
+      "$3.6 \\times 10^6\\text{ J}$",
+      "$3.6 \\times 10^7\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s}$.",
+    "explanation": "$1\\text{ kWh} = 1000\\text{ J s}^{-1} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J}$.",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "cbse12_bio_bc_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which sociobiologist popularized the term 'biodiversity' to describe the combined diversity at all levels of biological organization?",
+    "options": [
+      "Paul Ehrlich",
+      "Edward Wilson",
+      "Robert May",
+      "Alexander von Humboldt"
+    ],
+    "correctIndex": 1,
+    "hint": "He categorized biodiversity into genetic, species, and ecological diversity.",
+    "explanation": "The term 'biodiversity' was popularized by sociobiologist Edward Wilson to describe combined diversity at genetic, species, and ecological levels.",
+    "source": "NCERT Class 12 Biology — Biodiversity and Conservation"
+  },
+  {
+    "id": "cbse12_bio_ba_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "The first clinical gene therapy (1990) was given to a 4-year-old girl suffering from the deficiency of which enzyme?",
+    "options": [
+      "Alpha-1-antitrypsin",
+      "Adenosine deaminase (ADA)",
+      "Phenylalanine hydroxylase",
+      "DNA ligase"
+    ],
+    "correctIndex": 1,
+    "hint": "This enzyme is crucial for the immune system to function.",
+    "explanation": "The first clinical gene therapy was performed in 1990 on a 4-year-old girl with adenosine deaminase (ADA) deficiency, caused by deletion of the gene for ADA.",
+    "source": "NCERT Class 12 Biology — Biotechnology and its Applications"
+  },
+  {
+    "id": "cbse12_bio_bpp_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which thermostable DNA polymerase, isolated from the bacterium *Thermus aquaticus*, remains active during the high-temperature denaturation step of PCR?",
+    "options": [
+      "DNA polymerase I",
+      "*Taq* polymerase",
+      "Reverse transcriptase",
+      "RNA polymerase"
+    ],
+    "correctIndex": 1,
+    "hint": "Its name is abbreviated from *Thermus aquaticus*.",
+    "explanation": "*Taq* polymerase is a thermostable DNA-dependent DNA polymerase isolated from *Thermus aquaticus* that survives high temperatures ($\\approx 94^\\circ\\text{C}$) during PCR denaturation.",
+    "source": "NCERT Class 12 Biology — Biotechnology: Principles and Processes"
+  },
+  {
+    "id": "cbse12_bio_eco_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the correct relationship between Gross Primary Productivity (GPP), Net Primary Productivity (NPP), and plant respiration losses ($R$)?",
+    "options": [
+      "$\\text{GPP} = \\text{NPP} - R$",
+      "$\\text{NPP} = \\text{GPP} - R$",
+      "$\\text{NPP} = \\text{GPP} + R$",
+      "$\\text{NPP} = \\frac{\\text{GPP}}{R}$"
+    ],
+    "correctIndex": 1,
+    "hint": "NPP is the available biomass for consumption by heterotrophs after accounting for respiratory losses.",
+    "explanation": "Gross Primary Productivity minus respiration losses ($R$) equals Net Primary Productivity: $\\text{GPP} - R = \\text{NPP}$.",
+    "source": "NCERT Class 12 Biology — Ecosystem"
+  },
+  {
+    "id": "cbse12_bio_evo_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In S.L. Miller's 1953 spark-discharge experiment simulating primitive Earth's reducing atmosphere, which mixture of gases was used at $800^\\circ\\text{C}$ to observe amino acid formation?",
+    "options": [
+      "$\\text{CO}_2, \\text{O}_2, \\text{N}_2$, and water vapour",
+      "$\\text{CH}_4, \\text{H}_2, \\text{NH}_3$, and water vapour",
+      "$\\text{CO}, \\text{O}_2, \\text{NH}_3$, and water vapour",
+      "$\\text{SO}_2, \\text{CH}_4, \\text{O}_2$, and water vapour"
+    ],
+    "correctIndex": 1,
+    "hint": "Primitive Earth's atmosphere lacked free molecular oxygen ($\\text{O}_2$).",
+    "explanation": "S.L. Miller created electric discharges in a closed flask containing $\\text{CH}_4$, $\\text{H}_2$, $\\text{NH}_3$, and water vapour at $800^\\circ\\text{C}$ and observed the formation of amino acids.",
+    "source": "NCERT Class 12 Biology — Evolution"
+  },
+  {
+    "id": "cbse12_bio_hhd_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which class of antibodies is abundant in colostrum (the yellowish milk secreted during the initial days of lactation) to provide passive immunity to the newborn?",
+    "options": [
+      "$\\text{IgE}$",
+      "$\\text{IgA}$",
+      "$\\text{IgM}$",
+      "$\\text{IgD}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the primary secretory antibody found in mucosal secretions and breast milk.",
+    "explanation": "Colostrum is rich in $\\text{IgA}$ antibodies, which provide passive immunity to the infant against infections during early days of life.",
+    "source": "NCERT Class 12 Biology — Human Health and Disease"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-math-lcd-352-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{1 - \\cos(4x)}{x\\sin(2x)}$.",
+    "options": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the identity $1 - \\cos(4x) = 2\\sin^2(2x)$ and the standard limit $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$.",
+    "explanation": "Using $1 - \\cos(4x) = 2\\sin^2(2x)$:\n$\\lim_{x \\to 0} \\frac{2\\sin^2(2x)}{x\\sin(2x)} = \\lim_{x \\to 0} \\frac{2\\sin(2x)}{x} = \\lim_{x \\to 0} 4 \\cdot \\frac{\\sin(2x)}{2x} = 4 \\times 1 = 4$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-md-352-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Let $A$ be a $3 \\times 3$ non-singular matrix with $\\det(A) = 3$. Match each determinant expression in List I with its value in List II:\n\nList I:\n(P) $\\det(2A)$\n(Q) $\\det(\\text{adj } A)$\n(R) $\\det(A^{-1})$\n(S) $\\det(A^3)$\n\nList II:\n(1) $9$\n(2) $\\frac{1}{3}$\n(3) $24$\n(4) $27$",
+    "options": [
+      "P-3, Q-1, R-2, S-4",
+      "P-1, Q-3, R-2, S-4",
+      "P-3, Q-4, R-2, S-1",
+      "P-4, Q-1, R-2, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "For an $n \\times n$ matrix, $\\det(kA) = k^n \\det(A)$ and $\\det(\\text{adj } A) = (\\det A)^{n-1}$.",
+    "explanation": "For $n = 3$ and $\\det(A) = 3$:\n- (P) $\\det(2A) = 2^3 \\det(A) = 8 \\times 3 = 24$ $\\rightarrow$ (3).\n- (Q) $\\det(\\text{adj } A) = (\\det A)^{3-1} = 3^2 = 9$ $\\rightarrow$ (1).\n- (R) $\\det(A^{-1}) = \\frac{1}{\\det A} = \\frac{1}{3}$ $\\rightarrow$ (2).\n- (S) $\\det(A^3) = (\\det A)^3 = 3^3 = 27$ $\\rightarrow$ (4).\nHence P-3, Q-1, R-2, S-4.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-pc-352-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A committee of $5$ members is to be formed from $6$ men and $4$ women. In how many ways can the committee be formed so that it includes at least $3$ women?",
+    "options": [
+      "66",
+      "60",
+      "126",
+      "186"
+    ],
+    "correctIndex": 0,
+    "hint": "Add the two valid cases: ($3$ women and $2$ men) and ($4$ women and $1$ man).",
+    "explanation": "- Case 1 ($3$ women, $2$ men): $\\binom{4}{3} \\times \\binom{6}{2} = 4 \\times 15 = 60$.\n- Case 2 ($4$ women, $1$ man): $\\binom{4}{4} \\times \\binom{6}{1} = 1 \\times 6 = 6$.\nTotal ways $= 60 + 6 = 66$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-qe-352-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for the quadratic equation $x^2 - 5x + 6 = 0$ with roots $\\alpha$ and $\\beta$:\nStatement-I: The value of $\\alpha^3 + \\beta^3$ is $35$.\nStatement-II: By Vieta's relations, $\\alpha + \\beta = 5$ and $\\alpha\\beta = 6$, so $\\alpha^3 + \\beta^3 = (\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta) = 125 - 90 = 35$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the identity $\\alpha^3 + \\beta^3 = (\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta)$.",
+    "explanation": "For $x^2 - 5x + 6 = 0$, the sum of roots is $\\alpha + \\beta = 5$ and product is $\\alpha\\beta = 6$ (indeed the roots are $2$ and $3$). Thus $\\alpha^3 + \\beta^3 = 5^3 - 3(6)(5) = 125 - 90 = 35$. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-ss-352-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "The sum of an infinite geometric series with $|r| < 1$ is $15$, and the sum of the squares of its terms is $45$. Find the first term $a$ of the series.",
+    "options": [
+      "$5$",
+      "$3$",
+      "$6$",
+      "$9$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $\\frac{a}{1 - r} = 15$ and $\\frac{a^2}{1 - r^2} = 45$, then divide the second equation by the first.",
+    "explanation": "- $\\frac{a}{1 - r} = 15$ and $\\frac{a^2}{1 - r^2} = 45$.\n- Dividing: $\\frac{a^2 / (1 - r^2)}{a / (1 - r)} = \\frac{a}{1 + r} = \\frac{45}{15} = 3 \\implies a = 3(1 + r)$.\n- Since $a = 15(1 - r)$, we get $15(1 - r) = 3(1 + r) \\implies 5 - 5r = 1 + r \\implies 6r = 4 \\implies r = \\frac{2}{3}$.\n- Therefore, $a = 15\\left(1 - \\frac{2}{3}\\right) = 5$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-srf-352-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Let $f(x) = \\frac{x - 1}{x + 1}$ for $x \\in \\mathbb{R} \\setminus \\{-1\\}$. What is the domain of the composite function $(f \\circ f)(x)$?",
+    "options": [
+      "$\\mathbb{R} \\setminus \\{-1, 0\\}$",
+      "$\\mathbb{R} \\setminus \\{-1\\}$",
+      "$\\mathbb{R} \\setminus \\{0, 1\\}$",
+      "$\\mathbb{R} \\setminus \\{-1, 1\\}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For $f(f(x))$ to be defined, both $x$ and $f(x)$ must lie in the domain of $f$ (so $x \\ne -1$ and $f(x) \\ne -1$).",
+    "explanation": "First, $f(x)$ requires $x \\ne -1$. Second, $f(f(x))$ requires $f(x) \\ne -1$:\n$\\frac{x - 1}{x + 1} = -1 \\implies x - 1 = -x - 1 \\implies 2x = 0 \\implies x = 0$.\nThus $x = 0$ must also be excluded, giving the domain $\\mathbb{R} \\setminus \\{-1, 0\\}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-sp-352-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): When a fair coin is tossed $4$ times independently, the probability of obtaining at least one head is $\\frac{15}{16}$.\nReason (R): The complementary event of \"at least one head\" is \"all four tails,\" which has probability $\\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16}$, so $P(\\text{at least one head}) = 1 - \\frac{1}{16} = \\frac{15}{16}$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the complement rule $P(E) = 1 - P(E')$.",
+    "explanation": "The probability of getting all $4$ tails in $4$ independent fair coin tosses is $(1/2)^4 = 1/16$. Subtracting from $1$ gives $P(\\text{at least one head}) = 1 - 1/16 = 15/16$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-3dg-352-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 105,
+    "question": "Find the coordinates of the foot of the perpendicular drawn from the point $P(1, 6, 3)$ to the line $\\frac{x}{1} = \\frac{y - 1}{2} = \\frac{z - 2}{3}$.",
+    "options": [
+      "$(1, 3, 5)$",
+      "$(2, 5, 8)$",
+      "$(0, 1, 2)$",
+      "$(1, 4, 5)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write a general point $Q(\\lambda, 2\\lambda + 1, 3\\lambda + 2)$ on the line and set $\\overrightarrow{PQ} \\cdot (1, 2, 3) = 0$.",
+    "explanation": "A general point on the line is $Q(\\lambda, 2\\lambda + 1, 3\\lambda + 2)$.\nThen $\\overrightarrow{PQ} = (\\lambda - 1,\\ 2\\lambda - 5,\\ 3\\lambda - 1)$.\nSince $PQ$ is perpendicular to the line's direction vector $(1, 2, 3)$:\n$1(\\lambda - 1) + 2(2\\lambda - 5) + 3(3\\lambda - 1) = 0 \\implies 14\\lambda - 14 = 0 \\implies \\lambda = 1$.\nSubstituting $\\lambda = 1$ gives $Q = (1, 3, 5)$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-trig-352-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Find the exact value of $\\cos 20^\\circ \\cos 40^\\circ \\cos 60^\\circ \\cos 80^\\circ$.",
+    "options": [
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{32}$",
+      "$\\frac{\\sqrt{3}}{16}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the identity $\\cos\\theta\\cos(60^\\circ - \\theta)\\cos(60^\\circ + \\theta) = \\frac{1}{4}\\cos 3\\theta$ with $\\theta = 20^\\circ$.",
+    "explanation": "Using $\\cos\\theta\\cos(60^\\circ - \\theta)\\cos(60^\\circ + \\theta) = \\frac{1}{4}\\cos 3\\theta$ for $\\theta = 20^\\circ$:\n$\\cos 20^\\circ \\cos 40^\\circ \\cos 80^\\circ = \\frac{1}{4}\\cos 60^\\circ = \\frac{1}{4} \\cdot \\frac{1}{2} = \\frac{1}{8}$.\nMultiplying by the remaining $\\cos 60^\\circ = \\frac{1}{2}$ gives $\\frac{1}{8} \\times \\frac{1}{2} = \\frac{1}{16}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-vec-352-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: For any two vectors $\\vec{a}$ and $\\vec{b}$, Lagrange's identity states that $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$.\nStatement-II: If $|\\vec{a}| = 3$, $|\\vec{b}| = 4$, and $|\\vec{a} \\times \\vec{b}| = 6$, then $|\\vec{a} \\cdot \\vec{b}| = 6\\sqrt{3}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $|\\vec{a}| = 3$, $|\\vec{b}| = 4$, and $|\\vec{a} \\times \\vec{b}| = 6$ into Lagrange's identity.",
+    "explanation": "$|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2(\\sin^2\\theta + \\cos^2\\theta) = |\\vec{a}|^2 |\\vec{b}|^2$.\nSubstituting the given values: $6^2 + (\\vec{a} \\cdot \\vec{b})^2 = 3^2 \\cdot 4^2 = 144 \\implies (\\vec{a} \\cdot \\vec{b})^2 = 108 \\implies |\\vec{a} \\cdot \\vec{b}| = \\sqrt{108} = 6\\sqrt{3}$.\nBoth statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-ce-352-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the electrical transport quantities in List I with their expressions/properties in List II:\n\nList I:\n(P) Magnitude of drift velocity ($v_d$)\n(Q) Electrical resistivity ($\\rho$)\n(R) Carrier mobility ($\\mu$)\n(S) Temperature coefficient of resistivity ($\\alpha$) for pure metals\n\nList II:\n(1) Positive ($\\rho$ increases with $T$)\n(2) $\\frac{v_d}{E} = \\frac{e\\tau}{m}$\n(3) $\\frac{eE\\tau}{m}$\n(4) $\\frac{m}{ne^2\\tau}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-2, Q-4, R-3, S-1",
+      "P-3, Q-2, R-4, S-1",
+      "P-4, Q-3, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember $\\mu = v_d / E$ and $\\rho = 1 / \\sigma$.",
+    "explanation": "- (P) Drift velocity magnitude: $v_d = \\frac{eE\\tau}{m}$ $\\rightarrow$ (3).\n- (Q) Resistivity: $\\rho = \\frac{m}{ne^2\\tau}$ $\\rightarrow$ (4).\n- (R) Mobility: $\\mu = \\frac{v_d}{E} = \\frac{e\\tau}{m}$ $\\rightarrow$ (2).\n- (S) For pure metals, $\\alpha > 0$ because $\\tau$ decreases as temperature rises $\\rightarrow$ (1).\nHence P-3, Q-4, R-2, S-1.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-dnan-352-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A metal surface of work function $\\phi_0 = 2.14\\text{ eV}$ is illuminated by monochromatic light of wavelength $\\lambda = 400\\text{ nm}$. Taking $hc = 1240\\text{ eV}\\cdot\\text{nm}$, calculate the maximum kinetic energy $K_{\\text{max}}$ of the emitted photoelectrons and the stopping potential $V_0$.",
+    "options": [
+      "$K_{\\text{max}} = 0.96\\text{ eV},\\ V_0 = 0.96\\text{ V}$",
+      "$K_{\\text{max}} = 1.96\\text{ eV},\\ V_0 = 1.96\\text{ V}$",
+      "$K_{\\text{max}} = 3.10\\text{ eV},\\ V_0 = 3.10\\text{ V}$",
+      "$K_{\\text{max}} = 0.48\\text{ eV},\\ V_0 = 0.48\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find photon energy $E = \\frac{hc}{\\lambda}$ in eV, then subtract $\\phi_0$.",
+    "explanation": "- Incident photon energy: $E = \\frac{1240\\text{ eV}\\cdot\\text{nm}}{400\\text{ nm}} = 3.10\\text{ eV}$.\n- Maximum kinetic energy: $K_{\\text{max}} = E - \\phi_0 = 3.10 - 2.14 = 0.96\\text{ eV}$.\n- Stopping potential: $V_0 = \\frac{K_{\\text{max}}}{e} = 0.96\\text{ V}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-emw-352-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A plane electromagnetic wave of frequency $25\\text{ MHz}$ propagates in free space along the $+x$-direction. At a certain point and instant, the electric field is $\\vec{E} = 6.3\\hat{j}\\text{ V/m}$. Taking $c = 3 \\times 10^8\\text{ m/s}$, what is the magnetic field vector $\\vec{B}$ at that point and instant?",
+    "options": [
+      "$2.1 \\times 10^{-8}\\hat{k}\\text{ T}$",
+      "$-2.1 \\times 10^{-8}\\hat{k}\\text{ T}$",
+      "$2.1 \\times 10^{-8}\\hat{j}\\text{ T}$",
+      "$1.89 \\times 10^9\\hat{k}\\text{ T}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $B = E / c$ and check the direction via $\\hat{E} \\times \\hat{B} = +\\hat{i}$.",
+    "explanation": "- Magnitude: $B = \\frac{E}{c} = \\frac{6.3}{3 \\times 10^8} = 2.1 \\times 10^{-8}\\text{ T}$.\n- Direction: Propagation is along $+\\hat{i}$, and $\\hat{E} \\times \\hat{B}$ must point along $+\\hat{i}$. Since $\\hat{j} \\times \\hat{k} = +\\hat{i}$, $\\vec{B}$ points along $+\\hat{k}$, giving $\\vec{B} = 2.1 \\times 10^{-8}\\hat{k}\\text{ T}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-edes-352-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a Vernier callipers:\nStatement-I: If $N$ divisions on the Vernier scale coincide with $(N - 1)$ divisions on the main scale, then the least count is $\\frac{1\\text{ MSD}}{N}$.\nStatement-II: For a standard Vernier callipers with $1\\text{ MSD} = 1\\text{ mm}$ and $10\\text{ VSD} = 9\\text{ MSD}$, the least count is $0.1\\text{ mm}$ ($0.01\\text{ cm}$).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Least count $= 1\\text{ MSD} - 1\\text{ VSD}$.",
+    "explanation": "Since $N\\text{ VSD} = (N - 1)\\text{ MSD}$, $1\\text{ VSD} = \\frac{N - 1}{N}\\text{ MSD}$, so $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD} = \\frac{1\\text{ MSD}}{N}$. For $N = 10$ and $1\\text{ MSD} = 1\\text{ mm}$, $\\text{LC} = 0.1\\text{ mm} = 0.01\\text{ cm}$. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-elec-352-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a charged spherical conducting shell in electrostatic equilibrium:\nStatement-I: The electric field inside the hollow cavity (with no charge inside) is zero everywhere, and the electrostatic potential throughout the interior is constant and equal to its value on the surface.\nStatement-II: Because $\\vec{E} = -\\nabla V$, a zero electric field throughout a connected region implies that the electrostatic potential $V$ has zero spatial gradient and is therefore constant.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate the vanishing electric field inside a conductor/cavity to the constancy of potential $V$.",
+    "explanation": "By Gauss's law, with no charge inside the cavity, $\\vec{E} = \\vec{0}$ everywhere inside. Since $dV = -\\vec{E} \\cdot d\\vec{r} = 0$, no work is done in moving a test charge inside the cavity or conductor, so the potential $V$ remains constant and equal to the surface potential. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

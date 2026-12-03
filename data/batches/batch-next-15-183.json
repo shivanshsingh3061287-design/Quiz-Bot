@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_math_de_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "What are the order and degree (respectively) of the differential equation $\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + y = 0$?",
+    "options": [
+      "$2$ and $3$",
+      "$3$ and $2$",
+      "$2$ and $4$",
+      "$4$ and $2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Order is the highest derivative present, and degree is the exponent of that highest-order derivative.",
+    "explanation": "The highest-order derivative in the equation is $\\frac{d^2y}{dx^2}$, so the order is $2$. Since the equation is a polynomial in derivatives and the power of $\\frac{d^2y}{dx^2}$ is $3$, the degree is $3$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 9 (Differential Equations)"
+  },
+  {
+    "id": "cbse12_math_int_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Evaluate $\\int \\frac{1}{x \\log x}\\,dx$ for $x > 0, x \\neq 1$.",
+    "options": [
+      "$\\log|x| + C$",
+      "$\\log|\\log x| + C$",
+      "$\\frac{1}{(\\log x)^2} + C$",
+      "$x\\log x + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the substitution $u = \\log x$.",
+    "explanation": "Let $u = \\log x$, so $du = \\frac{1}{x}\\,dx$. Then $\\int \\frac{1}{x \\log x}\\,dx = \\int \\frac{1}{u}\\,du = \\log|u| + C = \\log|\\log x| + C$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 7 (Integrals)"
+  },
+  {
+    "id": "cbse12_math_itf_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the principal value of $\\tan^{-1}(-\\sqrt{3})$?",
+    "options": [
+      "$-\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$-\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The principal value branch of $\\tan^{-1} x$ is $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$.",
+    "explanation": "Let $\\tan^{-1}(-\\sqrt{3}) = \\theta$, where $\\theta \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$. Since $\\tan\\left(-\\frac{\\pi}{3}\\right) = -\\sqrt{3}$, the principal value is $-\\frac{\\pi}{3}$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 2 (Inverse Trigonometric Functions)"
+  },
+  {
+    "id": "cbse12_math_lpp_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "In a Linear Programming Problem (LPP), if the objective function $Z = ax + by$ has an optimal value on a feasible region, where does it occur?",
+    "options": [
+      "At an interior point of the feasible region only",
+      "At a corner point (vertex) of the feasible region",
+      "Only at the origin $(0,0)$",
+      "Strictly outside the feasible region"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the Fundamental Theorem of Linear Programming (Corner Point Method).",
+    "explanation": "By the Fundamental Theorem of Linear Programming, if an optimal value (maximum or minimum) of a linear objective function exists, it always occurs at a corner point (vertex) of the feasible region.",
+    "source": "NCERT Class 12 Mathematics, Ch. 12 (Linear Programming)"
+  },
+  {
+    "id": "cbse12_math_mat_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "If $A = [a_{ij}]$ is a skew-symmetric matrix, then which of the following holds for all $i$ and $j$?",
+    "options": [
+      "$a_{ij} = a_{ji}$",
+      "$a_{ij} = -a_{ji}$",
+      "$a_{ii} = 1$",
+      "$A^2 = I$"
+    ],
+    "correctIndex": 1,
+    "hint": "A matrix $A$ is skew-symmetric if $A^T = -A$.",
+    "explanation": "By definition, a square matrix $A$ is skew-symmetric if $A' = -A$, which means $a_{ji} = -a_{ij}$ (or $a_{ij} = -a_{ji}$) for all $i, j$, and in particular all diagonal elements are zero.",
+    "source": "NCERT Class 12 Mathematics, Ch. 3 (Matrices)"
+  },
+  {
+    "id": "cbse12_math_prob_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "If $A$ and $B$ are two independent events with $P(A) = 0.3$ and $P(B) = 0.4$, what is $P(A \\cap B)$?",
+    "options": [
+      "$0.70$",
+      "$0.12$",
+      "$0.10$",
+      "$0.58$"
+    ],
+    "correctIndex": 1,
+    "hint": "For independent events, $P(A \\cap B) = P(A) \\cdot P(B)$.",
+    "explanation": "Since $A$ and $B$ are independent events, $P(A \\cap B) = P(A) \\times P(B) = 0.3 \\times 0.4 = 0.12$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 13 (Probability)"
+  },
+  {
+    "id": "cbse12_math_rf_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "Let $A = \\{1, 2, 3\\}$. A relation $R$ on $A$ is defined as $R = \\{(1, 1), (2, 2), (3, 3)\\}$. Which statement is true about $R$?",
+    "options": [
+      "$R$ is reflexive only",
+      "$R$ is symmetric and transitive, but not reflexive",
+      "$R$ is an equivalence relation",
+      "$R$ is neither reflexive nor symmetric"
+    ],
+    "correctIndex": 2,
+    "hint": "Check if $R$ satisfies reflexivity, symmetry, and transitivity on $A$.",
+    "explanation": "Since $(a, a) \\in R$ for every $a \\in A$, $R$ is reflexive. Since there are no pairs $(a, b)$ with $a \\neq b$, $R$ is trivially symmetric and transitive. Therefore, $R$ is an equivalence relation.",
+    "source": "NCERT Class 12 Mathematics, Ch. 1 (Relations and Functions)"
+  },
+  {
+    "id": "cbse12_math_3dg_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "If a line makes angles $90^\\circ$, $135^\\circ$, and $45^\\circ$ with the positive $x$, $y$, and $z$-axes respectively, its direction cosines are:",
+    "options": [
+      "$0, -\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}$",
+      "$1, -\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}$",
+      "$0, \\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}$",
+      "$0, -\\frac{1}{2}, \\frac{\\sqrt{3}}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Direction cosines are $l = \\cos\\alpha$, $m = \\cos\\beta$, $n = \\cos\\gamma$.",
+    "explanation": "The direction cosines are $\\cos 90^\\circ = 0$, $\\cos 135^\\circ = -\\frac{1}{\\sqrt{2}}$, and $\\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 11 (Three Dimensional Geometry)"
+  },
+  {
+    "id": "cbse12_math_vec_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 60,
+    "question": "What is the projection of the vector $\\vec{a} = \\hat{i} + 3\\hat{j} + 7\\hat{k}$ on the vector $\\vec{b} = 7\\hat{i} - \\hat{j} + 8\\hat{k}$?",
+    "options": [
+      "$\\frac{60}{\\sqrt{114}}$",
+      "$\\frac{60}{\\sqrt{59}}$",
+      "$\\frac{56}{\\sqrt{114}}$",
+      "$\\frac{60}{114}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The scalar projection of $\\vec{a}$ on $\\vec{b}$ is $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$.",
+    "explanation": "$\\vec{a} \\cdot \\vec{b} = 1(7) + 3(-1) + 7(8) = 7 - 3 + 56 = 60$, and $|\\vec{b}| = \\sqrt{7^2 + (-1)^2 + 8^2} = \\sqrt{49 + 1 + 64} = \\sqrt{114}$. Thus, the projection is $\\frac{60}{\\sqrt{114}}$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 10 (Vector Algebra)"
+  },
+  {
+    "id": "cbse12_phy_ac_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "In a purely inductive AC circuit, what is the phase relationship between the alternating voltage and the alternating current?",
+    "options": [
+      "Current leads voltage by $\\frac{\\pi}{2}$",
+      "Current lags behind voltage by $\\frac{\\pi}{2}$",
+      "Current and voltage are in the same phase",
+      "Current lags behind voltage by $\\pi$"
+    ],
+    "correctIndex": 1,
+    "hint": "If $V = V_m \\sin(\\omega t)$, then $I = I_m \\sin(\\omega t - \\frac{\\pi}{2})$.",
+    "explanation": "In a purely inductive AC circuit, the current lags behind the applied voltage by a phase angle of $\\frac{\\pi}{2}$ radians ($90^\\circ$).",
+    "source": "NCERT Class 12 Physics, Ch. 7 (Alternating Current)"
+  },
+  {
+    "id": "cbse12_phy_atom_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "According to Bohr's model of the hydrogen atom, the radius $r_n$ of the $n^{\\text{th}}$ stationary orbit is proportional to:",
+    "options": [
+      "$n$",
+      "$n^2$",
+      "$\\frac{1}{n}$",
+      "$\\frac{1}{n^2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the Bohr radius formula $r_n = \\frac{n^2 h^2 \\varepsilon_0}{\\pi m e^2}$.",
+    "explanation": "From Bohr's quantization condition and centripetal force balance, $r_n = n^2 r_1$, where $r_1 \\approx 0.53\\text{ \\AA}$. Hence, $r_n \\propto n^2$.",
+    "source": "NCERT Class 12 Physics, Ch. 12 (Atoms)"
+  },
+  {
+    "id": "cbse12_phy_ce_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "How does the drift velocity $v_d$ of free electrons in a metallic conductor change when the temperature of the conductor increases (for a constant applied potential difference)?",
+    "options": [
+      "It increases",
+      "It decreases",
+      "It remains unchanged",
+      "It becomes infinite"
+    ],
+    "correctIndex": 1,
+    "hint": "Consider how relaxation time $\\tau$ changes with temperature in $v_d = \\frac{e E \\tau}{m}$.",
+    "explanation": "As temperature increases, thermal agitation and collision frequency of electrons increase, reducing the average relaxation time $\\tau$. Since $v_d = \\frac{e E \\tau}{m}$, the drift velocity decreases.",
+    "source": "NCERT Class 12 Physics, Ch. 3 (Current Electricity)"
+  },
+  {
+    "id": "cbse12_phy_dn_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "In the photoelectric effect, the maximum kinetic energy of the emitted photoelectrons depends on:",
+    "options": [
+      "The intensity of incident light only",
+      "The frequency of incident radiation and the work function of the metal",
+      "The time for which light falls on the metal",
+      "The surface area of the emitter plate"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall Einstein's photoelectric equation: $K_{\\max} = h\\nu - \\phi_0$.",
+    "explanation": "According to Einstein's photoelectric equation, $K_{\\max} = h\\nu - \\phi_0$, so the maximum kinetic energy depends on the frequency $\\nu$ of the incident radiation and the work function $\\phi_0$ of the metal, and is independent of intensity.",
+    "source": "NCERT Class 12 Physics, Ch. 11 (Dual Nature of Radiation and Matter)"
+  },
+  {
+    "id": "cbse12_phy_ecf_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "According to Gauss's law, the total electric flux through any closed surface enclosing a net charge $q$ in vacuum is equal to:",
+    "options": [
+      "$q \\varepsilon_0$",
+      "$\\frac{q}{\\varepsilon_0}$",
+      "$\\frac{q}{4\\pi\\varepsilon_0}$",
+      "Zero"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the mathematical statement $\\oint \\vec{E} \\cdot d\\vec{S} = \\Phi_E$.",
+    "explanation": "Gauss's law states that the total electric flux through a closed Gaussian surface in vacuum is $\\Phi_E = \\frac{q_{\\text{enclosed}}}{\\varepsilon_0}$.",
+    "source": "NCERT Class 12 Physics, Ch. 1 (Electric Charges and Fields)"
+  },
+  {
+    "id": "cbse12_phy_emi_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Lenz's law in electromagnetic induction is a direct consequence of the law of conservation of:",
+    "options": [
+      "Charge",
+      "Linear momentum",
+      "Energy",
+      "Angular momentum"
+    ],
+    "correctIndex": 2,
+    "hint": "Mechanical work done against the opposing induced force is converted into electrical energy.",
+    "explanation": "Lenz's law states that the polarity of induced emf opposes the change in magnetic flux that produces it. Mechanical work must be done against this opposing force, which is converted into electrical energy, upholding the conservation of energy.",
+    "source": "NCERT Class 12 Physics, Ch. 6 (Electromagnetic Induction)"
+  }
+]

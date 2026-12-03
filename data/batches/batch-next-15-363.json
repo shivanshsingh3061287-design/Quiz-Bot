@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-chem-thermo-363-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the thermodynamic terms in List I with their defining conditions in List II:\n\nList I:\n(P) Isothermal process\n(Q) Adiabatic process\n(R) Isochoric process\n(S) Extensive property\n\nList II:\n(1) No heat exchange between system and surroundings ($q = 0$)\n(2) Volume remains constant ($\\Delta V = 0,\\ w = 0$)\n(3) Property depending on the quantity of matter (e.g., internal energy $U$, enthalpy $H$)\n(4) Temperature remains constant ($\\Delta T = 0$)",
+    "options": [
+      "P-4, Q-1, R-2, S-3",
+      "P-1, Q-4, R-2, S-3",
+      "P-4, Q-2, R-1, S-3",
+      "P-3, Q-1, R-2, S-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall *iso-* (same) prefixes: *thermal* (temperature), *choric* (volume).",
+    "explanation": "- (P) Isothermal: $\\Delta T = 0$ $\\rightarrow$ (4).\n- (Q) Adiabatic: $q = 0$ $\\rightarrow$ (1).\n- (R) Isochoric: $\\Delta V = 0$ $\\rightarrow$ (2).\n- (S) Extensive property: depends on amount of substance ($U, H, V$) $\\rightarrow$ (3).\nHence P-4, Q-1, R-2, S-3.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-ctp-363-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the Python constructs/methods in List I with their behaviours in List II:\n\nList I:\n(P) `tuple`\n(Q) `list.append(x)`\n(R) `dict.keys()`\n(S) String slice `s[::-1]`\n\nList II:\n(1) Adds a single element `x` to the end of the list in-place\n(2) Returns a reversed copy of string `s`\n(3) Immutable ordered sequence of elements\n(4) Returns a view object of all keys in the dictionary",
+    "options": [
+      "P-3, Q-1, R-4, S-2",
+      "P-1, Q-3, R-4, S-2",
+      "P-3, Q-4, R-1, S-2",
+      "P-2, Q-1, R-4, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Tuples cannot be modified after creation; `s[::-1]` steps backward by `-1`.",
+    "explanation": "- (P) `tuple`: immutable ordered sequence $\\rightarrow$ (3).\n- (Q) `list.append(x)`: appends `x` in-place $\\rightarrow$ (1).\n- (R) `dict.keys()`: view object of keys $\\rightarrow$ (4).\n- (S) `s[::-1]`: reversed string copy $\\rightarrow$ (2).\nHence P-3, Q-1, R-4, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-cso-363-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Convert the decimal integer $(157)_{10}$ into its **binary** and **hexadecimal** equivalents.",
+    "options": [
+      "Binary: `10011101`; Hexadecimal: `9D`",
+      "Binary: `10011011`; Hexadecimal: `9B`",
+      "Binary: `10101101`; Hexadecimal: `AD`",
+      "Binary: `10011101`; Hexadecimal: `D9`"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $157 = 128 + 16 + 8 + 4 + 1$ for binary, then group into two 4-bit nibbles for hexadecimal.",
+    "explanation": "- $157 = 128 + 16 + 8 + 4 + 1 = (10011101)_2$.\n- Grouping into 4-bit nibbles: `1001` $= 9$ and `1101` $= 13 = \\text{D}$, so $(157)_{10} = (9\\text{D})_{16}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-sle-363-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A student copies an entire article from an online journal without crediting the original author and submits it as her own assignment. Which cyber-ethics violation has occurred, and what is the proper ethical practice to avoid it?",
+    "options": [
+      "Plagiarism; avoid it by properly citing and acknowledging the original source",
+      "Phishing; avoid it by enabling two-factor authentication",
+      "Cyberstalking; avoid it by using a VPN",
+      "Eavesdropping; avoid it by encrypting local files"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the term for presenting another person's ideas or words as one's own.",
+    "explanation": "Using someone else's published or unpublished work without giving due credit is **plagiarism**. It is avoided by paraphrasing/quoting properly and providing clear citations to the original author.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-gtct-363-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the bolded subordinate clauses in List I with their grammatical clause types in List II:\n\nList I:\n(P) I know **that he is honest**.\n(Q) The book **which you lent me** is fascinating.\n(R) Wait here **until I return**.\n(S) She worked hard **so that she might succeed**.\n\nList II:\n(1) Adverb clause of time\n(2) Adverb clause of purpose\n(3) Noun clause (object of verb `know`)\n(4) Adjective / Relative clause (modifying `The book`)",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-4, R-2, S-1",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Ask \"know what?\" for a noun clause, and check whether the clause modifies a noun or a verb.",
+    "explanation": "- (P) `that he is honest` acts as the object of `know` $\\rightarrow$ Noun clause (3).\n- (Q) `which you lent me` modifies the noun `book` $\\rightarrow$ Adjective/Relative clause (4).\n- (R) `until I return` tells when to wait $\\rightarrow$ Adverb clause of time (1).\n- (S) `so that she might succeed` tells why she worked hard $\\rightarrow$ Adverb clause of purpose (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-hs-363-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: In Khushwant Singh's *The Portrait of a Lady* (*Hornbill*), how did the sparrows express their grief when the grandmother passed away?",
+    "options": [
+      "They sat silently around her body without chirping, ignored the breadcrumbs thrown to them, and flew away quietly after her body was carried off",
+      "They chirped loudly on the verandah until sunrise",
+      "They ate all the breadcrumbs and nested in the courtyard",
+      "They pecked at the wooden bier in agitation"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the contrast between the sparrows' usual noisy feeding time and their behaviour on the day she died.",
+    "explanation": "Thousands of sparrows gathered quietly around the grandmother's body with no chirping. When the author's mother broke bread into crumbs for them, they took no notice of the food and flew away silently once her corpse was carried off.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-rcnm-363-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In CBSE Note-Making, standard abbreviations and symbols are used in the main notes and listed in a separate \"Key to Abbreviations\" box.\nReason (R): Using recognisable abbreviations keeps notes concise and scannable while ensuring that all shortened forms remain clear and unambiguous via the key.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the CBSE marking-scheme rubric for Note-Making (Title, Numbering/Indenting, Abbreviations + Key).",
+    "explanation": "Abbreviations help condense key points quickly during note-making, and the \"Key to Abbreviations\" ensures clarity for anyone reviewing the notes. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-bt-363-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Find the middle term in the binomial expansion of $\\left(\\frac{x}{3} + 9y\\right)^{10}$.",
+    "options": [
+      "$61236\\,x^5 y^5$",
+      "$252\\,x^5 y^5$",
+      "$61236\\,x^6 y^4$",
+      "$30618\\,x^5 y^5$"
+    ],
+    "correctIndex": 0,
+    "hint": "For even $n = 10$, the unique middle term is $T_{\\frac{10}{2}+1} = T_6$ ($r = 5$).",
+    "explanation": "For $n = 10$, the middle term is $T_6 = \\binom{10}{5}\\left(\\frac{x}{3}\\right)^5(9y)^5$.\n- $\\binom{10}{5} = 252$.\n- $\\frac{9^5}{3^5} = 3^5 = 243$.\n- Coefficient $= 252 \\times 243 = 61236$.\nThus the middle term is $61236\\,x^5 y^5$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cnqe-363-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: Express the complex number $z = \\frac{1 + 2i}{1 - 3i}$ in $a + ib$ form, and find its modulus $|z|$ and conjugate $\\bar{z}$.",
+    "options": [
+      "$|z| = \\frac{1}{\\sqrt{2}},\\ \\bar{z} = -\\frac{1}{2} - \\frac{1}{2}i$",
+      "$|z| = \\frac{1}{2},\\ \\bar{z} = -\\frac{1}{2} + \\frac{1}{2}i$",
+      "$|z| = \\sqrt{2},\\ \\bar{z} = \\frac{1}{2} - \\frac{1}{2}i$",
+      "$|z| = \\frac{1}{\\sqrt{2}},\\ \\bar{z} = \\frac{1}{2} + \\frac{1}{2}i$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply numerator and denominator by $1 + 3i$ to obtain $z = -\\frac{1}{2} + \\frac{1}{2}i$.",
+    "explanation": "- $z = \\frac{(1 + 2i)(1 + 3i)}{(1 - 3i)(1 + 3i)} = \\frac{1 + 5i - 6}{1 + 9} = \\frac{-5 + 5i}{10} = -\\frac{1}{2} + \\frac{1}{2}i$.\n- Modulus: $|z| = \\sqrt{\\left(-\\frac{1}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2} = \\sqrt{\\frac{1}{2}} = \\frac{1}{\\sqrt{2}}$.\n- Conjugate: $\\bar{z} = -\\frac{1}{2} - \\frac{1}{2}i$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cs-363-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$:\nStatement-I: The length of the major axis is $10$, the eccentricity is $\\frac{4}{5}$, and the foci are $(\\pm 4, 0)$.\nStatement-II: Here $a = 5$ and $b = 3$, so $c = \\sqrt{a^2 - b^2} = \\sqrt{25 - 9} = 4$ and $e = \\frac{c}{a} = \\frac{4}{5}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $a^2 = 25, b^2 = 9$ and $c^2 = a^2 - b^2$.",
+    "explanation": "Comparing with $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$): $a = 5$, $b = 3$, major axis $= 2a = 10$, $c = \\sqrt{25 - 9} = 4$, foci $= (\\pm 4, 0)$, and $e = \\frac{4}{5}$. Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-3dg-363-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Find the coordinates of the point $R$ which divides the line segment joining $P(1, -2, 3)$ and $Q(3, 4, -5)$ internally in the ratio $2 : 3$.",
+    "options": [
+      "$\\left(\\frac{9}{5}, \\frac{2}{5}, -\\frac{1}{5}\\right)$",
+      "$\\left(\\frac{11}{5}, \\frac{4}{5}, -\\frac{1}{5}\\right)$",
+      "$\\left(\\frac{9}{5}, -\\frac{2}{5}, \\frac{1}{5}\\right)$",
+      "$(2, 1, -1)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the 3D section formula $\\left(\\frac{m x_2 + n x_1}{m + n},\\ \\frac{m y_2 + n y_1}{m + n},\\ \\frac{m z_2 + n z_1}{m + n}\\right)$ with $m = 2, n = 3$.",
+    "explanation": "- $x = \\frac{2(3) + 3(1)}{2 + 3} = \\frac{9}{5}$.\n- $y = \\frac{2(4) + 3(-2)}{5} = \\frac{2}{5}$.\n- $z = \\frac{2(-5) + 3(3)}{5} = -\\frac{1}{5}$.\nThus $R = \\left(\\frac{9}{5}, \\frac{2}{5}, -\\frac{1}{5}\\right)$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ld-363-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Find the derivative $f'(0)$ of the function $f(x) = \\frac{\\sin x}{x^2 + 1}$ at $x = 0$.",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate using the quotient rule $\\left(\\frac{u}{v}\\right)' = \\frac{vu' - uv'}{v^2}$ and substitute $x = 0$.",
+    "explanation": "$f'(x) = \\frac{(x^2 + 1)\\cos x - (\\sin x)(2x)}{(x^2 + 1)^2}$.\nAt $x = 0$: $f'(0) = \\frac{(0 + 1)\\cos 0 - 0}{(0 + 1)^2} = \\frac{1}{1} = 1$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-li-363-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Solve the linear inequality $\\frac{3(x - 2)}{5} \\le \\frac{5(2 - x)}{3}$ for real $x$.",
+    "options": [
+      "$(-\\infty, 2]$",
+      "$(-\\infty, 2)$",
+      "$[2, \\infty)$",
+      "$(-\\infty, -2]$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply both sides by $15$ to clear the denominators, then collect $x$ terms on one side.",
+    "explanation": "Multiplying both sides by $15$:\n$9(x - 2) \\le 25(2 - x) \\implies 9x - 18 \\le 50 - 25x \\implies 34x \\le 68 \\implies x \\le 2$, i.e., $(-\\infty, 2]$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-pc-363-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the combinatorial expressions in List I with their values in List II:\n\nList I:\n(P) ${}^5P_2$\n(Q) ${}^6C_2$\n(R) $0!$\n(S) Number of distinct 4-letter arrangements of the word `MATH`\n\nList II:\n(1) $1$\n(2) $24$\n(3) $20$\n(4) $15$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-4, R-2, S-1",
+      "P-2, Q-4, R-1, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute ${}^nP_r = \\frac{n!}{(n-r)!}$ and ${}^nC_r = \\frac{n!}{r!(n-r)!}$; by convention, $0! = 1$.",
+    "explanation": "- (P) ${}^5P_2 = 5 \\times 4 = 20$ $\\rightarrow$ (3).\n- (Q) ${}^6C_2 = \\frac{6 \\times 5}{2} = 15$ $\\rightarrow$ (4).\n- (R) $0! = 1$ $\\rightarrow$ (1).\n- (S) `MATH` has $4$ distinct letters: $4! = 24$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-prob-363-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for two mutually exclusive events $A$ and $B$ in a sample space $S$ with $P(A) = 0.35$ and $P(B) = 0.45$:\nStatement-I: $P(A \\cup B) = 0.80$ and $P(\\text{neither } A \\text{ nor } B) = 0.20$.\nStatement-II: Because $A$ and $B$ are mutually exclusive ($P(A \\cap B) = 0$), $P(A \\cup B) = P(A) + P(B)$, and $P((A \\cup B)') = 1 - P(A \\cup B)$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Add $P(A) + P(B)$ for mutually exclusive events and subtract from $1$ for the complement.",
+    "explanation": "Since $A$ and $B$ are mutually exclusive, $P(A \\cup B) = 0.35 + 0.45 = 0.80$, and $P(\\text{neither } A \\text{ nor } B) = 1 - 0.80 = 0.20$. Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

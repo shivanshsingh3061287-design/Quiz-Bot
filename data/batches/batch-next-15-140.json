@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_math_itdg_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Find the distance between the points $P(1, -3, 4)$ and $Q(-4, 1, 2)$.",
+    "options": [
+      "$3\\sqrt{5}$",
+      "$5\\sqrt{3}$",
+      "$\\sqrt{35}$",
+      "$7$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the 3D distance formula $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$.",
+    "explanation": "$PQ = \\sqrt{(-4 - 1)^2 + (1 - (-3))^2 + (2 - 4)^2} = \\sqrt{(-5)^2 + 4^2 + (-2)^2} = \\sqrt{25 + 16 + 4} = \\sqrt{45} = 3\\sqrt{5}$.",
+    "source": "NCERT Class 11 Mathematics — Introduction to Three Dimensional Geometry"
+  },
+  {
+    "id": "cbse11_math_ld_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Evaluate: $\\lim_{x \\to 0} \\frac{\\sin 4x}{\\sin 2x}$.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the standard limit $\\lim_{\\theta \\to 0} \\frac{\\sin \\theta}{\\theta} = 1$.",
+    "explanation": "$\\lim_{x \\to 0} \\frac{\\sin 4x}{\\sin 2x} = \\lim_{x \\to 0} \\left(\\frac{\\sin 4x}{4x} \\cdot \\frac{2x}{\\sin 2x} \\cdot 2\\right) = 1 \\cdot 1 \\cdot 2 = 2$.",
+    "source": "NCERT Class 11 Mathematics — Limits and Derivatives"
+  },
+  {
+    "id": "cbse11_math_li_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Solve the linear inequality $3x - 7 > 5x - 1$ for real $x$.",
+    "options": [
+      "$(-\\infty, -3)$",
+      "$(-3, \\infty)$",
+      "$(-\\infty, -3]$",
+      "$[-3, \\infty)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember to reverse the inequality sign when dividing both sides by a negative number.",
+    "explanation": "$3x - 7 > 5x - 1 \\implies -2x > 6 \\implies x < -3$. In interval notation, the solution set is $(-\\infty, -3)$.",
+    "source": "NCERT Class 11 Mathematics — Linear Inequalities"
+  },
+  {
+    "id": "cbse11_math_pc_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "How many 3-digit numbers can be formed from the digits $1, 2, 3, 4$, and $5$ assuming that repetition of the digits is NOT allowed?",
+    "options": [
+      "$60$",
+      "$120$",
+      "$125$",
+      "$24$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the Fundamental Principle of Counting: there are $5$ choices for the first place, $4$ for the second, and $3$ for the third.",
+    "explanation": "Since repetition is not allowed, the number of 3-digit numbers $= 5 \\times 4 \\times 3 = 60$.",
+    "source": "NCERT Class 11 Mathematics — Permutations and Combinations"
+  },
+  {
+    "id": "cbse11_math_prob_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $A$ and $B$ are two events such that $P(A) = 0.42$, $P(B) = 0.48$, and $P(A \\cap B) = 0.16$, find $P(A \\cup B)$.",
+    "options": [
+      "$0.74$",
+      "$0.90$",
+      "$0.58$",
+      "$0.26$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the addition rule of probability: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+    "explanation": "$P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = 0.42 + 0.48 - 0.16 = 0.74$.",
+    "source": "NCERT Class 11 Mathematics — Probability"
+  },
+  {
+    "id": "cbse11_math_rf_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $A = \\{1, 2\\}$ and $B = \\{3, 4, 5\\}$, how many relations can be defined from $A$ to $B$?",
+    "options": [
+      "$6$",
+      "$32$",
+      "$64$",
+      "$128$"
+    ],
+    "correctIndex": 2,
+    "hint": "A relation from $A$ to $B$ is a subset of $A \\times B$, which has $n(A) \\cdot n(B)$ elements.",
+    "explanation": "Here $n(A) = 2$ and $n(B) = 3$, so $n(A \\times B) = 2 \\times 3 = 6$. The total number of subsets (relations) is $2^6 = 64$.",
+    "source": "NCERT Class 11 Mathematics — Relations and Functions"
+  },
+  {
+    "id": "cbse11_math_ss_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the $10\\text{th}$ term of the Geometric Progression (G.P.): $5, 25, 125, \\dots$",
+    "options": [
+      "$5^9$",
+      "$5^{10}$",
+      "$5^{11}$",
+      "$10^5$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $a_n = a r^{n-1}$ with $a = 5$ and $r = 5$.",
+    "explanation": "Here $a = 5$ and common ratio $r = \\frac{25}{5} = 5$. Thus, $a_{10} = 5 \\cdot 5^{10 - 1} = 5 \\cdot 5^9 = 5^{10}$.",
+    "source": "NCERT Class 11 Mathematics — Sequences and Series"
+  },
+  {
+    "id": "cbse11_math_sets_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "If a set $A$ has $4$ elements, how many elements does its power set $P(A)$ have?",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$32$"
+    ],
+    "correctIndex": 2,
+    "hint": "If $n(A) = m$, then $n[P(A)] = 2^m$.",
+    "explanation": "The power set $P(A)$ is the set of all subsets of $A$. Since $n(A) = 4$, $n[P(A)] = 2^4 = 16$.",
+    "source": "NCERT Class 11 Mathematics — Sets"
+  },
+  {
+    "id": "cbse11_math_stat_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 45,
+    "question": "Find the mean deviation about the mean for the data: $4, 7, 8, 9, 10, 12, 13, 17$.",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$5$"
+    ],
+    "correctIndex": 1,
+    "hint": "First find the mean $\\bar{x}$, then average the absolute deviations $|x_i - \\bar{x}|$.",
+    "explanation": "Mean $\\bar{x} = \\frac{4 + 7 + 8 + 9 + 10 + 12 + 13 + 17}{8} = \\frac{80}{8} = 10$. Absolute deviations $|x_i - 10|$ are $6, 3, 2, 1, 0, 2, 3, 7$, whose sum is $24$. Thus, $\\text{MD}(\\bar{x}) = \\frac{24}{8} = 3$.",
+    "source": "NCERT Class 11 Mathematics — Statistics"
+  },
+  {
+    "id": "cbse11_math_sl_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the slope of a line passing through the points $(3, -2)$ and $(-1, 4)$.",
+    "options": [
+      "$-\\frac{3}{2}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{2}{3}$",
+      "$\\frac{2}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Slope $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+    "explanation": "$m = \\frac{4 - (-2)}{-1 - 3} = \\frac{6}{-4} = -\\frac{3}{2}$.",
+    "source": "NCERT Class 11 Mathematics — Straight Lines"
+  },
+  {
+    "id": "cbse11_math_tf_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 35,
+    "question": "Convert $40^\\circ 20'$ into radian measure.",
+    "options": [
+      "$\\frac{121\\pi}{540}$",
+      "$\\frac{120\\pi}{540}$",
+      "$\\frac{40\\pi}{180}$",
+      "$\\frac{121\\pi}{180}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First convert $20'$ into degrees using $1^\\circ = 60'$, then multiply by $\\frac{\\pi}{180}$.",
+    "explanation": "$40^\\circ 20' = 40\\frac{20}{60}^\\circ = 40\\frac{1}{3}^\\circ = \\frac{121}{3}^\\circ$. Multiplying by $\\frac{\\pi}{180}$ gives $\\frac{121}{3} \\times \\frac{\\pi}{180} = \\frac{121\\pi}{540}\\text{ radians}$.",
+    "source": "NCERT Class 11 Mathematics — Trigonometric Functions"
+  },
+  {
+    "id": "cbse11_phy_grav_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the approximate escape speed from the surface of the Earth, given $g = 9.8\\text{ m/s}^2$ and Earth's radius $R_E = 6.4 \\times 10^6\\text{ m}$?",
+    "options": [
+      "$7.9\\text{ km/s}$",
+      "$9.8\\text{ km/s}$",
+      "$11.2\\text{ km/s}$",
+      "$16.7\\text{ km/s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $v_e = \\sqrt{2gR_E}$.",
+    "explanation": "The escape speed from Earth's surface is $v_e = \\sqrt{2gR_E} = \\sqrt{2 \\times 9.8 \\times 6.4 \\times 10^6} \\approx 11.2\\text{ km/s}$.",
+    "source": "NCERT Class 11 Physics — Gravitation"
+  },
+  {
+    "id": "cbse11_phy_kt_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to the law of equipartition of energy, what is the average kinetic energy associated with each degree of freedom of a gas molecule at absolute temperature $T$?",
+    "options": [
+      "$\\frac{1}{2} k_B T$",
+      "$k_B T$",
+      "$\\frac{3}{2} k_B T$",
+      "$\\frac{5}{2} k_B T$"
+    ],
+    "correctIndex": 0,
+    "hint": "For a monoatomic gas with $3$ translational degrees of freedom, the total average kinetic energy is $\\frac{3}{2} k_B T$.",
+    "explanation": "By the law of equipartition of energy, in thermal equilibrium, the total energy is equally distributed among all degrees of freedom, with each degree of freedom having an average energy equal to $\\frac{1}{2} k_B T$.",
+    "source": "NCERT Class 11 Physics — Kinetic Theory"
+  },
+  {
+    "id": "cbse11_phy_lm_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "A constant retarding force of $50\\text{ N}$ is applied to a body of mass $20\\text{ kg}$ moving initially with a speed of $15\\text{ m/s}$. How long does the body take to stop?",
+    "options": [
+      "$4\\text{ s}$",
+      "$5\\text{ s}$",
+      "$6\\text{ s}$",
+      "$8\\text{ s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the retardation $a = -\\frac{F}{m}$, then use $v = u + at$ with $v = 0$.",
+    "explanation": "Retardation $a = -\\frac{50}{20} = -2.5\\text{ m/s}^2$. Using $v = u + at$: $0 = 15 - 2.5t \\implies t = \\frac{15}{2.5} = 6\\text{ s}$.",
+    "source": "NCERT Class 11 Physics — Laws of Motion"
+  },
+  {
+    "id": "cbse11_phy_mpf_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of surface tension?",
+    "options": [
+      "$\\text{N/m}^2$",
+      "$\\text{N/m}$",
+      "$\\text{N}\\cdot\\text{m}$",
+      "$\\text{Pa}\\cdot\\text{s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Surface tension is defined as force per unit length (or surface energy per unit area).",
+    "explanation": "Surface tension is force per unit length acting in the plane of the interface, so its SI unit is $\\text{N/m}$ (equivalent to $\\text{J/m}^2$).",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  }
+]

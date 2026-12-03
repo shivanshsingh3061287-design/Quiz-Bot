@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_m_cnqe_07",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the modulus $|z|$ of the complex number $z = \\frac{3 + 4i}{1 - 2i}$?",
+    "options": [
+      "$\\sqrt{5}$",
+      "$5$",
+      "$\\frac{5}{3}$",
+      "$\\sqrt{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\left|\\frac{z_1}{z_2}\\right| = \\frac{|z_1|}{|z_2|}$.",
+    "explanation": "$|z| = \\frac{|3 + 4i|}{|1 - 2i|} = \\frac{\\sqrt{3^2 + 4^2}}{\\sqrt{1^2 + (-2)^2}} = \\frac{5}{\\sqrt{5}} = \\sqrt{5}$.",
+    "source": "NCERT Class 11 Mathematics — Complex Numbers and Quadratic Equations"
+  },
+  {
+    "id": "jee_m_cg_07",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the eccentricity $e$ of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$?",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{16}{25}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$), $e = \\sqrt{1 - \\frac{b^2}{a^2}}$.",
+    "explanation": "Here $a^2 = 25$ and $b^2 = 9$. Thus, $e = \\sqrt{1 - \\frac{9}{25}} = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}$.",
+    "source": "NCERT Class 11 Mathematics — Conic Sections"
+  },
+  {
+    "id": "jee_m_di_07",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Evaluate $\\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{8}$",
+      "$1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the property $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ and add the two integrals.",
+    "explanation": "Let $I = \\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$. Replacing $x$ by $\\frac{\\pi}{2} - x$ gives $I = \\int_0^{\\pi/2} \\frac{\\cos x}{\\cos x + \\sin x}\\,dx$. Adding gives $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\implies I = \\frac{\\pi}{4}$.",
+    "source": "NCERT Class 12 Mathematics — Integrals"
+  },
+  {
+    "id": "jee_m_de_07",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the general solution of the differential equation $\\frac{dy}{dx} + \\frac{y}{x} = 0$ ($x > 0, y > 0$)?",
+    "options": [
+      "$y = Cx$",
+      "$xy = C$",
+      "$x + y = C$",
+      "$x^2 + y^2 = C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Separate the variables: $\\frac{dy}{y} + \\frac{dx}{x} = 0$.",
+    "explanation": "Separating variables and integrating gives $\\int \\frac{dy}{y} + \\int \\frac{dx}{x} = c \\implies \\ln y + \\ln x = c \\implies \\ln(xy) = c \\implies xy = C$.",
+    "source": "NCERT Class 12 Mathematics — Differential Equations"
+  },
+  {
+    "id": "jee_m_ic_07",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Evaluate $\\int \\frac{2x}{1 + x^2}\\,dx$.",
+    "options": [
+      "$2\\tan^{-1} x + C$",
+      "$\\ln(1 + x^2) + C$",
+      "$\\frac{1}{1 + x^2} + C$",
+      "$\\frac{1}{2}\\ln(1 + x^2) + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Substitute $u = 1 + x^2$, so $du = 2x\\,dx$.",
+    "explanation": "Since the numerator $2x$ is the derivative of the denominator $1 + x^2$, $\\int \\frac{2x}{1 + x^2}\\,dx = \\ln(1 + x^2) + C$.",
+    "source": "NCERT Class 12 Mathematics — Integrals"
+  },
+  {
+    "id": "jee_m_lcd_07",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{1 - \\cos x}{x^2}$.",
+    "options": [
+      "$0$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $1 - \\cos x = 2\\sin^2\\left(\\frac{x}{2}\\right)$.",
+    "explanation": "$\\lim_{x \\to 0} \\frac{2\\sin^2(x/2)}{x^2} = \\frac{1}{2} \\lim_{x \\to 0} \\left(\\frac{\\sin(x/2)}{x/2}\\right)^2 = \\frac{1}{2}(1)^2 = \\frac{1}{2}$.",
+    "source": "NCERT Class 11 Mathematics — Limits and Derivatives"
+  },
+  {
+    "id": "jee_m_md_07",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $A$ is a $3 \\times 3$ invertible matrix with $|A| = 4$, what is the value of $|A^{-1}|$?",
+    "options": [
+      "$4$",
+      "$-4$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{16}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $|A \\cdot A^{-1}| = |I| = 1$.",
+    "explanation": "Since $A A^{-1} = I$, taking determinants gives $|A||A^{-1}| = 1 \\implies |A^{-1}| = \\frac{1}{|A|} = \\frac{1}{4}$.",
+    "source": "NCERT Class 12 Mathematics — Determinants"
+  },
+  {
+    "id": "jee_m_pc_07",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "How many diagonals does a convex octagon ($8$-sided polygon) have?",
+    "options": [
+      "$16$",
+      "$20$",
+      "$24$",
+      "$28$"
+    ],
+    "correctIndex": 1,
+    "hint": "Number of diagonals $= {}^nC_2 - n = \\frac{n(n - 3)}{2}$.",
+    "explanation": "For an $n$-sided convex polygon, the number of diagonals is $\\frac{n(n - 3)}{2}$. For $n = 8$, this is $\\frac{8 \\times 5}{2} = 20$.",
+    "source": "NCERT Class 11 Mathematics — Permutations and Combinations"
+  },
+  {
+    "id": "jee_m_qeb_07",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "For what value of $k$ does the quadratic equation $x^2 - 6x + k = 0$ have equal real roots?",
+    "options": [
+      "$6$",
+      "$9$",
+      "$12$",
+      "$36$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set the discriminant $b^2 - 4ac = 0$.",
+    "explanation": "For equal real roots, $D = (-6)^2 - 4(1)(k) = 0 \\implies 36 - 4k = 0 \\implies k = 9$.",
+    "source": "JEE-Main Mathematics — Quadratic Equations"
+  },
+  {
+    "id": "jee_m_ss_07",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If the $n\\text{th}$ term of an arithmetic progression is given by $a_n = 3n + 2$, what is its common difference?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $d = a_2 - a_1$.",
+    "explanation": "Here $a_1 = 3(1) + 2 = 5$ and $a_2 = 3(2) + 2 = 8$, so the common difference is $d = a_2 - a_1 = 3$.",
+    "source": "NCERT Class 11 Mathematics — Sequences and Series"
+  },
+  {
+    "id": "jee_m_srf_07",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $n(A) = 25$, $n(B) = 18$, and $n(A \\cup B) = 35$, what is $n(A \\cap B)$?",
+    "options": [
+      "$6$",
+      "$8$",
+      "$10$",
+      "$12$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.",
+    "explanation": "$n(A \\cap B) = n(A) + n(B) - n(A \\cup B) = 25 + 18 - 35 = 8$.",
+    "source": "NCERT Class 11 Mathematics — Sets"
+  },
+  {
+    "id": "jee_m_sp_07",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If the variance of $5$ observations is $16$ and each observation is multiplied by $3$, what is the variance of the new observations?",
+    "options": [
+      "$48$",
+      "$96$",
+      "$144$",
+      "$256$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\text{Var}(kX) = k^2\\,\\text{Var}(X)$.",
+    "explanation": "Multiplying every observation by a constant $k = 3$ multiplies the variance by $k^2 = 9$: $\\text{New Variance} = 3^2 \\times 16 = 144$.",
+    "source": "NCERT Class 11 Mathematics — Statistics"
+  },
+  {
+    "id": "jee_m_3dg_07",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the acute angle between the two planes $2x - y + z = 6$ and $x + y + 2z = 7$?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the angle between their normal vectors $\\vec{n}_1 = (2, -1, 1)$ and $\\vec{n}_2 = (1, 1, 2)$.",
+    "explanation": "$\\cos\\theta = \\frac{|\\vec{n}_1 \\cdot \\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|} = \\frac{|2(1) + (-1)(1) + 1(2)|}{\\sqrt{4+1+1}\\sqrt{1+1+4}} = \\frac{3}{6} = \\frac{1}{2}$, so $\\theta = 60^\\circ$.",
+    "source": "NCERT Class 12 Mathematics — Three Dimensional Geometry"
+  },
+  {
+    "id": "jee_m_trig_07",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the exact value of $\\sin 15^\\circ \\cos 15^\\circ$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{\\sqrt{3}}{4}$",
+      "$\\frac{\\sqrt{3}}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the double-angle identity $\\sin(2\\theta) = 2\\sin\\theta\\cos\\theta$.",
+    "explanation": "$\\sin 15^\\circ \\cos 15^\\circ = \\frac{1}{2}\\sin(2 \\times 15^\\circ) = \\frac{1}{2}\\sin 30^\\circ = \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$.",
+    "source": "NCERT Class 11 Mathematics — Trigonometric Functions"
+  },
+  {
+    "id": "jee_m_va_07",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "If $|\\vec{a}| = 3$, $|\\vec{b}| = 4$, and $\\vec{a} \\cdot \\vec{b} = 6$, what is $|\\vec{a} \\times \\vec{b}|$?",
+    "options": [
+      "$6$",
+      "$6\\sqrt{3}$",
+      "$12$",
+      "$108$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use Lagrange's identity: $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$.",
+    "explanation": "$|\\vec{a} \\times \\vec{b}| = \\sqrt{|\\vec{a}|^2 |\\vec{b}|^2 - (\\vec{a} \\cdot \\vec{b})^2} = \\sqrt{9 \\times 16 - 36} = \\sqrt{144 - 36} = \\sqrt{108} = 6\\sqrt{3}$.",
+    "source": "NCERT Class 12 Mathematics — Vector Algebra"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9_exp_grav_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The weight of a body at the poles of the Earth is slightly greater than its weight at the equator, even though its mass remains constant.\\nReason (R): The Earth is slightly flattened at the poles ($R_p < R_e$), and since $g = \\frac{GM}{R^2}$, the acceleration due to gravity $g$ is greater at the poles than at the equator.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Relate weight $W = mg$ to $g = \\frac{GM}{R^2}$ and compare the polar and equatorial radii of the Earth.",
+    "explanation": "Mass $m$ is invariant, while weight $W = mg$ depends on $g = \\frac{GM}{R^2}$. Because the Earth bulges at the equator ($R_e > R_p$), $g$ is larger at the poles than at the equator, making the weight greater at the poles. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Gravitation)"
+  },
+  {
+    "id": "cbse9_exp_ifr_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding cropping patterns:\\nStatement I: Intercropping involves growing two or more crops simultaneously on the same field in a definite row pattern, such as soyabean and maize.\\nStatement II: Selecting crops with different nutrient requirements in intercropping ensures maximum utilisation of soil nutrients and helps prevent pests and diseases from spreading to all plants of one crop.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast intercropping (definite row pattern, complementary nutrient needs) with mixed cropping.",
+    "explanation": "Both statements are true. Intercropping grows two or more crops simultaneously in alternating rows (e.g., soyabean + maize) with complementary nutrient demands, improving overall yield and acting as a natural barrier against pest and disease spread.",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Improvement in Food Resources)"
+  },
+  {
+    "id": "cbse9_exp_mpn_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Thermal / Particulate Process) with List II (Scientific Description):\\nList I:\\n(A) Sublimation\\n(B) Latent heat of fusion\\n(C) Evaporation\\n(D) Diffusion rate\\n\\nList II:\\n(I) Heat energy required to convert $1\\text{ kg}$ of solid to liquid at its melting point without a temperature rise\\n(II) Fastest in gases due to large intermolecular spaces and high particle kinetic energy\\n(III) Direct transition from solid to gas without passing through the liquid state\\n(IV) Surface phenomenon that causes cooling at any temperature below the boiling point",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish surface evaporation from bulk boiling, and latent heat from sensible heat.",
+    "explanation": "Sublimation is direct solid-to-gas change (A-III); latent heat of fusion melts $1\\text{ kg}$ of solid at constant temperature (B-I); evaporation is a surface cooling process below the boiling point (C-IV); and diffusion is fastest in gases (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Matter in Our Surroundings)"
+  },
+  {
+    "id": "cbse9_exp_mot_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case-Based Data: A car starts from rest ($u = 0$) and accelerates uniformly at $2\\text{ m s}^{-2}$ for $10\\text{ s}$, then moves with constant velocity for $20\\text{ s}$, and finally decelerates uniformly to rest in $5\\text{ s}$. Calculate the total distance travelled by the car.",
+    "options": [
+      "$550\\text{ m}$",
+      "$500\\text{ m}$",
+      "$600\\text{ m}$",
+      "$450\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split the motion into three intervals ($s_1, s_2, s_3$) and sum them (or compute the area of the velocity-time trapezium).",
+    "explanation": "Phase 1: $v = 0 + 2 \\times 10 = 20\\text{ m s}^{-1}$ and $s_1 = \\frac{1}{2}(2)(10)^2 = 100\\text{ m}$. Phase 2: $s_2 = 20 \\times 20 = 400\\text{ m}$. Phase 3: $s_3 = \\left(\\frac{20 + 0}{2}\\right) \\times 5 = 50\\text{ m}$. Total distance $= 100 + 400 + 50 = 550\\text{ m}$.",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Motion)"
+  },
+  {
+    "id": "cbse9_exp_snd_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): To hear a distinct echo of a sharp sound in air at $22^\\circ\\text{C}$ (speed of sound $= 344\\text{ m s}^{-1}$), the minimum distance between the source and the reflecting obstacle must be $17.2\\text{ m}$.\\nReason (R): The sensation of sound persists in the human brain for about $0.1\\text{ s}$, so the total round-trip distance $2d$ must be at least $344 \\times 0.1 = 34.4\\text{ m}$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Sound travels distance $d$ to the obstacle and $d$ back, making total path $2d = v \\times t$.",
+    "explanation": "Because the persistence of hearing is $0.1\\text{ s}$, the reflected sound must arrive at least $0.1\\text{ s}$ after the original sound: $2d = v \\times t = 344 \\times 0.1 = 34.4\\text{ m} \\implies d = 17.2\\text{ m}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Sound)"
+  },
+  {
+    "id": "cbse9_exp_sa_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\\nStatement I: Isotopes of an element exhibit identical chemical properties but slightly different physical properties such as mass and density.\\nStatement II: Isotopes have the same atomic number (hence the same proton count and valence-electron configuration) but different mass numbers due to differing numbers of neutrons.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Chemical properties depend on valence electrons, whereas physical properties like density depend on atomic mass.",
+    "explanation": "Both statements are true. Isotopes share the same atomic number $Z$ and electronic configuration, giving identical chemical behaviour, while different neutron counts alter the mass number $A$ and mass-dependent physical properties.",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Structure of the Atom)"
+  },
+  {
+    "id": "cbse9_exp_ful_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Cell Organelle) with List II (Primary Function):\\nList I:\\n(A) Mitochondria\\n(B) Lysosomes\\n(C) Golgi apparatus\\n(D) Smooth Endoplasmic Reticulum (SER)\\n\\nList II:\\n(I) Contain powerful digestive enzymes for waste disposal and worn-out organelle breakdown\\n(II) Synthesises lipids and detoxifies poisons and drugs in vertebrate liver cells\\n(III) Site of cellular respiration and ATP generation\\n(IV) Modifies, packages, and dispatches materials; involved in lysosome formation",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the roles of ATP synthesis, suicide bags, packaging, and lipid/detoxification.",
+    "explanation": "Mitochondria generate ATP (A-III); lysosomes digest cellular waste (B-I); the Golgi apparatus packages/dispatches proteins and forms lysosomes (C-IV); and SER synthesises lipids and detoxifies drugs (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — The Fundamental Unit of Life)"
+  },
+  {
+    "id": "cbse9_exp_tis_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case-Based Data: While examining a plant stem cross-section under a microscope, a student observes: (i) living elongated cells with walls irregularly thickened at the corners providing flexibility without breaking, and (ii) dead, long, narrow cells with uniformly thickened lignified walls and no intercellular spaces providing hardness and stiffness. Identify tissues (i) and (ii), respectively.",
+    "options": [
+      "Collenchyma and Sclerenchyma",
+      "Parenchyma and Collenchyma",
+      "Sclerenchyma and Parenchyma",
+      "Aerenchyma and Xylem parenchyma"
+    ],
+    "correctIndex": 0,
+    "hint": "Corner thickening + flexibility = collenchyma; dead + lignified walls + stiffness = sclerenchyma.",
+    "explanation": "Collenchyma consists of living cells with pectin/cellulose thickening at the corners, giving mechanical support and flexibility to stems and tendrils. Sclerenchyma consists of dead cells with thick lignified walls, providing rigidity and strength (e.g., husk of coconut).",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Tissues)"
+  },
+  {
+    "id": "cbse9_exp_we_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): No mechanical work is done by the Earth's gravitational force on the Moon as the Moon revolves around the Earth in a nearly circular orbit.\\nReason (R): In circular motion, the centripetal gravitational force acts perpendicular to the instantaneous displacement of the Moon ($\\theta = 90^\\circ$), so $W = Fs\\cos 90^\\circ = 0$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Use $W = Fs\\cos\\theta$ where $\\theta$ is the angle between force and displacement.",
+    "explanation": "Gravitational attraction acts radially inward while instantaneous displacement is tangential, making $\\theta = 90^\\circ$. Since $\\cos 90^\\circ = 0$, zero work is done. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Work and Energy)"
+  },
+  {
+    "id": "cbse9_gm_cir_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding circle theorems:\\nStatement I: The angle subtended by an arc at the centre of a circle is double the angle subtended by it at any point on the remaining part of the circle.\\nStatement II: Any angle inscribed in a semicircle is a right angle ($90^\\circ$) because a diameter subtends a straight angle ($180^\\circ$) at the centre.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the central-angle theorem with a semicircle arc (central angle $= 180^\\circ$).",
+    "explanation": "Both statements are true. By the central-angle theorem (Statement I), if the arc is a semicircle, the central angle is $180^\\circ$, so the angle subtended on the remaining circle is $\\frac{180^\\circ}{2} = 90^\\circ$ (Statement II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Circles)"
+  },
+  {
+    "id": "cbse9_gm_cg_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Match List I (Point in Cartesian Plane) with List II (Quadrant / Axis Location):\\nList I:\\n(A) $(-4, 5)$\\n(B) $(0, -7)$\\n(C) $(3, -6)$\\n(D) $(-2, -5)$\\n\\nList II:\\n(I) Negative $y$-axis\\n(II) Quadrant III\\n(III) Quadrant II\\n(IV) Quadrant IV",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall sign conventions: Q-I $(+,+)$, Q-II $(-,+)$, Q-III $(-,-)$, Q-IV $(+,-)$, and $x = 0$ lies on the $y$-axis.",
+    "explanation": "$(-4, 5)$ has $x < 0, y > 0$ so it lies in Quadrant II (A-III); $(0, -7)$ has $x = 0, y < 0$ so it lies on the negative $y$-axis (B-I); $(3, -6)$ has $x > 0, y < 0$ so it lies in Quadrant IV (C-IV); and $(-2, -5)$ has $x < 0, y < 0$ so it lies in Quadrant III (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Coordinate Geometry)"
+  },
+  {
+    "id": "cbse9_gm_hf_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case-Based Data: A triangular park has sides in the ratio $3 : 5 : 7$ and a perimeter of $300\\text{ m}$. Using Heron's formula, calculate the exact area of the park.",
+    "options": [
+      "$1500\\sqrt{3}\\text{ m}^2$",
+      "$3000\\sqrt{3}\\text{ m}^2$",
+      "$1500\\text{ m}^2$",
+      "$750\\sqrt{3}\\text{ m}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the side lengths from $3k + 5k + 7k = 300$, compute $s = 150\\text{ m}$, and evaluate $\\sqrt{s(s-a)(s-b)(s-c)}$.",
+    "explanation": "Let the sides be $3k, 5k, 7k$. Then $15k = 300 \\implies k = 20$, giving sides $a = 60\\text{ m}$, $b = 100\\text{ m}$, $c = 140\\text{ m}$, and semi-perimeter $s = 150\\text{ m}$. By Heron's formula, $\\text{Area} = \\sqrt{150(150 - 60)(150 - 100)(150 - 140)} = \\sqrt{150 \\times 90 \\times 50 \\times 10} = 1500\\sqrt{3}\\text{ m}^2$.",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Heron's Formula)"
+  },
+  {
+    "id": "cbse9_gm_le_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): A linear equation in two variables $ax + by + c = 0$ (where $a$ and $b$ are not both zero) has infinitely many solutions.\\nReason (R): Every point $(x, y)$ lying on the straight-line graph of $ax + by + c = 0$ satisfies the equation, and a straight line contains infinitely many points.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "For any real value chosen for $x$ (when $b \\neq 0$), there is a unique corresponding $y$.",
+    "explanation": "For each real $x$, a unique $y$ satisfies $ax + by + c = 0$ (when $b \\neq 0$), corresponding to infinitely many points $(x, y)$ on the straight-line graph. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Linear Equations in Two Variables)"
+  },
+  {
+    "id": "cbse9_gm_la_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding parallel lines and transversals:\\nStatement I: If a transversal intersects two parallel lines, each pair of interior angles on the same side of the transversal is supplementary (sum $= 180^\\circ$).\\nStatement II: The bisectors of two adjacent angles forming a linear pair always intersect at right angles ($90^\\circ$).\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "If $\\alpha + \\beta = 180^\\circ$, then $\\frac{\\alpha}{2} + \\frac{\\beta}{2} = 90^\\circ$.",
+    "explanation": "Both statements are true. Co-interior angles between parallel lines sum to $180^\\circ$ (Statement I), and for any linear pair $\\angle AOC + \\angle BOC = 180^\\circ$, the angle between their bisectors is $\\frac{1}{2}(\\angle AOC + \\angle BOC) = 90^\\circ$ (Statement II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Lines and Angles)"
+  },
+  {
+    "id": "cbse9_gm_nps_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Number Sequence) with List II (Next Term):\\nList I:\\n(A) Triangular numbers: $1, 3, 6, 10, 15, \\dots$\\n(B) Square numbers: $1, 4, 9, 16, 25, \\dots$\\n(C) Fibonacci sequence: $1, 1, 2, 3, 5, 8, \\dots$\\n(D) Powers of $2$: $1, 2, 4, 8, 16, \\dots$\\n\\nList II:\\n(I) $36$\\n(II) $32$\\n(III) $21$\\n(IV) $13$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the $6^{\\text{th}}$ term of each pattern ($T_6 = \\frac{6\\times 7}{2}$, $6^2$, $5+8$, and $2^5$).",
+    "explanation": "The $6^{\\text{th}}$ triangular number is $15 + 6 = 21$ (A-III); the $6^{\\text{th}}$ square number is $6^2 = 36$ (B-I); the next Fibonacci number is $5 + 8 = 13$ (C-IV); and the next power of $2$ is $16 \\times 2 = 32$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Number Patterns & Sequences)"
+  }
+]

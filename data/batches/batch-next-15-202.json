@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_math_bt_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "How many terms are there in the binomial expansion of $(a + b)^{10}$?",
+    "options": [
+      "$9$",
+      "$10$",
+      "$11$",
+      "$12$"
+    ],
+    "correctIndex": 2,
+    "hint": "For any positive integer $n$, $(a + b)^n$ has $n + 1$ terms.",
+    "explanation": "The binomial expansion of $(a + b)^n$ contains $n + 1$ terms. For $n = 10$, the number of terms is $10 + 1 = 11$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 7 (Binomial Theorem)"
+  },
+  {
+    "id": "cbse11_math_cnqe_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the multiplicative inverse of the complex number $z = 3 - 4i$?",
+    "options": [
+      "$\\frac{3}{25} - \\frac{4}{25}i$",
+      "$\\frac{3}{25} + \\frac{4}{25}i$",
+      "$\\frac{3}{5} + \\frac{4}{5}i$",
+      "$-3 + 4i$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $z^{-1} = \\frac{\\bar{z}}{|z|^2}$.",
+    "explanation": "For $z = 3 - 4i$, $\\bar{z} = 3 + 4i$ and $|z|^2 = 3^2 + (-4)^2 = 25$. Therefore, $z^{-1} = \\frac{3 + 4i}{25} = \\frac{3}{25} + \\frac{4}{25}i$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 4 (Complex Numbers and Quadratic Equations)"
+  },
+  {
+    "id": "cbse11_math_cs_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the eccentricity of a rectangular hyperbola $x^2 - y^2 = a^2$?",
+    "options": [
+      "$1$",
+      "$\\sqrt{2}$",
+      "$2$",
+      "$\\frac{1}{\\sqrt{2}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For a hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, $e = \\sqrt{1 + \\frac{b^2}{a^2}}$. Here $b = a$.",
+    "explanation": "In a rectangular hyperbola $x^2 - y^2 = a^2$, $a = b$. Thus $e = \\sqrt{1 + \\frac{a^2}{a^2}} = \\sqrt{2}$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 10 (Conic Sections)"
+  },
+  {
+    "id": "cbse11_math_3dg_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "In which octant does the point $(-3, 1, -2)$ lie?",
+    "options": [
+      "Octant II",
+      "Octant IV",
+      "Octant VI",
+      "Octant VII"
+    ],
+    "correctIndex": 2,
+    "hint": "Octants I–IV have $z > 0$, while Octants V–VIII have $z < 0$ in the same $(x, y)$ order.",
+    "explanation": "The point $(-3, 1, -2)$ has $x < 0, y > 0, z < 0$, which corresponds to $(-, +, -)$, i.e., Octant VI.",
+    "source": "NCERT Class 11 Mathematics, Ch. 11 (Introduction to Three Dimensional Geometry)"
+  },
+  {
+    "id": "cbse11_math_ld_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the derivative of $f(x) = x \\sin x$ with respect to $x$?",
+    "options": [
+      "$\\cos x$",
+      "$x\\cos x - \\sin x$",
+      "$x\\cos x + \\sin x$",
+      "$\\sin x - x\\cos x$"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply the product rule: $(uv)' = u v' + u' v$.",
+    "explanation": "By the product rule, $\\frac{d}{dx}(x\\sin x) = x\\frac{d}{dx}(\\sin x) + \\sin x\\frac{d}{dx}(x) = x\\cos x + \\sin x$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 12 (Limits and Derivatives)"
+  },
+  {
+    "id": "cbse11_math_li_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Solve the linear inequality $3(x - 1) \\le 2(x - 3)$ for real $x$.",
+    "options": [
+      "$(-\\infty, -3)$",
+      "$(-\\infty, -3]$",
+      "$[-3, \\infty)$",
+      "$(-3, \\infty)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Expand both sides and isolate $x$.",
+    "explanation": "$3x - 3 \\le 2x - 6 \\implies 3x - 2x \\le -6 + 3 \\implies x \\le -3$, which in interval notation is $(-\\infty, -3]$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 5 (Linear Inequalities)"
+  },
+  {
+    "id": "cbse11_math_pc_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If ${}^n C_8 = {}^n C_2$, what is the value of $n$?",
+    "options": [
+      "$6$",
+      "$8$",
+      "$10$",
+      "$16$"
+    ],
+    "correctIndex": 2,
+    "hint": "If ${}^n C_a = {}^n C_b$ with $a \\neq b$, then $n = a + b$.",
+    "explanation": "Using ${}^n C_a = {}^n C_b \\implies a = b$ or $a + b = n$, since $8 \\neq 2$, we get $n = 8 + 2 = 10$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 6 (Permutations and Combinations)"
+  },
+  {
+    "id": "cbse11_math_prob_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If $A$ and $B$ are mutually exclusive events with $P(A) = 0.35$ and $P(B) = 0.45$, what is $P(A \\cup B)$?",
+    "options": [
+      "$0.10$",
+      "$0.1575$",
+      "$0.80$",
+      "$0.6425$"
+    ],
+    "correctIndex": 2,
+    "hint": "For mutually exclusive events, $P(A \\cap B) = 0$.",
+    "explanation": "Since $A$ and $B$ are mutually exclusive, $P(A \\cup B) = P(A) + P(B) = 0.35 + 0.45 = 0.80$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 14 (Probability)"
+  },
+  {
+    "id": "cbse11_math_rf_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the domain of the real-valued function $f(x) = \\sqrt{9 - x^2}$?",
+    "options": [
+      "$(-3, 3)$",
+      "$[-3, 3]$",
+      "$[0, 3]$",
+      "$\\mathbb{R} - [-3, 3]$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $f(x)$ to be real, the expression inside the square root must be non-negative: $9 - x^2 \\ge 0$.",
+    "explanation": "We require $9 - x^2 \\ge 0 \\implies x^2 \\le 9 \\implies -3 \\le x \\le 3$. Thus, the domain is $[-3, 3]$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 2 (Relations and Functions)"
+  },
+  {
+    "id": "cbse11_math_ss_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the positive geometric mean (GM) of $4$ and $9$?",
+    "options": [
+      "$5$",
+      "$6$",
+      "$6.5$",
+      "$13$"
+    ],
+    "correctIndex": 1,
+    "hint": "The geometric mean of two positive numbers $a$ and $b$ is $\\sqrt{ab}$.",
+    "explanation": "$\\text{GM} = \\sqrt{4 \\times 9} = \\sqrt{36} = 6$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 8 (Sequences and Series)"
+  },
+  {
+    "id": "cbse11_math_sets_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If $A = \\{1, 2, 3, 4\\}$ and $B = \\{3, 4, 5, 6\\}$, what is the set $A - B$?",
+    "options": [
+      "$\\{1, 2\\}$",
+      "$\\{3, 4\\}$",
+      "$\\{5, 6\\}$",
+      "$\\{1, 2, 5, 6\\}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$A - B$ contains all elements that belong to $A$ but not to $B$.",
+    "explanation": "Removing the common elements $3$ and $4$ from $A$ leaves $A - B = \\{1, 2\\}$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 1 (Sets)"
+  },
+  {
+    "id": "cbse11_math_stat_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "What is the mean deviation about the mean for the data set $4, 7, 8, 9, 12$?",
+    "options": [
+      "$1.5$",
+      "$2$",
+      "$2.5$",
+      "$8$"
+    ],
+    "correctIndex": 1,
+    "hint": "First find the mean $\\bar{x}$, then compute $\\frac{1}{n}\\sum |x_i - \\bar{x}|$.",
+    "explanation": "Mean $\\bar{x} = \\frac{4 + 7 + 8 + 9 + 12}{5} = \\frac{40}{5} = 8$. Absolute deviations from $8$ are $4, 1, 0, 1, 4$, whose sum is $10$. Mean deviation $= \\frac{10}{5} = 2$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 13 (Statistics)"
+  },
+  {
+    "id": "cbse11_math_sl_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the slope of a straight line perpendicular to the line $2x + 3y - 6 = 0$?",
+    "options": [
+      "$-\\frac{2}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{3}{2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the slope $m_1$ of the given line, then use $m_1 m_2 = -1$.",
+    "explanation": "Rewriting $2x + 3y - 6 = 0$ as $y = -\\frac{2}{3}x + 2$ gives $m_1 = -\\frac{2}{3}$. The slope of a perpendicular line is $m_2 = -\\frac{1}{m_1} = \\frac{3}{2}$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 9 (Straight Lines)"
+  },
+  {
+    "id": "cbse11_math_tf_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is $240^\\circ$ expressed in radian measure?",
+    "options": [
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{3\\pi}{4}$",
+      "$\\frac{4\\pi}{3}$",
+      "$\\frac{5\\pi}{3}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Multiply the degree measure by $\\frac{\\pi}{180^\\circ}$.",
+    "explanation": "$240^\\circ \\times \\frac{\\pi}{180^\\circ} = \\frac{4\\pi}{3}$ radians.",
+    "source": "NCERT Class 11 Mathematics, Ch. 3 (Trigonometric Functions)"
+  },
+  {
+    "id": "cbse11_phy_grav_10",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the acceleration due to gravity ($g$) at the centre of the Earth?",
+    "options": [
+      "$9.8\\text{ m/s}^2$",
+      "$4.9\\text{ m/s}^2$",
+      "Zero",
+      "Infinite"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $g' = g\\left(1 - \\frac{d}{R}\\right)$ at depth $d = R$.",
+    "explanation": "At depth $d$ below the Earth's surface, $g' = g\\left(1 - \\frac{d}{R}\\right)$. At the centre, $d = R$, so $g' = 0$.",
+    "source": "NCERT Class 11 Physics, Ch. 7 (Gravitation)"
+  }
+]

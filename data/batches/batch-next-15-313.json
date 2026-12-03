@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-math-ap-313-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Arithmetic Progressions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "The $4^{\\text{th}}$ term of an Arithmetic Progression (AP) is $14$ and its $12^{\\text{th}}$ term is $70$. Find the sum of the first $10$ terms of this AP.",
+    "options": [
+      "215",
+      "245",
+      "275",
+      "310"
+    ],
+    "correctIndex": 1,
+    "hint": "Set up $a + 3d = 14$ and $a + 11d = 70$ to find $a$ and $d$, then use $S_n = \\frac{n}{2}[2a + (n-1)d]$.",
+    "explanation": "Given $a_4 = a + 3d = 14$ and $a_{12} = a + 11d = 70$.\\nSubtracting the first from the second: $8d = 56 \\Rightarrow d = 7$.\\nSubstituting $d = 7$: $a = 14 - 3(7) = -7$.\\nSum of first $10$ terms: $S_{10} = \\frac{10}{2}[2(-7) + 9(7)] = 5(-14 + 63) = 5 \\times 49 = 245$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-cir-313-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "**Statement-I:** The lengths of two tangents drawn from an external point $P$ to a circle are always equal.\\n**Statement-II:** If two tangents $PA$ and $PB$ from an external point $P$ to a circle with centre $O$ are inclined to each other at an angle of $80^\\circ$, then $\\angle POA = 50^\\circ$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the supplementary property $\\angle AOB + \\angle APB = 180^\\circ$ and congruence $\\triangle OAP \\cong \\triangle OBP$.",
+    "explanation": "Statement-I is a standard theorem (proven by RHS congruence of $\\triangle OAP$ and $\\triangle OBP$).\\nIn quadrilateral $OAPB$, $\\angle OAP = \\angle OBP = 90^\\circ$, so $\\angle AOB = 180^\\circ - 80^\\circ = 100^\\circ$. Since $OP$ bisects $\\angle AOB$, $\\angle POA = \\frac{100^\\circ}{2} = 50^\\circ$. Thus both statements are true.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-cg-313-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Match List-I with List-II:\\n\\n**List-I**\\n(P) Distance between $(2, 3)$ and $(5, 7)$\\n(Q) Midpoint of $(-4, 6)$ and $(2, -2)$\\n(R) Distance of $(6, -8)$ from the origin\\n(S) Point on the $x$-axis equidistant from $(2, -5)$ and $(-2, 9)$\\n\\n**List-II**\\n(1) $10$\\n(2) $(-7, 0)$\\n(3) $5$\\n(4) $(-1, 2)$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the distance formula and midpoint formula; for (S), take the point as $(x, 0)$.",
+    "explanation": "(P) $\\sqrt{(5-2)^2 + (7-3)^2} = \\sqrt{9 + 16} = 5$ $\\rightarrow$ (3).\\n(Q) $\\left(\\frac{-4+2}{2}, \\frac{6-2}{2}\\right) = (-1, 2)$ $\\rightarrow$ (4).\\n(R) $\\sqrt{6^2 + (-8)^2} = 10$ $\\rightarrow$ (1).\\n(S) $(x-2)^2 + 25 = (x+2)^2 + 81 \\Rightarrow -8x = 56 \\Rightarrow x = -7$, giving $(-7, 0)$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-it-313-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Introduction to Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In $\\triangle ABC$, right-angled at $B$, if $\\tan A = \\frac{1}{\\sqrt{3}}$, find the value of $\\sin A\\cos C + \\cos A\\sin C$.",
+    "options": [
+      "$0$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\frac{\\sqrt{3}}{2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Determine angles $A$ and $C$ in the right triangle $\\triangle ABC$.",
+    "explanation": "Since $\\tan A = \\frac{1}{\\sqrt{3}}$, $A = 30^\\circ$. In right $\\triangle ABC$ with $\\angle B = 90^\\circ$, $C = 90^\\circ - 30^\\circ = 60^\\circ$.\\n$$\\sin A\\cos C + \\cos A\\sin C = \\sin 30^\\circ\\cos 60^\\circ + \\cos 30^\\circ\\sin 60^\\circ = \\frac{1}{2}\\cdot\\frac{1}{2} + \\frac{\\sqrt{3}}{2}\\cdot\\frac{\\sqrt{3}}{2} = \\frac{1}{4} + \\frac{3}{4} = 1.$$",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-ple-313-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Find the area of the triangle bounded by the coordinate axes ($x = 0$ and $y = 0$) and the line $3x + 4y = 12$ on the Cartesian plane.",
+    "options": [
+      "$4\\text{ sq. units}$",
+      "$6\\text{ sq. units}$",
+      "$12\\text{ sq. units}$",
+      "$24\\text{ sq. units}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the $x$-intercept and $y$-intercept of the line $3x + 4y = 12$.",
+    "explanation": "Setting $y = 0$ gives $3x = 12 \\Rightarrow x = 4$ (base $= 4$).\\nSetting $x = 0$ gives $4y = 12 \\Rightarrow y = 3$ (height $= 3$).\\nArea of the right triangle $= \\frac{1}{2} \\times 4 \\times 3 = 6\\text{ sq. units}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-poly-313-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "If $\\alpha$ and $\\beta$ are the zeroes of the quadratic polynomial $p(x) = 2x^2 - 5x + 3$, find the value of $\\alpha^2 + \\beta^2$.",
+    "options": [
+      "$\\frac{13}{4}$",
+      "$\\frac{19}{4}$",
+      "$\\frac{25}{4}$",
+      "$\\frac{7}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\alpha + \\beta = -\\frac{b}{a}$, $\\alpha\\beta = \\frac{c}{a}$, and $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$.",
+    "explanation": "Here $\\alpha + \\beta = \\frac{5}{2}$ and $\\alpha\\beta = \\frac{3}{2}$.\\n$$\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = \\left(\\frac{5}{2}\\right)^2 - 2\\left(\\frac{3}{2}\\right) = \\frac{25}{4} - 3 = \\frac{13}{4}.$$",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-prob-313-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** In a single simultaneous throw of two fair six-sided dice, the probability of obtaining a sum of $7$ is $\\frac{1}{6}$.\\n**Reason (R):** Out of $36$ equally likely outcomes, there are $6$ favourable outcomes yielding a sum of $7$: $(1,6), (2,5), (3,4), (4,3), (5,2),$ and $(6,1)$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the number of favourable pairs by $36$.",
+    "explanation": "Total outcomes $= 6 \\times 6 = 36$. The $6$ pairs summing to $7$ give $P(\\text{sum} = 7) = \\frac{6}{36} = \\frac{1}{6}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-qe-313-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Quadratic equation) with List-II (Nature of roots):\\n\\n**List-I**\\n(P) $2x^2 - 4x + 3 = 0$\\n(Q) $3x^2 - 4\\sqrt{3}x + 4 = 0$\\n(R) $2x^2 - 6x + 3 = 0$\\n(S) $x^2 - 5x + 6 = 0$\\n\\n**List-II**\\n(1) Two distinct irrational real roots\\n(2) Two distinct rational roots\\n(3) No real roots\\n(4) Two equal real roots",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Evaluate the discriminant $D = b^2 - 4ac$ for each quadratic equation.",
+    "explanation": "(P) $D = 16 - 24 = -8 < 0$ $\\rightarrow$ No real roots (3).\\n(Q) $D = 48 - 48 = 0$ $\\rightarrow$ Two equal real roots (4).\\n(R) $D = 36 - 24 = 12 > 0$ (not a perfect square) $\\rightarrow$ Two distinct irrational real roots (1).\\n(S) $D = 25 - 24 = 1$ (perfect square) $\\rightarrow$ Two distinct rational roots (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-rn-313-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A school library has $144$ Mathematics books and $180$ Science books. The librarian wants to arrange them in stacks of equal height, each stack containing books of only one subject, such that each stack has the maximum possible number of books. How many books will be in each stack, and how many total stacks will be formed?",
+    "options": [
+      "$36$ books per stack, $9$ stacks",
+      "$18$ books per stack, $18$ stacks",
+      "$36$ books per stack, $12$ stacks",
+      "$12$ books per stack, $27$ stacks"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $\\text{HCF}(144, 180)$ for the number of books per stack.",
+    "explanation": "Prime factorisations: $144 = 2^4 \\times 3^2$ and $180 = 2^2 \\times 3^2 \\times 5$.\\nMaximum books per stack $= \\text{HCF}(144, 180) = 2^2 \\times 3^2 = 36$.\\nTotal number of stacks $= \\frac{144}{36} + \\frac{180}{36} = 4 + 5 = 9$ stacks.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sat-313-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "From the top of a $60\\text{ m}$ high building, the angles of depression of the top and the bottom of a vertical tower are observed to be $30^\\circ$ and $60^\\circ$ respectively. Find the height of the tower.",
+    "options": [
+      "$20\\text{ m}$",
+      "$30\\text{ m}$",
+      "$40\\text{ m}$",
+      "$45\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\tan 60^\\circ = \\frac{60}{x}$ to find the horizontal separation $x$, then $\\tan 30^\\circ = \\frac{60 - h}{x}$.",
+    "explanation": "Let $x$ be the horizontal distance between the building and the tower, and $h$ be the height of the tower.\\nFrom the bottom: $\\tan 60^\\circ = \\frac{60}{x} \\Rightarrow x = \\frac{60}{\\sqrt{3}} = 20\\sqrt{3}\\text{ m}$.\\nFrom the top: $\\tan 30^\\circ = \\frac{60 - h}{x} \\Rightarrow \\frac{1}{\\sqrt{3}} = \\frac{60 - h}{20\\sqrt{3}} \\Rightarrow 60 - h = 20 \\Rightarrow h = 40\\text{ m}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-stat-313-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a moderately skewed grouped frequency distribution, the mean is $28$ and the mode is $22$. Using the empirical relationship between mean, median, and mode, calculate the median of the distribution.",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$.",
+    "explanation": "Using $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$:\\n$22 = 3\\,\\text{Median} - 2(28) \\Rightarrow 3\\,\\text{Median} = 22 + 56 = 78 \\Rightarrow \\text{Median} = 26$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sav-313-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** If a solid metallic sphere of radius $R$ is melted and recast without wastage into $n$ identical small spheres of radius $r = \\frac{R}{2}$, then $n = 8$.\\n**Reason (R):** During melting and recasting, the total volume remains conserved, and the volume of a sphere of radius $r$ is $\\frac{4}{3}\\pi r^3$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate $\\frac{4}{3}\\pi R^3 = n \\cdot \\frac{4}{3}\\pi \\left(\\frac{R}{2}\\right)^3$.",
+    "explanation": "By volume conservation, $n = \\frac{\\frac{4}{3}\\pi R^3}{\\frac{4}{3}\\pi (R/2)^3} = 2^3 = 8$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-tri-313-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** By the Basic Proportionality Theorem, if a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, the other two sides are divided in the same ratio.\\n**Statement-II:** If $\\triangle ABC \\sim \\triangle DEF$ with $\\frac{AB}{DE} = \\frac{2}{3}$, then the ratio of their perimeters is $\\frac{4}{9}$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "The ratio of perimeters of similar triangles equals the ratio of their corresponding sides (not the square of that ratio).",
+    "explanation": "Statement-I is true (Thales's / Basic Proportionality Theorem). Statement-II is false because the ratio of perimeters of two similar triangles equals the ratio of their corresponding sides ($\\frac{2}{3}$), whereas $\\frac{4}{9}$ is the ratio of their areas.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-cre-313-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A student heats green ferrous sulphate crystals ($\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$) in a dry boiling tube. After losing water of crystallisation, the anhydrous salt decomposes strongly to leave a reddish-brown residue ($\\text{Fe}_2\\text{O}_3$) with the pungent smell of burning sulphur. Identify the type of reaction and the gases evolved.",
+    "options": [
+      "Thermal decomposition; $\\text{SO}_2$ and $\\text{SO}_3$",
+      "Combination reaction; $\\text{H}_2\\text{S}$ and $\\text{SO}_2$",
+      "Double displacement; $\\text{SO}_2$ and $\\text{O}_2$",
+      "Thermal decomposition; $\\text{H}_2$ and $\\text{SO}_3$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write the balanced equation for heating anhydrous $\\text{FeSO}_4$.",
+    "explanation": "Heating ferrous sulphate causes thermal decomposition:\\n$$2\\text{FeSO}_4(s) \\xrightarrow{\\Delta} \\text{Fe}_2\\text{O}_3(s) + \\text{SO}_2(g) + \\text{SO}_3(g)$$\\nThe reddish-brown solid is ferric oxide ($\\text{Fe}_2\\text{O}_3$) and the gases evolved are sulphur dioxide ($\\text{SO}_2$) and sulphur trioxide ($\\text{SO}_3$).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-lrr-313-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "An object $4\\text{ cm}$ tall is placed at a distance of $15\\text{ cm}$ in front of a concave mirror of focal length $10\\text{ cm}$. Find the position and nature of the image formed.",
+    "options": [
+      "$30\\text{ cm}$ in front of the mirror; real, inverted, and magnified",
+      "$30\\text{ cm}$ behind the mirror; virtual, erect, and magnified",
+      "$6\\text{ cm}$ in front of the mirror; real, inverted, and diminished",
+      "$30\\text{ cm}$ in front of the mirror; real, erect, and magnified"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the mirror formula $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$ with $u = -15\\text{ cm}$ and $f = -10\\text{ cm}$.",
+    "explanation": "By the New Cartesian Sign Convention, $u = -15\\text{ cm}$ and $f = -10\\text{ cm}$.\\n$$\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = \\frac{1}{-10} - \\frac{1}{-15} = -\\frac{1}{10} + \\frac{1}{15} = -\\frac{1}{30} \\Rightarrow v = -30\\text{ cm}.$$\\nMagnification $m = -\\frac{v}{u} = -\\frac{-30}{-15} = -2$, so the image is formed $30\\text{ cm}$ in front of the mirror and is real, inverted, and magnified ($8\\text{ cm}$ tall).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  }
+]

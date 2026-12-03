@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_math_aoi_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Using definite integration, what is the total area enclosed by the circle $x^2 + y^2 = a^2$ ($a > 0$)?",
+    "options": [
+      "$\\frac{1}{2}\\pi a^2$",
+      "$\\pi a^2$",
+      "$2\\pi a^2$",
+      "$4\\pi a^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Evaluate $4\\int_0^a \\sqrt{a^2 - x^2}\\,dx$ using symmetry across all four quadrants.",
+    "explanation": "By symmetry, the area of the circle $x^2 + y^2 = a^2$ is $4\\int_0^a \\sqrt{a^2 - x^2}\\,dx = 4 \\cdot \\frac{\\pi a^2}{4} = \\pi a^2$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 8 (Application of Integrals)"
+  },
+  {
+    "id": "cbse12_math_contdiff_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is $\\frac{d}{dx}(e^{2x})$?",
+    "options": [
+      "$e^{2x}$",
+      "$2e^{2x}$",
+      "$\\frac{1}{2}e^{2x}$",
+      "$2xe^{2x-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the chain rule with inner function $u = 2x$.",
+    "explanation": "By the chain rule, $\\frac{d}{dx}(e^{2x}) = e^{2x} \\cdot \\frac{d}{dx}(2x) = 2e^{2x}$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 5 (Continuity and Differentiability)"
+  },
+  {
+    "id": "cbse12_math_det_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "If any two rows (or two columns) of a determinant are identical, what is the value of the determinant?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "Equal to the sum of the diagonal elements"
+    ],
+    "correctIndex": 0,
+    "hint": "Interchanging two identical rows leaves the determinant unchanged, yet swapping two rows changes the sign of the determinant ($\\Delta = -\\Delta$).",
+    "explanation": "If two rows or columns of a determinant are identical, swapping them gives $\\Delta = -\\Delta$, which implies $2\\Delta = 0 \\implies \\Delta = 0$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 4 (Determinants)"
+  },
+  {
+    "id": "cbse12_math_diffeq_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the general solution of the differential equation $\\frac{dy}{dx} = e^x$?",
+    "options": [
+      "$y = xe^x + C$",
+      "$y = e^x + C$",
+      "$y = \\log_e x + C$",
+      "$y = e^{-x} + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Integrate both sides with respect to $x$: $y = \\int e^x\\,dx$.",
+    "explanation": "Separating variables and integrating gives $y = \\int e^x\\,dx = e^x + C$, where $C$ is an arbitrary constant.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 9 (Differential Equations)"
+  },
+  {
+    "id": "cbse12_math_int_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Evaluate $\\int_0^{\\pi/2} \\cos x\\,dx$.",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "correctIndex": 2,
+    "hint": "An antiderivative of $\\cos x$ is $\\sin x$.",
+    "explanation": "$\\int_0^{\\pi/2} \\cos x\\,dx = [\\sin x]_0^{\\pi/2} = \\sin\\left(\\frac{\\pi}{2}\\right) - \\sin(0) = 1 - 0 = 1$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 7 (Integrals)"
+  },
+  {
+    "id": "cbse12_math_itf_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the principal value branch (range) of the function $y = \\sin^{-1} x$?",
+    "options": [
+      "$[0, \\pi]$",
+      "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
+      "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$",
+      "$(0, \\pi)$"
+    ],
+    "correctIndex": 1,
+    "hint": "The sine function is one-one and onto from this closed interval onto $[-1, 1]$.",
+    "explanation": "The principal value branch of $\\sin^{-1} x$ is $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 2 (Inverse Trigonometric Functions)"
+  },
+  {
+    "id": "cbse12_math_lpp_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "In a Linear Programming Problem (LPP), what is the common region determined by all the constraints including the non-negativity constraints ($x \\ge 0, y \\ge 0$) called?",
+    "options": [
+      "Optimal region",
+      "Feasible region",
+      "Infeasible region",
+      "Objective region"
+    ],
+    "correctIndex": 1,
+    "hint": "Every point in this region satisfies all constraints of the LPP.",
+    "explanation": "The common region determined by all constraints including non-negativity constraints $x, y \\ge 0$ is called the **feasible region** (or solution region).",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 12 (Linear Programming)"
+  },
+  {
+    "id": "cbse12_math_mat_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If matrix $A$ is of order $2 \\times 3$ and matrix $B$ is of order $3 \\times 4$, what is the order of the product matrix $AB$?",
+    "options": [
+      "$3 \\times 3$",
+      "$2 \\times 4$",
+      "$4 \\times 2$",
+      "$2 \\times 3$"
+    ],
+    "correctIndex": 1,
+    "hint": "If $A$ is $m \\times n$ and $B$ is $n \\times p$, then $AB$ is $m \\times p$.",
+    "explanation": "The product $AB$ is defined because the number of columns of $A$ ($3$) equals the number of rows of $B$ ($3$), and the resulting matrix $AB$ has order $2 \\times 4$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 3 (Matrices)"
+  },
+  {
+    "id": "cbse12_math_prob_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If $P(A) = 0.6$, $P(B) = 0.5$, and $P(A \\cap B) = 0.3$, what is the conditional probability $P(A \\mid B)$?",
+    "options": [
+      "$0.3$",
+      "$0.5$",
+      "$0.6$",
+      "$0.8$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$.",
+    "explanation": "$P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0.3}{0.5} = 0.6$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 13 (Probability)"
+  },
+  {
+    "id": "cbse12_math_relfun_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "A function $f : X \\to Y$ that is both one-one (injective) and onto (surjective) is called:",
+    "options": [
+      "A constant function",
+      "A many-one function",
+      "A bijective function",
+      "An into function"
+    ],
+    "correctIndex": 2,
+    "hint": "Only such functions possess an inverse function $f^{-1} : Y \\to X$.",
+    "explanation": "A function $f : X \\to Y$ is said to be **bijective** (one-one and onto) if it is both injective and surjective.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 1 (Relations and Functions)"
+  },
+  {
+    "id": "cbse12_math_3dg_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "If $l, m, n$ are the direction cosines of a line in three-dimensional space, what is the value of $l^2 + m^2 + n^2$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Consider a unit vector $\\hat{u} = l\\hat{i} + m\\hat{j} + n\\hat{k}$ along the line.",
+    "explanation": "For any line in space with direction cosines $l, m, n$, the fundamental identity is $l^2 + m^2 + n^2 = 1$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 11 (Three Dimensional Geometry)"
+  },
+  {
+    "id": "cbse12_math_vec_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "For any vector $\\vec{a}$, what is the value of the cross product $\\vec{a} \\times \\vec{a}$?",
+    "options": [
+      "$|\\vec{a}|^2$",
+      "$1$",
+      "$\\vec{0}$",
+      "$2\\vec{a}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The angle $\\theta$ between $\\vec{a}$ and itself is $0^\\circ$, and $|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}|\\sin\\theta$.",
+    "explanation": "Since the angle between $\\vec{a}$ and $\\vec{a}$ is $0^\\circ$ and $\\sin 0^\\circ = 0$, the cross product $\\vec{a} \\times \\vec{a} = \\vec{0}$ (the zero vector).",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 10 (Vector Algebra)"
+  },
+  {
+    "id": "cbse12_phy_ac_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the power factor ($\\cos\\phi$) of a purely resistive alternating-current circuit?",
+    "options": [
+      "$0$",
+      "$0.5$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$1$"
+    ],
+    "correctIndex": 3,
+    "hint": "In a purely resistive AC circuit, voltage and current are in phase ($\\phi = 0^\\circ$).",
+    "explanation": "In a purely resistive circuit, the phase difference between voltage and current is $\\phi = 0^\\circ$, so the power factor is $\\cos 0^\\circ = 1$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 7 (Alternating Current)"
+  },
+  {
+    "id": "cbse12_phy_atoms_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which spectral series of the hydrogen atom lies entirely in the ultraviolet (UV) region of the electromagnetic spectrum?",
+    "options": [
+      "Lyman series",
+      "Balmer series",
+      "Paschen series",
+      "Brackett series"
+    ],
+    "correctIndex": 0,
+    "hint": "It corresponds to electronic transitions ending at the ground state $n_1 = 1$.",
+    "explanation": "The **Lyman series** (transitions terminating at $n_1 = 1$) lies in the ultraviolet region, whereas the Balmer series lies in the visible region and Paschen/Brackett/Pfund lie in the infrared region.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 12 (Atoms)"
+  },
+  {
+    "id": "cbse12_phy_ce_12",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "How does the electrical resistivity ($\\rho$) of a metallic conductor (such as copper) generally change when its temperature increases?",
+    "options": [
+      "It decreases",
+      "It increases",
+      "It remains strictly constant",
+      "It drops immediately to zero"
+    ],
+    "correctIndex": 1,
+    "hint": "With rising temperature, free electrons collide more frequently with vibrating lattice ions, reducing relaxation time $\\tau$.",
+    "explanation": "For metallic conductors, as temperature increases, the thermal agitation of ions increases and the average relaxation time $\\tau$ decreases, causing resistivity $\\rho = \\frac{m}{ne^2\\tau}$ to **increase**.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 3 (Current Electricity)"
+  }
+]

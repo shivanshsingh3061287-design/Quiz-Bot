@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c12_cs_dsn_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which networking device connects multiple computers in a Local Area Network (LAN) and forwards incoming data packets only to the specific destination device using its MAC address?",
+    "options": [
+      "Repeater",
+      "Hub",
+      "Switch",
+      "Modem"
+    ],
+    "correctIndex": 2,
+    "hint": "Unlike a hub that broadcasts to all ports, this intelligent device sends data only to the intended port.",
+    "explanation": "A network switch inspects the destination MAC address of incoming frames and forwards them only to the specific port connected to the target device, avoiding unnecessary network traffic.",
+    "source": "NCERT Class 12 Computer Science, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c12_cs_sql_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which SQL constraint uniquely identifies each record in a relational table and does NOT allow `NULL` values?",
+    "options": [
+      "`FOREIGN KEY`",
+      "`CHECK`",
+      "`PRIMARY KEY`",
+      "`DEFAULT`"
+    ],
+    "correctIndex": 2,
+    "hint": "Every table can have at most one such key.",
+    "explanation": "The `PRIMARY KEY` constraint enforces both uniqueness and `NOT NULL` on the specified column(s) to uniquely identify each tuple in a relation.",
+    "source": "NCERT Class 12 Computer Science, Chapter 9 (pattern-based)"
+  },
+  {
+    "id": "c12_cs_efh_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "In Python, which file object method reads all lines from a text file and returns them as a list of strings?",
+    "options": [
+      "`read()`",
+      "`readline()`",
+      "`readlines()`",
+      "`writelines()`"
+    ],
+    "correctIndex": 2,
+    "hint": "`read()` returns a single string and `readline()` returns one line at a time.",
+    "explanation": "The `readlines()` method reads all the lines of a file until EOF and returns them as a Python `list` of strings.",
+    "source": "NCERT Class 12 Computer Science, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c12_eng_fl_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "In Anees Jung's *Lost Spring* (*Flamingo*), where does Mukesh live and what is his dream?",
+    "options": [
+      "Seemapuri; he dreams of owning a tea stall",
+      "Firozabad; he dreams of becoming a motor mechanic",
+      "Dhaka; he dreams of going to school",
+      "Champaran; he dreams of becoming a lawyer"
+    ],
+    "correctIndex": 1,
+    "hint": "His family is engaged in the glass-bangle making industry, but he insists on being his own master.",
+    "explanation": "Mukesh belongs to a family of bangle makers in Firozabad, yet he dares to dream of driving a car and becoming a motor mechanic.",
+    "source": "NCERT Class 12 Flamingo, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c12_eng_rccw_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "In CBSE Class 12 English Core, what essential document is enclosed along with a formal Job Application cover letter?",
+    "options": [
+      "A newspaper advertisement clipping",
+      "A Bio-data / Resume (Curriculum Vitae)",
+      "A formal wedding invitation",
+      "An analytical pie chart"
+    ],
+    "correctIndex": 1,
+    "hint": "It lists the applicant's personal details, educational qualifications, experience, and references.",
+    "explanation": "A formal Job Application consists of two parts: a brief formal cover letter and an enclosed Bio-data / Resume detailing qualifications, skills, and references.",
+    "source": "CBSE Class 12 English Core Creative Writing (pattern-based)"
+  },
+  {
+    "id": "c12_eng_vs_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "In Susan Hill's play *On the Face of It* (*Vistas*), why does fourteen-year-old Derry avoid people and feel bitter?",
+    "options": [
+      "He has lost his eyesight in a childhood accident",
+      "One side of his face was burnt by acid, and people either stare in horror or pity him",
+      "He was expelled from school for stealing",
+      "He cannot speak clearly due to a throat injury"
+    ],
+    "correctIndex": 1,
+    "hint": "Mr. Lamb helps him overcome this alienation in his garden.",
+    "explanation": "Derry has an acid-burnt scar on one side of his face; people's fearful stares and whispered remarks make him withdrawn and bitter until he meets Mr. Lamb.",
+    "source": "NCERT Class 12 Vistas, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c12_m_aod_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the local minimum value of the function $f(x) = x^2 - 6x + 11$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$11$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the critical point by solving $f'(x) = 0$ and evaluate $f(x)$ there.",
+    "explanation": "We have $f'(x) = 2x - 6 = 0 \\implies x = 3$, and $f''(3) = 2 > 0$ (local minimum). Thus the local minimum value is $f(3) = 3^2 - 6(3) + 11 = 2$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c12_m_aoi_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the total area enclosed by the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$?",
+    "options": [
+      "$7\\pi$",
+      "$12\\pi$",
+      "$24\\pi$",
+      "$144\\pi$"
+    ],
+    "correctIndex": 1,
+    "hint": "The area of the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ is $\\pi a b$.",
+    "explanation": "Here $a^2 = 16 \\implies a = 4$ and $b^2 = 9 \\implies b = 3$. By integration, the area enclosed by the ellipse is $\\pi ab = \\pi(4)(3) = 12\\pi$ square units.",
+    "source": "NCERT Class 12 Mathematics, Chapter 8 (pattern-based)"
+  },
+  {
+    "id": "c12_m_cd_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is $\\frac{d}{dx}(\\tan^{-1} x)$ for all $x \\in \\mathbb{R}$?",
+    "options": [
+      "$\\frac{1}{\\sqrt{1 - x^2}}$",
+      "$\\frac{1}{1 + x^2}$",
+      "$-\\frac{1}{1 + x^2}$",
+      "$\\sec^2 x$"
+    ],
+    "correctIndex": 1,
+    "hint": "Unlike $\\sin^{-1} x$, its derivative has no square root and is positive everywhere.",
+    "explanation": "The derivative of $\\tan^{-1} x$ with respect to $x$ is $\\frac{1}{1 + x^2}$ for all real $x$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c12_m_det_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "If $A$ is a square matrix of order $3 \\times 3$ such that $|A| = 5$, what is the value of $|\\operatorname{adj} A|$?",
+    "options": [
+      "$5$",
+      "$15$",
+      "$25$",
+      "$125$"
+    ],
+    "correctIndex": 2,
+    "hint": "For a square matrix $A$ of order $n$, $|\\operatorname{adj} A| = |A|^{n - 1}$.",
+    "explanation": "Using $|\\operatorname{adj} A| = |A|^{n - 1}$ with $n = 3$ and $|A| = 5$, we get $|\\operatorname{adj} A| = 5^{3 - 1} = 5^2 = 25$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 4 (pattern-based)"
+  },
+  {
+    "id": "c12_m_de_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the general solution of the differential equation $\\frac{dy}{dx} = e^{x - y}$?",
+    "options": [
+      "$e^y = e^x + C$",
+      "$e^{-y} = e^x + C$",
+      "$y = e^x + C$",
+      "$e^y = e^{-x} + C$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $e^{x - y} = \\frac{e^x}{e^y}$ and separate variables.",
+    "explanation": "Separating variables gives $e^y\\,dy = e^x\\,dx$. Integrating both sides yields $e^y = e^x + C$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 9 (pattern-based)"
+  },
+  {
+    "id": "c12_m_int_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the indefinite integral $\\int \\frac{1}{1 + x^2}\\,dx$?",
+    "options": [
+      "$\\sin^{-1} x + C$",
+      "$\\tan^{-1} x + C$",
+      "$\\log|1 + x^2| + C$",
+      "$\\sec^{-1} x + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall which inverse trigonometric function has derivative $\\frac{1}{1 + x^2}$.",
+    "explanation": "Since $\\frac{d}{dx}(\\tan^{-1} x) = \\frac{1}{1 + x^2}$, we have $\\int \\frac{1}{1 + x^2}\\,dx = \\tan^{-1} x + C$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c12_m_itf_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the principal value branch (range) of the function $y = \\cos^{-1} x$?",
+    "options": [
+      "$\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$",
+      "$[0, \\pi]$",
+      "$(0, \\pi)$",
+      "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\cos 0 = 1$ and $\\cos\\pi = -1$.",
+    "explanation": "The principal value branch of $\\cos^{-1} x$ (for $x \\in [-1, 1]$) is $[0, \\pi]$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c12_m_lp_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "In a Linear Programming Problem (LPP), what is the linear function $Z = ax + by$ that has to be maximised or minimised called?",
+    "options": [
+      "Constraint function",
+      "Objective function",
+      "Feasible function",
+      "Slack function"
+    ],
+    "correctIndex": 1,
+    "hint": "Optimising this function is the primary goal of the LPP.",
+    "explanation": "The linear function $Z = ax + by$ (where $a, b$ are constants) that has to be maximised or minimised is called the linear objective function.",
+    "source": "NCERT Class 12 Mathematics, Chapter 12 (pattern-based)"
+  },
+  {
+    "id": "c12_m_mat_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "If $A$ and $B$ are invertible matrices of the same order, then $(AB)^{-1}$ is equal to:",
+    "options": [
+      "$A^{-1}B^{-1}$",
+      "$B^{-1}A^{-1}$",
+      "$AB$",
+      "$(BA)^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the reversal law for the inverse of a matrix product.",
+    "explanation": "By the reversal law of matrix inverses, $(AB)(B^{-1}A^{-1}) = A(BB^{-1})A^{-1} = AA^{-1} = I$, so $(AB)^{-1} = B^{-1}A^{-1}$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 3 (pattern-based)"
+  }
+]

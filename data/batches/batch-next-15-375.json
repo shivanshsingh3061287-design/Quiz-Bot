@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-math-ic-375-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Assertion (A): The definite integral $\\int_{0}^{\\pi} \\frac{x \\sin x}{1 + \\cos^2 x}\\,dx$ equals $\\frac{\\pi^2}{4}$.\nReason (R): For any continuous function $f$ on $[0, a]$, $\\int_{0}^{a} f(x)\\,dx = \\int_{0}^{a} f(a - x)\\,dx$, and $\\int_{-1}^{1} \\frac{dt}{1 + t^2} = \\frac{\\pi}{2}$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the King's property $\\int_{0}^{a} f(x)\\,dx = \\int_{0}^{a} f(a - x)\\,dx$ and add the two expressions for $I$.",
+    "explanation": "Let $I = \\int_{0}^{\\pi} \\frac{x \\sin x}{1 + \\cos^2 x}\\,dx$. Using $\\int_{0}^{\\pi} f(x)\\,dx = \\int_{0}^{\\pi} f(\\pi - x)\\,dx$, we get $I = \\int_{0}^{\\pi} \\frac{(\\pi - x) \\sin x}{1 + \\cos^2 x}\\,dx$. Adding both gives $2I = \\pi \\int_{0}^{\\pi} \\frac{\\sin x}{1 + \\cos^2 x}\\,dx$. Substituting $t = \\cos x$ ($dt = -\\sin x\\,dx$) transforms this into $2I = \\pi \\int_{-1}^{1} \\frac{dt}{1 + t^2} = \\pi \\cdot \\frac{\\pi}{2} = \\frac{\\pi^2}{2}$, so $I = \\frac{\\pi^2}{4}$. Both (A) and (R) are true, and (R) correctly explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-lcd-375-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I with List-II:\nList-I (Limits):\n(A) $\\lim_{x \\to 0} \\frac{e^{x^2} - \\cos x}{\\sin^2 x}$\n(B) $\\lim_{x \\to 0} \\left(\\frac{1 + \\tan x}{1 + \\sin x}\\right)^{\\frac{1}{\\sin x}}$\n(C) $\\lim_{x \\to 0} \\frac{\\ln(1 + 2x) - 2\\ln(1 + x)}{x^2}$\n(D) $\\lim_{x \\to \\infty} x\\left(\\sqrt{x^2 + 4} - x\\right)$\nList-II (Values):\n(I) $1$\n(II) $2$\n(III) $\\frac{3}{2}$\n(IV) $-1$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-II, C-IV, D-I",
+      "A-II, B-I, C-III, D-IV",
+      "A-IV, B-I, C-III, D-II"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Maclaurin series expansions for (A) and (C), the $1^\\infty$ exponential form for (B), and rationalization for (D).",
+    "explanation": "(A) $\\frac{(1 + x^2 + \\dots) - (1 - x^2/2 + \\dots)}{x^2 + \\dots} \\to \\frac{3}{2}$ (III). (B) $1^\\infty$ form gives $\\exp\\left(\\lim_{x \\to 0} \\frac{\\tan x - \\sin x}{\\sin x (1 + \\sin x)}\\right) = \\exp\\left(\\lim_{x \\to 0} \\frac{\\sec x - 1}{1 + \\sin x}\\right) = e^0 = 1$ (I). (C) $\\frac{(2x - 2x^2 + \\dots) - 2(x - x^2/2 + \\dots)}{x^2} = \\frac{-x^2 + \\dots}{x^2} \\to -1$ (IV). (D) $\\lim_{x \\to \\infty} \\frac{4x}{\\sqrt{x^2 + 4} + x} = \\frac{4}{1 + 1} = 2$ (II). Thus A-III, B-I, C-IV, D-II.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-md-375-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Case Study: Let $A = \\begin{pmatrix} 2 & -1 \\\\ 1 & 1 \\end{pmatrix}$ be a $2 \\times 2$ matrix. Using its characteristic equation, it is found that $A^2 - 3A + 3I = O$, which yields $A^6 = -27I$. Based on this information, what is the value of $\\operatorname{tr}(A^{12}) + \\det(A^3)$?",
+    "options": [
+      "$1485$",
+      "$1431$",
+      "$756$",
+      "$729$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $A^{12} = (A^6)^2$ to find its trace, and use $\\det(A^3) = (\\det A)^3$.",
+    "explanation": "Since $A^6 = -27I$, we have $A^{12} = (-27I)^2 = 729I$, so $\\operatorname{tr}(A^{12}) = 729 + 729 = 1458$. Also, $\\det(A) = 2(1) - (-1)(1) = 3$, so $\\det(A^3) = (\\det A)^3 = 3^3 = 27$. Therefore, $\\operatorname{tr}(A^{12}) + \\det(A^3) = 1458 + 27 = 1485$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-pnc-375-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 110,
+    "question": "Find the total number of 5-digit numbers divisible by $3$ that can be formed using the digits $\\{0, 1, 2, 3, 4, 5\\}$ without repetition.",
+    "options": [
+      "$216$",
+      "$240$",
+      "$192$",
+      "$120$"
+    ],
+    "correctIndex": 0,
+    "hint": "The sum of all six digits is $15$. A 5-digit subset has a sum divisible by $3$ only if the omitted digit is a multiple of $3$.",
+    "explanation": "The sum of all six digits is $0 + 1 + 2 + 3 + 4 + 5 = 15$, which is divisible by $3$. To leave a 5-digit set whose sum is divisible by $3$, the omitted digit must be $0$ or $3$. If $0$ is omitted, the remaining digits $\\{1, 2, 3, 4, 5\\}$ form $5! = 120$ numbers. If $3$ is omitted, the remaining digits $\\{0, 1, 2, 4, 5\\}$ form $4 \\times 4! = 96$ valid 5-digit numbers (since $0$ cannot be the leading digit). Total = $120 + 96 = 216$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-qe-375-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 110,
+    "question": "Case Study: Let $\\alpha$ and $\\beta$ be the roots of $x^2 - 5x + 3 = 0$, and define $S_n = \\alpha^n + \\beta^n$ for integers $n \\ge 0$. Using the recurrence relation $S_{n+2} - 5S_{n+1} + 3S_n = 0$, compute the numerical value of $\\frac{S_6 + 3S_4}{S_5} + S_3$.",
+    "options": [
+      "$85$",
+      "$80$",
+      "$90$",
+      "$75$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the recurrence at $n = 4$ to simplify $\\frac{S_6 + 3S_4}{S_5}$ directly, and evaluate $S_3 = (\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta)$.",
+    "explanation": "From $S_{n+2} - 5S_{n+1} + 3S_n = 0$ at $n = 4$, we get $S_6 + 3S_4 = 5S_5$, so $\\frac{S_6 + 3S_4}{S_5} = 5$. Next, $\\alpha + \\beta = 5$ and $\\alpha\\beta = 3$, giving $S_3 = \\alpha^3 + \\beta^3 = (\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta) = 125 - 45 = 80$. Hence the required value is $5 + 80 = 85$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-ss-375-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 100,
+    "question": "Consider the following two statements:\nStatement-I: The sum of the infinite series $\\sum_{n=1}^{\\infty} \\frac{1}{n(n+1)(n+2)}$ is $\\frac{1}{4}$.\nStatement-II: If $a, b, c$ are positive real numbers in G.P., then for any $x > 0$ ($x \\neq 1$), $\\log_a x, \\log_b x, \\log_c x$ are in A.P.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Telescope the series in Statement-I using partial fractions, and invert the bases in Statement-II using $\\log_a x = \\frac{1}{\\log_x a}$.",
+    "explanation": "For Statement-I, $\\frac{1}{n(n+1)(n+2)} = \\frac{1}{2}\\left(\\frac{1}{n(n+1)} - \\frac{1}{(n+1)(n+2)}\\right)$. Summing from $n = 1$ to $\\infty$ telescopes to $\\frac{1}{2} \\cdot \\frac{1}{1 \\cdot 2} = \\frac{1}{4}$, so Statement-I is true. For Statement-II, $b^2 = ac \\implies 2\\log_x b = \\log_x a + \\log_x c$, so $\\log_x a, \\log_x b, \\log_x c$ are in A.P.; their reciprocals $\\log_a x, \\log_b x, \\log_c x$ are in H.P., not A.P. Thus Statement-II is false.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-srf-375-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (functions $f: \\mathbb{R} \\to \\mathbb{R}$) with List-II (mapping property):\nList-I:\n(A) $f(x) = x^3 + x$\n(B) $f(x) = e^{|x|}$\n(C) $f(x) = e^x$\n(D) $f(x) = x^3 - x$\nList-II:\n(I) One-one and onto (bijective)\n(II) One-one but not onto\n(III) Onto but not one-one\n(IV) Neither one-one nor onto",
+    "options": [
+      "A-I, B-IV, C-II, D-III",
+      "A-I, B-III, C-II, D-IV",
+      "A-II, B-IV, C-I, D-III",
+      "A-III, B-II, C-IV, D-I"
+    ],
+    "correctIndex": 0,
+    "hint": "Check monotonicity using $f'(x)$ for one-one, and find the range of each function to test onto.",
+    "explanation": "(A) $f'(x) = 3x^2 + 1 > 0$ and range is $\\mathbb{R}$, so $f$ is bijective (I). (B) $f(-1) = f(1) = e$ and range is $[1, \\infty) \\neq \\mathbb{R}$, so neither one-one nor onto (IV). (C) $f'(x) = e^x > 0$ and range is $(0, \\infty) \\neq \\mathbb{R}$, so one-one but not onto (II). (D) $f(-1) = f(0) = f(1) = 0$ and range is $\\mathbb{R}$, so onto but not one-one (III).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-sp-375-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 100,
+    "question": "In a quality-control model, the number of successes $X$ follows a symmetric binomial distribution $B(n, p)$ with $p = \\frac{1}{2}$ and variance $\\sigma^2 = 4$. What is the probability of obtaining at least $2$ successes?",
+    "options": [
+      "$1 - \\frac{17}{2^{16}}$",
+      "$1 - \\frac{16}{2^{16}}$",
+      "$1 - \\frac{17}{2^{15}}$",
+      "$\\frac{15}{2^{16}}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $n$ using $\\sigma^2 = np(1 - p)$, then evaluate $1 - P(X = 0) - P(X = 1)$.",
+    "explanation": "For $B(n, p)$ with $p = \\frac{1}{2}$, variance $\\sigma^2 = np(1 - p) = \\frac{n}{4} = 4 \\implies n = 16$. Then $P(X \\ge 2) = 1 - P(X = 0) - P(X = 1) = 1 - \\binom{16}{0}\\left(\\frac{1}{2}\\right)^{16} - \\binom{16}{1}\\left(\\frac{1}{2}\\right)^{16} = 1 - \\frac{1 + 16}{2^{16}} = 1 - \\frac{17}{2^{16}}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-3d-375-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Find the shortest distance between the two skew lines $\\frac{x - 1}{2} = \\frac{y - 2}{3} = \\frac{z - 3}{4}$ and $\\frac{x - 2}{3} = \\frac{y - 4}{4} = \\frac{z - 5}{5}$.",
+    "options": [
+      "$\\frac{1}{\\sqrt{6}}$",
+      "$\\frac{2}{\\sqrt{6}}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\sqrt{6}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|}$.",
+    "explanation": "Here $\\vec{a}_1 = (1, 2, 3)$, $\\vec{a}_2 = (2, 4, 5)$, so $\\vec{a}_2 - \\vec{a}_1 = (1, 2, 2)$. The direction vectors are $\\vec{b}_1 = (2, 3, 4)$ and $\\vec{b}_2 = (3, 4, 5)$, giving $\\vec{b}_1 \\times \\vec{b}_2 = (-1, 2, -1)$ with $|\\vec{b}_1 \\times \\vec{b}_2| = \\sqrt{1 + 4 + 1} = \\sqrt{6}$. Then $(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2) = -1 + 4 - 2 = 1$, so the shortest distance is $\\frac{1}{\\sqrt{6}}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-trig-375-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: For all $\\theta \\in \\mathbb{R}$, the maximum value of $3\\sin\\theta + 4\\cos\\theta + 5$ is $10$.\nStatement-II: The principal value of $\\sin^{-1}\\left(\\sin\\frac{3\\pi}{4}\\right)$ is $\\frac{3\\pi}{4}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the range of $a\\sin\\theta + b\\cos\\theta$ and the principal value branch $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$ of $\\sin^{-1} x$.",
+    "explanation": "Since $-\\sqrt{3^2 + 4^2} \\le 3\\sin\\theta + 4\\cos\\theta \\le \\sqrt{3^2 + 4^2}$, the maximum of $3\\sin\\theta + 4\\cos\\theta + 5$ is $5 + 5 = 10$, making Statement-I true. For Statement-II, $\\sin\\frac{3\\pi}{4} = \\frac{1}{\\sqrt{2}}$ and the principal range of $\\sin^{-1}$ is $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, so $\\sin^{-1}\\left(\\sin\\frac{3\\pi}{4}\\right) = \\frac{\\pi}{4} \\neq \\frac{3\\pi}{4}$, making Statement-II false.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-vec-375-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Case Study: Three unit vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$. Based on this condition, what is the value of $(\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}) + |\\vec{a} - \\vec{b}|^2$?",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$-\\frac{3}{2}$",
+      "$3$",
+      "$\\frac{9}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Square $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ to get $\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}$, and use $\\vec{a} \\cdot \\vec{b} = -\\frac{1}{2}$ for $|\\vec{a} - \\vec{b}|^2$.",
+    "explanation": "Squaring $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ gives $3 + 2(\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}) = 0 \\implies \\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a} = -\\frac{3}{2}$. By symmetry (or squaring $\\vec{a} + \\vec{b} = -\\vec{c}$), $\\vec{a} \\cdot \\vec{b} = -\\frac{1}{2}$, so $|\\vec{a} - \\vec{b}|^2 = 1 + 1 - 2\\left(-\\frac{1}{2}\\right) = 3$. Adding both gives $-\\frac{3}{2} + 3 = \\frac{3}{2}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-ce-375-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 110,
+    "question": "Case Study: In a meter bridge experiment, an unknown resistor $X$ is placed in the left gap and a known resistor $Y = 30\\,\\Omega$ is placed in the right gap. The null point is obtained at $40\\text{ cm}$ from the left end. When a $20\\,\\Omega$ resistor is connected in parallel with $X$, what is the shift in the null point?",
+    "options": [
+      "$15\\text{ cm}$ towards the left end",
+      "$15\\text{ cm}$ towards the right end",
+      "$25\\text{ cm}$ towards the left end",
+      "$10\\text{ cm}$ towards the left end"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $X$ from $\\frac{X}{30} = \\frac{40}{60}$, then compute the parallel combination $X'$ and the new balance length $l'$.",
+    "explanation": "Initially, $\\frac{X}{30} = \\frac{40}{100 - 40} = \\frac{40}{60} \\implies X = 20\\,\\Omega$. Connecting $20\\,\\Omega$ in parallel with $X$ gives $X' = \\frac{20 \\times 20}{20 + 20} = 10\\,\\Omega$. The new null point $l'$ satisfies $\\frac{l'}{100 - l'} = \\frac{10}{30} = \\frac{1}{3} \\implies l' = 25\\text{ cm}$. Thus the null point shifts by $40 - 25 = 15\\text{ cm}$ towards the left end.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-dnan-375-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 100,
+    "question": "A radioactive nucleus undergoes simultaneous $\\alpha$-decay and $\\beta$-decay with respective half-lives $T_\\alpha = 1620\\text{ years}$ and $T_\\beta = 405\\text{ years}$. In how many years will the activity of the sample decrease to $\\frac{1}{8}$ of its initial value?",
+    "options": [
+      "$972\\text{ years}$",
+      "$648\\text{ years}$",
+      "$324\\text{ years}$",
+      "$1296\\text{ years}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{1}{T_{\\text{eff}}} = \\frac{1}{T_\\alpha} + \\frac{1}{T_\\beta}$ and then find the time for $3$ effective half-lives.",
+    "explanation": "For simultaneous decay processes, $\\lambda_{\\text{eff}} = \\lambda_\\alpha + \\lambda_\\beta$, so $\\frac{1}{T_{\\text{eff}}} = \\frac{1}{1620} + \\frac{1}{405} = \\frac{1 + 4}{1620} = \\frac{1}{324}\\text{ yr}^{-1}$, giving $T_{\\text{eff}} = 324\\text{ years}$. Since activity reduces to $\\frac{1}{8} = \\left(\\frac{1}{2}\\right)^3$ of its initial value in $3$ effective half-lives, the required time is $3 \\times 324 = 972\\text{ years}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-emw-375-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: In a plane electromagnetic wave propagating in vacuum along the $+z$-direction, if the electric field vector at an instant is along the $+x$-direction, the magnetic field vector at that instant is along the $+y$-direction.\nStatement-II: In a plane electromagnetic wave in vacuum, the average electric energy density equals the average magnetic energy density, and each is equal to $\\frac{1}{4}\\varepsilon_0 E_0^2$, where $E_0$ is the peak electric field.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the direction of propagation $\\vec{E} \\times \\vec{B}$ and the rms energy density $u_E = \\frac{1}{2}\\varepsilon_0 E_{\\text{rms}}^2$.",
+    "explanation": "Since propagation is along $\\vec{E} \\times \\vec{B}$ and $\\hat{i} \\times \\hat{j} = \\hat{k}$, $\\vec{B}$ is along $+y$, so Statement-I is true. Moreover, $u_E = \\frac{1}{2}\\varepsilon_0 E_{\\text{rms}}^2 = \\frac{1}{2}\\varepsilon_0 \\frac{E_0^2}{2} = \\frac{1}{4}\\varepsilon_0 E_0^2$, which equals $u_B = \\frac{B_0^2}{4\\mu_0} = \\frac{1}{4}\\varepsilon_0 E_0^2$, so Statement-II is also true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-ed-375-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I with List-II:\nList-I (Device / Instrument):\n(A) Zener diode in breakdown region\n(B) Photodiode\n(C) NAND gate with both inputs shorted together\n(D) Vernier callipers with $N$ VSD = $(N - 1)$ MSD\nList-II (Characteristic / Expression):\n(I) Operated under reverse bias to detect optical signals\n(II) Least count $= \\frac{1\\text{ MSD}}{N}$\n(III) Constant voltage across load (voltage regulator)\n(IV) Acts as a NOT gate ($Y = \\overline{A}$)",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-II, C-IV, D-I",
+      "A-I, B-III, C-II, D-IV",
+      "A-IV, B-I, C-III, D-II"
+    ],
+    "correctIndex": 0,
+    "hint": "Match each semiconductor device or measuring instrument with its standard operating principle or formula.",
+    "explanation": "A Zener diode in breakdown maintains a constant voltage (III); a photodiode is reverse-biased to measure light intensity via photocurrent (I); a NAND gate with inputs tied gives $Y = \\overline{A \\cdot A} = \\overline{A}$, a NOT gate (IV); and for Vernier callipers with $N\\text{ VSD} = (N - 1)\\text{ MSD}$, $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD} = \\frac{1\\text{ MSD}}{N}$ (II).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

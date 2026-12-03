@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_math_int_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 30,
+    "question": "Evaluate: $\\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the property $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ and add the two integrals.",
+    "explanation": "Let $I = \\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$. Replacing $x$ by $\\frac{\\pi}{2} - x$ gives $I = \\int_0^{\\pi/2} \\frac{\\cos x}{\\cos x + \\sin x}\\,dx$. Adding both gives $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\implies I = \\frac{\\pi}{4}$.",
+    "source": "NCERT Class 12 Mathematics — Integrals"
+  },
+  {
+    "id": "cbse12_math_itf_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Find the value of $\\tan^{-1}(\\sqrt{3}) - \\sec^{-1}(-2)$.",
+    "options": [
+      "$\\pi$",
+      "$-\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the principal value branches: $\\tan^{-1}(\\sqrt{3}) = \\frac{\\pi}{3}$ and $\\sec^{-1}(-2) = \\pi - \\sec^{-1}(2)$.",
+    "explanation": "$\\tan^{-1}(\\sqrt{3}) = \\frac{\\pi}{3}$ and $\\sec^{-1}(-2) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$. Therefore, $\\frac{\\pi}{3} - \\frac{2\\pi}{3} = -\\frac{\\pi}{3}$.",
+    "source": "NCERT Class 12 Mathematics — Inverse Trigonometric Functions"
+  },
+  {
+    "id": "cbse12_math_lp_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Find the maximum value of the objective function $Z = 3x + 4y$ subject to the constraints $x + y \\le 4$, $x \\ge 0$, $y \\ge 0$.",
+    "options": [
+      "$12$",
+      "$14$",
+      "$16$",
+      "$20$"
+    ],
+    "correctIndex": 2,
+    "hint": "Evaluate $Z = 3x + 4y$ at the corner points $(0, 0)$, $(4, 0)$, and $(0, 4)$.",
+    "explanation": "The corner points of the feasible region are $(0, 0)$, $(4, 0)$, and $(0, 4)$. At $(0, 0)$, $Z = 0$; at $(4, 0)$, $Z = 12$; at $(0, 4)$, $Z = 16$. Thus, the maximum value of $Z$ is $16$.",
+    "source": "NCERT Class 12 Mathematics — Linear Programming"
+  },
+  {
+    "id": "cbse12_math_mat_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "If a matrix has $8$ elements, how many possible orders can it have?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$6$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find all ordered pairs of positive integers $(m, n)$ such that $m \\times n = 8$.",
+    "explanation": "The possible ordered pairs $(m, n)$ with $mn = 8$ are $(1, 8)$, $(8, 1)$, $(2, 4)$, and $(4, 2)$. Hence, there are $4$ possible orders: $1 \\times 8$, $8 \\times 1$, $2 \\times 4$, and $4 \\times 2$.",
+    "source": "NCERT Class 12 Mathematics — Matrices"
+  },
+  {
+    "id": "cbse12_math_prob_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "If $A$ and $B$ are two independent events such that $P(A) = 0.3$ and $P(B) = 0.4$, find $P(A \\cap B)$.",
+    "options": [
+      "$0.10$",
+      "$0.12$",
+      "$0.70$",
+      "$0.58$"
+    ],
+    "correctIndex": 1,
+    "hint": "For independent events, $P(A \\cap B) = P(A) \\cdot P(B)$.",
+    "explanation": "Since $A$ and $B$ are independent events, $P(A \\cap B) = P(A) \\cdot P(B) = 0.3 \\times 0.4 = 0.12$.",
+    "source": "NCERT Class 12 Mathematics — Probability"
+  },
+  {
+    "id": "cbse12_math_rf_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "A function $f : X \\to Y$ is said to be **bijective** if it is:",
+    "options": [
+      "One-one (injective) only",
+      "Onto (surjective) only",
+      "Both one-one (injective) and onto (surjective)",
+      "Many-one and into"
+    ],
+    "correctIndex": 2,
+    "hint": "A bijective function has a well-defined inverse function $f^{-1} : Y \\to X$.",
+    "explanation": "A function $f : X \\to Y$ is said to be bijective if it is both one-one (injective) and onto (surjective).",
+    "source": "NCERT Class 12 Mathematics — Relations and Functions"
+  },
+  {
+    "id": "cbse12_math_tdg_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What are the direction cosines of the $z$-axis?",
+    "options": [
+      "$(1, 0, 0)$",
+      "$(0, 1, 0)$",
+      "$(0, 0, 1)$",
+      "$(1, 1, 1)$"
+    ],
+    "correctIndex": 2,
+    "hint": "The $z$-axis makes angles $90^\\circ, 90^\\circ, 0^\\circ$ with the $x, y, z$-axes respectively.",
+    "explanation": "The direction cosines of the $z$-axis are $(\\cos 90^\\circ, \\cos 90^\\circ, \\cos 0^\\circ) = (0, 0, 1)$.",
+    "source": "NCERT Class 12 Mathematics — Three Dimensional Geometry"
+  },
+  {
+    "id": "cbse12_math_va_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Find the magnitude of the vector $\\vec{a} = \\hat{i} + 2\\hat{j} - 2\\hat{k}$.",
+    "options": [
+      "$1$",
+      "$3$",
+      "$5$",
+      "$9$"
+    ],
+    "correctIndex": 1,
+    "hint": "Magnitude of $x\\hat{i} + y\\hat{j} + z\\hat{k}$ is $\\sqrt{x^2 + y^2 + z^2}$.",
+    "explanation": "$|\\vec{a}| = \\sqrt{1^2 + 2^2 + (-2)^2} = \\sqrt{1 + 4 + 4} = \\sqrt{9} = 3$.",
+    "source": "NCERT Class 12 Mathematics — Vector Algebra"
+  },
+  {
+    "id": "cbse12_phy_ac_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In an AC circuit, if the peak value of alternating current is $I_0$, what is its root mean square (rms) value $I_{\\text{rms}}$?",
+    "options": [
+      "$\\frac{I_0}{2}$",
+      "$\\frac{I_0}{\\sqrt{2}}$",
+      "$\\sqrt{2}I_0$",
+      "$\\frac{2I_0}{\\pi}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is approximately $0.707\\,I_0$.",
+    "explanation": "The root mean square (rms) value of sinusoidal alternating current is related to its peak value $I_0$ by $I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}} \\approx 0.707\\,I_0$.",
+    "source": "NCERT Class 12 Physics — Alternating Current"
+  },
+  {
+    "id": "cbse12_phy_ato_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which spectral series of the hydrogen atom lies in the visible region of the electromagnetic spectrum?",
+    "options": [
+      "Lyman series",
+      "Balmer series",
+      "Paschen series",
+      "Brackett series"
+    ],
+    "correctIndex": 1,
+    "hint": "Lyman is in the ultraviolet region, while Paschen and Brackett are in the infrared region.",
+    "explanation": "The Balmer series ($n_1 = 2$, $n_2 = 3, 4, 5, \\dots$) of the hydrogen spectrum lies in the visible region of the electromagnetic spectrum.",
+    "source": "NCERT Class 12 Physics — Atoms"
+  },
+  {
+    "id": "cbse12_phy_ce_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of electrical resistivity ($\\rho$)?",
+    "options": [
+      "$\\Omega$",
+      "$\\Omega\\cdot\\text{m}$",
+      "$\\Omega/\\text{m}$",
+      "$\\text{S/m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "From $R = \\rho\\frac{l}{A}$, $\\rho = \\frac{R A}{l}$.",
+    "explanation": "From $R = \\rho\\frac{l}{A}$, we get $\\rho = \\frac{R A}{l}$, whose SI unit is $\\frac{\\Omega\\cdot\\text{m}^2}{\\text{m}} = \\Omega\\cdot\\text{m}$ (ohm-metre).",
+    "source": "NCERT Class 12 Physics — Current Electricity"
+  },
+  {
+    "id": "cbse12_phy_dnrm_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In the photoelectric effect, for a given photosensitive metal, the stopping potential ($V_0$) depends on:",
+    "options": [
+      "The intensity of incident light only",
+      "The frequency (or wavelength) of incident light",
+      "The surface area of the emitter plate",
+      "The distance of the light source from the plate"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $eV_0 = h\\nu - \\phi_0$.",
+    "explanation": "From Einstein's photoelectric equation $eV_0 = h\\nu - \\phi_0$, for a given metal ($\\phi_0$ constant), the stopping potential $V_0$ varies linearly with the frequency $\\nu$ of the incident radiation and is independent of intensity.",
+    "source": "NCERT Class 12 Physics — Dual Nature of Radiation and Matter"
+  },
+  {
+    "id": "cbse12_phy_ecf_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of electric dipole moment ($p = q \\cdot 2a$)?",
+    "options": [
+      "$\\text{C/m}$",
+      "$\\text{C}\\cdot\\text{m}$",
+      "$\\text{N/C}$",
+      "$\\text{V}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the product of charge (coulomb) and separation distance (metre).",
+    "explanation": "Electric dipole moment is defined as the product of the magnitude of either charge ($q$) and the separation distance ($2a$), so its SI unit is coulomb-metre ($\\text{C}\\cdot\\text{m}$).",
+    "source": "NCERT Class 12 Physics — Electric Charges and Fields"
+  },
+  {
+    "id": "cbse12_phy_emi_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of self-inductance ($L$) and mutual inductance ($M$)?",
+    "options": [
+      "Weber ($\\text{Wb}$)",
+      "Tesla ($\\text{T}$)",
+      "Henry ($\\text{H}$)",
+      "Farad ($\\text{F}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Named after the American physicist Joseph Henry.",
+    "explanation": "The SI unit of both self-inductance and mutual inductance is the Henry ($\\text{H}$).",
+    "source": "NCERT Class 12 Physics — Electromagnetic Induction"
+  },
+  {
+    "id": "cbse12_phy_emw_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which of the following electromagnetic waves has the shortest wavelength (and highest frequency)?",
+    "options": [
+      "Radio waves",
+      "Infrared waves",
+      "Ultraviolet rays",
+      "Gamma rays"
+    ],
+    "correctIndex": 3,
+    "hint": "They are produced in nuclear reactions and emitted by radioactive nuclei.",
+    "explanation": "In the electromagnetic spectrum, gamma rays lie at the high-frequency, short-wavelength extreme (wavelengths less than about $10^{-3}\\text{ nm}$).",
+    "source": "NCERT Class 12 Physics — Electromagnetic Waves"
+  }
+]

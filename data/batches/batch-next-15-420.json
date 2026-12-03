@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem-chem-cc-420-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\n**Statement I:** In the coordination compound $[\\text{Co(NH}_3)_6]\\text{Cl}_3$, the coordination number of cobalt is $6$ and its oxidation state is $+3$.\n**Statement II:** Ethylenediaminetetraacetate ion ($\\text{EDTA}^{4-}$) is a bidentate ligand.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Count the donor atoms ($2$ nitrogen + $4$ carboxylate oxygen atoms) in $\\text{EDTA}^{4-}$.",
+    "explanation": "Six monodentate $\\text{NH}_3$ ligands give cobalt a coordination number of $6$, and $x + 6(0) + 3(-1) = 0 \\implies x = +3$ (Statement I is true). $\\text{EDTA}^{4-}$ binds through two nitrogen atoms and four oxygen atoms, making it a hexadentate ligand, not bidentate (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-df-420-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** In acidic medium, $\\text{MnO}_4^-$ oxidizes $\\text{Fe}^{2+}$ to $\\text{Fe}^{3+}$ while being reduced to $\\text{Mn}^{2+}$, corresponding to a $5$-electron gain per $\\text{MnO}_4^-$ ion.\n**Statement II:** In aqueous solution, orange dichromate ($\\text{Cr}_2\\text{O}_7^{2-}$) predominates in strongly alkaline medium ($\\text{pH} > 10$) and converts to yellow chromate ($\\text{CrO}_4^{2-}$) upon acidification.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the pH-dependent equilibrium $2\\text{CrO}_4^{2-} + 2\\text{H}^+ \\rightleftharpoons \\text{Cr}_2\\text{O}_7^{2-} + \\text{H}_2\\text{O}$.",
+    "explanation": "In acidic medium, $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\to \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$ (Statement I is true). However, in the chromate-dichromate equilibrium $2\\text{CrO}_4^{2-} + 2\\text{H}^+ \\rightleftharpoons \\text{Cr}_2\\text{O}_7^{2-} + \\text{H}_2\\text{O}$, acidic medium shifts the equilibrium toward orange $\\text{Cr}_2\\text{O}_7^{2-}$ while alkaline medium favours yellow $\\text{CrO}_4^{2-}$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-eq-420-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "On a titration curve for $25\\text{ mL}$ of $0.1\\text{ M}$ acetic acid ($\\text{p}K_a = 4.74$) titrated against $0.1\\text{ M}$ $\\text{NaOH}$, what is the $\\text{pH}$ at the half-equivalence point ($12.5\\text{ mL}$ $\\text{NaOH}$ added), and which indicator is suitable to detect the equivalence point?",
+    "options": [
+      "$\\text{pH} = 4.74$ and phenolphthalein",
+      "$\\text{pH} = 7.00$ and methyl orange",
+      "$\\text{pH} = 4.74$ and methyl orange",
+      "$\\text{pH} = 9.26$ and phenolphthalein"
+    ],
+    "correctIndex": 0,
+    "hint": "At half-equivalence, $[\\text{CH}_3\\text{COO}^-] = [\\text{CH}_3\\text{COOH}]$; at equivalence, the salt $\\text{CH}_3\\text{COONa}$ hydrolyses to give a basic solution.",
+    "explanation": "By the Henderson-Hasselbalch equation, $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{Salt}]}{[\\text{Acid}]}$; at half-equivalence $[\\text{Salt}] = [\\text{Acid}]$, so $\\text{pH} = \\text{p}K_a = 4.74$. Because the equivalence point of a weak acid-strong base titration lies in the basic range ($\\text{pH} \\approx 8.7$), phenolphthalein ($\\text{pH } 8.2\\text{--}10.0$) is the suitable indicator.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-hc-420-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider two parallel hydrogenation pathways starting from $2$-butyne ($\\text{CH}_3\\text{--C}\\equiv\\text{C--CH}_3$):\n- Pathway 1: $\\text{H}_2$ in the presence of Lindlar's catalyst ($\\text{Pd/BaSO}_4$ poisoned with quinoline) $\\longrightarrow X$\n- Pathway 2: $\\text{Na}$ in liquid $\\text{NH}_3$ $\\longrightarrow Y$\nIdentify the major products $X$ and $Y$.",
+    "options": [
+      "$X =$ *cis*-2-butene, $Y =$ *trans*-2-butene",
+      "$X =$ *trans*-2-butene, $Y =$ *cis*-2-butene",
+      "$X =$ butane, $Y =$ *cis*-2-butene",
+      "$X =$ 1-butene, $Y =$ 2-butyne"
+    ],
+    "correctIndex": 0,
+    "hint": "Lindlar's catalyst performs *syn*-addition of $\\text{H}_2$, whereas $\\text{Na}/\\text{liq. NH}_3$ performs *anti*-addition.",
+    "explanation": "Catalytic hydrogenation of an internal alkyne using Lindlar's catalyst gives *syn*-addition, yielding *cis*-2-butene ($X$). Birch reduction using $\\text{Na}$ in liquid $\\text{NH}_3$ proceeds via a radical-anion *anti*-addition mechanism, yielding *trans*-2-butene ($Y$).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-och-420-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Vinyl chloride and chlorobenzene are far less reactive toward nucleophilic substitution than ethyl chloride because resonance imparts partial double-bond character to the $\\text{C--Cl}$ bond and the $sp^2$ carbon holds the bonding electrons more tightly.\n**Statement II:** When optically active $2$-bromobutane undergoes $\\text{S}_\\text{N}1$ solvolysis in aqueous ethanol, the product is $100\\%$ optically pure with complete retention of configuration.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the geometry of the carbocation intermediate in an $\\text{S}_\\text{N}1$ reaction.",
+    "explanation": "Partial double-bond character from lone-pair delocalization and $sp^2$ C hybridization make aryl and vinyl halides unreactive in $\\text{S}_\\text{N}1/\\text{S}_\\text{N}2$ (Statement I is true). $\\text{S}_\\text{N}1$ solvolysis forms a planar $sp^2$ carbocation attacked from both faces, leading to racemization (not $100\\%$ retention) (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-onoc-420-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Identify the intermediates/products $A$, $B$, and $C$ in the following reaction sequence starting from aniline:\n$$\\text{C}_6\\text{H}_5\\text{NH}_2 \\xrightarrow{\\text{NaNO}_2 + \\text{HCl},\\; 273\\text{--}278\\text{ K}} A \\xrightarrow{\\text{CuCN/KCN}} B \\xrightarrow{\\text{H}_3\\text{O}^+,\\; \\Delta} C$$",
+    "options": [
+      "$A = \\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$, $B = \\text{C}_6\\text{H}_5\\text{CN}$, $C = \\text{C}_6\\text{H}_5\\text{COOH}$",
+      "$A = \\text{C}_6\\text{H}_5\\text{NO}_2$, $B = \\text{C}_6\\text{H}_5\\text{NH}_2$, $C = \\text{C}_6\\text{H}_5\\text{OH}$",
+      "$A = \\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$, $B = \\text{C}_6\\text{H}_5\\text{NC}$, $C = \\text{C}_6\\text{H}_5\\text{NH}_2$",
+      "$A = \\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$, $B = \\text{C}_6\\text{H}_5\\text{Cl}$, $C = \\text{C}_6\\text{H}_5\\text{OH}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Diazotization -> Sandmeyer cyanation -> complete acidic hydrolysis of nitrile.",
+    "explanation": "Aniline undergoes diazotization with $\\text{NaNO}_2/\\text{HCl}$ at $273\\text{--}278\\text{ K}$ to form benzenediazonium chloride ($A$). Sandmeyer reaction with $\\text{CuCN/KCN}$ yields benzonitrile ($B$), which upon complete acidic hydrolysis ($\\text{H}_3\\text{O}^+, \\Delta$) produces benzoic acid ($C$).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-pb-420-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match Column I (Species) with Column II (VSEPR Shape & Central-Atom Hybridization):\n**Column I**\nA. $\\text{XeF}_2$\nB. $\\text{XeF}_4$\nC. $\\text{XeOF}_4$\nD. $\\text{ClF}_3$\n\n**Column II**\n(i) Square pyramidal ($sp^3d^2$, $1$ lone pair)\n(ii) Linear ($sp^3d$, $3$ lone pairs)\n(iii) Bent T-shaped ($sp^3d$, $2$ lone pairs)\n(iv) Square planar ($sp^3d^2$, $2$ lone pairs)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Count steric number = bond pairs + lone pairs around the central atom.",
+    "explanation": "$\\text{XeF}_2$ ($2$ BP + $3$ LP) is linear ($sp^3d$) [A-(ii)]; $\\text{XeF}_4$ ($4$ BP + $2$ LP) is square planar ($sp^3d^2$) [B-(iv)]; $\\text{XeOF}_4$ ($5$ BP + $1$ LP) is square pyramidal ($sp^3d^2$) [C-(i)]; and $\\text{ClF}_3$ ($3$ BP + $2$ LP) is bent T-shaped ($sp^3d$) [D-(iii)].",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-pboc-420-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "On a thin-layer chromatography (TLC) plate coated with polar silica gel and developed with a non-polar mobile phase, the solvent front moves $10.0\\text{ cm}$ from the baseline, while Component $P$ moves $3.5\\text{ cm}$ and Component $Q$ moves $7.0\\text{ cm}$. What are the $R_f$ values of $P$ and $Q$, and which component is more polar?",
+    "options": [
+      "$R_f(P) = 0.35$, $R_f(Q) = 0.70$; $P$ is more polar",
+      "$R_f(P) = 0.35$, $R_f(Q) = 0.70$; $Q$ is more polar",
+      "$R_f(P) = 2.86$, $R_f(Q) = 1.43$; $P$ is more polar",
+      "$R_f(P) = 0.35$, $R_f(Q) = 0.70$; both have equal polarity"
+    ],
+    "correctIndex": 0,
+    "hint": "$R_f = \\frac{\\text{distance travelled by component}}{\\text{distance travelled by solvent front}}$; stronger adsorption to polar silica lowers $R_f$.",
+    "explanation": "$R_f(P) = \\frac{3.5}{10.0} = 0.35$ and $R_f(Q) = \\frac{7.0}{10.0} = 0.70$. On a polar silica-gel stationary phase, the more polar component binds more strongly to the adsorbent and travels a shorter distance, so $P$ is more polar.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-re-420-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match Column I (Electrochemical Quantity / Relation) with Column II (Expression):\n**Column I**\nA. Conductivity ($\\kappa$)\nB. Limiting molar conductivity of $\\text{CH}_3\\text{COOH}$\nC. Faraday's first law of electrolysis\nD. Equilibrium constant $K_c$ from $E_{\\text{cell}}^\\circ$ at $298\\text{ K}$\n\n**Column II**\n(i) $w = ZIt = \\dfrac{EIt}{96500}$\n(ii) $\\kappa = G \\cdot \\dfrac{l}{A}$\n(iii) $E_{\\text{cell}}^\\circ = \\dfrac{0.059}{n}\\log_{10} K_c$\n(iv) $\\Lambda_m^\\circ(\\text{CH}_3\\text{COONa}) + \\Lambda_m^\\circ(\\text{HCl}) - \\Lambda_m^\\circ(\\text{NaCl})$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $G^* = l/A$ for cell constant and Kohlrausch's law for weak electrolytes.",
+    "explanation": "Conductivity equals conductance times cell constant: $\\kappa = G(l/A)$ [A-(ii)]. By Kohlrausch's law, $\\Lambda_m^\\circ(\\text{CH}_3\\text{COOH}) = \\Lambda_m^\\circ(\\text{CH}_3\\text{COONa}) + \\Lambda_m^\\circ(\\text{HCl}) - \\Lambda_m^\\circ(\\text{NaCl})$ [B-(iv)]. Faraday's first law gives $w = \\frac{EIt}{96500}$ [C-(i)]. At equilibrium ($298\\text{ K}$), $E_{\\text{cell}}^\\circ = \\frac{0.059}{n}\\log_{10} K_c$ [D-(iii)].",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-sol-420-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Dissolving a non-volatile solute in a pure volatile solvent lowers the vapour pressure of the solution, leading to boiling-point elevation ($\\Delta T_b = i K_b m$) and freezing-point depression ($\\Delta T_f = i K_f m$).\n**Statement II:** Among $0.1\\text{ m}$ aqueous solutions of glucose, $\\text{NaCl}$, and $\\text{CaCl}_2$ (assuming complete dissociation), the $\\text{CaCl}_2$ solution has the **highest** freezing point.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Remember $T_f = T_f^\\circ - \\Delta T_f$: a larger $i$ produces a larger depression $\\Delta T_f$ and thus a *lower* freezing point.",
+    "explanation": "Lowering of vapour pressure by a non-volatile solute raises the boiling point and lowers the freezing point (Statement I is true). For $0.1\\text{ m}$ solutions, van 't Hoff factors are $i(\\text{glucose})=1$, $i(\\text{NaCl})=2$, and $i(\\text{CaCl}_2)=3$; hence $\\text{CaCl}_2$ has the largest $\\Delta T_f$ and therefore the **lowest** freezing point, not the highest (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-sbcc-420-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Molarity ($M$) varies with temperature because solution volume changes with temperature, whereas molality ($m$) and mole fraction ($\\chi$) are temperature-independent.\n**Statement II:** In the reaction $2\\text{H}_2(g) + \\text{O}_2(g) \\to 2\\text{H}_2\\text{O}(l)$, when $4\\text{ mol}$ of $\\text{H}_2$ react with $3\\text{ mol}$ of $\\text{O}_2$, $\\text{O}_2$ is the limiting reagent and $6\\text{ mol}$ of $\\text{H}_2\\text{O}$ are produced.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the stoichiometric ratio $\\text{H}_2 : \\text{O}_2 = 2 : 1$ for $4\\text{ mol H}_2$ and $3\\text{ mol O}_2$.",
+    "explanation": "Volume depends on temperature, making molarity temperature-dependent while mass-based molality and mole fraction are temperature-independent (Statement I is true). For $4\\text{ mol H}_2$, only $2\\text{ mol O}_2$ are needed; since $3\\text{ mol O}_2$ are available, $\\text{H}_2$ is the limiting reagent and $4\\text{ mol H}_2\\text{O}$ are formed (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-td-420-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** Internal energy ($U$), enthalpy ($H$), entropy ($S$), and Gibbs energy ($G$) are state functions, whereas heat ($q$) and work ($w$) are path functions.\n**Statement II:** For any spontaneous process occurring in an isolated system, the total entropy change $\\Delta S_{\\text{total}}$ is always negative ($\\Delta S_{\\text{total}} < 0$).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the Second Law of Thermodynamics for an isolated system.",
+    "explanation": "$U, H, S, G$ depend only on the state of the system, whereas $q$ and $w$ depend on the path taken (Statement I is true). By the Second Law of Thermodynamics, entropy of an isolated system increases during a spontaneous process ($\\Delta S_{\\text{total}} > 0$), not negative (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-bt-420-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In the binomial expansion of $\\left(x^2 + \\frac{1}{x}\\right)^9$ ($x \\neq 0$), the term independent of $x$ is the $7$th term, equal to $84$.\n**Statement II:** In the expansion of $(1 + x)^{2n}$ ($n \\in \\mathbb{N}$), the sum of the coefficients of all odd-powered terms of $x$ equals $2^{2n}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "For Statement I, set the exponent $2(9 - r) - r = 0$ in $T_{r+1}$; for Statement II, evaluate $\\frac{(1+1)^{2n} - (1-1)^{2n}}{2}$.",
+    "explanation": "General term $T_{r+1} = \\binom{9}{r}x^{18-3r}$; setting $18 - 3r = 0 \\implies r = 6$, so $T_7 = \\binom{9}{6} = 84$ (Statement I is true). In $(1+x)^{2n}$, the sum of odd-powered coefficients equals the sum of even-powered coefficients, which is $2^{2n-1}$, not $2^{2n}$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-cnqe-420-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** For any two complex numbers $z_1$ and $z_2$, the identity $|z_1 + z_2|^2 + |z_1 - z_2|^2 = 2(|z_1|^2 + |z_2|^2)$ holds.\n**Statement II:** If $\\omega$ is a non-real cube root of unity, then $1 + \\omega + \\omega^2 = 1$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the sum of the three cube roots of unity ($1, \\omega, \\omega^2$).",
+    "explanation": "Expanding $|z_1 + z_2|^2 + |z_1 - z_2|^2$ cancels the cross terms $2\\operatorname{Re}(z_1\\overline{z_2})$, giving $2(|z_1|^2 + |z_2|^2)$ (Statement I is true). Since $\\omega^3 - 1 = (\\omega - 1)(1 + \\omega + \\omega^2) = 0$ and $\\omega \\neq 1$, we have $1 + \\omega + \\omega^2 = 0$, not $1$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-cg-420-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In the Cartesian plane, a circle is drawn with the line segment joining $A(1, 3)$ and $B(5, -1)$ as a diameter. What is the equation of this circle, and where does the origin $(0, 0)$ lie relative to it?",
+    "options": [
+      "$x^2 + y^2 - 6x - 2y + 2 = 0$; the origin lies outside the circle",
+      "$x^2 + y^2 - 6x - 2y + 2 = 0$; the origin lies inside the circle",
+      "$x^2 + y^2 + 6x + 2y + 2 = 0$; the origin lies outside the circle",
+      "$x^2 + y^2 - 6x - 2y - 2 = 0$; the origin lies on the circle"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the diameter form $(x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0$ and check the sign of $S(0, 0)$.",
+    "explanation": "Using the diameter form: $(x - 1)(x - 5) + (y - 3)(y + 1) = 0 \\implies x^2 - 6x + 5 + y^2 - 2y - 3 = 0 \\implies x^2 + y^2 - 6x - 2y + 2 = 0$. Evaluating $S(0, 0) = 0 + 0 - 0 - 0 + 2 = +2 > 0$ shows that the origin lies outside the circle.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_m_rf_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the range of the real-valued modulus function $f(x) = |x|$?",
+    "options": [
+      "$(-\\infty, \\infty)$",
+      "$[0, \\infty)$",
+      "$(0, \\infty)$",
+      "$(-\\infty, 0]$"
+    ],
+    "correctIndex": 1,
+    "hint": "The absolute value $|x|$ is always non-negative and can equal $0$ when $x = 0$.",
+    "explanation": "For all real $x$, $|x| \\ge 0$, and every non-negative real number $y$ is attained at $x = y$. Hence, the range of $f(x) = |x|$ is $[0, \\infty)$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_ss_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the $5$-th term of the geometric progression (GP) $2, 6, 18, \\dots$?",
+    "options": [
+      "$54$",
+      "$162$",
+      "$486$",
+      "$108$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $a_n = a r^{n-1}$ with $a = 2, r = 3, n = 5$.",
+    "explanation": "Here first term $a = 2$ and common ratio $r = \\frac{6}{2} = 3$. The $5$-th term is $a_5 = 2 \\times 3^{5-1} = 2 \\times 81 = 162$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_set_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "If $A = \\{1, 2, 3, 4\\}$ and $B = \\{3, 4, 5, 6\\}$, what is $A \\cap B$?",
+    "options": [
+      "$\\{1, 2, 3, 4, 5, 6\\}$",
+      "$\\{3, 4\\}$",
+      "$\\{1, 2\\}$",
+      "$\\{5, 6\\}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The intersection $A \\cap B$ consists of elements common to both $A$ and $B$.",
+    "explanation": "The elements present in both $A$ and $B$ are $3$ and $4$, so $A \\cap B = \\{3, 4\\}$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_stat_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "What is the variance of the data set $\\{2, 4, 6, 8, 10\\}$?",
+    "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$10$"
+    ],
+    "correctIndex": 2,
+    "hint": "First find the mean $\\bar{x} = 6$, then compute $\\sigma^2 = \\frac{1}{n}\\sum (x_i - \\bar{x})^2$.",
+    "explanation": "Mean $\\bar{x} = \\frac{2+4+6+8+10}{5} = 6$. Squared deviations from $6$ are $(-4)^2 + (-2)^2 + 0^2 + 2^2 + 4^2 = 16 + 4 + 0 + 4 + 16 = 40$. Variance $\\sigma^2 = \\frac{40}{5} = 8$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_sl_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "What is the perpendicular distance of the point $(3, -5)$ from the line $3x - 4y - 26 = 0$?",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{29}{5}$",
+      "$3$",
+      "$\\frac{7}{5}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}$.",
+    "explanation": "$d = \\frac{|3(3) - 4(-5) - 26|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|9 + 20 - 26|}{\\sqrt{9 + 16}} = \\frac{3}{5}$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_tf_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "What is the exact value of $\\sin 75^\\circ$?",
+    "options": [
+      "$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$",
+      "$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$",
+      "$\\frac{\\sqrt{3} + 1}{\\sqrt{2}}$",
+      "$\\frac{1}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Write $75^\\circ = 45^\\circ + 30^\\circ$ and use $\\sin(A + B) = \\sin A \\cos B + \\cos A \\sin B$.",
+    "explanation": "$\\sin 75^\\circ = \\sin(45^\\circ + 30^\\circ) = \\sin 45^\\circ \\cos 30^\\circ + \\cos 45^\\circ \\sin 30^\\circ = \\frac{1}{\\sqrt{2}} \\cdot \\frac{\\sqrt{3}}{2} + \\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{2} = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_gr_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "At what height $h$ above the Earth's surface (where $R_E$ is the Earth's radius) does the acceleration due to gravity drop to $\\frac{g}{4}$, where $g$ is its value on the surface?",
+    "options": [
+      "$\\frac{R_E}{2}$",
+      "$R_E$",
+      "$2R_E$",
+      "$4R_E$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $g(h) = \\frac{g}{(1 + h/R_E)^2}$.",
+    "explanation": "Setting $\\frac{g}{(1 + h/R_E)^2} = \\frac{g}{4}$ gives $(1 + h/R_E)^2 = 4 \\implies 1 + \\frac{h}{R_E} = 2 \\implies h = R_E$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_kt_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "How many degrees of freedom does a monatomic ideal gas molecule (such as Helium or Argon) possess?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "A monatomic molecule has only translational motion along the $x, y,$ and $z$ axes.",
+    "explanation": "A monatomic gas molecule has $3$ translational degrees of freedom (along three mutually perpendicular axes) and negligible rotational/vibrational energy at ordinary temperatures.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_lm_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to Newton's Second Law of Motion, the net external force acting on a body is directly proportional to the rate of change of its:",
+    "options": [
+      "Velocity",
+      "Linear momentum",
+      "Kinetic energy",
+      "Displacement"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{p}}{dt}$.",
+    "explanation": "Newton's Second Law states that the rate of change of linear momentum ($\\vec{p} = m\\vec{v}$) of a body is directly proportional to the applied net external force and takes place in the direction in which the force acts.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_mpf_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Bernoulli's principle for the steady, incompressible, non-viscous flow of a fluid along a streamline is a consequence of the conservation of:",
+    "options": [
+      "Linear momentum",
+      "Angular momentum",
+      "Energy",
+      "Mass only"
+    ],
+    "correctIndex": 2,
+    "hint": "It relates pressure energy, kinetic energy per unit volume, and gravitational potential energy per unit volume.",
+    "explanation": "Bernoulli's equation ($P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{constant}$) is derived from the work-energy theorem and expresses the conservation of mechanical energy for an ideal fluid in streamline flow.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_mps_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the SI unit of Young's modulus of elasticity ($Y$)?",
+    "options": [
+      "$\\text{N}\\cdot\\text{m}$",
+      "$\\text{N/m}^2$ (or Pascal, $\\text{Pa}$)",
+      "Dimensionless",
+      "$\\text{J/m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Young's modulus is the ratio of longitudinal stress to longitudinal strain, and strain is dimensionless.",
+    "explanation": "Since $Y = \\frac{\\text{Stress}}{\\text{Strain}}$ and strain has no units, Young's modulus has the same SI unit as stress and pressure: $\\text{N/m}^2$ or Pascal ($\\text{Pa}$).",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_mp_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "An object moves in a circular path of radius $r$ with constant speed $v$. What is the magnitude of its centripetal acceleration?",
+    "options": [
+      "$\\frac{v}{r}$",
+      "$\\frac{v^2}{r}$",
+      "$v^2 r$",
+      "$\\frac{v}{r^2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the dimensions: acceleration must have units of $\\text{m/s}^2$.",
+    "explanation": "In uniform circular motion, the centripetal acceleration is directed towards the centre of the circle and has magnitude $a_c = \\frac{v^2}{r} = \\omega^2 r$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_msl_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "A car starts from rest and accelerates uniformly at $2\\text{ m/s}^2$ for $5\\text{ s}$ along a straight road. What distance does it cover in this time?",
+    "options": [
+      "$10\\text{ m}$",
+      "$20\\text{ m}$",
+      "$25\\text{ m}$",
+      "$50\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $s = ut + \\frac{1}{2}at^2$ with $u = 0$.",
+    "explanation": "With $u = 0$, $a = 2\\text{ m/s}^2$, and $t = 5\\text{ s}$, the distance covered is $s = 0 + \\frac{1}{2}(2)(5)^2 = 25\\text{ m}$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_osc_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Where is the speed of a particle executing Simple Harmonic Motion (SHM) maximum?",
+    "options": [
+      "At the extreme positions ($x = \\pm A$)",
+      "At the mean (equilibrium) position ($x = 0$)",
+      "At $x = \\frac{A}{2}$",
+      "Its speed remains constant throughout the motion"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v = \\omega\\sqrt{A^2 - x^2}$.",
+    "explanation": "In SHM, speed is given by $v = \\omega\\sqrt{A^2 - x^2}$. It is maximum ($v_{\\max} = \\omega A$) at the mean position ($x = 0$) and zero at the extreme positions ($x = \\pm A$).",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_rot_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the moment of inertia of a uniform solid sphere of mass $M$ and radius $R$ about any diameter?",
+    "options": [
+      "$\\frac{1}{2}MR^2$",
+      "$\\frac{2}{5}MR^2$",
+      "$\\frac{2}{3}MR^2$",
+      "$MR^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\frac{2}{3}MR^2$ is for a thin hollow spherical shell; a solid sphere has mass concentrated closer to the axis.",
+    "explanation": "The moment of inertia of a uniform solid sphere of mass $M$ and radius $R$ about its diameter is $I = \\frac{2}{5}MR^2$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  }
+]

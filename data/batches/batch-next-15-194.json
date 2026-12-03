@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_phy_emi_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "A coil of self-inductance $L = 4\\text{ H}$ carries a steady current of $2\\text{ A}$. What is the magnetic energy stored in the coil?",
+    "options": [
+      "$4\\text{ J}$",
+      "$8\\text{ J}$",
+      "$16\\text{ J}$",
+      "$2\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $U = \\frac{1}{2} L I^2$.",
+    "explanation": "The magnetic energy stored in an inductor is $U = \\frac{1}{2} L I^2 = \\frac{1}{2} \\times 4 \\times 2^2 = 8\\text{ J}$.",
+    "source": "NEET-UG Physics Syllabus (Electromagnetic Induction)"
+  },
+  {
+    "id": "neet_phy_grav_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the ratio of escape velocity ($v_e$) to orbital velocity ($v_o$) for a satellite orbiting very close to the Earth's surface?",
+    "options": [
+      "$1 : \\sqrt{2}$",
+      "$\\sqrt{2} : 1$",
+      "$2 : 1$",
+      "$1 : 2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $v_e = \\sqrt{2gR}$ and $v_o = \\sqrt{gR}$.",
+    "explanation": "Near the Earth's surface, $v_e = \\sqrt{2gR}$ and $v_o = \\sqrt{gR}$. Therefore, $\\frac{v_e}{v_o} = \\frac{\\sqrt{2}}{1}$, or $\\sqrt{2} : 1$.",
+    "source": "NEET-UG Physics Syllabus (Gravitation)"
+  },
+  {
+    "id": "neet_phy_kin_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "A projectile is launched at an angle $\\theta$ to the horizontal. For what angle of projection is its horizontal range equal to its maximum height?",
+    "options": [
+      "$\\tan^{-1}(2)$",
+      "$\\tan^{-1}(4)$",
+      "$45^\\circ$",
+      "$60^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equate $R = \\frac{u^2 \\sin(2\\theta)}{g}$ and $H = \\frac{u^2 \\sin^2\\theta}{2g}$.",
+    "explanation": "Setting $R = H$ gives $\\frac{u^2 (2\\sin\\theta\\cos\\theta)}{g} = \\frac{u^2 \\sin^2\\theta}{2g} \\implies 4\\cos\\theta = \\sin\\theta \\implies \\tan\\theta = 4 \\implies \\theta = \\tan^{-1}(4)$.",
+    "source": "NEET-UG Physics Syllabus (Motion in a Plane)"
+  },
+  {
+    "id": "neet_phy_lom_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "A block of mass $5\\text{ kg}$ rests on a rough horizontal surface with coefficient of static friction $\\mu_s = 0.4$. Taking $g = 10\\text{ m/s}^2$, what is the maximum horizontal force that can be applied without moving the block?",
+    "options": [
+      "$10\\text{ N}$",
+      "$20\\text{ N}$",
+      "$25\\text{ N}$",
+      "$50\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Maximum static friction is $f_{\\max} = \\mu_s N = \\mu_s m g$.",
+    "explanation": "$f_{\\max} = \\mu_s m g = 0.4 \\times 5 \\times 10 = 20\\text{ N}$.",
+    "source": "NEET-UG Physics Syllabus (Laws of Motion)"
+  },
+  {
+    "id": "neet_phy_mecm_09",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Two long, straight, parallel conductors separated by a distance $d$ carry equal currents $I$ in the same direction. The magnetic force per unit length between them is:",
+    "options": [
+      "Repulsive, $\\frac{\\mu_0 I^2}{2\\pi d}$",
+      "Attractive, $\\frac{\\mu_0 I^2}{2\\pi d}$",
+      "Attractive, $\\frac{\\mu_0 I^2}{4\\pi d}$",
+      "Zero"
+    ],
+    "correctIndex": 1,
+    "hint": "Parallel currents in the same direction attract each other.",
+    "explanation": "Two parallel conductors carrying currents $I_1$ and $I_2$ in the same direction attract each other with a force per unit length $\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d} = \\frac{\\mu_0 I^2}{2\\pi d}$.",
+    "source": "NEET-UG Physics Syllabus (Moving Charges and Magnetism)"
+  },
+  {
+    "id": "neet_phy_mspr_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the moment of inertia of a uniform solid sphere of mass $M$ and radius $R$ about its diameter?",
+    "options": [
+      "$\\frac{2}{3} M R^2$",
+      "$\\frac{2}{5} M R^2$",
+      "$\\frac{1}{2} M R^2$",
+      "$\\frac{7}{5} M R^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare with a hollow spherical shell ($\\frac{2}{3}MR^2$); a solid sphere has more mass closer to the axis.",
+    "explanation": "The moment of inertia of a uniform solid sphere of mass $M$ and radius $R$ about any diameter is $I = \\frac{2}{5} M R^2$.",
+    "source": "NEET-UG Physics Syllabus (Rotational Motion)"
+  },
+  {
+    "id": "neet_phy_ow_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If the length of a simple pendulum is increased to $4$ times its original length, its time period becomes:",
+    "options": [
+      "Half",
+      "Double",
+      "Four times",
+      "Unchanged"
+    ],
+    "correctIndex": 1,
+    "hint": "Time period of a simple pendulum is $T = 2\\pi\\sqrt{\\frac{L}{g}}$.",
+    "explanation": "Since $T \\propto \\sqrt{L}$, increasing $L$ by a factor of $4$ increases the time period by a factor of $\\sqrt{4} = 2$ (double).",
+    "source": "NEET-UG Physics Syllabus (Oscillations)"
+  },
+  {
+    "id": "neet_phy_pbm_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the excess pressure inside a soap bubble of radius $R$ and surface tension $T$?",
+    "options": [
+      "$\\frac{T}{R}$",
+      "$\\frac{2T}{R}$",
+      "$\\frac{4T}{R}$",
+      "$\\frac{8T}{R}$"
+    ],
+    "correctIndex": 2,
+    "hint": "A soap bubble has two air-liquid surfaces (inner and outer), unlike a liquid drop.",
+    "explanation": "Because a soap bubble has two free surfaces, the excess pressure inside it is $\\Delta P = \\frac{4T}{R}$.",
+    "source": "NEET-UG Physics Syllabus (Mechanical Properties of Fluids)"
+  },
+  {
+    "id": "neet_phy_tkt_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the adiabatic index $\\gamma = \\frac{C_P}{C_V}$ for a monoatomic ideal gas?",
+    "options": [
+      "$\\frac{7}{5}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{9}{7}$"
+    ],
+    "correctIndex": 1,
+    "hint": "A monoatomic gas has $f = 3$ translational degrees of freedom, and $\\gamma = 1 + \\frac{2}{f}$.",
+    "explanation": "For a monoatomic ideal gas ($f = 3$), $C_V = \\frac{3}{2}R$ and $C_P = \\frac{5}{2}R$, giving $\\gamma = \\frac{C_P}{C_V} = \\frac{5}{3}$.",
+    "source": "NEET-UG Physics Syllabus (Kinetic Theory of Gases)"
+  },
+  {
+    "id": "neet_phy_um_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the dimensional formula of Planck's constant ($h$)?",
+    "options": [
+      "$[M^1 L^2 T^{-2}]$",
+      "$[M^1 L^2 T^{-1}]$",
+      "$[M^1 L^1 T^{-1}]$",
+      "$[M^1 L^3 T^{-2}]$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $E = h\\nu$, so $[h] = \\frac{[E]}{[\\nu]}$.",
+    "explanation": "Energy has dimensions $[M^1 L^2 T^{-2}]$ and frequency $\\nu$ has dimensions $[T^{-1}]$. Therefore, $[h] = \\frac{[M^1 L^2 T^{-2}]}{[T^{-1}]} = [M^1 L^2 T^{-1}]$.",
+    "source": "NEET-UG Physics Syllabus (Units and Measurements)"
+  },
+  {
+    "id": "neet_phy_wep_09",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "If the linear momentum of a body is increased by $50\\%$, by what percentage does its kinetic energy increase?",
+    "options": [
+      "$50\\%$",
+      "$100\\%$",
+      "$125\\%$",
+      "$225\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $K = \\frac{p^2}{2m}$.",
+    "explanation": "Since $K = \\frac{p^2}{2m} \\propto p^2$, when $p' = 1.5p$, $K' = (1.5)^2 K = 2.25 K$. Thus, the percentage increase is $(2.25 - 1) \\times 100\\% = 125\\%$.",
+    "source": "NEET-UG Physics Syllabus (Work, Energy and Power)"
+  },
+  {
+    "id": "ssc_eng_apdi_09",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Select the correct passive form of the given sentence: 'Who wrote this novel?'",
+    "options": [
+      "By whom was this novel written?",
+      "By whom this novel was written?",
+      "By whom was this novel wrote?",
+      "By whom is this novel being written?"
+    ],
+    "correctIndex": 0,
+    "hint": "Interrogative sentences starting with 'Who' in simple past change to 'By whom + was/were + subject + V3?'.",
+    "explanation": "In passive voice, 'Who' becomes 'By whom', followed by the auxiliary verb 'was' before the subject 'this novel' and the past participle 'written': 'By whom was this novel written?'",
+    "source": "SSC-CGL English Comprehension (Active-Passive Voice)"
+  },
+  {
+    "id": "ssc_eng_essi_09",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 40,
+    "question": "Identify the segment in the sentence that contains a grammatical error: 'Scarcely had he reached the station / when the train / had left the platform.'",
+    "options": [
+      "Scarcely had he reached the station",
+      "when the train",
+      "had left the platform",
+      "No error"
+    ],
+    "correctIndex": 2,
+    "hint": "When two past actions happen in sequence with 'Scarcely...when', the second clause uses the simple past tense.",
+    "explanation": "'Scarcely had + subject + V3 ... when + subject + V2' is the correct correlative structure. Thus, 'had left the platform' should be 'left the platform'.",
+    "source": "SSC-CGL English Comprehension (Error Spotting)"
+  },
+  {
+    "id": "ssc_eng_ioc_09",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Select the most appropriate one-word substitution for: 'A person who can use both hands equally well.'",
+    "options": [
+      "Ambivert",
+      "Ambidextrous",
+      "Altruist",
+      "Atheist"
+    ],
+    "correctIndex": 1,
+    "hint": "The root 'ambi-' means 'both' and 'dexter' refers to 'right/skillful hand'.",
+    "explanation": "'Ambidextrous' refers to someone able to use both hands with equal skill. ('Ambivert' has both introvert and extrovert traits; 'Altruist' is selfless; 'Atheist' does not believe in God.)",
+    "source": "SSC-CGL English Comprehension (One-Word Substitution)"
+  },
+  {
+    "id": "ssc_ga_gs_09",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Deficiency of which vitamin causes night blindness (nyctalopia)?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B1",
+      "Vitamin C",
+      "Vitamin D"
+    ],
+    "correctIndex": 0,
+    "hint": "This fat-soluble vitamin is essential for producing rhodopsin in the retina.",
+    "explanation": "Vitamin A (retinol) deficiency impairs rhodopsin synthesis in the retina, leading to night blindness (nyctalopia).",
+    "source": "SSC-CGL General Awareness (General Science)"
+  }
+]

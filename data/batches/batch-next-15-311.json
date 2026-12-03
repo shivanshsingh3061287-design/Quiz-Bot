@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc-qa-as-311-01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "If $x + \\frac{1}{x} = 4$, find the value of $x^3 + \\frac{1}{x^3}$.",
+    "options": [
+      "48",
+      "52",
+      "60",
+      "64"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the algebraic identity $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$.",
+    "explanation": "Let $a = x$ and $b = \\frac{1}{x}$ so that $ab = 1$.\\n$$x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right) = 4^3 - 3(4) = 64 - 12 = 52.$$",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-di-311-02",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In a pie chart representing a total monthly expenditure of ₹$72{,}000$, a sector with a central angle of $60^\\circ$ corresponds to an expenditure of ₹$12{,}000$.\\n**Statement-II:** A sector of $60^\\circ$ represents $\\frac{1}{6}$ of the total data represented by the pie chart.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the central angle $60^\\circ$ by $360^\\circ$ to find the fraction of the total.",
+    "explanation": "A full circle is $360^\\circ$, so $60^\\circ$ represents $\\frac{60}{360} = \\frac{1}{6}$ of the total (Statement-II is true).\\n$\\frac{1}{6}$ of ₹$72{,}000$ equals ₹$12{,}000$ (Statement-I is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-gm-311-03",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (3D solid) with List-II (Volume formula, where $r$ is radius, $h$ is height, and $a$ is edge length):\\n\\n**List-I**\\n(P) Right circular cylinder\\n(Q) Right circular cone\\n(R) Sphere\\n(S) Cube\\n\\n**List-II**\\n(1) $\\frac{4}{3}\\pi r^3$\\n(2) $a^3$\\n(3) $\\pi r^2 h$\\n(4) $\\frac{1}{3}\\pi r^2 h$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the standard mensuration volume formulas for cylinder, cone, sphere, and cube.",
+    "explanation": "(P) Cylinder volume $= \\pi r^2 h$ $\\rightarrow$ (3).\\n(Q) Cone volume $= \\frac{1}{3}\\pi r^2 h$ $\\rightarrow$ (4).\\n(R) Sphere volume $= \\frac{4}{3}\\pi r^3$ $\\rightarrow$ (1).\\n(S) Cube volume $= a^3$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-nss-311-04",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A positive integer $N$ leaves a remainder of $29$ when divided by $56$. What will be the remainder when $N$ is divided by $8$?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "correctIndex": 2,
+    "hint": "Since $56$ is divisible by $8$, divide the remainder $29$ by $8$.",
+    "explanation": "Write $N = 56k + 29$ for some integer $k$.\\nSince $56 = 8 \\times 7$, $N = 8(7k) + 8(3) + 5 = 8(7k + 3) + 5$.\\nThus, dividing $N$ by $8$ leaves remainder $5$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-ppl-311-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A shopkeeper marks an article $40\\%$ above its cost price and allows a discount of $25\\%$ on the marked price. Find his net profit percentage.",
+    "options": [
+      "5%",
+      "10%",
+      "15%",
+      "12.5%"
+    ],
+    "correctIndex": 0,
+    "hint": "Assume $\\text{CP} = 100$, compute $\\text{MP} = 140$, then apply the $25\\%$ discount.",
+    "explanation": "Let cost price $\\text{CP} = 100$.\\nMarked price $\\text{MP} = 100 + 40 = 140$.\\nSelling price $\\text{SP} = 140 \\times \\left(1 - \\frac{25}{100}\\right) = 140 \\times 0.75 = 105$.\\nNet profit $= \\frac{105 - 100}{100} \\times 100\\% = 5\\%$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-rmp-311-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** If partner $A$ invests ₹$20{,}000$ for $6$ months and partner $B$ invests ₹$15{,}000$ for $8$ months in a business, they share the profit in the ratio $1 : 1$.\\n**Reason (R):** In a partnership, profit is shared in the ratio of the products of each partner's capital and the duration of investment.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $20{,}000 \\times 6$ and $15{,}000 \\times 8$.",
+    "explanation": "Ratio of profit shares $= (20{,}000 \\times 6) : (15{,}000 \\times 8) = 120{,}000 : 120{,}000 = 1 : 1$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-sci-311-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Investment details) with List-II (Interest earned):\\n\\n**List-I**\\n(P) SI on ₹$1{,}000$ at $10\\%$ p.a. for $2$ years\\n(Q) CI on ₹$1{,}000$ at $10\\%$ p.a. compounded annually for $2$ years\\n(R) SI on ₹$2{,}000$ at $5\\%$ p.a. for $3$ years\\n(S) CI on ₹$2{,}000$ at $10\\%$ p.a. compounded annually for $2$ years\\n\\n**List-II**\\n(1) ₹$300$\\n(2) ₹$420$\\n(3) ₹$200$\\n(4) ₹$210$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\text{SI} = \\frac{PRT}{100}$ and $\\text{CI} = P\\left[(1 + \\frac{R}{100})^T - 1\\right]$.",
+    "explanation": "(P) $\\text{SI} = \\frac{1000 \\times 10 \\times 2}{100} = ₹200$ $\\rightarrow$ (3).\\n(Q) $\\text{CI} = 1000[(1.1)^2 - 1] = ₹210$ $\\rightarrow$ (4).\\n(R) $\\text{SI} = \\frac{2000 \\times 5 \\times 3}{100} = ₹300$ $\\rightarrow$ (1).\\n(S) $\\text{CI} = 2000[(1.1)^2 - 1] = ₹420$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tw-311-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Pipe $A$ can fill a cistern in $12$ hours, Pipe $B$ can fill it in $15$ hours, and Pipe $C$ can empty the full cistern in $20$ hours. If all three pipes are opened simultaneously into an empty cistern, in how many hours will the cistern be completely full?",
+    "options": [
+      "8 hours",
+      "10 hours",
+      "12 hours",
+      "15 hours"
+    ],
+    "correctIndex": 1,
+    "hint": "Take the LCM of $12, 15, 20$ as the total capacity of the cistern.",
+    "explanation": "Let total capacity $= \\text{LCM}(12, 15, 20) = 60$ units.\\nRates: $A = +5$ units/h, $B = +4$ units/h, $C = -3$ units/h.\\nCombined rate $= 5 + 4 - 3 = 6$ units/h.\\nTime to fill $= \\frac{60}{6} = 10$ hours.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tsd-311-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A train $150\\text{ m}$ long passes a stationary pole in $10\\text{ seconds}$. How long will it take to cross a platform $300\\text{ m}$ long at the same speed?",
+    "options": [
+      "20 seconds",
+      "25 seconds",
+      "30 seconds",
+      "35 seconds"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the speed from passing the pole, then divide total distance ($L_{\\text{train}} + L_{\\text{platform}}$) by the speed.",
+    "explanation": "Speed of the train $= \\frac{150\\text{ m}}{10\\text{ s}} = 15\\text{ m/s}$.\\nTotal distance to cross the platform $= 150 + 300 = 450\\text{ m}$.\\nTime required $= \\frac{450}{15} = 30\\text{ seconds}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-th-311-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** If $\\sec\\theta + \\tan\\theta = 5$, then $\\sec\\theta - \\tan\\theta = \\frac{1}{5}$.\\n**Reason (R):** By the trigonometric identity $\\sec^2\\theta - \\tan^2\\theta = 1$, we have $(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = 1$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Factorise $\\sec^2\\theta - \\tan^2\\theta = 1$ as a difference of squares.",
+    "explanation": "Since $\\sec^2\\theta - \\tan^2\\theta = 1$, $(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = 1$. Substituting $\\sec\\theta + \\tan\\theta = 5$ gives $\\sec\\theta - \\tan\\theta = \\frac{1}{5}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-bndi-311-11",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Match List-I (Counting / Number theory problem) with List-II (Result):\\n\\n**List-I**\\n(P) Number of ways $4$ distinct books can be arranged on a shelf\\n(Q) Total handshakes if $6$ persons shake hands with each other once\\n(R) Remainder when $2^{10}$ is divided by $7$\\n(S) Unit digit of $7^{25}$\\n\\n**List-II**\\n(1) $2$\\n(2) $7$\\n(3) $24$\\n(4) $15$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $4!$, $\\binom{6}{2}$, $2^3 \\equiv 1 \\pmod{7}$, and the cyclicity $4$ of powers of $7$.",
+    "explanation": "(P) $4! = 24$ $\\rightarrow$ (3).\\n(Q) $\\binom{6}{2} = \\frac{6 \\times 5}{2} = 15$ $\\rightarrow$ (4).\\n(R) $2^{10} = (2^3)^3 \\cdot 2 = 8^3 \\cdot 2 \\equiv 1^3 \\cdot 2 = 2 \\pmod{7}$ $\\rightarrow$ (1).\\n(S) $25 \\equiv 1 \\pmod{4}$, so the unit digit of $7^{25}$ matches $7^1$, which is $7$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-clr-311-12",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Logical reasoning term) with List-II (Correct definition):\\n\\n**List-I**\\n(P) Deductive validity\\n(Q) Necessary condition\\n(R) Sufficient condition\\n(S) Implicit assumption\\n\\n**List-II**\\n(1) A condition whose presence guarantees the occurrence of an event\\n(2) An unstated premise required for the argument's conclusion to hold\\n(3) If the premises are true, the conclusion must necessarily be true\\n(4) A condition without which the event cannot occur",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish between necessary vs sufficient conditions and explicit premises vs implicit assumptions.",
+    "explanation": "(P) Deductive validity means true premises guarantee a true conclusion $\\rightarrow$ (3).\\n(Q) A necessary condition must be present for the event to occur $\\rightarrow$ (4).\\n(R) A sufficient condition guarantees the event $\\rightarrow$ (1).\\n(S) An implicit assumption is an unstated premise needed for the conclusion $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-amac-311-13",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** While both Ajanta and Ellora feature rock-cut caves carved into basalt cliffs in Maharashtra, Ajanta is exclusively associated with Buddhism.\\n**Reason (R):** Ellora contains rock-cut monuments belonging to Buddhism, Hinduism, and Jainism, whereas Ajanta caves depict Buddhist Jataka tales and the life of the Buddha.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the religious affiliations of the Ajanta and Ellora cave complexes.",
+    "explanation": "Ajanta (29 caves) is entirely Buddhist (Theravada and Mahayana phases, famous for Jataka paintings), whereas Ellora (34 caves) showcases Buddhist, Hindu (including the Kailasa temple), and Jain monuments side by side. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ce-311-14",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (International Organisation) with List-II (Headquarters / Secretariat):\\n\\n**List-I**\\n(P) Association of Southeast Asian Nations (ASEAN)\\n(Q) World Trade Organization (WTO)\\n(R) International Atomic Energy Agency (IAEA)\\n(S) Food and Agriculture Organization (FAO)\\n\\n**List-II**\\n(1) Vienna\\n(2) Rome\\n(3) Jakarta\\n(4) Geneva",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the headquarters of ASEAN, WTO, IAEA, and FAO.",
+    "explanation": "(P) ASEAN Secretariat $\\rightarrow$ Jakarta (3).\\n(Q) WTO $\\rightarrow$ Geneva (4).\\n(R) IAEA $\\rightarrow$ Vienna (1).\\n(S) FAO $\\rightarrow$ Rome (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ge-311-15",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A protected wetland in Rajasthan is designated as both a UNESCO World Heritage Site and a Ramsar Wetland of International Importance. Located at the confluence of the Gambhir and Banganga rivers, it is renowned for hosting thousands of migratory waterfowl every winter. Identify this National Park.",
+    "options": [
+      "Ranthambore National Park",
+      "Keoladeo National Park",
+      "Sariska National Park",
+      "Desert National Park"
+    ],
+    "correctIndex": 1,
+    "hint": "It is located in Bharatpur, Rajasthan, and was formerly known as Bharatpur Bird Sanctuary.",
+    "explanation": "Keoladeo National Park (Bharatpur, Rajasthan) lies at the confluence of the Gambhir and Banganga rivers, is a UNESCO World Heritage Site and a Ramsar site, and is one of India's premier migratory bird sanctuaries.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  }
+]

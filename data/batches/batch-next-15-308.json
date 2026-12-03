@@ -1,0 +1,317 @@
+[
+  {
+    "id": "nu-bio-ppg-308-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "During aerobic respiration, how many ATP molecules are synthesised from the complete oxidation of $2$ molecules of pyruvic acid in the mitochondrial matrix and electron transport system (taking $1\\text{ NADH} = 3\\text{ ATP}$ and $1\\text{ FADH}_2 = 2\\text{ ATP}$)?",
+    "options": [
+      "15 ATP",
+      "24 ATP",
+      "30 ATP",
+      "38 ATP"
+    ],
+    "correctIndex": 2,
+    "hint": "Count the NADH, FADH$_2$, and GTP produced per pyruvate in the link reaction and Krebs cycle, then multiply by $2$.",
+    "explanation": "For each molecule of pyruvic acid:\\n- Link reaction: $1\\text{ NADH} = 3\\text{ ATP}$.\\n- Krebs cycle: $3\\text{ NADH} = 9\\text{ ATP}$, $1\\text{ FADH}_2 = 2\\text{ ATP}$, and $1\\text{ GTP (ATP)} = 1\\text{ ATP}$.\\nTotal per pyruvate $= 3 + 9 + 2 + 1 = 15\\text{ ATP}$.\\nTherefore, for $2$ molecules of pyruvic acid $= 2 \\times 15 = 30\\text{ ATP}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-rep-308-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In angiosperms, the primary endosperm nucleus (PEN) is triploid ($3n$) because it is formed by triple fusion of one male gamete with two polar nuclei.\\n**Statement-II:** In tender coconut, the coconut water represents cellular endosperm, whereas the surrounding white kernel represents free-nuclear endosperm.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall which part of the coconut is free-nuclear endosperm and which is cellular.",
+    "explanation": "Statement-I is true: fusion of a haploid male gamete ($n$) with two haploid polar nuclei ($n + n$) forms the triploid primary endosperm nucleus ($3n$).\\nStatement-II is false because coconut water is free-nuclear endosperm (made of thousands of nuclei), while the surrounding white kernel is the cellular endosperm.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-soap-308-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Match List-I with List-II:\\n\\n**List-I**\\n(P) Collenchyma\\n(Q) Sclereids\\n(R) Companion cells\\n(S) Guard cells\\n\\n**List-II**\\n(1) Specialised parenchymatous cells maintaining pressure gradient in sieve tubes\\n(2) Regulate opening and closing of stomata\\n(3) Living mechanical tissue with corners thickened by cellulose, hemicellulose, and pectin\\n(4) Dead, highly thickened lignified cells found in fruit walls of nuts and pulp of guava",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Match each plant tissue or cell type with its NCERT anatomical description.",
+    "explanation": "(P) Collenchyma is a living mechanical tissue with pectin/cellulose/hemicellulose thickenings at corners $\\rightarrow$ (3).\\n(Q) Sclereids are dead lignified sclerenchyma cells in nut shells and guava pulp $\\rightarrow$ (4).\\n(R) Companion cells maintain the pressure gradient in phloem sieve tubes $\\rightarrow$ (1).\\n(S) Guard cells regulate stomatal opening and closing $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-bpc-308-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "An aqueous solution of an unknown disaccharide $X$ gives a silver mirror with Tollens' reagent and a brick-red precipitate with Fehling's solution. On acid hydrolysis, $X$ yields an equimolar mixture of $\\text{D}$-glucose and $\\text{D}$-galactose. Identify $X$ and the reason for its reducing behaviour.",
+    "options": [
+      "Lactose; it is a reducing sugar with a free hemiacetal group at C-1 of glucose",
+      "Sucrose; it is a reducing sugar with a free hemiacetal group",
+      "Maltose; it yields $\\text{D}$-glucose and $\\text{D}$-galactose on hydrolysis",
+      "Lactose; it is a non-reducing sugar"
+    ],
+    "correctIndex": 0,
+    "hint": "Which disaccharide is composed of galactose and glucose and retains a free anomeric carbon?",
+    "explanation": "Lactose is a disaccharide formed by a $\\beta$-1,4 glycosidic linkage between C-1 of $\\beta$-$\\text{D}$-galactose and C-4 of $\\beta$-$\\text{D}$-glucose. Since C-1 of the glucose unit remains free as a hemiacetal, lactose is a reducing sugar and gives positive Tollens' and Fehling's tests.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-cb-308-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Using Molecular Orbital Theory (MOT), arrange $\\text{O}_2^+$, $\\text{O}_2$, $\\text{O}_2^-$, and $\\text{O}_2^{2-}$ in increasing order of bond order and identify which species is diamagnetic.",
+    "options": [
+      "$\\text{O}_2^+ < \\text{O}_2 < \\text{O}_2^- < \\text{O}_2^{2-}$; $\\text{O}_2^+$ is diamagnetic",
+      "$\\text{O}_2^{2-} < \\text{O}_2^- < \\text{O}_2 < \\text{O}_2^+$; $\\text{O}_2^{2-}$ is diamagnetic",
+      "$\\text{O}_2^{2-} < \\text{O}_2^- < \\text{O}_2 < \\text{O}_2^+$; $\\text{O}_2$ is diamagnetic",
+      "$\\text{O}_2^- < \\text{O}_2^{2-} < \\text{O}_2 < \\text{O}_2^+$; $\\text{O}_2^{2-}$ is diamagnetic"
+    ],
+    "correctIndex": 1,
+    "hint": "Removing electrons from $\\pi^*$ antibonding orbitals increases bond order, while adding electrons to $\\pi^*$ decreases bond order.",
+    "explanation": "In $\\text{O}_2$ ($16\\ e^-$), bond order $= 2.0$ with two unpaired electrons in $\\pi^*_{2p_x}, \\pi^*_{2p_y}$ (paramagnetic).\\n- $\\text{O}_2^+$ ($15\\ e^-$): BO $= 2.5$ (1 unpaired $e^-$, paramagnetic).\\n- $\\text{O}_2^-$ ($17\\ e^-$): BO $= 1.5$ (1 unpaired $e^-$, paramagnetic).\\n- $\\text{O}_2^{2-}$ ($18\\ e^-$): BO $= 1.0$ (all $\\pi^*$ orbitals paired, diamagnetic).\\nIncreasing bond order: $\\text{O}_2^{2-} < \\text{O}_2^- < \\text{O}_2 < \\text{O}_2^+$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-ck-308-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** For a first-order reaction, the half-life ($t_{1/2}$) is independent of the initial concentration of the reactant.\\n**Reason (R):** For a first-order reaction, $t_{1/2} = \\frac{\\ln 2}{k} = \\frac{0.693}{k}$, where $k$ is the rate constant.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the integrated rate law for a first-order reaction at $[R] = [R]_0 / 2$.",
+    "explanation": "From the first-order integrated rate law $k = \\frac{2.303}{t}\\log_{10}\\frac{[R]_0}{[R]}$, substituting $[R] = \\frac{[R]_0}{2}$ gives $t_{1/2} = \\frac{0.693}{k}$, which contains no $[R]_0$ term. Thus both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-ct-308-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** For a process to be spontaneous at constant temperature and pressure, the Gibbs free energy change $\\Delta G$ must be negative ($\\Delta G < 0$).\\n**Reason (R):** At constant $T$ and $P$, $\\Delta G = -T\\,\\Delta S_{\\text{total}}$, and by the second law of thermodynamics, a spontaneous process has $\\Delta S_{\\text{total}} > 0$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate $\\Delta G_{\\text{sys}} = \\Delta H_{\\text{sys}} - T\\Delta S_{\\text{sys}}$ to $\\Delta S_{\\text{total}} = \\Delta S_{\\text{sys}} + \\Delta S_{\\text{surr}}$.",
+    "explanation": "At constant $T$ and $P$, $\\Delta S_{\\text{surr}} = -\\frac{\\Delta H_{\\text{sys}}}{T}$, so $\\Delta S_{\\text{total}} = \\Delta S_{\\text{sys}} - \\frac{\\Delta H_{\\text{sys}}}{T} = -\\frac{\\Delta G}{T}$, i.e., $\\Delta G = -T\\,\\Delta S_{\\text{total}}$. Since $\\Delta S_{\\text{total}} > 0$ for any spontaneous process, $\\Delta G < 0$. Both (A) and (R) are true and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-cc-308-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Match List-I (Complex ion) with List-II (Hybridisation and magnetic behaviour):\\n\\n**List-I**\\n(P) $[\\text{Ni(CN)}_4]^{2-}$\\n(Q) $[\\text{NiCl}_4]^{2-}$\\n(R) $[\\text{Fe(CN)}_6]^{4-}$\\n(S) $[\\text{FeF}_6]^{3-}$\\n\\n**List-II**\\n(1) $sp^3$, paramagnetic ($2$ unpaired $e^-$)\\n(2) $sp^3d^2$, paramagnetic ($5$ unpaired $e^-$)\\n(3) $dsp^2$, diamagnetic ($0$ unpaired $e^-$)\\n(4) $d^2sp^3$, diamagnetic ($0$ unpaired $e^-$)",
+    "options": [
+      "P-3, Q-1, R-4, S-2",
+      "P-1, Q-3, R-4, S-2",
+      "P-3, Q-1, R-2, S-4",
+      "P-4, Q-1, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "$\text{CN}^-$ is a strong-field ligand causing pairing, whereas $\\text{Cl}^-$ and $\\text{F}^-$ are weak-field ligands.",
+    "explanation": "(P) $[\\text{Ni(CN)}_4]^{2-}$: $\\text{Ni}^{2+}$ ($d^8$) with strong-field $\\text{CN}^-$ pairs up to give $dsp^2$, diamagnetic ($0$ unpaired $e^-$) $\\rightarrow$ (3).\\n(Q) $[\\text{NiCl}_4]^{2-}$: $\\text{Ni}^{2+}$ ($d^8$) with weak-field $\\text{Cl}^-$ gives $sp^3$, paramagnetic ($2$ unpaired $e^-$) $\\rightarrow$ (1).\\n(R) $[\\text{Fe(CN)}_6]^{4-}$: $\\text{Fe}^{2+}$ ($d^6$) with strong-field $\\text{CN}^-$ gives $d^2sp^3$, diamagnetic ($0$ unpaired $e^-$) $\\rightarrow$ (4).\\n(S) $[\\text{FeF}_6]^{3-}$: $\\text{Fe}^{3+}$ ($d^5$) with weak-field $\\text{F}^-$ gives $sp^3d^2$, paramagnetic ($5$ unpaired $e^-$) $\\rightarrow$ (2).\\nThus P-3, Q-1, R-4, S-2.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-hon-308-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "An aromatic primary amine $A$ ($\\text{C}_6\\text{H}_7\\text{N}$) is treated with $\\text{NaNO}_2 + \\text{HCl}$ at $273\\text{–}278\\text{ K}$ to form a diazonium salt $B$. When $B$ is warmed with $\\text{Cu}_2\\text{Cl}_2/\\text{HCl}$ (Sandmeyer reaction), it gives compound $C$. Identify $A$, $B$, and $C$ respectively.",
+    "options": [
+      "Aniline, Benzenediazonium chloride, Chlorobenzene",
+      "Aniline, Nitrobenzene, Chlorobenzene",
+      "Benzylamine, Benzenediazonium chloride, Chlorobenzene",
+      "Aniline, Benzenediazonium chloride, Phenol"
+    ],
+    "correctIndex": 0,
+    "hint": "Diazotisation of $\\text{C}_6\\text{H}_5\\text{NH}_2$ followed by Sandmeyer reaction replaces $-\\text{N}_2^+\\text{Cl}^-$ with $-\\text{Cl}$.",
+    "explanation": "The aromatic primary amine with formula $\\text{C}_6\\text{H}_7\\text{N}$ is aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$, $A$). With $\\text{NaNO}_2 + \\text{HCl}$ at $273\\text{–}278\\text{ K}$, it undergoes diazotisation to form benzenediazonium chloride ($\\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$, $B$). Warming $B$ with $\\text{Cu}_2\\text{Cl}_2/\\text{HCl}$ gives chlorobenzene ($\\text{C}_6\\text{H}_5\\text{Cl}$, $C$).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-ocph-308-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "When propene ($\\text{CH}_3\\text{–CH=CH}_2$) reacts with $\\text{HBr}$ in the presence of benzoyl peroxide (Kharasch effect), identify the major product and the reactive intermediate formed during the rate-determining propagation step.",
+    "options": [
+      "1-Bromopropane via a secondary free radical intermediate",
+      "2-Bromopropane via a secondary carbocation intermediate",
+      "1-Bromopropane via a primary carbocation intermediate",
+      "2-Bromopropane via a primary free radical intermediate"
+    ],
+    "correctIndex": 0,
+    "hint": "Peroxide-initiated addition of $\\text{HBr}$ proceeds via a free-radical mechanism yielding anti-Markovnikov orientation.",
+    "explanation": "In the presence of benzoyl peroxide, $\\text{Br}^\\cdot$ adds to the terminal carbon of propene to generate the more stable secondary carbon radical $\\text{CH}_3\\text{–}\\dot{\\text{C}}\\text{H–CH}_2\\text{Br}$, which then abstracts $\\text{H}^\\cdot$ from $\\text{HBr}$ to form 1-bromopropane as the major product.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-pdf-308-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Calculate the spin-only magnetic moment (in BM) of $\\text{Mn}^{2+}$ ($Z = 25$) and $\\text{Cr}^{3+}$ ($Z = 24$) respectively.",
+    "options": [
+      "$5.92\\text{ BM}$ and $3.87\\text{ BM}$",
+      "$4.90\\text{ BM}$ and $3.87\\text{ BM}$",
+      "$5.92\\text{ BM}$ and $2.83\\text{ BM}$",
+      "$3.87\\text{ BM}$ and $5.92\\text{ BM}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\mu = \\sqrt{n(n+2)}\\text{ BM}$, where $n$ is the number of unpaired electrons.",
+    "explanation": "$\\text{Mn}^{2+}$ ($Z = 25$) has configuration $[\\text{Ar}]\\,3d^5$ ($n = 5$ unpaired electrons): $\\mu = \\sqrt{5(5+2)} = \\sqrt{35} \\approx 5.92\\text{ BM}$.\\n$\\text{Cr}^{3+}$ ($Z = 24$) has configuration $[\\text{Ar}]\\,3d^3$ ($n = 3$ unpaired electrons): $\\mu = \\sqrt{3(3+2)} = \\sqrt{15} \\approx 3.87\\text{ BM}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-rre-308-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "For the Daniell cell $\\text{Zn}(s) \\mid \\text{Zn}^{2+}(0.1\\text{ M}) \\parallel \\text{Cu}^{2+}(0.1\\text{ M}) \\mid \\text{Cu}(s)$ at $298\\text{ K}$, given $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$ and $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0.34\\text{ V}$, calculate the cell EMF ($E_{\\text{cell}}$).",
+    "options": [
+      "$0.42\\text{ V}$",
+      "$1.10\\text{ V}$",
+      "$1.04\\text{ V}$",
+      "$1.16\\text{ V}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$ and apply the Nernst equation with $Q = \\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}$.",
+    "explanation": "$E^\\circ_{\\text{cell}} = 0.34 - (-0.76) = 1.10\\text{ V}$.\\nFor the cell reaction $\\text{Zn} + \\text{Cu}^{2+} \\rightarrow \\text{Zn}^{2+} + \\text{Cu}$, $Q = \\frac{0.1}{0.1} = 1$, so $\\log_{10} Q = 0$.\\nHence $E_{\\text{cell}} = E^\\circ_{\\text{cell}} - \\frac{0.059}{2}\\log_{10}(1) = 1.10\\text{ V}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-se-308-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** According to Henry's law, the solubility of a gas in a liquid decreases with an increase in temperature at constant pressure.\\n**Statement-II:** Dissolution of a gas in a liquid is generally an exothermic process ($\\Delta H < 0$), so by Le Chatelier's principle, increasing temperature shifts the equilibrium towards the undissolved gas.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider the sign of $\\Delta H$ for gas dissolution and the effect of temperature on $K_H$.",
+    "explanation": "Dissolution of a gas in a liquid is exothermic ($\\Delta H < 0$). By Le Chatelier's principle, increasing temperature opposes the exothermic forward process, increasing $K_H$ and lowering gas solubility. Thus both Statement-I and Statement-II are true.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-sbcc-308-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Molality ($m$) of a solution is independent of temperature, whereas molarity ($M$) changes with temperature.\\n**Reason (R):** Molality is defined as the number of moles of solute per kilogram of solvent (mass-based), whereas molarity depends on the volume of the solution, which varies with temperature.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the denominators in the definitions of molality and molarity.",
+    "explanation": "Mass does not change with temperature, so molality ($\\text{mol solute / kg solvent}$) is temperature-independent. Volume expands or contracts with temperature, so molarity ($\\text{mol solute / L solution}$) is temperature-dependent. Both (A) and (R) are true and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-sa-308-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "For a $3d$ orbital of a hydrogen-like atom, determine the number of radial nodes, angular (planar) nodes, and total nodes respectively.",
+    "options": [
+      "$0$ radial, $2$ angular, $2$ total",
+      "$1$ radial, $1$ angular, $2$ total",
+      "$2$ radial, $0$ angular, $2$ total",
+      "$0$ radial, $3$ angular, $3$ total"
+    ],
+    "correctIndex": 0,
+    "hint": "For an orbital with quantum numbers $(n, l)$, radial nodes $= n - l - 1$, angular nodes $= l$, and total nodes $= n - 1$.",
+    "explanation": "For a $3d$ orbital, $n = 3$ and $l = 2$.\\n- Radial nodes $= n - l - 1 = 3 - 2 - 1 = 0$.\\n- Angular nodes $= l = 2$.\\n- Total nodes $= n - 1 = 2$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_eng_vis_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In Kalki's *The Tiger King*, the Maharaja's obsessive campaign to kill one hundred tigers in order to defy an astrological prophecy ends in a cruel twist of dramatic irony.\\nReason (R): Having unknowingly missed the hundredth tiger, the King later dies from an infection caused by a tiny sliver on a poorly carved wooden toy tiger bought for his son's birthday.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how the hundredth tiger actually escaped the Maharaja's bullet and how the wooden toy proved fatal.",
+    "explanation": "The Maharaja believed he had killed the hundredth tiger (though his hunters actually shot it after he missed), and irony struck when a wooden toy tiger—the symbolic hundredth tiger—inflicted the fatal septic wound. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 English Core — Vistas: The Tiger King)"
+  },
+  {
+    "id": "cbse12_math_aod_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements on derivatives:\\nStatement I: The function $f(x) = x^3 - 3x^2 + 3x - 10$ is increasing on $\\mathbb{R}$ because $f'(x) = 3(x - 1)^2 \\ge 0$ for all $x \\in \\mathbb{R}$.\\nStatement II: For a total revenue function $R(x) = 3x^2 + 36x + 5$, the marginal revenue $\\text{MR} = \\frac{dR}{dx}$ at $x = 15$ is $126$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $f'(x) = 3x^2 - 6x + 3$ and $\\text{MR}(15) = 6(15) + 36$.",
+    "explanation": "Both statements are true. $f'(x) = 3(x^2 - 2x + 1) = 3(x - 1)^2 \\ge 0$ on $\\mathbb{R}$, so $f$ is increasing. For $R(x) = 3x^2 + 36x + 5$, $\\text{MR}(x) = 6x + 36 \\implies \\text{MR}(15) = 90 + 36 = 126$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Application of Derivatives)"
+  },
+  {
+    "id": "cbse12_math_aoi_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Bounded Plane Region) with List II (Exact Area):\\nList I:\\n(A) Region bounded by $y = x$, the $x$-axis, $x = 0$, and $x = 4$\\n(B) Complete circle $x^2 + y^2 = 9$\\n(C) Region under $y = \\sin x$ from $x = 0$ to $x = \\pi$\\n(D) Region bounded by $y^2 = 4x$ and the line $x = 1$\\n\\nList II:\\n(I) $9\\pi\\text{ sq. units}$\\n(II) $\\frac{8}{3}\\text{ sq. units}$\\n(III) $8\\text{ sq. units}$\\n(IV) $2\\text{ sq. units}$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $\\int_0^4 x\\,dx$, $\\pi r^2$, $\\int_0^\\pi \\sin x\\,dx$, and $2\\int_0^1 2\\sqrt{x}\\,dx$.",
+    "explanation": "(A) $\\int_0^4 x\\,dx = 8$ (III); (B) $\\pi(3)^2 = 9\\pi$ (I); (C) $[-\\cos x]_0^\\pi = 2$ (IV); and (D) $4\\left[\\frac{2}{3}x^{3/2}\\right]_0^1 = \\frac{8}{3}$ (II).",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Application of Integrals)"
+  },
+  {
+    "id": "cbse12_math_cd_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case-Based Data: A piecewise function is defined as $f(x) = \\begin{cases} kx + 1, & x \\le 5 \\\\ 3x - 5, & x > 5 \\end{cases}$. Find the value of $k$ so that $f(x)$ is continuous at $x = 5$.",
+    "options": [
+      "$\\frac{9}{5}$",
+      "$\\frac{11}{5}$",
+      "$2$",
+      "$\\frac{4}{5}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate the left-hand limit $\\lim_{x \\to 5^-}(kx + 1)$ to the right-hand limit $\\lim_{x \\to 5^+}(3x - 5)$.",
+    "explanation": "For continuity at $x = 5$, $\\text{LHL} = \\text{RHL} = f(5)$: $5k + 1 = 3(5) - 5 = 10 \\implies 5k = 9 \\implies k = \\frac{9}{5}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Continuity and Differentiability)"
+  },
+  {
+    "id": "cbse12_math_det_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In the coordinate plane, the vertices of a triangle are $A(2, -6)$, $B(5, 4)$, and $C(k, 4)$. Using determinants, if the area of $\\triangle ABC$ is $35\\text{ sq. units}$, find the possible values of $k$.",
+    "options": [
+      "$12$ and $-2$",
+      "$12$ and $2$",
+      "$-12$ and $2$",
+      "$10$ and $-4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $\\frac{1}{2}\\begin{vmatrix} 2 & -6 & 1 \\\\ 5 & 4 & 1 \\\\ k & 4 & 1 \\end{vmatrix} = \\pm 35$.",
+    "explanation": "Expanding the determinant gives $2(0) + 6(5 - k) + (20 - 4k) = 50 - 10k$. Thus $\\frac{1}{2}(50 - 10k) = \\pm 35 \\implies 25 - 5k = \\pm 35$. Solving $25 - 5k = 35$ gives $k = -2$, and $25 - 5k = -35$ gives $k = 12$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Determinants)"
+  },
+  {
+    "id": "cbse12_math_de_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Solve the differential equation $\\frac{dy}{dx} = \\frac{1 + y^2}{1 + x^2}$ subject to $y(0) = \\frac{1}{\\sqrt{3}}$, and calculate the exact value of $y\\left(\\frac{1}{\\sqrt{3}}\\right)$.",
+    "options": [
+      "$\\sqrt{3}$",
+      "$1$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Separate variables to obtain $\\tan^{-1} y = \\tan^{-1} x + C$ and find $C$ from $y(0) = \\frac{1}{\\sqrt{3}}$.",
+    "explanation": "Integrating $\\frac{dy}{1 + y^2} = \\frac{dx}{1 + x^2}$ gives $\\tan^{-1} y = \\tan^{-1} x + C$. At $x = 0, y = \\frac{1}{\\sqrt{3}}$, we get $C = \\frac{\\pi}{6}$. At $x = \\frac{1}{\\sqrt{3}}$, $\\tan^{-1} y = \\frac{\\pi}{6} + \\frac{\\pi}{6} = \\frac{\\pi}{3} \\implies y = \\sqrt{3}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Differential Equations)"
+  },
+  {
+    "id": "cbse12_math_int_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Evaluate the definite integral $I = \\int_0^1 x(1 - x)^{10}\\,dx$.",
+    "options": [
+      "$\\frac{1}{132}$",
+      "$\\frac{1}{110}$",
+      "$\\frac{1}{121}$",
+      "$\\frac{1}{12}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the property $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ to replace $x$ with $1 - x$.",
+    "explanation": "Using $\\int_0^1 f(x)\\,dx = \\int_0^1 f(1 - x)\\,dx$, we get $I = \\int_0^1 (1 - x)x^{10}\\,dx = \\int_0^1 (x^{10} - x^{11})\\,dx = \\frac{1}{11} - \\frac{1}{12} = \\frac{1}{132}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Integrals)"
+  },
+  {
+    "id": "cbse12_math_itf_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Using the principal value branch of $y = \\sin^{-1} x$ ($x \\in [-1, 1]$, $y \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$), evaluate $\\sin\\left(\\frac{\\pi}{3} - \\sin^{-1}\\left(-\\frac{1}{2}\\right)\\right)$.",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $\\sin^{-1}\\left(-\\frac{1}{2}\\right) = -\\frac{\\pi}{6}$ first.",
+    "explanation": "In the principal value branch $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, $\\sin^{-1}\\left(-\\frac{1}{2}\\right) = -\\frac{\\pi}{6}$. Thus $\\sin\\left(\\frac{\\pi}{3} - \\left(-\\frac{\\pi}{6}\\right)\\right) = \\sin\\left(\\frac{\\pi}{2}\\right) = 1$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Inverse Trigonometric Functions)"
+  },
+  {
+    "id": "cbse12_math_lpp_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case-Based Data: The bounded feasible region of a Linear Programming Problem has corner points $(0, 0)$, $(5, 0)$, $(4, 3)$, and $(0, 5)$. What is the maximum value of the objective function $Z = 4x + 5y$, and at which corner point does it occur?",
+    "options": [
+      "$31$ at $(4, 3)$",
+      "$25$ at $(0, 5)$",
+      "$20$ at $(5, 0)$",
+      "$35$ at $(5, 3)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $Z = 4x + 5y$ at each of the four corner points of the bounded feasible region.",
+    "explanation": "Evaluating $Z$ at the corner points: $Z(0,0) = 0$, $Z(5,0) = 20$, $Z(4,3) = 4(4) + 5(3) = 31$, and $Z(0,5) = 25$. Hence the maximum value is $31$ at $(4, 3)$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Linear Programming)"
+  },
+  {
+    "id": "cbse12_math_mat_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A $2 \\times 2$ matrix $A = [a_{ij}]$ is constructed with entries defined by $a_{ij} = \\frac{(i + 2j)^2}{2}$. Find the entry $a_{21}$ and the trace ($a_{11} + a_{22}$) of matrix $A$.",
+    "options": [
+      "$a_{21} = 8$, $\\text{tr}(A) = \\frac{45}{2}$",
+      "$a_{21} = \\frac{25}{2}$, $\\text{tr}(A) = \\frac{45}{2}$",
+      "$a_{21} = 8$, $\\text{tr}(A) = 27$",
+      "$a_{21} = 16$, $\\text{tr}(A) = \\frac{27}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $(i, j) = (1, 1)$, $(2, 1)$, and $(2, 2)$ into $\\frac{(i + 2j)^2}{2}$.",
+    "explanation": "Computing entries: $a_{11} = \\frac{(1 + 2)^2}{2} = \\frac{9}{2}$, $a_{21} = \\frac{(2 + 2)^2}{2} = 8$, and $a_{22} = \\frac{(2 + 4)^2}{2} = 18$. Thus $a_{21} = 8$ and $\\text{tr}(A) = \\frac{9}{2} + 18 = \\frac{45}{2}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Matrices)"
+  },
+  {
+    "id": "cbse12_math_prob_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Bag I contains $4$ red and $4$ black balls, while Bag II contains $2$ red and $6$ black balls. One of the two bags is chosen at random and a ball drawn from it is found to be red. Calculate the probability that the ball was drawn from Bag I.",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Bayes' theorem with $P(B_1) = P(B_2) = \\frac{1}{2}$, $P(R \\mid B_1) = \\frac{1}{2}$, and $P(R \\mid B_2) = \\frac{1}{4}$.",
+    "explanation": "By Bayes' theorem, $P(B_1 \\mid R) = \\frac{\\frac{1}{2} \\cdot \\frac{4}{8}}{\\frac{1}{2} \\cdot \\frac{4}{8} + \\frac{1}{2} \\cdot \\frac{2}{8}} = \\frac{1/2}{1/2 + 1/4} = \\frac{2}{3}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Probability)"
+  },
+  {
+    "id": "cbse12_math_rf_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): The relation $R = \\{(a, b) : a \\le b^2\\}$ defined on the set of real numbers $\\mathbb{R}$ is neither reflexive, nor symmetric, nor transitive.\\nReason (R): Counterexamples hold for all three properties: $\\frac{1}{2} > \\left(\\frac{1}{2}\\right)^2$ (not reflexive), $(1, 4) \\in R$ but $(4, 1) \\notin R$ (not symmetric), and $(3, 2) \\in R, (2, 1.5) \\in R$ yet $(3, 1.5) \\notin R$ since $3 > 2.25$ (not transitive).",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Verify each counterexample numerically in $a \\le b^2$.",
+    "explanation": "All three counterexamples in (R) are valid: $\\frac{1}{2} \\le \\frac{1}{4}$ is false, $4 \\le 1^2$ is false, and $3 \\le (1.5)^2 = 2.25$ is false. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Relations and Functions)"
+  },
+  {
+    "id": "cbse12_math_3d_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Find the value of $p$ so that the lines $\\frac{1 - x}{3} = \\frac{7y - 14}{2p} = \\frac{z - 3}{2}$ and $\\frac{7 - 7x}{3p} = \\frac{y - 5}{1} = \\frac{6 - z}{5}$ are perpendicular to each other.",
+    "options": [
+      "$\\frac{70}{11}$",
+      "$\\frac{11}{70}$",
+      "$\\frac{70}{7}$",
+      "$\\frac{10}{11}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite both lines in standard Cartesian form $\\frac{x - x_1}{a} = \\frac{y - y_1}{b} = \\frac{z - z_1}{c}$ before setting $a_1a_2 + b_1b_2 + c_1c_2 = 0$.",
+    "explanation": "In standard form, Line 1 is $\\frac{x - 1}{-3} = \\frac{y - 2}{2p/7} = \\frac{z - 3}{2}$ and Line 2 is $\\frac{x - 1}{-3p/7} = \\frac{y - 5}{1} = \\frac{z - 6}{-5}$. Perpendicularity requires $(-3)\\left(-\\frac{3p}{7}\\right) + \\left(\\frac{2p}{7}\\right)(1) + 2(-5) = 0 \\implies \\frac{11p}{7} = 10 \\implies p = \\frac{70}{11}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Three Dimensional Geometry)"
+  },
+  {
+    "id": "cbse12_math_vec_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: Three vectors $\\vec{a}, \\vec{b}, \\vec{c}$ satisfy $|\\vec{a}| = 3$, $|\\vec{b}| = 4$, $|\\vec{c}| = 5$, and each vector is perpendicular to the sum of the other two ($\\vec{a} \\perp (\\vec{b} + \\vec{c})$, $\\vec{b} \\perp (\\vec{c} + \\vec{a})$, $\\vec{c} \\perp (\\vec{a} + \\vec{b})$). Calculate $|\\vec{a} + \\vec{b} + \\vec{c}|$.",
+    "options": [
+      "$5\\sqrt{2}$",
+      "$12$",
+      "$5$",
+      "$10\\sqrt{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Add the three perpendicularity dot-product equations to find $2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0$.",
+    "explanation": "Adding $\\vec{a}\\cdot(\\vec{b}+\\vec{c}) = 0$, $\\vec{b}\\cdot(\\vec{c}+\\vec{a}) = 0$, and $\\vec{c}\\cdot(\\vec{a}+\\vec{b}) = 0$ gives $2(\\vec{a}\\cdot\\vec{b} + \\vec{b}\\cdot\\vec{c} + \\vec{c}\\cdot\\vec{a}) = 0$. Hence $|\\vec{a} + \\vec{b} + \\vec{c}|^2 = 3^2 + 4^2 + 5^2 + 0 = 50 \\implies |\\vec{a} + \\vec{b} + \\vec{c}| = 5\\sqrt{2}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Mathematics — Vector Algebra)"
+  },
+  {
+    "id": "cbse12_phy_ac_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding pure reactive AC elements:\\nStatement I: In a pure inductor connected to an AC source, the current lags behind the applied voltage by $\\frac{\\pi}{2}$, and inductive reactance $X_L = 2\\pi f L$ increases linearly with frequency $f$.\\nStatement II: In a pure capacitor connected to an AC source, the current leads the voltage by $\\frac{\\pi}{2}$, and capacitive reactance $X_C = \\frac{1}{2\\pi f C}$ is infinite for steady DC ($f = 0$).\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the phase relationships and frequency dependence of $X_L$ and $X_C$.",
+    "explanation": "Both statements are true. A pure inductor opposes current changes (current lags voltage by $90^\\circ$, $X_L \\propto f$), whereas a pure capacitor charges/discharges ahead of voltage (current leads by $90^\\circ$, blocking steady DC since $X_C \\to \\infty$ as $f \\to 0$).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Alternating Current)"
+  }
+]

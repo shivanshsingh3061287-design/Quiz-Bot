@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c9_m_hf_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the semi-perimeter $s$ of a triangle whose sides measure $13\\text{ cm}$, $14\\text{ cm}$, and $15\\text{ cm}$?",
+    "options": [
+      "$14\\text{ cm}$",
+      "$21\\text{ cm}$",
+      "$42\\text{ cm}$",
+      "$18\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $s = \\frac{a + b + c}{2}$.",
+    "explanation": "Semi-perimeter $s = \\frac{13 + 14 + 15}{2} = \\frac{42}{2} = 21\\text{ cm}$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_le_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "If $(2, 0)$ is a solution of the linear equation $2x + 3y = k$, what is the value of $k$?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$6$"
+    ],
+    "correctIndex": 2,
+    "hint": "Substitute $x = 2$ and $y = 0$ into the equation.",
+    "explanation": "Substituting $x = 2$ and $y = 0$ in $2x + 3y = k$ gives $2(2) + 3(0) = k \\implies k = 4$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_la_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the supplement of an angle measuring $115^\\circ$?",
+    "options": [
+      "$25^\\circ$",
+      "$65^\\circ$",
+      "$75^\\circ$",
+      "$115^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Two supplementary angles add up to $180^\\circ$.",
+    "explanation": "The supplement of $115^\\circ$ is $180^\\circ - 115^\\circ = 65^\\circ$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_nps_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the $6$-th triangular number in the sequence $1, 3, 6, 10, 15, \\dots$?",
+    "options": [
+      "$18$",
+      "$21$",
+      "$24$",
+      "$28$"
+    ],
+    "correctIndex": 1,
+    "hint": "The $n$-th triangular number is $T_n = \\frac{n(n+1)}{2}$, or add $6$ to the $5$-th term.",
+    "explanation": "$T_6 = \\frac{6 \\times (6+1)}{2} = \\frac{42}{2} = 21$ (equivalently, $15 + 6 = 21$).",
+    "source": "CBSE Class 9 Mathematics (pattern-based)"
+  },
+  {
+    "id": "c9_m_ns_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the simplified value of $(3 + \\sqrt{3})(3 - \\sqrt{3})$?",
+    "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$12$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the algebraic identity $(a + b)(a - b) = a^2 - b^2$.",
+    "explanation": "Using $(a + b)(a - b) = a^2 - b^2$, $(3 + \\sqrt{3})(3 - \\sqrt{3}) = 3^2 - (\\sqrt{3})^2 = 9 - 3 = 6$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_pgr_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the measure of each exterior angle of a regular octagon ($8$-sided regular polygon)?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$135^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "The sum of all exterior angles of any convex polygon is $360^\\circ$.",
+    "explanation": "Each exterior angle of a regular $n$-gon is $\\frac{360^\\circ}{n}$. For an octagon ($n = 8$), each exterior angle $= \\frac{360^\\circ}{8} = 45^\\circ$.",
+    "source": "CBSE Class 9 Mathematics (pattern-based)"
+  },
+  {
+    "id": "c9_m_poly_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to the Remainder Theorem, when a polynomial $p(x)$ of degree $\\ge 1$ is divided by the linear polynomial $(x - a)$, what is the remainder?",
+    "options": [
+      "$p(-a)$",
+      "$p(a)$",
+      "$0$",
+      "$a$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set the divisor $x - a = 0$ to find $x = a$, then evaluate $p(x)$ at that value.",
+    "explanation": "The Remainder Theorem states that if $p(x)$ is divided by $(x - a)$, the remainder is $p(a)$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_quad_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In a parallelogram $ABCD$, if $\\angle A = 70^\\circ$, what is the measure of its adjacent angle $\\angle B$?",
+    "options": [
+      "$70^\\circ$",
+      "$110^\\circ$",
+      "$20^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Consecutive (adjacent) angles of a parallelogram are supplementary.",
+    "explanation": "Since opposite sides of a parallelogram are parallel ($AD \\parallel BC$), adjacent angles are co-interior and add up to $180^\\circ$: $\\angle B = 180^\\circ - 70^\\circ = 110^\\circ$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_stat_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is a standard rule for constructing a bar graph?",
+    "options": [
+      "Bars should have equal heights and varying widths",
+      "All bars should have uniform (equal) width and equal spacing between consecutive bars",
+      "Bars must touch each other with zero spacing",
+      "Bars must always be arranged in descending order"
+    ],
+    "correctIndex": 1,
+    "hint": "Unlike a histogram, a bar graph displays discrete categories separated by gaps.",
+    "explanation": "In a bar graph, bars of uniform width are drawn with equal spacing between them, and the height (or length) of each bar represents the frequency or value of the category.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_sav_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the volume of a right circular cone of base radius $r$ and vertical height $h$?",
+    "options": [
+      "$\\pi r^2 h$",
+      "$\\frac{1}{3}\\pi r^2 h$",
+      "$\\frac{2}{3}\\pi r^2 h$",
+      "$\\pi r l$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is one-third the volume of a cylinder with the same base radius and height.",
+    "explanation": "The volume of a right circular cone is $V = \\frac{1}{3}\\pi r^2 h$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_tri_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is NOT a valid criterion for the congruence of two triangles?",
+    "options": [
+      "SAS (Side-Angle-Side)",
+      "ASA (Angle-Side-Angle)",
+      "SSS (Side-Side-Side)",
+      "AAA (Angle-Angle-Angle)"
+    ],
+    "correctIndex": 3,
+    "hint": "Two triangles with the same angles can still be different sizes (e.g., an equilateral triangle of side $2\\text{ cm}$ and one of side $5\\text{ cm}$).",
+    "explanation": "AAA guarantees similarity (same shape), not congruence (same shape and size). The valid congruence criteria are SAS, ASA, AAS, SSS, and RHS.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_hi_ap_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "किसी अपठित गद्यांश का उपयुक्त 'शीर्षक' चुनते समय किस बात का ध्यान रखना चाहिए?",
+    "options": [
+      "शीर्षक पूरे गद्यांश के केंद्रीय भाव या मुख्य विषय को संक्षिप्त व सटीक रूप से प्रकट करे",
+      "शीर्षक कम से कम तीन वाक्यों का लंबा अनुच्छेद हो",
+      "शीर्षक गद्यांश के विषय से बिल्कुल अलग हो",
+      "शीर्षक में केवल गद्यांश का अंतिम शब्द लिखा जाए"
+    ],
+    "correctIndex": 0,
+    "hint": "शीर्षक संक्षिप्त, सारगर्भित और मूल विषय से जुड़ा होना चाहिए।",
+    "explanation": "अपठित गद्यांश का शीर्षक संक्षिप्त, आकर्षक और पूरे गद्यांश के केंद्रीय भाव या मुख्य विषय को स्पष्ट रूप से व्यक्त करने वाला होना चाहिए।",
+    "source": "CBSE कक्षा 9 हिंदी पाठ्यक्रम 2026-27 (pattern-based)"
+  },
+  {
+    "id": "c9_hi_vak_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "\"चारु चंद्र की चंचल किरणें खेल रही हैं जल-थल में\" — इस पंक्ति में 'च' वर्ण की बार-बार आवृत्ति के कारण कौन-सा अलंकार है?",
+    "options": [
+      "अनुप्रास अलंकार",
+      "यमक अलंकार",
+      "श्लेष अलंकार",
+      "उपमा अलंकार"
+    ],
+    "correctIndex": 0,
+    "hint": "जहाँ किसी एक व्यंजन वर्ण की आवृत्ति एक से अधिक बार हो, वहाँ कौन-सा शब्दालंकार होता है?",
+    "explanation": "यहाँ 'च' वर्ण की क्रमशः आवृत्ति ('चारु चंद्र की चंचल') होने के कारण अनुप्रास अलंकार है।",
+    "source": "NCERT हिंदी व्याकरण, कक्षा 9 (pattern-based)"
+  },
+  {
+    "id": "c9_hi_gk_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "गद्य एवं काव्य खंड",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "मुंशी प्रेमचंद की प्रसिद्ध कहानी 'दो बैलों की कथा' (क्षितिज भाग-1) के दोनों मुख्य बैलों के नाम क्या थे?",
+    "options": [
+      "हीरा और मोती",
+      "शेरू और कालू",
+      "मंगल और बुध",
+      "सोना और चाँदी"
+    ],
+    "correctIndex": 0,
+    "hint": "दोनों बैल झूरी काछी के थे और पक्की मित्रता के प्रतीक थे।",
+    "explanation": "'दो बैलों की कथा' में झूरी के दोनों पछाईं बैलों के नाम हीरा और मोती थे।",
+    "source": "NCERT क्षितिज भाग-1, कक्षा 9"
+  },
+  {
+    "id": "c9_hi_vyak_02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "व्याकरण — उपसर्ग, प्रत्यय एवं समास",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "\"अपमान\" शब्द में कौन-सा उपसर्ग प्रयुक्त हुआ है?",
+    "options": [
+      "अ",
+      "अप",
+      "मान",
+      "आन"
+    ],
+    "correctIndex": 1,
+    "hint": "मूल शब्द 'मान' के आगे जुड़ने वाला शब्दांश पहचानिए।",
+    "explanation": "'अपमान' शब्द 'अप' (उपसर्ग) + 'मान' (मूल शब्द) के योग से बना है।",
+    "source": "NCERT हिंदी व्याकरण, कक्षा 9 (pattern-based)"
+  }
+]

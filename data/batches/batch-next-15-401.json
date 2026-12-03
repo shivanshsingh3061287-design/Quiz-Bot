@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-chem-rre-401-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: In the reaction $2\\text{Cu}^+(aq) \\rightarrow \\text{Cu}^{2+}(aq) + \\text{Cu}(s)$, $\\text{Cu}^+$ undergoes disproportionation because its oxidation state simultaneously increases from $+1$ to $+2$ and decreases from $+1$ to $0$.\nStatement-II: According to Faraday's first law of electrolysis, the mass $m$ of a substance deposited or liberated at an electrode is directly proportional to the total electric charge $Q = It$ passed through the electrolyte ($m = ZIt$).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the oxidation states of copper in reactants and products and recall Faraday's first law.",
+    "explanation": "$\\text{Cu}^+$ ($+1$) is both oxidized to $\\text{Cu}^{2+}$ ($+2$) and reduced to $\\text{Cu}$ ($0$), defining disproportionation (Statement-I is true), and Faraday's first law states $m = ZQ = ZIt$ (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-se-401-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): Aquatic species are more comfortable in cold water than in warm water.\nReason (R): According to Henry's law ($p = K_H x$), the Henry's law constant $K_H$ for $\\text{O}_2$ in water increases with rising temperature, so the solubility of dissolved oxygen decreases in warmer water.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how $K_H$ varies with temperature and how $x = p/K_H$ depends on $K_H$.",
+    "explanation": "At a fixed partial pressure $p$, higher temperature increases $K_H$, which lowers dissolved $\\text{O}_2$ mole fraction $x = p/K_H$. Cold water holds more dissolved oxygen, making aquatic life more comfortable. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sbc-401-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Calculate the molarity ($M$) of an aqueous solution prepared by dissolving $4.9\\text{ g}$ of pure sulfuric acid ($\\text{H}_2\\text{SO}_4$, molar mass $= 98\\text{ g mol}^{-1}$) in water to make $250\\text{ mL}$ of solution.",
+    "options": [
+      "$0.2\\text{ M}$",
+      "$0.4\\text{ M}$",
+      "$0.1\\text{ M}$",
+      "$0.05\\text{ M}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find moles $n = \\frac{4.9}{98}$ and divide by volume in litres ($0.25\\text{ L}$).",
+    "explanation": "Moles of $\\text{H}_2\\text{SO}_4 = \\frac{4.9}{98} = 0.05\\text{ mol}$. Volume $= 250\\text{ mL} = 0.25\\text{ L}$. Thus molarity $M = \\frac{0.05}{0.25} = 0.2\\text{ M}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-soa-401-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: For a $3d$ orbital, the principal quantum number is $n = 3$, the azimuthal quantum number is $l = 2$, and the total number of nodes ($n - 1$) is $2$ ($0$ radial nodes and $2$ angular nodes).\nStatement-II: According to Hund's rule of maximum multiplicity, pairing of electrons in degenerate orbitals ($p, d, f$) does not begin until each orbital in that subshell is singly occupied with parallel spins.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check radial nodes ($n - l - 1$) and angular nodes ($l$) for $3d$, and recall Hund's rule.",
+    "explanation": "For $3d$ ($n = 3, l = 2$), radial nodes $= 3 - 2 - 1 = 0$ and angular nodes $= l = 2$ (total $2$ nodes, Statement-I is true). Hund's rule states that degenerate orbitals are singly occupied with parallel spins before pairing (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ce-401-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Electrical law / quantity) with List-II (Conservation principle / Formula):\nList-I:\n(A) Kirchhoff's junction rule ($\\sum I = 0$)\n(B) Kirchhoff's loop rule ($\\sum \\Delta V = 0$)\n(C) Magnitude of drift velocity ($v_d$)\n(D) Electrical resistivity ($\\rho$)\nList-II:\n(I) Conservation of energy\n(II) $\\frac{m}{n e^2 \\tau}$\n(III) Conservation of electric charge\n(IV) $\\frac{e E \\tau}{m}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match Kirchhoff's two laws with charge/energy conservation, and match $v_d$ and $\\rho$ in terms of relaxation time $\\tau$.",
+    "explanation": "Junction rule reflects charge conservation (III); loop rule reflects energy conservation (I); drift speed is $v_d = \\frac{eE\\tau}{m}$ (IV); and resistivity is $\\rho = \\frac{m}{ne^2\\tau}$ (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-dnan-401-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "On a graph of stopping potential $V_0$ ($y$-axis) versus incident frequency $\\nu$ ($x$-axis) for two photosensitive metals A and B, both plots are parallel straight lines, with metal B having a larger threshold frequency ($\\nu_{0B} > \\nu_{0A}$). What is the slope of each line, and which metal has the greater work function?",
+    "options": [
+      "Slope equals $\\frac{h}{e}$ for both metals; metal B has the greater work function",
+      "Slope equals $h$ for both metals; metal A has the greater work function",
+      "Slope equals $\\frac{e}{h}$ for both metals; metal B has the greater work function",
+      "Slope depends on the metal; metal A has the greater work function"
+    ],
+    "correctIndex": 0,
+    "hint": "Rearrange Einstein's photoelectric equation $eV_0 = h\\nu - \\phi_0$ into $V_0 = m\\nu + c$.",
+    "explanation": "From $V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}$, the slope is $\\frac{h}{e}$ (universal for all metals), and since $\\phi_0 = h\\nu_0$, metal B with higher threshold frequency $\\nu_{0B}$ has the greater work function.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emwo-401-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: Total internal reflection occurs when light travels from an optically denser medium to a rarer medium at an angle of incidence greater than the critical angle $i_c = \\sin^{-1}\\left(\\frac{\\mu_{\\text{rarer}}}{\\mu_{\\text{denser}}}\\right)$.\nStatement-II: Optical fibres transmit light signals over long distances with minimal attenuation by repeated total internal reflections within a high-refractive-index core surrounded by a lower-refractive-index cladding.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the two conditions for TIR and the core–cladding refractive index requirement in optical fibres.",
+    "explanation": "TIR requires denser-to-rarer propagation with $i > i_c$ (Statement-I is true), and optical fibres rely on a higher-index core inside a lower-index cladding to sustain TIR (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ed-401-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Logic gate / Semiconductor) with List-II (Boolean expression / Majority carrier):\nList-I:\n(A) AND gate\n(B) OR gate\n(C) NOR gate\n(D) $n$-type semiconductor\nList-II:\n(I) $Y = A + B$\n(II) Electrons are majority carriers; pentavalent donor impurity\n(III) $Y = A \\cdot B$\n(IV) $Y = \\overline{A + B}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match basic logic gate Boolean outputs and extrinsic $n$-type doping.",
+    "explanation": "AND gate gives $A \\cdot B$ (III); OR gate gives $A + B$ (I); NOR gate gives $\\overline{A + B}$ (IV); and $n$-type semiconductors are doped with pentavalent donors with electrons as majority carriers (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-es-401-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Two capacitors of capacitances $C_1 = 3\\,\\mu\\text{F}$ and $C_2 = 6\\,\\mu\\text{F}$ are connected in series across a $12\\text{ V}$ battery. What are the charge stored on each capacitor and the potential difference across $C_1$?",
+    "options": [
+      "$24\\,\\mu\\text{C}$ and $8\\text{ V}$",
+      "$24\\,\\mu\\text{C}$ and $4\\text{ V}$",
+      "$108\\,\\mu\\text{C}$ and $6\\text{ V}$",
+      "$12\\,\\mu\\text{C}$ and $8\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $C_{\\text{eq}} = \\frac{C_1 C_2}{C_1 + C_2}$, then $Q = C_{\\text{eq}} V$, and $V_1 = \\frac{Q}{C_1}$.",
+    "explanation": "Equivalent capacitance is $C_{\\text{eq}} = \\frac{3 \\times 6}{3 + 6} = 2\\,\\mu\\text{F}$. In series, both capacitors carry charge $Q = C_{\\text{eq}} V = 2 \\times 12 = 24\\,\\mu\\text{C}$. Thus $V_1 = \\frac{24}{3} = 8\\text{ V}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emi-401-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: For a sinusoidal alternating current $I = I_0 \\sin(\\omega t)$, the root-mean-square (rms) value is $I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}} \\approx 0.707\\,I_0$.\nStatement-II: A pure choke coil (ideal inductor) is preferred over a resistor to control AC current because it consumes zero average power ($\\cos\\phi = 0$, wattless current).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall rms current relation and why an ideal inductor dissipates no Joule heat.",
+    "explanation": "The rms value of a sinusoid is $I_0/\\sqrt{2}$ (Statement-I is true), and in an ideal inductor current lags voltage by $90^\\circ$ so $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos 90^\\circ = 0$ (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-grav-401-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Kepler's law / Orbital quantity) with List-II (Statement / Formula):\nList-I:\n(A) Kepler's First Law (Law of Orbits)\n(B) Kepler's Second Law (Law of Areas)\n(C) Kepler's Third Law (Law of Periods)\n(D) Total mechanical energy of a circular satellite of mass $m$ at orbital radius $r$\nList-II:\n(I) Constant areal velocity $\\frac{dA}{dt} = \\frac{L}{2m}$ (conservation of angular momentum)\n(II) $-\\frac{GMm}{2r}$\n(III) Every planet moves in an elliptical orbit with the Sun at one focus\n(IV) $T^2 \\propto a^3$ (square of period proportional to cube of semi-major axis)",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match Kepler's three laws and circular satellite energy $E = K + U = \\frac{GMm}{2r} - \\frac{GMm}{r}$.",
+    "explanation": "First law describes elliptical orbits (III); second law expresses constant areal velocity (I); third law gives $T^2 \\propto a^3$ (IV); and total energy of a circular orbit is $-\\frac{GMm}{2r}$ (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-kin-401-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Case Study: A car starts from rest and accelerates uniformly at $2\\text{ m/s}^2$ for $10\\text{ s}$, then travels at constant velocity for $20\\text{ s}$, and finally decelerates uniformly at $4\\text{ m/s}^2$ until it stops. What is the total distance travelled by the car?",
+    "options": [
+      "$550\\text{ m}$",
+      "$500\\text{ m}$",
+      "$600\\text{ m}$",
+      "$450\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the distance in each of the three stages ($s_1, s_2, s_3$) and sum them.",
+    "explanation": "Stage 1: $v = 2(10) = 20\\text{ m/s}$, $s_1 = \\frac{1}{2}(2)(10)^2 = 100\\text{ m}$. Stage 2: $s_2 = 20 \\times 20 = 400\\text{ m}$. Stage 3: stopping time $t_3 = \\frac{20}{4} = 5\\text{ s}$, $s_3 = \\frac{20 + 0}{2} \\times 5 = 50\\text{ m}$. Total distance $= 100 + 400 + 50 = 550\\text{ m}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-lom-401-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Mechanics quantity) with List-II (Expression):\nList-I:\n(A) Impulse ($\\vec{J}$)\n(B) Maximum static friction ($f_{s,\\max}$)\n(C) Angle of repose ($\\alpha$) on an inclined plane\n(D) Apparent weight in an elevator accelerating downward at $a$\nList-II:\n(I) $\\mu_s N$\n(II) $m(g - a)$\n(III) $\\vec{F}_{\\text{avg}}\\Delta t = \\Delta\\vec{p}$\n(IV) $\\tan\\alpha = \\mu_s$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match impulse–momentum theorem, limiting friction, angle of repose, and apparent weight in a descending accelerating lift.",
+    "explanation": "Impulse equals change in momentum (III); limiting static friction is $\\mu_s N$ (I); angle of repose satisfies $\\tan\\alpha = \\mu_s$ (IV); and downward acceleration $a$ gives apparent weight $m(g - a)$ (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mecm-401-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case Study: Two long, straight, parallel conductors separated by $d = 10\\text{ cm}$ carry steady currents $I_1 = 5\\text{ A}$ and $I_2 = 10\\text{ A}$ in the same direction. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m/A}$, what are the magnitude and nature of the magnetic force per unit length between them?",
+    "options": [
+      "$1.0 \\times 10^{-4}\\text{ N/m}$, attractive",
+      "$1.0 \\times 10^{-4}\\text{ N/m}$, repulsive",
+      "$2.0 \\times 10^{-4}\\text{ N/m}$, attractive",
+      "$5.0 \\times 10^{-5}\\text{ N/m}$, repulsive"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $f = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$ and recall that parallel currents in the same direction attract.",
+    "explanation": "Force per unit length $f = \\frac{4\\pi \\times 10^{-7} \\times 5 \\times 10}{2\\pi \\times 0.1} = \\frac{2 \\times 10^{-7} \\times 50}{0.1} = 1.0 \\times 10^{-4}\\text{ N/m}$. Because the currents flow in the same direction, the force is attractive.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mspr-401-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: When the net external torque acting on a system of particles is zero ($\\vec{\\tau}_{\\text{ext}} = \\vec{0}$), the total angular momentum $\\vec{L}$ of the system remains conserved.\nStatement-II: By the parallel axes theorem, the moment of inertia $I$ of a rigid body about any axis is $I = I_{\\text{cm}} + Md^2$, where $I_{\\text{cm}}$ is the moment of inertia about a parallel axis through the centre of mass and $d$ is the perpendicular distance between the two axes.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$ and the parallel axes theorem.",
+    "explanation": "Zero net external torque implies $\\frac{d\\vec{L}}{dt} = \\vec{0}$, conserving $\\vec{L}$ (Statement-I is true), and the parallel axes theorem states $I = I_{\\text{cm}} + Md^2$ (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

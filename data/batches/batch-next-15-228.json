@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_chem_biomol_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which nitrogenous base is present in RNA but absent in DNA?",
+    "options": [
+      "Adenine",
+      "Guanine",
+      "Cytosine",
+      "Uracil"
+    ],
+    "correctIndex": 3,
+    "hint": "DNA contains thymine, whereas RNA contains a different pyrimidine base in its place.",
+    "explanation": "Both DNA and RNA contain adenine, guanine, and cytosine. However, DNA contains thymine while RNA contains uracil instead of thymine.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 10 (Biomolecules)"
+  },
+  {
+    "id": "cbse12_chem_kinetics_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the SI unit of the rate constant $k$ for a first-order reaction?",
+    "options": [
+      "$\\text{mol}\\cdot\\text{L}^{-1}\\cdot\\text{s}^{-1}$",
+      "$\\text{s}^{-1}$",
+      "$\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{s}^{-1}$",
+      "$\\text{L}^2\\cdot\\text{mol}^{-2}\\cdot\\text{s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the general unit formula $(\\text{mol}\\cdot\\text{L}^{-1})^{1-n}\\cdot\\text{s}^{-1}$ with $n = 1$.",
+    "explanation": "For a reaction of order $n$, the rate constant has units $(\\text{concentration})^{1-n}\\cdot\\text{time}^{-1}$. Substituting $n = 1$ gives $\\text{s}^{-1}$.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 3 (Chemical Kinetics)"
+  },
+  {
+    "id": "cbse12_chem_coord_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the coordination number of cobalt in the complex ion $[\\text{Co}(\\text{en})_3]^{3+}$, where $\\text{en}$ denotes ethane-1,2-diamine?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$9$"
+    ],
+    "correctIndex": 2,
+    "hint": "Ethane-1,2-diamine ($\\text{en}$) is a bidentate ligand, meaning each ligand forms two coordinate bonds.",
+    "explanation": "Each ethane-1,2-diamine ($\\text{en}$) molecule is a bidentate ligand donating two electron pairs. Three $\\text{en}$ ligands therefore form $3 \\times 2 = 6$ coordinate bonds with $\\text{Co}^{3+}$, giving a coordination number of $6$.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 5 (Coordination Compounds)"
+  },
+  {
+    "id": "cbse12_chem_echem_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "How many Faradays ($\\text{F}$) of electricity are required to reduce $1\\text{ mol}$ of $\\text{Al}^{3+}$ ions completely to metallic aluminium ($\\text{Al}$)?",
+    "options": [
+      "$1\\text{ F}$",
+      "$2\\text{ F}$",
+      "$3\\text{ F}$",
+      "$6\\text{ F}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Look at the stoichiometry of the half-reaction $\\text{Al}^{3+} + 3e^- \\to \\text{Al}$.",
+    "explanation": "From the reduction half-reaction $\\text{Al}^{3+} + 3e^- \\to \\text{Al}$, $1\\text{ mol}$ of $\\text{Al}^{3+}$ requires $3\\text{ mol}$ of electrons, which corresponds to $3\\text{ F}$ of charge.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 2 (Electrochemistry)"
+  },
+  {
+    "id": "cbse12_chem_halo_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 40,
+    "question": "Which of the following alkyl bromides undergoes an $S_N1$ reaction at the fastest rate in aqueous ethanol?",
+    "options": [
+      "$\\text{CH}_3\\text{Br}$",
+      "$\\text{CH}_3\\text{CH}_2\\text{Br}$",
+      "$(\\text{CH}_3)_2\\text{CHBr}$",
+      "$(\\text{CH}_3)_3\\text{CBr}$"
+    ],
+    "correctIndex": 3,
+    "hint": "The rate of an $S_N1$ reaction increases with the stability of the intermediate carbocation formed.",
+    "explanation": "An $S_N1$ reaction proceeds via carbocation formation. Because a tertiary ($3^\\circ$) carbocation $(\\text{CH}_3)_3\\text{C}^+$ is the most stable among primary, secondary, and tertiary carbocations, $(\\text{CH}_3)_3\\text{CBr}$ reacts fastest via $S_N1$.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 6 (Haloalkanes and Haloarenes)"
+  },
+  {
+    "id": "cbse12_chem_sol_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which of the following is a colligative property of a dilute solution?",
+    "options": [
+      "Surface tension",
+      "Viscosity",
+      "Osmotic pressure",
+      "Refractive index"
+    ],
+    "correctIndex": 2,
+    "hint": "Colligative properties depend only on the number of solute particles relative to solvent molecules, not on their chemical nature.",
+    "explanation": "Osmotic pressure, relative lowering of vapour pressure, elevation of boiling point, and depression of freezing point are the four colligative properties because they depend solely on the number of solute particles.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 1 (Solutions)"
+  },
+  {
+    "id": "cbse12_chem_dfblock_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the highest oxidation state exhibited by manganese ($\\text{Mn}$, $Z = 25$) in its compounds such as $\\text{KMnO}_4$?",
+    "options": [
+      "$+4$",
+      "$+5$",
+      "$+6$",
+      "$+7$"
+    ],
+    "correctIndex": 3,
+    "hint": "Manganese has electronic configuration $[\\text{Ar}]\\,3d^5\\,4s^2$, giving $7$ valence electrons.",
+    "explanation": "In $\\text{KMnO}_4$, manganese uses all two $4s$ and five $3d$ electrons in bonding, exhibiting its maximum oxidation state of $+7$.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 4 (The d- and f-Block Elements)"
+  },
+  {
+    "id": "cbse12_cs_dsnet_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which ordering principle does a Stack data structure follow for inserting (`push`) and removing (`pop`) elements?",
+    "options": [
+      "FIFO (First-In, First-Out)",
+      "LIFO (Last-In, First-Out)",
+      "Random Access",
+      "Priority-based ordering"
+    ],
+    "correctIndex": 1,
+    "hint": "Both insertion and deletion happen at the same end, called the `top` of the stack.",
+    "explanation": "A stack operates on the LIFO (Last-In, First-Out) principle, meaning the most recently pushed element is the first one to be popped.",
+    "source": "NCERT Class 12 Computer Science, Ch. 3 (Stack)"
+  },
+  {
+    "id": "cbse12_cs_sql_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "In SQL, which clause is used to apply a condition on groups created by the `GROUP BY` clause?",
+    "options": [
+      "`WHERE`",
+      "`ORDER BY`",
+      "`HAVING`",
+      "`DISTINCT`"
+    ],
+    "correctIndex": 2,
+    "hint": "`WHERE` filters individual rows before grouping, whereas another clause filters grouped aggregate results.",
+    "explanation": "In SQL, the `HAVING` clause is used to specify search conditions on groups formed by `GROUP BY` (typically involving aggregate functions like `COUNT`, `SUM`, or `AVG`).",
+    "source": "NCERT Class 12 Computer Science, Ch. 9 (Structured Query Language)"
+  },
+  {
+    "id": "cbse12_cs_efh_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "In Python, which file opening mode opens a text file for appending new data at the end without erasing its existing contents?",
+    "options": [
+      "`'r'`",
+      "`'w'`",
+      "`'a'`",
+      "`'x'`"
+    ],
+    "correctIndex": 2,
+    "hint": "`'w'` overwrites an existing file, while this mode preserves existing data and places the file pointer at the end.",
+    "explanation": "Opening a file in `'a'` (append) mode preserves existing content and writes new data at the end of the file, creating the file if it does not exist.",
+    "source": "NCERT Class 12 Computer Science, Ch. 2 (File Handling in Python)"
+  },
+  {
+    "id": "cbse12_eng_flamingo_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "In Alphonse Daudet's *The Last Lesson*, why was M. Hamel delivering his final French lesson in Alsace?",
+    "options": [
+      "He was retiring due to ill health.",
+      "An order from Berlin mandated that only German be taught in the schools of Alsace and Lorraine.",
+      "The school building was being closed permanently.",
+      "He had been transferred to a university in Paris."
+    ],
+    "correctIndex": 1,
+    "hint": "The story is set during the Franco-Prussian War after Prussia annexed Alsace and Lorraine.",
+    "explanation": "An order had come from Berlin stating that only German would be taught in the schools of Alsace and Lorraine, making M. Hamel's class the last French lesson.",
+    "source": "NCERT Class 12 English (Flamingo), Ch. 1 (The Last Lesson)"
+  },
+  {
+    "id": "cbse12_eng_rcw_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "In CBSE Class 12 formal notice writing, which item is placed at the very top inside the box?",
+    "options": [
+      "Signature and designation of the signatory",
+      "Name of the issuing institution or organization",
+      "Date of the event",
+      "Salutation ('Dear Students')"
+    ],
+    "correctIndex": 1,
+    "hint": "Before writing the word `NOTICE` and the date, the reader must know which body is issuing it.",
+    "explanation": "In standard CBSE notice format, the name of the issuing institution/organization appears at the top centre inside the box, followed by the word `NOTICE`, date, heading, body, and signatory details.",
+    "source": "CBSE Class 12 English Core Syllabus (Creative Writing Skills — Notice Writing)"
+  },
+  {
+    "id": "cbse12_eng_vistas_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "In Jack Finney's *The Third Level*, to which year and place does Charley hope to buy train tickets from the third level of Grand Central Station?",
+    "options": [
+      "1914, London",
+      "1894, Galesburg, Illinois",
+      "1945, New York",
+      "1900, Chicago"
+    ],
+    "correctIndex": 1,
+    "hint": "Charley describes it as a peaceful town before the two World Wars, where his grandfather once lived.",
+    "explanation": "Charley attempts to buy two tickets to Galesburg, Illinois, in the year 1894—a peaceful pre-World War era he longs to escape to with his wife Louisa.",
+    "source": "NCERT Class 12 English (Vistas), Ch. 1 (The Third Level)"
+  },
+  {
+    "id": "cbse12_math_aod_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the slope of the tangent to the curve $y = x^3 - 3x + 2$ at $x = 2$?",
+    "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$12$"
+    ],
+    "correctIndex": 2,
+    "hint": "Differentiate $y$ with respect to $x$ and evaluate $\\frac{dy}{dx}$ at $x = 2$.",
+    "explanation": "Differentiating $y = x^3 - 3x + 2$ gives $\\frac{dy}{dx} = 3x^2 - 3$. At $x = 2$, the slope is $3(2)^2 - 3 = 12 - 3 = 9$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 6 (Application of Derivatives)"
+  },
+  {
+    "id": "cbse12_math_aoi_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the area of the region bounded by the curve $y = x^2$, the $x$-axis, and the lines $x = 0$ and $x = 3$?",
+    "options": [
+      "$3\\text{ sq. units}$",
+      "$6\\text{ sq. units}$",
+      "$9\\text{ sq. units}$",
+      "$27\\text{ sq. units}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Evaluate the definite integral $\\int_0^3 x^2\\,dx$.",
+    "explanation": "Since $y = x^2 \\ge 0$ on $[0, 3]$, the required area is $\\int_0^3 x^2\\,dx = \\left[\\frac{x^3}{3}\\right]_0^3 = \\frac{27}{3} - 0 = 9\\text{ sq. units}$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 8 (Application of Integrals)"
+  }
+]

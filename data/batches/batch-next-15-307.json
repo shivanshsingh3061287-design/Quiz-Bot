@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jm-phy-mag-307-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A circular coil of $100$ turns and radius $10\\text{ cm}$ carries a current of $2\\text{ A}$. It is placed in a uniform magnetic field of $0.5\\text{ T}$ such that the plane of the coil is parallel to the magnetic field. Find the magnitude of the torque acting on the coil (take $\\pi = 3.14$).",
+    "options": [
+      "$1.57\\text{ N}\\cdot\\text{m}$",
+      "$3.14\\text{ N}\\cdot\\text{m}$",
+      "$6.28\\text{ N}\\cdot\\text{m}$",
+      "$0\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "When the plane of the coil is parallel to $\\vec{B}$, the angle between the area vector $\\vec{A}$ and $\\vec{B}$ is $90^\\circ$.",
+    "explanation": "Area of the circular coil: $A = \\pi r^2 = 3.14 \\times (0.1)^2 = 0.0314\\text{ m}^2$.\\nSince the plane of the coil is parallel to $\\vec{B}$, the normal (area vector) makes an angle $\\theta = 90^\\circ$ with $\\vec{B}$.\\nTorque $\\tau = N I A B \\sin 90^\\circ = 100 \\times 2 \\times 0.0314 \\times 0.5 \\times 1 = 3.14\\text{ N}\\cdot\\text{m}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-opt-307-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "**Statement-I:** In Young's double-slit experiment performed in air, if the entire apparatus is immersed in water (refractive index $\\mu = \\frac{4}{3}$), the fringe width decreases to $\\frac{3}{4}$ of its value in air.\\n**Statement-II:** The angular fringe width $\\theta = \\frac{\\lambda}{d}$ is independent of the distance $D$ between the slits and the screen, and remains unchanged when the apparatus is immersed in water.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "In a medium of refractive index $\\mu$, the wavelength becomes $\\lambda' = \\frac{\\lambda}{\\mu}$.",
+    "explanation": "In water, $\\lambda' = \\frac{\\lambda}{\\mu} = \\frac{3}{4}\\lambda$. Hence the linear fringe width $\\beta' = \\frac{\\lambda' D}{d} = \\frac{3}{4}\\beta$, making Statement-I true.\\nHowever, the angular fringe width $\\theta' = \\frac{\\lambda'}{d} = \\frac{\\theta}{\\mu}$ also decreases by a factor of $\\mu$, so it does not remain unchanged. Thus Statement-II is false.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-ow-307-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A particle executes simple harmonic motion given by $x(t) = 0.2\\sin(10\\pi t)\\text{ m}$. Match List-I with List-II:\\n\\n**List-I**\\n(P) Amplitude (in m)\\n(Q) Frequency (in Hz)\\n(R) Maximum speed (in m/s)\\n(S) Maximum acceleration (in $\\text{m/s}^2$)\\n\\n**List-II**\\n(1) $2\\pi$\\n(2) $20\\pi^2$\\n(3) $0.2$\\n(4) $5$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-4, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare with $x(t) = A\\sin(\\omega t)$ and use $v_{\\max} = A\\omega$, $a_{\\max} = A\\omega^2$.",
+    "explanation": "Here $A = 0.2\\text{ m}$ and $\\omega = 10\\pi\\text{ rad/s}$.\\n(P) Amplitude $= 0.2\\text{ m}$ $\\rightarrow$ (3).\\n(Q) Frequency $f = \\frac{\\omega}{2\\pi} = \\frac{10\\pi}{2\\pi} = 5\\text{ Hz}$ $\\rightarrow$ (4).\\n(R) $v_{\\max} = A\\omega = 0.2 \\times 10\\pi = 2\\pi\\text{ m/s}$ $\\rightarrow$ (1).\\n(S) $a_{\\max} = A\\omega^2 = 0.2 \\times (10\\pi)^2 = 20\\pi^2\\text{ m/s}^2$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-psl-307-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A cylindrical tank of large cross-sectional area rests on a horizontal floor and is filled with water up to a height $H = 5.0\\text{ m}$. A small orifice is made in the side wall at a depth $h = 1.0\\text{ m}$ below the free surface of water ($g = 10\\text{ m/s}^2$). Find the horizontal distance from the tank where the water jet strikes the floor.",
+    "options": [
+      "$2.0\\text{ m}$",
+      "$3.0\\text{ m}$",
+      "$4.0\\text{ m}$",
+      "$5.0\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use Torricelli's theorem $v = \\sqrt{2gh}$ and the time of fall from height $H - h$.",
+    "explanation": "Speed of efflux: $v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 1.0} = \\sqrt{20}\\text{ m/s}$.\\nTime of fall through height $H - h = 4.0\\text{ m}$: $t = \\sqrt{\\frac{2(H - h)}{g}} = \\sqrt{\\frac{2 \\times 4.0}{10}} = \\sqrt{0.8}\\text{ s}$.\\nHorizontal range: $R = vt = \\sqrt{20 \\times 0.8} = \\sqrt{16} = 4.0\\text{ m}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-wep-307-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A block of mass $2\\text{ kg}$ is released from rest at the top of a smooth curved track of vertical height $5\\text{ m}$ and slides onto a rough horizontal surface with coefficient of kinetic friction $\\mu_k = 0.25$ ($g = 10\\text{ m/s}^2$). How far does the block travel along the horizontal surface before coming to rest?",
+    "options": [
+      "$10\\text{ m}$",
+      "$15\\text{ m}$",
+      "$20\\text{ m}$",
+      "$25\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Equate the initial gravitational potential energy to the work done against kinetic friction.",
+    "explanation": "By the work-energy theorem, $\\Delta K = 0 = mgh - \\mu_k m g s$, where $s$ is the stopping distance.\\nThus $s = \\frac{h}{\\mu_k} = \\frac{5}{0.25} = 20\\text{ m}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-bhw-307-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "In a sewage treatment plant, an untreated wastewater sample has a Biochemical Oxygen Demand (BOD) of $400\\text{ mg/L}$. After secondary (biological) treatment, its BOD is reduced by $95\\%$. What is the final BOD of the treated sample and the ratio of its initial BOD to final BOD?",
+    "options": [
+      "$20\\text{ mg/L}$ and $20 : 1$",
+      "$380\\text{ mg/L}$ and $20 : 19$",
+      "$20\\text{ mg/L}$ and $10 : 1$",
+      "$40\\text{ mg/L}$ and $10 : 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "A $95\\%$ reduction leaves $5\\%$ of the initial BOD.",
+    "explanation": "Final BOD $= 400 \\times (1 - 0.95) = 400 \\times 0.05 = 20\\text{ mg/L}$.\\nRatio of initial BOD to final BOD $= \\frac{400}{20} = 20 : 1$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-biotech-307-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** *Bacillus thuringiensis* produces Cry protein crystals that kill specific insect pests such as lepidopterans, coleopterans, and dipterans without harming the bacterium itself.\\n**Reason (R):** The Bt toxin protein exists as an inactive protoxin in the bacterium and is converted into an active toxin only in the alkaline pH of the insect gut, which solubilises the crystals.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why Bt toxin does not kill the *Bacillus* bacterium.",
+    "explanation": "In *Bacillus thuringiensis*, Cry proteins are synthesised as inactive protoxins. When ingested by an insect, the alkaline pH of the insect midgut solubilises the crystals and activates the toxin, which then binds to midgut epithelial cells, creates pores, and causes cell lysis. Thus both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-cell-307-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Match List-I with List-II:\\n\\n**List-I**\\n(P) Golgi apparatus\\n(Q) Smooth endoplasmic reticulum\\n(R) Lysosomes\\n(S) Nucleolus\\n\\n**List-II**\\n(1) Intracellular digestion via hydrolytic enzymes\\n(2) Active ribosomal RNA (rRNA) synthesis\\n(3) Packaging and glycosylation of proteins/lipids\\n(4) Synthesis of lipids and steroidal hormones",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the NCERT functions of endomembrane organelles and the nucleolus.",
+    "explanation": "(P) Golgi apparatus performs packaging and formation of glycoproteins and glycolipids $\\rightarrow$ (3).\\n(Q) Smooth ER is the major site for synthesis of lipids and steroidal hormones $\\rightarrow$ (4).\\n(R) Lysosomes contain hydrolytic enzymes active at acidic pH for intracellular digestion $\\rightarrow$ (1).\\n(S) Nucleolus is the site for active rRNA synthesis $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-dlw-307-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "During a botanical survey, a student collects a plant specimen that lacks true roots, stems, and leaves, has a dominant haploid gametophytic body, requires external water for antherozoids to reach the archegonium, and bears a multicellular sporophyte attached to and nutritionally dependent on the photosynthetic gametophyte. To which plant group does this specimen belong?",
+    "options": [
+      "Algae",
+      "Bryophytes",
+      "Pteridophytes",
+      "Gymnosperms"
+    ],
+    "correctIndex": 1,
+    "hint": "Identify the group known as the amphibians of the plant kingdom where the sporophyte is dependent on the gametophyte.",
+    "explanation": "Bryophytes have a dominant haploid gametophyte lacking true roots, stems, or leaves (possessing root-like, stem-like, and leaf-like structures), require water for fertilisation (zooidogamy), and have a multicellular sporophyte that remains attached to and derives nourishment from the photosynthetic gametophyte.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-eco-307-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** In any ecosystem, the pyramid of energy is always upright and can never be inverted.\\n**Reason (R):** When energy flows from one trophic level to the next higher trophic level, a large fraction of energy is always lost as heat at each step.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the second law of thermodynamics and Lindeman's $10\\%$ law.",
+    "explanation": "Because energy transfer between trophic levels follows the $10\\%$ law and heat is lost at every trophic transfer, the energy available at a lower trophic level is always greater than at the next higher trophic level. Hence the pyramid of energy is always upright, and (R) correctly explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-exc-307-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In a healthy adult human, the glomerular filtration rate (GFR) is $125\\text{ mL/min}$. If $99\\%$ of the glomerular filtrate is reabsorbed by the renal tubules, calculate the total volume of filtrate formed per day and the volume of urine excreted per day.",
+    "options": [
+      "$180\\text{ L}$ and $1.8\\text{ L}$",
+      "$180\\text{ L}$ and $3.6\\text{ L}$",
+      "$125\\text{ L}$ and $1.25\\text{ L}$",
+      "$150\\text{ L}$ and $1.5\\text{ L}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $125\\text{ mL/min}$ by $1440\\text{ min/day}$, then take $1\\%$ of the result for urine output.",
+    "explanation": "Daily filtrate $= 125\\text{ mL/min} \\times 60\\text{ min/hr} \\times 24\\text{ hr/day} = 180{,}000\\text{ mL} = 180\\text{ L}$.\\nSince $99\\%$ is reabsorbed, urine excreted $= 1\\%$ of $180\\text{ L} = 1.8\\text{ L}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-gen-307-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** In T.H. Morgan's dihybrid crosses on *Drosophila melanogaster*, genes located very close together on the same chromosome showed much higher parental combinations than expected from independent assortment.\\n**Reason (R):** Tightly linked genes on the same chromosome exhibit very low recombination frequency because crossing over between them is rare.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the relationship between physical distance on a chromosome, linkage strength, and recombination frequency.",
+    "explanation": "Morgan observed that tightly linked genes (such as white eye and yellow body) stay together during inheritance, producing a much higher proportion of parental phenotypes ($98.7\\%$) and very low recombination ($1.3\\%$) due to rare crossing over between closely placed loci. Thus both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-hp-307-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A healthy adult has a heart rate of $75\\text{ beats/min}$, an end-diastolic volume (EDV) of $120\\text{ mL}$, and an end-systolic volume (ESV) of $50\\text{ mL}$. Calculate the stroke volume and the cardiac output.",
+    "options": [
+      "$70\\text{ mL}$ and $5.25\\text{ L/min}$",
+      "$50\\text{ mL}$ and $3.75\\text{ L/min}$",
+      "$70\\text{ mL}$ and $4.50\\text{ L/min}$",
+      "$80\\text{ mL}$ and $6.00\\text{ L/min}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{Stroke Volume} = \\text{EDV} - \\text{ESV}$ and $\\text{Cardiac Output} = \\text{Stroke Volume} \\times \\text{Heart Rate}$.",
+    "explanation": "Stroke volume $= \\text{EDV} - \\text{ESV} = 120 - 50 = 70\\text{ mL}$.\\nCardiac output $= 70\\text{ mL/beat} \\times 75\\text{ beats/min} = 5250\\text{ mL/min} = 5.25\\text{ L/min}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-mbi-307-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A double-stranded DNA molecule consists of $1000$ base pairs ($2000$ nucleotides), of which $22\\%$ of the total bases are Adenine (A). Using Chargaff's rules, calculate the number of Guanine (G) bases and the total number of hydrogen bonds between the two strands in this DNA segment.",
+    "options": [
+      "$560$ Guanine bases and $2560$ hydrogen bonds",
+      "$560$ Guanine bases and $2440$ hydrogen bonds",
+      "$280$ Guanine bases and $2560$ hydrogen bonds",
+      "$440$ Guanine bases and $2440$ hydrogen bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $A = T$, $G = C$, $2$ hydrogen bonds per A–T pair, and $3$ hydrogen bonds per G–C pair.",
+    "explanation": "Total bases $= 2000$.\\n$A = 22\\%$ of $2000 = 440$, so $T = 440$ (giving $440$ A–T base pairs).\\nRemaining bases $= 2000 - 880 = 1120$, so $G = C = 560$ (giving $560$ G–C base pairs).\\nTotal hydrogen bonds $= 2(440) + 3(560) = 880 + 1680 = 2560$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-php-307-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In the Z-scheme of non-cyclic photophosphorylation during the light reaction of photosynthesis, which of the following represents the correct sequence of electron flow from water to $\\text{NADP}^+$?",
+    "options": [
+      "$\\text{H}_2\\text{O} \\rightarrow \\text{PS I} \\rightarrow \\text{PQ} \\rightarrow \\text{Cytochrome } b_6f \\rightarrow \\text{PC} \\rightarrow \\text{PS II} \\rightarrow \\text{Fd} \\rightarrow \\text{NADP}^+$",
+      "$\\text{H}_2\\text{O} \\rightarrow \\text{PS II} \\rightarrow \\text{PQ} \\rightarrow \\text{Cytochrome } b_6f \\rightarrow \\text{PC} \\rightarrow \\text{PS I} \\rightarrow \\text{Fd} \\rightarrow \\text{NADP}^+$",
+      "$\\text{H}_2\\text{O} \\rightarrow \\text{PS II} \\rightarrow \\text{PC} \\rightarrow \\text{Cytochrome } b_6f \\rightarrow \\text{PQ} \\rightarrow \\text{PS I} \\rightarrow \\text{Fd} \\rightarrow \\text{NADP}^+$",
+      "$\\text{H}_2\\text{O} \\rightarrow \\text{PS II} \\rightarrow \\text{PQ} \\rightarrow \\text{Fd} \\rightarrow \\text{PC} \\rightarrow \\text{PS I} \\rightarrow \\text{Cytochrome } b_6f \\rightarrow \\text{NADP}^+$"
+    ],
+    "correctIndex": 1,
+    "hint": "Electrons from water enter PS II (P680) first, pass through the cytochrome $b_6f$ complex via plastoquinone and plastocyanin to PS I (P700), and finally reduce $\\text{NADP}^+$ via ferredoxin.",
+    "explanation": "In non-cyclic photophosphorylation (Z-scheme), photolysis of water supplies electrons to PS II (P680). Excited electrons pass via pheophytin to plastoquinone (PQ), then through the cytochrome $b_6f$ complex to plastocyanin (PC), which reduces PS I (P700). From PS I, electrons move via ferredoxin (Fd) and FNR to reduce $\\text{NADP}^+$ to $\\text{NADPH}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

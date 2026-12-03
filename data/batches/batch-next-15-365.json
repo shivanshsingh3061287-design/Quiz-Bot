@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-phys-tpm-365-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Water exhibits anomalous expansion between $0^\\circ\\text{C}$ and $4^\\circ\\text{C}$, reaching its maximum density at $4^\\circ\\text{C}$.\nReason (R): As water is cooled from $4^\\circ\\text{C}$ to $0^\\circ\\text{C}$, its volume increases rather than decreases (just as it expands when heated above $4^\\circ\\text{C}$), so its volume is minimum and density is maximum at $4^\\circ\\text{C}$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the volume-versus-temperature curve of water near $4^\\circ\\text{C}$.",
+    "explanation": "Water contracts on cooling down to $4^\\circ\\text{C}$, but expands upon further cooling from $4^\\circ\\text{C}$ to $0^\\circ\\text{C}$. Because volume is minimum at $4^\\circ\\text{C}$ for a fixed mass, density ($\\rho = m/V$) is maximum at $4^\\circ\\text{C}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-thermo-365-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the thermodynamic principles/processes in List I with their mathematical expressions in List II:\n\nList I:\n(P) First law of thermodynamics\n(Q) Work done in isothermal expansion of $n$ moles of an ideal gas ($V_1 \\rightarrow V_2$)\n(R) Adiabatic relation between $P$ and $V$\n(S) Mayer's relation for an ideal gas\n\nList II:\n(1) $C_P - C_V = R$\n(2) $PV^\\gamma = \\text{constant}$\n(3) $\\Delta Q = \\Delta U + \\Delta W$\n(4) $nRT\\ln\\left(\\frac{V_2}{V_1}\\right)$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-4, Q-3, R-2, S-1",
+      "P-3, Q-2, R-4, S-1",
+      "P-1, Q-4, R-2, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish $C_P - C_V = R$ (Mayer's relation) from $PV^\\gamma = \\text{const}$ (adiabatic).",
+    "explanation": "- (P) First law of thermodynamics: $\\Delta Q = \\Delta U + \\Delta W$ $\\rightarrow$ (3).\n- (Q) Isothermal work: $W = nRT\\ln(V_2/V_1)$ $\\rightarrow$ (4).\n- (R) Adiabatic relation: $PV^\\gamma = \\text{constant}$ $\\rightarrow$ (2).\n- (S) Mayer's relation: $C_P - C_V = R$ $\\rightarrow$ (1).\nHence P-3, Q-4, R-2, S-1.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-um-365-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the physical quantities in List I with their dimensional formulas in List II:\n\nList I:\n(P) Impulse\n(Q) Universal gravitational constant ($G$)\n(R) Planck's constant ($h$)\n(S) Coefficient of viscosity ($\\eta$)\n\nList II:\n(1) $[\\text{M L}^2\\text{ T}^{-1}]$\n(2) $[\\text{M L}^{-1}\\text{ T}^{-1}]$\n(3) $[\\text{M L T}^{-1}]$\n(4) $[\\text{M}^{-1}\\text{ L}^3\\text{ T}^{-2}]$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-4, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $J = F\\cdot t$, $G = Fr^2/m^2$, $h = E/\\nu$, and $\\eta = F/(6\\pi r v)$.",
+    "explanation": "- (P) Impulse $= F\\cdot t \\Rightarrow [\\text{M L T}^{-2}][\\text{T}] = [\\text{M L T}^{-1}]$ $\\rightarrow$ (3).\n- (Q) $G = \\frac{Fr^2}{m_1 m_2} \\Rightarrow [\\text{M}^{-1}\\text{ L}^3\\text{ T}^{-2}]$ $\\rightarrow$ (4).\n- (R) $h = \\frac{E}{\\nu} \\Rightarrow \\frac{[\\text{M L}^2\\text{ T}^{-2}]}{[\\text{T}^{-1}]} = [\\text{M L}^2\\text{ T}^{-1}]$ $\\rightarrow$ (1).\n- (S) $\\eta = \\frac{F}{6\\pi r v} \\Rightarrow [\\text{M L}^{-1}\\text{ T}^{-1}]$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-waves-365-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: An open organ pipe of length $L = 0.85\\text{ m}$ resonates in its fundamental mode in air where the speed of sound is $v = 340\\text{ m/s}$. What is its fundamental frequency, and what would the fundamental frequency be if one end of the same pipe were closed?",
+    "options": [
+      "Open: $200\\text{ Hz}$; Closed: $100\\text{ Hz}$",
+      "Open: $100\\text{ Hz}$; Closed: $200\\text{ Hz}$",
+      "Open: $400\\text{ Hz}$; Closed: $200\\text{ Hz}$",
+      "Open: $200\\text{ Hz}$; Closed: $50\\text{ Hz}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $f_{\\text{open}} = \\frac{v}{2L}$ and $f_{\\text{closed}} = \\frac{v}{4L}$.",
+    "explanation": "- Open organ pipe: $f_{\\text{open}} = \\frac{v}{2L} = \\frac{340}{2 \\times 0.85} = \\frac{340}{1.7} = 200\\text{ Hz}$.\n- Closed organ pipe (one end closed): $f_{\\text{closed}} = \\frac{v}{4L} = \\frac{200}{2} = 100\\text{ Hz}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-wep-365-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A water pump fills an overhead tank of volume $30\\text{ m}^3$ located $30\\text{ m}$ above the ground in $15\\text{ minutes}$. Taking $\\rho_{\\text{water}} = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$, and pump efficiency $\\eta = 50\\%$, calculate the electric power consumed by the pump.",
+    "options": [
+      "$20\\text{ kW}$",
+      "$10\\text{ kW}$",
+      "$40\\text{ kW}$",
+      "$15\\text{ kW}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find useful output power $P_{\\text{out}} = \\frac{mgh}{t}$, then divide by efficiency $0.50$.",
+    "explanation": "- Mass of water: $m = \\rho V = 1000 \\times 30 = 30{,}000\\text{ kg}$.\n- Useful work output: $W_{\\text{out}} = mgh = 30{,}000 \\times 10 \\times 30 = 9 \\times 10^6\\text{ J}$.\n- Time: $t = 15 \\times 60 = 900\\text{ s}$.\n- Useful power output: $P_{\\text{out}} = \\frac{9 \\times 10^6}{900} = 10{,}000\\text{ W} = 10\\text{ kW}$.\n- Input electric power: $P_{\\text{in}} = \\frac{P_{\\text{out}}}{0.50} = 20\\text{ kW}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bc-365-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Tropical regions ($23.5^\\circ\\text{ N}$ to $23.5^\\circ\\text{ S}$) harbour far greater species diversity than temperate or polar regions.\nReason (R): Tropical latitudes remained relatively undisturbed for millions of years (allowing longer evolutionary time for speciation), are less seasonal (promoting niche specialisation), and receive more solar energy (supporting higher productivity).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three ecological/evolutionary hypotheses for latitudinal gradients in biodiversity.",
+    "explanation": "Ecologists explain the high biodiversity of the tropics through three factors: longer evolutionary time without frequent glaciations, more constant/predictable climates enabling niche specialisation, and greater solar energy boosting primary productivity. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-ba-365-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The Bt toxin protein produced by *Bacillus thuringiensis* does not kill the bacterium itself.\nReason (R): Bt toxin exists as an inactive protoxin inside the bacterium and is converted into its active pore-forming form only when solubilised by the alkaline pH of the insect pest's midgut.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how pH activates the crystalline Cry protein in the insect gut.",
+    "explanation": "Inside *Bacillus thuringiensis*, the Cry protein is stored as an inactive crystalline protoxin. When ingested by a susceptible insect, the alkaline midgut pH solubilises the crystals and activates the toxin, which binds to midgut epithelial cells and causes cell lysis. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bpp-365-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In the cloning vector `pBR322`, a foreign DNA fragment is ligated at the *Bam*HI restriction site located within the tetracycline-resistance gene ($\\text{tet}^R$). How can recombinant transformants be distinguished from non-recombinant transformants using antibiotic plates?",
+    "options": [
+      "Recombinants grow on ampicillin medium but fail to grow on tetracycline medium, whereas non-recombinants grow on both",
+      "Recombinants grow on tetracycline medium but fail to grow on ampicillin medium",
+      "Recombinants fail to grow on both ampicillin and tetracycline media",
+      "Recombinants grow on both ampicillin and tetracycline media"
+    ],
+    "correctIndex": 0,
+    "hint": "Inserting foreign DNA into $\\text{tet}^R$ causes insertional inactivation of tetracycline resistance while leaving $\\text{amp}^R$ intact.",
+    "explanation": "Ligation at *Bam*HI inactivates the $\\text{tet}^R$ gene, so recombinant cells lose tetracycline resistance while retaining ampicillin resistance ($\\text{amp}^R$). Therefore, transformants are first selected on ampicillin plates and then replica-plated onto tetracycline plates: recombinants die on tetracycline, while non-recombinants survive on both.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-eco-365-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the steps of detritus decomposition in List I with their descriptions in List II:\n\nList I:\n(P) Fragmentation\n(Q) Leaching\n(R) Catabolism\n(S) Mineralisation\n\nList II:\n(1) Bacterial and fungal enzymes degrade detritus into simpler inorganic substances\n(2) Detritivores (such as earthworms) break down detritus into smaller particles\n(3) Further degradation of humus by microbes releasing inorganic nutrients into soil\n(4) Water-soluble inorganic nutrients percolate into the soil horizon and precipitate as unavailable salts",
+    "options": [
+      "P-2, Q-4, R-1, S-3",
+      "P-4, Q-2, R-1, S-3",
+      "P-2, Q-1, R-4, S-3",
+      "P-3, Q-4, R-1, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Earthworms perform fragmentation; downward movement of water-soluble nutrients is leaching.",
+    "explanation": "- (P) Fragmentation: detritivores break detritus into smaller particles $\\rightarrow$ (2).\n- (Q) Leaching: water-soluble nutrients seep down into soil horizons $\\rightarrow$ (4).\n- (R) Catabolism: microbial enzymes degrade detritus $\\rightarrow$ (1).\n- (S) Mineralisation: humus is degraded to release inorganic nutrients $\\rightarrow$ (3).\nHence P-2, Q-4, R-1, S-3.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-evo-365-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a large randomly mating population in Hardy–Weinberg equilibrium ($p^2 + 2pq + q^2 = 1$), the frequency of individuals exhibiting a homozygous recessive trait ($aa$) is $0.09$ ($9\\%$). Calculate the frequency of the dominant allele ($p$) and the percentage of heterozygous carriers ($Aa$).",
+    "options": [
+      "$p = 0.7$; $42\\%$ heterozygous carriers",
+      "$p = 0.3$; $42\\%$ heterozygous carriers",
+      "$p = 0.7$; $21\\%$ heterozygous carriers",
+      "$p = 0.9$; $18\\%$ heterozygous carriers"
+    ],
+    "correctIndex": 0,
+    "hint": "Take $q = \\sqrt{0.09} = 0.3$, find $p = 1 - q$, and compute $2pq$.",
+    "explanation": "- $q^2 = 0.09 \\implies q = 0.3$.\n- $p = 1 - q = 1 - 0.3 = 0.7$.\n- Heterozygous frequency: $2pq = 2(0.7)(0.3) = 0.42 = 42\\%$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hhd-365-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In an immune response, $400$ activated B-lymphocytes each proliferate into $8$ antibody-secreting plasma cells. If each plasma cell secretes $2{,}000$ IgG antibody molecules per second, how many IgG antibody molecules are secreted per second in total?",
+    "options": [
+      "$6.4 \\times 10^6$ molecules/s",
+      "$3.2 \\times 10^6$ molecules/s",
+      "$8.0 \\times 10^5$ molecules/s",
+      "$9.6 \\times 10^6$ molecules/s"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $400 \\times 8 \\times 2{,}000$.",
+    "explanation": "- Total plasma cells $= 400 \\times 8 = 3{,}200$.\n- Total IgG molecules secreted per second $= 3{,}200 \\times 2{,}000 = 6{,}400{,}000 = 6.4 \\times 10^6$ molecules/s.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hrep-365-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In human females, the mid-cycle surge of Luteinising Hormone (LH) around day 14 induces rupture of the Graafian follicle and release of the secondary oocyte (ovulation).\nReason (R): Rapid secretion of LH reaching its peak level (LH surge) triggers ovulation, after which the remaining parts of the Graafian follicle transform into the corpus luteum, which secretes large amounts of progesterone.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the hormonal events of the ovulatory and luteal phases of the menstrual cycle.",
+    "explanation": "Around day 14 of a 28-day menstrual cycle, high oestrogen levels trigger a rapid LH surge that ruptures the mature Graafian follicle (ovulation) and converts the ruptured follicle into the progesterone-secreting corpus luteum. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mhw-365-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Secondary (biological) sewage treatment significantly reduces the Biochemical Oxygen Demand (BOD) of municipal wastewater.\nReason (R): In aeration tanks, vigorous growth of useful aerobic microbes into \"flocs\" consumes a major portion of the organic matter in the effluent, lowering the oxygen needed to oxidise remaining organic waste.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that BOD measures the amount of oxygen required by aerobic bacteria to oxidise organic matter in water.",
+    "explanation": "Higher BOD indicates greater polluting organic matter. Aerobic microbial flocs in aeration tanks break down most of this organic matter, sharply lowering the effluent's BOD before discharge. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mbi-365-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the molecular biology enzymes/processes in List I with their functions in List II:\n\nList I:\n(P) DNA-dependent DNA polymerase\n(Q) DNA ligase\n(R) RNA polymerase II (in eukaryotes)\n(S) Aminoacylation (charging of tRNA)\n\nList II:\n(1) Joins discontinuously synthesised Okazaki fragments on the lagging strand\n(2) Transcribes precursor of mRNA (hnRNA)\n(3) Catalyses polymerisation of deoxyribonucleotides in the $5' \\rightarrow 3'$ direction\n(4) Activates amino acids using ATP and links them to their cognate tRNA",
+    "options": [
+      "P-3, Q-1, R-2, S-4",
+      "P-1, Q-3, R-2, S-4",
+      "P-3, Q-2, R-1, S-4",
+      "P-3, Q-1, R-4, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "In eukaryotes, RNA pol I transcribes rRNAs, RNA pol II transcribes hnRNA, and RNA pol III transcribes tRNA/5srRNA.",
+    "explanation": "- (P) DNA polymerase: $5' \\rightarrow 3'$ polymerisation $\\rightarrow$ (3).\n- (Q) DNA ligase: seals Okazaki fragments $\\rightarrow$ (1).\n- (R) RNA polymerase II: transcribes hnRNA $\\rightarrow$ (2).\n- (S) Aminoacylation: links ATP-activated amino acid to tRNA $\\rightarrow$ (4).\nHence P-3, Q-1, R-2, S-4.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-op-365-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the population interactions in List I with their examples in List II:\n\nList I:\n(P) Mutualism ($+, +$)\n(Q) Commensalism ($+, 0$)\n(R) Parasitism ($+, -$)\n(S) Amensalism ($-, 0$)\n\nList II:\n(1) *Cuscuta* growing on a hedge plant\n(2) Orchid growing as an epiphyte on a mango branch\n(3) *Penicillium* secreting penicillin that inhibits bacteria without benefiting itself\n(4) Lichens (fungus and photosynthetic algae)",
+    "options": [
+      "P-4, Q-2, R-1, S-3",
+      "P-2, Q-4, R-1, S-3",
+      "P-4, Q-1, R-2, S-3",
+      "P-4, Q-2, R-3, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "In commensalism one benefits and the other is unaffected; in amensalism one is harmed and the other is unaffected.",
+    "explanation": "- (P) Mutualism ($+, +$): Lichens $\\rightarrow$ (4).\n- (Q) Commensalism ($+, 0$): Orchid on mango branch $\\rightarrow$ (2).\n- (R) Parasitism ($+, -$): *Cuscuta* on hedge plant $\\rightarrow$ (1).\n- (S) Amensalism ($-, 0$): *Penicillium* inhibiting bacteria $\\rightarrow$ (3).\nHence P-4, Q-2, R-1, S-3.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

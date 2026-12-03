@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_c_sbc_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which of the following concentration terms is independent of temperature?",
+    "options": [
+      "Molarity ($M$)",
+      "Normality ($N$)",
+      "Molality ($m$)",
+      "Volume percentage ($v/v\\%$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Look for a concentration unit defined strictly in terms of masses, which do not expand with temperature.",
+    "explanation": "Molality ($m$) is defined as moles of solute per kilogram of solvent. Since mass does not change with temperature (unlike volume), molality is independent of temperature.",
+    "source": "NCERT Class 11 Chemistry, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c11_c_sa_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Which mathematical inequality expresses Heisenberg's Uncertainty Principle for simultaneous measurement of position ($\\Delta x$) and momentum ($\\Delta p_x$)?",
+    "options": [
+      "$\\Delta x \\cdot \\Delta p_x \\le \\frac{h}{4\\pi}$",
+      "$\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$",
+      "$\\Delta x \\cdot \\Delta p_x = \\frac{h}{2\\pi}$",
+      "$\\frac{\\Delta x}{\\Delta p_x} \\ge \\frac{h}{4\\pi}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The product of the two uncertainties has a lower bound proportional to Planck's constant $h$.",
+    "explanation": "Heisenberg's uncertainty principle states that it is impossible to determine simultaneously the exact position and exact momentum of an electron, expressed as $\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$.",
+    "source": "NCERT Class 11 Chemistry, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c11_c_td_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "For an exothermic chemical reaction carried out at constant pressure, what is the sign of the enthalpy change ($\\Delta H$)?",
+    "options": [
+      "Positive ($\\Delta H > 0$)",
+      "Negative ($\\Delta H < 0$)",
+      "Always zero ($\\Delta H = 0$)",
+      "Always equal to $+RT$"
+    ],
+    "correctIndex": 1,
+    "hint": "In an exothermic reaction, heat is evolved by the system to the surroundings.",
+    "explanation": "Exothermic reactions evolve heat to the surroundings, so the enthalpy of products is less than that of reactants, giving a negative $\\Delta H$ ($\\Delta H < 0$).",
+    "source": "NCERT Class 11 Chemistry, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c11_cs_ctp_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "In Python, which keyword is used to begin the definition of a user-defined function?",
+    "options": [
+      "`func`",
+      "`function`",
+      "`def`",
+      "`define`"
+    ],
+    "correctIndex": 2,
+    "hint": "It is a 3-letter abbreviation of 'define'.",
+    "explanation": "In Python, a user-defined function header always begins with the `def` keyword followed by the function name and parentheses.",
+    "source": "NCERT Class 11 Computer Science, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c11_cs_cso_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which basic logic gate has a single input and outputs `1` (TRUE) when the input is `0` (FALSE), and `0` when the input is `1`?",
+    "options": [
+      "AND gate",
+      "OR gate",
+      "NOT gate",
+      "XOR gate"
+    ],
+    "correctIndex": 2,
+    "hint": "It is also known as an inverter.",
+    "explanation": "A NOT gate (inverter) takes one input and produces its logical complement as output: `NOT 0 = 1` and `NOT 1 = 0`.",
+    "source": "NCERT Class 11 Computer Science, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c11_cs_sle_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the trail of data a person leaves behind while using the internet—such as websites visited, emails sent, and online posts—called?",
+    "options": [
+      "Firewall",
+      "Digital footprint",
+      "Encryption key",
+      "Bandwidth"
+    ],
+    "correctIndex": 1,
+    "hint": "It can be active (deliberately shared) or passive (collected automatically).",
+    "explanation": "A digital footprint is the trail of data left behind by a user's online activities, including browsing history, emails, and social media interactions.",
+    "source": "NCERT Class 11 Computer Science, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c11_eng_gr_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Identify the type of subordinate clause in italics: \"I know *where she lives*.\"",
+    "options": [
+      "Adjective (Relative) clause",
+      "Adverb clause of place",
+      "Noun clause",
+      "Independent main clause"
+    ],
+    "correctIndex": 2,
+    "hint": "Ask 'What do I know?' — the clause functions as the direct object of the verb `know`.",
+    "explanation": "The clause *where she lives* acts as the object of the transitive verb `know` (answering 'what?'), so it is a noun clause.",
+    "source": "CBSE Class 11 English Core Grammar (pattern-based)"
+  },
+  {
+    "id": "c11_eng_hs_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "In A.R. Williams's *Discovering Tut: the Saga Continues* (*Hornbill*), who was the British archaeologist who discovered King Tutankhamun's tomb in 1922?",
+    "options": [
+      "Howard Carter",
+      "Zahi Hawass",
+      "Arthur Evans",
+      "Flinders Petrie"
+    ],
+    "correctIndex": 0,
+    "hint": "He made the discovery in Egypt's Valley of the Kings after years of futile searching.",
+    "explanation": "Howard Carter was the British archaeologist who in 1922 discovered King Tut's tomb after years of searching in the Valley of the Kings.",
+    "source": "NCERT Class 11 Hornbill, Chapter 3 (pattern-based)"
+  },
+  {
+    "id": "c11_eng_rc_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "In CBSE Class 11 English Core Note-Making, which section accompanies the structured notes to present the main points in a brief, connected paragraph (around 50 words)?",
+    "options": [
+      "Bibliography",
+      "Summary",
+      "Appendix",
+      "Glossary"
+    ],
+    "correctIndex": 1,
+    "hint": "It condenses the key ideas from the notes into complete, grammatically connected sentences.",
+    "explanation": "In CBSE Class 11 English Core, the Note-Making task is followed by writing a concise Summary (around 50 words) based on the notes prepared.",
+    "source": "CBSE Class 11 English Core Writing Skills (pattern-based)"
+  },
+  {
+    "id": "c11_m_bt_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "How many terms are there in the binomial expansion of $(x + 2y)^{10}$?",
+    "options": [
+      "$9$",
+      "$10$",
+      "$11$",
+      "$12$"
+    ],
+    "correctIndex": 2,
+    "hint": "The expansion of $(a + b)^n$ has $n + 1$ terms.",
+    "explanation": "For a non-negative integer $n$, the binomial expansion of $(a + b)^n$ contains $n + 1$ terms. For $n = 10$, there are $10 + 1 = 11$ terms.",
+    "source": "NCERT Class 11 Mathematics, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c11_m_cn_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the complex conjugate of $z = -5 + 7i$?",
+    "options": [
+      "$5 + 7i$",
+      "$-5 - 7i$",
+      "$5 - 7i$",
+      "$7 - 5i$"
+    ],
+    "correctIndex": 1,
+    "hint": "Keep the real part unchanged and reverse the sign of the imaginary part.",
+    "explanation": "The conjugate of $z = a + ib$ is $\\bar{z} = a - ib$. For $z = -5 + 7i$, $\\bar{z} = -5 - 7i$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 4 (pattern-based)"
+  },
+  {
+    "id": "c11_m_cs_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What are the coordinates of the focus of the parabola $y^2 = 12x$?",
+    "options": [
+      "$(0, 3)$",
+      "$(3, 0)$",
+      "$(12, 0)$",
+      "$(-3, 0)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare with the standard form $y^2 = 4ax$, whose focus is $(a, 0)$.",
+    "explanation": "Comparing $y^2 = 12x$ with $y^2 = 4ax$, we get $4a = 12 \\implies a = 3$. Hence the focus is $(a, 0) = (3, 0)$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c11_m_3d_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the equation of the $xy$-plane in three-dimensional coordinate geometry?",
+    "options": [
+      "$x = 0$",
+      "$y = 0$",
+      "$z = 0$",
+      "$x + y = 0$"
+    ],
+    "correctIndex": 2,
+    "hint": "Every point lying in the $xy$-plane has its third coordinate equal to zero.",
+    "explanation": "Any point in the $xy$-plane has the form $(x, y, 0)$, so the equation of the $xy$-plane is $z = 0$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_ld_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "What is $\\frac{d}{dx}(\\sin x)$?",
+    "options": [
+      "$-\\cos x$",
+      "$\\cos x$",
+      "$\\sec^2 x$",
+      "$-\\sin x$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the standard derivative of the sine function.",
+    "explanation": "The derivative of $\\sin x$ with respect to $x$ is $\\cos x$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 12 (pattern-based)"
+  },
+  {
+    "id": "c11_m_li_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Ravi obtained $70$ and $75$ marks in his first two unit tests. What are the minimum marks he must score in the third test to achieve an average of at least $60$ marks?",
+    "options": [
+      "$30$",
+      "$35$",
+      "$40$",
+      "$45$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set up the inequality $\\frac{70 + 75 + x}{3} \\ge 60$.",
+    "explanation": "Let $x$ be the marks in the third test. Then $\\frac{70 + 75 + x}{3} \\ge 60 \\implies 145 + x \\ge 180 \\implies x \\ge 35$. Thus the minimum marks required is $35$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 5 (pattern-based)"
+  }
+]

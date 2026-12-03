@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_gi_brds_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "Pointing to a boy in a photograph, Ritu said, \"He is the only son of my father's father's only son.\" How is the boy related to Ritu?",
+    "options": [
+      "Cousin",
+      "Brother",
+      "Uncle",
+      "Nephew"
+    ],
+    "correctIndex": 1,
+    "hint": "Break down the relation from 'my father's father's only son' step by step.",
+    "explanation": "Ritu's father's father is her paternal grandfather. His only son is Ritu's father. The only son of Ritu's father is Ritu's brother.",
+    "source": "SSC CGL General Intelligence — Blood Relations"
+  },
+  {
+    "id": "ssc_gi_ca_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "In a certain code language, `MANGO` is written as `OCPIQ`. How will `APPLE` be written in that code?",
+    "options": [
+      "`CRRNG`",
+      "`CRRMG`",
+      "`BQQMF`",
+      "`CSQNH`"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the alphabetical shift for each letter in `MANGO` to `OCPIQ`.",
+    "explanation": "Each letter is shifted forward by 2 positions in the English alphabet: M(+2)=O, A(+2)=C, N(+2)=P, G(+2)=I, O(+2)=Q. Applying +2 to `APPLE` gives A->C, P->R, P->R, L->N, E->G, i.e., `CRRNG`.",
+    "source": "SSC CGL General Intelligence — Coding-Decoding"
+  },
+  {
+    "id": "ssc_gi_nvsr_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 40,
+    "question": "A solid cube of side $3\\text{ cm}$ is painted red on all six faces and then cut into $27$ identical smaller cubes of side $1\\text{ cm}$. How many smaller cubes have exactly two faces painted?",
+    "options": [
+      "$8$",
+      "$12$",
+      "$6$",
+      "$16$"
+    ],
+    "correctIndex": 1,
+    "hint": "Cubes with exactly two faces painted lie along the edges (excluding corners). Use $12(n - 2)$.",
+    "explanation": "For an $n \\times n \\times n$ cube with $n = 3$, the number of smaller cubes with exactly two faces painted is $12(n - 2) = 12(3 - 2) = 12$.",
+    "source": "SSC CGL General Intelligence — Cubes and Dice"
+  },
+  {
+    "id": "ssc_gi_sc_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Which number will replace the question mark ($?$) in the following series?\n$3, 7, 15, 31, 63, ?$",
+    "options": [
+      "$125$",
+      "$127$",
+      "$129$",
+      "$126$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the relation between consecutive terms: multiply by $2$ and add $1$.",
+    "explanation": "Each term is obtained by doubling the previous term and adding $1$: $3\\times 2 + 1 = 7$, $7\\times 2 + 1 = 15$, $15\\times 2 + 1 = 31$, $31\\times 2 + 1 = 63$, so $63\\times 2 + 1 = 127$.",
+    "source": "SSC CGL General Intelligence — Number Series"
+  },
+  {
+    "id": "ssc_gi_svd_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 45,
+    "question": "Read the given statements and conclusions carefully and decide which conclusion(s) logically follow(s).\nStatements:\n1. All pens are books.\n2. Some books are pencils.\nConclusions:\nI. Some pens are pencils.\nII. All pencils are books.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "correctIndex": 3,
+    "hint": "Draw the possible Venn diagrams; 'Some books are pencils' does not force pens and pencils to overlap.",
+    "explanation": "From 'All pens are books' and 'Some books are pencils', there is no definite overlap between pens and pencils (so I does not follow), and 'Some books are pencils' does not imply 'All pencils are books' (so II does not follow).",
+    "source": "SSC CGL General Intelligence — Syllogism"
+  },
+  {
+    "id": "ssc_qa_as_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "If $x + \\frac{1}{x} = 5$, what is the value of $x^2 + \\frac{1}{x^2}$?",
+    "options": [
+      "$21$",
+      "$23$",
+      "$25$",
+      "$27$"
+    ],
+    "correctIndex": 1,
+    "hint": "Square both sides of $x + \\frac{1}{x} = 5$.",
+    "explanation": "Squaring both sides gives $\\left(x + \\frac{1}{x}\\right)^2 = 25 \\implies x^2 + \\frac{1}{x^2} + 2 = 25 \\implies x^2 + \\frac{1}{x^2} = 23$.",
+    "source": "SSC CGL Quantitative Aptitude — Algebra"
+  },
+  {
+    "id": "ssc_qa_di_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 45,
+    "question": "The monthly expenses of a family are: Rent ₹$12{,}000$, Food ₹$15{,}000$, Education ₹$8{,}000$, and Savings ₹$5{,}000$. If this data is represented on a pie chart, what is the central angle corresponding to Food?",
+    "options": [
+      "$120^\\circ$",
+      "$135^\\circ$",
+      "$144^\\circ$",
+      "$150^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Central angle $= \\frac{\\text{Food expense}}{\\text{Total expense}} \\times 360^\\circ$.",
+    "explanation": "Total monthly amount $= 12{,}000 + 15{,}000 + 8{,}000 + 5{,}000 = 40{,}000$. Central angle for Food $= \\frac{15{,}000}{40{,}000} \\times 360^\\circ = \\frac{3}{8} \\times 360^\\circ = 135^\\circ$.",
+    "source": "SSC CGL Quantitative Aptitude — Data Interpretation"
+  },
+  {
+    "id": "ssc_qa_gm_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 40,
+    "question": "If the radius of a right circular cylinder is doubled and its height is halved, what is the ratio of the new volume to the original volume?",
+    "options": [
+      "$1 : 1$",
+      "$2 : 1$",
+      "$4 : 1$",
+      "$1 : 2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Volume of a cylinder is $V = \\pi r^2 h$.",
+    "explanation": "Original volume $V_1 = \\pi r^2 h$. New volume $V_2 = \\pi (2r)^2 \\left(\\frac{h}{2}\\right) = 2\\pi r^2 h$. Thus, $V_2 : V_1 = 2 : 1$.",
+    "source": "SSC CGL Quantitative Aptitude — Mensuration"
+  },
+  {
+    "id": "ssc_qa_nss_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "What is the unit digit of $7^{35}$?",
+    "options": [
+      "$1$",
+      "$3$",
+      "$7$",
+      "$9$"
+    ],
+    "correctIndex": 1,
+    "hint": "The unit digits of powers of $7$ repeat in a cycle of $4$: $7, 9, 3, 1$.",
+    "explanation": "Dividing the exponent $35$ by $4$ gives remainder $3$ ($35 = 4 \\times 8 + 3$). Therefore, the unit digit of $7^{35}$ is the same as the unit digit of $7^3 = 343$, which is $3$.",
+    "source": "SSC CGL Quantitative Aptitude — Number System"
+  },
+  {
+    "id": "ssc_qa_ppl_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "An article is sold for ₹$540$ at a profit of $20\\%$. What is its cost price?",
+    "options": [
+      "₹$432$",
+      "₹$450$",
+      "₹$460$",
+      "₹$480$"
+    ],
+    "correctIndex": 1,
+    "hint": "Selling Price $= 120\\%$ of Cost Price.",
+    "explanation": "Let the cost price be $CP$. Given $1.20 \\times CP = 540$, so $CP = \\frac{540}{1.20} = ₹450$.",
+    "source": "SSC CGL Quantitative Aptitude — Profit and Loss"
+  },
+  {
+    "id": "ssc_qa_rmp_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "If $A : B = 2 : 3$ and $B : C = 4 : 5$, what is $A : B : C$?",
+    "options": [
+      "$8 : 12 : 15$",
+      "$6 : 12 : 15$",
+      "$8 : 15 : 12$",
+      "$2 : 4 : 5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Make the value of $B$ equal in both ratios by taking $\\text{LCM}(3, 4) = 12$.",
+    "explanation": "Multiplying $A : B = 2 : 3$ by $4$ gives $8 : 12$, and multiplying $B : C = 4 : 5$ by $3$ gives $12 : 15$. Combining them gives $A : B : C = 8 : 12 : 15$.",
+    "source": "SSC CGL Quantitative Aptitude — Ratio and Proportion"
+  },
+  {
+    "id": "ssc_qa_sci_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "A sum of money doubles itself in $8$ years at simple interest. What is the rate of interest per annum?",
+    "options": [
+      "$10\\%$",
+      "$12.5\\%$",
+      "$15\\%$",
+      "$8\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "When a sum doubles, simple interest $SI$ equals principal $P$.",
+    "explanation": "Since the sum doubles, $SI = P$. Using $SI = \\frac{P \\times R \\times T}{100}$, we get $P = \\frac{P \\times R \\times 8}{100} \\implies R = \\frac{100}{8} = 12.5\\%$ per annum.",
+    "source": "SSC CGL Quantitative Aptitude — Simple Interest"
+  },
+  {
+    "id": "ssc_qa_tw_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "$A$ can complete a piece of work in $12$ days and $B$ can complete the same work in $24$ days. In how many days can they complete the work if they work together?",
+    "options": [
+      "$6$ days",
+      "$8$ days",
+      "$9$ days",
+      "$10$ days"
+    ],
+    "correctIndex": 1,
+    "hint": "Add their one-day work rates: $\\frac{1}{12} + \\frac{1}{24}$.",
+    "explanation": "Together, their one-day work is $\\frac{1}{12} + \\frac{1}{24} = \\frac{2 + 1}{24} = \\frac{3}{24} = \\frac{1}{8}$. Hence, they will finish the work in $8$ days.",
+    "source": "SSC CGL Quantitative Aptitude — Time and Work"
+  },
+  {
+    "id": "ssc_qa_tsd_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "A train $150\\text{ m}$ long passes a stationary pole in $15\\text{ s}$. What is the speed of the train in $\\text{km h}^{-1}$?",
+    "options": [
+      "$30\\text{ km h}^{-1}$",
+      "$36\\text{ km h}^{-1}$",
+      "$45\\text{ km h}^{-1}$",
+      "$54\\text{ km h}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find speed in $\\text{m s}^{-1}$ and multiply by $\\frac{18}{5}$.",
+    "explanation": "Speed in $\\text{m s}^{-1}$ is $\\frac{150}{15} = 10\\text{ m s}^{-1}$. Converting to $\\text{km h}^{-1}$: $10 \\times \\frac{18}{5} = 36\\text{ km h}^{-1}$.",
+    "source": "SSC CGL Quantitative Aptitude — Time, Speed and Distance"
+  },
+  {
+    "id": "ssc_qa_th_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 45,
+    "question": "If $\\sin\\theta + \\cos\\theta = \\sqrt{2}\\cos\\theta$ for $0^\\circ < \\theta < 90^\\circ$, what is the value of $\\tan\\theta$?",
+    "options": [
+      "$\\sqrt{2} + 1$",
+      "$\\sqrt{2} - 1$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\sqrt{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide both sides of the equation by $\\cos\\theta$.",
+    "explanation": "Since $0^\\circ < \\theta < 90^\\circ$, $\\cos\\theta \\neq 0$. Dividing both sides by $\\cos\\theta$ gives $\\tan\\theta + 1 = \\sqrt{2} \\implies \\tan\\theta = \\sqrt{2} - 1$.",
+    "source": "SSC CGL Quantitative Aptitude — Trigonometry"
+  }
+]

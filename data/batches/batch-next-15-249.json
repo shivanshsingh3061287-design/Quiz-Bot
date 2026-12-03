@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_math_tf_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is $60^\\circ$ expressed in radian measure?",
+    "options": [
+      "$\\frac{\\pi}{6}\\text{ rad}$",
+      "$\\frac{\\pi}{4}\\text{ rad}$",
+      "$\\frac{\\pi}{3}\\text{ rad}$",
+      "$\\frac{\\pi}{2}\\text{ rad}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\text{Radian measure} = \\frac{\\pi}{180^\\circ} \\times \\text{Degree measure}$.",
+    "explanation": "Multiplying by $\\frac{\\pi}{180^\\circ}$ gives $60^\\circ \\times \\frac{\\pi}{180^\\circ} = \\frac{\\pi}{3}\\text{ radians}$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 3 (Trigonometric Functions)"
+  },
+  {
+    "id": "cbse11_phy_grav_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Assuming the Earth to be a uniform sphere of radius $R_E$, what is the value of the acceleration due to gravity $g$ at the centre of the Earth?",
+    "options": [
+      "$9.8\\text{ m/s}^2$",
+      "$4.9\\text{ m/s}^2$",
+      "$0\\text{ m/s}^2$",
+      "Infinite"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $g(d) = g\\left(1 - \\frac{d}{R_E}\\right)$ at depth $d = R_E$.",
+    "explanation": "At depth $d = R_E$ (the centre of the Earth), $g(R_E) = g\\left(1 - \\frac{R_E}{R_E}\\right) = 0$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 7 (Gravitation)"
+  },
+  {
+    "id": "cbse11_phy_kt_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "According to the kinetic theory of gases, what is the average translational kinetic energy of a single molecule of an ideal gas at absolute temperature $T$?",
+    "options": [
+      "$\\frac{1}{2}k_B T$",
+      "$k_B T$",
+      "$\\frac{3}{2}k_B T$",
+      "$\\frac{5}{2}k_B T$"
+    ],
+    "correctIndex": 2,
+    "hint": "Each of the $3$ translational degrees of freedom contributes $\\frac{1}{2}k_B T$ by the equipartition theorem.",
+    "explanation": "By the kinetic theory of gases, the average translational kinetic energy per molecule is $\\frac{3}{2}k_B T$, depending only on absolute temperature $T$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 12 (Kinetic Theory)"
+  },
+  {
+    "id": "cbse11_phy_lom_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which of Newton's laws of motion is also known as the law of inertia?",
+    "options": [
+      "Newton's First Law",
+      "Newton's Second Law",
+      "Newton's Third Law",
+      "Newton's Law of Gravitation"
+    ],
+    "correctIndex": 0,
+    "hint": "It states that every body continues in its state of rest or uniform motion in a straight line unless compelled by an external net force.",
+    "explanation": "Newton's First Law of Motion defines the property of inertia—resistance to change in state of rest or uniform motion—and is therefore called the law of inertia.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 4 (Laws of Motion)"
+  },
+  {
+    "id": "cbse11_phy_mpf_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the SI unit of the coefficient of viscosity ($\\eta$)?",
+    "options": [
+      "$\\text{N}\\cdot\\text{m}^{-2}$",
+      "$\\text{Pa}\\cdot\\text{s}$",
+      "$\\text{N}\\cdot\\text{s}^{-1}$",
+      "$\\text{kg}\\cdot\\text{m}^{-2}\\cdot\\text{s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Viscosity is the ratio of shearing stress ($\\text{Pa}$) to velocity gradient ($\\text{s}^{-1}$).",
+    "explanation": "Coefficient of viscosity $\\eta = \\frac{\\text{Shearing stress}}{\\text{Strain rate}} = \\frac{\\text{Pa}}{\\text{s}^{-1}} = \\text{Pa}\\cdot\\text{s}$ (also called poiseuille, $\\text{Pl}$, or $\\text{N}\\cdot\\text{s}\\cdot\\text{m}^{-2}$).",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 9 (Mechanical Properties of Fluids)"
+  },
+  {
+    "id": "cbse11_phy_mps_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Within the elastic limit, what is the ratio of tensile (or compressive) stress to longitudinal strain called?",
+    "options": [
+      "Bulk modulus",
+      "Shear modulus",
+      "Young's modulus",
+      "Poisson's ratio"
+    ],
+    "correctIndex": 2,
+    "hint": "It is denoted by $Y$ and measures the stiffness of a wire or rod under tension or compression.",
+    "explanation": "Young's modulus ($Y$) is defined as the ratio of tensile or compressive stress ($\\sigma$) to longitudinal strain ($\\varepsilon$) within the elastic limit: $Y = \\frac{\\sigma}{\\varepsilon}$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 8 (Mechanical Properties of Solids)"
+  },
+  {
+    "id": "cbse11_phy_mp_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the direction of the centripetal acceleration of a particle undergoing uniform circular motion?",
+    "options": [
+      "Along the tangent to the circle in the direction of motion",
+      "Radially outward, away from the centre",
+      "Radially inward, towards the centre of the circle",
+      "Perpendicular to the plane of the circle"
+    ],
+    "correctIndex": 2,
+    "hint": "The word *centripetal* means 'centre-seeking'.",
+    "explanation": "In uniform circular motion, the acceleration $\\vec{a}_c$ (of magnitude $v^2/R$) is always directed radially inward towards the centre of the circle, perpendicular to the instantaneous velocity.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 3 (Motion in a Plane)"
+  },
+  {
+    "id": "cbse11_phy_msl_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What physical quantity is given by the area under a velocity-time ($v$-$t$) graph?",
+    "options": [
+      "Acceleration",
+      "Displacement",
+      "Jerk",
+      "Force"
+    ],
+    "correctIndex": 1,
+    "hint": "Integrate $v = \\frac{dx}{dt}$ over a time interval $[t_1, t_2]$.",
+    "explanation": "The area under the velocity-time curve between two instants $t_1$ and $t_2$ equals $\\int_{t_1}^{t_2} v\\,dt$, which is the displacement of the object during that interval.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 2 (Motion in a Straight Line)"
+  },
+  {
+    "id": "cbse11_phy_osc_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In simple harmonic motion (SHM), where is the speed of the oscillating particle maximum?",
+    "options": [
+      "At the extreme positions ($x = \\pm A$)",
+      "At the mean (equilibrium) position ($x = 0$)",
+      "At $x = \\frac{A}{2}$",
+      "At $x = \\frac{A}{\\sqrt{2}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v = \\omega\\sqrt{A^2 - x^2}$.",
+    "explanation": "From $v = \\omega\\sqrt{A^2 - x^2}$, speed is maximum ($v_{\\max} = \\omega A$) when $x = 0$, i.e., at the mean (equilibrium) position.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 13 (Oscillations)"
+  },
+  {
+    "id": "cbse11_phy_sprm_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the rotational analogue of force in rotational motion?",
+    "options": [
+      "Angular momentum",
+      "Moment of inertia",
+      "Torque (moment of force)",
+      "Angular velocity"
+    ],
+    "correctIndex": 2,
+    "hint": "Just as force causes linear acceleration ($F = ma$), this quantity causes angular acceleration ($\\tau = I\\alpha$).",
+    "explanation": "Torque (or moment of force, $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$) is the rotational analogue of force in linear motion.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 6 (System of Particles and Rotational Motion)"
+  },
+  {
+    "id": "cbse11_phy_tpm_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the normal boiling point of water ($100^\\circ\\text{C}$) on the Kelvin temperature scale?",
+    "options": [
+      "$273.15\\text{ K}$",
+      "$373.15\\text{ K}$",
+      "$100\\text{ K}$",
+      "$212\\text{ K}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $T(\\text{K}) = t(^\\circ\\text{C}) + 273.15$.",
+    "explanation": "Converting Celsius to Kelvin gives $T = 100 + 273.15 = 373.15\\text{ K}$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 10 (Thermal Properties of Matter)"
+  },
+  {
+    "id": "cbse11_phy_thermo_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which thermodynamic process occurs at constant temperature ($\\Delta T = 0$)?",
+    "options": [
+      "Adiabatic process",
+      "Isobaric process",
+      "Isochoric process",
+      "Isothermal process"
+    ],
+    "correctIndex": 3,
+    "hint": "The prefix *iso-* means 'equal/constant' and *thermal* refers to temperature.",
+    "explanation": "An isothermal process is a thermodynamic process in which the temperature of the system remains constant ($T = \\text{constant}$).",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 11 (Thermodynamics)"
+  },
+  {
+    "id": "cbse11_phy_um_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "How many significant figures are there in the measurement $0.00450\\text{ m}$?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Leading zeroes are never significant, whereas trailing zeroes after a decimal point are significant.",
+    "explanation": "In $0.00450\\text{ m}$, the leading zeroes ($0.00$) are not significant, while $4$, $5$, and the trailing $0$ are significant—giving $3$ significant figures.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 1 (Units and Measurements)"
+  },
+  {
+    "id": "cbse11_phy_waves_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the correct relation between wave speed $v$, frequency $\\nu$, and wavelength $\\lambda$ of a progressive wave?",
+    "options": [
+      "$v = \\frac{\\nu}{\\lambda}$",
+      "$v = \\nu\\lambda$",
+      "$v = \\frac{\\lambda}{\\nu}$",
+      "$v = \\nu^2\\lambda$"
+    ],
+    "correctIndex": 1,
+    "hint": "In one time period $T = \\frac{1}{\\nu}$, the wave travels a distance equal to one wavelength $\\lambda$.",
+    "explanation": "Since a wave advances by distance $\\lambda$ in one time period $T$, $v = \\frac{\\lambda}{T} = \\nu\\lambda$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 14 (Waves)"
+  },
+  {
+    "id": "cbse11_phy_wep_12",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "How many joules of energy are equivalent to $1\\text{ kilowatt-hour}$ ($1\\text{ kWh}$)?",
+    "options": [
+      "$3.6 \\times 10^3\\text{ J}$",
+      "$3.6 \\times 10^5\\text{ J}$",
+      "$3.6 \\times 10^6\\text{ J}$",
+      "$10^6\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$1\\text{ kW} = 1000\\text{ W}$ and $1\\text{ hour} = 3600\\text{ s}$.",
+    "explanation": "$1\\text{ kWh} = 1000\\text{ J/s} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J}$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 5 (Work, Energy and Power)"
+  }
+]

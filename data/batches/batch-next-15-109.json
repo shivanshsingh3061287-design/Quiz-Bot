@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_p_mecm_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the magnitude of the magnetic field at the centre of a circular coil of $N$ turns and radius $R$ carrying a steady current $I$?",
+    "options": [
+      "$\\frac{\\mu_0 N I}{2\\pi R}$",
+      "$\\frac{\\mu_0 N I}{2R}$",
+      "$\\frac{\\mu_0 N I}{4\\pi R}$",
+      "$\\frac{\\mu_0 I}{2N R}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the Biot–Savart law to a circular current loop and multiply by $N$ turns.",
+    "explanation": "By the Biot–Savart law, the magnetic field at the centre of a single circular loop of radius $R$ carrying current $I$ is $\\frac{\\mu_0 I}{2R}$. For $N$ tightly wound turns, $B = \\frac{\\mu_0 N I}{2R}$.",
+    "source": "NCERT Class 12 Physics — Moving Charges and Magnetism"
+  },
+  {
+    "id": "neet_p_msprb_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the moment of inertia of a uniform thin circular ring of mass $M$ and radius $R$ about an axis passing through its centre and perpendicular to its plane?",
+    "options": [
+      "$\\frac{1}{2}MR^2$",
+      "$MR^2$",
+      "$\\frac{2}{5}MR^2$",
+      "$2MR^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Every mass element $dm$ of the ring is at the same perpendicular distance $R$ from the axis.",
+    "explanation": "Since all mass elements of the thin ring lie at distance $R$ from the central perpendicular axis, $I = \\int R^2\\,dm = MR^2$.",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "neet_p_ow_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Two sound waves of slightly different frequencies $\\nu_1$ and $\\nu_2$ travelling in the same direction superpose. What is the beat frequency heard by a stationary listener?",
+    "options": [
+      "$\\nu_1 + \\nu_2$",
+      "$|\\nu_1 - \\nu_2|$",
+      "$\\frac{\\nu_1 + \\nu_2}{2}$",
+      "$\\frac{|\\nu_1 - \\nu_2|}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "One beat corresponds to one waxing and one waning of sound intensity per cycle.",
+    "explanation": "When two waves of frequencies $\\nu_1$ and $\\nu_2$ interfere, the number of beats heard per second (beat frequency) equals the difference in their frequencies: $\\nu_{\\text{beat}} = |\\nu_1 - \\nu_2|$.",
+    "source": "NCERT Class 11 Physics — Waves"
+  },
+  {
+    "id": "neet_p_pbm_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "According to Bernoulli's equation for the steady, streamlined flow of an ideal incompressible non-viscous fluid, which quantity remains constant along a streamline?",
+    "options": [
+      "$P + \\rho v^2 + \\rho g h$",
+      "$P + \\frac{1}{2}\\rho v^2 + \\rho g h$",
+      "$P + \\frac{1}{2}\\rho v^2 - \\rho g h$",
+      "$\\frac{1}{2}\\rho v^2 + \\rho g h$"
+    ],
+    "correctIndex": 1,
+    "hint": "It represents the sum of pressure energy, kinetic energy per unit volume, and gravitational potential energy per unit volume.",
+    "explanation": "Bernoulli's principle states that along a streamline of an ideal fluid, $P + \\frac{1}{2}\\rho v^2 + \\rho g h = \\text{constant}$.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  },
+  {
+    "id": "neet_p_tkt_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the adiabatic index $\\gamma = \\frac{C_P}{C_V}$ for a monoatomic ideal gas?",
+    "options": [
+      "$\\frac{7}{5}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{9}{7}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For a monoatomic gas ($f = 3$), $C_V = \\frac{3}{2}R$ and $C_P = C_V + R = \\frac{5}{2}R$.",
+    "explanation": "Using $C_V = \\frac{3}{2}R$ and $C_P = \\frac{5}{2}R$, the ratio $\\gamma = \\frac{C_P}{C_V} = \\frac{5/2}{3/2} = \\frac{5}{3}$.",
+    "source": "NCERT Class 11 Physics — Kinetic Theory"
+  },
+  {
+    "id": "neet_p_um_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following pairs of physical quantities has the exact same dimensional formula?",
+    "options": [
+      "Force and Pressure",
+      "Work and Torque",
+      "Impulse and Power",
+      "Momentum and Energy"
+    ],
+    "correctIndex": 1,
+    "hint": "Both are products of force and a length-like quantity.",
+    "explanation": "Work ($W = F d \\cos\\theta$) and Torque ($\\tau = r F \\sin\\theta$) both have the dimensional formula $[\\text{M}^1\\text{L}^2\\text{T}^{-2}]$.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "neet_p_wep_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In a perfectly inelastic collision between two isolated bodies, which of the following statements is true?",
+    "options": [
+      "Both linear momentum and kinetic energy are conserved.",
+      "Linear momentum is conserved, and there is a loss of kinetic energy.",
+      "Kinetic energy is conserved, but linear momentum is not conserved.",
+      "Neither linear momentum nor kinetic energy is conserved."
+    ],
+    "correctIndex": 1,
+    "hint": "In any isolated collision, no external impulse acts on the system, while deformation dissipates mechanical energy.",
+    "explanation": "In a perfectly inelastic collision, the bodies stick together after impact. Total linear momentum is conserved (no net external force), but kinetic energy is not conserved (maximum possible kinetic energy is lost as heat/sound/deformation).",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "ssc_ec_apdis_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Select the correct passive voice form of the interrogative sentence:\n\"Who broke this window?\"",
+    "options": [
+      "By whom was this window broken?",
+      "Who was broken this window by?",
+      "By whom is this window broken?",
+      "Whom was this window broken?"
+    ],
+    "correctIndex": 0,
+    "hint": "'Who' in active voice changes to 'By whom' at the beginning of a formal passive question.",
+    "explanation": "In simple past active voice ('Who broke this window?'), 'Who' becomes 'By whom', followed by auxiliary 'was' + subject 'this window' + past participle 'broken'.",
+    "source": "SSC CGL English Comprehension — Active and Passive Voice"
+  },
+  {
+    "id": "ssc_ec_essi_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Identify the segment in the sentence that contains a grammatical error:\n\"Scarcely had he reached the station / than the train departed / from platform number two.\"",
+    "options": [
+      "Scarcely had he reached the station",
+      "than the train departed",
+      "from platform number two",
+      "No error"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the correlative conjunction paired with 'Scarcely' or 'Hardly'.",
+    "explanation": "'Scarcely' and 'Hardly' are followed by 'when' (or 'before'), not 'than' ('than' is used with 'No sooner'). Thus, 'than the train departed' should be 'when the train departed'.",
+    "source": "SSC CGL English Comprehension — Error Spotting"
+  },
+  {
+    "id": "ssc_ec_iowct_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Select the most appropriate meaning of the given idiom:\n\"To spill the beans\"",
+    "options": [
+      "To waste food carelessly",
+      "To reveal a secret accidentally or prematurely",
+      "To work very hard on a project",
+      "To make a situation worse by arguing"
+    ],
+    "correctIndex": 1,
+    "hint": "Think of letting confidential information slip out.",
+    "explanation": "The idiom 'to spill the beans' means to disclose secret or confidential information, often unintentionally.",
+    "source": "SSC CGL English Comprehension — Idioms and Phrases"
+  },
+  {
+    "id": "ssc_ga_gs_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which gas is dissolved under pressure in carbonated soft drinks and soda water to give them their characteristic fizz?",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correctIndex": 2,
+    "hint": "It forms weak carbonic acid in water and escapes as bubbles when the bottle is opened.",
+    "explanation": "Carbon dioxide ($\\text{CO}_2$) is dissolved under high pressure (Henry's law) in carbonated beverages; reducing the pressure releases $\\text{CO}_2$ gas bubbles.",
+    "source": "NCERT Science & SSC CGL General Awareness"
+  },
+  {
+    "id": "ssc_ga_ge_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which narrow channel of sea separates India (Tamil Nadu) from Sri Lanka?",
+    "options": [
+      "Ten Degree Channel",
+      "Palk Strait",
+      "Duncan Passage",
+      "Malacca Strait"
+    ],
+    "correctIndex": 1,
+    "hint": "It connects the Bay of Bengal in the northeast with the Gulf of Mannar in the southwest.",
+    "explanation": "India and Sri Lanka are separated by a narrow channel of sea formed by the Palk Strait and the Gulf of Mannar.",
+    "source": "NCERT Class 9 Geography — India: Size and Location"
+  },
+  {
+    "id": "ssc_ga_hc_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which Chola ruler built the famous Brihadisvara (Rajarajesvara) Temple at Thanjavur?",
+    "options": [
+      "Vijayalaya Chola",
+      "Rajaraja Chola I",
+      "Rajendra Chola I",
+      "Kulottunga Chola I"
+    ],
+    "correctIndex": 1,
+    "hint": "Completed around 1010 CE, it is part of the UNESCO 'Great Living Chola Temples'.",
+    "explanation": "The Brihadisvara Temple at Thanjavur was built by Rajaraja Chola I (reigned 985–1014 CE) and is a masterpiece of Dravidian temple architecture.",
+    "source": "NCERT History & SSC CGL Art and Culture"
+  },
+  {
+    "id": "ssc_ga_ie_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In Indian monetary policy, what is the 'Repo Rate'?",
+    "options": [
+      "The rate at which commercial banks lend to retail customers",
+      "The rate at which the RBI lends short-term funds to commercial banks against government securities",
+      "The rate at which the RBI borrows money from commercial banks",
+      "The minimum cash reserve ratio banks must hold with the RBI"
+    ],
+    "correctIndex": 1,
+    "hint": "'Repo' stands for Repurchase Option, used by RBI to inject liquidity.",
+    "explanation": "The Repo Rate is the policy interest rate at which the Reserve Bank of India (RBI) lends short-term money to commercial banks against eligible collateral (government securities).",
+    "source": "NCERT Class 12 Macroeconomics & SSC CGL Economics"
+  },
+  {
+    "id": "ssc_ga_ip_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Which right was removed from the list of Fundamental Rights and made a legal/constitutional right under Article 300A by the 44th Constitutional Amendment Act, 1978?",
+    "options": [
+      "Right to Education",
+      "Right to Property",
+      "Right to Constitutional Remedies",
+      "Right against Exploitation"
+    ],
+    "correctIndex": 1,
+    "hint": "It was originally guaranteed under Articles 19(1)(f) and 31.",
+    "explanation": "The 44th Constitutional Amendment Act, 1978 deleted the Right to Property from Part III (Fundamental Rights) and inserted Article 300A in Part XII, making it a legal right.",
+    "source": "Indian Polity — Fundamental Rights & Amendments"
+  }
+]

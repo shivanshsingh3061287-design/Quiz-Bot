@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-cs-dsn-413-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** During postfix expression evaluation using a stack, when a binary operator is encountered, the first popped value acts as the right operand and the second popped value acts as the left operand (e.g., `6 2 -` evaluates to `6 - 2 = 4`).\n**Statement II:** In computer networking, packet switching reserves a dedicated end-to-end physical circuit for the entire duration of a session, whereas circuit switching splits data into independent packets routed dynamically.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check operand order for non-commutative operators like `-` in a LIFO stack, and distinguish circuit switching from packet switching.",
+    "explanation": "In postfix evaluation, operands are pushed left-to-right, so the top of the stack holds the right operand and the element below it is the left operand (Statement I is true). Conversely, circuit switching reserves a dedicated physical path for the session, while packet switching breaks messages into packets routed independently (Statement II reverses the two and is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-dbms-413-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements regarding SQL:\n**Statement I:** The `HAVING` clause filters groups produced by `GROUP BY` and supports aggregate functions such as `COUNT(*)` or `AVG(Salary)`, whereas the `WHERE` clause filters individual rows before grouping.\n**Statement II:** In SQL, `COUNT(*)` ignores rows containing `NULL` values, whereas `COUNT(column_name)` includes `NULL` values in its count.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall how `COUNT(*)` vs `COUNT(col)` treats `NULL` values in a table.",
+    "explanation": "`WHERE` filters rows prior to grouping and cannot directly use aggregate functions, while `HAVING` filters aggregated groups (Statement I is true). However, `COUNT(*)` counts all rows (including rows with `NULL`s), whereas `COUNT(column_name)` counts only non-`NULL` values in that column (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-efh-413-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Trace the file pointer movement in the following Python code snippet:\n```python\nwith open(\"notes.txt\", \"w+\") as f:\n    f.write(\"PythonSQL\")\n    f.seek(6)\n    data = f.read()\n```\nWhat exact string is stored in `data`?",
+    "options": [
+      "`\"SQL\"`",
+      "`\"Python\"`",
+      "`\"\"` (empty string)",
+      "`\"nSQL\"`"
+    ],
+    "correctIndex": 0,
+    "hint": "Count 0-based byte offsets in `\"PythonSQL\"`: `P(0) y(1) t(2) h(3) o(4) n(5) S(6) Q(7) L(8)`.",
+    "explanation": "Opening in `\"w+\"` mode creates/truncates the file and writes `\"PythonSQL\"` ($9$ bytes, indices $0$ to $8$). Calling `f.seek(6)` moves the file pointer to offset $6$ (at `'S'`), so `f.read()` reads from index $6$ to EOF, returning `\"SQL\"`.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-flam-413-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements based on *Flamingo*:\n**Statement I:** In Alphonse Daudet's *The Last Lesson*, M. Hamel writes \"Vive La France!\" on the blackboard at the end of the lesson, embodying linguistic pride and quiet defiance against the order banning French in Alsace.\n**Statement II:** In Pablo Neruda's *Keeping Quiet*, the poet urges humanity to adopt total inactivity and permanent silence as a death-like withdrawal from the world.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall Neruda's explicit clarification: \"What I want should not be confused with total inactivity... I want no truck with death.\"",
+    "explanation": "M. Hamel's final gesture of writing \"Vive La France!\" expresses deep patriotism and devotion to his mother tongue (Statement I is true). In *Keeping Quiet*, Neruda explicitly rejects equating stillness with death or total inactivity, advocating only a brief pause for peaceful introspection (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-rccw-413-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R) regarding formal writing skills:\n**Assertion (A):** A formal reply declining a formal printed invitation should be written in the third person, politely express regret with a brief reason, and avoid first-person pronouns such as \"I\" or \"We\".\n**Reason (R):** Third-person phrasing preserves the objective, courteous register and conventional etiquette of formal invitations.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the CBSE format rules distinguishing formal third-person replies from informal first-person letter replies.",
+    "explanation": "In CBSE Creative Writing, formal replies to formal invitations use the third person, briefly acknowledge the invitation, express thanks/regret with a reason, and omit first-person pronouns to match the formal register of the invitation itself. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-vis-413-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements based on Jack Finney's *The Third Level* (Vistas):\n**Statement I:** The third level at Grand Central Station functions as Charley's psychological escape—a nostalgic refuge in 1894 Galesburg, Illinois, away from the insecurity and stress of modern life.\n**Statement II:** Sam Weiner's letter dated July 18, 1894, provides objective scientific proof that Grand Central Station houses an official time-travel portal operated by the railway authorities.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Consider whether the third level is a waking-dream wish fulfillment / psychological motif or a scientifically verified railway portal.",
+    "explanation": "The third level symbolizes Charley's yearning for the peaceful pre-war world of 1894 Galesburg (Statement I is true). Sam's letter blurs fantasy and reality as part of the story's speculative/psychological mystery rather than proving any official railway time-travel portal (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aod-413-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "For the function $f(x) = x^3 - 3x + 2$ on $\\mathbb{R}$, match Column I with Column II:\n**Column I**\nA. Intervals where $f$ is strictly increasing\nB. Interval where $f$ is strictly decreasing\nC. Point of local maximum\nD. Point of local minimum\n\n**Column II**\n(i) $x = -1$\n(ii) $(-\\infty, -1) \\cup (1, \\infty)$\n(iii) $x = 1$\n(iv) $(-1, 1)$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $f'(x) = 3(x^2 - 1)$ and $f''(x) = 6x$ to test signs.",
+    "explanation": "$f'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$. Thus $f'(x) > 0$ on $(-\\infty, -1) \\cup (1, \\infty)$ [A-(ii)] and $f'(x) < 0$ on $(-1, 1)$ [B-(iv)]. Since $f''(x) = 6x$, $f''(-1) = -6 < 0$ gives local maximum at $x = -1$ [C-(i)], and $f''(1) = 6 > 0$ gives local minimum at $x = 1$ [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aoi-413-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Given below are two statements:\n**Statement I:** The total area enclosed by the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a, b > 0$) is $\\pi ab$ square units.\n**Statement II:** The area bounded by the parabola $y^2 = 4ax$ ($a > 0$) and its latus rectum $x = a$ is $\\frac{4}{3}a^2$ square units.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Evaluate $2\\int_0^a 2\\sqrt{ax}\\,dx$ carefully to check Statement II.",
+    "explanation": "By symmetry, the ellipse area is $4\\int_0^a \\frac{b}{a}\\sqrt{a^2 - x^2}\\,dx = \\pi ab$ (Statement I is true). For $y^2 = 4ax$ bounded by $x = a$, the area is $2\\int_0^a 2\\sqrt{ax}\\,dx = 4\\sqrt{a}\\left[\\frac{2}{3}x^{3/2}\\right]_0^a = \\frac{8}{3}a^2$, not $\\frac{4}{3}a^2$ (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-cd-413-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** If a real-valued function $f$ is differentiable at $x = c$, then $f$ is necessarily continuous at $x = c$.\n**Statement II:** If a real-valued function $f$ is continuous at $x = c$, then $f$ is necessarily differentiable at $x = c$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Test the converse using $f(x) = |x|$ at $x = 0$.",
+    "explanation": "Differentiability at $x = c$ implies $\\lim_{x \\to c}[f(x) - f(c)] = \\lim_{x \\to c} \\frac{f(x) - f(c)}{x - c}(x - c) = f'(c)\\cdot 0 = 0$, so $f$ is continuous at $c$ (Statement I is true). However, $f(x) = |x|$ is continuous at $x = 0$ but has $LHD = -1 \\neq RHD = 1$, so continuity does not imply differentiability (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-det-413-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** If $A$ is a square matrix of order $3$ with $|A| = 5$, then $|2A| = 40$.\n**Statement II:** For any invertible square matrix $A$ of order $n$, $|\\operatorname{adj}(A)| = |A|^{n-1}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $|kA| = k^n |A|$ for an $n \\times n$ matrix and $A(\\operatorname{adj} A) = |A|I_n$.",
+    "explanation": "For a $3 \\times 3$ matrix, $|2A| = 2^3|A| = 8 \\times 5 = 40$ (Statement I is true). Taking determinants of $A(\\operatorname{adj} A) = |A|I_n$ gives $|A||\\operatorname{adj} A| = |A|^n \\implies |\\operatorname{adj} A| = |A|^{n-1}$ (Statement II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-de-413-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** The differential equation $\\frac{d^2y}{dx^2} + 3\\left(\\frac{dy}{dx}\\right)^4 + y = 0$ has order $2$ and degree $1$.\n**Statement II:** The differential equation $\\frac{d^2y}{dx^2} + \\sin\\left(\\frac{dy}{dx}\\right) = 0$ has degree $1$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Degree is defined only when the differential equation is a polynomial equation in its derivatives.",
+    "explanation": "In Statement I, the highest-order derivative is $\\frac{d^2y}{dx^2}$ (order $2$) and its power is $1$, so degree is $1$ (Statement I is true). In Statement II, $\\sin(dy/dx)$ is not a polynomial in $dy/dx$, so the degree of the differential equation is not defined (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-int-413-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Using symmetry of the integrand over the symmetric interval $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, evaluate the definite integral:\n$$I = \\int_{-\\pi/2}^{\\pi/2} \\left(x^3\\cos^2 x + \\sin^5 x + 2\\right)\\,dx$$",
+    "options": [
+      "$2\\pi$",
+      "$0$",
+      "$\\pi$",
+      "$4\\pi$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split the integral into odd terms ($x^3\\cos^2 x$, $\\sin^5 x$) and the even constant term $2$.",
+    "explanation": "Since $g(x) = x^3\\cos^2 x + \\sin^5 x$ satisfies $g(-x) = -g(x)$ (odd function), $\\int_{-\\pi/2}^{\\pi/2} g(x)\\,dx = 0$. For the constant term $2$ (even), $\\int_{-\\pi/2}^{\\pi/2} 2\\,dx = 2\\left(\\frac{\\pi}{2} - \\left(-\\frac{\\pi}{2}\\right)\\right) = 2\\pi$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-itf-413-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Match Column I (Principal Value Expression) with Column II (Exact Value):\n**Column I**\nA. $\\sin^{-1}\\left(\\sin\\dfrac{2\\pi}{3}\\right)$\nB. $\\cos^{-1}\\left(\\cos\\dfrac{7\\pi}{6}\\right)$\nC. $\\tan^{-1}(-\\sqrt{3})$\nD. $\\sec^{-1}(-2)$\n\n**Column II**\n(i) $-\\dfrac{\\pi}{3}$\n(ii) $\\dfrac{\\pi}{3}$\n(iii) $\\dfrac{2\\pi}{3}$\n(iv) $\\dfrac{5\\pi}{6}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Ensure each output lies in its principal value branch: $[-\\pi/2, \\pi/2]$ for $\\sin^{-1}$, $[0, \\pi]$ for $\\cos^{-1}$ and $\\sec^{-1}$, and $(-\\pi/2, \\pi/2)$ for $\\tan^{-1}$.",
+    "explanation": "$\\sin\\frac{2\\pi}{3} = \\sin\\frac{\\pi}{3} \\implies \\sin^{-1}(\\sin\\frac{2\\pi}{3}) = \\frac{\\pi}{3}$ [A-(ii)]. $\\cos\\frac{7\\pi}{6} = \\cos\\frac{5\\pi}{6} \\implies \\cos^{-1}(\\cos\\frac{7\\pi}{6}) = \\frac{5\\pi}{6}$ [B-(iv)]. $\\tan^{-1}(-\\sqrt{3}) = -\\frac{\\pi}{3}$ [C-(i)]. $\\sec^{-1}(-2) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$ [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-lpp-413-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements regarding a Linear Programming Problem (LPP) with objective function $Z = ax + by$:\n**Statement I:** If the feasible region of an LPP is bounded, both the maximum and minimum values of $Z$ exist and each occurs at a corner point (vertex) of the feasible region.\n**Statement II:** If the feasible region of an LPP is unbounded, then a maximum or minimum value of $Z$ can never exist.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the Corner Point Theorem for bounded vs unbounded feasible regions.",
+    "explanation": "By the Fundamental Theorem of Linear Programming, a bounded feasible region guarantees both a maximum and a minimum of $Z$ at corner points (Statement I is true). For an unbounded region, an optimal value may still exist if the open half-plane $ax + by > M$ (for max) or $< m$ (for min) has no point in common with the feasible region (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-mat-413-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Matrix Condition for square matrices $A, B$ of the same order) with Column II (Consequence):\n**Column I**\nA. $A^T = A$\nB. $A^T = -A$\nC. $A$ and $B$ are invertible\nD. $A = \\frac{1}{2}(A + A^T) + \\frac{1}{2}(A - A^T)$\n\n**Column II**\n(i) $A$ is skew-symmetric (all diagonal entries are $0$)\n(ii) Unique decomposition into symmetric and skew-symmetric parts\n(iii) $A$ is symmetric\n(iv) $(AB)^{-1} = B^{-1}A^{-1}$",
+    "options": [
+      "A-(iii), B-(i), C-(iv), D-(ii)",
+      "A-(i), B-(iii), C-(iv), D-(ii)",
+      "A-(iii), B-(iv), C-(i), D-(ii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the reversal law for matrix inverses and $a_{ii} = -a_{ii} \\implies a_{ii} = 0$ for skew-symmetric matrices.",
+    "explanation": "$A^T = A$ defines a symmetric matrix [A-(iii)]. $A^T = -A$ defines a skew-symmetric matrix with zero diagonal entries [B-(i)]. Invertible matrices satisfy $(AB)^{-1} = B^{-1}A^{-1}$ [C-(iv)]. Every square matrix is uniquely expressible as the sum of $\\frac{1}{2}(A+A^T)$ and $\\frac{1}{2}(A-A^T)$ [D-(ii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

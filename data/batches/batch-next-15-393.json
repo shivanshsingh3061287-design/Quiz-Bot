@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9-gm-cg-393-01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement-I: The point $(-5, 3)$ lies in Quadrant II, whereas the point $(4, -7)$ lies in Quadrant IV.\nStatement-II: Every point lying on the $y$-axis has its abscissa ($x$-coordinate) equal to $0$, and is of the form $(0, y)$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the signs $(-, +)$ for Quadrant II, $(+, -)$ for Quadrant IV, and $x = 0$ along the $y$-axis.",
+    "explanation": "Points with $(- , +)$ coordinates lie in Quadrant II and $(+ , -)$ lie in Quadrant IV (Statement-I is true). Any point on the $y$-axis has $x = 0$, giving $(0, y)$ (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-hf-393-02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: For a triangle with sides $a = 13\\text{ cm}$, $b = 14\\text{ cm}$, and $c = 15\\text{ cm}$, the semi-perimeter is $s = 21\\text{ cm}$ and the area by Heron's formula is $84\\text{ cm}^2$.\nStatement-II: The area of an equilateral triangle of side $a$ is $\\frac{\\sqrt{3}}{4}a^2$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $s = \\frac{13+14+15}{2} = 21$ and $\\sqrt{s(s-a)(s-b)(s-c)}$.",
+    "explanation": "Here $s = 21\\text{ cm}$, and $\\text{Area} = \\sqrt{21(8)(7)(6)} = \\sqrt{7056} = 84\\text{ cm}^2$ (Statement-I is true). Setting $a = b = c$ in Heron's formula yields $\\frac{\\sqrt{3}}{4}a^2$ (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-le-393-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: A linear equation in two variables $ax + by + c = 0$ (where $a$ and $b$ are not both zero) has infinitely many solutions.\nStatement-II: The ordered pair $(2, 1)$ is a solution of the linear equation $3x - 2y = 4$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $x = 2, y = 1$ into $3x - 2y$ and recall that a line contains infinitely many points.",
+    "explanation": "Every point on the line $ax + by + c = 0$ is a solution, so there are infinitely many solutions (Statement-I is true). Substituting $(2, 1)$ gives $3(2) - 2(1) = 4$, satisfying the equation (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-la-393-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Angle pair) with List-II (Geometric property):\nList-I:\n(A) Linear pair of angles\n(B) Vertically opposite angles (formed by two intersecting lines)\n(C) Complementary angles\n(D) Consecutive interior angles on the same side of a transversal (parallel lines)\nList-II:\n(I) Always equal in measure\n(II) Supplementary (sum $= 180^\\circ$)\n(III) Adjacent angles forming a straight line (sum $= 180^\\circ$)\n(IV) Two angles whose sum is $90^\\circ$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the angle axioms and parallel-line transversal theorems.",
+    "explanation": "A linear pair sums to $180^\\circ$ along a straight line (III); vertically opposite angles are equal (I); complementary angles sum to $90^\\circ$ (IV); and co-interior angles between parallel lines are supplementary (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-nps-393-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The sum of the first $n$ positive odd integers $1 + 3 + 5 + \\dots + (2n - 1)$ is always equal to $n^2$.\nStatement-II: In the Fibonacci sequence $1, 1, 2, 3, 5, 8, 13, 21, \\dots$, where each term from the third term onward is the sum of the two preceding terms, the $10\\text{th}$ term is $55$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Test $n = 1, 2, 3$ for the odd-integer sum and compute the $9\\text{th}$ and $10\\text{th}$ Fibonacci terms.",
+    "explanation": "The sum of the first $n$ odd numbers is $n^2$ (Statement-I is true). Extending the Fibonacci sequence: $F_8 = 21$, $F_9 = 13 + 21 = 34$, and $F_{10} = 21 + 34 = 55$ (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-ns-393-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: The decimal expansion of every rational number is either terminating or non-terminating recurring, whereas an irrational number has a non-terminating non-recurring decimal expansion.\nStatement-II: Rationalizing the denominator of $\\frac{1}{\\sqrt{7} - \\sqrt{6}}$ yields $\\sqrt{7} + \\sqrt{6}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply numerator and denominator by the conjugate $\\sqrt{7} + \\sqrt{6}$.",
+    "explanation": "Rational vs. irrational decimal expansions are classified exactly as in Statement-I (true). Multiplying $\\frac{1}{\\sqrt{7} - \\sqrt{6}}$ by $\\frac{\\sqrt{7} + \\sqrt{6}}{\\sqrt{7} + \\sqrt{6}}$ gives $\\frac{\\sqrt{7} + \\sqrt{6}}{7 - 6} = \\sqrt{7} + \\sqrt{6}$ (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-pgr-393-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Convex $n$-sided polygon property) with List-II (Value / Formula):\nList-I:\n(A) Sum of all interior angles of an $n$-gon\n(B) Sum of all exterior angles (one at each vertex)\n(C) Each interior angle of a regular hexagon ($n = 6$)\n(D) Number of diagonals of a pentagon ($n = 5$)\nList-II:\n(I) $360^\\circ$\n(II) $5$\n(III) $(n - 2) \\times 180^\\circ$\n(IV) $120^\\circ$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $(n - 2)\\cdot 180^\\circ$, constant $360^\\circ$ exterior sum, and $\\frac{n(n - 3)}{2}$ diagonals.",
+    "explanation": "Interior angle sum is $(n - 2) \\times 180^\\circ$ (III); exterior angle sum is always $360^\\circ$ (I); each interior angle of a regular hexagon is $\\frac{4 \\times 180^\\circ}{6} = 120^\\circ$ (IV); and a pentagon has $\\frac{5(5 - 3)}{2} = 5$ diagonals (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-poly-393-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: By the Remainder Theorem, when a polynomial $p(x)$ is divided by $(x - a)$, the remainder is $p(a)$.\nStatement-II: If $x + y + z = 0$, then $x^3 + y^3 + z^3 = 3xyz$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Remainder Theorem and the identity $x^3 + y^3 + z^3 - 3xyz = (x + y + z)(x^2 + y^2 + z^2 - xy - yz - zx)$.",
+    "explanation": "Both the Remainder Theorem (Statement-I) and the conditional cubic identity when $x + y + z = 0$ (Statement-II) are standard true results.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-quad-393-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Quadrilateral) with List-II (Diagonal property):\nList-I:\n(A) Parallelogram\n(B) Rectangle\n(C) Rhombus\n(D) Square\nList-II:\n(I) Diagonals are equal and bisect each other\n(II) Diagonals are equal and bisect each other at $90^\\circ$\n(III) Diagonals bisect each other\n(IV) Diagonals bisect each other at $90^\\circ$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare equality and perpendicularity of diagonals across the parallelogram family.",
+    "explanation": "Parallelogram diagonals bisect each other (III); rectangle diagonals are equal and bisect (I); rhombus diagonals bisect at $90^\\circ$ (IV); and square diagonals are equal and bisect at $90^\\circ$ (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-stat-393-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Statistical graph) with List-II (Construction rule):\nList-I:\n(A) Bar graph\n(B) Histogram (equal class widths)\n(C) Histogram (unequal class widths)\n(D) Frequency polygon\nList-II:\n(I) Adjacent rectangles with no gaps; heights proportional to frequencies\n(II) Line graph joining mid-points (class marks) of consecutive class tops\n(III) Bars of uniform width with equal spacing for discrete categories\n(IV) Adjusted heights proportional to frequency density so rectangle area represents frequency",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish discrete bar graphs, equal/unequal-width histograms, and class-mark frequency polygons.",
+    "explanation": "Bar graphs have spaced bars (III); equal-width histograms have adjacent bars proportional to frequency (I); unequal-width histograms adjust height by class width (IV); and frequency polygons join class marks (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-sav-393-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match List-I (Solid of radius $r$ and height $h$) with List-II (Volume formula):\nList-I:\n(A) Right circular cone\n(B) Sphere\n(C) Hemisphere\n(D) Right circular cylinder\nList-II:\n(I) $\\frac{4}{3}\\pi r^3$\n(II) $\\pi r^2 h$\n(III) $\\frac{1}{3}\\pi r^2 h$\n(IV) $\\frac{2}{3}\\pi r^3$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the volume formulas for cone, sphere, hemisphere, and cylinder.",
+    "explanation": "Cone volume $= \\frac{1}{3}\\pi r^2 h$ (III), sphere volume $= \\frac{4}{3}\\pi r^3$ (I), hemisphere volume $= \\frac{2}{3}\\pi r^3$ (IV), and cylinder volume $= \\pi r^2 h$ (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-tri-393-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: In an isosceles triangle $\\triangle ABC$, $AB = AC$ and $\\angle A = 50^\\circ$. If $D$ is a point on $BC$ such that $AD$ bisects $\\angle BAC$, what are the measures of $\\angle B$ and $\\angle ADB$?",
+    "options": [
+      "$\\angle B = 65^\\circ$ and $\\angle ADB = 90^\\circ$",
+      "$\\angle B = 50^\\circ$ and $\\angle ADB = 90^\\circ$",
+      "$\\angle B = 65^\\circ$ and $\\angle ADB = 65^\\circ$",
+      "$\\angle B = 70^\\circ$ and $\\angle ADB = 80^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use angles opposite equal sides ($\\angle B = \\angle C$) and SAS congruence of $\\triangle ABD$ and $\\triangle ACD$.",
+    "explanation": "Since $AB = AC$, $\\angle B = \\angle C = \\frac{180^\\circ - 50^\\circ}{2} = 65^\\circ$. By SAS congruence ($AB = AC$, $\\angle BAD = \\angle CAD$, $AD = AD$), $\\triangle ABD \\cong \\triangle ACD$, so $\\angle ADB = \\angle ADC = \\frac{180^\\circ}{2} = 90^\\circ$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-agp-393-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "अभिकथन (A): अपठित गद्यांश अथवा पद्यांश का उपयुक्त शीर्षक वह होता है जो पूरे अवतरण के केंद्रीय भाव को संक्षिप्त और सटीक शब्दों में प्रकट करे।\nकारण (R): शीर्षक का उद्देश्य किसी एक गौण उदाहरण के स्थान पर संपूर्ण अवतरण के मूल विषय और संदेश का प्रतिनिधित्व करना होता है।\nसही विकल्प चुनिए:",
+    "options": [
+      "(A) और (R) दोनों सत्य हैं, तथा (R), (A) की सही व्याख्या करता है",
+      "(A) और (R) दोनों सत्य हैं, किंतु (R), (A) की सही व्याख्या नहीं करता है",
+      "(A) सत्य है, किंतु (R) असत्य है",
+      "(A) असत्य है, किंतु (R) सत्य है"
+    ],
+    "correctIndex": 0,
+    "hint": "अपठित बोध में शीर्षक चयन के मुख्य नियम पर विचार कीजिए।",
+    "explanation": "शीर्षक संक्षिप्त, सारगर्भित और पूरे गद्यांश/पद्यांश के केंद्रीय विचार से जुड़ा होना चाहिए, न कि किसी एक उदाहरण से। अतः (A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या है।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-avba-393-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "निम्नलिखित दो कथनों पर विचार कीजिए:\nकथन-I: \"क्या आज वर्षा होगी?\" अर्थ के आधार पर **प्रश्नवाचक वाक्य** है, जबकि \"ईश्वर तुम्हें दीर्घायु करें!\" **इच्छावाचक वाक्य** है।\nकथन-II: \"काली घटा का घमंड घटा\" पंक्ति में **यमक अलंकार** है, क्योंकि यहाँ 'घटा' शब्द दो बार भिन्न अर्थों (बादलों का समूह तथा कम होना) में प्रयुक्त हुआ है।\nसही विकल्प चुनिए:",
+    "options": [
+      "कथन-I और कथन-II दोनों सत्य हैं",
+      "कथन-I और कथन-II दोनों असत्य हैं",
+      "कथन-I सत्य है, किंतु कथन-II असत्य है",
+      "कथन-I असत्य है, किंतु कथन-II सत्य है"
+    ],
+    "correctIndex": 0,
+    "hint": "वाक्य के अर्थ (प्रश्न व शुभकामना) तथा एक ही शब्द की भिन्न-अर्थ आवृत्ति (यमक) की जाँच कीजिए।",
+    "explanation": "प्रश्न पूछने वाला वाक्य प्रश्नवाचक तथा शुभकामना देने वाला वाक्य इच्छावाचक होता है (कथन-I सत्य)। 'घटा' शब्द के दो भिन्न अर्थ होने से यहाँ यमक अलंकार है (कथन-II सत्य)।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-gkk-393-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "गद्य एवं काव्य खंड",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "सूची-I (पाठ / काव्य रचना) को सूची-II (रचनाकार) से सुमेलित कीजिए:\nसूची-I:\n(A) दो बैलों की कथा\n(B) ल्हासा की ओर\n(C) साखियाँ एवं सबद\n(D) दुख का अधिकार\nसूची-II:\n(I) राहुल सांकृत्यायन\n(II) यशपाल\n(III) मुंशी प्रेमचंद\n(IV) कबीरदास",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "कक्षा 9 हिंदी के प्रसिद्ध गद्य पाठों और काव्य रचनाओं के लेखकों/कवियों को मिलाइए।",
+    "explanation": "'दो बैलों की कथा' के लेखक प्रेमचंद (III), 'ल्हासा की ओर' के राहुल सांकृत्यायन (I), 'साखियाँ एवं सबद' के कबीरदास (IV) तथा 'दुख का अधिकार' के यशपाल (II) हैं।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_phy_lm_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which law of motion is also known as the 'Law of Inertia', describing a body's resistance to any change in its state of rest or uniform motion?",
+    "options": [
+      "Newton's First Law of Motion",
+      "Newton's Second Law of Motion",
+      "Newton's Third Law of Motion",
+      "Kepler's First Law"
+    ],
+    "correctIndex": 0,
+    "hint": "It states that every body continues to be in its state of rest or uniform motion in a straight line unless compelled by some external force to act otherwise.",
+    "explanation": "Newton's First Law of Motion is called the Law of Inertia because it defines inertia — the inherent property of a body to resist changes in its state of rest or uniform motion.",
+    "source": "NCERT Class 11 Physics — Laws of Motion"
+  },
+  {
+    "id": "cbse11_phy_mpf_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the gauge pressure at a depth of $10\\text{ m}$ below the surface of a freshwater lake? (Take $\\rho = 1000\\text{ kg/m}^3$ and $g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      "$9.8 \\times 10^3\\text{ Pa}$",
+      "$9.8 \\times 10^4\\text{ Pa}$",
+      "$9.8 \\times 10^5\\text{ Pa}$",
+      "$1.0 \\times 10^5\\text{ Pa}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $P_{\\text{gauge}} = \\rho g h$.",
+    "explanation": "Gauge pressure at depth $h$ is $P_{\\text{gauge}} = \\rho g h = 1000 \\times 9.8 \\times 10 = 9.8 \\times 10^4\\text{ Pa}$.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  },
+  {
+    "id": "cbse11_phy_mps_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the ratio of lateral strain to longitudinal strain within the elastic limit called?",
+    "options": [
+      "Young's modulus",
+      "Bulk modulus",
+      "Shear modulus",
+      "Poisson's ratio"
+    ],
+    "correctIndex": 3,
+    "hint": "It is a dimensionless quantity denoted by $\\sigma$ (or $\\nu$).",
+    "explanation": "Siméon Poisson pointed out that within the elastic limit, lateral strain is directly proportional to longitudinal strain, and their ratio ($\\frac{\\text{Lateral strain}}{\\text{Longitudinal strain}}$) is called Poisson's ratio.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Solids"
+  },
+  {
+    "id": "cbse11_phy_mp_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the direction of the centripetal acceleration of an object moving in a circular path at constant speed?",
+    "options": [
+      "Along the tangent to the circle",
+      "Radially outward from the centre",
+      "Radially inward towards the centre of the circle",
+      "Perpendicular to the plane of the circle"
+    ],
+    "correctIndex": 2,
+    "hint": "'Centripetal' literally means 'centre-seeking'.",
+    "explanation": "In uniform circular motion, the acceleration (centripetal acceleration, $a_c = \\frac{v^2}{r}$) is always directed radially inward towards the centre of the circle.",
+    "source": "NCERT Class 11 Physics — Motion in a Plane"
+  },
+  {
+    "id": "cbse11_phy_msl_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If a ball is dropped from rest from a height of $45\\text{ m}$ (take $g = 10\\text{ m/s}^2$), how long does it take to reach the ground?",
+    "options": [
+      "$2\\text{ s}$",
+      "$3\\text{ s}$",
+      "$4.5\\text{ s}$",
+      "$9\\text{ s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $h = \\frac{1}{2}gt^2$.",
+    "explanation": "With $u = 0$, $h = \\frac{1}{2}gt^2 \\implies 45 = \\frac{1}{2}(10)t^2 \\implies 5t^2 = 45 \\implies t^2 = 9 \\implies t = 3\\text{ s}$.",
+    "source": "NCERT Class 11 Physics — Motion in a Straight Line"
+  },
+  {
+    "id": "cbse11_phy_osc_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the time period of a 'seconds pendulum'?",
+    "options": [
+      "$1\\text{ s}$",
+      "$2\\text{ s}$",
+      "$0.5\\text{ s}$",
+      "$4\\text{ s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "A seconds pendulum takes exactly $1\\text{ second}$ for each half-oscillation (from one extreme to the other).",
+    "explanation": "A seconds pendulum is a simple pendulum whose time period is precisely $2\\text{ seconds}$ ($1\\text{ s}$ for each swing in one direction and $1\\text{ s}$ for the return swing).",
+    "source": "NCERT Class 11 Physics — Oscillations"
+  },
+  {
+    "id": "cbse11_phy_sprm_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the rotational analogue of linear force ($\\vec{F}$) in rotational dynamics?",
+    "options": [
+      "Angular momentum ($\\vec{L}$)",
+      "Moment of inertia ($I$)",
+      "Torque ($\\vec{\\tau}$)",
+      "Angular velocity ($\\vec{\\omega}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "In rotation, $\\vec{\\tau} = I\\vec{\\alpha}$ corresponds to $\\vec{F} = m\\vec{a}$.",
+    "explanation": "Torque (moment of force, $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$) is the rotational analogue of force in linear motion.",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "cbse11_phy_tpm_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the relationship between the coefficient of linear expansion ($\\alpha$) and the coefficient of volume expansion ($\\gamma$) for an isotropic solid?",
+    "options": [
+      "$\\gamma = \\alpha$",
+      "$\\gamma = 2\\alpha$",
+      "$\\gamma = 3\\alpha$",
+      "$\\gamma = \\frac{\\alpha}{3}$"
+    ],
+    "correctIndex": 2,
+    "hint": "For an isotropic solid, expansion occurs equally in all three orthogonal spatial dimensions.",
+    "explanation": "For an isotropic solid, the coefficient of volume expansion is three times the coefficient of linear expansion: $\\gamma = 3\\alpha$.",
+    "source": "NCERT Class 11 Physics — Thermal Properties of Matter"
+  },
+  {
+    "id": "cbse11_phy_td_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In an adiabatic process, which quantity remains zero throughout the process?",
+    "options": [
+      "Change in temperature ($\\Delta T$)",
+      "Change in pressure ($\\Delta P$)",
+      "Heat exchanged between the system and its surroundings ($\\Delta Q$)",
+      "Work done ($\\Delta W$)"
+    ],
+    "correctIndex": 2,
+    "hint": "The system is completely thermally insulated from its surroundings.",
+    "explanation": "In an adiabatic process, the system is insulated from the surroundings and no heat enters or leaves the system ($\\Delta Q = 0$).",
+    "source": "NCERT Class 11 Physics — Thermodynamics"
+  },
+  {
+    "id": "cbse11_phy_um_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "How many metres are approximately equal to $1\\text{ astronomical unit}$ (AU), the average distance of the Sun from the Earth?",
+    "options": [
+      "$1.496 \\times 10^{11}\\text{ m}$",
+      "$9.46 \\times 10^{15}\\text{ m}$",
+      "$3.08 \\times 10^{16}\\text{ m}$",
+      "$1.496 \\times 10^{8}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$9.46 \\times 10^{15}\\text{ m}$ is $1\\text{ light year}$, and $3.08 \\times 10^{16}\\text{ m}$ is $1\\text{ parsec}$.",
+    "explanation": "One astronomical unit ($1\\text{ AU}$) is the average distance of the Sun from the Earth, equal to $1.496 \\times 10^{11}\\text{ m}$.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "cbse11_phy_wav_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the fundamental frequency ($\\nu_1$) of a stretched string of length $L$, linear mass density $\\mu$, and tension $T$?",
+    "options": [
+      "$\\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}$",
+      "$\\frac{1}{L}\\sqrt{\\frac{T}{\\mu}}$",
+      "$\\frac{1}{2L}\\sqrt{\\frac{\\mu}{T}}$",
+      "$2L\\sqrt{\\frac{T}{\\mu}}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Wave speed on the string is $v = \\sqrt{\\frac{T}{\\mu}}$, and for the fundamental mode $\\lambda_1 = 2L$.",
+    "explanation": "For the fundamental mode of a string fixed at both ends, $\\lambda_1 = 2L$ and $v = \\sqrt{\\frac{T}{\\mu}}$, so $\\nu_1 = \\frac{v}{\\lambda_1} = \\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}$.",
+    "source": "NCERT Class 11 Physics — Waves"
+  },
+  {
+    "id": "cbse11_phy_wep_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "How many watts are equal to $1\\text{ horsepower}$ (hp)?",
+    "options": [
+      "$500\\text{ W}$",
+      "$746\\text{ W}$",
+      "$1000\\text{ W}$",
+      "$1024\\text{ W}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is a commonly used non-SI unit of power for motors and engines, just under three-quarters of a kilowatt.",
+    "explanation": "One horsepower ($1\\text{ hp}$) is equal to $746\\text{ watts}$ ($746\\text{ W}$).",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "cbse12_bio_bc_09",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which of the following is an example of *ex-situ* (off-site) conservation of biodiversity?",
+    "options": [
+      "National parks",
+      "Biosphere reserves",
+      "Zoological parks and botanical gardens",
+      "Sacred groves"
+    ],
+    "correctIndex": 2,
+    "hint": "*In-situ* protects organisms in their natural habitat, whereas *ex-situ* takes threatened species out to special settings.",
+    "explanation": "Zoological parks, botanical gardens, wildlife safari parks, and cryopreservation are examples of *ex-situ* conservation, whereas national parks, biosphere reserves, and sacred groves are *in-situ* conservation.",
+    "source": "NCERT Class 12 Biology — Biodiversity and Conservation"
+  },
+  {
+    "id": "cbse12_bio_ba_09",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In RNA interference (RNAi), used to develop nematode-resistant tobacco plants, silencing of a specific mRNA occurs due to which molecule?",
+    "options": [
+      "Single-stranded tRNA",
+      "Complementary double-stranded RNA (dsRNA)",
+      "Ribosomal RNA (rRNA)",
+      "Single-stranded DNA"
+    ],
+    "correctIndex": 1,
+    "hint": "This molecule binds to and prevents translation of the specific mRNA (silencing).",
+    "explanation": "RNAi involves silencing of a specific mRNA due to a complementary dsRNA molecule that binds to and prevents translation of the mRNA.",
+    "source": "NCERT Class 12 Biology — Biotechnology and its Applications"
+  },
+  {
+    "id": "cbse12_bio_bpp_09",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which enzyme is used in recombinant DNA technology to join cut DNA fragments (such as vector DNA and foreign DNA) by forming phosphodiester bonds?",
+    "options": [
+      "Restriction endonuclease",
+      "DNA ligase",
+      "DNA helicase",
+      "Lysozyme"
+    ],
+    "correctIndex": 1,
+    "hint": "It acts as 'molecular glue', whereas restriction endonucleases act as 'molecular scissors'.",
+    "explanation": "DNA ligase joins the cut ends of vector DNA and source DNA by catalysing the formation of phosphodiester bonds, creating recombinant DNA.",
+    "source": "NCERT Class 12 Biology — Biotechnology: Principles and Processes"
+  }
+]

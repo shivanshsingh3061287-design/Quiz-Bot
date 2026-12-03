@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-phys-thermo-342-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "One mole of an ideal monoatomic gas ($C_V = \\frac{3}{2}R$) is heated isobarically at constant pressure from $300\\text{ K}$ to $500\\text{ K}$. Taking $R = 8.31\\text{ J mol}^{-1}\\text{ K}^{-1}$, calculate the work done $W$ by the gas and the change in its internal energy $\\Delta U$.",
+    "options": [
+      "$W = 1662\\text{ J},\\ \\Delta U = 2493\\text{ J}$",
+      "$W = 2493\\text{ J},\\ \\Delta U = 1662\\text{ J}$",
+      "$W = 1662\\text{ J},\\ \\Delta U = 4155\\text{ J}$",
+      "$W = 831\\text{ J},\\ \\Delta U = 1662\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For an isobaric process, $W = nR\\Delta T$ and $\\Delta U = nC_V\\Delta T$.",
+    "explanation": "Given $n = 1\\text{ mol}$ and $\\Delta T = 500 - 300 = 200\\text{ K}$:\n- Work done in isobaric expansion: $W = nR\\Delta T = 1 \\times 8.31 \\times 200 = 1662\\text{ J}$.\n- Change in internal energy: $\\Delta U = nC_V\\Delta T = 1 \\times \\frac{3}{2}(8.31) \\times 200 = 300 \\times 8.31 = 2493\\text{ J}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-um-342-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: In the measurement $0.004050\\text{ m}$, there are four significant figures.\nStatement-II: All zeros to the right of the decimal point and to the left of the first non-zero digit are non-significant, whereas trailing zeros in a number with a decimal point are significant.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the standard rules for leading zeros and trailing zeros in decimal numbers.",
+    "explanation": "In $0.004050\\text{ m}$:\n- The leading zeros (`0.00`) only locate the decimal point and are not significant.\n- The digits `4`, `0` (trapped), `5`, and the trailing `0` (after the decimal point) are all significant, giving $4$ significant figures.\nThus, both Statement-I and Statement-II are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-waves-342-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "For a progressive harmonic wave $y(x, t) = A\\sin(kx - \\omega t)$, match the quantities in List I with their expressions in List II:\n\nList I:\n(P) Wave speed ($v$)\n(Q) Maximum particle velocity ($v_{\\text{max}}$)\n(R) Maximum particle acceleration ($a_{\\text{max}}$)\n(S) Phase difference for path difference $\\Delta x$\n\nList II:\n(1) $A\\omega^2$\n(2) $k\\Delta x$\n(3) $\\omega / k$\n(4) $A\\omega$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-2, Q-4, R-1, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate $y(x,t)$ with respect to $t$ to get particle velocity and acceleration.",
+    "explanation": "- (P) Wave speed $v = \\lambda\\nu = \\omega / k$ $\\rightarrow$ (3).\n- (Q) Particle velocity $v_p = \\frac{\\partial y}{\\partial t} = -A\\omega\\cos(kx - \\omega t)$, so $v_{\\text{max}} = A\\omega$ $\\rightarrow$ (4).\n- (R) Particle acceleration $a_p = \\frac{\\partial^2 y}{\\partial t^2} = -A\\omega^2\\sin(kx - \\omega t)$, so $a_{\\text{max}} = A\\omega^2$ $\\rightarrow$ (1).\n- (S) Phase difference $\\Delta\\phi = \\frac{2\\pi}{\\lambda}\\Delta x = k\\Delta x$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-wep-342-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A bob of mass $m$ suspended by a light inextensible string of length $L$ is given a horizontal velocity $v_0 = \\sqrt{5gL}$ at its lowest position $A$. As it swings in a vertical circle, what is the tension in the string when the string becomes horizontal (at point $B$)?",
+    "options": [
+      "$2mg$",
+      "$3mg$",
+      "$4mg$",
+      "$5mg$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use conservation of mechanical energy between $A$ and $B$ to find $v_B^2$, then apply $T_B = mv_B^2 / L$.",
+    "explanation": "By conservation of mechanical energy from the lowest point $A$ ($h = 0$) to the horizontal position $B$ ($h = L$):\n$\\frac{1}{2}mv_0^2 = \\frac{1}{2}mv_B^2 + mgL \\implies v_B^2 = v_0^2 - 2gL = 5gL - 2gL = 3gL$.\nAt the horizontal position $B$, weight $mg$ is perpendicular to the string, so the centripetal force is provided entirely by tension:\n$T_B = \\frac{mv_B^2}{L} = \\frac{m(3gL)}{L} = 3mg$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-biodiv-342-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In Alexander von Humboldt's species-area relationship plotted on a logarithmic scale ($\\log S = \\log C + Z\\log A$), how does the regression coefficient (slope $Z$) for frugivorous birds and mammals in the tropical forests of different continents compare with that of plants in Britain?",
+    "options": [
+      "Frugivorous birds and mammals across continents show a much steeper slope ($Z \\approx 1.15$) than plants in Britain ($Z \\approx 0.1\\text{--}0.2$)",
+      "Plants in Britain show a much steeper slope ($Z \\approx 1.15$) than frugivorous birds across continents ($Z \\approx 0.1\\text{--}0.2$)",
+      "Both have identical slopes ($Z \\approx 0.15$) because $Z$ is independent of area scale",
+      "Both have slopes greater than $2.0$ on a log-log plot"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that for very large areas like entire continents, the species-area line becomes much steeper.",
+    "explanation": "For most small-to-medium regions (such as plants in Britain, birds in California, or molluscs in New York state), the slope $Z$ lies in the narrow range $0.1$ to $0.2$. However, for very large areas like entire continents, the slope is much steeper ($0.6$ to $1.2$); specifically, for frugivorous birds and mammals in tropical forests across different continents, $Z$ is found to be $1.15$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-biotechapp-342-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Mature functional human insulin consists of Chain A ($21$ amino acids) and Chain B ($30$ amino acids) linked together by disulphide bridges. How many total peptide bonds are present in one molecule of mature insulin, and what is the minimum number of nucleotides in the coding regions of the mRNAs (excluding stop codons) needed to encode Chain A and Chain B?",
+    "options": [
+      "49 peptide bonds; 153 nucleotides",
+      "50 peptide bonds; 153 nucleotides",
+      "49 peptide bonds; 159 nucleotides",
+      "51 peptide bonds; 150 nucleotides"
+    ],
+    "correctIndex": 0,
+    "hint": "A polypeptide of $n$ amino acids has $n - 1$ peptide bonds, and each amino acid is coded by a $3$-nucleotide codon.",
+    "explanation": "- Peptide bonds: Chain A has $21 - 1 = 20$ peptide bonds, and Chain B has $30 - 1 = 29$ peptide bonds. Since Chain A and Chain B are linked by disulphide bridges (not peptide bonds), total peptide bonds $= 20 + 29 = 49$.\n- Coding nucleotides (excluding stop codons): $(21 + 30) \\times 3 = 51 \\times 3 = 153$ nucleotides.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-biotechpp-342-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): During agarose gel electrophoresis, smaller DNA fragments move farther toward the anode than larger DNA fragments.\nReason (R): DNA fragments are negatively charged due to phosphate groups and separate according to their size through the sieving effect provided by the agarose gel matrix under an electric field.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider the charge on DNA and how pore size in agarose gel affects fragment mobility.",
+    "explanation": "DNA is negatively charged, so under an electric field it migrates toward the positively charged anode. The agarose gel acts as a molecular sieve, allowing smaller fragments to pass through its pores faster and farther than larger fragments. Thus both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-eco-342-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: In a terrestrial ecosystem, the Gross Primary Productivity (GPP) of producers is $24{,}000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$, and the respiratory loss ($R$) by producers is $9{,}000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$. Assuming Lindeman's $10\\%$ energy transfer law applies from the producers' Net Primary Productivity (NPP) to primary consumers and then to secondary consumers, how much energy is available to the secondary consumers?",
+    "options": [
+      "$150\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$240\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$1{,}500\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$90\\text{ kcal m}^{-2}\\text{ yr}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First calculate $\\text{NPP} = \\text{GPP} - R$, then apply $10\\%$ transfer twice.",
+    "explanation": "- Net Primary Productivity: $\\text{NPP} = \\text{GPP} - R = 24{,}000 - 9{,}000 = 15{,}000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$.\n- Energy available to primary consumers (herbivores): $10\\%$ of $15{,}000 = 1{,}500\\text{ kcal m}^{-2}\\text{ yr}^{-1}$.\n- Energy available to secondary consumers (carnivores): $10\\%$ of $1{,}500 = 150\\text{ kcal m}^{-2}\\text{ yr}^{-1}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-evo-342-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match the evolutionary examples in List I with the corresponding concepts in List II:\n\nList I:\n(P) Forelimbs of whale, bat, cheetah, and human\n(Q) Wings of butterfly and wings of birds\n(R) Darwin's finches on Galapagos Islands\n(S) Industrial melanism in *Biston betularia*\n\nList II:\n(1) Natural selection\n(2) Adaptive radiation\n(3) Homologous organs (divergent evolution)\n(4) Analogous organs (convergent evolution)",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-4, Q-3, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-2, Q-4, R-3, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish common ancestry with different functions (homologous) from different ancestry with similar functions (analogous).",
+    "explanation": "- (P) Forelimbs of whale, bat, cheetah, and human share the same anatomical bone pattern $\\rightarrow$ Homologous organs / divergent evolution (3).\n- (Q) Wings of butterfly and birds have different anatomical origins but similar function $\\rightarrow$ Analogous organs / convergent evolution (4).\n- (R) Darwin's finches evolved from a common seed-eating ancestor into diverse feeding niches $\\rightarrow$ Adaptive radiation (2).\n- (S) Industrial melanism in peppered moths is a classic example of Natural selection (1).\nHence P-3, Q-4, R-2, S-1.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hhd-342-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In the schematic $\\text{H}_2\\text{L}_2$ structure of an antibody molecule, which regions form each antigen-binding site and what type of covalent bonds hold the heavy and light chains together?",
+    "options": [
+      "The variable regions of a heavy chain and a light chain together form each antigen-binding site; chains are linked by disulphide bonds",
+      "Only the constant region of the two heavy chains forms the antigen-binding site; chains are linked by peptide bonds",
+      "Only the light chains form the antigen-binding site; chains are linked by hydrogen bonds",
+      "The stem (Fc) region of the heavy chains binds the antigen; chains are linked by phosphodiester bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Y-shaped antibody diagram with two heavy chains, two light chains, and S–S linkages.",
+    "explanation": "An antibody molecule ($\\text{H}_2\\text{L}_2$) consists of two heavy (H) and two light (L) polypeptide chains held together by disulphide ($\\text{S}-\\text{S}$) bonds. Each of the two arms of the Y-shaped molecule has an antigen-binding site formed jointly by the variable regions of one heavy chain and one light chain.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hrep-342-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "If $50$ primary spermatocytes in the human testis and $50$ primary oocytes in the human ovary undergo complete meiotic division, how many functional spermatozoa and functional ova will be produced, respectively?",
+    "options": [
+      "200 spermatozoa and 50 ova",
+      "50 spermatozoa and 50 ova",
+      "200 spermatozoa and 200 ova",
+      "100 spermatozoa and 50 ova"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the number of functional gametes formed from one primary spermatocyte versus one primary oocyte.",
+    "explanation": "- Each primary spermatocyte completes meiosis I and II to produce $4$ haploid spermatids, which differentiate into $4$ functional spermatozoa: $50 \\times 4 = 200$ spermatozoa.\n- Each primary oocyte undergoes unequal meiotic divisions to produce only $1$ functional ovum (along with polar bodies): $50 \\times 1 = 50$ ova.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mic-342-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a typical biogas plant diagram, which group of anaerobic bacteria acts on cellulosic material inside the digester tank to produce predominantly methane ($\\text{CH}_4$) along with $\\text{CO}_2$ and $\\text{H}_2$, and how is the spent slurry utilised?",
+    "options": [
+      "Methanogens (e.g., *Methanobacterium*) produce $\\text{CH}_4$, $\\text{CO}_2$, and $\\text{H}_2$; spent slurry is used as fertiliser",
+      "*Lactobacillus* produces $\\text{CH}_4$ and $\\text{O}_2$; spent slurry is discarded as toxic waste",
+      "*Acetobacter* produces ethanol and $\\text{CO}_2$; spent slurry is reused as inoculum",
+      "*Rhizobium* converts cellulose into $\\text{CH}_4$; spent slurry is burned as solid fuel"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the bacteria found in the rumen of cattle and anaerobic sludge digesters.",
+    "explanation": "Methanogens such as *Methanobacterium* grow anaerobically on cellulosic material in the digester tank of a biogas plant, producing a mixture of gases dominated by methane ($\\text{CH}_4$), along with $\\text{CO}_2$ and $\\text{H}_2$. The spent slurry is removed through a separate outlet and used as a nutrient-rich fertiliser.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mbi-342-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 105,
+    "question": "A double-stranded B-DNA molecule has a total length of $680\\text{ \\AA}$. Given that the distance between two consecutive base pairs is $3.4\\text{ \\AA}$ and $30\\%$ of the total nitrogenous bases in this DNA segment are adenine (A), calculate the total number of hydrogen bonds between complementary base pairs in this DNA molecule.",
+    "options": [
+      "480",
+      "400",
+      "520",
+      "560"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the number of base pairs ($680 / 3.4$), apply Chargaff's rule ($A = T$, $G = C$), and use $2$ H-bonds for A=T and $3$ for G$\\equiv$C.",
+    "explanation": "- Number of base pairs $= \\frac{680}{3.4} = 200\\text{ bp}$ ($400$ total bases).\n- Adenine $= 30\\%$ of $400 = 120$, so Thymine $= 120$ (giving $120$ A=T base pairs).\n- Remaining base pairs are G$\\equiv$C: $200 - 120 = 80$ G$\\equiv$C base pairs.\n- Total hydrogen bonds $= (120 \\times 2) + (80 \\times 3) = 240 + 240 = 480$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-op-342-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A pond initially has a population of $400$ frogs. Over one month, $60$ frogs are added by natality ($B$), $20$ die ($D$), $30$ enter by immigration ($I$), and $10$ leave by emigration ($E$). Using $N_{t+1} = N_t + [(B + I) - (D + E)]$, find the final population size and the net percentage growth over the month.",
+    "options": [
+      "460 frogs; 15% increase",
+      "440 frogs; 10% increase",
+      "460 frogs; 13% increase",
+      "480 frogs; 20% increase"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\Delta N = (B + I) - (D + E)$ and divide by the initial population $N_t = 400$.",
+    "explanation": "- Net change: $\\Delta N = (60 + 30) - (20 + 10) = 90 - 30 = +60$.\n- Final population: $N_{t+1} = 400 + 60 = 460$ frogs.\n- Percentage growth: $\\frac{60}{400} \\times 100\\% = 15\\%$ increase.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-piv-342-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a human pedigree chart, two phenotypically unaffected parents have an affected daughter and an unaffected son. Assuming complete penetrance, which mode of inheritance is consistent with this pedigree?",
+    "options": [
+      "Autosomal recessive",
+      "Autosomal dominant",
+      "X-linked recessive",
+      "X-linked dominant"
+    ],
+    "correctIndex": 0,
+    "hint": "Unaffected parents having an affected child indicates a recessive trait; check whether the father would have to be affected if it were X-linked.",
+    "explanation": "Because both parents are unaffected yet have an affected child, the trait must be recessive (ruling out dominant inheritance). If it were X-linked recessive, an affected daughter ($X^a X^a$) would have to inherit one $X^a$ allele from her father, making the father affected; since the father is unaffected, the trait must be autosomal recessive (both parents are heterozygous carriers $Aa$).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

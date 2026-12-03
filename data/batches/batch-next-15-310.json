@@ -1,0 +1,317 @@
+[
+  {
+    "id": "nu-phy-wep-310-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A body of mass $2\\text{ kg}$ moves along the $x$-axis under the action of a variable force $F(x) = (3x^2 - 2x + 5)\\text{ N}$. Calculate the work done by this force as the body moves from $x = 1\\text{ m}$ to $x = 3\\text{ m}$.",
+    "options": [
+      "$24\\text{ J}$",
+      "$28\\text{ J}$",
+      "$32\\text{ J}$",
+      "$38\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $W = \\int_{x_1}^{x_2} F(x)\\,dx$.",
+    "explanation": "$$W = \\int_{1}^{3} (3x^2 - 2x + 5)\\,dx = \\left[x^3 - x^2 + 5x\\right]_{1}^{3}$$\\nAt $x = 3$: $3^3 - 3^2 + 5(3) = 27 - 9 + 15 = 33\\text{ J}$.\\nAt $x = 1$: $1^3 - 1^2 + 5(1) = 1 - 1 + 5 = 5\\text{ J}$.\\nTherefore, $W = 33 - 5 = 28\\text{ J}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-apdi-310-02",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Active / Direct speech) with List-II (Passive / Indirect transformation):\\n\\n**List-I**\\n(P) Who wrote this book?\\n(Q) Open the window.\\n(R) He said, \"I am busy now.\"\\n(S) She said to me, \"Do you like tea?\"\\n\\n**List-II**\\n(1) He said that he was busy then.\\n(2) She asked me if I liked tea.\\n(3) By whom was this book written?\\n(4) Let the window be opened.",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply standard voice and narration conversion rules for interrogative and imperative sentences.",
+    "explanation": "(P) \"Who wrote this book?\" in passive voice becomes \"By whom was this book written?\" $\\rightarrow$ (3).\\n(Q) Imperative \"Open the window.\" becomes \"Let the window be opened.\" $\\rightarrow$ (4).\\n(R) \"I am busy now\" changes to \"he was busy then\" $\\rightarrow$ (1).\\n(S) Yes/No question \"Do you like tea?\" changes to \"if I liked tea\" $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-essi-310-03",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Read the following sentence divided into four segments and identify the segment that contains a grammatical error:\\n\\n*(A) Scarcely had the chief guest / (B) arrived at the auditorium / (C) than the audience / (D) stood up to welcome him.*",
+    "options": [
+      "(C); replace 'than' with 'when'",
+      "(A); replace 'had' with 'did'",
+      "(B); replace 'at' with 'in'",
+      "No error"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the correlative conjunction paired with 'Scarcely' or 'Hardly'.",
+    "explanation": "'Scarcely' and 'Hardly' are always followed by the correlative conjunction 'when' (or 'before'), whereas 'than' is used with 'No sooner'. Therefore, segment (C) should read 'when the audience'.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-iow-310-04",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** The idiom 'to bite the bullet' means to face a difficult or unpleasant situation with courage and determination.\\n**Reason (R):** Historically, wounded soldiers were sometimes given a lead bullet to bite on during surgery to endure severe pain without crying out.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider both the figurative meaning and the historical origin of the idiom.",
+    "explanation": "The idiom 'to bite the bullet' means to endure an unavoidable hardship or difficult task bravely. Its origin is traced to the historical battlefield practice of having wounded soldiers bite on a bullet during painful procedures. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gs-310-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Statement-I:** Vitamin C (ascorbic acid) is a water-soluble vitamin whose deficiency causes scurvy.\\n**Statement-II:** Vitamin D (calciferol) is a fat-soluble vitamin synthesised in human skin upon exposure to ultraviolet-B (UV-B) sunlight.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the solubility classification (B & C vs A, D, E, K) and deficiency diseases of vitamins.",
+    "explanation": "Vitamin C is water-soluble and its deficiency leads to scurvy (bleeding gums). Vitamin D is fat-soluble (along with A, E, and K) and is synthesised in the skin under UV-B sunlight. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ge-310-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A major peninsular river originates near Trimbakeshwar in the Nashik district of Maharashtra, flows eastward across the Deccan Plateau through Maharashtra, Telangana, and Andhra Pradesh before emptying into the Bay of Bengal, and is popularly known as 'Dakshin Ganga'. Identify this river.",
+    "options": [
+      "Krishna",
+      "Godavari",
+      "Kaveri",
+      "Mahanadi"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the longest river of Peninsular India and the second-longest river in India overall.",
+    "explanation": "The Godavari originates at Trimbakeshwar (Nashik, Maharashtra) and is the largest peninsular river system in India, earning the title 'Dakshin Ganga'.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-hc-310-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** The Dandi March (Salt Satyagraha) led by Mahatma Gandhi in March–April 1930 marked the launch of the Civil Disobedience Movement.\\n**Reason (R):** Salt was a basic necessity used by every household across India, making the British salt monopoly and tax a unifying symbol of colonial oppression.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why Mahatma Gandhi chose salt as the central symbol for the 1930 mass movement.",
+    "explanation": "Gandhi started the 240-mile Dandi March from Sabarmati Ashram on 12 March 1930 and broke the salt law on 6 April 1930, inaugurating the Civil Disobedience Movement. Salt was chosen precisely because its tax affected every Indian regardless of class or region. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ie-310-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Statement-I:** Repo rate is the interest rate at which the Reserve Bank of India (RBI) lends short-term funds to commercial banks against approved government securities.\\n**Statement-II:** An increase in the repo rate makes borrowing costlier for commercial banks and helps curb inflationary pressures in the economy.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Monetary Policy Committee's primary policy rate tool and its effect on liquidity.",
+    "explanation": "Repo rate is the rate at which the RBI injects short-term liquidity to banks against collateral. Raising the repo rate tightens liquidity, raises lending rates, and dampens aggregate demand to control inflation. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ip-310-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Constitutional Article) with List-II (Provision):\\n\\n**List-I**\\n(P) Article 17\\n(Q) Article 21\\n(R) Article 32\\n(S) Article 44\\n\\n**List-II**\\n(1) Right to Constitutional Remedies\\n(2) Uniform Civil Code for the citizens\\n(3) Abolition of Untouchability\\n(4) Protection of Life and Personal Liberty",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Articles 17, 21, and 32 are Fundamental Rights (Part III), while Article 44 is a DPSP (Part IV).",
+    "explanation": "(P) Article 17 $\\rightarrow$ Abolition of Untouchability (3).\\n(Q) Article 21 $\\rightarrow$ Protection of Life and Personal Liberty (4).\\n(R) Article 32 $\\rightarrow$ Right to Constitutional Remedies (1).\\n(S) Article 44 $\\rightarrow$ Uniform Civil Code (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-sgk-310-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Statement-I:** The headquarters of the International Court of Justice (ICJ) is located at The Hague in the Netherlands.\\n**Statement-II:** The ICJ is the only one of the six principal organs of the United Nations not located in New York City.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the locations of the six principal organs of the UN (UNGA, UNSC, ECOSOC, Trusteeship Council, Secretariat, and ICJ).",
+    "explanation": "The ICJ is seated at the Peace Palace in The Hague, Netherlands, whereas the other five principal organs of the United Nations are headquartered in New York City. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-brds-310-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Blood relation / Direction puzzle) with List-II (Answer):\\n\\n**List-I**\\n(P) Pointing to a man, Riya says, \"He is the only son of my mother's father.\" How is the man related to Riya?\\n(Q) Amit walks $10\\text{ m}$ North, turns right and walks $10\\text{ m}$, then turns right and walks $10\\text{ m}$. Which direction is he facing now?\\n(R) $A$ is the brother of $B$; $B$ is the daughter of $C$; $D$ is the father of $C$. How is $A$ related to $D$?\\n(S) Facing East, Rohan turns $90^\\circ$ clockwise, then $180^\\circ$ anticlockwise. Which direction is he facing now?\\n\\n**List-II**\\n(1) Grandson\\n(2) North\\n(3) Maternal Uncle\\n(4) South",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Draw the family tree for (P) and (R), and trace the compass turns for (Q) and (S).",
+    "explanation": "(P) Mother's father's only son is Riya's mother's brother, i.e., Maternal Uncle $\\rightarrow$ (3).\\n(Q) North $\\xrightarrow{\\text{right}}$ East $\\xrightarrow{\\text{right}}$ South $\\rightarrow$ (4).\\n(R) $A$ is the son of $C$, and $D$ is the father of $C$, so $A$ is the Grandson of $D$ $\\rightarrow$ (1).\\n(S) East $\\xrightarrow{90^\\circ\\text{ CW}}$ South $\\xrightarrow{180^\\circ\\text{ ACW}}$ North $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-ca-310-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "In a certain code language, `MARKET` is written as `UFLSBN`. How will `SILVER` be written in that same code language?",
+    "options": [
+      "SFWMJT",
+      "TJMSWF",
+      "TJMWSF",
+      "SFWMJS"
+    ],
+    "correctIndex": 0,
+    "hint": "Reverse the letters of the word first, then shift each letter forward by $+1$ in the alphabet.",
+    "explanation": "Step 1: Reverse `MARKET` $\\rightarrow$ `TEKRAM`.\\nStep 2: Shift each letter by $+1$: `T`$\\to$`U`, `E`$\\to$`F`, `K`$\\to$`L`, `R`$\\to$`S`, `A`$\\to$`B`, `M`$\\to$`N`, giving `UFLSBN`.\\nApplying the same rule to `SILVER`:\\nReverse $\\rightarrow$ `REVLIS`.\\nShift each by $+1$: `R`$\\to$`S`, `E`$\\to$`F`, `V`$\\to$`W`, `L`$\\to$`M`, `I`$\\to$`J`, `S`$\\to$`T`, giving `SFWMJT`.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-nvsr-310-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** On a standard six-faced die where opposite faces sum to $7$, the face numbered $2$ can never be adjacent to the face numbered $5$.\\n**Reason (R):** In any cube, two faces that are opposite to each other do not share a common edge and therefore cannot be adjacent.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check which face is opposite to $2$ on a standard die.",
+    "explanation": "On a standard die, opposite faces sum to $7$, so $2$ and $5$ are opposite faces. Because opposite faces of a cube never share an edge, they can never be adjacent. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-sc-310-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Number series) with List-II (Missing term `$?$`):\\n\\n**List-I**\\n(P) $3, 7, 15, 31, ?$\\n(Q) $2, 6, 12, 20, 30, ?$\\n(R) $1, 4, 9, 16, 25, ?$\\n(S) $5, 11, 17, 23, ?$\\n\\n**List-II**\\n(1) $42$\\n(2) $36$\\n(3) $63$\\n(4) $29$",
+    "options": [
+      "P-3, Q-1, R-4, S-2",
+      "P-1, Q-3, R-2, S-4",
+      "P-3, Q-1, R-2, S-4",
+      "P-4, Q-1, R-2, S-3"
+    ],
+    "correctIndex": 2,
+    "hint": "Look for $\\times 2 + 1$, $n(n+1)$, $n^2$, and constant difference $+6$.",
+    "explanation": "(P) Each term is $2(\\text{prev}) + 1$: $31 \\times 2 + 1 = 63$ $\\rightarrow$ (3).\\n(Q) Differences are $+4, +6, +8, +10, +12$: $30 + 12 = 42$ $\\rightarrow$ (1).\\n(R) Perfect squares $1^2, 2^2, 3^2, 4^2, 5^2, 6^2 = 36$ $\\rightarrow$ (2).\\n(S) Arithmetic progression with $+6$: $23 + 6 = 29$ $\\rightarrow$ (4).\\nThus P-3, Q-1, R-2, S-4.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-svd-310-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "**Statements:**\\n1. All pens are books.\\n2. Some books are pencils.\\n3. No pencil is an eraser.\\n\\n**Conclusions:**\\nI. Some books are not erasers.\\nII. Some pens are pencils.\\nIII. All erasers being books is a possibility.\\n\\nWhich of the above conclusions logically follow(s)?",
+    "options": [
+      "Only Conclusion I follows",
+      "Only Conclusions I and II follow",
+      "Only Conclusions I and III follow",
+      "All Conclusions I, II, and III follow"
+    ],
+    "correctIndex": 2,
+    "hint": "Draw a Venn diagram and test whether Conclusion III violates any given statement.",
+    "explanation": "- From Statements 2 and 3, the portion of books that are pencils cannot be erasers; hence *Some books are not erasers* (Conclusion I) definitely follows.\\n- There is no direct link between pens and pencils, so Conclusion II does not definitely follow.\\n- For Conclusion III, placing the entire *eraser* circle inside the *books* circle (without overlapping *pencils*) satisfies all three statements; thus *All erasers being books is a possibility* (Conclusion III) follows.\\nTherefore, only Conclusions I and III follow.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem-math-di-421-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Evaluate the sum of the two definite integrals:\n$$I = \\int_0^{\\pi/2} \\frac{\\sin^3 x}{\\sin^3 x + \\cos^3 x}\\,dx + \\int_{-1}^{1} \\ln\\left(\\frac{2 - x}{2 + x}\\right)\\,dx$$",
+    "options": [
+      "$\\dfrac{\\pi}{4}$",
+      "$\\dfrac{\\pi}{2}$",
+      "$\\dfrac{\\pi}{4} + \\ln 3$",
+      "$0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ to the first integral and test odd/even symmetry on the second integral.",
+    "explanation": "Let $I_1 = \\int_0^{\\pi/2} \\frac{\\sin^3 x}{\\sin^3 x + \\cos^3 x}\\,dx$. Replacing $x$ by $\\frac{\\pi}{2} - x$ gives $I_1 = \\int_0^{\\pi/2} \\frac{\\cos^3 x}{\\cos^3 x + \\sin^3 x}\\,dx$. Adding gives $2I_1 = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\implies I_1 = \\frac{\\pi}{4}$. For $I_2$, $g(x) = \\ln\\left(\\frac{2-x}{2+x}\\right)$ satisfies $g(-x) = -g(x)$ (odd), so $I_2 = 0$. Hence $I = \\frac{\\pi}{4}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-de-421-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** For the linear differential equation $\\frac{dy}{dx} + (\\tan x)y = \\sec x$ on $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, the integrating factor is $\\sec x$.\n**Statement II:** The differential equation $x\\frac{dy}{dx} - y = x^2$ ($x > 0$) is a non-linear differential equation.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\text{IF} = e^{\\int \\tan x\\,dx}$ and rewrite $x\\frac{dy}{dx} - y = x^2$ as $\\frac{dy}{dx} + P(x)y = Q(x)$.",
+    "explanation": "Here $P(x) = \\tan x$, so $\\text{IF} = e^{\\int \\tan x\\,dx} = e^{\\ln|\\sec x|} = \\sec x$ on $(-\\pi/2, \\pi/2)$ (Statement I is true). Dividing $x\\frac{dy}{dx} - y = x^2$ by $x$ gives $\\frac{dy}{dx} - \\frac{1}{x}y = x$, which is first-order linear in $y$ and $\\frac{dy}{dx}$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-ic-421-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Using the geometric area under the V-shaped graph of $y = |x - 1|$ over $[-1, 3]$, evaluate the definite integral:\n$$\\int_{-1}^{3} |x - 1|\\,dx$$",
+    "options": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split the integral at the vertex $x = 1$ into two right triangles of base $2$ and height $2$.",
+    "explanation": "The graph of $y = |x - 1|$ meets the $x$-axis at $(1, 0)$ and reaches $y = 2$ at $x = -1$ and $x = 3$. The region consists of two right triangles each with base $2$ and height $2$, so total area $= 2 \\times \\left(\\frac{1}{2} \\times 2 \\times 2\\right) = 4$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-lcd-421-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the graph of the continuous function $f(x) = |x - 1| + |x - 3|$ for $x \\in \\mathbb{R}$. At how many points in $\\mathbb{R}$ is $f$ non-differentiable, and what is the minimum value attained by $f(x)$?",
+    "options": [
+      "$2$ points of non-differentiability; minimum value $2$",
+      "$1$ point of non-differentiability; minimum value $2$",
+      "$2$ points of non-differentiability; minimum value $0$",
+      "$0$ points of non-differentiability; minimum value $2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $f(x)$ piecewise on $(-\\infty, 1)$, $[1, 3]$, and $(3, \\infty)$ to locate sharp corners and the flat minimum.",
+    "explanation": "Piecewise: $f(x) = 4 - 2x$ for $x < 1$, $f(x) = 2$ for $1 \\le x \\le 3$, and $f(x) = 2x - 4$ for $x > 3$. The slope jumps from $-2$ to $0$ at $x = 1$ and from $0$ to $+2$ at $x = 3$, giving $2$ points of non-differentiability, and the flat trough gives a minimum value of $2$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-md-421-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Let $A$ be a $3 \\times 3$ matrix with determinant $|A| = 3$. Match Column I with Column II:\n**Column I**\nA. $|A^T|$\nB. $|3A|$\nC. $|\\operatorname{adj}(A)|$\nD. $|A^{-1}|$\n\n**Column II**\n(i) $9$\n(ii) $3$\n(iii) $\\dfrac{1}{3}$\n(iv) $81$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $|kA| = k^n|A|$, $|\\operatorname{adj}(A)| = |A|^{n-1}$, and $|A^{-1}| = |A|^{-1}$ for $n = 3$.",
+    "explanation": "$|A^T| = |A| = 3$ [A-(ii)]; $|3A| = 3^3|A| = 27 \\times 3 = 81$ [B-(iv)]; $|\\operatorname{adj}(A)| = |A|^{3-1} = 3^2 = 9$ [C-(i)]; and $|A^{-1}| = \\frac{1}{|A|} = \\frac{1}{3}$ [D-(iii)].",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-pc-421-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "There are $10$ points in a plane, out of which $4$ points are collinear and no other $3$ points are collinear. How many distinct straight lines and how many distinct triangles can be formed by joining these points?",
+    "options": [
+      "$40$ straight lines and $116$ triangles",
+      "$39$ straight lines and $116$ triangles",
+      "$40$ straight lines and $120$ triangles",
+      "$45$ straight lines and $116$ triangles"
+    ],
+    "correctIndex": 0,
+    "hint": "For lines, subtract $\\binom{4}{2}$ collinear pairs and add $1$ for the collinear line itself; for triangles, subtract $\\binom{4}{3}$.",
+    "explanation": "Number of distinct straight lines $= \\binom{10}{2} - \\binom{4}{2} + 1 = 45 - 6 + 1 = 40$. Number of distinct triangles $= \\binom{10}{3} - \\binom{4}{3} = 120 - 4 = 116$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-qe-421-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** If $\\alpha$ and $\\beta$ are the roots of $x^2 - 5x + 6 = 0$, then the monic quadratic equation whose roots are $\\alpha^2$ and $\\beta^2$ is $x^2 - 13x + 36 = 0$.\n**Statement II:** For every real number $k$, the quadratic equation $x^2 + kx + k^2 + 1 = 0$ has two distinct real roots.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$ and check the discriminant $D = k^2 - 4(k^2 + 1)$.",
+    "explanation": "For $x^2 - 5x + 6 = 0$, $\\alpha + \\beta = 5$ and $\\alpha\\beta = 6$, so $\\alpha^2 + \\beta^2 = 25 - 12 = 13$ and $\\alpha^2\\beta^2 = 36$, giving $x^2 - 13x + 36 = 0$ (Statement I is true). For $x^2 + kx + k^2 + 1 = 0$, $D = k^2 - 4(k^2 + 1) = -3k^2 - 4 < 0$ for all $k \\in \\mathbb{R}$, so the roots are always non-real complex (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-ss-421-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** If three positive real numbers $a, b, c$ are in Geometric Progression (G.P.), then $\\ln a, \\ln b, \\ln c$ are in Arithmetic Progression (A.P.).\n**Statement II:** For any two distinct positive real numbers $a$ and $b$, their Harmonic Mean (HM) is strictly greater than their Arithmetic Mean (AM).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Take $\\ln$ of $b^2 = ac$, and recall the AM-GM-HM inequality for distinct positive numbers.",
+    "explanation": "Since $a, b, c > 0$ are in G.P., $b^2 = ac \\implies 2\\ln b = \\ln a + \\ln c$, so $\\ln a, \\ln b, \\ln c$ are in A.P. (Statement I is true). For distinct positive real numbers, $\\text{AM} > \\text{GM} > \\text{HM}$, so HM is strictly *less* than AM (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-srf-421-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "**Case Study:** In a group of $100$ students preparing for competitive exams, $65$ study Mathematics, $55$ study Physics, and $10$ study neither Mathematics nor Physics. How many students study **both** Mathematics and Physics, and how many study **only** Mathematics?",
+    "options": [
+      "$30$ study both and $35$ study only Mathematics",
+      "$20$ study both and $45$ study only Mathematics",
+      "$30$ study both and $25$ study only Mathematics",
+      "$40$ study both and $25$ study only Mathematics"
+    ],
+    "correctIndex": 0,
+    "hint": "First find $|M \\cup P| = 100 - 10$, then apply $|M \\cap P| = |M| + |P| - |M \\cup P|$.",
+    "explanation": "Since $10$ students study neither subject, $|M \\cup P| = 100 - 10 = 90$. Then $|M \\cap P| = 65 + 55 - 90 = 30$ students study both. Students studying only Mathematics $= 65 - 30 = 35$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-sp-421-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** If every observation $x_i$ of a data set with mean $\\bar{x}$ and variance $\\sigma_x^2$ is transformed into $y_i = 3x_i + 5$, then the new mean is $3\\bar{x} + 5$ and the new variance is $9\\sigma_x^2$.\n**Statement II:** For any two events $A$ and $B$ with $P(B) > 0$, $P(A \\mid B) + P(A' \\mid B) = 0$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Variance is independent of change of origin ($+5$) and scales by $a^2$ ($3^2 = 9$).",
+    "explanation": "Under $y_i = ax_i + b$, $\\bar{y} = a\\bar{x} + b = 3\\bar{x} + 5$ and $\\sigma_y^2 = a^2\\sigma_x^2 = 9\\sigma_x^2$ (Statement I is true). Because $A$ and $A'$ are complementary events, $P(A \\mid B) + P(A' \\mid B) = 1$, not $0$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-3dg-421-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (3D Geometry Condition / Quantity) with Column II (Formula):\n**Column I**\nA. Perpendicularity of lines with direction cosines $(l_1, m_1, n_1)$ and $(l_2, m_2, n_2)$\nB. Coplanarity of lines $\\vec{r} = \\vec{a}_1 + \\lambda\\vec{b}_1$ and $\\vec{r} = \\vec{a}_2 + \\mu\\vec{b}_2$\nC. Fundamental identity of direction cosines $(l, m, n)$\nD. Shortest distance between parallel lines $\\vec{r} = \\vec{a}_1 + \\lambda\\vec{b}$ and $\\vec{r} = \\vec{a}_2 + \\mu\\vec{b}$\n\n**Column II**\n(i) $l^2 + m^2 + n^2 = 1$\n(ii) $l_1 l_2 + m_1 m_2 + n_1 n_2 = 0$\n(iii) $\\dfrac{|(\\vec{a}_2 - \\vec{a}_1) \\times \\vec{b}|}{|\\vec{b}|}$\n(iv) $(\\vec{a}_2 - \\vec{a}_1)\\cdot(\\vec{b}_1 \\times \\vec{b}_2) = 0$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Two lines are coplanar when the shortest distance between them is zero.",
+    "explanation": "Perpendicular direction cosines satisfy $l_1 l_2 + m_1 m_2 + n_1 n_2 = 0$ [A-(ii)]. Coplanarity requires zero scalar triple product $(\\vec{a}_2 - \\vec{a}_1)\\cdot(\\vec{b}_1 \\times \\vec{b}_2) = 0$ [B-(iv)]. Direction cosines satisfy $l^2 + m^2 + n^2 = 1$ [C-(i)]. Distance between parallel lines is $\\frac{|(\\vec{a}_2 - \\vec{a}_1) \\times \\vec{b}|}{|\\vec{b}|}$ [D-(iii)].",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-trig-421-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "**Case Study:** A surveyor on level ground observes the top of a vertical tower at an angle of elevation of $30^\\circ$. After walking $40\\text{ m}$ horizontally toward the foot of the tower, the angle of elevation becomes $60^\\circ$. What is the height $h$ of the tower?",
+    "options": [
+      "$20\\sqrt{3}\\text{ m}$",
+      "$40\\sqrt{3}\\text{ m}$",
+      "$20\\text{ m}$",
+      "$10\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let $x$ be the remaining horizontal distance at $60^\\circ$, so $h = x\\tan 60^\\circ$ and $h = (x + 40)\\tan 30^\\circ$.",
+    "explanation": "From the $60^\\circ$ point, $x = h\\cot 60^\\circ = \\frac{h}{\\sqrt{3}}$. From the $30^\\circ$ point, $x + 40 = h\\cot 30^\\circ = \\sqrt{3}h$. Subtracting gives $40 = h\\left(\\sqrt{3} - \\frac{1}{\\sqrt{3}}\\right) = \\frac{2h}{\\sqrt{3}} \\implies h = 20\\sqrt{3}\\text{ m}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-va-421-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** For any two vectors $\\vec{a}$ and $\\vec{b}$ ($\\vec{b} \\neq \\vec{0}$), the scalar projection of $\\vec{a}$ on $\\vec{b}$ is $\\dfrac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}$.\n**Statement II:** The vector cross product is commutative, i.e., $\\vec{a} \\times \\vec{b} = \\vec{b} \\times \\vec{a}$ for all vectors $\\vec{a}, \\vec{b}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the right-hand rule for $\\vec{a} \\times \\vec{b}$ vs $\\vec{b} \\times \\vec{a}$.",
+    "explanation": "Scalar projection of $\\vec{a}$ along $\\hat{b} = \\frac{\\vec{b}}{|\\vec{b}|}$ is $\\vec{a}\\cdot\\hat{b} = \\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}$ (Statement I is true). Vector cross product is anti-commutative: $\\vec{a} \\times \\vec{b} = -(\\vec{b} \\times \\vec{a})$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-ce-421-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** A cell of emf $\\mathcal{E}$ and internal resistance $r$ delivers maximum power to an external resistor $R$ when $R = r$, and this maximum power is $P_{\\max} = \\frac{\\mathcal{E}^2}{4r}$.\n**Statement II:** When a uniform copper wire is stretched to double its original length at constant volume, its electrical resistance increases by a factor of $2$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "At constant volume $V = AL$, rewrite $R = \\rho\\frac{L}{A}$ in terms of $L^2/V$.",
+    "explanation": "Maximizing $P = \\frac{\\mathcal{E}^2 R}{(R+r)^2}$ with respect to $R$ gives $R = r$ and $P_{\\max} = \\frac{\\mathcal{E}^2}{4r}$ (Statement I is true). Stretching a wire at constant volume gives $R = \\rho\\frac{L^2}{V} \\propto L^2$, so doubling $L$ increases resistance by a factor of $2^2 = 4$, not $2$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-dnan-421-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A radioactive sample has an initial activity of $1600\\text{ Bq}$ and a half-life of $4\\text{ hours}$. What is its activity after $12\\text{ hours}$, and what fraction of the initial nuclei has **decayed** during this $12$-hour interval?",
+    "options": [
+      "$200\\text{ Bq}$ and $\\dfrac{7}{8}$",
+      "$200\\text{ Bq}$ and $\\dfrac{1}{8}$",
+      "$400\\text{ Bq}$ and $\\dfrac{3}{4}$",
+      "$100\\text{ Bq}$ and $\\dfrac{15}{16}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the number of half-lives $n = \\frac{12}{4} = 3$; remaining fraction is $(1/2)^n$, and decayed fraction is $1 - (1/2)^n$.",
+    "explanation": "In $t = 12\\text{ hours}$, the number of half-lives elapsed is $n = \\frac{12}{4} = 3$. Remaining activity is $A = \\frac{1600}{2^3} = 200\\text{ Bq}$. Since $\\frac{1}{8}$ of the nuclei remain undecayed, the fraction decayed is $1 - \\frac{1}{8} = \\frac{7}{8}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

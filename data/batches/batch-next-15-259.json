@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_chem_pboc_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which purification method is best suited to separate a mixture of chloroform (b.p. $334\\text{ K}$) and aniline (b.p. $457\\text{ K}$)?",
+    "options": [
+      "Simple distillation",
+      "Steam distillation",
+      "Sublimation",
+      "Crystallisation"
+    ],
+    "correctIndex": 0,
+    "hint": "The two miscible liquids have a large difference in their boiling points ($457 - 334 = 123\\text{ K}$).",
+    "explanation": "Simple distillation is used to separate volatile liquids from non-volatile impurities or liquids having sufficient difference in their boiling points, such as chloroform ($334\\text{ K}$) and aniline ($457\\text{ K}$).",
+    "source": "NCERT Class 11 Chemistry, Part II, Ch. 8 (Organic Chemistry — Some Basic Principles and Techniques)"
+  },
+  {
+    "id": "jeem_chem_redox_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In the Nernst equation at $298\\text{ K}$ ($E_{\\text{cell}} = E^\\circ_{\\text{cell}} - \\frac{2.303RT}{nF}\\log Q$), what is the approximate numerical value of $\\frac{2.303RT}{F}$?",
+    "options": [
+      "$0.029\\text{ V}$",
+      "$0.059\\text{ V}$",
+      "$0.118\\text{ V}$",
+      "$1.10\\text{ V}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Substitute $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$, $T = 298\\text{ K}$, and $F = 96487\\text{ C}\\cdot\\text{mol}^{-1}$.",
+    "explanation": "At $298\\text{ K}$, $\\frac{2.303RT}{F} = \\frac{2.303 \\times 8.314 \\times 298}{96487} \\approx 0.059\\text{ V}$.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 2 (Electrochemistry)"
+  },
+  {
+    "id": "jeem_chem_sol_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "How is the molality ($m$) of a solution defined?",
+    "options": [
+      "Moles of solute per litre of solution",
+      "Moles of solute per kilogram of solvent",
+      "Moles of solute per kilogram of solution",
+      "Grams of solute per $100\\text{ mL}$ of solution"
+    ],
+    "correctIndex": 1,
+    "hint": "Unlike molarity, molality depends only on mass and is independent of temperature.",
+    "explanation": "Molality ($m$) is defined as the number of moles of the solute per kilogram ($\\text{kg}$) of the solvent.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 1 (Solutions)"
+  },
+  {
+    "id": "jeem_chem_sbcc_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the molarity of pure water at $298\\text{ K}$ (taking density of water $= 1.0\\text{ g/mL}$ and molar mass $= 18\\text{ g/mol}$)?",
+    "options": [
+      "$18.0\\text{ M}$",
+      "$36.0\\text{ M}$",
+      "$55.56\\text{ M}$",
+      "$100.0\\text{ M}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Calculate the number of moles of water in $1\\text{ L}$ ($1000\\text{ g}$) of pure water.",
+    "explanation": "One litre of pure water has mass $1000\\text{ g}$, which corresponds to $\\frac{1000}{18} \\approx 55.56\\text{ mol}$, so its molarity is $55.56\\text{ M}$.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 1 (Some Basic Concepts of Chemistry)"
+  },
+  {
+    "id": "jeem_chem_thermo_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "By convention, what is the standard enthalpy of formation ($\\Delta_f H^\\circ$) of an element in its most stable reference state (such as $\\text{O}_2(g)$ or graphite $\\text{C}(s)$)?",
+    "options": [
+      "$-1\\text{ kJ/mol}$",
+      "$0\\text{ kJ/mol}$",
+      "$+1\\text{ kJ/mol}$",
+      "$+298\\text{ kJ/mol}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Reference states of elements serve as the baseline zero for enthalpies of formation.",
+    "explanation": "By convention, the standard enthalpy of formation of every element in its reference state (most stable state of aggregation at $298\\text{ K}$ and $1\\text{ bar}$) is taken as zero.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 5 (Thermodynamics)"
+  },
+  {
+    "id": "jeem_math_bt_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the sum of all binomial coefficients ${}^nC_0 + {}^nC_1 + {}^nC_2 + \\dots + {}^nC_n$?",
+    "options": [
+      "$n^2$",
+      "$2n$",
+      "$2^n$",
+      "$2^n - 1$"
+    ],
+    "correctIndex": 2,
+    "hint": "Put $x = 1$ in the binomial expansion of $(1 + x)^n$.",
+    "explanation": "Expanding $(1 + x)^n = \\sum_{r=0}^n {}^nC_r x^r$ and setting $x = 1$ gives $2^n = {}^nC_0 + {}^nC_1 + \\dots + {}^nC_n$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 7 (Binomial Theorem)"
+  },
+  {
+    "id": "jeem_math_cnqe_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the multiplicative inverse of the complex number $z = 1 + i$?",
+    "options": [
+      "$1 - i$",
+      "$\\frac{1 - i}{2}$",
+      "$\\frac{1 + i}{2}$",
+      "$-1 + i$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $z^{-1} = \\frac{\\bar{z}}{|z|^2}$.",
+    "explanation": "For $z = 1 + i$, $\\bar{z} = 1 - i$ and $|z|^2 = 1^2 + 1^2 = 2$. Thus $z^{-1} = \\frac{1 - i}{2}$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 4 (Complex Numbers and Quadratic Equations)"
+  },
+  {
+    "id": "jeem_math_cg_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the slope of a line perpendicular to the line $2x + 3y = 6$?",
+    "options": [
+      "$-\\frac{2}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{3}{2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "First find the slope $m_1$ of $2x + 3y = 6$, then use $m_1 m_2 = -1$.",
+    "explanation": "Rewriting as $y = -\\frac{2}{3}x + 2$ gives $m_1 = -\\frac{2}{3}$. For a perpendicular line, $m_2 = -\\frac{1}{m_1} = \\frac{3}{2}$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 9 (Straight Lines)"
+  },
+  {
+    "id": "jeem_math_defint_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Evaluate $\\int_0^1 x^2\\,dx$.",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the power rule $\\int x^n\\,dx = \\frac{x^{n+1}}{n+1}$.",
+    "explanation": "$\\int_0^1 x^2\\,dx = \\left[\\frac{x^3}{3}\\right]_0^1 = \\frac{1}{3} - 0 = \\frac{1}{3}$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 7 (Integrals)"
+  },
+  {
+    "id": "jeem_math_diffeq_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the degree of the differential equation $\\frac{d^2y}{dx^2} + \\sin\\left(\\frac{dy}{dx}\\right) = 0$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "Not defined"
+    ],
+    "correctIndex": 3,
+    "hint": "Degree is defined only when the differential equation is a polynomial equation in its derivatives.",
+    "explanation": "Because the derivative $\\frac{dy}{dx}$ appears inside the transcendental function $\\sin\\left(\\frac{dy}{dx}\\right)$, the differential equation is not a polynomial in derivatives; hence its degree is **not defined**.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 9 (Differential Equations)"
+  },
+  {
+    "id": "jeem_math_intcalc_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is $\\int \\sec^2 x\\,dx$?",
+    "options": [
+      "$\\sec x\\tan x + C$",
+      "$\\tan x + C$",
+      "$-\\cot x + C$",
+      "$\\log_e|\\sec x| + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall which trigonometric function has derivative $\\sec^2 x$.",
+    "explanation": "Since $\\frac{d}{dx}(\\tan x) = \\sec^2 x$, we have $\\int \\sec^2 x\\,dx = \\tan x + C$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 7 (Integrals)"
+  },
+  {
+    "id": "jeem_math_lcd_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is $\\lim_{x \\to 0} \\frac{e^x - 1}{x}$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$e$",
+      "Does not exist"
+    ],
+    "correctIndex": 1,
+    "hint": "This is a standard exponential limit (or apply L'Hôpital's rule).",
+    "explanation": "Using the Taylor series $e^x = 1 + x + \\frac{x^2}{2!} + \\dots$, $\\lim_{x \\to 0} \\frac{e^x - 1}{x} = 1$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 5 (Continuity and Differentiability)"
+  },
+  {
+    "id": "jeem_math_md_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "For any square matrix $A$ of order $n$, what is the product $A\\cdot(\\text{adj } A)$ equal to?",
+    "options": [
+      "$I_n$",
+      "$|A| I_n$",
+      "$|A|^{n-1} I_n$",
+      "$O$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide both sides by $|A|$ when $|A| \\neq 0$ to obtain $A^{-1} = \\frac{1}{|A|}\\text{adj } A$.",
+    "explanation": "A fundamental theorem of matrices states that $A(\\text{adj } A) = (\\text{adj } A)A = |A| I_n$ for any square matrix $A$ of order $n$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 4 (Determinants)"
+  },
+  {
+    "id": "jeem_math_pc_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "In how many ways can $5$ distinct books be arranged in a row on a shelf?",
+    "options": [
+      "$25$",
+      "$60$",
+      "$120$",
+      "$720$"
+    ],
+    "correctIndex": 2,
+    "hint": "The number of permutations of $n$ distinct objects taken all at a time is $n!$.",
+    "explanation": "The number of ways to arrange $5$ distinct books in a row is $5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 6 (Permutations and Combinations)"
+  },
+  {
+    "id": "jeem_math_qesb_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If $x = 2$ is one root of the quadratic equation $x^2 - 5x + k = 0$, what is the value of $k$?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$10$"
+    ],
+    "correctIndex": 2,
+    "hint": "Substitute $x = 2$ into $x^2 - 5x + k = 0$.",
+    "explanation": "Substituting $x = 2$ gives $2^2 - 5(2) + k = 0 \\implies 4 - 10 + k = 0 \\implies k = 6$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 4 (Complex Numbers and Quadratic Equations)"
+  }
+]

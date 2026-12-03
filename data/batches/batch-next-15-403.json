@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc-gi-ca-403-01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: In a code language where each letter is shifted forward by $+1$ position, if `BRAIN` is coded as `CSBJO`, then `SMART` is coded as `TNBSU`.\nStatement-II: In the word analogy `Doctor : Hospital :: Teacher : ?`, the missing word is `School`.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $+1$ to each letter of `SMART` and match the profession-to-workplace analogy.",
+    "explanation": "Shifting each letter of `SMART` by $+1$ gives `T, N, B, S, U` (`TNBSU`, Statement-I is true), and a teacher works in a school just as a doctor works in a hospital (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-nvsr-403-02",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: In a standard die (where opposite faces sum to $7$), if `2` is on the top face and `3` is on the front face, then `5` is on the bottom face and `4` is on the back face.\nStatement-II: When a vertical mirror is placed to the right of the capital-letter word `MATH`, the mirror image reads `HTAM`.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check opposite pairs ($7 - 2 = 5$, $7 - 3 = 4$) and note that `M, A, T, H` are each vertically symmetric.",
+    "explanation": "Standard dice have opposite faces summing to $7$ ($2+5=7$, $3+4=7$, Statement-I is true). Because `M`, `A`, `T`, and `H` are each symmetric about a vertical axis, a vertical mirror reverses their order to `HTAM` (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-sc-403-03",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement-I: In the geometric number series $3, 9, 27, 81, ?$, the next term is $243$.\nStatement-II: Among `Copper`, `Iron`, `Aluminium`, and `Glass`, the odd one out is `Glass` because the other three are metals.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $81 \\times 3$ and classify the four materials into metals vs. non-metallic solid.",
+    "explanation": "Each term is $3$ times the previous term ($81 \\times 3 = 243$, Statement-I is true), and `Glass` is a non-metallic amorphous solid while `Copper`, `Iron`, and `Aluminium` are metals (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-svd-403-04",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Case Study: Read the two given statements and decide which of the conclusions logically follows:\nStatements:\n1. All pens are pencils.\n2. Some pencils are erasers.\nConclusions:\nI. Some erasers are pencils.\nII. All pens are erasers.",
+    "options": [
+      "Only Conclusion I follows",
+      "Only Conclusion II follows",
+      "Both Conclusions I and II follow",
+      "Neither Conclusion I nor Conclusion II follows"
+    ],
+    "correctIndex": 0,
+    "hint": "Draw a Venn diagram: the `erasers` circle overlaps `pencils` without necessarily overlapping `pens`.",
+    "explanation": "'Some pencils are erasers' directly implies its converse 'Some erasers are pencils' (Conclusion I follows). However, `pens` need not intersect `erasers` at all, so Conclusion II does not follow.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-as-403-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: If $x - \\frac{1}{x} = 5$, then $x^2 + \\frac{1}{x^2} = 27$.\nStatement-II: Rationalizing the denominator of $\\frac{1}{\\sqrt{5} + 2}$ yields $\\sqrt{5} - 2$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Square $x - \\frac{1}{x} = 5$ and multiply $\\frac{1}{\\sqrt{5}+2}$ by $\\frac{\\sqrt{5}-2}{\\sqrt{5}-2}$.",
+    "explanation": "Squaring gives $x^2 + \\frac{1}{x^2} - 2 = 25 \\implies x^2 + \\frac{1}{x^2} = 27$ (Statement-I is true), and $\\frac{\\sqrt{5} - 2}{(\\sqrt{5})^2 - 2^2} = \\sqrt{5} - 2$ (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-di-403-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A bookstore records monthly sales of $400$ books in January, $520$ in February, $480$ in March, and $600$ in April. What is the percentage increase in sales from January to April, and what is the average monthly sales over these four months?",
+    "options": [
+      "$50\\%$ and $500$ books",
+      "$33.3\\%$ and $500$ books",
+      "$50\\%$ and $480$ books",
+      "$40\\%$ and $520$ books"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{600 - 400}{400} \\times 100\\%$ and divide the four-month total by $4$.",
+    "explanation": "Percentage increase from January to April $= \\frac{600 - 400}{400} \\times 100\\% = 50\\%$. Average monthly sales $= \\frac{400 + 520 + 480 + 600}{4} = \\frac{2{,}000}{4} = 500$ books.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-gm-403-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A chord of length $24\\text{ cm}$ lies at a perpendicular distance of $5\\text{ cm}$ from the centre of a circle. What is the circumference of the circle?",
+    "options": [
+      "$26\\pi\\text{ cm}$",
+      "$13\\pi\\text{ cm}$",
+      "$24\\pi\\text{ cm}$",
+      "$169\\pi\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the $5$-$12$-$13$ right triangle formed by the perpendicular from the centre, half-chord, and radius.",
+    "explanation": "The perpendicular from the centre bisects the chord into two $12\\text{ cm}$ halves. By Pythagoras' theorem, radius $r = \\sqrt{12^2 + 5^2} = 13\\text{ cm}$, so circumference $= 2\\pi r = 26\\pi\\text{ cm}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-nss-403-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Number-system property / problem) with List-II (Rule / Result):\nList-I:\n(A) Divisibility test for $9$\n(B) Divisibility test for $11$\n(C) Sum of the first $20$ natural numbers\n(D) Remainder when $2^{10}$ is divided by $7$\nList-II:\n(I) Difference between sums of digits at odd and even places is divisible by $11$\n(II) $2$\n(III) Sum of all digits is divisible by $9$\n(IV) $210$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{n(n+1)}{2}$ for (C) and $2^3 \\equiv 1 \\pmod 7$ for (D).",
+    "explanation": "Divisibility by $9$ checks digit sum (III); divisibility by $11$ checks alternating digit sum (I); $\\frac{20 \\times 21}{2} = 210$ (IV); and $2^{10} = (2^3)^3 \\cdot 2 \\equiv 1^3 \\cdot 2 = 2 \\pmod 7$ (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-ppl-403-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A trader sells two watches for ₹$1{,}980$ each, making a $10\\%$ profit on one and suffering a $10\\%$ loss on the other. What is the overall profit or loss percentage across both sales?",
+    "options": [
+      "$1\\%$ loss",
+      "$1\\%$ profit",
+      "No profit, no loss",
+      "$2\\%$ loss"
+    ],
+    "correctIndex": 0,
+    "hint": "For equal selling prices with $+x\\%$ and $-x\\%$, the net result is always a loss of $\\left(\\frac{x}{10}\\right)^2\\%$.",
+    "explanation": "Cost prices are $\\frac{1{,}980}{1.1} = ₹1{,}800$ and $\\frac{1{,}980}{0.9} = ₹2{,}200$, totalling ₹$4{,}000$, while total SP is ₹$3{,}960$. Net loss $= ₹40$, which is $\\frac{40}{4{,}000} \\times 100\\% = 1\\%$ loss.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-rmp-403-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: If $A$ and $B$ invest ₹$30{,}000$ and ₹$45{,}000$ respectively in a partnership for $1$ year, their year-end profit-sharing ratio is $2 : 3$.\nStatement-II: In a $40\\text{ L}$ milk–water mixture in the ratio $3 : 1$, adding $10\\text{ L}$ of pure water changes the milk-to-water ratio to $3 : 2$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Simplify $30{,}000 : 45{,}000$ and find the initial $30\\text{ L}$ milk / $10\\text{ L}$ water quantities.",
+    "explanation": "For equal time, profit ratio equals investment ratio $30{,}000 : 45{,}000 = 2 : 3$ (Statement-I is true). Initially milk is $30\\text{ L}$ and water is $10\\text{ L}$; adding $10\\text{ L}$ water gives $30 : 20 = 3 : 2$ (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-sci-403-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): For any positive principal $P$ and annual interest rate $r > 0$, compound interest (compounded annually) for $2$ years is strictly greater than simple interest for $2$ years at the same rate.\nReason (R): Under annual compounding, the interest earned in the first year is added to the principal and earns additional interest in the second year, creating an excess equal to $P\\left(\\frac{r}{100}\\right)^2 > 0$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\text{CI}_2 - \\text{SI}_2 = P\\left(\\frac{r}{100}\\right)^2$.",
+    "explanation": "In year $2$, compound interest earns interest on year $1$'s interest ($\\frac{Pr}{100} \\times \\frac{r}{100} = P\\left(\\frac{r}{100}\\right)^2 > 0$), making $\\text{CI}_2 > \\text{SI}_2$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tw-403-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case Study: $A$ can complete a task in $15$ days and $B$ can complete it in $20$ days. They work together for $4$ days, after which $A$ leaves. How many additional days will $B$ take to finish the remaining work alone?",
+    "options": [
+      "$10\\frac{2}{3}\\text{ days}$",
+      "$12\\text{ days}$",
+      "$9\\frac{1}{3}\\text{ days}$",
+      "$8\\text{ days}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Take total work $= \\operatorname{LCM}(15, 20) = 60$ units; subtract $4$ days of combined work, then divide by $B$'s daily rate.",
+    "explanation": "With total work $= 60$ units, $A$ does $4$ units/day and $B$ does $3$ units/day. In $4$ days together they complete $4(4 + 3) = 28$ units, leaving $60 - 28 = 32$ units. $B$ alone finishes in $\\frac{32}{3} = 10\\frac{2}{3}\\text{ days}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tsd-403-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "A boat takes $3\\text{ hours}$ to travel $36\\text{ km}$ downstream and $4.5\\text{ hours}$ to return the same $36\\text{ km}$ upstream. What are the speed of the boat in still water and the speed of the stream respectively?",
+    "options": [
+      "$10\\text{ km/h}$ and $2\\text{ km/h}$",
+      "$12\\text{ km/h}$ and $8\\text{ km/h}$",
+      "$9\\text{ km/h}$ and $3\\text{ km/h}$",
+      "$10\\text{ km/h}$ and $4\\text{ km/h}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find downstream speed ($D_s = 12\\text{ km/h}$) and upstream speed ($U_s = 8\\text{ km/h}$), then average and half-difference.",
+    "explanation": "Downstream speed $= \\frac{36}{3} = 12\\text{ km/h}$ and upstream speed $= \\frac{36}{4.5} = 8\\text{ km/h}$. Boat speed in still water $= \\frac{12 + 8}{2} = 10\\text{ km/h}$, and stream speed $= \\frac{12 - 8}{2} = 2\\text{ km/h}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-th-403-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: If $\\tan\\theta + \\cot\\theta = 2$ for an acute angle $\\theta$, then $\\tan^{10}\\theta + \\cot^{10}\\theta = 2$.\nStatement-II: The maximum value of $\\sin\\theta\\cos\\theta$ for any real $\\theta$ is $\\frac{1}{2}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $\\tan\\theta + \\frac{1}{\\tan\\theta} = 2$ for $\\tan\\theta = 1$, and rewrite $\\sin\\theta\\cos\\theta = \\frac{1}{2}\\sin(2\\theta)$.",
+    "explanation": "$\tan\\theta + \\cot\\theta = 2 \\implies \\tan\\theta = 1$, so $\\tan^{10}\\theta + \\cot^{10}\\theta = 1 + 1 = 2$ (Statement-I is true). Also $\\sin\\theta\\cos\\theta = \\frac{1}{2}\\sin(2\\theta) \\le \\frac{1}{2}$ (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-bn-403-15",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Match List-I (CSAT numeracy problem) with List-II (Answer):\nList-I:\n(A) Remainder when $7^{20}$ is divided by $6$\n(B) HCF of $54, 72$, and $90$\n(C) Number of trailing zeros in $25!$\n(D) Average of the first $15$ positive multiples of $4$\nList-II:\n(I) $18$\n(II) $32$\n(III) $1$\n(IV) $6$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $7 \\equiv 1 \\pmod 6$, prime factorizations, $\\lfloor 25/5 \\rfloor + \\lfloor 25/25 \\rfloor$, and $4 \\times \\frac{1 + 15}{2}$.",
+    "explanation": "(A) $7^{20} \\equiv 1^{20} = 1 \\pmod 6$ (III); (B) $\\gcd(54, 72, 90) = 18$ (I); (C) trailing zeros in $25! = 5 + 1 = 6$ (IV); (D) average $= 4 \\times 8 = 32$ (II).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  }
+]

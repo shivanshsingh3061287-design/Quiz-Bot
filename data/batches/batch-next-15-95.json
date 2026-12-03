@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_phy_msl_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What physical quantity is represented by the area under the velocity-time ($v\\text{-}t$) graph of a particle moving in a straight line?",
+    "options": [
+      "Acceleration",
+      "Displacement",
+      "Momentum",
+      "Impulse"
+    ],
+    "correctIndex": 1,
+    "hint": "Displacement is given by $\\Delta x = \\int v\\,dt$.",
+    "explanation": "For straight-line motion, the signed area under the velocity-time ($v\\text{-}t$) curve over a time interval equals the displacement $\\Delta x = \\int_{t_1}^{t_2} v\\,dt$ during that interval.",
+    "source": "NCERT Class 11 Physics — Motion in a Straight Line"
+  },
+  {
+    "id": "cbse11_phy_osc_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "If the effective length of a simple pendulum is quadrupled, what happens to its time period of small oscillations?",
+    "options": [
+      "It becomes half",
+      "It remains unchanged",
+      "It doubles",
+      "It becomes four times"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $T = 2\\pi\\sqrt{\\frac{L}{g}}$.",
+    "explanation": "Since $T \\propto \\sqrt{L}$, quadrupling the length ($L' = 4L$) gives $T' = \\sqrt{4}\\,T = 2T$, so the time period doubles.",
+    "source": "NCERT Class 11 Physics — Oscillations"
+  },
+  {
+    "id": "cbse11_phy_sprm_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the SI unit of angular momentum?",
+    "options": [
+      "$\\text{kg m s}^{-1}$",
+      "$\\text{kg m}^2\\text{ s}^{-1}$",
+      "$\\text{kg m}^2\\text{ s}^{-2}$",
+      "$\\text{N m}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Angular momentum is $L = r p \\sin\\theta = I\\omega$.",
+    "explanation": "From $L = mvr$, the SI unit of angular momentum is $\\text{kg} \\cdot (\\text{m s}^{-1}) \\cdot \\text{m} = \\text{kg m}^2\\text{ s}^{-1}$ (equivalent to $\\text{J s}$).",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "cbse11_phy_tpm_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "At what temperature do the Celsius and Fahrenheit scales show the exact same numerical reading?",
+    "options": [
+      "$0^\\circ$",
+      "$-32^\\circ$",
+      "$-40^\\circ$",
+      "$-273^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Set $C = F = x$ in $\\frac{C}{5} = \\frac{F - 32}{9}$.",
+    "explanation": "Setting $C = F = x$ in $\\frac{x}{5} = \\frac{x - 32}{9}$ gives $9x = 5x - 160 \\implies 4x = -160 \\implies x = -40^\\circ$.",
+    "source": "NCERT Class 11 Physics — Thermal Properties of Matter"
+  },
+  {
+    "id": "cbse11_phy_td_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In an isothermal process undergone by an ideal gas, which thermodynamic quantity is always zero?",
+    "options": [
+      "Work done ($W$)",
+      "Heat exchanged ($Q$)",
+      "Change in internal energy ($\\Delta U$)",
+      "Change in pressure ($\\Delta P$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Internal energy of an ideal gas depends only on its absolute temperature.",
+    "explanation": "In an isothermal process, temperature remains constant ($\\Delta T = 0$). Since the internal energy $U$ of an ideal gas depends solely on $T$, $\\Delta U = 0$ (and $Q = W$).",
+    "source": "NCERT Class 11 Physics — Thermodynamics"
+  },
+  {
+    "id": "cbse11_phy_um_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the dimensional formula of force?",
+    "options": [
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-1}]$",
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^2\\text{T}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^{-1}\\text{T}^{-2}]$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $F = m \\times a$.",
+    "explanation": "Force $= \\text{mass} \\times \\text{acceleration}$, so its dimensional formula is $[\\text{M}] \\times [\\text{L}\\text{T}^{-2}] = [\\text{M}^1\\text{L}^1\\text{T}^{-2}]$.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "cbse11_phy_wav_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "A sound wave has a frequency of $500\\text{ Hz}$ and a wavelength of $0.68\\text{ m}$. What is the speed of the wave?",
+    "options": [
+      "$170\\text{ m s}^{-1}$",
+      "$340\\text{ m s}^{-1}$",
+      "$680\\text{ m s}^{-1}$",
+      "$250\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v = \\nu \\lambda$.",
+    "explanation": "Wave speed $v = \\nu\\lambda = 500\\text{ s}^{-1} \\times 0.68\\text{ m} = 340\\text{ m s}^{-1}$.",
+    "source": "NCERT Class 11 Physics — Waves"
+  },
+  {
+    "id": "cbse11_phy_wep_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the elastic potential energy stored in an ideal spring of spring constant $k = 200\\text{ N m}^{-1}$ when it is compressed by $0.1\\text{ m}$ from its equilibrium length?",
+    "options": [
+      "$0.5\\text{ J}$",
+      "$1.0\\text{ J}$",
+      "$2.0\\text{ J}$",
+      "$10.0\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $U = \\frac{1}{2}kx^2$.",
+    "explanation": "The potential energy stored in the spring is $U = \\frac{1}{2}kx^2 = \\frac{1}{2} \\times 200 \\times (0.1)^2 = 100 \\times 0.01 = 1.0\\text{ J}$.",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "cbse12_bio_bc_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Which of the following is an example of *ex-situ* (off-site) conservation of biodiversity?",
+    "options": [
+      "National parks",
+      "Biosphere reserves",
+      "Seed banks and botanical gardens",
+      "Sacred groves"
+    ],
+    "correctIndex": 2,
+    "hint": "*Ex-situ* conservation protects threatened species outside their natural habitats.",
+    "explanation": "Seed banks, botanical gardens, zoological parks, and cryopreservation are *ex-situ* conservation methods, whereas national parks, biosphere reserves, and sacred groves are *in-situ* methods.",
+    "source": "NCERT Class 12 Biology — Biodiversity and Conservation"
+  },
+  {
+    "id": "cbse12_bio_ba_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which soil bacterium produces the insecticidal Cry protein crystals used to engineer Bt cotton resistant to bollworms?",
+    "options": [
+      "*Agrobacterium tumefaciens*",
+      "*Bacillus thuringiensis*",
+      "*Escherichia coli*",
+      "*Thermus aquaticus*"
+    ],
+    "correctIndex": 1,
+    "hint": "The 'Bt' in Bt cotton stands for the initials of this bacterium's scientific name.",
+    "explanation": "*Bacillus thuringiensis* produces crystal (Cry) proteins encoded by *cry* genes (such as *cryIAc* and *cryIIAb*), which become active in the alkaline gut of bollworms and kill them.",
+    "source": "NCERT Class 12 Biology — Biotechnology and its Applications"
+  },
+  {
+    "id": "cbse12_bio_bpp_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "During agarose gel electrophoresis, toward which electrode do DNA fragments migrate under an electric field, and why?",
+    "options": [
+      "Toward the cathode, because DNA is positively charged",
+      "Toward the anode, because DNA is negatively charged",
+      "Toward the cathode, because DNA is electrically neutral",
+      "Toward the anode, because DNA is positively charged"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the charge on the sugar-phosphate backbone of DNA.",
+    "explanation": "DNA molecules are negatively charged due to their phosphate groups, so they migrate toward the positively charged electrode (anode) through the agarose gel matrix.",
+    "source": "NCERT Class 12 Biology — Biotechnology: Principles and Processes"
+  },
+  {
+    "id": "cbse12_bio_eco_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "According to Lindeman's $10\\%$ law, approximately what percentage of energy is transferred from one trophic level to the next higher trophic level in a food chain?",
+    "options": [
+      "$1\\%$",
+      "$10\\%$",
+      "$50\\%$",
+      "$90\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "Most energy is lost as heat in respiration and metabolic activities at each level.",
+    "explanation": "Only about $10\\%$ of the energy at one trophic level is incorporated into biomass at the next higher trophic level; the remaining $\\approx 90\\%$ is lost primarily as heat.",
+    "source": "NCERT Class 12 Biology — Ecosystem"
+  },
+  {
+    "id": "cbse12_bio_evo_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Sweet potato (a root modification) and potato (a stem modification) both store food. What do they represent in evolutionary biology?",
+    "options": [
+      "Homologous organs showing divergent evolution",
+      "Analogous organs showing convergent evolution",
+      "Vestigial organs",
+      "Atavistic structures"
+    ],
+    "correctIndex": 1,
+    "hint": "They have different anatomical origins but perform a similar function.",
+    "explanation": "Sweet potato (root) and potato (stem) have different structural origins yet serve the same function (food storage), making them analogous structures resulting from convergent evolution.",
+    "source": "NCERT Class 12 Biology — Evolution"
+  },
+  {
+    "id": "cbse12_bio_hhd_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which diagnostic test is used to confirm typhoid fever caused by *Salmonella typhi*?",
+    "options": [
+      "ELISA test",
+      "Widal test",
+      "Mantoux test",
+      "Schick test"
+    ],
+    "correctIndex": 1,
+    "hint": "It detects agglutinating antibodies against *Salmonella typhi* antigens.",
+    "explanation": "Typhoid fever, caused by the bacterium *Salmonella typhi*, is confirmed using the Widal test.",
+    "source": "NCERT Class 12 Biology — Human Health and Disease"
+  },
+  {
+    "id": "cbse12_bio_hr_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Which cells located in the interstitial spaces outside the seminiferous tubules of the human testis synthesize and secrete androgens?",
+    "options": [
+      "Sertoli cells",
+      "Leydig cells",
+      "Spermatogonia",
+      "Granulosa cells"
+    ],
+    "correctIndex": 1,
+    "hint": "They are also called interstitial cells.",
+    "explanation": "Leydig cells (interstitial cells) present in the interstitial spaces between seminiferous tubules synthesize and secrete testicular hormones called androgens (such as testosterone).",
+    "source": "NCERT Class 12 Biology — Human Reproduction"
+  }
+]

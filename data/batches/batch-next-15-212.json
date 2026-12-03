@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_gt_qr_10",
+    "exam": "CUET-UG",
+    "classLevel": 12,
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the compound ratio of $2 : 3$, $4 : 5$, and $5 : 6$?",
+    "options": [
+      "$2 : 9$",
+      "$4 : 9$",
+      "$5 : 9$",
+      "$8 : 15$"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiply the antecedents together and the consequents together: $(a_1 a_2 a_3) : (b_1 b_2 b_3)$.",
+    "explanation": "The compound ratio is $(2 \\times 4 \\times 5) : (3 \\times 5 \\times 6) = 40 : 90 = 4 : 9$.",
+    "source": "CUET-UG General Test (Ratio and Proportion)"
+  },
+  {
+    "id": "jeem_chem_as_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which of the following sets of quantum numbers $(n, l, m_l, m_s)$ is NOT permissible for an electron in an atom?",
+    "options": [
+      "$n = 3,\\; l = 2,\\; m_l = -2,\\; m_s = +\\frac{1}{2}$",
+      "$n = 4,\\; l = 0,\\; m_l = 0,\\; m_s = -\\frac{1}{2}$",
+      "$n = 3,\\; l = 3,\\; m_l = -1,\\; m_s = +\\frac{1}{2}$",
+      "$n = 2,\\; l = 1,\\; m_l = 0,\\; m_s = -\\frac{1}{2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the allowed range of the azimuthal quantum number $l$ for a given $n$: $0 \\le l \\le n - 1$.",
+    "explanation": "For $n = 3$, the azimuthal quantum number $l$ can only take values $0, 1,$ or $2$. Hence $n = 3, l = 3$ is not permissible.",
+    "source": "JEE Main Chemistry Syllabus (Atomic Structure)"
+  },
+  {
+    "id": "jeem_chem_bpc_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which chemical test produces a violet-coloured complex with proteins or polypeptides containing at least two peptide bonds?",
+    "options": [
+      "Fehling's test",
+      "Biuret test",
+      "Tollens' test",
+      "Iodoform test"
+    ],
+    "correctIndex": 1,
+    "hint": "It uses alkaline $\\text{CuSO}_4$ solution to detect peptide linkages.",
+    "explanation": "In the Biuret test, $\\text{Cu}^{2+}$ ions in alkaline medium react with peptide bonds ($-\\text{CO}-\\text{NH}-$) to form a characteristic violet-coloured coordination complex.",
+    "source": "JEE Main Chemistry Syllabus (Biomolecules & Practical Chemistry)"
+  },
+  {
+    "id": "jeem_chem_cb_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which of the following molecules has a zero net dipole moment ($\\mu = 0$) despite having polar covalent bonds?",
+    "options": [
+      "$\\text{NH}_3$",
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{BF}_3$",
+      "$\\text{NF}_3$"
+    ],
+    "correctIndex": 2,
+    "hint": "Look for a symmetrical planar molecule whose individual bond dipoles cancel out completely.",
+    "explanation": "$\\text{BF}_3$ has a symmetrical trigonal planar geometry ($120^\\circ$ bond angles), so the vector sum of its three $\\text{B}-\\text{F}$ bond dipoles is zero ($\\mu = 0$).",
+    "source": "JEE Main Chemistry Syllabus (Chemical Bonding)"
+  },
+  {
+    "id": "jeem_chem_ck_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "According to the Arrhenius equation $k = A e^{-E_a / RT}$, a plot of $\\ln k$ versus $\\frac{1}{T}$ gives a straight line with slope equal to:",
+    "options": [
+      "$\\frac{E_a}{R}$",
+      "$-\\frac{E_a}{R}$",
+      "$-\\frac{E_a}{2.303 R}$",
+      "$\\ln A$"
+    ],
+    "correctIndex": 1,
+    "hint": "Take the natural logarithm ($\\ln$) of both sides of $k = A e^{-E_a / RT}$.",
+    "explanation": "Taking natural logs gives $\\ln k = -\\frac{E_a}{R}\\left(\\frac{1}{T}\\right) + \\ln A$. Comparing with $y = mx + c$, the slope of $\\ln k$ vs $\\frac{1}{T}$ is $-\\frac{E_a}{R}$.",
+    "source": "JEE Main Chemistry Syllabus (Chemical Kinetics)"
+  },
+  {
+    "id": "jeem_chem_cep_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which of the following isoelectronic species has the smallest ionic radius?",
+    "options": [
+      "$\\text{N}^{3-}$",
+      "$\\text{F}^-$",
+      "$\\text{Na}^+$",
+      "$\\text{Al}^{3+}$"
+    ],
+    "correctIndex": 3,
+    "hint": "Among isoelectronic species ($10$ electrons each), higher nuclear charge pulls the electron cloud closer.",
+    "explanation": "All four ions have $10$ electrons. Since $\\text{Al}^{3+}$ has the highest nuclear charge ($Z = 13$), it exerts the strongest attraction on the electrons and has the smallest ionic radius.",
+    "source": "JEE Main Chemistry Syllabus (Periodicity)"
+  },
+  {
+    "id": "jeem_chem_cc_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is an ambidentate ligand?",
+    "options": [
+      "$\\text{NH}_3$",
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{NO}_2^-$",
+      "$\\text{en}$ (ethylenediamine)"
+    ],
+    "correctIndex": 2,
+    "hint": "An ambidentate ligand can coordinate to the central metal atom through either of two different donor atoms.",
+    "explanation": "$\\text{NO}_2^-$ is an ambidentate ligand because it can bind to a metal ion either through nitrogen ($-\\text{NO}_2$, nitro) or through oxygen ($-\\text{ONO}$, nitrito).",
+    "source": "JEE Main Chemistry Syllabus (Coordination Compounds)"
+  },
+  {
+    "id": "jeem_chem_df_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In acidic medium, potassium permanganate ($\\text{MnO}_4^-$) oxidises $\\text{Fe}^{2+}$ to $\\text{Fe}^{3+}$ while itself getting reduced to:",
+    "options": [
+      "$\\text{MnO}_2$",
+      "$\\text{Mn}^{2+}$",
+      "$\\text{MnO}_4^{2-}$",
+      "$\\text{Mn}_2\\text{O}_3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the balanced half-reaction $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\to \\dots$",
+    "explanation": "In acidic solution, $\\text{MnO}_4^-$ ($+7$ state) acts as a strong oxidising agent and is reduced by $5$ electrons to $\\text{Mn}^{2+}$ ($+2$ state).",
+    "source": "JEE Main Chemistry Syllabus (d- and f-Block Elements)"
+  },
+  {
+    "id": "jeem_chem_eq_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "What is the solubility product ($K_{sp}$) of sparingly soluble calcium phosphate, $\\text{Ca}_3(\\text{PO}_4)_2$, in terms of its molar solubility $s$?",
+    "options": [
+      "$27 s^4$",
+      "$108 s^5$",
+      "$36 s^5$",
+      "$6 s^5$"
+    ],
+    "correctIndex": 1,
+    "hint": "Write $\\text{Ca}_3(\\text{PO}_4)_2(s) \\rightleftharpoons 3\\text{Ca}^{2+}(aq) + 2\\text{PO}_4^{3-}(aq)$.",
+    "explanation": "At equilibrium, $[\\text{Ca}^{2+}] = 3s$ and $[\\text{PO}_4^{3-}] = 2s$. Thus, $K_{sp} = (3s)^3 (2s)^2 = 27s^3 \\times 4s^2 = 108 s^5$.",
+    "source": "JEE Main Chemistry Syllabus (Ionic Equilibrium)"
+  },
+  {
+    "id": "jeem_chem_hc_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which reagent selectively converts a disubstituted alkyne into a *cis*-alkene?",
+    "options": [
+      "$\\text{Na}$ in liquid $\\text{NH}_3$",
+      "Lindlar's catalyst ($\\text{H}_2$, $\\text{Pd}/\\text{BaSO}_4$)",
+      "$\\text{LiAlH}_4$ in dry ether",
+      "$\\text{Zn}-\\text{Hg}$ / conc. $\\text{HCl}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Syn-addition of $\\text{H}_2$ on a poisoned palladium catalyst yields the *cis*-alkene, whereas Birch reduction ($\\text{Na}/\\text{liq. NH}_3$) gives the *trans*-alkene.",
+    "explanation": "Partial hydrogenation of an alkyne using Lindlar's catalyst (palladised charcoal deactivated with sulfur/quinoline or $\\text{BaSO}_4$) gives a *cis*-alkene selectively.",
+    "source": "JEE Main Chemistry Syllabus (Hydrocarbons)"
+  },
+  {
+    "id": "jeem_chem_och_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which named reaction prepares aryl fluorides by heating arenediazonium tetrafluoroborates ($\\text{ArN}_2^+ \\text{BF}_4^-$)?",
+    "options": [
+      "Sandmeyer reaction",
+      "Gattermann reaction",
+      "Balz-Schiemann reaction",
+      "Wurtz-Fittig reaction"
+    ],
+    "correctIndex": 2,
+    "hint": "Sandmeyer and Gattermann reactions are used for aryl chlorides and bromides; this reaction specifically gives fluoroarenes.",
+    "explanation": "In the Balz-Schiemann reaction, an arenediazonium chloride is treated with $\\text{HBF}_4$ to precipitate $\\text{ArN}_2^+ \\text{BF}_4^-$, which upon heating decomposes to yield the aryl fluoride ($\text{ArF}$).",
+    "source": "JEE Main Chemistry Syllabus (Haloalkanes and Haloarenes)"
+  },
+  {
+    "id": "jeem_chem_ono_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which reaction converts a carboxylic acid having an $\\alpha$-hydrogen into an $\\alpha$-halo carboxylic acid upon treatment with $\\text{Cl}_2$ or $\\text{Br}_2$ in the presence of a small amount of red phosphorus?",
+    "options": [
+      "Kolbe's reaction",
+      "Reimer-Tiemann reaction",
+      "Hell-Volhard-Zelinsky (HVZ) reaction",
+      "Cannizzaro reaction"
+    ],
+    "correctIndex": 2,
+    "hint": "Its abbreviation is HVZ.",
+    "explanation": "The Hell-Volhard-Zelinsky (HVZ) reaction replaces an $\\alpha$-hydrogen of a carboxylic acid with a halogen ($\\text{Cl}$ or $\\text{Br}$) using $\\text{X}_2$ and red phosphorus, followed by hydrolysis.",
+    "source": "JEE Main Chemistry Syllabus (Carboxylic Acids)"
+  },
+  {
+    "id": "jeem_chem_pb_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "According to VSEPR theory, what is the molecular shape of xenon tetrafluoride ($\\text{XeF}_4$)?",
+    "options": [
+      "Tetrahedral",
+      "Square planar",
+      "See-saw",
+      "Octahedral"
+    ],
+    "correctIndex": 1,
+    "hint": "Xenon in $\\text{XeF}_4$ has $4$ bond pairs and $2$ lone pairs ($sp^3d^2$ hybridisation).",
+    "explanation": "In $\\text{XeF}_4$, the central $\\text{Xe}$ atom has $4$ bonding pairs and $2$ lone pairs in an octahedral electron geometry ($sp^3d^2$). The two lone pairs occupy opposite axial positions, leaving a square planar molecular shape.",
+    "source": "JEE Main Chemistry Syllabus (p-Block Elements)"
+  },
+  {
+    "id": "jeem_chem_pboc_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which purification technique is used to separate a mixture of two miscible liquids having a sufficiently large difference in their boiling points?",
+    "options": [
+      "Sublimation",
+      "Simple distillation",
+      "Crystallisation",
+      "Paper chromatography"
+    ],
+    "correctIndex": 1,
+    "hint": "The lower-boiling component vaporises first and is condensed back into liquid.",
+    "explanation": "Simple distillation is used to separate volatile liquids from non-volatile impurities or liquids having sufficient difference in their boiling points.",
+    "source": "JEE Main Chemistry Syllabus (Purification of Organic Compounds)"
+  },
+  {
+    "id": "jeem_chem_re_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "How many Faradays of electricity are required to deposit $1\\text{ mole}$ of aluminium from molten $\\text{Al}_2\\text{O}_3$?",
+    "options": [
+      "$1\\text{ F}$",
+      "$2\\text{ F}$",
+      "$3\\text{ F}$",
+      "$6\\text{ F}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Write the cathode reduction half-reaction for $\\text{Al}^{3+}$.",
+    "explanation": "The reduction of $1\\text{ mole}$ of $\\text{Al}^{3+}$ to $\\text{Al}$ requires $3\\text{ moles}$ of electrons ($\\text{Al}^{3+} + 3e^- \\to \\text{Al}$), which corresponds to $3\\text{ Faradays}$ of charge.",
+    "source": "JEE Main Chemistry Syllabus (Electrochemistry)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_math_sp_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Two fair six-sided dice are thrown simultaneously. What is the probability of obtaining a sum of $9$?",
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{36}$"
+    ],
+    "correctIndex": 1,
+    "hint": "List all pairs $(a, b)$ with $a, b \\in \\{1, 2, 3, 4, 5, 6\\}$ such that $a + b = 9$.",
+    "explanation": "Total outcomes $= 36$. The pairs summing to $9$ are $(3, 6), (4, 5), (5, 4), (6, 3)$, giving $4$ favourable outcomes. Thus, $P = \\frac{4}{36} = \\frac{1}{9}$.",
+    "source": "JEE Main Mathematics Syllabus (Probability)"
+  },
+  {
+    "id": "jeem_math_3dg_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the perpendicular distance of the point $(2, 3, -4)$ from the $x$-axis?",
+    "options": [
+      "$2$",
+      "$5$",
+      "$\\sqrt{13}$",
+      "$\\sqrt{29}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The foot of the perpendicular from $(x, y, z)$ to the $x$-axis is $(x, 0, 0)$.",
+    "explanation": "Distance from $(2, 3, -4)$ to $(2, 0, 0)$ is $\\sqrt{(2 - 2)^2 + 3^2 + (-4)^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$.",
+    "source": "JEE Main Mathematics Syllabus (Three Dimensional Geometry)"
+  },
+  {
+    "id": "jeem_math_trig_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the maximum value of $3\\sin x + 4\\cos x$ for $x \\in \\mathbb{R}$?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$7$",
+      "$25$"
+    ],
+    "correctIndex": 1,
+    "hint": "The maximum value of $a\\sin x + b\\cos x$ is $\\sqrt{a^2 + b^2}$.",
+    "explanation": "For $a\\sin x + b\\cos x$, the maximum value is $\\sqrt{a^2 + b^2} = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$.",
+    "source": "JEE Main Mathematics Syllabus (Trigonometry)"
+  },
+  {
+    "id": "jeem_math_vec_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If the vectors $\\vec{a} = 2\\hat{i} + \\lambda\\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{i} - 2\\hat{j} + 3\\hat{k}$ are perpendicular, what is the value of $\\lambda$?",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{5}{2}$",
+      "$-\\frac{5}{2}$",
+      "$5$"
+    ],
+    "correctIndex": 1,
+    "hint": "Two non-zero vectors are perpendicular if and only if $\\vec{a} \\cdot \\vec{b} = 0$.",
+    "explanation": "Setting $\\vec{a} \\cdot \\vec{b} = 0$ gives $2(1) + \\lambda(-2) + 1(3) = 0 \\implies 5 - 2\\lambda = 0 \\implies \\lambda = \\frac{5}{2}$.",
+    "source": "JEE Main Mathematics Syllabus (Vector Algebra)"
+  },
+  {
+    "id": "jeem_phy_ce_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In a balanced Wheatstone bridge, the four arms have resistances $P = 10\\,\\Omega$, $Q = 20\\,\\Omega$, $R = 15\\,\\Omega$, and $S$. What is the value of $S$ (where $\\frac{P}{Q} = \\frac{R}{S}$)?",
+    "options": [
+      "$7.5\\,\\Omega$",
+      "$25\\,\\Omega$",
+      "$30\\,\\Omega$",
+      "$45\\,\\Omega$"
+    ],
+    "correctIndex": 2,
+    "hint": "Solve $\\frac{10}{20} = \\frac{15}{S}$.",
+    "explanation": "Using the Wheatstone bridge balance condition $\\frac{P}{Q} = \\frac{R}{S}$, we have $\\frac{10}{20} = \\frac{15}{S} \\implies S = 30\\,\\Omega$.",
+    "source": "JEE Main Physics Syllabus (Current Electricity)"
+  },
+  {
+    "id": "jeem_phy_dnan_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "What is the minimum (cutoff) wavelength of X-rays produced when electrons are accelerated through a potential difference of $50\\text{ kV}$? (Take $hc = 1240\\text{ eV}\\cdot\\text{nm}$)",
+    "options": [
+      "$0.0248\\text{ nm}$",
+      "$0.248\\text{ nm}$",
+      "$2.48\\text{ nm}$",
+      "$0.00248\\text{ nm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lambda_{\\min} = \\frac{hc}{eV}$.",
+    "explanation": "$\\lambda_{\\min} = \\frac{hc}{eV} = \\frac{1240\\text{ eV}\\cdot\\text{nm}}{50 \\times 10^3\\text{ eV}} = 0.0248\\text{ nm}$.",
+    "source": "JEE Main Physics Syllabus (Dual Nature & X-Rays)"
+  },
+  {
+    "id": "jeem_phy_emw_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which physical property is identical for all electromagnetic waves propagating in vacuum?",
+    "options": [
+      "Wavelength",
+      "Frequency",
+      "Speed",
+      "Amplitude"
+    ],
+    "correctIndex": 2,
+    "hint": "All electromagnetic waves in vacuum obey $c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$.",
+    "explanation": "Regardless of frequency or wavelength, all electromagnetic waves travel through vacuum at the same speed $c \\approx 3 \\times 10^8\\text{ m/s}$.",
+    "source": "JEE Main Physics Syllabus (Electromagnetic Waves)"
+  },
+  {
+    "id": "jeem_phy_edes_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "A Zener diode operated in its reverse breakdown region is primarily used as a:",
+    "options": [
+      "Half-wave rectifier",
+      "Voltage regulator",
+      "Signal amplifier",
+      "Photodetector"
+    ],
+    "correctIndex": 1,
+    "hint": "Its breakdown voltage remains nearly constant over a wide range of reverse currents.",
+    "explanation": "In the reverse breakdown region, the voltage across a Zener diode stays nearly constant despite changes in load current, making it ideal as a voltage regulator.",
+    "source": "JEE Main Physics Syllabus (Electronic Devices)"
+  },
+  {
+    "id": "jeem_phy_elec_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Two capacitors of capacitances $4\\,\\mu\\text{F}$ and $6\\,\\mu\\text{F}$ are connected in series. What is their equivalent capacitance?",
+    "options": [
+      "$2.4\\,\\mu\\text{F}$",
+      "$5.0\\,\\mu\\text{F}$",
+      "$10\\,\\mu\\text{F}$",
+      "$24\\,\\mu\\text{F}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For capacitors in series, $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C_1} + \\frac{1}{C_2}$.",
+    "explanation": "$C_{\\text{eq}} = \\frac{C_1 C_2}{C_1 + C_2} = \\frac{4 \\times 6}{4 + 6} = \\frac{24}{10} = 2.4\\,\\mu\\text{F}$.",
+    "source": "JEE Main Physics Syllabus (Electrostatics)"
+  },
+  {
+    "id": "jeem_phy_emi_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the root-mean-square (rms) value of an alternating current given by $I = 10\\sqrt{2}\\sin(100\\pi t)\\text{ A}$?",
+    "options": [
+      "$5\\text{ A}$",
+      "$10\\text{ A}$",
+      "$10\\sqrt{2}\\text{ A}$",
+      "$20\\text{ A}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}}$.",
+    "explanation": "Comparing with $I = I_0 \\sin(\\omega t)$, the peak current is $I_0 = 10\\sqrt{2}\\text{ A}$. Therefore, $I_{\\text{rms}} = \\frac{10\\sqrt{2}}{\\sqrt{2}} = 10\\text{ A}$.",
+    "source": "JEE Main Physics Syllabus (Alternating Currents)"
+  },
+  {
+    "id": "jeem_phy_kinb_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "A particle moves along the $x$-axis according to $x(t) = 3t^2 - 6t + 4$ (where $x$ is in metres and $t$ is in seconds). What is its acceleration at $t = 2\\text{ s}$?",
+    "options": [
+      "$3\\text{ m/s}^2$",
+      "$6\\text{ m/s}^2$",
+      "$12\\text{ m/s}^2$",
+      "$0\\text{ m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Differentiate $x(t)$ twice with respect to $t$: $a = \\frac{d^2x}{dt^2}$.",
+    "explanation": "Velocity $v(t) = \\frac{dx}{dt} = 6t - 6$, and acceleration $a(t) = \\frac{dv}{dt} = 6\\text{ m/s}^2$ (constant for all $t$).",
+    "source": "JEE Main Physics Syllabus (Kinematics)"
+  },
+  {
+    "id": "jeem_phy_mem_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "An electron enters a uniform magnetic field with its velocity perpendicular to the magnetic field lines. What is the shape of its path?",
+    "options": [
+      "Straight line",
+      "Parabolic",
+      "Circular",
+      "Elliptical"
+    ],
+    "correctIndex": 2,
+    "hint": "The magnetic Lorentz force acts perpendicular to velocity and has constant magnitude, providing centripetal force.",
+    "explanation": "Since $\\vec{F} = -e(\\vec{v} \\times \\vec{B})$ is always perpendicular to $\\vec{v}$ and constant in magnitude, it acts as a centripetal force, keeping the electron in a circular path.",
+    "source": "JEE Main Physics Syllabus (Magnetic Effects of Current)"
+  },
+  {
+    "id": "jeem_phy_opt_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Two thin convex lenses of focal lengths $20\\text{ cm}$ and $30\\text{ cm}$ are placed coaxially in contact. What is the focal length of the combination?",
+    "options": [
+      "$10\\text{ cm}$",
+      "$12\\text{ cm}$",
+      "$25\\text{ cm}$",
+      "$50\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\frac{1}{f} = \\frac{1}{f_1} + \\frac{1}{f_2}$.",
+    "explanation": "$\\frac{1}{f} = \\frac{1}{20} + \\frac{1}{30} = \\frac{3 + 2}{60} = \\frac{5}{60} = \\frac{1}{12} \\implies f = 12\\text{ cm}$.",
+    "source": "JEE Main Physics Syllabus (Ray Optics)"
+  },
+  {
+    "id": "jeem_phy_ow_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the fundamental frequency of an organ pipe open at both ends of length $L$, if the speed of sound in air is $v$?",
+    "options": [
+      "$\\frac{v}{4L}$",
+      "$\\frac{v}{2L}$",
+      "$\\frac{v}{L}$",
+      "$\\frac{2v}{L}$"
+    ],
+    "correctIndex": 1,
+    "hint": "In the fundamental mode of an open pipe, antinodes form at both ends with one node in the middle, so $L = \\frac{\\lambda}{2}$.",
+    "explanation": "For an open organ pipe in its fundamental mode, $L = \\frac{\\lambda}{2} \\implies \\lambda = 2L$. Hence, $f_1 = \\frac{v}{\\lambda} = \\frac{v}{2L}$.",
+    "source": "JEE Main Physics Syllabus (Waves)"
+  },
+  {
+    "id": "jeem_phy_psl_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "According to Poiseuille's formula, the volume flow rate $Q$ of a viscous liquid in laminar flow through a narrow cylindrical pipe of radius $r$ is proportional to:",
+    "options": [
+      "$r^2$",
+      "$r^3$",
+      "$r^4$",
+      "$\\frac{1}{r^2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall $Q = \\frac{\\pi \\Delta P r^4}{8\\eta L}$.",
+    "explanation": "By Poiseuille's equation, $Q = \\frac{\\pi \\Delta P r^4}{8\\eta L}$, so the volume flow rate is proportional to the fourth power of the pipe's radius ($r^4$).",
+    "source": "JEE Main Physics Syllabus (Mechanical Properties of Fluids)"
+  }
+]

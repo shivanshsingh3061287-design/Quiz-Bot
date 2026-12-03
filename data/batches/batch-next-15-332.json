@@ -1,0 +1,317 @@
+[
+  {
+    "id": "nu-che-sa-332-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In a multi-electron atom, the $4s$ orbital is filled before the $3d$ orbital because $(n + l) = 4$ for $4s$ and $(n + l) = 5$ for $3d$.\\n**Statement-II:** For a $2s$ orbital of the hydrogen atom, there is one spherical radial node located at $r = 2a_0$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the $(n + l)$ Aufbau rule and check where the $2s$ radial wavefunction $\\psi_{2s}(r) \\propto (2 - r/a_0)e^{-r/2a_0}$ vanishes.",
+    "explanation": "According to the $(n+l)$ rule, $4s$ ($4+0=4$) has lower energy than $3d$ ($3+2=5$) (Statement-I is true). The $2s$ orbital has $n - l - 1 = 2 - 0 - 1 = 1$ radial node, where $(2 - r/a_0) = 0 \\Rightarrow r = 2a_0$ (Statement-II is true).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-ce-332-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "**Assertion (A):** When two electric bulbs rated $(220\\text{ V},\\ 100\\text{ W})$ and $(220\\text{ V},\\ 40\\text{ W})$ are connected in series across a $220\\text{ V}$ supply, the $40\\text{ W}$ bulb glows brighter than the $100\\text{ W}$ bulb.\\n**Reason (R):** Since $R = \\frac{V^2}{P}$, the $40\\text{ W}$ bulb has a higher resistance than the $100\\text{ W}$ bulb; in series both carry the same current $I$, so the power dissipated $P = I^2 R$ is greater in the $40\\text{ W}$ bulb.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare filament resistances using $R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}}$ and then use $P_{\\text{actual}} = I^2 R$.",
+    "explanation": "At $220\\text{ V}$ rating, $R_{40} = \\frac{220^2}{40} > R_{100} = \\frac{220^2}{100}$. In series, $I$ is identical through both bulbs, so $P = I^2 R$ is larger for the $40\\text{ W}$ bulb, making it glow brighter. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-dnan-332-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Modern physics quantity) with List-II (Expression / Value):\\n\\n**List-I**\\n(P) de Broglie wavelength of an electron accelerated through $V$ volts\\n(Q) Nuclear radius $R$ for mass number $A$\\n(R) Threshold wavelength $\\lambda_0$ in terms of work function $\\phi_0$\\n(S) Energy equivalent of $1\\text{ atomic mass unit (u)}$\\n\\n**List-II**\\n(1) $\\frac{hc}{\\phi_0}$\\n(2) $931.5\\text{ MeV}$\\n(3) $\\frac{1.227}{\\sqrt{V}}\\text{ nm}$\\n(4) $R_0 A^{1/3}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Match each modern physics constant/formula from NCERT Class 12.",
+    "explanation": "(P) $\\lambda_e \\approx \\frac{1.227}{\\sqrt{V}}\\text{ nm}$ $\\rightarrow$ (3).\\n(Q) $R = R_0 A^{1/3}$ $\\rightarrow$ (4).\\n(R) $\\lambda_0 = \\frac{hc}{\\phi_0}$ $\\rightarrow$ (1).\\n(S) $1\\text{ u} \\equiv 931.5\\text{ MeV}$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-emwo-332-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "In Young's double-slit experiment using monochromatic light of wavelength $\\lambda = 600\\text{ nm}$, the slit separation is $d = 1.0\\text{ mm}$ and the screen is placed at $D = 1.5\\text{ m}$. Calculate the fringe width $\\beta$ and the distance of the $3^{\\text{rd}}$ bright fringe from the central maximum.",
+    "options": [
+      "$0.90\\text{ mm}$ and $2.70\\text{ mm}$",
+      "$0.60\\text{ mm}$ and $1.80\\text{ mm}$",
+      "$0.90\\text{ mm}$ and $1.80\\text{ mm}$",
+      "$1.20\\text{ mm}$ and $3.60\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\beta = \\frac{\\lambda D}{d}$ and $y_n = n\\beta$.",
+    "explanation": "Fringe width: $\\beta = \\frac{\\lambda D}{d} = \\frac{600 \\times 10^{-9} \\times 1.5}{1.0 \\times 10^{-3}} = 9.0 \\times 10^{-4}\\text{ m} = 0.90\\text{ mm}$.\\nDistance of the $3^{\\text{rd}}$ bright fringe: $y_3 = 3\\beta = 3 \\times 0.90 = 2.70\\text{ mm}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-ed-332-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A Zener diode of breakdown voltage $V_Z = 5.0\\text{ V}$ is used in a voltage regulator circuit with a series resistor $R_s = 100\\ \\Omega$ connected to an unregulated $15\\text{ V}$ DC supply, and a load resistor $R_L = 250\\ \\Omega$ across the Zener. Calculate the current through the series resistor ($I_s$) and the current through the Zener diode ($I_Z$).",
+    "options": [
+      "$I_s = 100\\text{ mA},\\ I_Z = 80\\text{ mA}$",
+      "$I_s = 100\\text{ mA},\\ I_Z = 20\\text{ mA}$",
+      "$I_s = 150\\text{ mA},\\ I_Z = 130\\text{ mA}$",
+      "$I_s = 80\\text{ mA},\\ I_Z = 60\\text{ mA}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $I_s = \\frac{V_{\\text{in}} - V_Z}{R_s}$, $I_L = \\frac{V_Z}{R_L}$, and $I_Z = I_s - I_L$.",
+    "explanation": "Current through series resistor: $I_s = \\frac{15 - 5}{100} = 0.10\\text{ A} = 100\\text{ mA}$.\\nLoad current: $I_L = \\frac{5}{250} = 0.02\\text{ A} = 20\\text{ mA}$.\\nZener current: $I_Z = I_s - I_L = 100 - 20 = 80\\text{ mA}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-elec-332-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Three point charges $+q$, $+q$, and $-2q$ are placed at the three vertices of an equilateral triangle of side $a$. Find the magnitude of the net electric dipole moment of the system.",
+    "options": [
+      "$\\sqrt{3}\\,qa$",
+      "$2\\,qa$",
+      "$qa$",
+      "$3\\,qa$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split $-2q$ into $(-q) + (-q)$ to form two dipoles of magnitude $qa$ inclined at $60^\\circ$.",
+    "explanation": "Splitting $-2q$ into two $-q$ charges creates two equal dipoles of magnitude $p = qa$ along the two sides meeting at $-2q$, inclined at $\\theta = 60^\\circ$.\\n$$p_{\\text{net}} = \\sqrt{p^2 + p^2 + 2p^2\\cos 60^\\circ} = \\sqrt{3}\\,p = \\sqrt{3}\\,qa.$$",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-emi-332-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A series $LCR$ circuit has $R = 40\\ \\Omega$, $L = 0.5\\text{ H}$, and $C = 50\\ \\mu\\text{F}$. Calculate the resonant angular frequency $\\omega_0$ and the quality factor ($Q$-factor) of the circuit.",
+    "options": [
+      "$200\\text{ rad/s}$ and $2.5$",
+      "$200\\text{ rad/s}$ and $5.0$",
+      "$100\\text{ rad/s}$ and $2.5$",
+      "$400\\text{ rad/s}$ and $4.0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\omega_0 = \\frac{1}{\\sqrt{LC}}$ and $Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$.",
+    "explanation": "Resonant angular frequency: $\\omega_0 = \\frac{1}{\\sqrt{0.5 \\times 50 \\times 10^{-6}}} = \\frac{1}{\\sqrt{25 \\times 10^{-6}}} = \\frac{1}{5 \\times 10^{-3}} = 200\\text{ rad/s}$.\\nQuality factor: $Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}} = \\frac{1}{40}\\sqrt{\\frac{0.5}{50 \\times 10^{-6}}} = \\frac{100}{40} = 2.5$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-grav-332-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "An artificial satellite revolves around the Earth in a circular orbit very close to the Earth's surface ($h \\ll R$). Express its orbital speed $v_o$ in terms of the escape velocity $v_e = 11.2\\text{ km/s}$ and find its approximate numerical value.",
+    "options": [
+      "$\\frac{v_e}{\\sqrt{2}} \\approx 7.92\\text{ km/s}$",
+      "$\\sqrt{2}\\,v_e \\approx 15.8\\text{ km/s}$",
+      "$\\frac{v_e}{2} \\approx 5.60\\text{ km/s}$",
+      "$v_e \\approx 11.2\\text{ km/s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare $v_o = \\sqrt{\\frac{GM}{R}}$ with $v_e = \\sqrt{\\frac{2GM}{R}}$.",
+    "explanation": "Near Earth's surface, $v_o = \\sqrt{\\frac{GM}{R}}$ and $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2}\\,v_o$.\\nThus $v_o = \\frac{v_e}{\\sqrt{2}} = \\frac{11.2}{1.414} \\approx 7.92\\text{ km/s}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-kin-332-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A car starts from rest and accelerates uniformly at $2\\text{ m/s}^2$ for $10\\text{ s}$, then moves with constant velocity for $20\\text{ s}$, and finally decelerates uniformly to rest in $5\\text{ s}$. Calculate the total distance travelled by the car.",
+    "options": [
+      "$500\\text{ m}$",
+      "$550\\text{ m}$",
+      "$600\\text{ m}$",
+      "$450\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute the area of the trapezoidal $v$-$t$ graph (or sum $s_1 + s_2 + s_3$ across the three intervals).",
+    "explanation": "- Phase 1: $v = 0 + 2(10) = 20\\text{ m/s}$; $s_1 = \\frac{1}{2}(2)(10)^2 = 100\\text{ m}$.\\n- Phase 2: $s_2 = 20 \\times 20 = 400\\text{ m}$.\\n- Phase 3: $s_3 = \\frac{20 + 0}{2} \\times 5 = 50\\text{ m}$.\\nTotal distance $= 100 + 400 + 50 = 550\\text{ m}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-lom-332-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A block of mass $10\\text{ kg}$ rests on a rough horizontal floor with $\\mu_s = 0.4$ and $\\mu_k = 0.3$ ($g = 10\\text{ m/s}^2$). If a horizontal pulling force of $35\\text{ N}$ is applied to the block, what is the magnitude of the frictional force acting on it?",
+    "options": [
+      "$30\\text{ N}$",
+      "$35\\text{ N}$",
+      "$40\\text{ N}$",
+      "$0\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "hint": "First calculate the limiting static friction $f_{s,\\max} = \\mu_s mg$ and compare it with the applied force $35\\text{ N}$.",
+    "explanation": "Limiting static friction: $f_{s,\\max} = \\mu_s mg = 0.4 \\times 10 \\times 10 = 40\\text{ N}$.\\nSince the applied force ($35\\text{ N}$) is less than $f_{s,\\max}$ ($40\\text{ N}$), the block remains at rest and self-adjusting static friction equals $35\\text{ N}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-mecm-332-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A closely wound solenoid $80\\text{ cm}$ long has $5$ layers of windings of $400$ turns each. If the current carried is $8.0\\text{ A}$, calculate the magnitude of the magnetic field $B$ inside the solenoid near its centre ($\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m/A}$).",
+    "options": [
+      "$2.51 \\times 10^{-2}\\text{ T}$",
+      "$5.03 \\times 10^{-3}\\text{ T}$",
+      "$1.26 \\times 10^{-2}\\text{ T}$",
+      "$8.00 \\times 10^{-3}\\text{ T}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Total turns $N = 5 \\times 400 = 2000$, $n = \\frac{N}{l}$, and $B = \\mu_0 n I$.",
+    "explanation": "Number of turns per unit length: $n = \\frac{5 \\times 400}{0.80\\text{ m}} = 2500\\text{ m}^{-1}$.\\n$$B = \\mu_0 n I = (4\\pi \\times 10^{-7})(2500)(8.0) = 8\\pi \\times 10^{-3}\\text{ T} \\approx 2.51 \\times 10^{-2}\\text{ T}.$$",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-msprb-332-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A uniform circular disc of mass $M$ and radius $R$ has moment of inertia $I_{\\text{cm}} = \\frac{1}{2}MR^2$ about an axis passing through its centre and perpendicular to its plane. Find its moment of inertia about a parallel axis passing through a point on its rim.",
+    "options": [
+      "$\\frac{1}{2}MR^2$",
+      "$MR^2$",
+      "$\\frac{3}{2}MR^2$",
+      "$\\frac{5}{4}MR^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply the parallel axis theorem $I = I_{\\text{cm}} + Md^2$ with $d = R$.",
+    "explanation": "By the parallel axis theorem with $d = R$:\\n$$I = I_{\\text{cm}} + MR^2 = \\frac{1}{2}MR^2 + MR^2 = \\frac{3}{2}MR^2.$$",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-ow-332-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "An organ pipe of length $85\\text{ cm}$ is closed at one end. Taking the speed of sound in air as $340\\text{ m/s}$, find its fundamental frequency and the frequency of its first overtone.",
+    "options": [
+      "$100\\text{ Hz}$ and $300\\text{ Hz}$",
+      "$100\\text{ Hz}$ and $200\\text{ Hz}$",
+      "$200\\text{ Hz}$ and $400\\text{ Hz}$",
+      "$50\\text{ Hz}$ and $150\\text{ Hz}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For a closed organ pipe, $f_1 = \\frac{v}{4L}$ and only odd harmonics ($3f_1, 5f_1, \\dots$) exist.",
+    "explanation": "Fundamental frequency: $f_1 = \\frac{v}{4L} = \\frac{340}{4 \\times 0.85} = \\frac{340}{3.4} = 100\\text{ Hz}$.\\nFor a closed pipe, the first overtone is the third harmonic: $f_3 = 3f_1 = 300\\text{ Hz}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-pbm-332-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A small spherical steel ball of radius $r$ falls through a tall column of viscous glycerine and attains a terminal velocity $v_T = 4.0\\text{ cm/s}$. What will be the terminal velocity of another steel ball of radius $2r$ falling through the same glycerine?",
+    "options": [
+      "$8.0\\text{ cm/s}$",
+      "$12.0\\text{ cm/s}$",
+      "$16.0\\text{ cm/s}$",
+      "$32.0\\text{ cm/s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Terminal velocity from Stokes' law is $v_T = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta} \\propto r^2$.",
+    "explanation": "Since $v_T \\propto r^2$ for spheres of the same material in the same fluid, doubling the radius from $r$ to $2r$ increases terminal velocity by a factor of $2^2 = 4$: $v_T' = 4 \\times 4.0 = 16.0\\text{ cm/s}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-tkt-332-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A Carnot engine operates between a hot reservoir at $627^\\circ\\text{C}$ and a cold sink at $27^\\circ\\text{C}$. If it absorbs $3000\\text{ J}$ of heat per cycle from the hot reservoir, find its efficiency and the net work done per cycle.",
+    "options": [
+      "$66.7\\%$ and $2000\\text{ J}$",
+      "$33.3\\%$ and $1000\\text{ J}$",
+      "$66.7\\%$ and $1000\\text{ J}$",
+      "$75.0\\%$ and $2250\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert temperatures to Kelvin first, then use $\\eta = 1 - \\frac{T_2}{T_1}$ and $W = \\eta Q_1$.",
+    "explanation": "$T_1 = 627 + 273 = 900\\text{ K}$ and $T_2 = 27 + 273 = 300\\text{ K}$.\\nEfficiency: $\\eta = 1 - \\frac{300}{900} = \\frac{2}{3} \\approx 66.7\\%$.\\nWork done per cycle: $W = \\eta Q_1 = \\frac{2}{3} \\times 3000 = 2000\\text{ J}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

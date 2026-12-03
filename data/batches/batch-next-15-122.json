@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_phy_mcm_b122",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Two long, straight, parallel conductors carrying steady electric currents in the same direction:",
+    "options": [
+      "Repel each other",
+      "Attract each other",
+      "Exert no magnetic force on each other",
+      "Rotate perpendicular to each other"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the right-hand thumb rule and $\\vec{F} = I(\\vec{L} \\times \\vec{B})$.",
+    "explanation": "Parallel currents flowing in the same direction attract each other, while currents flowing in opposite directions repel each other.",
+    "source": "NCERT Class 12 Physics — Moving Charges and Magnetism"
+  },
+  {
+    "id": "cbse12_phy_nuc_b122",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "How does the nuclear mass density $\\rho$ of an atomic nucleus depend on its mass number $A$?",
+    "options": [
+      "$\\rho \\propto A$",
+      "$\\rho \\propto A^{1/3}$",
+      "It is approximately constant, independent of $A$",
+      "$\\rho \\propto A^{-1}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Nuclear radius $R = R_0 A^{1/3}$, so nuclear volume $V \\propto A$.",
+    "explanation": "Since nuclear mass $M \\propto A$ and nuclear volume $V = \\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi R_0^3 A \\propto A$, the ratio $\\rho = \\frac{M}{V}$ is approximately constant ($\\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3}$), independent of $A$.",
+    "source": "NCERT Class 12 Physics — Nuclei"
+  },
+  {
+    "id": "cbse12_phy_rooi_b122",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which optical phenomenon is primarily responsible for the blue colour of a clear daytime sky?",
+    "options": [
+      "Total internal reflection",
+      "Rayleigh scattering of shorter wavelengths",
+      "Dispersion by raindrops",
+      "Polarization by reflection"
+    ],
+    "correctIndex": 1,
+    "hint": "Rayleigh scattering intensity varies inversely as the fourth power of wavelength ($I \\propto \\lambda^{-4}$).",
+    "explanation": "Atmospheric molecules scatter shorter-wavelength blue light much more strongly than longer-wavelength red light (Rayleigh scattering, $I \\propto \\frac{1}{\\lambda^4}$), making the clear sky appear blue.",
+    "source": "NCERT Class 12 Physics — Ray Optics and Optical Instruments"
+  },
+  {
+    "id": "cbse12_phy_se_b122",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the primary function of a $p\\text{-}n$ junction diode when used as a rectifier?",
+    "options": [
+      "To amplify weak AC signals",
+      "To convert alternating current (AC) into direct current (DC)",
+      "To convert DC into high-frequency AC",
+      "To store electrical charge"
+    ],
+    "correctIndex": 1,
+    "hint": "A diode conducts during forward bias and blocks current during reverse bias.",
+    "explanation": "Because a $p\\text{-}n$ junction diode allows current to pass easily in only one direction (forward bias), it is used in half-wave and full-wave rectifiers to convert AC into pulsating DC.",
+    "source": "NCERT Class 12 Physics — Semiconductor Electronics"
+  },
+  {
+    "id": "cbse12_phy_wo_b122",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which wave phenomenon directly proves that light waves are transverse in nature?",
+    "options": [
+      "Interference",
+      "Diffraction",
+      "Polarization",
+      "Refraction"
+    ],
+    "correctIndex": 2,
+    "hint": "Longitudinal waves (such as sound waves in air) cannot exhibit this phenomenon.",
+    "explanation": "Polarization restricts the electric field vibrations of light to a single plane perpendicular to propagation, which is only possible for transverse waves.",
+    "source": "NCERT Class 12 Physics — Wave Optics"
+  },
+  {
+    "id": "cbse9_exp_am_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the molecular mass of water ($\\text{H}_2\\text{O}$)? (Atomic masses: $\\text{H} = 1\\text{ u}$, $\\text{O} = 16\\text{ u}$)",
+    "options": [
+      "$17\\text{ u}$",
+      "$18\\text{ u}$",
+      "$20\\text{ u}$",
+      "$34\\text{ u}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add the atomic masses of $2$ hydrogen atoms and $1$ oxygen atom.",
+    "explanation": "Molecular mass of $\\text{H}_2\\text{O} = 2(1\\text{ u}) + 16\\text{ u} = 18\\text{ u}$.",
+    "source": "NCERT Class 9 Science — Atoms and Molecules"
+  },
+  {
+    "id": "cbse9_exp_flm_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "According to Newton's third law of motion, an action force and its reaction force:",
+    "options": [
+      "Act on the same body and cancel each other out",
+      "Always act on two different bodies simultaneously, with equal magnitude and opposite directions",
+      "Are unequal in magnitude when the bodies have different masses",
+      "Act one after the other with a time delay"
+    ],
+    "correctIndex": 1,
+    "hint": "Because they act on different objects, they never cancel each other in a single body's free-body diagram.",
+    "explanation": "Newton's third law states that to every action there is an equal and opposite reaction; action and reaction forces always act on two different bodies simultaneously.",
+    "source": "NCERT Class 9 Science — Force and Laws of Motion"
+  },
+  {
+    "id": "cbse9_exp_fwsm_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the work done by a force of $10\\text{ N}$ acting perpendicular ($90^\\circ$) to a displacement of $5\\text{ m}$?",
+    "options": [
+      "$0\\text{ J}$",
+      "$2\\text{ J}$",
+      "$50\\text{ J}$",
+      "$-50\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $W = F s \\cos\\theta$ with $\\theta = 90^\\circ$.",
+    "explanation": "Since $\\cos 90^\\circ = 0$, the work done is $W = 10 \\times 5 \\times \\cos 90^\\circ = 0\\text{ J}$.",
+    "source": "NCERT Class 9 Science — Work and Energy"
+  },
+  {
+    "id": "cbse9_exp_grav_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "According to Archimedes' principle, when a body is immersed fully or partially in a fluid, it experiences an upward buoyant force equal to:",
+    "options": [
+      "The total weight of the fluid in the container",
+      "The weight of the fluid displaced by the body",
+      "Half the weight of the body",
+      "The volume of the container"
+    ],
+    "correctIndex": 1,
+    "hint": "Think of why ships float and why objects feel lighter underwater.",
+    "explanation": "Archimedes' principle states that the upward buoyant force acting on a submerged or partially submerged body equals the weight of the fluid displaced by it.",
+    "source": "NCERT Class 9 Science — Gravitation"
+  },
+  {
+    "id": "cbse9_exp_ifr_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which group of soil nutrients are primary macronutrients required in large quantities by crop plants?",
+    "options": [
+      "Iron, Zinc, Copper",
+      "Nitrogen, Phosphorus, Potassium",
+      "Boron, Chlorine, Molybdenum",
+      "Manganese, Zinc, Boron"
+    ],
+    "correctIndex": 1,
+    "hint": "Standard commercial fertilizers are commonly labelled with their NPK ratio.",
+    "explanation": "Nitrogen ($\\text{N}$), Phosphorus ($\\text{P}$), and Potassium ($\\text{K}$) are primary macronutrients required in large quantities by plants, whereas Iron, Zinc, Copper, Boron, etc. are micronutrients.",
+    "source": "NCERT Class 9 Science — Improvement in Food Resources"
+  },
+  {
+    "id": "cbse9_exp_mpn_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Why does evaporation of a liquid (such as sweat or acetone on the palm) produce a cooling effect?",
+    "options": [
+      "The evaporating particles release heat into the surroundings.",
+      "The particles absorb latent heat of vaporization from the liquid and surroundings to overcome intermolecular forces.",
+      "Evaporation lowers the boiling point of air.",
+      "Liquid particles condense into ice crystals."
+    ],
+    "correctIndex": 1,
+    "hint": "High-energy surface particles escape by drawing energy from their surroundings.",
+    "explanation": "During evaporation, liquid particles absorb energy (latent heat of vaporization) from the surroundings to regain the energy lost during evaporation, causing cooling.",
+    "source": "NCERT Class 9 Science — Matter in Our Surroundings"
+  },
+  {
+    "id": "cbse9_exp_mot_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What physical quantity does the slope of a distance–time graph represent?",
+    "options": [
+      "Acceleration",
+      "Speed",
+      "Displacement",
+      "Momentum"
+    ],
+    "correctIndex": 1,
+    "hint": "Slope $= \\frac{\\Delta \\text{distance}}{\\Delta \\text{time}}$.",
+    "explanation": "The slope of a distance–time graph gives $\\frac{\\text{distance}}{\\text{time}}$, which is the speed of the moving object.",
+    "source": "NCERT Class 9 Science — Motion"
+  },
+  {
+    "id": "cbse9_exp_snd_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the normal audible range of sound frequencies for human beings?",
+    "options": [
+      "$2\\text{ Hz}$ to $200\\text{ Hz}$",
+      "$20\\text{ Hz}$ to $20{,}000\\text{ Hz}$",
+      "$200\\text{ Hz}$ to $200{,}000\\text{ Hz}$",
+      "$0\\text{ Hz}$ to $2{,}000\\text{ Hz}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Sounds below this range are infrasonic, and sounds above this range are ultrasonic.",
+    "explanation": "The audible range of hearing for average human beings extends from about $20\\text{ Hz}$ to $20{,}000\\text{ Hz}$ ($20\\text{ kHz}$).",
+    "source": "NCERT Class 9 Science — Sound"
+  },
+  {
+    "id": "cbse9_exp_sa_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What are atoms of the same element that have the same atomic number ($Z$) but different mass numbers ($A$) called?",
+    "options": [
+      "Isobars",
+      "Isotopes",
+      "Isotones",
+      "Allotropes"
+    ],
+    "correctIndex": 1,
+    "hint": "Protium ($^1_1\\text{H}$), deuterium ($^2_1\\text{H}$), and tritium ($^3_1\\text{H}$) are examples.",
+    "explanation": "Isotopes are atoms of the same element having the same atomic number (same number of protons) but different mass numbers (different numbers of neutrons).",
+    "source": "NCERT Class 9 Science — Structure of the Atom"
+  },
+  {
+    "id": "cbse9_exp_ful_b122",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which plastid in plant cells contains chlorophyll pigment and is the site of photosynthesis?",
+    "options": [
+      "Leucoplast",
+      "Chloroplast",
+      "Vacuole",
+      "Golgi apparatus"
+    ],
+    "correctIndex": 1,
+    "hint": "It is a type of chromoplast containing green chlorophyll.",
+    "explanation": "Chloroplasts are chlorophyll-containing plastids found in plant cells and algae that carry out photosynthesis.",
+    "source": "NCERT Class 9 Science — The Fundamental Unit of Life"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_chem_ck_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the SI unit of the rate constant ($k$) for a first-order reaction?",
+    "options": [
+      "$\\text{mol L}^{-1}\\text{ s}^{-1}$",
+      "$\\text{s}^{-1}$",
+      "$\\text{L mol}^{-1}\\text{ s}^{-1}$",
+      "$\\text{L}^2\\text{ mol}^{-2}\\text{ s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the general unit $(\\text{mol L}^{-1})^{1-n}\\text{ s}^{-1}$ with $n = 1$.",
+    "explanation": "For an $n^{\\text{th}}$-order reaction, the unit of rate constant is $(\\text{mol L}^{-1})^{1-n}\\text{ s}^{-1}$. Substituting $n = 1$ gives $\\text{s}^{-1}$.",
+    "source": "NCERT Class 12 Chemistry, Ch. 3 (Chemical Kinetics)"
+  },
+  {
+    "id": "cbse12_chem_cc_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "According to Werner's theory of coordination compounds, primary valencies of a central metal ion are:",
+    "options": [
+      "Non-ionisable and directional",
+      "Ionisable and satisfied by negative ions",
+      "Always equal to the coordination number",
+      "Satisfied only by neutral molecules"
+    ],
+    "correctIndex": 1,
+    "hint": "Primary valencies correspond to the oxidation state of the metal.",
+    "explanation": "According to Werner's theory, primary valencies are normally ionisable and are satisfied by negative ions, whereas secondary valencies are non-ionisable and equal the coordination number.",
+    "source": "NCERT Class 12 Chemistry, Ch. 5 (Coordination Compounds)"
+  },
+  {
+    "id": "cbse12_chem_elec_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "According to Kohlrausch's law of independent migration of ions, the limiting molar conductivity ($\\Lambda^\\circ_m$) of an electrolyte is:",
+    "options": [
+      "Always equal to zero at infinite dilution",
+      "The sum of the individual limiting molar conductivities of its cation and anion",
+      "Inversely proportional to the degree of dissociation",
+      "Independent of the nature of the ions"
+    ],
+    "correctIndex": 1,
+    "hint": "At infinite dilution, each ion migrates independently of its co-ion.",
+    "explanation": "Kohlrausch's law states that limiting molar conductivity of an electrolyte can be represented as the sum of the individual contributions of the anion and cation of the electrolyte.",
+    "source": "NCERT Class 12 Chemistry, Ch. 2 (Electrochemistry)"
+  },
+  {
+    "id": "cbse12_chem_hh_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which poisonous gas is formed when chloroform ($\\text{CHCl}_3$) is slowly oxidised by atmospheric oxygen in the presence of light?",
+    "options": [
+      "Carbon monoxide ($\\text{CO}$)",
+      "Phosgene ($\\text{COCl}_2$)",
+      "Chlorine dioxide ($\\text{ClO}_2$)",
+      "Methane ($\\text{CH}_4$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Its chemical formula is $\\text{COCl}_2$ (carbonyl chloride).",
+    "explanation": "Chloroform is slowly oxidised by air in the presence of light to an extremely poisonous gas, carbonyl chloride, also known as phosgene ($\\text{COCl}_2$).",
+    "source": "NCERT Class 12 Chemistry, Ch. 6 (Haloalkanes and Haloarenes)"
+  },
+  {
+    "id": "cbse12_chem_sol_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "According to Henry's law, at a constant temperature, the solubility of a gas in a liquid is directly proportional to:",
+    "options": [
+      "The volume of the container",
+      "The partial pressure of the gas above the liquid",
+      "The molar mass of the solvent",
+      "The boiling point of the solvent"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $p = K_H x$, where $x$ is the mole fraction of the gas in solution.",
+    "explanation": "Henry's law states that at a constant temperature, the solubility of a gas in a liquid is directly proportional to the partial pressure of the gas present above the surface of the liquid.",
+    "source": "NCERT Class 12 Chemistry, Ch. 1 (Solutions)"
+  },
+  {
+    "id": "cbse12_chem_df_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which $3d$-series transition element exhibits the greatest number of oxidation states (ranging from $+2$ to $+7$)?",
+    "options": [
+      "Chromium ($\\text{Cr}$)",
+      "Manganese ($\\text{Mn}$)",
+      "Iron ($\\text{Fe}$)",
+      "Vanadium ($\\text{V}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "It has $5$ unpaired $3d$ electrons and $2$ valence $4s$ electrons ($3d^5 4s^2$).",
+    "explanation": "Manganese ($Z = 25$, $[\\text{Ar}]3d^5 4s^2$) exhibits the maximum number of oxidation states in the $3d$ series, from $+2$ up to $+7$ (as in $\\text{MnO}_4^-$).",
+    "source": "NCERT Class 12 Chemistry, Ch. 4 (The d- and f-Block Elements)"
+  },
+  {
+    "id": "cbse12_cs_dsn_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which ordering principle does a Stack data structure follow for inserting (`PUSH`) and removing (`POP`) elements?",
+    "options": [
+      "FIFO (First-In, First-Out)",
+      "LIFO (Last-In, First-Out)",
+      "Random Access",
+      "Shortest-Job-First"
+    ],
+    "correctIndex": 1,
+    "hint": "Think of a stack of plates where you add and remove from the top.",
+    "explanation": "A Stack operates on the LIFO (Last-In, First-Out) principle: the most recently pushed element is the first one to be popped.",
+    "source": "NCERT Class 12 Computer Science, Ch. 3 (Stack)"
+  },
+  {
+    "id": "cbse12_cs_sql_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which SQL aggregate function returns the total number of rows in a table, including rows containing `NULL` values?",
+    "options": [
+      "SUM(*)",
+      "COUNT(*)",
+      "TOTAL(*)",
+      "AVG(*)"
+    ],
+    "correctIndex": 1,
+    "hint": "Unlike `COUNT(column_name)`, which ignores `NULL`s, this form counts every row.",
+    "explanation": "`COUNT(*)` counts all rows in the result set, including duplicates and rows with `NULL` values.",
+    "source": "NCERT Class 12 Computer Science, Ch. 9 (Structured Query Language)"
+  },
+  {
+    "id": "cbse12_cs_efh_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In Python's `try...except...else...finally` construct, which block is always executed regardless of whether an exception is raised?",
+    "options": [
+      "try",
+      "except",
+      "else",
+      "finally"
+    ],
+    "correctIndex": 3,
+    "hint": "It is typically used for cleanup tasks such as closing open files.",
+    "explanation": "The `finally` block is guaranteed to execute whether an exception occurs in the `try` block or not.",
+    "source": "NCERT Class 12 Computer Science, Ch. 1 (Exception Handling in Python)"
+  },
+  {
+    "id": "cbse12_eng_flam_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In Alphonse Daudet's 'The Last Lesson', why were the village elders sitting on the back benches of M. Hamel's classroom?",
+    "options": [
+      "To inspect the students' French handwriting",
+      "To thank M. Hamel for his 40 years of faithful service and express regret for not learning their language",
+      "To protest loudly against the Prussian soldiers",
+      "To take a final examination in German"
+    ],
+    "correctIndex": 1,
+    "hint": "This was the very last French lesson after the order from Berlin.",
+    "explanation": "The village elders attended the last French lesson to show respect for M. Hamel's forty years of dedicated service and to express sorrow that they had neglected schooling.",
+    "source": "NCERT Class 12 Flamingo, Ch. 1 (The Last Lesson)"
+  },
+  {
+    "id": "cbse12_eng_rccw_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In a formal Job Application according to CBSE Class 12 format, what is the enclosed document detailing the applicant's qualifications, experience, and personal particulars called?",
+    "options": [
+      "Covering Note",
+      "Bio-data (CV / Resume)",
+      "Reference Slip",
+      "Notice"
+    ],
+    "correctIndex": 1,
+    "hint": "A job application has two parts: the cover letter and this enclosed profile.",
+    "explanation": "A formal job application consists of a cover letter followed by the enclosed Bio-data (Curriculum Vitae / Resume) listing personal details, qualifications, and experience.",
+    "source": "CBSE Class 12 English Core Syllabus (Creative Writing Skills)"
+  },
+  {
+    "id": "cbse12_eng_vis_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In Kalki's 'The Tiger King', what prophecy did the chief astrologer make about the infant prince (later the Maharaja of Pratibandapuram)?",
+    "options": [
+      "He would become a renowned poet",
+      "His death would come from a tiger",
+      "He would lose his throne to a neighbouring king",
+      "He would live forever if he never left his palace"
+    ],
+    "correctIndex": 1,
+    "hint": "He was born in the hour of the Bull, and the Bull and the Tiger are enemies.",
+    "explanation": "The chief astrologer foretold that because the prince was born in the hour of the Bull, his death would come from a tiger.",
+    "source": "NCERT Class 12 Vistas, Ch. 2 (The Tiger King)"
+  },
+  {
+    "id": "cbse12_math_aod_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "On which interval is the function $f(x) = x^2 - 4x + 6$ strictly increasing?",
+    "options": [
+      "$(-\\infty, 2)$",
+      "$(2, \\infty)$",
+      "$(-\\infty, 4)$",
+      "$(4, \\infty)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find where $f'(x) > 0$.",
+    "explanation": "Differentiating gives $f'(x) = 2x - 4$. For $f(x)$ to be strictly increasing, $f'(x) > 0 \\implies 2x - 4 > 0 \\implies x > 2$, i.e., $(2, \\infty)$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 6 (Application of Derivatives)"
+  },
+  {
+    "id": "cbse12_math_aoi_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the area of the region bounded by the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$?",
+    "options": [
+      "$\\pi (a + b)$",
+      "$\\pi a b$",
+      "$2\\pi a b$",
+      "$\\frac{1}{2}\\pi a b$"
+    ],
+    "correctIndex": 1,
+    "hint": "Evaluate $4 \\int_0^a \\frac{b}{a}\\sqrt{a^2 - x^2}\\,dx$ (or set $a = b = r$ to check against a circle's area $\\pi r^2$).",
+    "explanation": "By symmetry, the area of the ellipse is $4 \\int_0^a \\frac{b}{a}\\sqrt{a^2 - x^2}\\,dx = \\frac{4b}{a} \\cdot \\frac{\\pi a^2}{4} = \\pi a b$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 8 (Application of Integrals)"
+  },
+  {
+    "id": "cbse12_math_cd_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the derivative of $f(x) = \\log_e(x^2 + 1)$ with respect to $x$?",
+    "options": [
+      "$\\frac{1}{x^2 + 1}$",
+      "$\\frac{2x}{x^2 + 1}$",
+      "$\\frac{2}{x^2 + 1}$",
+      "$2x \\log_e(x^2 + 1)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the chain rule: $\\frac{d}{dx}[\\log_e(g(x))] = \\frac{g'(x)}{g(x)}$.",
+    "explanation": "Using the chain rule, $f'(x) = \\frac{1}{x^2 + 1} \\cdot \\frac{d}{dx}(x^2 + 1) = \\frac{2x}{x^2 + 1}$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 5 (Continuity and Differentiability)"
+  }
+]

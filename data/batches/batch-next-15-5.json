@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_m_prob_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "A fair six-sided die is thrown once. What is the probability of getting a prime number?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{6}$"
+    ],
+    "correctIndex": 1,
+    "hint": "List the prime numbers in the sample space $S = \\{1, 2, 3, 4, 5, 6\\}$ (note that $1$ is neither prime nor composite).",
+    "explanation": "The sample space has $6$ equally likely outcomes: $\\{1, 2, 3, 4, 5, 6\\}$. The prime numbers are $2, 3,$ and $5$ ($3$ outcomes). Thus, $P(\\text{prime}) = \\frac{3}{6} = \\frac{1}{2}$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_rf_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "If set $A$ has $3$ elements and set $B$ has $4$ elements, what is the total number of relations from $A$ to $B$?",
+    "options": [
+      "$12$",
+      "$2^7$",
+      "$2^{12}$",
+      "$4^3$"
+    ],
+    "correctIndex": 2,
+    "hint": "Every relation from $A$ to $B$ is a subset of the Cartesian product $A \\times B$.",
+    "explanation": "Since $n(A) = 3$ and $n(B) = 4$, the number of elements in $A \\times B$ is $3 \\times 4 = 12$. The number of subsets of $A \\times B$ (and hence total relations from $A$ to $B$) is $2^{12}$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_ss_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "What is the sum to infinity of the geometric progression $1, \\frac{1}{2}, \\frac{1}{4}, \\frac{1}{8}, \\dots$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\frac{3}{2}$",
+      "$4$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $|r| < 1$, use $S_\\infty = \\frac{a}{1 - r}$.",
+    "explanation": "Here the first term $a = 1$ and the common ratio $r = \\frac{1}{2}$ ($|r| < 1$). Therefore, $S_\\infty = \\frac{a}{1 - r} = \\frac{1}{1 - \\frac{1}{2}} = 2$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_set_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "If a finite set $A$ has $n$ elements, how many subsets does $A$ have in total?",
+    "options": [
+      "$n^2$",
+      "$2n$",
+      "$2^n$",
+      "$2^n - 1$"
+    ],
+    "correctIndex": 2,
+    "hint": "Every element has $2$ choices: either it is included in a subset or it is excluded.",
+    "explanation": "A set with $n$ elements has $2^n$ subsets in total (including the empty set $\\emptyset$ and the set $A$ itself).",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_stat_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which measure of dispersion is defined as the positive square root of the variance?",
+    "options": [
+      "Mean deviation",
+      "Range",
+      "Standard deviation",
+      "Quartile deviation"
+    ],
+    "correctIndex": 2,
+    "hint": "If variance is denoted by $\\sigma^2$, this measure is denoted by $\\sigma$.",
+    "explanation": "In statistics, the standard deviation ($\\sigma$) is defined as the positive square root of the variance ($\\sigma^2$).",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_sl_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "What is the slope of a line perpendicular to the line $2x + 3y - 5 = 0$?",
+    "options": [
+      "$-\\frac{2}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{3}{2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the slope $m_1$ of the given line first, then use $m_1 m_2 = -1$.",
+    "explanation": "Rewriting $2x + 3y - 5 = 0$ in slope-intercept form gives $y = -\\frac{2}{3}x + \\frac{5}{3}$, so $m_1 = -\\frac{2}{3}$. For a perpendicular line, $m_2 = -\\frac{1}{m_1} = \\frac{3}{2}$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_tf_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the radian measure corresponding to $135^\\circ$?",
+    "options": [
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{3\\pi}{4}$",
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{3\\pi}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiply the degree measure by $\\frac{\\pi}{180^\\circ}$.",
+    "explanation": "Radian measure $= 135^\\circ \\times \\frac{\\pi}{180^\\circ} = \\frac{3\\pi}{4}$ radians.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_gr_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the approximate value of the escape speed from the surface of the Earth?",
+    "options": [
+      "$7.9\\text{ km/s}$",
+      "$9.8\\text{ km/s}$",
+      "$11.2\\text{ km/s}$",
+      "$15.6\\text{ km/s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $v_e = \\sqrt{2gR_E}$, where $g \\approx 9.8\\text{ m/s}^2$ and $R_E \\approx 6.4 \\times 10^6\\text{ m}$.",
+    "explanation": "The escape speed from Earth's surface is $v_e = \\sqrt{2gR_E} \\approx 11.2\\text{ km/s}$. ($7.9\\text{ km/s}$ is the orbital speed near Earth's surface.)",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_kt_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "According to the kinetic theory of gases, what is the average translational kinetic energy of $1\\text{ mole}$ of an ideal gas at absolute temperature $T$?",
+    "options": [
+      "$\\frac{1}{2}RT$",
+      "$RT$",
+      "$\\frac{3}{2}RT$",
+      "$3RT$"
+    ],
+    "correctIndex": 2,
+    "hint": "A monatomic/translational motion has $3$ degrees of freedom, each contributing $\\frac{1}{2}RT$ per mole.",
+    "explanation": "By the equipartition of energy, translational motion has $3$ degrees of freedom, so the average translational kinetic energy of $1\\text{ mole}$ of an ideal gas at temperature $T$ is $\\frac{3}{2}RT$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_mpf_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "According to Pascal's Law, external pressure applied to an enclosed, incompressible fluid at rest is transmitted:",
+    "options": [
+      "Only in the downward direction due to gravity",
+      "Undiminished to every portion of the fluid and the walls of the containing vessel",
+      "Inversely proportional to the surface area of the vessel",
+      "Only along the horizontal plane of application"
+    ],
+    "correctIndex": 1,
+    "hint": "This principle is the basis of hydraulic lifts and hydraulic brakes.",
+    "explanation": "Pascal's Law states that whenever external pressure is applied on any part of a fluid contained in a vessel, it is transmitted undiminished and equally in all directions throughout the fluid and to the walls of the container.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_mps_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "For small deformations within the proportional limit, Hooke's Law states that stress is:",
+    "options": [
+      "Inversely proportional to strain",
+      "Directly proportional to strain",
+      "Proportional to the square of strain",
+      "Independent of strain"
+    ],
+    "correctIndex": 1,
+    "hint": "The ratio of stress to strain gives the modulus of elasticity.",
+    "explanation": "Hooke's Law states that within the elastic/proportional limit, stress is directly proportional to strain: $\\text{stress} = k \\times \\text{strain}$, where $k$ is the modulus of elasticity.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_mp_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "For a projectile launched from level ground with a fixed initial speed $u$ (neglecting air resistance), at what launch angle $\\theta$ with the horizontal is the horizontal range maximum?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $R = \\frac{u^2 \\sin(2\\theta)}{g}$ and find when $\\sin(2\\theta)$ equals $1$.",
+    "explanation": "Horizontal range $R = \\frac{u^2 \\sin(2\\theta)}{g}$. $R$ is maximum when $\\sin(2\\theta) = 1$, which gives $2\\theta = 90^\\circ \\implies \\theta = 45^\\circ$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_osc_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the time period $T$ of a simple pendulum of length $L$ executing small-angle oscillations under acceleration due to gravity $g$?",
+    "options": [
+      "$2\\pi\\sqrt{\\frac{g}{L}}$",
+      "$2\\pi\\sqrt{\\frac{L}{g}}$",
+      "$\\frac{1}{2\\pi}\\sqrt{\\frac{L}{g}}$",
+      "$\\pi\\sqrt{\\frac{L}{g}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the dimensions: $\\sqrt{L/g}$ has units of seconds.",
+    "explanation": "For small angular displacements, the time period of a simple pendulum is $T = 2\\pi\\sqrt{\\frac{L}{g}}$, which is independent of the mass of the bob.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_rot_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the moment of inertia of a thin uniform circular ring of mass $M$ and radius $R$ about an axis passing through its centre and perpendicular to its plane?",
+    "options": [
+      "$\\frac{1}{2}MR^2$",
+      "$MR^2$",
+      "$\\frac{2}{5}MR^2$",
+      "$\\frac{1}{4}MR^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Every mass element of the ring is at the exact same distance $R$ from the axis.",
+    "explanation": "Since every particle of a thin circular ring lies at distance $R$ from the central perpendicular axis, $I = \\sum m_i R^2 = MR^2$. ($\\frac{1}{2}MR^2$ is for a uniform disc.)",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_tpm_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "For an isotropic solid, what is the relation between its coefficient of linear expansion ($\\alpha$) and its coefficient of volume expansion ($\\gamma$)?",
+    "options": [
+      "$\\gamma = \\alpha$",
+      "$\\gamma = 2\\alpha$",
+      "$\\gamma = 3\\alpha$",
+      "$\\gamma = \\frac{\\alpha}{3}$"
+    ],
+    "correctIndex": 2,
+    "hint": "A solid expands along all three mutually perpendicular dimensions ($x, y, z$).",
+    "explanation": "For an isotropic solid, thermal expansion occurs equally in all three dimensions, so the coefficient of volume expansion is three times the coefficient of linear expansion: $\\gamma = 3\\alpha$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  }
+]

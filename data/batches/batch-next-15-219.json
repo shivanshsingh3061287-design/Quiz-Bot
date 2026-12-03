@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_qa_ppl_10",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "A trader marks his goods $20\\%$ above the cost price and allows a discount of $10\\%$ on the marked price. What is his net profit percentage?",
+    "options": [
+      "$8\\%$",
+      "$10\\%$",
+      "$12\\%$",
+      "$6\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Assume cost price $\\text{CP} = 100$, find marked price $\\text{MP}$, and then apply the $10\\%$ discount.",
+    "explanation": "Let $\\text{CP} = 100$. Marked price $\\text{MP} = 120$. Selling price $\\text{SP} = 120 \\times 0.90 = 108$. Profit $= 108 - 100 = 8\\%$.",
+    "source": "SSC-CGL Quantitative Aptitude (Profit, Loss & Discount)"
+  },
+  {
+    "id": "ssc_qa_rmp_10",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "$A$ and $B$ invest in a partnership in the ratio $3 : 5$. If $A$'s share of the annual profit is ₹$18,000$, what is the total annual profit?",
+    "options": [
+      "₹$30,000$",
+      "₹$40,000$",
+      "₹$48,000$",
+      "₹$54,000$"
+    ],
+    "correctIndex": 2,
+    "hint": "Profit is shared in the ratio of investments ($3 : 5$), so $3$ parts $= ₹18,000$.",
+    "explanation": "Since $3$ parts $= ₹18,000$, $1$ part $= ₹6,000$. Total profit $= (3 + 5) \\times 6,000 = 8 \\times 6,000 = ₹48,000$.",
+    "source": "SSC-CGL Quantitative Aptitude (Partnership)"
+  },
+  {
+    "id": "ssc_qa_sci_10",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In how many years will a sum of money double itself at $12.5\\%$ per annum simple interest?",
+    "options": [
+      "$6$ years",
+      "$8$ years",
+      "$10$ years",
+      "$12$ years"
+    ],
+    "correctIndex": 1,
+    "hint": "For a sum to double, Simple Interest $\\text{SI} = P$.",
+    "explanation": "Setting $\\text{SI} = P$ in $\\text{SI} = \\frac{P \\times R \\times T}{100}$ gives $P = \\frac{P \\times 12.5 \\times T}{100} \\implies T = \\frac{100}{12.5} = 8$ years.",
+    "source": "SSC-CGL Quantitative Aptitude (Simple Interest)"
+  },
+  {
+    "id": "ssc_qa_tw_10",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If $12$ men can complete a piece of work in $15$ days, how many men are needed to complete the same work in $10$ days (working at the same rate)?",
+    "options": [
+      "$15$",
+      "$16$",
+      "$18$",
+      "$20$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $M_1 D_1 = M_2 D_2$.",
+    "explanation": "$12 \\times 15 = M_2 \\times 10 \\implies M_2 = \\frac{180}{10} = 18$ men.",
+    "source": "SSC-CGL Quantitative Aptitude (Time & Work)"
+  },
+  {
+    "id": "ssc_qa_tsd_10",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "A train $150\\text{ m}$ long is running at $54\\text{ km/h}$. How long will it take to cross a stationary electric pole?",
+    "options": [
+      "$8\\text{ s}$",
+      "$10\\text{ s}$",
+      "$12\\text{ s}$",
+      "$15\\text{ s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert speed to $\\text{m/s}$ by multiplying by $\\frac{5}{18}$, then divide train length by speed.",
+    "explanation": "Speed $= 54 \\times \\frac{5}{18} = 15\\text{ m/s}$. Time to cross a pole $= \\frac{150\\text{ m}}{15\\text{ m/s}} = 10\\text{ s}$.",
+    "source": "SSC-CGL Quantitative Aptitude (Trains, Time & Distance)"
+  },
+  {
+    "id": "ssc_qa_th_10",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If $\\sec\\theta + \\tan\\theta = 3$, what is the value of $\\sec\\theta - \\tan\\theta$?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$3$",
+      "$-\\frac{1}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the identity $\\sec^2\\theta - \\tan^2\\theta = 1$.",
+    "explanation": "Since $(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = \\sec^2\\theta - \\tan^2\\theta = 1$, we get $\\sec\\theta - \\tan\\theta = \\frac{1}{3}$.",
+    "source": "SSC-CGL Quantitative Aptitude (Trigonometry)"
+  },
+  {
+    "id": "upsc_csat_bndi_10",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "What is the greatest $4$-digit number that is exactly divisible by $15, 25, 40,$ and $75$?",
+    "options": [
+      "$9000$",
+      "$9400$",
+      "$9600$",
+      "$9800$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find $\\text{LCM}(15, 25, 40, 75)$ and then find its largest multiple below $10000$.",
+    "explanation": "$\\text{LCM}(15, 25, 40, 75) = 600$. Dividing $9999$ by $600$ gives quotient $16$ and remainder $399$. Thus, the greatest $4$-digit multiple is $9999 - 399 = 9600$.",
+    "source": "UPSC-Prelims CSAT Paper II (Basic Numeracy)"
+  },
+  {
+    "id": "upsc_csat_clr_10",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Statement: 'To reduce urban traffic congestion, expanding reliable public transit is more effective in the long run than merely widening roads, which often induces more private vehicle use.' Which assumption underlies this statement?",
+    "options": [
+      "Public transit is always free of cost for all commuters",
+      "Widening roads can encourage additional private vehicle trips",
+      "Private vehicles should be completely banned in all cities",
+      "Urban traffic congestion can never be reduced"
+    ],
+    "correctIndex": 1,
+    "hint": "Look closely at the phrase 'which often induces more private vehicle use'.",
+    "explanation": "The statement relies on the premise that widening roads leads to induced demand (encouraging more private vehicle use), reducing its long-term effectiveness compared to public transit.",
+    "source": "UPSC-Prelims CSAT Paper II (Logical Reasoning)"
+  },
+  {
+    "id": "upsc_gs_amac_10",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which ancient Indian treatise on statecraft, economic policy, and military strategy is traditionally attributed to Kautilya (Chanakya)?",
+    "options": [
+      "*Indica*",
+      "*Arthashastra*",
+      "*Mudrarakshasa*",
+      "*Manusmriti*"
+    ],
+    "correctIndex": 1,
+    "hint": "*Indica* was written by Megasthenes and *Mudrarakshasa* by Vishakhadatta.",
+    "explanation": "The *Arthashastra*, an ancient Sanskrit treatise on statecraft, governance, and economics, is traditionally attributed to Kautilya (Chanakya).",
+    "source": "UPSC-Prelims GS Paper I (Ancient Indian History)"
+  },
+  {
+    "id": "upsc_gs_ce_10",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which ISRO mission achieved a successful soft landing near the south pole of the Moon in August 2023?",
+    "options": [
+      "Chandrayaan-2",
+      "Chandrayaan-3",
+      "Aditya-L1",
+      "Mangalyaan"
+    ],
+    "correctIndex": 1,
+    "hint": "Its lander was named Vikram and its rover Pragyan.",
+    "explanation": "ISRO's Chandrayaan-3 mission successfully soft-landed near the lunar south pole on 23 August 2023, making India the fourth country to soft-land on the Moon.",
+    "source": "UPSC-Prelims GS Paper I (Current Affairs & Space)"
+  },
+  {
+    "id": "upsc_gs_ge_10",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In which Indian state is Silent Valley National Park, renowned for its tropical evergreen forests and the endangered lion-tailed macaque, located?",
+    "options": [
+      "Karnataka",
+      "Kerala",
+      "Tamil Nadu",
+      "Maharashtra"
+    ],
+    "correctIndex": 1,
+    "hint": "It lies in the Nilgiri Hills in Palakkad district.",
+    "explanation": "Silent Valley National Park is located in the Nilgiri Hills of Palakkad district in Kerala.",
+    "source": "UPSC-Prelims GS Paper I (Environment & Geography)"
+  },
+  {
+    "id": "upsc_gs_iesd_10",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In the Union Budget of India, what does 'Fiscal Deficit' represent?",
+    "options": [
+      "Excess of revenue expenditure over revenue receipts",
+      "Excess of total expenditure over total receipts excluding borrowings",
+      "Excess of merchandise imports over exports",
+      "Total accumulated public debt of the government"
+    ],
+    "correctIndex": 1,
+    "hint": "It indicates the total borrowing requirements of the government during a fiscal year.",
+    "explanation": "Fiscal deficit equals Total Expenditure minus Total Receipts (excluding borrowings), representing the government's total borrowing requirement.",
+    "source": "UPSC-Prelims GS Paper I (Indian Economy)"
+  },
+  {
+    "id": "upsc_gs_ip_10",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Under which Article of the Constitution of India is the President empowered to promulgate an Ordinance when Parliament is not in session?",
+    "options": [
+      "Article 110",
+      "Article 123",
+      "Article 213",
+      "Article 356"
+    ],
+    "correctIndex": 1,
+    "hint": "Article 213 grants a similar ordinance-making power to the Governor of a State.",
+    "explanation": "Article 123 empowers the President of India to promulgate ordinances during the recess of Parliament when immediate action is required.",
+    "source": "UPSC-Prelims GS Paper I (Indian Polity)"
+  },
+  {
+    "id": "upsc_gs_mih_10",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which mass movement did Mahatma Gandhi launch on 12 March 1930 with the Dandi March to break the salt law?",
+    "options": [
+      "Non-Cooperation Movement",
+      "Civil Disobedience Movement",
+      "Quit India Movement",
+      "Swadeshi Movement"
+    ],
+    "correctIndex": 1,
+    "hint": "It began with the 240-mile march from Sabarmati Ashram to Dandi.",
+    "explanation": "Mahatma Gandhi launched the Civil Disobedience Movement in March 1930 by marching from Sabarmati Ashram to Dandi to symbolically break the British salt monopoly.",
+    "source": "UPSC-Prelims GS Paper I (Modern Indian History)"
+  },
+  {
+    "id": "upsc_gs_st_10",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What does 'mRNA' stand for in mRNA-based vaccines?",
+    "options": [
+      "Mitochondrial Ribonucleic Acid",
+      "Messenger Ribonucleic Acid",
+      "Modified Ribonucleic Acid",
+      "Monomeric Ribonucleic Acid"
+    ],
+    "correctIndex": 1,
+    "hint": "It carries genetic instructions from DNA to ribosomes to synthesise proteins.",
+    "explanation": "mRNA stands for Messenger Ribonucleic Acid, which delivers genetic coding instructions to cells to produce a harmless viral protein and trigger an immune response.",
+    "source": "UPSC-Prelims GS Paper I (Science & Technology)"
+  }
+]

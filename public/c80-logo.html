@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C80 Fullerene AI Live Logo</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: transparent !important;
+        }
+
+        #c80-logo {
+            width: 100%;
+            height: 100%;
+            display: block;
+            background: transparent !important;
+            touch-action: none;
+            cursor: grab;
+        }
+
+        #c80-logo:active {
+            cursor: grabbing;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="c80-logo" aria-label="C80 Fullerene AI Live Logo"></canvas>
+
+    <script>
+        (function () {
+            const canvas = document.getElementById('c80-logo');
+            const ctx = canvas && canvas.getContext('2d', { alpha: true });
+            if (!canvas || !ctx) return;
+
+            const CONFIG = {
+                cycleSeconds: 28,
+                rubikDuration: 1.05,
+                rubikCooldownMin: 1.4,
+                rubikCooldownMax: 2.4,
+                heartBpm: 68,
+                breathAmplitude: 0.085,
+                paddingScale: 0.84
+            };
+
+            let width = 300, height = 300, dpr = 1;
+            function updateSize() {
+                const rect = canvas.getBoundingClientRect();
+                width = Math.max(24, rect.width || window.innerWidth);
+                height = Math.max(24, rect.height || window.innerHeight);
+                dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+                canvas.width = Math.round(width * dpr);
+                canvas.height = Math.round(height * dpr);
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+
+            const resizeObs = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(updateSize) : null;
+            if (resizeObs) resizeObs.observe(canvas);
+            window.addEventListener('resize', updateSize, { passive: true });
+            updateSize();
+
+            let isVisible = true;
+            const interObs = typeof IntersectionObserver !== 'undefined'
+                ? new IntersectionObserver((entries) => {
+                    isVisible = entries[0] ? entries[0].isIntersecting : true;
+                }, { threshold: 0.02 })
+                : null;
+            if (interObs) interObs.observe(canvas);
+
+            const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            function generateC80Fullerene(radius) {
+                const phi = (1 + Math.sqrt(5)) / 2;
+                const icoVerts = [
+                    [0, 1, phi], [0, -1, phi], [0, 1, -phi], [0, -1, -phi],
+                    [1, phi, 0], [-1, phi, 0], [1, -phi, 0], [-1, -phi, 0],
+                    [phi, 0, 1], [-phi, 0, 1], [phi, 0, -1], [-phi, 0, -1]
+                ].map(([x, y, z]) => {
+                    const l = Math.hypot(x, y, z);
+                    return { x: x / l, y: y / l, z: z / l };
+                });
+
+                const axes = [];
+                for (let i = 0; i < icoVerts.length; i++) {
+                    const v = icoVerts[i];
+                    if (v.z > 0.01 || (Math.abs(v.z) <= 0.01 && (v.y > 0.01 || (Math.abs(v.y) <= 0.01 && v.x > 0)))) {
+                        axes.push({ x: v.x, y: v.y, z: v.z });
+                    }
+                }
+
+                const dist3 = (a, b) => Math.hypot(a.x - b.x, a.y - b.y, a.z - b.z);
+                const norm3 = (v) => {
+                    const l = Math.hypot(v.x, v.y, v.z) || 1;
+                    return { x: v.x / l, y: v.y / l, z: v.z / l };
+                };
+                const mid3 = (a, b) => norm3({ x: (a.x + b.x) * 0.5, y: (a.y + b.y) * 0.5, z: (a.z + b.z) * 0.5 });
+                const key3 = (v) => `${Math.round(v.x * 10000)},${Math.round(v.y * 10000)},${Math.round(v.z * 10000)}`;
+
+                let minEdge = Infinity;
+                for (let i = 0; i < 12; i++) {
+                    for (let j = i + 1; j < 12; j++) {
+                        const d = dist3(icoVerts[i], icoVerts[j]);
+                        if (d < minEdge) minEdge = d;
+                    }
+                }
+
+                const subTris = [];
+                for (let i = 0; i < 12; i++) {
+                    for (let j = i + 1; j < 12; j++) {
+                        if (Math.abs(dist3(icoVerts[i], icoVerts[j]) - minEdge) > 0.1) continue;
+                        for (let k = j + 1; k < 12; k++) {
+                            if (Math.abs(dist3(icoVerts[i], icoVerts[k]) - minEdge) > 0.1) continue;
+                            if (Math.abs(dist3(icoVerts[j], icoVerts[k]) - minEdge) > 0.1) continue;
+                            const A = icoVerts[i], B = icoVerts[j], C = icoVerts[k];
+                            const mAB = mid3(A, B), mBC = mid3(B, C), mCA = mid3(C, A);
+                            subTris.push([A, mAB, mCA], [B, mBC, mAB], [C, mCA, mBC], [mAB, mBC, mCA]);
+                        }
+                    }
+                }
+
+                const vertices = subTris.map(([p1, p2, p3]) =>
+                    norm3({ x: (p1.x + p2.x + p3.x) / 3, y: (p1.y + p2.y + p3.y) / 3, z: (p1.z + p2.z + p3.z) / 3 })
+                );
+
+                const edgeMap = new Map();
+                subTris.forEach((tri, tIdx) => {
+                    const keys = tri.map(key3);
+                    for (let e = 0; e < 3; e++) {
+                        const k1 = keys[e], k2 = keys[(e + 1) % 3];
+                        const ek = k1 < k2 ? `${k1}|${k2}` : `${k2}|${k1}`;
+                        if (!edgeMap.has(ek)) edgeMap.set(ek, []);
+                        edgeMap.get(ek).push(tIdx);
+                    }
+                });
+
+                const bonds = [];
+                for (const pair of edgeMap.values()) {
+                    if (pair.length === 2) bonds.push(pair);
+                }
+
+                for (let iter = 0; iter < 60; iter++) {
+                    const forces = vertices.map(() => ({ x: 0, y: 0, z: 0 }));
+                    let avgLen = 0;
+                    for (const [a, b] of bonds) avgLen += dist3(vertices[a], vertices[b]);
+                    avgLen /= bonds.length;
+
+                    for (const [a, b] of bonds) {
+                        const va = vertices[a], vb = vertices[b];
+                        const dx = vb.x - va.x, dy = vb.y - va.y, dz = vb.z - va.z;
+                        const d = Math.hypot(dx, dy, dz) || 1;
+                        const f = (d - avgLen) * 0.18;
+                        forces[a].x += (dx / d) * f; forces[a].y += (dy / d) * f; forces[a].z += (dz / d) * f;
+                        forces[b].x -= (dx / d) * f; forces[b].y -= (dy / d) * f; forces[b].z -= (dz / d) * f;
+                    }
+                    for (let i = 0; i < vertices.length; i++) {
+                        vertices[i] = norm3({
+                            x: vertices[i].x + forces[i].x,
+                            y: vertices[i].y + forces[i].y,
+                            z: vertices[i].z + forces[i].z
+                        });
+                    }
+                }
+
+                return {
+                    vertices: vertices.map(v => ({ x: v.x * radius, y: v.y * radius, z: v.z * radius })),
+                    bonds,
+                    axes
+                };
+            }
+
+            const RADIUS = 8.4;
+            const c80 = generateC80Fullerene(RADIUS);
+            const ATOM_COUNT = c80.vertices.length;
+            const lattice = c80.vertices;
+
+            const spreadX = 22, spreadY = 16, spreadZ = 14;
+            const atoms = [];
+            for (let i = 0; i < ATOM_COUNT; i++) {
+                atoms.push({
+                    slot: i,
+                    freePos: {
+                        x: (Math.random() - 0.5) * spreadX,
+                        y: (Math.random() - 0.5) * spreadY,
+                        z: (Math.random() - 0.5) * spreadZ
+                    },
+                    vel: {
+                        x: (Math.random() - 0.5) * 0.042,
+                        y: (Math.random() - 0.5) * 0.042,
+                        z: (Math.random() - 0.5) * 0.032
+                    },
+                    pos: { x: 0, y: 0, z: 0 },
+                    phase: Math.random() * Math.PI * 2,
+                    inSlice: false
+                });
+            }
+
+            const rubik = {
+                active: false,
+                axis: c80.axes[0],
+                targetAngle: (Math.PI * 2) / 5,
+                progress: 0,
+                cooldown: 1.2,
+                reconnectT: 1.0,
+                lastSliceAtoms: new Set()
+            };
+
+            function rotateAroundAxis(v, axis, angle) {
+                const c = Math.cos(angle), s = Math.sin(angle), ic = 1 - c;
+                const dot = v.x * axis.x + v.y * axis.y + v.z * axis.z;
+                const cx = axis.y * v.z - axis.z * v.y;
+                const cy = axis.z * v.x - axis.x * v.z;
+                const cz = axis.x * v.y - axis.y * v.x;
+                return {
+                    x: v.x * c + cx * s + axis.x * dot * ic,
+                    y: v.y * c + cy * s + axis.y * dot * ic,
+                    z: v.z * c + cz * s + axis.z * dot * ic
+                };
+            }
+
+            function startRubikMove() {
+                const axis = c80.axes[Math.floor(Math.random() * c80.axes.length)];
+                const mode = Math.random() < 0.56 ? 'cap' : 'radial';
+                const sign = Math.random() < 0.5 ? 1 : -1;
+                const steps = Math.random() < 0.72 ? 1 : 2;
+                const flipPole = Math.random() < 0.5 ? 1 : -1;
+
+                rubik.axis = { x: axis.x * flipPole, y: axis.y * flipPole, z: axis.z * flipPole };
+                rubik.targetAngle = sign * steps * ((Math.PI * 2) / 5);
+                rubik.progress = 0;
+
+                for (let i = 0; i < ATOM_COUNT; i++) {
+                    const p = lattice[atoms[i].slot];
+                    const proj = (p.x * rubik.axis.x + p.y * rubik.axis.y + p.z * rubik.axis.z) / RADIUS;
+                    atoms[i].inSlice = mode === 'cap' ? proj > 0.36 : Math.abs(proj) < 0.36;
+                }
+                rubik.active = true;
+            }
+
+            function finishRubikMove() {
+                const used = new Set();
+                const rotatedAtoms = [];
+                rubik.lastSliceAtoms.clear();
+                for (let i = 0; i < ATOM_COUNT; i++) {
+                    if (atoms[i].inSlice) {
+                        rubik.lastSliceAtoms.add(i);
+                        rotatedAtoms.push({ idx: i, pos: rotateAroundAxis(lattice[atoms[i].slot], rubik.axis, rubik.targetAngle) });
+                    } else {
+                        used.add(atoms[i].slot);
+                    }
+                }
+                for (const item of rotatedAtoms) {
+                    let bestSlot = atoms[item.idx].slot;
+                    let bestDist = Infinity;
+                    for (let s = 0; s < ATOM_COUNT; s++) {
+                        if (used.has(s)) continue;
+                        const l = lattice[s];
+                        const d = (l.x - item.pos.x) ** 2 + (l.y - item.pos.y) ** 2 + (l.z - item.pos.z) ** 2;
+                        if (d < bestDist) {
+                            bestDist = d;
+                            bestSlot = s;
+                        }
+                    }
+                    atoms[item.idx].slot = bestSlot;
+                    atoms[item.idx].inSlice = false;
+                    used.add(bestSlot);
+                }
+                rubik.active = false;
+                rubik.reconnectT = 0.0;
+                rubik.cooldown = CONFIG.rubikCooldownMin + Math.random() * (CONFIG.rubikCooldownMax - CONFIG.rubikCooldownMin);
+            }
+
+            const pointer = { x: 999, y: 999 };
+            const targetTilt = { x: 0, y: 0 };
+            let dragRotX = 0, dragRotY = 0, dragVelX = 0, dragVelY = 0;
+            let isDragging = false, lastX = 0, lastY = 0;
+
+            function onPointerDown(e) {
+                isDragging = true;
+                lastX = e.clientX;
+                lastY = e.clientY;
+                dragVelX = 0;
+                dragVelY = 0;
+            }
+            function onPointerUp() {
+                isDragging = false;
+            }
+            function onPointerMove(e) {
+                const rect = canvas.getBoundingClientRect();
+                const nx = ((e.clientX - rect.left) / (rect.width || 1)) * 2 - 1;
+                const ny = -((e.clientY - rect.top) / (rect.height || 1)) * 2 + 1;
+                if (Math.abs(nx) <= 1.2 && Math.abs(ny) <= 1.2) {
+                    pointer.x = nx * 12;
+                    pointer.y = ny * 9;
+                    targetTilt.x = nx * 0.26;
+                    targetTilt.y = ny * 0.20;
+                }
+                if (isDragging) {
+                    const dx = e.clientX - lastX;
+                    const dy = e.clientY - lastY;
+                    dragVelY = dx * 0.008;
+                    dragVelX = dy * 0.008;
+                    dragRotY += dragVelY;
+                    dragRotX += dragVelX;
+                    lastX = e.clientX;
+                    lastY = e.clientY;
+                }
+            }
+            function onPointerLeave() {
+                pointer.x = 999;
+                pointer.y = 999;
+                targetTilt.x = 0;
+                targetTilt.y = 0;
+            }
+
+            canvas.addEventListener('pointerdown', onPointerDown);
+            window.addEventListener('pointerup', onPointerUp);
+            window.addEventListener('pointermove', onPointerMove, { passive: true });
+            canvas.addEventListener('pointerleave', onPointerLeave);
+
+            const smoothstep = (e0, e1, x) => {
+                const t = Math.max(0, Math.min(1, (x - e0) / (e1 - e0)));
+                return t * t * (3 - 2 * t);
+            };
+            const easeInOutCubic = (t) => t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+            let rotX = 0.28, rotY = 0.15, rotZ = 0.08;
+            let lastTime = performance.now();
+            let rafId = 0;
+            let destroyed = false;
+            const slotToAtom = new Int32Array(ATOM_COUNT);
+
+            function animate(now) {
+                if (destroyed) return;
+                rafId = requestAnimationFrame(animate);
+                if (!isVisible || document.visibilityState === 'hidden') {
+                    lastTime = now;
+                    return;
+                }
+
+                const dt = Math.min(0.05, (now - lastTime) * 0.001);
+                lastTime = now;
+                const t = now * 0.001;
+
+                if (!isDragging) {
+                    dragRotX += dragVelX;
+                    dragRotY += dragVelY;
+                    dragVelX *= 0.92;
+                    dragVelY *= 0.92;
+                }
+
+                let assemblyFactor = 1.0;
+                if (!reducedMotion) {
+                    const cyclePos = (t % CONFIG.cycleSeconds) / CONFIG.cycleSeconds;
+                    if (cyclePos < 0.09) assemblyFactor = smoothstep(0.0, 0.09, cyclePos);
+                    else if (cyclePos > 0.87) assemblyFactor = 1.0 - smoothstep(0.87, 0.96, cyclePos);
+                    else if (cyclePos >= 0.96) assemblyFactor = 0.0;
+                }
+
+                const beatFreq = CONFIG.heartBpm / 60;
+                const beatPhase = (t * beatFreq) % 1.0;
+                const lub = Math.exp(-Math.pow((beatPhase - 0.14) / 0.052, 2));
+                const dub = Math.exp(-Math.pow((beatPhase - 0.30) / 0.062, 2)) * 0.72;
+                const heartPulse = reducedMotion ? 0 : (lub + dub) * assemblyFactor;
+                const breathScale = 1.0 + (reducedMotion ? 0 : CONFIG.breathAmplitude * Math.sin(t * 0.62) + 0.052 * heartPulse);
+
+                let sliceAngle = 0;
+                let sliceCutFade = 1.0;
+                if (rubik.reconnectT < 1.0) {
+                    rubik.reconnectT = Math.min(1.0, rubik.reconnectT + dt / 0.28);
+                }
+                if (!reducedMotion) {
+                    if (assemblyFactor > 0.96) {
+                        if (!rubik.active) {
+                            rubik.cooldown -= dt;
+                            if (rubik.cooldown <= 0) startRubikMove();
+                        } else {
+                            rubik.progress += dt / CONFIG.rubikDuration;
+                            if (rubik.progress >= 1.0) {
+                                finishRubikMove();
+                                sliceCutFade = 0.0;
+                            } else if (rubik.progress < 0.14) {
+                                sliceAngle = 0;
+                                sliceCutFade = 1.0 - (rubik.progress / 0.14);
+                            } else {
+                                const moveT = (rubik.progress - 0.14) / 0.86;
+                                sliceAngle = rubik.targetAngle * easeInOutCubic(moveT);
+                                sliceCutFade = 0.0;
+                            }
+                        }
+                    } else if (rubik.active) {
+                        rubik.progress = Math.min(1, rubik.progress + dt * 2.8);
+                        if (rubik.progress >= 1) finishRubikMove();
+                        else {
+                            const moveT = Math.max(0, (rubik.progress - 0.14) / 0.86);
+                            sliceAngle = rubik.targetAngle * easeInOutCubic(moveT);
+                            sliceCutFade = 0.0;
+                        }
+                    }
+                }
+
+                const spinMult = (reducedMotion ? 0.35 : 1.0) + (1.0 - assemblyFactor) * 0.45;
+                rotX += 0.0030 * spinMult;
+                rotY += 0.0050 * spinMult;
+                rotZ += 0.0012 * spinMult;
+
+                const rx = rotX + targetTilt.y + dragRotX;
+                const ry = rotY + targetTilt.x + dragRotY;
+                const rz = rotZ;
+
+                const cx = Math.cos(rx), sx = Math.sin(rx);
+                const cy = Math.cos(ry), sy = Math.sin(ry);
+                const cz = Math.cos(rz), sz = Math.sin(rz);
+
+                function applyEuler(v) {
+                    let x = v.x * cy + v.z * sy;
+                    let z = -v.x * sy + v.z * cy;
+                    let y = v.y * cx - z * sx;
+                    z = v.y * sx + z * cx;
+                    return { x: x * cz - y * sz, y: x * sz + y * cz, z };
+                }
+
+                for (let i = 0; i < ATOM_COUNT; i++) {
+                    const a = atoms[i];
+                    slotToAtom[a.slot] = i;
+
+                    a.freePos.x += a.vel.x + Math.sin(t * 0.8 + a.phase) * 0.011;
+                    a.freePos.y += a.vel.y + Math.cos(t * 0.7 + a.phase) * 0.011;
+                    a.freePos.z += a.vel.z;
+                    if (Math.abs(a.freePos.x) > spreadX * 0.5) a.vel.x *= -1;
+                    if (Math.abs(a.freePos.y) > spreadY * 0.5) a.vel.y *= -1;
+                    if (Math.abs(a.freePos.z) > spreadZ * 0.5) a.vel.z *= -1;
+
+                    let localPos = lattice[a.slot];
+                    if (rubik.active && a.inSlice) {
+                        localPos = rotateAroundAxis(localPos, rubik.axis, sliceAngle);
+                    }
+
+                    const target = applyEuler({
+                        x: localPos.x * breathScale,
+                        y: localPos.y * breathScale,
+                        z: localPos.z * breathScale
+                    });
+
+                    a.pos.x = a.freePos.x + (target.x - a.freePos.x) * assemblyFactor;
+                    a.pos.y = a.freePos.y + (target.y - a.freePos.y) * assemblyFactor;
+                    a.pos.z = a.freePos.z + (target.z - a.freePos.z) * assemblyFactor;
+
+                    const dx = a.pos.x - pointer.x, dy = a.pos.y - pointer.y;
+                    const dSq = dx * dx + dy * dy;
+                    if (dSq < 16 && dSq > 0.001) {
+                        const d = Math.sqrt(dSq);
+                        const push = (4.0 - d) * 0.085;
+                        a.pos.x += (dx / d) * push;
+                        a.pos.y += (dy / d) * push;
+                    }
+                }
+
+                ctx.clearRect(0, 0, width, height);
+
+                const minDim = Math.min(width, height);
+                const microScale = smoothstep(28, 120, minDim);
+                const fov = 32;
+                const scalePx = minDim * CONFIG.paddingScale;
+                const centerX = width * 0.5, centerY = height * 0.5;
+
+                if (assemblyFactor > 0.25 && microScale > 0.05) {
+                    const coreR = scalePx * 0.24 * (1 + heartPulse * 0.08);
+                    const coreGrad = ctx.createRadialGradient(centerX, centerY, 0, centerX, centerY, coreR);
+                    const coreAlpha = (0.04 + heartPulse * 0.03) * assemblyFactor * microScale;
+                    coreGrad.addColorStop(0, `rgba(125, 211, 252, ${coreAlpha})`);
+                    coreGrad.addColorStop(0.55, `rgba(14, 165, 233, ${coreAlpha * 0.35})`);
+                    coreGrad.addColorStop(1, 'rgba(2, 132, 199, 0)');
+                    ctx.fillStyle = coreGrad;
+                    ctx.beginPath();
+                    ctx.arc(centerX, centerY, coreR, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                const proj = atoms.map((a) => {
+                    const persp = fov / (fov - a.pos.z);
+                    return {
+                        sx: centerX + a.pos.x * persp * (scalePx / 26),
+                        sy: centerY - a.pos.y * persp * (scalePx / 26),
+                        z: a.pos.z,
+                        persp
+                    };
+                });
+
+                const bondVisibility = smoothstep(0.74, 0.96, assemblyFactor);
+                const drawList = [];
+
+                for (let i = 0; i < ATOM_COUNT; i++) {
+                    drawList.push({ type: 'atom', idx: i, z: proj[i].z });
+                }
+
+                if (bondVisibility > 0.01) {
+                    for (let b = 0; b < c80.bonds.length; b++) {
+                        const [slotA, slotB] = c80.bonds[b];
+                        const iA = slotToAtom[slotA], iB = slotToAtom[slotB];
+                        let cutAlpha = 1.0;
+                        if (rubik.active) {
+                            if (atoms[iA].inSlice !== atoms[iB].inSlice) cutAlpha = sliceCutFade;
+                        } else if (rubik.reconnectT < 1.0) {
+                            const inLastA = rubik.lastSliceAtoms.has(iA);
+                            const inLastB = rubik.lastSliceAtoms.has(iB);
+                            if (inLastA !== inLastB) cutAlpha = smoothstep(0.0, 1.0, rubik.reconnectT);
+                        }
+                        const alpha = bondVisibility * cutAlpha;
+                        if (alpha > 0.02) {
+                            drawList.push({
+                                type: 'bond', iA, iB, alpha,
+                                activeSlice: rubik.active && atoms[iA].inSlice && atoms[iB].inSlice,
+                                z: (proj[iA].z + proj[iB].z) * 0.5 - 0.05
+                            });
+                        }
+                    }
+                }
+
+                drawList.sort((a, b) => a.z - b.z);
+
+                const baseAtomR = Math.max(0.9, (scalePx / 26) * (0.38 + 0.18 * microScale) * (0.85 + 0.15 * assemblyFactor + 0.06 * heartPulse));
+                const baseBondW = Math.max(0.55, (scalePx / 26) * (0.075 + 0.05 * microScale) * (0.65 + 0.35 * bondVisibility));
+
+                for (let k = 0; k < drawList.length; k++) {
+                    const item = drawList[k];
+                    if (item.type === 'bond') {
+                        const pA = proj[item.iA], pB = proj[item.iB];
+                        const dx = pB.sx - pA.sx, dy = pB.sy - pA.sy;
+                        const len = Math.hypot(dx, dy);
+                        if (len < 0.75) continue;
+
+                        const depthFactor = Math.max(0.16, Math.min(1.0, (item.z + 9.5) / 18.0));
+                        const alpha = item.alpha * (0.10 + 0.36 * depthFactor);
+                        const w = baseBondW * ((pA.persp + pB.persp) * 0.5);
+
+                        const trim = Math.min(len * 0.42, baseAtomR * 0.72 * ((pA.persp + pB.persp) * 0.5));
+                        const ux = dx / len, uy = dy / len;
+                        const x1 = pA.sx + ux * trim, y1 = pA.sy + uy * trim;
+                        const x2 = pB.sx - ux * trim, y2 = pB.sy - uy * trim;
+
+                        const nx = -uy * w * 0.5, ny = ux * w * 0.5;
+                        const mx = (x1 + x2) * 0.5, my = (y1 + y2) * 0.5;
+                        const grad = ctx.createLinearGradient(mx - nx, my - ny, mx + nx, my + ny);
+                        const boost = item.activeSlice ? 1.18 : 1.0;
+                        grad.addColorStop(0.0, `rgba(14, 116, 184, ${alpha * 0.65})`);
+                        grad.addColorStop(0.5, `rgba(${Math.min(255, 195 * boost)}, 247, 255, ${alpha})`);
+                        grad.addColorStop(1.0, `rgba(14, 116, 184, ${alpha * 0.65})`);
+
+                        ctx.strokeStyle = grad;
+                        ctx.lineWidth = w;
+                        ctx.lineCap = 'round';
+                        ctx.beginPath();
+                        ctx.moveTo(x1, y1);
+                        ctx.lineTo(x2, y2);
+                        ctx.stroke();
+                    } else {
+                        const p = proj[item.idx];
+                        const a = atoms[item.idx];
+                        const depthFactor = Math.max(0.18, Math.min(1.0, (p.z + 9.5) / 18.0));
+                        const sliceBoost = (a.inSlice && rubik.active) ? 1.06 : 1.0;
+                        const r = baseAtomR * p.persp * sliceBoost;
+
+                        if (microScale > 0.15) {
+                            const haloR = r * (1.2 + 0.75 * microScale);
+                            const haloGrad = ctx.createRadialGradient(p.sx, p.sy, r * 0.3, p.sx, p.sy, haloR);
+                            const haloAlpha = depthFactor * 0.22 * microScale;
+                            haloGrad.addColorStop(0, `rgba(125, 211, 252, ${haloAlpha})`);
+                            haloGrad.addColorStop(0.5, `rgba(56, 189, 248, ${haloAlpha * 0.38})`);
+                            haloGrad.addColorStop(1, 'rgba(2, 132, 199, 0)');
+                            ctx.fillStyle = haloGrad;
+                            ctx.beginPath();
+                            ctx.arc(p.sx, p.sy, haloR, 0, Math.PI * 2);
+                            ctx.fill();
+                        }
+
+                        const sphereGrad = ctx.createRadialGradient(
+                            p.sx - r * 0.32, p.sy - r * 0.34, r * 0.08,
+                            p.sx, p.sy, r
+                        );
+                        const bodyAlpha = 0.28 + 0.66 * depthFactor;
+                        sphereGrad.addColorStop(0.0, `rgba(224, 247, 255, ${bodyAlpha})`);
+                        sphereGrad.addColorStop(0.45, `rgba(56, 189, 248, ${bodyAlpha * 0.9})`);
+                        sphereGrad.addColorStop(0.82, `rgba(15, 38, 68, ${bodyAlpha})`);
+                        sphereGrad.addColorStop(1.0, `rgba(125, 211, 252, ${bodyAlpha * 0.85})`);
+
+                        ctx.fillStyle = sphereGrad;
+                        ctx.beginPath();
+                        ctx.arc(p.sx, p.sy, r, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                }
+            }
+
+            rafId = requestAnimationFrame(animate);
+
+            window.addEventListener('pagehide', () => {
+                destroyed = true;
+                cancelAnimationFrame(rafId);
+                if (resizeObs) resizeObs.disconnect();
+                if (interObs) interObs.disconnect();
+                window.removeEventListener('resize', updateSize);
+                window.removeEventListener('pointerup', onPointerUp);
+                window.removeEventListener('pointermove', onPointerMove);
+                canvas.removeEventListener('pointerdown', onPointerDown);
+                canvas.removeEventListener('pointerleave', onPointerLeave);
+            }, { once: true });
+        })();
+    </script>
+</body>
+</html>

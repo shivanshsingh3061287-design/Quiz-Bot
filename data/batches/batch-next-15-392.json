@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-phy-se-392-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: When a $p\\text{-}n$ junction diode is forward biased, the width of the depletion layer decreases and the effective potential barrier height is reduced, allowing majority carriers to cross the junction.\nStatement-II: A full-wave rectifier using two diodes and a centre-tapped transformer produces a pulsating DC output whose fundamental ripple frequency is twice the input AC frequency ($2f$).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the effect of forward bias on the depletion region and compare half-wave ($f$) vs. full-wave ($2f$) ripple frequencies.",
+    "explanation": "Forward biasing opposes the built-in barrier field, narrowing the depletion layer and lowering barrier height (Statement-I is true). In a full-wave rectifier, both positive and negative half-cycles produce output pulses, doubling the ripple frequency to $2f$ (Statement-II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-wo-392-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Wave optics quantity / condition) with List-II (Expression):\nList-I:\n(A) Fringe width ($\\beta$) in Young's double-slit experiment\n(B) Path difference for constructive interference\n(C) Angular width of central maximum in single-slit diffraction\n(D) Condition for first minimum in single-slit diffraction (slit width $a$)\nList-II:\n(I) $n\\lambda$ ($n = 0, 1, 2, \\dots$)\n(II) $a\\sin\\theta = \\lambda$\n(III) $\\frac{\\lambda D}{d}$\n(IV) $\\frac{2\\lambda}{a}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish double-slit interference ($d$) from single-slit diffraction ($a$).",
+    "explanation": "YDSE fringe width is $\\beta = \\frac{\\lambda D}{d}$ (III); constructive interference requires path difference $n\\lambda$ (I); single-slit central maximum has angular width $\\frac{2\\lambda}{a}$ (IV); and the first diffraction minimum occurs at $a\\sin\\theta = \\lambda$ (II).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-am-392-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: According to the Law of Constant Proportions, a pure chemical compound always contains the same elements combined in a fixed proportion by mass (for example, hydrogen and oxygen in water always combine in the mass ratio $1 : 8$).\nStatement-II: Because aluminium has valency $3$ and oxygen has valency $2$, the chemical formula of aluminium oxide is $\\text{Al}_2\\text{O}_3$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify Proust's law of constant proportions and cross-over valencies for $\\text{Al}^{3+}$ and $\\text{O}^{2-}$.",
+    "explanation": "Water always has $\\text{H} : \\text{O} = 2 : 16 = 1 : 8$ by mass (Statement-I is true), and crossing the valencies of $\\text{Al}^{3+}$ and $\\text{O}^{2-}$ yields $\\text{Al}_2\\text{O}_3$ (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-flm-392-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Law / Quantity) with List-II (Statement / SI Unit):\nList-I:\n(A) Newton's First Law of Motion\n(B) Newton's Second Law of Motion\n(C) Newton's Third Law of Motion\n(D) Linear momentum ($p = mv$)\nList-II:\n(I) $F = ma$ (rate of change of momentum is proportional to applied unbalanced force)\n(II) SI unit is $\\text{kg}\\cdot\\text{m/s}$\n(III) Law of Inertia: an object resists any change in its state of rest or uniform motion\n(IV) Action and reaction are equal and opposite, acting on two different bodies",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match each of Newton's three laws and momentum with its defining statement or unit.",
+    "explanation": "First law is the law of inertia (III); second law gives $F = ma$ (I); third law describes equal and opposite forces on different bodies (IV); and momentum $p = mv$ has SI unit $\\text{kg}\\cdot\\text{m/s}$ (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-fwsm-392-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: For an ideal simple machine with $100\\%$ efficiency, the Mechanical Advantage ($\\text{MA}$) equals the Velocity Ratio ($\\text{VR}$).\nStatement-II: In a Class II lever (such as a wheelbarrow or nutcracker), the load lies between the fulcrum and the effort, making the effort arm longer than the load arm so that $\\text{MA} > 1$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\eta = \\frac{\\text{MA}}{\\text{VR}}$ and compare the effort arm and load arm in a Class II lever.",
+    "explanation": "Since efficiency $\\eta = \\frac{\\text{MA}}{\\text{VR}}$, when $\\eta = 1$ ($100\\%$), $\\text{MA} = \\text{VR}$ (Statement-I is true). In a Class II lever, the load sits between fulcrum and effort, so $\\text{effort arm} > \\text{load arm}$ and $\\text{MA} > 1$ (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-grav-392-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: The mass of an object remains constant everywhere, whereas its weight ($W = mg$) on the Moon is roughly $\\frac{1}{6}$ of its weight on the Earth.\nStatement-II: According to Archimedes' principle, a body immersed fully or partially in a fluid experiences an upward buoyant force equal to the weight of the fluid displaced by it.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish invariant mass from location-dependent weight, and recall Archimedes' principle.",
+    "explanation": "Mass is invariant while $g_{\\text{Moon}} \\approx \\frac{1}{6}g_{\\text{Earth}}$ (Statement-I is true), and Archimedes' principle states that upthrust equals the weight of displaced fluid (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ifr-392-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Agricultural / Farming practice) with List-II (Example / Species):\nList-I:\n(A) Kharif crops (rainy season, June–October)\n(B) Rabi crops (winter season, November–April)\n(C) Composite fish culture (multi-zone feeders)\n(D) Apiculture (commercial honey bee)\nList-II:\n(I) Wheat, gram, pea, mustard\n(II) *Apis mellifera* (Italian bee)\n(III) Paddy, soybean, maize, cotton\n(IV) Catla, Rohu, and Mrigal",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match seasonal crops, pond fish species, and the high-yield Italian honeybee.",
+    "explanation": "Kharif crops include paddy and maize (III); Rabi crops include wheat and mustard (I); composite fish culture combines surface (Catla), middle-zone (Rohu), and bottom (Mrigal) feeders (IV); and *Apis mellifera* is used in commercial apiculture (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mpn-392-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: Evaporation is a surface phenomenon that causes cooling because high-energy surface particles absorb latent heat of vaporization from the surroundings to overcome intermolecular attraction.\nStatement-II: Sublimation is the direct change of state from solid to gas without passing through the liquid state (as seen in camphor and ammonium chloride).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why evaporation cools the surroundings and the definition of sublimation.",
+    "explanation": "Evaporation absorbs energy from the surroundings to convert surface liquid into vapour, causing cooling (Statement-I is true), and sublimation directly converts solid to gas (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mot-392-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Motion graph feature) with List-II (Physical interpretation):\nList-I:\n(A) Slope of distance–time graph\n(B) Slope of velocity–time graph\n(C) Area under velocity–time graph\n(D) Horizontal line parallel to time axis on a velocity–time graph\nList-II:\n(I) Acceleration\n(II) Uniform velocity (zero acceleration)\n(III) Speed\n(IV) Displacement",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall what slope and area represent on $s$-$t$ and $v$-$t$ graphs.",
+    "explanation": "Slope of distance–time gives speed (III); slope of velocity–time gives acceleration (I); area under velocity–time gives displacement (IV); and a flat $v$-$t$ line indicates constant velocity (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-snd-392-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Sound concept / device) with List-II (Property / Range):\nList-I:\n(A) Pitch of a sound\n(B) Loudness of a sound\n(C) SONAR\n(D) Human audible frequency range\nList-II:\n(I) Determined by wave amplitude\n(II) $20\\text{ Hz}$ to $20{,}000\\text{ Hz}$\n(III) Determined by wave frequency\n(IV) Uses ultrasonic waves ($> 20\\text{ kHz}$) to measure underwater depth",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect pitch to frequency, loudness to amplitude, and SONAR to ultrasound.",
+    "explanation": "Pitch depends on frequency (III); loudness depends on amplitude (I); SONAR uses ultrasonic waves (IV); and the human audible range is $20\\text{ Hz}$–$20{,}000\\text{ Hz}$ (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-soa-392-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Atomic concept / scientist) with List-II (Description / Discovery):\nList-I:\n(A) Isotopes\n(B) Isobars\n(C) J. Chadwick (1932)\n(D) Rutherford's $\\alpha$-particle scattering experiment\nList-II:\n(I) Atoms of different elements with different atomic numbers $Z$ but same mass number $A$\n(II) Led to the discovery of the positively charged atomic nucleus\n(III) Atoms of the same element with same atomic number $Z$ but different mass numbers $A$\n(IV) Discovered the neutral subatomic particle, neutron",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish isotopes (same $Z$) from isobars (same $A$) and match Chadwick and Rutherford.",
+    "explanation": "Isotopes have the same $Z$ and different $A$ (III); isobars have the same $A$ and different $Z$ (I); Chadwick discovered the neutron (IV); and Rutherford's gold-foil experiment revealed the atomic nucleus (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ful-392-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Case Study: A student mounts a living *Rhoeo* leaf peel in a concentrated (hypertonic) sugar solution and observes it under a compound microscope. What change will be observed in the plant cells?",
+    "options": [
+      "Water leaves the cells by exosmosis and the protoplasm shrinks away from the cell wall (plasmolysis)",
+      "Water enters the cells by endosmosis until the cells burst",
+      "There is no net movement of water across the plasma membrane",
+      "The cell wall dissolves completely in the sugar solution"
+    ],
+    "correctIndex": 0,
+    "hint": "In a hypertonic medium, water moves out of the cell from higher to lower water concentration.",
+    "explanation": "In a hypertonic sugar solution, water diffuses out of the plant cell by exosmosis, causing the living protoplast to shrink away from the rigid cell wall—a phenomenon known as plasmolysis.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-tis-392-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: Xylem transports water and minerals unidirectionally upward from roots to shoots, whereas phloem transports food bidirectionally from leaves to other parts of the plant.\nStatement-II: Tendons are fibrous connective tissues that join skeletal muscles to bones, whereas ligaments connect bone to bone with considerable elasticity.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall plant vascular tissue transport and animal dense connective tissues (tendon vs. ligament).",
+    "explanation": "Xylem conducts water/minerals upward while phloem translocates food in both directions (Statement-I is true), and tendons attach muscle to bone while ligaments attach bone to bone (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-we-392-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Physical quantity) with List-II (Formula / Equivalent):\nList-I:\n(A) Kinetic energy\n(B) Gravitational potential energy\n(C) Power\n(D) $1\\text{ kilowatt-hour}$ ($1\\text{ kWh}$)\nList-II:\n(I) $mgh$\n(II) $3.6 \\times 10^6\\text{ J}$\n(III) $\\frac{1}{2}mv^2$\n(IV) $\\frac{\\text{Work}}{\\text{Time}}$ (SI unit: Watt)",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match KE, PE, rate of doing work, and the commercial unit of electrical energy.",
+    "explanation": "Kinetic energy is $\\frac{1}{2}mv^2$ (III); potential energy is $mgh$ (I); power is work per unit time (IV); and $1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J}$ (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-cir-392-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Circle theorem) with List-II (Result):\nList-I:\n(A) Perpendicular drawn from the centre of a circle to a chord\n(B) Equal chords of a circle\n(C) Angle subtended by an arc at the centre\n(D) Sum of either pair of opposite angles of a cyclic quadrilateral\nList-II:\n(I) Are equidistant from the centre\n(II) $180^\\circ$\n(III) Bisects the chord\n(IV) Double the angle subtended by it at any point on the remaining part of the circle",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the four foundational Class 9 circle theorems.",
+    "explanation": "A perpendicular from the centre bisects a chord (III); equal chords are equidistant from the centre (I); central angle is twice the inscribed angle (IV); and opposite angles of a cyclic quadrilateral sum to $180^\\circ$ (II).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

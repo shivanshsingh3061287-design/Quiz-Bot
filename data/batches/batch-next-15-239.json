@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_chem_bpc_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which covalent linkage joins two monosaccharide units together in a disaccharide or polysaccharide?",
+    "options": [
+      "Peptide linkage",
+      "Glycosidic linkage",
+      "Phosphodiester linkage",
+      "Disulfide linkage"
+    ],
+    "correctIndex": 1,
+    "hint": "Proteins have peptide linkages, nucleic acids have phosphodiester linkages, and carbohydrates have this oxide linkage.",
+    "explanation": "Two monosaccharides are joined together by an oxide linkage formed by the loss of a water molecule; such a linkage between two monosaccharide units through an oxygen atom is called a glycosidic linkage.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 10 (Biomolecules)"
+  },
+  {
+    "id": "neet_chem_cb_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "According to Molecular Orbital Theory (MOT), what is the bond order of the $\\text{N}_2$ molecule?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$2.5$",
+      "$3$"
+    ],
+    "correctIndex": 3,
+    "hint": "$\\text{N}_2$ has $14$ electrons: $10$ in bonding molecular orbitals and $4$ in antibonding molecular orbitals.",
+    "explanation": "Using $\\text{Bond Order} = \\frac{N_b - N_a}{2}$, for $\\text{N}_2$ we have $N_b = 10$ and $N_a = 4$, giving $\\frac{10 - 4}{2} = 3$ (a triple bond).",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 4 (Chemical Bonding and Molecular Structure)"
+  },
+  {
+    "id": "neet_chem_ck_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which equation expresses the temperature dependence of the rate constant $k$ of a chemical reaction in terms of activation energy $E_a$?",
+    "options": [
+      "Nernst equation",
+      "Arrhenius equation",
+      "Henderson-Hasselbalch equation",
+      "van 't Hoff equation"
+    ],
+    "correctIndex": 1,
+    "hint": "It is written as $k = A e^{-E_a/(RT)}$.",
+    "explanation": "The Arrhenius equation, $k = A e^{-E_a/(RT)}$, relates the rate constant $k$ to absolute temperature $T$ and activation energy $E_a$.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 3 (Chemical Kinetics)"
+  },
+  {
+    "id": "neet_chem_ct_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the correct relationship between enthalpy change ($\\Delta H$) and internal energy change ($\\Delta U$) for a chemical reaction involving ideal gases at constant temperature $T$?",
+    "options": [
+      "$\\Delta H = \\Delta U - \\Delta n_g RT$",
+      "$\\Delta H = \\Delta U + \\Delta n_g RT$",
+      "$\\Delta H = \\Delta U \\cdot \\Delta n_g RT$",
+      "$\\Delta U = \\Delta H + \\Delta n_g RT$"
+    ],
+    "correctIndex": 1,
+    "hint": "Start from $H = U + pV$ and use $p\\Delta V = \\Delta n_g RT$.",
+    "explanation": "At constant temperature and pressure, $\\Delta H = \\Delta U + p\\Delta V = \\Delta U + \\Delta n_g RT$, where $\\Delta n_g$ is the change in number of moles of gaseous products minus gaseous reactants.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 5 (Thermodynamics)"
+  },
+  {
+    "id": "neet_chem_cc_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "According to Werner's theory of coordination compounds, what does the primary valency of a central metal atom/ion correspond to?",
+    "options": [
+      "Coordination number",
+      "Oxidation state",
+      "Magnetic moment",
+      "Denticity"
+    ],
+    "correctIndex": 1,
+    "hint": "Primary valencies are normally ionisable and satisfied by negative ions, whereas secondary valencies correspond to the coordination number.",
+    "explanation": "In Werner's theory, primary valencies are ionisable and correspond to the oxidation state of the central metal ion, while secondary valencies are non-ionisable and equal the coordination number.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 5 (Coordination Compounds)"
+  },
+  {
+    "id": "neet_chem_hon_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which oxidising agent converts a primary alcohol ($R\\text{CH}_2\\text{OH}$) directly into a carboxylic acid ($R\\text{COOH}$)?",
+    "options": [
+      "Pyridinium chlorochromate (PCC)",
+      "Acidified potassium permanganate ($\\text{KMnO}_4 / \\text{H}^+$)",
+      "Anhydrous $\\text{CrO}_3$",
+      "Heated copper at $573\\text{ K}$"
+    ],
+    "correctIndex": 1,
+    "hint": "PCC and heated $\\text{Cu}$ stop at the aldehyde stage, whereas strong oxidising agents oxidise further to the carboxylic acid.",
+    "explanation": "Strong oxidising agents such as acidified $\\text{KMnO}_4$ or Jones reagent oxidise primary alcohols directly to carboxylic acids, whereas PCC and $\\text{CrO}_3$ (anhydrous) stop at aldehydes.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 7 (Alcohols, Phenols and Ethers)"
+  },
+  {
+    "id": "neet_chem_ocph_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the IUPAC name of the alkene $\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_3$?",
+    "options": [
+      "But-1-ene",
+      "But-2-ene",
+      "2-Methylpropene",
+      "But-2-yne"
+    ],
+    "correctIndex": 1,
+    "hint": "The longest carbon chain has $4$ carbons, and the double bond starts at carbon $2$.",
+    "explanation": "Numbering the $4$-carbon chain from either end gives the double bond position $2$, so the IUPAC name is but-2-ene.",
+    "source": "NCERT Class 11 Chemistry, Part II, Ch. 9 (Hydrocarbons)"
+  },
+  {
+    "id": "neet_chem_ppdf_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the steady decrease in atomic and ionic radii from lanthanum to lutetium with increasing atomic number called?",
+    "options": [
+      "Inert pair effect",
+      "Lanthanoid contraction",
+      "Shielding effect",
+      "Diagonal relationship"
+    ],
+    "correctIndex": 1,
+    "hint": "It occurs due to the poor shielding of nuclear charge by $4f$ electrons.",
+    "explanation": "The overall decrease in atomic and ionic radii from lanthanum ($\\text{La}$) to lutetium ($\\text{Lu}$) due to imperfect shielding by $4f$ electrons is known as lanthanoid contraction.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 4 (The d- and f-Block Elements)"
+  },
+  {
+    "id": "neet_chem_re_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "By convention, what is the standard electrode potential ($E^\\circ$) assigned to the Standard Hydrogen Electrode (SHE) at $298\\text{ K}$?",
+    "options": [
+      "$-1.00\\text{ V}$",
+      "$0.00\\text{ V}$",
+      "$+0.34\\text{ V}$",
+      "$+1.00\\text{ V}$"
+    ],
+    "correctIndex": 1,
+    "hint": "SHE serves as the universal reference electrode against which all other half-cell potentials are measured.",
+    "explanation": "The Standard Hydrogen Electrode (SHE) is assigned a standard electrode potential of exactly $0.00\\text{ V}$ at all temperatures.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 2 (Electrochemistry)"
+  },
+  {
+    "id": "neet_chem_se_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which law states that at a constant temperature, the solubility of a gas in a liquid is directly proportional to the partial pressure of the gas present above the surface of the liquid?",
+    "options": [
+      "Raoult's law",
+      "Henry's law",
+      "Dalton's law",
+      "Boyle's law"
+    ],
+    "correctIndex": 1,
+    "hint": "Mathematically, $p = K_H x$, where $K_H$ is the constant named after this scientist.",
+    "explanation": "Henry's law states that the partial pressure of a gas in the vapour phase ($p$) is proportional to the mole fraction of the gas ($x$) in the solution: $p = K_H x$.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 1 (Solutions)"
+  },
+  {
+    "id": "neet_chem_sbcc_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the value of Avogadro's constant ($N_A$), representing the number of entities in $1\\text{ mole}$?",
+    "options": [
+      "$6.022 \\times 10^{20}\\text{ mol}^{-1}$",
+      "$6.022 \\times 10^{22}\\text{ mol}^{-1}$",
+      "$6.022 \\times 10^{23}\\text{ mol}^{-1}$",
+      "$1.602 \\times 10^{-19}\\text{ mol}^{-1}$"
+    ],
+    "correctIndex": 2,
+    "hint": "One mole always contains $6.022 \\times 10^{23}$ elementary entities.",
+    "explanation": "Avogadro's constant is $N_A = 6.022 \\times 10^{23}\\text{ mol}^{-1}$.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 1 (Some Basic Concepts of Chemistry)"
+  },
+  {
+    "id": "neet_chem_soa_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which quantum number defines the three-dimensional shape of an atomic orbital?",
+    "options": [
+      "Principal quantum number ($n$)",
+      "Azimuthal quantum number ($l$)",
+      "Magnetic orbital quantum number ($m_l$)",
+      "Electron spin quantum number ($m_s$)"
+    ],
+    "correctIndex": 1,
+    "hint": "For $l = 0$ ($s$-orbital) the shape is spherical; for $l = 1$ ($p$-orbital) it is dumbbell-shaped.",
+    "explanation": "The azimuthal (orbital angular momentum) quantum number $l$ determines the three-dimensional shape of an orbital ($s, p, d, f$).",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 2 (Structure of Atom)"
+  },
+  {
+    "id": "neet_phy_ce_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Kirchhoff's junction rule (first law), which states that the sum of currents entering a junction equals the sum of currents leaving it, is based on the conservation of:",
+    "options": [
+      "Energy",
+      "Momentum",
+      "Electric charge",
+      "Mass"
+    ],
+    "correctIndex": 2,
+    "hint": "No charge can accumulate at a circuit junction in steady state.",
+    "explanation": "Kirchhoff's junction rule follows from the conservation of electric charge, as charges neither accumulate nor vanish at a junction.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 3 (Current Electricity)"
+  },
+  {
+    "id": "neet_phy_dnan_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "According to Einstein's mass-energy equivalence relation, what is the energy $E$ equivalent to a mass $m$ (where $c$ is the speed of light in vacuum)?",
+    "options": [
+      "$E = \\frac{1}{2}mc^2$",
+      "$E = mc$",
+      "$E = mc^2$",
+      "$E = \\frac{m}{c^2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "This famous equation explains the binding energy of atomic nuclei.",
+    "explanation": "Einstein's mass-energy equivalence relation is $E = mc^2$, where $c \\approx 3 \\times 10^8\\text{ m/s}$ is the speed of light in vacuum.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 13 (Nuclei)"
+  },
+  {
+    "id": "neet_phy_emwo_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "For total internal reflection to take place when a ray of light travels from an optically denser medium to a rarer medium, the angle of incidence $i$ must be:",
+    "options": [
+      "Equal to $0^\\circ$",
+      "Less than the critical angle $i_c$",
+      "Equal to the critical angle $i_c$",
+      "Greater than the critical angle $i_c$"
+    ],
+    "correctIndex": 3,
+    "hint": "At $i = i_c$, the refracted ray grazes the interface ($r = 90^\\circ$).",
+    "explanation": "Total internal reflection occurs when light travels from a denser to a rarer medium and the angle of incidence exceeds the critical angle ($i > i_c$).",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 9 (Ray Optics and Optical Instruments)"
+  }
+]

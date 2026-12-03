@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9-sci-am-346-01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement-I: According to the law of constant proportions, in a pure sample of water ($\\text{H}_2\\text{O}$) from any source, hydrogen and oxygen are always present in a fixed mass ratio of $1 : 8$.\nStatement-II: Since the atomic mass of hydrogen is $1\\text{ u}$ and that of oxygen is $16\\text{ u}$, the mass ratio of $\\text{H} : \\text{O}$ in $\\text{H}_2\\text{O}$ is $(2 \\times 1) : 16 = 1 : 8$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Proust's law of definite/constant proportions and compute the mass of 2 H atoms to 1 O atom.",
+    "explanation": "A pure chemical compound always contains the same elements combined together in the same fixed proportion by mass (law of constant proportions). In $\\text{H}_2\\text{O}$, two hydrogen atoms ($2 \\times 1\\text{ u} = 2\\text{ u}$) combine with one oxygen atom ($16\\text{ u}$), giving a fixed mass ratio of $2 : 16 = 1 : 8$. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-flm-346-02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the physical situations/quantities in List I with the corresponding laws or units in List II:\n\nList I:\n(P) A passenger lurches forward when a moving bus stops suddenly\n(Q) A cricketer pulls his hands backward while catching a fast-moving ball\n(R) Recoil of a gun when a bullet is fired\n(S) SI unit of force ($1\\text{ N}$)\n\nList II:\n(1) Newton's third law of motion (action–reaction)\n(2) $1\\text{ kg m s}^{-2}$\n(3) Inertia of motion (Newton's first law)\n(4) Increasing impact time to reduce force (Newton's second law)",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $F = \\frac{\\Delta p}{\\Delta t}$ for catching a ball and action–reaction for gun recoil.",
+    "explanation": "- (P) Passenger lurching forward when a bus stops is due to inertia of motion (Newton's first law) $\\rightarrow$ (3).\n- (Q) Pulling hands backward increases the time $\\Delta t$, reducing the rate of change of momentum and force (Newton's second law) $\\rightarrow$ (4).\n- (R) Gun recoil illustrates equal and opposite action–reaction forces (Newton's third law) $\\rightarrow$ (1).\n- (S) $1\\text{ N} = 1\\text{ kg m s}^{-2}$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-fwsm-346-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding simple machines:\nStatement-I: An ideal simple machine can multiply force (achieving a mechanical advantage greater than $1$), but it cannot multiply work or energy.\nStatement-II: By conservation of energy, in an ideal frictionless machine, work output equals work input ($F_{\\text{load}} \\cdot d_{\\text{load}} = F_{\\text{effort}} \\cdot d_{\\text{effort}}$), so reducing the effort requires moving it through a proportionately larger distance.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the principle of a lever/pulley: Mechanical Advantage $\\times$ distance ratio and conservation of work.",
+    "explanation": "No machine can create energy; in an ideal frictionless machine, $\\text{Work Output} = \\text{Work Input}$. If a machine multiplies force ($F_{\\text{load}} > F_{\\text{effort}}$), the effort must move through a correspondingly larger distance ($d_{\\text{effort}} > d_{\\text{load}}$). Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-grav-346-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: A metal block weighs $60\\text{ N}$ on the surface of the Earth, where $g_E = 10\\text{ m/s}^2$. An astronaut takes this same block to the Moon, where the acceleration due to gravity is $g_M = \\frac{1}{6}g_E$. What are the mass and weight of the block on the Moon?",
+    "options": [
+      "Mass $= 6\\text{ kg}$, Weight $= 10\\text{ N}$",
+      "Mass $= 1\\text{ kg}$, Weight $= 10\\text{ N}$",
+      "Mass $= 6\\text{ kg}$, Weight $= 60\\text{ N}$",
+      "Mass $= 60\\text{ kg}$, Weight $= 10\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Mass remains constant everywhere, whereas weight $W = mg$ changes with $g$.",
+    "explanation": "- Mass on Earth (and everywhere else): $m = \\frac{W_E}{g_E} = \\frac{60}{10} = 6\\text{ kg}$.\n- Weight on the Moon: $W_M = m g_M = 6 \\times \\frac{10}{6} = 10\\text{ N}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-ifr-346-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Growing two or more crops simultaneously on the same field in a definite row pattern (such as soyabean and maize) is called inter-cropping.\nReason (R): Inter-cropping ensures maximum utilisation of supplied nutrients and prevents pests and diseases from spreading to all the plants belonging to one crop in a field.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish inter-cropping (definite row pattern, different nutrient requirements) from mixed cropping.",
+    "explanation": "Inter-cropping involves growing two or more crops simultaneously on the same field in a definite row pattern (e.g., soyabean + maize, or finger millet + cowpea). Crops with different nutrient requirements are chosen so nutrients are maximally utilised, and pests/diseases cannot easily spread across all plants of one crop. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-mpn-346-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: Two identical wet cotton cloths are hung to dry: Cloth A is placed outdoors on a windy, sunny afternoon ($38^\\circ\\text{C}$, low humidity), while Cloth B is placed in a closed, humid room ($25^\\circ\\text{C}$, still air). Which cloth dries faster and why?",
+    "options": [
+      "Cloth A dries faster due to higher temperature, higher wind speed, and lower humidity",
+      "Cloth B dries faster because higher humidity accelerates evaporation",
+      "Both dry at the exact same rate because their surface areas are equal",
+      "Cloth A dries slower because wind cools the water molecules below freezing"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the four factors that affect the rate of evaporation: surface area, temperature, humidity, and wind speed.",
+    "explanation": "Evaporation increases with higher temperature (more particles gain kinetic energy to escape), higher wind speed (water vapour is carried away rapidly), and lower humidity (surrounding air can hold more water vapour). Since surface area is identical, Cloth A dries much faster.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-mot-346-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): An object moving in a circular path with constant speed is in accelerated motion.\nReason (R): Velocity is a vector quantity; even when speed remains constant, the direction of velocity changes continuously along the circular path.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Acceleration occurs whenever velocity changes—either in magnitude, in direction, or both.",
+    "explanation": "In uniform circular motion, the magnitude of velocity (speed) is constant, but its direction changes continuously at every point along the circle. Since velocity changes, the motion is accelerated. Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-snd-346-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match the acoustic terms in List I with their descriptions in List II:\n\nList I:\n(P) Pitch\n(Q) Loudness\n(R) Reverberation\n(S) SONAR\n\nList II:\n(1) Persistence of sound in a large hall due to repeated reflections\n(2) Determined primarily by the amplitude of the sound wave\n(3) Uses ultrasonic waves to measure sea depth and locate underwater objects\n(4) Determined by the frequency of the sound wave",
+    "options": [
+      "P-4, Q-2, R-1, S-3",
+      "P-2, Q-4, R-1, S-3",
+      "P-4, Q-1, R-2, S-3",
+      "P-4, Q-2, R-3, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Higher frequency means higher pitch; larger amplitude means louder sound.",
+    "explanation": "- (P) Pitch depends on the frequency of vibration $\\rightarrow$ (4).\n- (Q) Loudness depends on the amplitude of the sound wave $\\rightarrow$ (2).\n- (R) Reverberation is the persistence of sound caused by repeated reflections $\\rightarrow$ (1).\n- (S) SONAR (Sound Navigation And Ranging) uses ultrasonic waves underwater $\\rightarrow$ (3).\nHence P-4, Q-2, R-1, S-3.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-atom-346-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the atomic concepts in List I with their correct descriptions/values in List II:\n\nList I:\n(P) Isotopes\n(Q) Isobars\n(R) Valency of Oxygen ($Z = 8$)\n(S) Maximum electrons in the $M$-shell ($n = 3$)\n\nList II:\n(1) $18$ (from $2n^2$)\n(2) Different elements with the same mass number $A$ but different atomic numbers $Z$ (e.g., ${}_{18}^{40}\\text{Ar},\\ {}_{20}^{40}\\text{Ca}$)\n(3) $2$ (electronic configuration $2, 6$)\n(4) Same element with the same atomic number $Z$ but different mass numbers $A$ (e.g., ${}_{6}^{12}\\text{C},\\ {}_{6}^{14}\\text{C}$)",
+    "options": [
+      "P-4, Q-2, R-3, S-1",
+      "P-2, Q-4, R-3, S-1",
+      "P-4, Q-2, R-1, S-3",
+      "P-4, Q-3, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Isotopes have the same $Z$; isobars have the same $A$.",
+    "explanation": "- (P) Isotopes: same $Z$, different $A$ $\\rightarrow$ (4).\n- (Q) Isobars: same $A$, different $Z$ $\\rightarrow$ (2).\n- (R) Oxygen ($Z = 8$, config $2, 6$) needs $8 - 6 = 2$ electrons to complete its octet, so valency $= 2$ $\\rightarrow$ (3).\n- (S) $M$-shell ($n = 3$): maximum electrons $= 2(3)^2 = 18$ $\\rightarrow$ (1).\nHence P-4, Q-2, R-3, S-1.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-cell-346-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: Living plant cells (such as *Rhoeo* leaf peel cells) are placed separately into Solution A (pure distilled water, hypotonic) and Solution C (concentrated $10\\%$ sugar solution, hypertonic). What happens to the plant cells in Solution A and Solution C, respectively?",
+    "options": [
+      "In Solution A, cells swell and become turgid; in Solution C, cells shrink away from the cell wall (plasmolysis)",
+      "In Solution A, cells undergo plasmolysis; in Solution C, cells swell and burst",
+      "In Solution A, cells remain unchanged; in Solution C, cells swell",
+      "In both solutions, the plant cells burst immediately"
+    ],
+    "correctIndex": 0,
+    "hint": "Water moves by osmosis from a region of higher water concentration to lower water concentration.",
+    "explanation": "- In Solution A (hypotonic), water enters the plant cell by endosmosis; the cell swells and builds up turgor pressure against the rigid cell wall without bursting.\n- In Solution C (hypertonic), water leaves the cell by exosmosis, causing the protoplasm to shrink away from the cell wall—a phenomenon called plasmolysis.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-tis-346-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Xylem and phloem are classified as complex permanent tissues in plants.\nReason (R): Both xylem and phloem consist of more than one type of cells that coordinate together to perform a common function of conduction.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare simple permanent tissues (one cell type) with complex permanent tissues (multiple cell types).",
+    "explanation": "Unlike simple permanent tissues (parenchyma, collenchyma, sclerenchyma) made of one type of cells, complex tissues are made of more than one type of cells working as a single functional unit. Xylem (tracheids, vessels, xylem parenchyma, xylem fibres) and phloem (sieve tubes, companion cells, phloem fibres, phloem parenchyma) are therefore complex permanent tissues. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-sci-we-346-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A household uses an electric geyser rated at $2000\\text{ W}$ for $30$ minutes every day during the month of April ($30$ days). How many commercial units ($\\text{kWh}$) of electrical energy are consumed in April, and what is the cost at ₹$6$ per unit?",
+    "options": [
+      "30 units; ₹180",
+      "60 units; ₹360",
+      "15 units; ₹90",
+      "300 units; ₹1800"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $2000\\text{ W}$ to $2\\text{ kW}$ and $30$ minutes to $0.5\\text{ hours}$, then multiply by $30$ days.",
+    "explanation": "- Power $= 2000\\text{ W} = 2\\text{ kW}$; daily time $= 30\\text{ min} = 0.5\\text{ h}$.\n- Daily energy $= 2\\text{ kW} \\times 0.5\\text{ h} = 1\\text{ kWh}$ ($1$ unit).\n- Total energy in April ($30$ days) $= 1 \\times 30 = 30\\text{ kWh}$ ($30$ units).\n- Total cost $= 30 \\times ₹6 = ₹180$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-circ-346-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): If a chord $AB$ of a circle subtends an angle of $80^\\circ$ at the centre $O$, then the angle subtended by the minor arc $AB$ at any point $P$ on the major arc is $40^\\circ$.\nReason (R): The angle subtended by an arc at the centre of a circle is double the angle subtended by it at any point on the remaining part of the circle.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the central angle theorem: $\\angle AOB = 2\\angle APB$.",
+    "explanation": "By the central angle theorem (Reason R), $\\angle APB = \\frac{1}{2}\\angle AOB = \\frac{1}{2}(80^\\circ) = 40^\\circ$. Thus both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-cg-346-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the Cartesian plane:\nStatement-I: The point $(-4, 3)$ lies in Quadrant II, while the point $(0, -5)$ lies on the negative $y$-axis.\nStatement-II: Points with $x < 0$ and $y > 0$ lie in Quadrant II, and any point whose abscissa is $0$ lies on the $y$-axis.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the signs of $(x, y)$ in the four quadrants and the condition for a point to lie on an axis.",
+    "explanation": "In $(-4, 3)$, $x = -4 < 0$ and $y = 3 > 0$, placing it in Quadrant II. In $(0, -5)$, the abscissa $x = 0$ and ordinate $y = -5 < 0$, placing it on the negative $y$-axis. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-hf-346-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The area of a triangle with side lengths $13\\text{ cm}$, $14\\text{ cm}$, and $15\\text{ cm}$ is $84\\text{ cm}^2$.\nStatement-II: Using Heron's formula, the semi-perimeter is $s = \\frac{13 + 14 + 15}{2} = 21\\text{ cm}$, and $\\text{Area} = \\sqrt{21(21 - 13)(21 - 14)(21 - 15)} = \\sqrt{21 \\times 8 \\times 7 \\times 6} = 84\\text{ cm}^2$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Factor $21 \\times 8 \\times 7 \\times 6 = (3 \\times 7) \\times 2^3 \\times 7 \\times (2 \\times 3)$ to verify the square root.",
+    "explanation": "With $a = 13$, $b = 14$, $c = 15$, $s = \\frac{13+14+15}{2} = 21\\text{ cm}$.\n$\\text{Area} = \\sqrt{21 \\times 8 \\times 7 \\times 6} = \\sqrt{(3 \\times 7) \\times 8 \\times 7 \\times (2 \\times 3)} = \\sqrt{16 \\times 9 \\times 49} = 4 \\times 3 \\times 7 = 84\\text{ cm}^2$.\nBoth statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

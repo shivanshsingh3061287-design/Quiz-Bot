@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-chem-hc-351-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): Addition of $\\text{HBr}$ to propene ($\\text{CH}_3\\text{CH}=\\text{CH}_2$) in the presence of benzoyl peroxide yields 1-bromopropane as the major product.\nReason (R): In the presence of peroxides, the reaction proceeds via a free-radical chain mechanism in which the $\\text{Br}^\\bullet$ radical adds to the terminal carbon to generate the more stable secondary carbon free radical intermediate.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Kharasch / peroxide effect (anti-Markovnikov addition of HBr).",
+    "explanation": "In the presence of organic peroxides, $\\text{HBr}$ adds to unsymmetrical alkenes via a free-radical mechanism. The bromine radical ($\\text{Br}^\\bullet$) attacks the less substituted terminal carbon of propene to form the more stable $2^\\circ$ free radical ($\\text{CH}_3\\dot{\\text{C}}\\text{H}-\\text{CH}_2\\text{Br}$), which then abstracts $\\text{H}^\\bullet$ from $\\text{HBr}$ to give 1-bromopropane as the major product. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-och-351-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the named reactions in List I with their characteristic organic products in List II:\n\nList I:\n(P) Finkelstein reaction ($\\text{R}-\\text{X} + \\text{NaI}$ in dry acetone)\n(Q) Swarts reaction ($\\text{CH}_3\\text{Br} + \\text{AgF}$)\n(R) Wurtz reaction ($2\\text{R}-\\text{X} + 2\\text{Na}$ in dry ether)\n(S) Sandmeyer reaction ($\\text{ArN}_2^+\\text{Cl}^- + \\text{CuCl}/\\text{HCl}$)\n\nList II:\n(1) Symmetrical higher alkane ($\\text{R}-\\text{R}$)\n(2) Chlorobenzene ($\\text{Ar}-\\text{Cl}$)\n(3) Alkyl iodide ($\\text{R}-\\text{I}$)\n(4) Alkyl fluoride ($\\text{CH}_3\\text{F}$)",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-4, R-2, S-1",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Finkelstein prepares alkyl iodides; Swarts prepares alkyl fluorides.",
+    "explanation": "- (P) Finkelstein reaction: halogen exchange in dry acetone gives alkyl iodides $\\rightarrow$ (3).\n- (Q) Swarts reaction: fluorination using metallic fluorides like $\\text{AgF}$ gives alkyl fluorides $\\rightarrow$ (4).\n- (R) Wurtz reaction: coupling of alkyl halides with $\\text{Na}$ in dry ether gives symmetrical alkanes $\\rightarrow$ (1).\n- (S) Sandmeyer reaction: converts diazonium salts to aryl halides $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-onoc-351-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Identify the final major organic product $C$ in the following reaction sequence:\n$\\text{C}_6\\text{H}_5\\text{NO}_2 \\xrightarrow{\\text{Sn}/\\text{HCl}} A \\xrightarrow{\\text{NaNO}_2 + \\text{HCl},\\ 273\\text{--}278\\text{ K}} B \\xrightarrow{\\text{H}_3\\text{PO}_2 + \\text{H}_2\\text{O}} C$",
+    "options": [
+      "Benzene",
+      "Phenol",
+      "Chlorobenzene",
+      "Benzoic acid"
+    ],
+    "correctIndex": 0,
+    "hint": "Step 1 reduces nitrobenzene to aniline; Step 2 diazotises it; Step 3 uses hypophosphorous acid to replace the diazonium group.",
+    "explanation": "- Step 1: Nitrobenzene is reduced by $\\text{Sn}/\\text{HCl}$ to aniline ($A = \\text{C}_6\\text{H}_5\\text{NH}_2$).\n- Step 2: Diazotisation at $273\\text{--}278\\text{ K}$ gives benzenediazonium chloride ($B = \\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$).\n- Step 3: Reduction with $\\text{H}_3\\text{PO}_2 + \\text{H}_2\\text{O}$ replaces $-\\text{N}_2^+$ with $-\\text{H}$, yielding **benzene** ($C = \\text{C}_6\\text{H}_6$).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-pblock-351-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "According to VSEPR theory, how many lone pairs are present on the central xenon atom in $\\text{XeF}_4$ and what is its molecular geometry?",
+    "options": [
+      "$2$ lone pairs; square planar",
+      "$1$ lone pair; see-saw",
+      "$2$ lone pairs; tetrahedral",
+      "$3$ lone pairs; linear"
+    ],
+    "correctIndex": 0,
+    "hint": "Xenon has $8$ valence electrons; subtract $4$ electrons used in four $\\text{Xe}-\\text{F}$ single bonds.",
+    "explanation": "In $\\text{XeF}_4$, $\\text{Xe}$ ($8$ valence electrons) forms $4$ single bonds with fluorine, leaving $4$ non-bonding electrons ($2$ lone pairs). With steric number $4 + 2 = 6$ ($sp^3d^2$ hybridisation), the two lone pairs occupy opposite axial positions, giving a **square planar** molecular geometry.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-pboc-351-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 105,
+    "question": "Case Study: In a Kjeldahl's estimation of nitrogen, the ammonia evolved from $0.50\\text{ g}$ of an organic compound is absorbed in $50\\text{ mL}$ of $0.5\\text{ M }\\text{H}_2\\text{SO}_4$. The residual acid requires $60\\text{ mL}$ of $0.5\\text{ M NaOH}$ for complete neutralisation. Calculate the percentage of nitrogen in the compound.",
+    "options": [
+      "$56\\%$",
+      "$28\\%$",
+      "$42\\%$",
+      "$63\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find milliequivalents of $\\text{H}^+$ initially taken ($50 \\times 0.5 \\times 2$), subtract milliequivalents of $\\text{NaOH}$ ($60 \\times 0.5$), and convert mmol of $\\text{N}$ to mass.",
+    "explanation": "- Total $\\text{H}^+$ taken $= 50 \\times 0.5 \\times 2 = 50\\text{ meq}$.\n- Residual acid neutralised by $\\text{NaOH} = 60 \\times 0.5 = 30\\text{ meq}$.\n- Acid neutralised by $\\text{NH}_3 = 50 - 30 = 20\\text{ meq} \\implies 20\\text{ mmol}$ of $\\text{NH}_3 = 20\\text{ mmol}$ of $\\text{N}$.\n- Mass of $\\text{N} = 20 \\times 10^{-3} \\times 14 = 0.28\\text{ g}$.\n- Percentage of $\\text{N} = \\frac{0.28}{0.50} \\times 100\\% = 56\\%$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-re-351-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given the standard reduction potentials at $298\\text{ K}$:\n$E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0.80\\text{ V}$, $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0.34\\text{ V}$, $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0.44\\text{ V}$, $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$.\nWhich metal among the following is the strongest reducing agent?",
+    "options": [
+      "$\\text{Zn}$",
+      "$\\text{Fe}$",
+      "$\\text{Cu}$",
+      "$\\text{Ag}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The strongest reducing agent is most easily oxidised, corresponding to the most negative standard reduction potential.",
+    "explanation": "A lower (more negative) standard reduction potential means greater tendency to lose electrons (be oxidised) and act as a reducing agent. Since $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$ is the most negative, $\\text{Zn}$ is the strongest reducing agent.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-sol-351-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Calculate the freezing point of an aqueous solution containing $6.0\\text{ g}$ of urea (molar mass $= 60\\text{ g mol}^{-1}$) dissolved in $200\\text{ g}$ of water. ($K_f$ for water $= 1.86\\text{ K kg mol}^{-1}$, freezing point of pure water $= 273.15\\text{ K}$).",
+    "options": [
+      "$272.22\\text{ K}$",
+      "$271.29\\text{ K}$",
+      "$274.08\\text{ K}$",
+      "$272.68\\text{ K}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute molality $m$, then $\\Delta T_f = K_f m$, and subtract from $273.15\\text{ K}$.",
+    "explanation": "- Moles of urea $= \\frac{6.0}{60} = 0.1\\text{ mol}$.\n- Molality $m = \\frac{0.1}{0.200\\text{ kg}} = 0.5\\text{ mol kg}^{-1}$.\n- $\\Delta T_f = K_f \\cdot m = 1.86 \\times 0.5 = 0.93\\text{ K}$.\n- Freezing point of solution $= 273.15 - 0.93 = 272.22\\text{ K}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-sbcc-351-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding concentration terms:\nStatement-I: Molarity ($M$) of a solution depends on temperature, whereas molality ($m$) and mole fraction ($x$) are independent of temperature.\nStatement-II: Molarity is defined per unit volume of solution (which changes with thermal expansion), whereas molality and mole fraction depend only on masses and moles.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check which concentration terms contain volume in their denominator.",
+    "explanation": "Volume changes with temperature due to thermal expansion, making volume-based terms like molarity temperature-dependent. Mass and number of moles do not vary with temperature, so molality and mole fraction are temperature-independent. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-thermo-351-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: For a chemical reaction at $300\\text{ K}$, the standard enthalpy change is $\\Delta H^\\circ = -40\\text{ kJ mol}^{-1}$ and the standard entropy change is $\\Delta S^\\circ = -100\\text{ J K}^{-1}\\text{ mol}^{-1}$. Calculate $\\Delta G^\\circ$ at $300\\text{ K}$ and determine whether the reaction is spontaneous under standard conditions.",
+    "options": [
+      "$\\Delta G^\\circ = -10\\text{ kJ mol}^{-1}$; spontaneous",
+      "$\\Delta G^\\circ = +10\\text{ kJ mol}^{-1}$; non-spontaneous",
+      "$\\Delta G^\\circ = -70\\text{ kJ mol}^{-1}$; spontaneous",
+      "$\\Delta G^\\circ = -30\\text{ kJ mol}^{-1}$; spontaneous"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $\\Delta S^\\circ$ to $\\text{kJ K}^{-1}\\text{ mol}^{-1}$ before applying $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$.",
+    "explanation": "- $\\Delta S^\\circ = -100\\text{ J K}^{-1}\\text{ mol}^{-1} = -0.10\\text{ kJ K}^{-1}\\text{ mol}^{-1}$.\n- $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ = -40 - (300)(-0.10) = -40 + 30 = -10\\text{ kJ mol}^{-1}$.\n- Since $\\Delta G^\\circ < 0$, the process is spontaneous at $300\\text{ K}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-bt-351-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements for the binomial expansion of $\\left(x^2 + \\frac{1}{x}\\right)^{11}$:\nStatement-I: The coefficient of $x^7$ in the expansion is $330$.\nStatement-II: The general term is $T_{r+1} = \\binom{11}{r}x^{22 - 3r}$, so the $x^7$ term occurs at $r = 5$ with coefficient $\\binom{11}{5} = 462$.\nChoose the correct option:",
+    "options": [
+      "Statement-I is false, but Statement-II is true",
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false"
+    ],
+    "correctIndex": 0,
+    "hint": "Set the exponent $22 - 3r = 7$ and carefully compute $\\binom{11}{5}$.",
+    "explanation": "The general term is $T_{r+1} = \\binom{11}{r}(x^2)^{11-r}(x^{-1})^r = \\binom{11}{r}x^{22 - 3r}$. Setting $22 - 3r = 7$ gives $r = 5$, and $\\binom{11}{5} = \\frac{11 \\times 10 \\times 9 \\times 8 \\times 7}{120} = 462$ (not $330$, which is $\\binom{11}{4}$). Thus Statement-I is false, and Statement-II is true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-cnqe-351-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match each complex number in List I with its principal argument $\\text{Arg}(z) \\in (-\\pi, \\pi]$ in List II:\n\nList I:\n(P) $1 + i\\sqrt{3}$\n(Q) $-1 + i\\sqrt{3}$\n(R) $-1 - i$\n(S) $-5$\n\nList II:\n(1) $\\pi$\n(2) $-\\frac{3\\pi}{4}$\n(3) $\\frac{\\pi}{3}$\n(4) $\\frac{2\\pi}{3}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-4, Q-3, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-3, Q-2, R-4, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Determine the quadrant of each complex number before computing its principal argument in $(-\\pi, \\pi]$.",
+    "explanation": "- (P) $1 + i\\sqrt{3}$ (Quadrant I): $\\text{Arg} = \\tan^{-1}(\\sqrt{3}) = \\frac{\\pi}{3}$ $\\rightarrow$ (3).\n- (Q) $-1 + i\\sqrt{3}$ (Quadrant II): $\\text{Arg} = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$ $\\rightarrow$ (4).\n- (R) $-1 - i$ (Quadrant III): $\\text{Arg} = -\\left(\\pi - \\frac{\\pi}{4}\\right) = -\\frac{3\\pi}{4}$ $\\rightarrow$ (2).\n- (S) $-5$ (negative real axis): $\\text{Arg} = \\pi$ $\\rightarrow$ (1).\nHence P-3, Q-4, R-2, S-1.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-cg-351-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The circle $x^2 + y^2 - 6x + 4y - 12 = 0$ has its centre at $(3, -2)$ and radius $5$.\nReason (R): For the general circle $x^2 + y^2 + 2gx + 2fy + c = 0$, the centre is $(-g, -f)$ and the radius is $\\sqrt{g^2 + f^2 - c}$ (for $g^2 + f^2 - c > 0$).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Match $2g = -6$, $2f = 4$, and $c = -12$.",
+    "explanation": "Comparing with $x^2 + y^2 + 2gx + 2fy + c = 0$, we have $g = -3$, $f = 2$, $c = -12$. Thus the centre is $(-g, -f) = (3, -2)$ and radius is $\\sqrt{(-3)^2 + 2^2 - (-12)} = \\sqrt{25} = 5$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-di-351-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Evaluate the definite integral $I = \\int_{-1}^1 \\left(|x| + x^3\\cos x\\right)\\,dx$.",
+    "options": [
+      "$1$",
+      "$0$",
+      "$2$",
+      "$\\frac{1}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split the integral into even ($|x|$) and odd ($x^3\\cos x$) parts over the symmetric interval $[-1, 1]$.",
+    "explanation": "Over the symmetric interval $[-1, 1]$:\n- $x^3\\cos x$ is an odd function ($f(-x) = -f(x)$), so $\\int_{-1}^1 x^3\\cos x\\,dx = 0$.\n- $|x|$ is an even function, so $\\int_{-1}^1 |x|\\,dx = 2\\int_0^1 x\\,dx = 2\\left[\\frac{x^2}{2}\\right]_0^1 = 1$.\nHence $I = 1 + 0 = 1$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-de-351-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for the differential equation $x\\frac{dy}{dx} + 2y = x^2$ ($x > 0$):\nStatement-I: The integrating factor (IF) of this linear differential equation is $x^2$.\nStatement-II: Dividing by $x$ puts the equation in the standard form $\\frac{dy}{dx} + \\left(\\frac{2}{x}\\right)y = x$, giving $\\text{IF} = e^{\\int \\frac{2}{x}\\,dx} = e^{2\\ln x} = x^2$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Always normalise the coefficient of $\\frac{dy}{dx}$ to $1$ before computing $e^{\\int P(x)\\,dx}$.",
+    "explanation": "Dividing $x\\frac{dy}{dx} + 2y = x^2$ by $x > 0$ gives $\\frac{dy}{dx} + \\frac{2}{x}y = x$, so $P(x) = \\frac{2}{x}$. Then $\\text{IF} = e^{\\int \\frac{2}{x}\\,dx} = e^{2\\ln x} = x^2$. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-ic-351-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Find the area of the bounded region enclosed between the parabola $y = x^2$ and the straight line $y = x + 2$.",
+    "options": [
+      "$\\frac{9}{2}$ sq. units",
+      "$\\frac{7}{2}$ sq. units",
+      "$\\frac{11}{3}$ sq. units",
+      "$6$ sq. units"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the points of intersection by solving $x^2 = x + 2$, then integrate $(x + 2) - x^2$ between those limits.",
+    "explanation": "Solving $x^2 = x + 2 \\implies x^2 - x - 2 = 0 \\implies (x - 2)(x + 1) = 0$, so the curves intersect at $x = -1$ and $x = 2$.\nOn $[-1, 2]$, the line $y = x + 2$ lies above $y = x^2$:\n$\\text{Area} = \\int_{-1}^2 (x + 2 - x^2)\\,dx = \\left[\\frac{x^2}{2} + 2x - \\frac{x^3}{3}\\right]_{-1}^2 = \\left(2 + 4 - \\frac{8}{3}\\right) - \\left(\\frac{1}{2} - 2 + \\frac{1}{3}\\right) = \\frac{10}{3} + \\frac{7}{6} = \\frac{27}{6} = \\frac{9}{2}$ sq. units.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_p_emwo_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the SI unit of the power of a lens, defined as $P = \\frac{1}{f(\\text{in m})}$?",
+    "options": [
+      "Watt ($\\text{W}$)",
+      "Dioptre ($\\text{D}$)",
+      "Candela ($\\text{cd}$)",
+      "Hertz ($\\text{Hz}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "$1$ unit equals $1\\text{ m}^{-1}$.",
+    "explanation": "The SI unit of the power of a lens is the dioptre ($\\text{D}$), where $1\\text{ D} = 1\\text{ m}^{-1}$. A converging (convex) lens has positive power and a diverging (concave) lens has negative power.",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_ed_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which basic digital logic gate produces a HIGH (`1`) output if and only if ALL of its inputs are HIGH (`1`)?",
+    "options": [
+      "OR gate",
+      "AND gate",
+      "NAND gate",
+      "NOT gate"
+    ],
+    "correctIndex": 1,
+    "hint": "Its Boolean expression is $Y = A \\cdot B$.",
+    "explanation": "An AND gate outputs `1` (HIGH) only when all of its inputs are `1` (HIGH); otherwise, its output is `0` (LOW).",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_es_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "According to Gauss's Law in electrostatics, the total electric flux $\\Phi_E$ through any closed Gaussian surface in vacuum is equal to:",
+    "options": [
+      "$q_{\\text{enclosed}} \\cdot \\varepsilon_0$",
+      "$\\frac{q_{\\text{enclosed}}}{\\varepsilon_0}$",
+      "$\\frac{\\varepsilon_0}{q_{\\text{enclosed}}}$",
+      "$0$ always"
+    ],
+    "correctIndex": 1,
+    "hint": "Electric flux depends only on the net charge enclosed inside the closed surface.",
+    "explanation": "Gauss's Law states that the electric flux through any closed surface is $\\Phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\frac{q_{\\text{enclosed}}}{\\varepsilon_0}$.",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_emi_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which physical quantity remains unchanged when an alternating current passes through an ideal step-up transformer?",
+    "options": [
+      "Voltage",
+      "Current",
+      "Frequency",
+      "Turns ratio"
+    ],
+    "correctIndex": 2,
+    "hint": "A transformer steps voltage up or down by mutual induction at the same rate of alternation.",
+    "explanation": "In a step-up transformer, voltage increases and current decreases proportionally (so $V_p I_p = V_s I_s$ in an ideal transformer), while the frequency of the AC supply remains completely unchanged.",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_gr_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Kepler's Second Law (Law of Areas), which states that the radius vector from the Sun to a planet sweeps out equal areas in equal intervals of time, is a direct consequence of the conservation of:",
+    "options": [
+      "Linear momentum",
+      "Angular momentum",
+      "Kinetic energy",
+      "Potential energy"
+    ],
+    "correctIndex": 1,
+    "hint": "Gravitational force is a central force, so the net external torque about the Sun is zero.",
+    "explanation": "Since the gravitational force acts along the line joining the planet and the Sun, the torque $\\vec{\\tau} = \\vec{r} \\times \\vec{F} = \\vec{0}$. Therefore, angular momentum $\\vec{L}$ is conserved, and areal velocity $\\frac{dA}{dt} = \\frac{L}{2m}$ remains constant.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_lm_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A passenger standing in a stationary bus tends to fall backward when the bus suddenly starts moving forward. This is explained by:",
+    "options": [
+      "Inertia of motion",
+      "Inertia of rest",
+      "Newton's Third Law",
+      "Conservation of mechanical energy"
+    ],
+    "correctIndex": 1,
+    "hint": "The lower part of the body moves with the bus, while the upper part tends to remain in its initial state.",
+    "explanation": "Due to inertia of rest (Newton's First Law), the upper part of the passenger's body tends to remain at rest while the feet move forward with the bus, causing the passenger to fall backward.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_mecm_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the magnetic force acting on a stationary electric charge $q$ placed in a uniform magnetic field $\\vec{B}$?",
+    "options": [
+      "$qB$",
+      "$qvB$",
+      "$0$",
+      "$\\frac{q}{B}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ with $v = 0$.",
+    "explanation": "A magnetic field exerts force only on moving charges ($F = qvB\\sin\\theta$). Since the charge is stationary ($v = 0$), the magnetic force is $0$.",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_mspr_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "If the net external torque acting on a system of particles is zero, which physical quantity of the system remains conserved?",
+    "options": [
+      "Linear momentum",
+      "Total angular momentum",
+      "Rotational kinetic energy",
+      "Angular acceleration"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the rotational analogue of Newton's Second Law: $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$.",
+    "explanation": "Since $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$, when $\\vec{\\tau}_{\\text{ext}} = \\vec{0}$, $\\frac{d\\vec{L}}{dt} = \\vec{0}$, meaning the total angular momentum $\\vec{L}$ of the system is conserved.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_ow_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "When a sound wave travels from air into water, which of the following characteristics of the wave remains unchanged?",
+    "options": [
+      "Speed",
+      "Wavelength",
+      "Frequency",
+      "Intensity"
+    ],
+    "correctIndex": 2,
+    "hint": "This property depends solely on the vibrating source, not on the medium.",
+    "explanation": "When a wave passes from one medium to another, its speed and wavelength change, whereas its frequency—which is determined solely by the source—remains unchanged.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_pbm_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Small liquid drops (such as raindrops) tend to acquire a spherical shape primarily due to:",
+    "options": [
+      "Atmospheric pressure",
+      "Viscosity",
+      "Surface tension",
+      "Buoyant force"
+    ],
+    "correctIndex": 2,
+    "hint": "For a given volume, a sphere has the minimum surface area.",
+    "explanation": "Due to surface tension, a liquid tends to minimise its surface free energy by acquiring the smallest possible surface area for a given volume—which is a sphere.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_tkt_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In an isothermal process undergone by an ideal gas, which quantity remains constant?",
+    "options": [
+      "Pressure",
+      "Volume",
+      "Temperature (and internal energy)",
+      "Entropy"
+    ],
+    "correctIndex": 2,
+    "hint": "The prefix 'iso-' means equal, and 'thermal' refers to temperature.",
+    "explanation": "An isothermal process occurs at constant temperature ($T = \\text{constant}$). Since the internal energy $U$ of an ideal gas depends only on temperature, $\\Delta U = 0$ as well.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_wep_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the work done by the centripetal force on a body moving in a uniform circular path?",
+    "options": [
+      "Positive and constant",
+      "Negative",
+      "Zero",
+      "Equal to $\\frac{mv^2}{r}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The centripetal force is directed towards the centre, perpendicular to the instantaneous tangential displacement.",
+    "explanation": "In uniform circular motion, the centripetal force is always perpendicular ($\\theta = 90^\\circ$) to the instantaneous velocity/displacement. Thus, $W = \\vec{F} \\cdot d\\vec{r} = F\\,dr\\cos 90^\\circ = 0$.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "ssc_eng_apdi_01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Select the correct passive form of the sentence: \"The chef cooked a delicious meal.\"",
+    "options": [
+      "A delicious meal is cooked by the chef.",
+      "A delicious meal was cooked by the chef.",
+      "A delicious meal has been cooked by the chef.",
+      "A delicious meal was being cooked by the chef."
+    ],
+    "correctIndex": 1,
+    "hint": "Simple past active ('cooked') converts to 'was/were + past participle' in passive voice.",
+    "explanation": "The active sentence is in the simple past tense ('cooked'). Its passive form uses 'was' (for singular subject 'a delicious meal') + past participle ('cooked'): 'A delicious meal was cooked by the chef.'",
+    "source": "SSC CGL English Comprehension (pattern-based)"
+  },
+  {
+    "id": "ssc_eng_essi_01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Identify the grammatically correct sentence:",
+    "options": [
+      "He is senior than me by two years.",
+      "He is senior to me by two years.",
+      "He is more senior than me by two years.",
+      "He is senior from me by two years."
+    ],
+    "correctIndex": 1,
+    "hint": "Latin comparative adjectives ending in '-ior' (senior, junior, superior, inferior, prior) take a specific preposition instead of 'than'.",
+    "explanation": "Adjectives such as 'senior', 'junior', 'superior', 'inferior', and 'prior' are followed by the preposition 'to' (never 'than' or 'more'). Thus, 'He is senior to me by two years' is correct.",
+    "source": "SSC CGL English Comprehension (pattern-based)"
+  },
+  {
+    "id": "ssc_ga_gs_01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which human blood group is known as the 'Universal Donor' for red blood cell transfusions because its RBCs lack A, B, and Rh antigens?",
+    "options": [
+      "AB positive",
+      "O negative",
+      "A positive",
+      "B negative"
+    ],
+    "correctIndex": 1,
+    "hint": "Lack of surface antigens prevents agglutination by the recipient's antibodies.",
+    "explanation": "O negative ($\\text{O}^-$) red blood cells lack A, B, and Rh (D) surface antigens, so they do not trigger an immune reaction in recipients of other blood groups, making $\\text{O}^-$ the Universal Donor.",
+    "source": "SSC CGL General Awareness (pattern-based)"
+  }
+]

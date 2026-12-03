@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc-gi-nvsr-380-01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "A solid cube of side $4\\text{ cm}$ is painted red on all six faces and then cut into $64$ smaller identical cubes of side $1\\text{ cm}$. Consider the following two statements:\nStatement-I: The number of smaller cubes having exactly two faces painted is $24$.\nStatement-II: The number of smaller cubes having no face painted is $8$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "For an $n \\times n \\times n$ cube, two-face painted cubes equal $12(n - 2)$ and zero-face painted cubes equal $(n - 2)^3$.",
+    "explanation": "Here $n = 4$. Smaller cubes with exactly two painted faces lie along the $12$ edges (excluding corners): $12(4 - 2) = 24$ (Statement-I is true). Smaller cubes with no painted face form the inner core: $(4 - 2)^3 = 8$ (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-sc-380-02",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case Study: Consider the number sequence $5, 11, 23, 47, 95, ?$. Identify the rule connecting consecutive terms and find the missing number.",
+    "options": [
+      "$191$",
+      "$189$",
+      "$193$",
+      "$185$"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the relation $T_{k+1} = 2T_k + 1$ (or look at the successive differences $6, 12, 24, 48$).",
+    "explanation": "Each term follows $T_{k+1} = 2T_k + 1$: $5 \\times 2 + 1 = 11$, $11 \\times 2 + 1 = 23$, $23 \\times 2 + 1 = 47$, $47 \\times 2 + 1 = 95$, and $95 \\times 2 + 1 = 191$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-svd-380-03",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Group of three classes) with List-II (Venn diagram representation):\nList-I:\n(A) Dogs, Pets, Cats\n(B) Rose, Flower, Lotus\n(C) Mother, Female, Doctor\n(D) Car, Bicycle, Aeroplane\nList-II:\n(I) Two disjoint circles completely inside a larger circle\n(II) Three completely disjoint circles\n(III) Two disjoint circles each partially intersecting a third circle\n(IV) One circle completely inside a second circle, with a third circle intersecting both",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-IV, B-I, C-III, D-II"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify subset, disjoint, and partial-overlap relations for each triplet.",
+    "explanation": "Dogs and Cats are disjoint, and some of each are Pets (III). Rose and Lotus are disjoint subsets of Flower (I). All Mothers are Female, and some Females/Mothers are Doctors (IV). Car, Bicycle, and Aeroplane are three distinct vehicle classes (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-as-380-04",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): If $x + \\frac{1}{x} = 4$, then $x^3 + \\frac{1}{x^3} = 52$.\nReason (R): For any non-zero real number $x$ satisfying $x + \\frac{1}{x} = k$, the identity $x^3 + \\frac{1}{x^3} = k^3 - 3k$ holds.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Expand $\\left(x + \\frac{1}{x}\\right)^3 = x^3 + \\frac{1}{x^3} + 3\\left(x + \\frac{1}{x}\\right)$.",
+    "explanation": "Cubing $x + \\frac{1}{x} = k$ gives $x^3 + \\frac{1}{x^3} + 3k = k^3 \\implies x^3 + \\frac{1}{x^3} = k^3 - 3k$. For $k = 4$, $4^3 - 3(4) = 64 - 12 = 52$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-di-380-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: A company's annual revenue increased from ₹$400\\text{ crore}$ in $2022$ to ₹$500\\text{ crore}$ in $2023$, and then decreased by $20\\%$ in $2024$; its $2024$ revenue equals its $2022$ revenue.\nStatement-II: In a pie chart representing a total budget of ₹$72{,}000$, a sector with a central angle of $75^\\circ$ represents ₹$15{,}000$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $500 \\times 0.80$ for Statement-I and $\\frac{75}{360} \\times 72{,}000$ for Statement-II.",
+    "explanation": "A $20\\%$ decrease on ₹$500\\text{ crore}$ gives $500 \\times 0.80 = ₹400\\text{ crore}$, matching $2022$ (Statement-I is true). In the pie chart, $\\frac{75^\\circ}{360^\\circ} \\times 72{,}000 = 75 \\times 200 = ₹15{,}000$ (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-gm-380-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case Study: A solid metallic right circular cylinder of base radius $6\\text{ cm}$ and height $16\\text{ cm}$ is melted and recast into a solid right circular cone of base radius $8\\text{ cm}$ with no wastage of material. What is the height of the cone?",
+    "options": [
+      "$27\\text{ cm}$",
+      "$18\\text{ cm}$",
+      "$24\\text{ cm}$",
+      "$36\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate the volume of the cylinder ($\\pi r^2 h$) to the volume of the cone ($\\frac{1}{3}\\pi R^2 H$).",
+    "explanation": "Equating volumes: $\\pi (6)^2 (16) = \\frac{1}{3}\\pi (8)^2 H \\implies 576 = \\frac{64 H}{3} \\implies H = \\frac{576 \\times 3}{64} = 9 \\times 3 = 27\\text{ cm}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-nss-380-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): The unit digit of $(237)^{43}$ is $3$.\nReason (R): The unit digits of successive positive integer powers of $7$ repeat in a cycle of length $4$ ($7, 9, 3, 1$), and $43 \\equiv 3 \\pmod 4$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the exponent $43$ by the cyclicity $4$ of the base unit digit $7$.",
+    "explanation": "Since $7^1 \\equiv 7$, $7^2 \\equiv 9$, $7^3 \\equiv 3$, $7^4 \\equiv 1 \\pmod{10}$ and $43 = 4(10) + 3$, the unit digit of $(237)^{43}$ matches $7^3$, which is $3$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-ppl-380-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: A shopkeeper marks an article $40\\%$ above its cost price and gives a $25\\%$ discount on the marked price; his net profit is $5\\%$.\nStatement-II: Two successive discounts of $20\\%$ and $15\\%$ are equivalent to a single discount of $32\\%$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Take $\\text{CP} = 100$ for Statement-I and use $a + b - \\frac{ab}{100}$ for successive discounts in Statement-II.",
+    "explanation": "With $\\text{CP} = 100$, $\\text{MP} = 140$ and $\\text{SP} = 140 \\times 0.75 = 105$, yielding a $5\\%$ profit (Statement-I is true). Successive discounts of $20\\%$ and $15\\%$ give $20 + 15 - \\frac{20 \\times 15}{100} = 32\\%$ (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-rmp-380-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Match List-I (Ratio/Mixture problem) with List-II (Result):\nList-I:\n(A) Fourth proportional to $6, 9, 14$\n(B) Mean proportional between $16$ and $25$\n(C) $A : C$, given $A : B = 2 : 3$ and $B : C = 4 : 5$\n(D) Ratio in which ₹$20/\\text{kg}$ rice and ₹$30/\\text{kg}$ rice are mixed to get a ₹$24/\\text{kg}$ mixture\nList-II:\n(I) $20$\n(II) $3 : 2$\n(III) $21$\n(IV) $8 : 15$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{9 \\times 14}{6}$, $\\sqrt{16 \\times 25}$, compound ratio, and alligation rule.",
+    "explanation": "(A) Fourth proportional $= \\frac{9 \\times 14}{6} = 21$ (III). (B) Mean proportional $= \\sqrt{16 \\times 25} = 20$ (I). (C) $A:C = \\frac{2}{3} \\times \\frac{4}{5} = 8:15$ (IV). (D) By alligation, $(30 - 24) : (24 - 20) = 6 : 4 = 3 : 2$ (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-sci-380-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The difference between compound interest (compounded annually) and simple interest on ₹$10{,}000$ at $10\\%$ per annum for $2$ years is ₹$100$.\nStatement-II: At simple interest, a sum of money that doubles itself in $8$ years will triple itself in $16$ years at the same rate.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $D = P\\left(\\frac{r}{100}\\right)^2$ for $2$-year CI–SI difference and proportionality of SI with time.",
+    "explanation": "For $2$ years, $\\text{CI} - \\text{SI} = 10{,}000 \\times (0.1)^2 = ₹100$ (Statement-I is true). At SI, doubling adds $P$ in $8$ years, so tripling (adding $2P$) takes $2 \\times 8 = 16$ years (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tw-380-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Match List-I (Work/Pipe problem) with List-II (Time required):\nList-I:\n(A) $A$ alone takes $12\\text{ days}$ and $B$ alone takes $24\\text{ days}$; together they take\n(B) Pipe $P$ fills a tank in $10\\text{ h}$ and pipe $Q$ empties it in $15\\text{ h}$; together they fill it in\n(C) $12$ men complete a job in $15\\text{ days}$; $18$ men complete it in\n(D) $A$ is twice as efficient as $B$; together they finish in $12\\text{ days}$; $A$ alone takes\nList-II:\n(I) $30\\text{ h}$\n(II) $18\\text{ days}$\n(III) $8\\text{ days}$\n(IV) $10\\text{ days}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute combined rates for (A), (B), and (D), and use $M_1 D_1 = M_2 D_2$ for (C).",
+    "explanation": "(A) $\\frac{12 \\times 24}{12 + 24} = 8\\text{ days}$ (III). (B) Net rate $= \\frac{1}{10} - \\frac{1}{15} = \\frac{1}{30}\\text{ h}^{-1} \\implies 30\\text{ h}$ (I). (C) $\\frac{12 \\times 15}{18} = 10\\text{ days}$ (IV). (D) Total work $= (2 + 1) \\times 12 = 36$ units; $A$ alone takes $\\frac{36}{2} = 18\\text{ days}$ (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tsd-380-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case Study: A train $240\\text{ m}$ long crosses a stationary pole in $12\\text{ s}$ and crosses a railway platform of length $L$ in $27\\text{ s}$ while moving at the same uniform speed. What is the length $L$ of the platform?",
+    "options": [
+      "$300\\text{ m}$",
+      "$280\\text{ m}$",
+      "$320\\text{ m}$",
+      "$260\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the train's speed from crossing the pole, then use $\\text{distance} = 240 + L$ for crossing the platform.",
+    "explanation": "Speed of the train $= \\frac{240}{12} = 20\\text{ m/s}$. In $27\\text{ s}$, it covers $20 \\times 27 = 540\\text{ m}$, which equals $240 + L$. Hence $L = 540 - 240 = 300\\text{ m}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-th-380-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "From the top of a $60\\text{ m}$ high lighthouse, the angle of depression of a boat on the sea is $30^\\circ$. If the boat sails directly toward the lighthouse until its angle of depression becomes $60^\\circ$, how much distance did the boat cover?",
+    "options": [
+      "$40\\sqrt{3}\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$60\\sqrt{3}\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the horizontal distances $60\\cot 30^\\circ$ and $60\\cot 60^\\circ$ and take their difference.",
+    "explanation": "Initial horizontal distance is $d_1 = 60\\cot 30^\\circ = 60\\sqrt{3}\\text{ m}$. Final distance is $d_2 = 60\\cot 60^\\circ = \\frac{60}{\\sqrt{3}} = 20\\sqrt{3}\\text{ m}$. Distance covered $= 60\\sqrt{3} - 20\\sqrt{3} = 40\\sqrt{3}\\text{ m}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-bn-380-14",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: The sum of the digits of a two-digit number is $11$. When the digits are interchanged, the resulting number exceeds the original number by $27$. What is the product of the two digits of the original number?",
+    "options": [
+      "$28$",
+      "$24$",
+      "$30$",
+      "$18$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let the number be $10a + b$; then $(10b + a) - (10a + b) = 9(b - a) = 27$.",
+    "explanation": "We have $a + b = 11$ and $9(b - a) = 27 \\implies b - a = 3$. Solving gives $b = 7$ and $a = 4$ (original number $47$, reversed $74$). The product of the digits is $4 \\times 7 = 28$.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-clr-380-15",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Critical reasoning concept) with List-II (Definition):\nList-I:\n(A) Necessary condition\n(B) Sufficient condition\n(C) Implicit assumption\n(D) Logical inference\nList-II:\n(I) Guarantees the conclusion whenever it holds, though other conditions may also suffice\n(II) A conclusion validly derived from the stated premises\n(III) Must be true for the outcome to occur, though not enough by itself\n(IV) An unstated premise required for the argument's conclusion to follow",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-IV, B-I, C-III, D-II"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish between 'must hold' (necessary), 'guarantees' (sufficient), 'unstated premise' (assumption), and 'derived conclusion' (inference).",
+    "explanation": "A necessary condition must hold for the outcome (III); a sufficient condition guarantees the outcome (I); an implicit assumption is an unstated premise needed by the argument (IV); and a logical inference is a conclusion derived from the given facts (II).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_gt_lr_12",
+    "exam": "CUET-UG",
+    "classLevel": 12,
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "In a certain code language, `ROAD` is written as `URDG`. How will `SWAN` be written in that code?",
+    "options": [
+      "`VZDQ`",
+      "`VZD P`",
+      "`UXCQ`",
+      "`VZCR`"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the alphabetical shift from R to U, O to R, A to D, and D to G.",
+    "explanation": "Each letter is shifted forward by $+3$: R$+3=$U, O$+3=$R, A$+3=$D, D$+3=$G. Applying $+3$ to `SWAN`: S$+3=$V, W$+3=$Z, A$+3=$D, N$+3=$Q, giving `VZDQ`.",
+    "source": "CUET-UG General Test — Logical Reasoning"
+  },
+  {
+    "id": "cuet_gt_nadi_12",
+    "exam": "CUET-UG",
+    "classLevel": 12,
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is $15\\%$ of $400$?",
+    "options": [
+      "$45$",
+      "$50$",
+      "$60$",
+      "$75$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\frac{15}{100} \\times 400$.",
+    "explanation": "$15\\%$ of $400 = \\frac{15}{100} \\times 400 = 15 \\times 4 = 60$.",
+    "source": "CUET-UG General Test — Numerical Ability"
+  },
+  {
+    "id": "cuet_gt_qr_12",
+    "exam": "CUET-UG",
+    "classLevel": 12,
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If $6$ identical notebooks cost ₹$150$, what is the cost of $10$ such notebooks?",
+    "options": [
+      "₹$200$",
+      "₹$225$",
+      "₹$250$",
+      "₹$300$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the cost of $1$ notebook first ($150 \\div 6$), then multiply by $10$.",
+    "explanation": "Cost of $1$ notebook $= \\frac{₹150}{6} = ₹25$. Therefore, the cost of $10$ notebooks $= 10 \\times ₹25 = ₹250$.",
+    "source": "CUET-UG General Test — Quantitative Reasoning"
+  },
+  {
+    "id": "jeem_chem_as_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "How many radial (spherical) nodes are present in a $3p$ atomic orbital?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Number of radial nodes $= n - l - 1$, where $n = 3$ and $l = 1$ for a $p$-orbital.",
+    "explanation": "For a $3p$ orbital, $n = 3$ and $l = 1$. The number of radial nodes is $n - l - 1 = 3 - 1 - 1 = 1$.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 2 (Structure of Atom)"
+  },
+  {
+    "id": "jeem_chem_bpc_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which disaccharide upon hydrolysis yields equimolar amounts of $\\alpha$-D-glucose and $\\beta$-D-fructose?",
+    "options": [
+      "Maltose",
+      "Lactose",
+      "Sucrose",
+      "Cellobiose"
+    ],
+    "correctIndex": 2,
+    "hint": "It is a non-reducing sugar commonly known as cane sugar.",
+    "explanation": "Sucrose is a disaccharide that hydrolyses in the presence of dilute acid or the enzyme invertase to give an equimolar mixture of $\\alpha$-D-glucose and $\\beta$-D-fructose.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 10 (Biomolecules)"
+  },
+  {
+    "id": "jeem_chem_cb_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following molecules has a zero net dipole moment?",
+    "options": [
+      "$\\text{NH}_3$",
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{CO}_2$",
+      "$\\text{HF}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Look for a symmetrical linear molecule whose two equal bond dipoles point in opposite directions and cancel out.",
+    "explanation": "$\\text{CO}_2$ is linear ($\\text{O}=\\text{C}=\\text{O}$), so its two equal $\\text{C}=\\text{O}$ bond dipoles are oriented at $180^\\circ$ and cancel each other completely, giving a net dipole moment of $0$.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 4 (Chemical Bonding and Molecular Structure)"
+  },
+  {
+    "id": "jeem_chem_ck_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "How does a positive catalyst increase the rate of a chemical reaction?",
+    "options": [
+      "By increasing the enthalpy change ($\\Delta H$) of the reaction",
+      "By providing an alternate reaction pathway with a lower activation energy ($E_a$)",
+      "By increasing the equilibrium constant ($K_c$)",
+      "By decreasing the temperature of the reactants"
+    ],
+    "correctIndex": 1,
+    "hint": "A catalyst does not alter $\\Delta G$, $\\Delta H$, or the equilibrium constant.",
+    "explanation": "A catalyst increases the reaction rate by providing an alternate mechanism/pathway of lower activation energy ($E_a$), enabling more reactant molecules to cross the energy barrier.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 3 (Chemical Kinetics)"
+  },
+  {
+    "id": "jeem_chem_cep_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which element in the periodic table has the most negative electron gain enthalpy?",
+    "options": [
+      "Fluorine ($\\text{F}$)",
+      "Chlorine ($\\text{Cl}$)",
+      "Oxygen ($\\text{O}$)",
+      "Bromine ($\\text{Br}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Although fluorine is smaller, strong inter-electronic repulsions in its compact $2p$ orbitals make its electron gain enthalpy less negative than that of the Period 3 halogen.",
+    "explanation": "Chlorine ($\\text{Cl}$) has the most negative electron gain enthalpy ($-349\\text{ kJ/mol}$), slightly more negative than fluorine ($-328\\text{ kJ/mol}$) because of lower electron-electron repulsion in chlorine's larger $3p$ subshell.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 3 (Classification of Elements and Periodicity in Properties)"
+  },
+  {
+    "id": "jeem_chem_cc_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 35,
+    "question": "What are the hybridisation and geometry of the diamagnetic complex ion $[\\text{Ni(CN)}_4]^{2-}$?",
+    "options": [
+      "$sp^3$, tetrahedral",
+      "$dsp^2$, square planar",
+      "$sp^3d^2$, octahedral",
+      "$d^2sp^3$, octahedral"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\text{CN}^-$ is a strong-field ligand that pairs the $3d^8$ electrons of $\\text{Ni}^{2+}$, freeing one $3d$ orbital.",
+    "explanation": "In $[\\text{Ni(CN)}_4]^{2-}$, $\\text{Ni}^{2+}$ ($3d^8$) undergoes electron pairing under the strong field of $\\text{CN}^-$ ligands, using one $3d$, one $4s$, and two $4p$ orbitals ($dsp^2$ hybridisation) to form a **square planar** complex.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 5 (Coordination Compounds)"
+  },
+  {
+    "id": "jeem_chem_df_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following $3d$-series transition metal ions is **colourless** in aqueous solution?",
+    "options": [
+      "$\\text{V}^{3+}$ ($3d^2$)",
+      "$\\text{Cr}^{3+}$ ($3d^3$)",
+      "$\\text{Sc}^{3+}$ ($3d^0$)",
+      "$\\text{Fe}^{2+}$ ($3d^6$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Colour in transition metal ions arises from $d$-$d$ transitions, which require partially filled $d$-orbitals.",
+    "explanation": "$\\text{Sc}^{3+}$ has an empty $3d$ subshell ($3d^0$), so no $d$-$d$ electronic transitions are possible and it is colourless in aqueous solution.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 4 (The d- and f-Block Elements)"
+  },
+  {
+    "id": "jeem_chem_eq_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "For the gaseous equilibrium $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, what is the relation between $K_p$ and $K_c$?",
+    "options": [
+      "$K_p = K_c(RT)^2$",
+      "$K_p = K_c(RT)^{-2}$",
+      "$K_p = K_c(RT)^{-1}$",
+      "$K_p = K_c$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $K_p = K_c(RT)^{\\Delta n_g}$ where $\\Delta n_g = n_{\\text{products}} - n_{\\text{reactants}}$.",
+    "explanation": "Here $\\Delta n_g = 2 - (1 + 3) = -2$, so $K_p = K_c(RT)^{-2}$.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 6 (Equilibrium)"
+  },
+  {
+    "id": "jeem_chem_hc_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Partial reduction of an internal alkyne ($R-\\text{C}\\equiv\\text{C}-R'$) with $\\text{H}_2$ in the presence of Lindlar's catalyst (palladised charcoal deactivated with quinoline/sulfur compounds) predominantly yields:",
+    "options": [
+      "An alkane",
+      "A *cis*-alkene",
+      "A *trans*-alkene",
+      "A gem-dihalide"
+    ],
+    "correctIndex": 1,
+    "hint": "Syn-addition of hydrogen occurs on the catalyst surface; $\\text{Na}$ in liquid $\\text{NH}_3$ gives the *trans*-alkene.",
+    "explanation": "Lindlar's catalyst performs stereoselective *syn*-hydrogenation of alkynes to give **cis-alkenes**.",
+    "source": "NCERT Class 11 Chemistry, Part II, Ch. 9 (Hydrocarbons)"
+  },
+  {
+    "id": "jeem_chem_hal_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the major alkane formed when bromoethane ($\\text{CH}_3\\text{CH}_2\\text{Br}$) is treated with sodium metal in dry ether (Wurtz reaction)?",
+    "options": [
+      "Ethane",
+      "Propane",
+      "Butane",
+      "Hexane"
+    ],
+    "correctIndex": 2,
+    "hint": "In the Wurtz reaction, two alkyl groups couple to form a symmetrical alkane: $2R\\text{X} + 2\\text{Na} \\to R-R + 2\\text{NaX}$.",
+    "explanation": "$2\\text{CH}_3\\text{CH}_2\\text{Br} + 2\\text{Na} \\xrightarrow{\\text{dry ether}} \\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_3\\text{ (butane)} + 2\\text{NaBr}$.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 6 (Haloalkanes and Haloarenes)"
+  },
+  {
+    "id": "jeem_chem_on_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which mild reducing agent selectively reduces aldehydes and ketones to alcohols without reducing carboxylic acids or esters?",
+    "options": [
+      "$\\text{LiAlH}_4$",
+      "$\\text{NaBH}_4$",
+      "$\\text{Zn}-\\text{Hg} / \\text{conc. HCl}$",
+      "$\\text{NH}_2\\text{NH}_2 / \\text{KOH}$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\text{LiAlH}_4$ is strong enough to reduce acids and esters too, whereas this boron hydride is milder and selective.",
+    "explanation": "Sodium borohydride ($\\text{NaBH}_4$) selectively reduces aldehydes and ketones to primary and secondary alcohols, respectively, without affecting carboxylic acids or esters.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 7 & 8 (Alcohols, Aldehydes and Ketones)"
+  },
+  {
+    "id": "jeem_chem_pblock_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which crystalline allotrope of carbon is a good conductor of electricity due to the presence of delocalised $\\pi$-electrons?",
+    "options": [
+      "Diamond",
+      "Graphite",
+      "Silica",
+      "Silicon carbide"
+    ],
+    "correctIndex": 1,
+    "hint": "Each carbon atom in its layered hexagonal sheets is $sp^2$ hybridised, leaving one unhybridised $p$-electron free to delocalise.",
+    "explanation": "In **graphite**, each carbon atom is $sp^2$ hybridised and bonded to three neighbours, leaving one delocalised $\\pi$-electron per carbon atom that conducts electricity along the sheets.",
+    "source": "NCERT Class 11 Chemistry, Part II (The p-Block Elements — Group 14)"
+  }
+]

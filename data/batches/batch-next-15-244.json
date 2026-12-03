@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10_math_trig_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Introduction to Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "For $0^\\circ \\le \\theta < 90^\\circ$, what is the value of $\\sec^2\\theta - \\tan^2\\theta$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the standard Pythagorean trigonometric identity $1 + \\tan^2\\theta = \\sec^2\\theta$.",
+    "explanation": "From the trigonometric identity $1 + \\tan^2\\theta = \\sec^2\\theta$, rearranging gives $\\sec^2\\theta - \\tan^2\\theta = 1$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 8 (Introduction to Trigonometry)"
+  },
+  {
+    "id": "cbse10_math_ple_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Under which condition does the pair of linear equations $a_1x + b_1y + c_1 = 0$ and $a_2x + b_2y + c_2 = 0$ represent parallel lines (having no solution)?",
+    "options": [
+      "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$",
+      "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$",
+      "$\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$",
+      "$a_1a_2 + b_1b_2 = 0$"
+    ],
+    "correctIndex": 2,
+    "hint": "Parallel lines have the same slope (equal $x, y$ coefficient ratios) but different $y$-intercepts.",
+    "explanation": "A pair of linear equations represents parallel lines (inconsistent system with no solution) when $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 3 (Pair of Linear Equations in Two Variables)"
+  },
+  {
+    "id": "cbse10_math_poly_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the sum of the zeroes of the quadratic polynomial $p(x) = 2x^2 - 8x + 6$?",
+    "options": [
+      "$-4$",
+      "$3$",
+      "$4$",
+      "$6$"
+    ],
+    "correctIndex": 2,
+    "hint": "For $ax^2 + bx + c$, the sum of zeroes is $-\\frac{b}{a}$.",
+    "explanation": "With $a = 2$ and $b = -8$, the sum of zeroes is $-\\frac{b}{a} = -\\frac{-8}{2} = 4$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 2 (Polynomials)"
+  },
+  {
+    "id": "cbse10_math_prob_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If the probability of an event $E$ occurring is $P(E) = 0.35$, what is the probability of the complementary event 'not $E$' ($P(\\overline{E})$)?",
+    "options": [
+      "$0.35$",
+      "$0.55$",
+      "$0.65$",
+      "$1.35$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $P(E) + P(\\overline{E}) = 1$.",
+    "explanation": "Since $P(E) + P(\\overline{E}) = 1$, we have $P(\\overline{E}) = 1 - 0.35 = 0.65$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 14 (Probability)"
+  },
+  {
+    "id": "cbse10_math_qe_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If the discriminant $D = b^2 - 4ac$ of a quadratic equation $ax^2 + bx + c = 0$ ($a \\neq 0$) is equal to $0$, what is the nature of its roots?",
+    "options": [
+      "Two distinct real roots",
+      "Two equal real roots",
+      "No real roots",
+      "Infinitely many roots"
+    ],
+    "correctIndex": 1,
+    "hint": "Substitute $D = 0$ into the quadratic formula $x = \\frac{-b \\pm \\sqrt{D}}{2a}$.",
+    "explanation": "When $D = b^2 - 4ac = 0$, the quadratic formula gives $x = -\\frac{b}{2a}, -\\frac{b}{2a}$, meaning the equation has two equal real roots.",
+    "source": "NCERT Class 10 Mathematics, Ch. 4 (Quadratic Equations)"
+  },
+  {
+    "id": "cbse10_math_rn_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If $\\text{HCF}(12, 18) = 6$, what is $\\text{LCM}(12, 18)$?",
+    "options": [
+      "$18$",
+      "$24$",
+      "$36$",
+      "$72$"
+    ],
+    "correctIndex": 2,
+    "hint": "For any two positive integers $a$ and $b$, $\\text{HCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$.",
+    "explanation": "Using $\\text{HCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$, we get $\\text{LCM}(12, 18) = \\frac{12 \\times 18}{6} = 36$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 1 (Real Numbers)"
+  },
+  {
+    "id": "cbse10_math_aot_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If the length of the shadow of a vertical pole on level ground is equal to the height of the pole, what is the angle of elevation of the Sun?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Let height $= h$ and shadow $= h$, then $\\tan\\theta = \\frac{h}{h} = 1$.",
+    "explanation": "Since $\\tan\\theta = \\frac{\\text{Height}}{\\text{Shadow}} = \\frac{h}{h} = 1$, the angle of elevation of the Sun is $\\theta = 45^\\circ$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 9 (Some Applications of Trigonometry)"
+  },
+  {
+    "id": "cbse10_math_stat_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the empirical relationship among the three measures of central tendency (Mean, Median, and Mode)?",
+    "options": [
+      "$\\text{Mode} = 2\\,\\text{Median} - 3\\,\\text{Mean}$",
+      "$\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$",
+      "$3\\,\\text{Mode} = \\text{Median} + 2\\,\\text{Mean}$",
+      "$\\text{Median} = 3\\,\\text{Mode} - 2\\,\\text{Mean}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equivalently, $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$.",
+    "explanation": "The standard empirical relation connecting Mean, Median, and Mode is $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$, i.e., $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 13 (Statistics)"
+  },
+  {
+    "id": "cbse10_math_sav_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the curved surface area (CSA) of a right circular cylinder of base radius $r$ and height $h$?",
+    "options": [
+      "$\\pi r^2 h$",
+      "$2\\pi r h$",
+      "$2\\pi r(r + h)$",
+      "$\\pi r l$"
+    ],
+    "correctIndex": 1,
+    "hint": "Unrolling the curved surface of a cylinder gives a rectangle of length $2\\pi r$ and breadth $h$.",
+    "explanation": "The curved surface area of a right circular cylinder is $\\text{CSA} = 2\\pi r h$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 12 (Surface Areas and Volumes)"
+  },
+  {
+    "id": "cbse10_math_tri_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Two triangles are similar and the ratio of their corresponding sides is $2 : 3$. What is the ratio of their perimeters?",
+    "options": [
+      "$2 : 3$",
+      "$4 : 9$",
+      "$3 : 2$",
+      "$8 : 27$"
+    ],
+    "correctIndex": 0,
+    "hint": "The ratio of the perimeters of two similar triangles equals the ratio of their corresponding sides.",
+    "explanation": "In similar triangles, corresponding sides are in the same ratio $k$, so the ratio of their perimeters is also $k = 2 : 3$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 6 (Triangles)"
+  },
+  {
+    "id": "cbse10_sci_cre_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Calcium oxide ($\\text{CaO}$) reacts vigorously with water to form slaked lime ($\\text{Ca(OH)}_2$) with the release of a large amount of heat. This is an example of which type of reaction?",
+    "options": [
+      "Decomposition and endothermic reaction",
+      "Combination and exothermic reaction",
+      "Displacement and endothermic reaction",
+      "Double displacement reaction"
+    ],
+    "correctIndex": 1,
+    "hint": "Two reactants combine to form a single product, and heat is evolved.",
+    "explanation": "In $\\text{CaO}(s) + \\text{H}_2\\text{O}(l) \\to \\text{Ca(OH)}_2(aq) + \\text{Heat}$, two substances combine to form a single product and release heat, making it both a combination and an exothermic reaction.",
+    "source": "NCERT Class 10 Science, Ch. 1 (Chemical Reactions and Equations)"
+  },
+  {
+    "id": "cbse10_sci_light_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the magnitude of the focal length of a spherical mirror whose radius of curvature is $30\\text{ cm}$?",
+    "options": [
+      "$10\\text{ cm}$",
+      "$15\\text{ cm}$",
+      "$30\\text{ cm}$",
+      "$60\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For a spherical mirror of small aperture, $R = 2f$.",
+    "explanation": "The focal length of a spherical mirror is half its radius of curvature: $f = \\frac{R}{2} = \\frac{30}{2} = 15\\text{ cm}$.",
+    "source": "NCERT Class 10 Science, Ch. 9 (Light — Reflection and Refraction)"
+  },
+  {
+    "id": "cbse10_sst_ds_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which sector of the Indian economy includes services such as transport, banking, communication, and trade, and is also called the 'service sector'?",
+    "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary sector",
+      "Quaternary sector"
+    ],
+    "correctIndex": 2,
+    "hint": "This sector supports the development of the primary and secondary sectors by generating services rather than goods.",
+    "explanation": "The tertiary sector (service sector) covers economic activities that generate services—such as transport, storage, communication, banking, and trade.",
+    "source": "NCERT Class 10 Economics (Understanding Economic Development), Ch. 2 (Sectors of the Indian Economy)"
+  },
+  {
+    "id": "cbse10_sst_fwr_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In which year was the Indian Wildlife (Protection) Act implemented?",
+    "options": [
+      "$1952$",
+      "$1972$",
+      "$1986$",
+      "$1992$"
+    ],
+    "correctIndex": 1,
+    "hint": "It was enacted in the early 1970s, a year before Project Tiger was launched in 1973.",
+    "explanation": "The Indian Wildlife (Protection) Act was implemented in 1972 with various provisions for protecting habitats and banning hunting of endangered species.",
+    "source": "NCERT Class 10 Geography (Contemporary India-II), Ch. 2 (Forest and Wildlife Resources)"
+  },
+  {
+    "id": "cbse10_sst_grc_12",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What does the term 'secular state' signify under the Constitution of India?",
+    "options": [
+      "The state promotes one official religion",
+      "The state bans all religious practices",
+      "There is no official religion of the state and all individuals have freedom to profess, practice, and propagate any religion",
+      "Only majority religions receive constitutional protection"
+    ],
+    "correctIndex": 2,
+    "hint": "The Constitution prohibits discrimination on grounds of religion and ensures religious freedom.",
+    "explanation": "India is a secular state: there is no official religion for the Indian state, and the Constitution guarantees all citizens freedom to profess, practice, and propagate any religion or not to follow any.",
+    "source": "NCERT Class 10 Political Science (Democratic Politics-II), Ch. 3 (Gender, Religion and Caste)"
+  }
+]

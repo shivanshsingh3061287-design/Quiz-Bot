@@ -1,0 +1,15 @@
+# Dependencies & Build
+node_modules/
+dist/
+.env
+.vs/
+
+# Environment Variables (NEVER commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c12_m_prob_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A discrete random variable $X$ has the probability distribution $P(X = 0) = 0.2$, $P(X = 1) = 0.5$, and $P(X = 2) = 0.3$. What is the mean $E(X)$?",
+    "options": [
+      "$0.9$",
+      "$1.0$",
+      "$1.1$",
+      "$1.3$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $E(X) = \\sum x_i P(x_i)$.",
+    "explanation": "The mean of $X$ is $E(X) = 0(0.2) + 1(0.5) + 2(0.3) = 0 + 0.5 + 0.6 = 1.1$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 13 (pattern-based)"
+  },
+  {
+    "id": "c12_m_rf_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Consider the function $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = x^2$. Which statement is true about $f$?",
+    "options": [
+      "$f$ is both one-one and onto",
+      "$f$ is one-one but not onto",
+      "$f$ is neither one-one nor onto",
+      "$f$ is onto but not one-one"
+    ],
+    "correctIndex": 2,
+    "hint": "Check $f(-1)$ vs $f(1)$, and whether $-1$ has a pre-image in $\\mathbb{R}$.",
+    "explanation": "Since $f(-1) = f(1) = 1$, $f$ is not one-one. Moreover, negative real numbers in the codomain $\\mathbb{R}$ have no real pre-image under $f(x) = x^2$, so $f$ is not onto.",
+    "source": "NCERT Class 12 Mathematics, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c12_m_3d_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "What are the direction cosines of the positive $x$-axis?",
+    "options": [
+      "$(0, 1, 0)$",
+      "$(1, 0, 0)$",
+      "$(0, 0, 1)$",
+      "$(1, 1, 1)$"
+    ],
+    "correctIndex": 1,
+    "hint": "The $x$-axis makes angles $0^\\circ, 90^\\circ,$ and $90^\\circ$ with the $x$-, $y$-, and $z$-axes respectively.",
+    "explanation": "Since the $x$-axis makes angles $0^\\circ, 90^\\circ, 90^\\circ$ with the coordinate axes, its direction cosines are $(\\cos 0^\\circ, \\cos 90^\\circ, \\cos 90^\\circ) = (1, 0, 0)$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c12_m_vec_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the unit vector in the direction of $\\vec{a} = 3\\hat{i} + 4\\hat{j}$?",
+    "options": [
+      "$\\frac{3}{5}\\hat{i} + \\frac{4}{5}\\hat{j}$",
+      "$\\frac{3}{7}\\hat{i} + \\frac{4}{7}\\hat{j}$",
+      "$3\\hat{i} + 4\\hat{j}$",
+      "$\\frac{1}{5}\\hat{i} + \\frac{1}{5}\\hat{j}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $\\vec{a}$ by its magnitude $|\\vec{a}| = \\sqrt{3^2 + 4^2}$.",
+    "explanation": "Magnitude $|\\vec{a}| = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$. Thus the unit vector is $\\hat{a} = \\frac{\\vec{a}}{|\\vec{a}|} = \\frac{3}{5}\\hat{i} + \\frac{4}{5}\\hat{j}$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ac_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "In an ideal step-up transformer (where the secondary coil has more turns than the primary coil, $N_s > N_p$), which quantity increases from the primary to the secondary?",
+    "options": [
+      "AC frequency",
+      "Alternating voltage",
+      "Total power",
+      "Alternating current"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $\\frac{V_s}{V_p} = \\frac{N_s}{N_p}$.",
+    "explanation": "In an ideal step-up transformer ($N_s > N_p$), the alternating voltage increases ($V_s > V_p$), while the current decreases proportionally so that power ($V_s I_s = V_p I_p$) and frequency remain unchanged.",
+    "source": "NCERT Class 12 Physics, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c12_p_at_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the approximate radius of the innermost ($n = 1$) Bohr orbit of a hydrogen atom, known as the Bohr radius ($a_0$)?",
+    "options": [
+      "$0.53\\text{ \\AA}$",
+      "$1.53\\text{ \\AA}$",
+      "$5.3\\text{ \\AA}$",
+      "$13.6\\text{ \\AA}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$a_0 \\approx 5.29 \\times 10^{-11}\\text{ m}$ and $1\\text{ \\AA} = 10^{-10}\\text{ m}$.",
+    "explanation": "The radius of the first Bohr orbit of hydrogen (Bohr radius) is $a_0 \\approx 5.29 \\times 10^{-11}\\text{ m} \\approx 0.53\\text{ \\AA}$.",
+    "source": "NCERT Class 12 Physics, Chapter 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ce_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Kirchhoff's loop rule (second rule) for any closed electrical loop is based on the law of conservation of:",
+    "options": [
+      "Electric charge",
+      "Energy",
+      "Linear momentum",
+      "Mass"
+    ],
+    "correctIndex": 1,
+    "hint": "Electric potential is energy per unit charge, and the net change in potential around a closed loop is zero.",
+    "explanation": "Kirchhoff's loop rule states that the algebraic sum of changes in potential around any closed loop is zero, which is a direct consequence of the conservation of energy.",
+    "source": "NCERT Class 12 Physics, Chapter 3 (pattern-based)"
+  },
+  {
+    "id": "c12_p_dn_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the minimum energy required by an electron to just escape from a metal surface without any kinetic energy called?",
+    "options": [
+      "Ionisation energy",
+      "Work function ($\\phi_0$)",
+      "Stopping potential",
+      "Binding energy"
+    ],
+    "correctIndex": 1,
+    "hint": "It is a characteristic property of the metal, usually measured in electron-volts ($\\text{eV}$).",
+    "explanation": "The minimum energy required by an electron to escape from a metal surface is called the work function ($\\phi_0$) of the metal.",
+    "source": "NCERT Class 12 Physics, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ecf_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Why can two electrostatic field lines NEVER cross each other?",
+    "options": [
+      "Because electric field lines always travel in straight lines",
+      "Because at the point of intersection, the electric field would have two directions, which is impossible",
+      "Because electric charges cannot exist in pairs",
+      "Because magnetic fields repel electric field lines"
+    ],
+    "correctIndex": 1,
+    "hint": "The tangent to an electric field line gives the unique direction of $\\vec{E}$ at that point.",
+    "explanation": "If two electric field lines crossed at a point, there would be two tangents and hence two different directions of the electric field at the same point, which is physically impossible.",
+    "source": "NCERT Class 12 Physics, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c12_p_emi_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the magnitude of the motional EMF ($\\varepsilon$) induced across a straight conductor of length $l$ moving with velocity $v$ perpendicular to a uniform magnetic field $B$?",
+    "options": [
+      "$\\varepsilon = \\frac{Bl}{v}$",
+      "$\\varepsilon = Blv$",
+      "$\\varepsilon = \\frac{Bv}{l}$",
+      "$\\varepsilon = Bl^2 v$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the formula derived from Lorentz magnetic force or Faraday's law on a moving rod.",
+    "explanation": "When a straight conductor of length $l$ moves with velocity $v$ perpendicular to a uniform magnetic field $B$, the induced motional EMF is $\\varepsilon = Blv$.",
+    "source": "NCERT Class 12 Physics, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c12_p_emw_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which electromagnetic waves are emitted by hot bodies and are widely used in remote switches of household electronic devices such as TV sets?",
+    "options": [
+      "Ultraviolet rays",
+      "Infrared waves",
+      "X-rays",
+      "Gamma rays"
+    ],
+    "correctIndex": 1,
+    "hint": "They are sometimes referred to as heat waves.",
+    "explanation": "Infrared waves are produced by hot bodies and molecules; LEDs emitting infrared waves are widely used in remote switches of household electronic systems such as TV sets and video recorders.",
+    "source": "NCERT Class 12 Physics, Chapter 8 (pattern-based)"
+  },
+  {
+    "id": "c12_p_epc_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the angle between an equipotential surface and the electric field $\\vec{E}$ at every point on the surface?",
+    "options": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "No work is done in moving a test charge along an equipotential surface ($\\vec{E} \\cdot d\\vec{l} = 0$).",
+    "explanation": "At every point on an equipotential surface, the electric field $\\vec{E}$ is perpendicular ($90^\\circ$) to the surface; otherwise a tangential component would do work in moving a charge along the surface.",
+    "source": "NCERT Class 12 Physics, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c12_p_mm_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "According to Gauss's law for magnetism, what is the net magnetic flux ($\\Phi_B$) through any closed surface?",
+    "options": [
+      "$\\mu_0 I$",
+      "$\\frac{\\mu_0 I}{4\\pi}$",
+      "Zero ($0$)",
+      "Depends on the volume enclosed"
+    ],
+    "correctIndex": 2,
+    "hint": "Magnetic field lines always form closed continuous loops because isolated magnetic monopoles do not exist.",
+    "explanation": "Gauss's law for magnetism states that the net magnetic flux through any closed surface is zero: $\\oint \\vec{B} \\cdot d\\vec{S} = 0$.",
+    "source": "NCERT Class 12 Physics, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c12_p_mcm_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of magnetic field ($\\vec{B}$)?",
+    "options": [
+      "Weber ($\\text{Wb}$)",
+      "Tesla ($\\text{T}$)",
+      "Henry ($\\text{H}$)",
+      "Ampere ($\\text{A}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Named after Nikola Tesla; $1$ of this unit equals $1\\text{ N A}^{-1}\\text{ m}^{-1}$.",
+    "explanation": "The SI unit of magnetic field $\\vec{B}$ is the tesla ($\\text{T}$), named after Nikola Tesla.",
+    "source": "NCERT Class 12 Physics, Chapter 4 (pattern-based)"
+  },
+  {
+    "id": "c12_p_nuc_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the difference between the sum of the masses of individual nucleons ($Z m_p + (A - Z)m_n$) and the actual mass $M$ of a nucleus called?",
+    "options": [
+      "Packing fraction",
+      "Mass defect ($\\Delta M$)",
+      "Atomic mass unit",
+      "Decay constant"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiplied by $c^2$, it equals the nuclear binding energy.",
+    "explanation": "The difference $\\Delta M = [Z m_p + (A - Z)m_n] - M$ between the total mass of the constituent nucleons and the actual nuclear mass is called the mass defect.",
+    "source": "NCERT Class 12 Physics, Chapter 13 (pattern-based)"
+  }
+]

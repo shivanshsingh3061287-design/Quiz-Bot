@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9-math-letv-347-01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the linear equation $ax + by + c = 0$ (where $a, b, c$ are real numbers and $a, b$ are not both zero):\nStatement-I: A linear equation in two variables has infinitely many solutions.\nStatement-II: Every solution $(x, y)$ corresponds to a point on the straight line representing the equation in the Cartesian plane, and a line contains infinitely many points.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the geometric representation of $ax + by + c = 0$ on the coordinate plane.",
+    "explanation": "For any chosen value of $x$ (when $b \\ne 0$), there is a unique value of $y = \\frac{-ax - c}{b}$ satisfying $ax + by + c = 0$, giving infinitely many ordered-pair solutions $(x, y)$. Geometrically, each solution is a point on a straight line, which has infinitely many points. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-la-347-02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the angle descriptions in List I with their measures/properties in List II:\n\nList I:\n(P) Supplement of an angle of $65^\\circ$\n(Q) Complement of an angle of $35^\\circ$\n(R) Vertically opposite angles formed by two intersecting lines\n(S) Sum of co-interior angles when a transversal cuts two parallel lines\n\nList II:\n(1) $180^\\circ$\n(2) Always equal in measure\n(3) $115^\\circ$\n(4) $55^\\circ$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-4, Q-3, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-1, Q-4, R-2, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Supplementary angles add up to $180^\\circ$; complementary angles add up to $90^\\circ$.",
+    "explanation": "- (P) Supplement of $65^\\circ = 180^\\circ - 65^\\circ = 115^\\circ$ $\\rightarrow$ (3).\n- (Q) Complement of $35^\\circ = 90^\\circ - 35^\\circ = 55^\\circ$ $\\rightarrow$ (4).\n- (R) Vertically opposite angles are always equal $\\rightarrow$ (2).\n- (S) Co-interior angles between parallel lines are supplementary ($180^\\circ$) $\\rightarrow$ (1).\nHence P-3, Q-4, R-2, S-1.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-nps-347-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements about Pascal's triangle (counting the top row `1` as row $0$):\nStatement-I: The sum of all numbers in the $n$-th row of Pascal's triangle is $2^n$.\nStatement-II: For row $4$ (`1, 4, 6, 4, 1`), the sum is $1 + 4 + 6 + 4 + 1 = 16 = 2^4$, and each interior entry is the sum of the two entries directly above it.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check row sums for rows $0, 1, 2, 3, 4$: $1, 2, 4, 8, 16$.",
+    "explanation": "In Pascal's triangle, each entry in a new row is formed by adding the two entries directly above it, which doubles the row sum at every step starting from row $0$ (sum $= 1 = 2^0$). For row $4$ (`1, 4, 6, 4, 1`), the sum is $16 = 2^4$. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-ns-347-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A student measures a repeating decimal ratio $x = 0.\\overline{27}$ ($0.272727\\dots$) in a calculation and needs to express it in the simplest rational form $\\frac{p}{q}$ (where $p, q$ are coprime integers and $q \\ne 0$). What is the value of $\\frac{p}{q}$?",
+    "options": [
+      "$\\frac{3}{11}$",
+      "$\\frac{27}{100}$",
+      "$\\frac{9}{33}$",
+      "$\\frac{1}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let $x = 0.2727\\dots$, multiply by $100$, subtract $x$, and reduce the fraction to lowest terms.",
+    "explanation": "Let $x = 0.272727\\dots$\nMultiplying both sides by $100$: $100x = 27.2727\\dots$\nSubtracting the first equation from the second:\n$99x = 27 \\implies x = \\frac{27}{99} = \\frac{3}{11}$ (dividing numerator and denominator by $9$).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-pgr-347-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): The sum of all exterior angles of any convex polygon, taken in order (one at each vertex), is always $360^\\circ$, regardless of the number of sides.\nReason (R): For a convex $n$-gon, each exterior angle and its adjacent interior angle form a linear pair ($180^\\circ$), so the sum of exterior angles is $n \\cdot 180^\\circ - (n - 2) \\cdot 180^\\circ = 360^\\circ$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the interior angle sum $(n - 2) \\cdot 180^\\circ$ and subtract it from $n \\cdot 180^\\circ$.",
+    "explanation": "At each of the $n$ vertices, $\\text{interior angle} + \\text{exterior angle} = 180^\\circ$. Summing over all $n$ vertices gives $n \\cdot 180^\\circ$. Subtracting the interior angle sum $(n - 2) \\cdot 180^\\circ$ leaves $2 \\cdot 180^\\circ = 360^\\circ$ for every convex polygon. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-poly-347-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Using the algebraic identity $a^2 - b^2 = (a + b)(a - b)$, evaluate the product $103 \\times 97$ and factorise the expression $9x^2 - 16y^2$.",
+    "options": [
+      "$9991$ and $(3x + 4y)(3x - 4y)$",
+      "$9999$ and $(3x - 4y)^2$",
+      "$9991$ and $(9x + 16y)(9x - 16y)$",
+      "$9981$ and $(3x + 4y)(3x - 4y)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $103 \\times 97$ as $(100 + 3)(100 - 3)$ and $9x^2 - 16y^2$ as $(3x)^2 - (4y)^2$.",
+    "explanation": "- $103 \\times 97 = (100 + 3)(100 - 3) = 100^2 - 3^2 = 10000 - 9 = 9991$.\n- $9x^2 - 16y^2 = (3x)^2 - (4y)^2 = (3x + 4y)(3x - 4y)$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-quad-347-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In $\\triangle ABC$, if $D$ and $E$ are the mid-points of sides $AB$ and $AC$ respectively, and $BC = 12\\text{ cm}$, then $DE = 6\\text{ cm}$ and $DE \\parallel BC$.\nReason (R): By the Mid-point Theorem, the line segment joining the mid-points of two sides of a triangle is parallel to the third side and equal to half of it.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Mid-point Theorem directly to $\\triangle ABC$.",
+    "explanation": "By the Mid-point Theorem (Reason R), the segment $DE$ joining the mid-points of $AB$ and $AC$ satisfies $DE \\parallel BC$ and $DE = \\frac{1}{2}BC = \\frac{1}{2}(12) = 6\\text{ cm}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-stat-347-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the statistical terms/graphs in List I with their definitions in List II:\n\nList I:\n(P) Class mark of an interval\n(Q) Histogram\n(R) Frequency polygon\n(S) Bar graph\n\nList II:\n(1) Graphical display of categorical/discrete data using equal-width bars with equal gaps\n(2) $\\frac{\\text{Upper limit} + \\text{Lower limit}}{2}$\n(3) Graphical display of continuous grouped data using adjacent rectangles with no gaps\n(4) Closed figure formed by joining mid-points of the tops of consecutive histogram rectangles",
+    "options": [
+      "P-2, Q-3, R-4, S-1",
+      "P-2, Q-1, R-4, S-3",
+      "P-4, Q-3, R-2, S-1",
+      "P-2, Q-4, R-3, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that histograms have no gaps between bars for continuous classes, unlike bar graphs.",
+    "explanation": "- (P) Class mark $= \\frac{\\text{Upper limit} + \\text{Lower limit}}{2}$ $\\rightarrow$ (2).\n- (Q) Histogram uses adjacent rectangles for continuous class intervals $\\rightarrow$ (3).\n- (R) Frequency polygon joins the mid-points of the upper horizontal sides of histogram rectangles $\\rightarrow$ (4).\n- (S) Bar graph uses separated bars of uniform width for discrete categories $\\rightarrow$ (1).\nHence P-2, Q-3, R-4, S-1.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-sav-347-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the 3D solids (of radius $r$, height $h$, slant height $l$) in List I with their formulas in List II:\n\nList I:\n(P) Curved surface area of a right circular cone\n(Q) Total surface area of a solid hemisphere\n(R) Volume of a sphere\n(S) Volume of a right circular cone\n\nList II:\n(1) $\\frac{1}{3}\\pi r^2 h$\n(2) $\\frac{4}{3}\\pi r^3$\n(3) $\\pi r l$\n(4) $3\\pi r^2$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-2, R-4, S-1",
+      "P-1, Q-4, R-2, S-3",
+      "P-4, Q-3, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "A solid hemisphere has a curved area $2\\pi r^2$ plus a circular base $\\pi r^2$.",
+    "explanation": "- (P) CSA of a cone $= \\pi r l$ $\\rightarrow$ (3).\n- (Q) TSA of a solid hemisphere $= 2\\pi r^2 + \\pi r^2 = 3\\pi r^2$ $\\rightarrow$ (4).\n- (R) Volume of a sphere $= \\frac{4}{3}\\pi r^3$ $\\rightarrow$ (2).\n- (S) Volume of a cone $= \\frac{1}{3}\\pi r^2 h$ $\\rightarrow$ (1).\nHence P-3, Q-4, R-2, S-1.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-tri-347-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: In an isosceles triangular roof truss $\\triangle ABC$ with $AB = AC$, the vertical apex angle is $\\angle A = 40^\\circ$. Find the measures of the base angles $\\angle B$ and $\\angle C$.",
+    "options": [
+      "$\\angle B = \\angle C = 70^\\circ$",
+      "$\\angle B = \\angle C = 50^\\circ$",
+      "$\\angle B = 80^\\circ,\\ \\angle C = 60^\\circ$",
+      "$\\angle B = \\angle C = 140^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Angles opposite to equal sides of an isosceles triangle are equal, and all three angles sum to $180^\\circ$.",
+    "explanation": "Since $AB = AC$, $\\angle B = \\angle C = x$.\nBy the angle sum property of a triangle:\n$40^\\circ + x + x = 180^\\circ \\implies 2x = 140^\\circ \\implies x = 70^\\circ$.\nThus $\\angle B = \\angle C = 70^\\circ$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-ap-347-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "अपठित गद्यांश से संबंधित सूची-I के पदों को सूची-II में उनके सही अर्थ से सुमेलित कीजिए:\n\nसूची-I:\n(P) शीर्षक का चयन\n(Q) केंद्रीय भाव\n(R) पर्यायवाची शब्द\n(S) विलोम शब्द\n\nसूची-II:\n(1) गद्यांश के मुख्य विचार और उद्देश्य का संक्षिप्त सार\n(2) समान अर्थ प्रकट करने वाला शब्द\n(3) विपरीत अर्थ प्रकट करने वाला शब्द\n(4) गद्यांश के मूल विषय को दर्शाने वाला संक्षिप्त एवं सटीक नाम",
+    "options": [
+      "P-4, Q-1, R-2, S-3",
+      "P-1, Q-4, R-2, S-3",
+      "P-4, Q-2, R-1, S-3",
+      "P-4, Q-1, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "शीर्षक संक्षिप्त नाम होता है, जबकि केंद्रीय भाव मुख्य संदेश होता है।",
+    "explanation": "- (P) शीर्षक: मूल विषय को दर्शाने वाला संक्षिप्त एवं सटीक नाम $\\rightarrow$ (4)।\n- (Q) केंद्रीय भाव: गद्यांश के मुख्य विचार और उद्देश्य का सार $\\rightarrow$ (1)।\n- (R) पर्यायवाची: समान अर्थ वाला शब्द $\\rightarrow$ (2)।\n- (S) विलोम: विपरीत अर्थ वाला शब्द $\\rightarrow$ (3)।\nअतः सही मिलान P-4, Q-1, R-2, S-3 है।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-vb-347-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "निम्नलिखित वाक्य और काव्य-पंक्ति का विश्लेषण कीजिए:\n1. वाक्य: \"संभवतः आज शाम को वर्षा हो सकती है।\"\n2. काव्य-पंक्ति: \"तरनि तनूजा तट तमाल तरुवर बहु छाए।\"\nअर्थ के आधार पर वाक्य का भेद और काव्य-पंक्ति में प्रयुक्त अलंकार क्रमशः कौन-से हैं?",
+    "options": [
+      "संदेहवाचक वाक्य; अनुप्रास अलंकार",
+      "इच्छावाचक वाक्य; यमक अलंकार",
+      "विधानवाचक वाक्य; उपमा अलंकार",
+      "संकेतवाचक वाक्य; श्लेष अलंकार"
+    ],
+    "correctIndex": 0,
+    "hint": "'संभवतः' शब्द संभावना/संदेह को दर्शाता है, और पंक्ति में 'त' वर्ण की आवृत्ति हो रही है।",
+    "explanation": "- वाक्य में 'संभवतः' द्वारा कार्य के होने में संदेह/संभावना व्यक्त की गई है, अतः यह संदेहवाचक वाक्य है।\n- काव्य-पंक्ति में 'त' वर्ण की बार-बार आवृत्ति होने से अनुप्रास अलंकार है।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-gk-347-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "गद्य एवं काव्य खंड",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "कथन (A): 'प्रेमचंद के फटे जूते' पाठ में हरिशंकर परसाई ने प्रेमचंद के फटे जूते के माध्यम से उनकी सादगी और समाज के दिखावे (पाखंड) पर तीखा व्यंग्य किया है।\nकारण (R): प्रेमचंद ने अपनी वास्तविक स्थिति को छिपाने के बजाय सहज रूप से स्वीकार किया, जबकि समाज का बड़ा वर्ग बाहरी चमक-दमक को अधिक महत्व देता है।\nसही विकल्प चुनिए:",
+    "options": [
+      "कथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या करता है",
+      "कथन (A) और कारण (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं करता है",
+      "कथन (A) सही है, किंतु कारण (R) गलत है",
+      "कथन (A) गलत है, किंतु कारण (R) सही है"
+    ],
+    "correctIndex": 0,
+    "hint": "परसाई के व्यंग्य का मूल उद्देश्य प्रेमचंद की सहजता और समाज के आडंबर की तुलना करना है।",
+    "explanation": "हरिशंकर परसाई ने प्रेमचंद के चित्र में दिखते फटे जूते को आधार बनाकर उनकी सादगी, ईमानदारी और समाज में व्याप्त दिखावे की प्रवृत्ति पर व्यंग्य किया है। कथन (A) और कारण (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या करता है।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-vyak-347-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "व्याकरण — उपसर्ग, प्रत्यय एवं समास",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "निम्नलिखित दो कथनों पर विचार कीजिए:\nकथन-I: 'नीलकमल' शब्द में कर्मधारय समास है, क्योंकि इसमें पहला पद 'नील' विशेषण और दूसरा पद 'कमल' विशेष्य है।\nकथन-II: 'अभिमान' शब्द में 'अभि' उपसर्ग है और 'मान' मूल शब्द है, जबकि 'लिखावट' शब्द में 'लिख' धातु के साथ 'आवट' प्रत्यय जुड़ा है।\nसही विकल्प चुनिए:",
+    "options": [
+      "कथन-I और कथन-II दोनों सही हैं",
+      "कथन-I और कथन-II दोनों गलत हैं",
+      "कथन-I सही है, किंतु कथन-II गलत है",
+      "कथन-I गलत है, किंतु कथन-II सही है"
+    ],
+    "correctIndex": 0,
+    "hint": "विशेषण-विशेष्य संबंध कर्मधारय समास की पहचान है; उपसर्ग शब्द के आरंभ में और प्रत्यय अंत में जुड़ते हैं।",
+    "explanation": "'नीलकमल' (नीला है जो कमल) में विशेषण-विशेष्य संबंध होने से कर्मधारय समास है। 'अभि + मान = अभिमान' में 'अभि' उपसर्ग है और 'लिख + आवट = लिखावट' में 'आवट' प्रत्यय है। दोनों कथन सही हैं।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-eng-gvt-347-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Kaveri",
+    "chapter": "Grammar & Voice Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding active-to-passive voice transformation:\nStatement-I: The passive voice of \"The chef prepared a delicious meal\" is \"A delicious meal was prepared by the chef.\"\nStatement-II: When converting a simple past active sentence ($V_2$) into passive voice, the auxiliary verb `was` or `were` is followed by the past participle ($V_3$) of the main verb.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the tense of \"prepared\" (simple past) and the subject-verb agreement with \"A delicious meal\".",
+    "explanation": "\"The chef prepared a delicious meal\" is in the simple past tense. Its passive form uses the singular auxiliary `was` + past participle `prepared`: \"A delicious meal was prepared by the chef.\" Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

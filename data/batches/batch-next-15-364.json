@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-math-rf-364-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The domain of the real-valued function $f(x) = \\sqrt{9 - x^2}$ is $[-3, 3]$ and its range is $[0, 3]$.\nReason (R): For $\\sqrt{9 - x^2}$ to be real, $9 - x^2 \\ge 0 \\implies -3 \\le x \\le 3$; on $[-3, 3]$, $9 - x^2$ takes all values in $[0, 9]$, so $\\sqrt{9 - x^2} \\in [0, 3]$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that the principal square root $\\sqrt{u}$ is always non-negative ($\\ge 0$).",
+    "explanation": "Requiring $9 - x^2 \\ge 0$ gives $x^2 \\le 9$, i.e., domain $[-3, 3]$. Since $0 \\le 9 - x^2 \\le 9$ on this domain, taking the principal square root yields the range $[0, 3]$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-seq-364-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding two positive real numbers $a$ and $b$:\nStatement-I: If the Arithmetic Mean (A.M.) and Geometric Mean (G.M.) of $a$ and $b$ are $10$ and $8$, respectively, then the two numbers are $4$ and $16$.\nStatement-II: Since $\\frac{a + b}{2} = 10 \\implies a + b = 20$ and $\\sqrt{ab} = 8 \\implies ab = 64$, the numbers are the roots of $t^2 - 20t + 64 = 0$, which factors as $(t - 4)(t - 16) = 0$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Form the quadratic equation $t^2 - (a+b)t + ab = 0$ whose roots are $a$ and $b$.",
+    "explanation": "$a + b = 2(10) = 20$ and $ab = 8^2 = 64$. Solving $t^2 - 20t + 64 = 0 \\implies (t - 4)(t - 16) = 0$ gives $4$ and $16$. Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sets-364-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: In a survey of $100$ students, $60$ opted for Mathematics, $50$ opted for Biology, and $20$ opted for neither subject. How many students opted for **both** Mathematics and Biology, and how many opted for **Mathematics only**?",
+    "options": [
+      "30 opted for both; 30 opted for Mathematics only",
+      "20 opted for both; 40 opted for Mathematics only",
+      "30 opted for both; 20 opted for Mathematics only",
+      "10 opted for both; 50 opted for Mathematics only"
+    ],
+    "correctIndex": 0,
+    "hint": "First compute $n(M \\cup B) = 100 - 20 = 80$, then use $n(M \\cap B) = n(M) + n(B) - n(M \\cup B)$.",
+    "explanation": "- Students opting for at least one subject: $n(M \\cup B) = 100 - 20 = 80$.\n- Both subjects: $n(M \\cap B) = 60 + 50 - 80 = 30$.\n- Mathematics only: $60 - 30 = 30$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-stat-364-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Find the mean deviation about the median for the following dataset:\n$3, 9, 5, 3, 12, 10, 18, 4, 7, 19, 21$",
+    "options": [
+      "$\\frac{58}{11} \\approx 5.27$",
+      "$\\frac{55}{11} = 5.00$",
+      "$\\frac{60}{11} \\approx 5.45$",
+      "$\\frac{48}{11} \\approx 4.36$"
+    ],
+    "correctIndex": 0,
+    "hint": "Arrange the $11$ observations in ascending order, find the $6$th observation (median $= 9$), and average $|x_i - 9|$.",
+    "explanation": "- Sorted data ($n = 11$): $3, 3, 4, 5, 7, 9, 10, 12, 18, 19, 21$.\n- Median ($6$th value) $= 9$.\n- Absolute deviations $|x_i - 9|$: $6, 6, 5, 4, 2, 0, 1, 3, 9, 10, 12$, whose sum is $58$.\n- Mean deviation about median $= \\frac{58}{11} \\approx 5.27$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sl-364-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement-I: The perpendicular distance from the point $(3, -5)$ to the line $3x - 4y - 26 = 0$ is $\\frac{3}{5}$.\nStatement-II: Applying $d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}$ gives $d = \\frac{|3(3) - 4(-5) - 26|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|9 + 20 - 26|}{5} = \\frac{3}{5}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Carefully substitute $x_1 = 3$ and $y_1 = -5$ into $|3x_1 - 4y_1 - 26|$.",
+    "explanation": "$d = \\frac{|3(3) - 4(-5) - 26|}{\\sqrt{9 + 16}} = \\frac{|9 + 20 - 26|}{5} = \\frac{3}{5}$. Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-trig-364-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A rotating wheel makes $360$ complete revolutions in $1$ minute. Through how many radians does it turn in $1$ second?",
+    "options": [
+      "$12\\pi\\text{ rad}$",
+      "$6\\pi\\text{ rad}$",
+      "$24\\pi\\text{ rad}$",
+      "$360\\pi\\text{ rad}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find revolutions per second ($360 / 60$) and multiply by $2\\pi$ radians per revolution.",
+    "explanation": "- Number of revolutions in $1\\text{ second} = \\frac{360}{60} = 6$.\n- Since $1$ full revolution $= 2\\pi\\text{ rad}$, angle turned in $1\\text{ second} = 6 \\times 2\\pi = 12\\pi\\text{ rad}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-grav-364-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The escape speed from the surface of the Earth ($v_e = \\sqrt{2gR} \\approx 11.2\\text{ km/s}$) is independent of the mass of the projected object and the angle of projection (neglecting air resistance).\nReason (R): Escape speed is obtained by equating total initial mechanical energy $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$ to zero at infinity; the mass $m$ cancels out and energy conservation is direction-independent.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0$ for $v_e$.",
+    "explanation": "From energy conservation, $\\frac{1}{2}mv_e^2 = \\frac{GMm}{R} \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$, which is independent of both the projectile's mass $m$ and launch direction. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-ktg-364-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "According to the law of equipartition of energy, what are the total degrees of freedom $f$ and the adiabatic index $\\gamma = \\frac{C_P}{C_V}$ for a **rigid diatomic** gas molecule (such as $\\text{N}_2$ or $\\text{O}_2$ at room temperature, neglecting vibrational modes)?",
+    "options": [
+      "$f = 5;\\ \\gamma = \\frac{7}{5} = 1.4$",
+      "$f = 3;\\ \\gamma = \\frac{5}{3} \\approx 1.67$",
+      "$f = 6;\\ \\gamma = \\frac{4}{3} \\approx 1.33$",
+      "$f = 7;\\ \\gamma = \\frac{9}{7} \\approx 1.29$"
+    ],
+    "correctIndex": 0,
+    "hint": "A rigid diatomic molecule has $3$ translational and $2$ rotational degrees of freedom; use $\\gamma = 1 + \\frac{2}{f}$.",
+    "explanation": "A rigid diatomic molecule has $f = 3 + 2 = 5$ degrees of freedom. Thus $C_V = \\frac{5}{2}R$, $C_P = \\frac{7}{2}R$, and $\\gamma = \\frac{C_P}{C_V} = \\frac{7}{5} = 1.4$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-lom-364-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match the dynamical concepts/situations in List I with their formulas in List II:\n\nList I:\n(P) Maximum safe speed on a flat circular road of radius $R$ with friction $\\mu_s$\n(Q) Optimum speed (zero friction needed) on a banked road of radius $R$ and banking angle $\\theta$\n(R) Impulse of a force ($\\vec{J}$)\n(S) Angle of repose ($\\alpha$) on an incline with static friction $\\mu_s$\n\nList II:\n(1) $\\sqrt{Rg\\tan\\theta}$\n(2) $\\tan^{-1}(\\mu_s)$\n(3) $\\sqrt{\\mu_s Rg}$\n(4) Change in linear momentum ($\\Delta\\vec{p}$)",
+    "options": [
+      "P-3, Q-1, R-4, S-2",
+      "P-1, Q-3, R-4, S-2",
+      "P-3, Q-1, R-2, S-4",
+      "P-4, Q-1, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Flat road turning relies on friction ($\\mu_s$), whereas optimum banking speed relies on $\\tan\\theta$.",
+    "explanation": "- (P) Flat circular road: $v_{\\max} = \\sqrt{\\mu_s Rg}$ $\\rightarrow$ (3).\n- (Q) Optimum speed on banked road: $v_0 = \\sqrt{Rg\\tan\\theta}$ $\\rightarrow$ (1).\n- (R) Impulse: $\\vec{J} = \\Delta\\vec{p}$ $\\rightarrow$ (4).\n- (S) Angle of repose: $\\tan\\alpha = \\mu_s \\implies \\alpha = \\tan^{-1}(\\mu_s)$ $\\rightarrow$ (2).\nHence P-3, Q-1, R-4, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-mpf-364-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Bernoulli's principle:\nStatement-I: For an ideal (incompressible, non-viscous) fluid in steady streamline flow, the sum $P + \\frac{1}{2}\\rho v^2 + \\rho g h$ remains constant along a streamline.\nStatement-II: Bernoulli's equation is a direct statement of the law of conservation of mechanical energy per unit volume for a flowing ideal fluid.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify each term in $P + \\frac{1}{2}\\rho v^2 + \\rho g h$ as pressure energy, kinetic energy, and potential energy per unit volume.",
+    "explanation": "Along a streamline of an ideal fluid in steady flow, the sum of pressure ($P$), kinetic energy per unit volume ($\\frac{1}{2}\\rho v^2$), and gravitational potential energy per unit volume ($\\rho g h$) is conserved. Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-mps-364-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A steel wire of length $L = 2.0\\text{ m}$ and cross-sectional area $A = 2.0 \\times 10^{-6}\\text{ m}^2$ is stretched by a tensile force $F = 400\\text{ N}$. Taking Young's modulus of steel $Y = 2.0 \\times 10^{11}\\text{ N/m}^2$, calculate the tensile stress and the elongation $\\Delta L$ of the wire.",
+    "options": [
+      "Stress $= 2.0 \\times 10^8\\text{ N/m}^2$; $\\Delta L = 2.0\\text{ mm}$",
+      "Stress $= 2.0 \\times 10^8\\text{ N/m}^2$; $\\Delta L = 1.0\\text{ mm}$",
+      "Stress $= 4.0 \\times 10^8\\text{ N/m}^2$; $\\Delta L = 4.0\\text{ mm}$",
+      "Stress $= 1.0 \\times 10^8\\text{ N/m}^2$; $\\Delta L = 2.0\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\sigma = F/A$ and $\\Delta L = \\frac{\\sigma L}{Y}$.",
+    "explanation": "- Tensile stress: $\\sigma = \\frac{F}{A} = \\frac{400}{2.0 \\times 10^{-6}} = 2.0 \\times 10^8\\text{ N/m}^2$.\n- Elongation: $\\Delta L = \\frac{\\sigma L}{Y} = \\frac{(2.0 \\times 10^8)(2.0)}{2.0 \\times 10^{11}} = 2.0 \\times 10^{-3}\\text{ m} = 2.0\\text{ mm}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-mip-364-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): On level ground (neglecting air resistance), a projectile achieves the exact same horizontal range $R$ for any two complementary angles of projection $\\theta$ and $(90^\\circ - \\theta)$ when launched with the same speed $u$.\nReason (R): The horizontal range is $R = \\frac{u^2 \\sin(2\\theta)}{g}$, and $\\sin\\left(2(90^\\circ - \\theta)\\right) = \\sin(180^\\circ - 2\\theta) = \\sin(2\\theta)$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $\\sin(180^\\circ - \\phi) = \\sin\\phi$ with $\\phi = 2\\theta$.",
+    "explanation": "Since $\\sin(2(90^\\circ - \\theta)) = \\sin(180^\\circ - 2\\theta) = \\sin(2\\theta)$, the range formula $R = \\frac{u^2\\sin 2\\theta}{g}$ yields identical values for $\\theta$ and $90^\\circ - \\theta$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-misl-364-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A ball is thrown vertically upward from the ground with an initial speed of $30\\text{ m/s}$. Taking $g = 10\\text{ m/s}^2$ and neglecting air resistance, find the maximum height reached and the total time of flight before it returns to the ground.",
+    "options": [
+      "$H_{\\max} = 45\\text{ m};\\ T = 6\\text{ s}$",
+      "$H_{\\max} = 90\\text{ m};\\ T = 6\\text{ s}$",
+      "$H_{\\max} = 45\\text{ m};\\ T = 3\\text{ s}$",
+      "$H_{\\max} = 30\\text{ m};\\ T = 4\\text{ s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $H_{\\max} = \\frac{u^2}{2g}$ and $T = \\frac{2u}{g}$.",
+    "explanation": "- Maximum height: $H_{\\max} = \\frac{u^2}{2g} = \\frac{30^2}{2 \\times 10} = \\frac{900}{20} = 45\\text{ m}$.\n- Total time of flight: $T = \\frac{2u}{g} = \\frac{2 \\times 30}{10} = 6\\text{ s}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-osc-364-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Simple Harmonic Motion (SHM):\nStatement-I: In SHM, the restoring acceleration $a = -\\omega^2 x$ is always proportional to displacement $x$ from the mean position and directed opposite to it.\nStatement-II: The speed of the oscillating particle is maximum ($v_{\\max} = A\\omega$) at the mean position ($x = 0$) and zero at the extreme positions ($x = \\pm A$), where acceleration has maximum magnitude ($a_{\\max} = A\\omega^2$).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $v = \\omega\\sqrt{A^2 - x^2}$ and $a = -\\omega^2 x$.",
+    "explanation": "In SHM, $a = -\\omega^2 x$ (maximum magnitude $A\\omega^2$ at $x = \\pm A$, zero at $x = 0$) and $v = \\omega\\sqrt{A^2 - x^2}$ (maximum $A\\omega$ at $x = 0$, zero at $x = \\pm A$). Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-sprm-364-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: A solid cylinder of mass $M = 4\\text{ kg}$ and radius $R = 0.5\\text{ m}$ rotates about its own geometric axis with an angular speed $\\omega = 10\\text{ rad/s}$. Using $I = \\frac{1}{2}MR^2$, calculate its moment of inertia $I$ and rotational kinetic energy $K_{\\text{rot}}$.",
+    "options": [
+      "$I = 0.5\\text{ kg}\\cdot\\text{m}^2;\\ K_{\\text{rot}} = 25\\text{ J}$",
+      "$I = 1.0\\text{ kg}\\cdot\\text{m}^2;\\ K_{\\text{rot}} = 50\\text{ J}$",
+      "$I = 0.5\\text{ kg}\\cdot\\text{m}^2;\\ K_{\\text{rot}} = 50\\text{ J}$",
+      "$I = 0.25\\text{ kg}\\cdot\\text{m}^2;\\ K_{\\text{rot}} = 12.5\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $I = \\frac{1}{2}MR^2$ and then $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$.",
+    "explanation": "- Moment of inertia: $I = \\frac{1}{2}(4)(0.5)^2 = 2 \\times 0.25 = 0.5\\text{ kg}\\cdot\\text{m}^2$.\n- Rotational kinetic energy: $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2 = \\frac{1}{2}(0.5)(10)^2 = 25\\text{ J}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

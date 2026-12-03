@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_m_cn_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the modulus of the complex number $z = \\frac{1 + i}{1 - i}$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\sqrt{2}$",
+      "$2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $|z_1 / z_2| = |z_1| / |z_2|$, or simplify $z$ by multiplying numerator and denominator by $(1 + i)$.",
+    "explanation": "$|z| = \\frac{|1+i|}{|1-i|} = \\frac{\\sqrt{1^2 + 1^2}}{\\sqrt{1^2 + (-1)^2}} = \\frac{\\sqrt{2}}{\\sqrt{2}} = 1$. (Also, $\\frac{1+i}{1-i} = i$, whose modulus is $1$.)",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_cg_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "What is the equation of the circle with centre $(2, -3)$ that passes through the origin $(0, 0)$?",
+    "options": [
+      "$x^2 + y^2 - 4x + 6y = 0$",
+      "$x^2 + y^2 + 4x - 6y = 0$",
+      "$x^2 + y^2 - 4x + 6y - 13 = 0$",
+      "$x^2 + y^2 - 2x + 3y = 0$"
+    ],
+    "correctIndex": 0,
+    "hint": "The radius $r$ is the distance from $(2, -3)$ to $(0, 0)$, so $r^2 = 2^2 + (-3)^2 = 13$.",
+    "explanation": "Equation of the circle is $(x - 2)^2 + (y + 3)^2 = 13 \\implies x^2 - 4x + 4 + y^2 + 6y + 9 = 13 \\implies x^2 + y^2 - 4x + 6y = 0$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_de_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the integrating factor (IF) of the linear differential equation $\\frac{dy}{dx} + \\frac{y}{x} = x^2$ for $x > 0$?",
+    "options": [
+      "$e^x$",
+      "$\\ln x$",
+      "$x$",
+      "$\\frac{1}{x}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare with $\\frac{dy}{dx} + P(x)y = Q(x)$ and compute $\\text{IF} = e^{\\int P(x)\\,dx}$.",
+    "explanation": "Here $P(x) = \\frac{1}{x}$. Therefore, $\\text{IF} = e^{\\int \\frac{1}{x}\\,dx} = e^{\\ln x} = x$ (since $x > 0$).",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_ic_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "What is the value of the definite integral $\\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$?",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$",
+      "$1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the King's property $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ and add the two expressions.",
+    "explanation": "Let $I = \\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$. Replacing $x$ by $\\frac{\\pi}{2} - x$ gives $I = \\int_0^{\\pi/2} \\frac{\\cos x}{\\cos x + \\sin x}\\,dx$. Adding both gives $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\implies I = \\frac{\\pi}{4}$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_lcd_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the value of $\\lim_{x \\to 0} \\frac{1 - \\cos x}{x^2}$?",
+    "options": [
+      "$0$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $1 - \\cos x = 2\\sin^2\\left(\\frac{x}{2}\\right)$ or L'Hôpital's rule.",
+    "explanation": "$\\lim_{x \\to 0} \\frac{1 - \\cos x}{x^2} = \\lim_{x \\to 0} \\frac{2\\sin^2(x/2)}{4(x/2)^2} = \\frac{1}{2} \\left(\\lim_{x \\to 0} \\frac{\\sin(x/2)}{x/2}\\right)^2 = \\frac{1}{2}$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_md_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "If $A$ is a square matrix of order $3 \\times 3$ such that $|A| = 5$, what is the value of $|2A|$?",
+    "options": [
+      "$10$",
+      "$20$",
+      "$40$",
+      "$25$"
+    ],
+    "correctIndex": 2,
+    "hint": "For a square matrix of order $n$, $|kA| = k^n |A|$.",
+    "explanation": "Since $A$ is a $3 \\times 3$ matrix ($n = 3$), $|2A| = 2^3 |A| = 8 \\times 5 = 40$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_pc_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In how many distinct ways can all the letters of the word `APPLE` be arranged?",
+    "options": [
+      "$120$",
+      "$60$",
+      "$24$",
+      "$30$"
+    ],
+    "correctIndex": 1,
+    "hint": "There are $5$ letters in total, with the letter `P` repeated $2$ times.",
+    "explanation": "The number of distinct permutations of $5$ letters where `P` appears twice is $\\frac{5!}{2!} = \\frac{120}{2} = 60$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_ss_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "If the arithmetic mean (AM) and geometric mean (GM) of two positive numbers $a$ and $b$ are $10$ and $8$, respectively, what is the value of $a + b$?",
+    "options": [
+      "$16$",
+      "$18$",
+      "$20$",
+      "$64$"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall $\\text{AM} = \\frac{a + b}{2}$.",
+    "explanation": "Since the arithmetic mean of $a$ and $b$ is $\\frac{a + b}{2} = 10$, we directly obtain $a + b = 20$. (Further, $\\sqrt{ab} = 8 \\implies ab = 64$, giving the numbers $16$ and $4$.)",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_srf_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the domain of the real-valued function $f(x) = \\sqrt{9 - x^2}$?",
+    "options": [
+      "$(-3, 3)$",
+      "$[-3, 3]$",
+      "$[0, 3]$",
+      "$(-\\infty, -3] \\cup [3, \\infty)$"
+    ],
+    "correctIndex": 1,
+    "hint": "For a real square root, the expression inside the radical must be non-negative: $9 - x^2 \\ge 0$.",
+    "explanation": "$f(x)$ is defined for real values when $9 - x^2 \\ge 0 \\implies x^2 \\le 9 \\implies -3 \\le x \\le 3$. Thus, the domain is $[-3, 3]$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_sp_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Two fair six-sided dice are thrown simultaneously. What is the probability of obtaining a sum of $9$?",
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{36}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Count the ordered pairs $(a, b)$ with $a + b = 9$ out of $36$ total outcomes.",
+    "explanation": "The favourable outcomes for a sum of $9$ are $(3, 6), (4, 5), (5, 4), (6, 3)$—a total of $4$ outcomes out of $36$. Probability $= \\frac{4}{36} = \\frac{1}{9}$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_3d_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the angle between the two lines $\\frac{x - 1}{2} = \\frac{y - 2}{2} = \\frac{z - 3}{1}$ and $\\frac{x}{1} = \\frac{y}{-1} = \\frac{z}{0}$?",
+    "options": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 3,
+    "hint": "Take the dot product of the direction ratio vectors $(2, 2, 1)$ and $(1, -1, 0)$.",
+    "explanation": "The direction ratios of the two lines are $(2, 2, 1)$ and $(1, -1, 0)$. Their dot product is $2(1) + 2(-1) + 1(0) = 0$, which means the lines are perpendicular ($90^\\circ$).",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_tr_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "What is the exact value of $\\tan 15^\\circ$?",
+    "options": [
+      "$2 + \\sqrt{3}$",
+      "$2 - \\sqrt{3}$",
+      "$\\sqrt{3} - 1$",
+      "$1 - \\sqrt{3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Write $15^\\circ = 45^\\circ - 30^\\circ$ and apply $\\tan(A - B) = \\frac{\\tan A - \\tan B}{1 + \\tan A \\tan B}$.",
+    "explanation": "$\\tan(45^\\circ - 30^\\circ) = \\frac{1 - 1/\\sqrt{3}}{1 + 1/\\sqrt{3}} = \\frac{\\sqrt{3} - 1}{\\sqrt{3} + 1} = \\frac{(\\sqrt{3} - 1)^2}{3 - 1} = \\frac{4 - 2\\sqrt{3}}{2} = 2 - \\sqrt{3}$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_va_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "If $|\\vec{a}| = 3$, $|\\vec{b}| = 4$, and $|\\vec{a} + \\vec{b}| = 5$, what is the angle between $\\vec{a}$ and $\\vec{b}$?",
+    "options": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 3,
+    "hint": "Square both sides of $|\\vec{a} + \\vec{b}| = 5$ using $|\\vec{a} + \\vec{b}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 + 2\\vec{a}\\cdot\\vec{b}$.",
+    "explanation": "$|\\vec{a} + \\vec{b}|^2 = 3^2 + 4^2 + 2|\\vec{a}||\\vec{b}|\\cos\\theta \\implies 25 = 9 + 16 + 24\\cos\\theta \\implies \\cos\\theta = 0 \\implies \\theta = 90^\\circ$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_p_ce_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "A uniform metallic wire of resistance $R$ is stretched uniformly to double its original length while keeping its volume constant. What is its new resistance?",
+    "options": [
+      "$2R$",
+      "$4R$",
+      "$\\frac{R}{2}$",
+      "$\\frac{R}{4}$"
+    ],
+    "correctIndex": 1,
+    "hint": "When length doubles at constant volume ($V = AL$), the cross-sectional area halves.",
+    "explanation": "Since volume $V = AL$ is constant, doubling length ($L' = 2L$) halves the area ($A' = A/2$). Hence, $R' = \\rho \\frac{L'}{A'} = \\rho \\frac{2L}{A/2} = 4\\rho\\frac{L}{A} = 4R$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_dnan_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "A proton and an $\\alpha$-particle are accelerated from rest through the same potential difference $V$. What is the ratio of their de Broglie wavelengths $\\lambda_p : \\lambda_\\alpha$?",
+    "options": [
+      "$2 : 1$",
+      "$2\\sqrt{2} : 1$",
+      "$1 : 2\\sqrt{2}$",
+      "$4 : 1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\lambda = \\frac{h}{\\sqrt{2mqV}}$ with $m_\\alpha = 4m_p$ and $q_\\alpha = 2q_p$.",
+    "explanation": "Since $\\lambda = \\frac{h}{\\sqrt{2mqV}}$ and $V$ is the same, $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{\\frac{(4m_p)(2q_p)}{m_p q_p}} = \\sqrt{8} = 2\\sqrt{2} : 1$.",
+    "source": "JEE Main Physics (pattern-based)"
+  }
+]

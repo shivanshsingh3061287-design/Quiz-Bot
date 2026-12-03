@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-phy-msprb-425-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** When no external torque acts on a rotating system, its angular momentum $L = I\\omega$ is conserved; thus, when an ice skater pulls her arms inward, her moment of inertia $I$ decreases and her angular speed $\\omega$ increases.\n**Statement II:** According to the perpendicular-axis theorem, the moment of inertia of a solid sphere about any diameter equals the sum of its moments of inertia about two mutually perpendicular diameters.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the geometric restriction on the perpendicular-axis theorem ($I_z = I_x + I_y$).",
+    "explanation": "Conservation of angular momentum ($I_1\\omega_1 = I_2\\omega_2$) explains why pulling arms inward reduces $I$ and increases $\\omega$ (Statement I is true). The perpendicular-axis theorem ($I_z = I_x + I_y$) applies **only to planar (2D) laminae**, not to 3D bodies such as a solid sphere (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ow-425-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** In simple harmonic motion, the magnitude of restoring acceleration $|a| = \\omega^2 |x|$ is maximum at the extreme positions ($x = \\pm A$) and zero at the mean position ($x = 0$), whereas speed is maximum at the mean position.\n**Statement II:** When two sound waves of slightly different frequencies $f_1$ and $f_2$ interfere, the beat frequency heard is $\\frac{|f_1 - f_2|}{2}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the exact formula for beat frequency $f_{\\text{beat}}$.",
+    "explanation": "In SHM, $a = -\\omega^2 x$ peaks at $x = \\pm A$, while $v = \\omega\\sqrt{A^2 - x^2}$ peaks at $x = 0$ (Statement I is true). Beat frequency equals $|f_1 - f_2|$ (number of maxima per second), not $\\frac{|f_1 - f_2|}{2}$ (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-pbm-425-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In a capillary-rise setup, a clean glass capillary tube of internal radius $r = 0.5\\text{ mm}$ is dipped vertically into pure water ($T = 0.070\\text{ N m}^{-1}$, $\\rho = 1000\\text{ kg m}^{-3}$, angle of contact $\\theta = 0^\\circ$, $g = 10\\text{ m s}^{-2}$). To what height $h$ does water rise inside the capillary tube?",
+    "options": [
+      "$2.8\\text{ cm}$",
+      "$1.4\\text{ cm}$",
+      "$5.6\\text{ cm}$",
+      "$0.28\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $r = 0.5\\text{ mm} = 5 \\times 10^{-4}\\text{ m}$ and apply Jurin's law $h = \\frac{2T\\cos\\theta}{r\\rho g}$.",
+    "explanation": "Using $h = \\frac{2T\\cos\\theta}{r\\rho g} = \\frac{2(0.070)(\\cos 0^\\circ)}{(5 \\times 10^{-4})(1000)(10)} = \\frac{0.14}{5} = 0.028\\text{ m} = 2.8\\text{ cm}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-tkt-425-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "**Case Study:** Two moles ($n = 2$) of an ideal monatomic gas ($C_P = \\frac{5}{2}R$) undergo an isobaric expansion from $300\\text{ K}$ to $400\\text{ K}$. Taking $R = 8.31\\text{ J mol}^{-1}\\text{ K}^{-1}$, what are the work done $W$ by the gas and the heat absorbed $Q$ during this process?",
+    "options": [
+      "$W = 1662\\text{ J}$ and $Q = 4155\\text{ J}$",
+      "$W = 1662\\text{ J}$ and $Q = 2493\\text{ J}$",
+      "$W = 831\\text{ J}$ and $Q = 4155\\text{ J}$",
+      "$W = 2493\\text{ J}$ and $Q = 4155\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In an isobaric process, $W = nR\\Delta T$ and $Q = nC_P\\Delta T$.",
+    "explanation": "Here $\\Delta T = 400 - 300 = 100\\text{ K}$. Work done $W = nR\\Delta T = 2 \\times 8.31 \\times 100 = 1662\\text{ J}$. Heat absorbed $Q = nC_P\\Delta T = 2 \\times \\frac{5}{2}R \\times 100 = 500 \\times 8.31 = 4155\\text{ J}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-um-425-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A physical quantity $P$ is determined from four measured quantities $a, b, c,$ and $d$ via $P = \\dfrac{a^3 b^2}{\\sqrt{c}\\,d}$. If the percentage errors in measuring $a, b, c,$ and $d$ are $1\\%$, $2\\%$, $4\\%$, and $3\\%$ respectively, what is the maximum percentage error in $P$?",
+    "options": [
+      "$12\\%$",
+      "$10\\%$",
+      "$14\\%$",
+      "$8\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Add the weighted percentage errors with positive signs: $3(\\Delta a/a) + 2(\\Delta b/b) + \\frac{1}{2}(\\Delta c/c) + 1(\\Delta d/d)$.",
+    "explanation": "Maximum percentage error in $P$ is $\\frac{\\Delta P}{P}\\% = 3(1\\%) + 2(2\\%) + \\frac{1}{2}(4\\%) + 1(3\\%) = 3\\% + 4\\% + 2\\% + 3\\% = 12\\%$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-wep-425-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A $2\\text{ kg}$ block initially at rest at $x = 0$ is acted upon by a force $F(x)$ along the $+x$-axis: $F$ increases linearly from $0$ to $10\\text{ N}$ over $x = 0$ to $x = 4\\text{ m}$, and remains constant at $10\\text{ N}$ from $x = 4\\text{ m}$ to $x = 8\\text{ m}$. Using the area under the $F\\text{-}x$ graph, find the total work done and the block's speed at $x = 8\\text{ m}$.",
+    "options": [
+      "$60\\text{ J}$ and $2\\sqrt{15}\\text{ m s}^{-1}$",
+      "$80\\text{ J}$ and $4\\sqrt{5}\\text{ m s}^{-1}$",
+      "$60\\text{ J}$ and $\\sqrt{30}\\text{ m s}^{-1}$",
+      "$40\\text{ J}$ and $2\\sqrt{10}\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum the triangle area ($0\\to 4\\text{ m}$) and rectangle area ($4\\to 8\\text{ m}$), then set $W = \\frac{1}{2}mv^2$.",
+    "explanation": "Work done equals the area under the $F\\text{-}x$ curve: $W = \\frac{1}{2}(4)(10) + (8 - 4)(10) = 20 + 40 = 60\\text{ J}$. By the work-energy theorem, $\\frac{1}{2}(2)v^2 = 60 \\implies v = \\sqrt{60} = 2\\sqrt{15}\\text{ m s}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-apdi-425-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** The passive voice form of the polite imperative \"Please help the poor.\" is \"You are requested to help the poor.\"\n**Statement II:** Converting \"He said, 'Let us go for a walk.'\" into indirect speech yields \"He ordered them that they went for a walk.\"\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall how `Let us ...` proposals are reported using `proposed` / `suggested` + `that ... should`.",
+    "explanation": "Polite imperatives with `Please` convert to `You are requested to + V1` in passive voice (Statement I is true). Direct speech starting with `Let us` expresses a suggestion/proposal, so it converts to \"He proposed (or suggested) that they should go for a walk,\" not `ordered ... went` (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-essi-425-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements on English grammar:\n**Statement I:** In \"Scarcely had he reached the station than the train departed,\" the conjunction *than* is erroneous and must be replaced with *when* (or *before*).\n**Statement II:** In \"One of my friend lives in Bengaluru,\" the singular noun *friend* after *One of* is grammatically correct.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the correlative pairs `Scarcely/Hardly ... when` and `One of + plural noun + singular verb`.",
+    "explanation": "`Scarcely` and `Hardly` pair with `when` (or `before`), whereas `No sooner` pairs with `than` (Statement I is true). `One of` selects one item out of many and therefore requires a plural noun (`One of my friends lives...`) (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-iowc-425-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** The idiom *to burn the midnight oil* means \"to work or study late into the night,\" and the one-word substitute for \"a person who speaks many languages\" is *polyglot*.\n**Statement II:** The idiom *a bolt from the blue* means \"a long-awaited, carefully planned celebration.\"\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Think of lightning striking suddenly out of a clear blue sky.",
+    "explanation": "*To burn the midnight oil* means studying/working late at night, and *polyglot* denotes a multilingual speaker (Statement I is true). *A bolt from the blue* refers to a sudden, completely unexpected shock or event, not a planned celebration (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gs-425-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** Vitamin D (calciferol) is a fat-soluble vitamin synthesized in human skin on exposure to UVB sunlight, and its deficiency causes rickets in children and osteomalacia in adults.\n**Statement II:** Chemically, bleaching powder is calcium carbonate ($\\text{CaCO}_3$), whereas baking soda is sodium hydroxide ($\\text{NaOH}$).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the chemical names of bleaching powder (calcium oxychloride) and baking soda (sodium bicarbonate).",
+    "explanation": "Vitamin D is fat-soluble, produced via UVB exposure, and prevents rickets/osteomalacia (Statement I is true). Bleaching powder is calcium oxychloride ($\\text{CaOCl}_2$), and baking soda is sodium hydrogencarbonate ($\\text{NaHCO}_3$) (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ge-425-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** The Tropic of Cancer ($23^\\circ 30'\\text{ N}$) passes through eight Indian states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram.\n**Statement II:** The Ramsar Convention (1971) is an international treaty dedicated exclusively to phasing out ozone-depleting substances in the stratosphere.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish the Ramsar Convention (Iran, 1971) from the Montreal Protocol (1987).",
+    "explanation": "The Tropic of Cancer traverses eight Indian states from Gujarat to Mizoram (Statement I is true). The Ramsar Convention (1971) focuses on the conservation and wise use of **wetlands** of international importance, whereas the Montreal Protocol addresses ozone-depleting substances (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-hc-425-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "**Case Study:** A towering red-sandstone and marble minaret in Delhi was begun by Qutb-ud-din Aibak in 1199 CE and completed by his successor Iltutmish, standing inside the Quwwat-ul-Islam Mosque complex alongside the famous 4th-century Iron Pillar. Identify this monument and the dynasty to which Iltutmish belonged.",
+    "options": [
+      "Qutub Minar; Slave (Mamluk) Dynasty",
+      "Alai Darwaza; Khalji Dynasty",
+      "Tughlaqabad Fort; Tughlaq Dynasty",
+      "Humayun's Tomb; Mughal Dynasty"
+    ],
+    "correctIndex": 0,
+    "hint": "Qutb-ud-din Aibak founded the first dynasty of the Delhi Sultanate in 1206 CE.",
+    "explanation": "Construction of the Qutub Minar was initiated by Qutb-ud-din Aibak and completed by Iltutmish, both rulers of the Slave (Mamluk) Dynasty of the Delhi Sultanate.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ie-425-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** The Reserve Bank of India (RBI) uses the Repo Rate—the rate at which it lends short-term funds to commercial banks against government securities—as a primary monetary policy tool to manage inflation and liquidity.\n**Statement II:** India's Goods and Services Tax (GST) is an origin-based direct tax levied exclusively on agricultural income.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall whether GST is a direct or indirect tax, and origin-based or destination-based.",
+    "explanation": "Raising or lowering the Repo Rate alters borrowing costs and liquidity in the banking system (Statement I is true). GST is a **destination-based indirect tax** on the supply of goods and services, not a direct tax on agricultural income (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ip-425-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** Under Article 368, Parliament has the power to amend the Constitution, but as established in *Kesavananda Bharati v. State of Kerala* (1973), it cannot alter or destroy the \"Basic Structure\" of the Constitution.\n**Statement II:** The 73rd Constitutional Amendment Act (1992) deals exclusively with Urban Local Bodies (Municipalities) under Part IXA.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish the 73rd Amendment (Panchayati Raj, Part IX) from the 74th Amendment (Municipalities, Part IXA).",
+    "explanation": "The Basic Structure doctrine from *Kesavananda Bharati* (1973) limits Parliament's amending power under Article 368 (Statement I is true). The 73rd Amendment Act (1992) gave constitutional status to **Panchayati Raj Institutions** (Part IX, 11th Schedule), whereas the **74th** Amendment deals with Municipalities (Part IXA, 12th Schedule) (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-sgk-425-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** The headquarters of the International Court of Justice (ICJ), the principal judicial organ of the United Nations, is located at The Hague in the Netherlands.\n**Statement II:** The Dadasaheb Phalke Award is India's highest national honour for achievements in scientific and industrial research.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall which field Dadasaheb Phalke pioneered in India.",
+    "explanation": "The ICJ sits at the Peace Palace in The Hague, Netherlands (Statement I is true). The Dadasaheb Phalke Award is India's highest award in **cinema** (for lifetime contribution to Indian cinema), not scientific research (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

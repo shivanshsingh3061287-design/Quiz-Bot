@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-math-rf-391-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Let $A = \\{1, 2, 3, 4\\}$ and $B = \\{a, b, c\\}$. How many onto (surjective) functions $f: A \\rightarrow B$ exist?",
+    "options": [
+      "$36$",
+      "$81$",
+      "$24$",
+      "$45$"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract the non-surjective functions from $3^4$ using inclusion–exclusion: $3^4 - \\binom{3}{1}2^4 + \\binom{3}{2}1^4$.",
+    "explanation": "Total functions from $A$ to $B$ is $3^4 = 81$. By inclusion–exclusion, the number of functions missing at least one element of $B$ is $\\binom{3}{1}2^4 - \\binom{3}{2}1^4 = 48 - 3 = 45$. Thus the number of onto functions is $81 - 45 = 36$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-3d-391-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Match List-I (3D line concept) with List-II (Formula / Relation):\nList-I:\n(A) Direction cosines $(l, m, n)$ of a line\n(B) Angle $\\theta$ between lines with direction ratios $(a_1, b_1, c_1)$ and $(a_2, b_2, c_2)$\n(C) Condition for two lines to be perpendicular\n(D) Shortest distance between parallel lines $\\vec{r} = \\vec{a}_1 + \\lambda\\vec{b}$ and $\\vec{r} = \\vec{a}_2 + \\mu\\vec{b}$\nList-II:\n(I) $\\cos\\theta = \\frac{|a_1 a_2 + b_1 b_2 + c_1 c_2|}{\\sqrt{a_1^2 + b_1^2 + c_1^2}\\sqrt{a_2^2 + b_2^2 + c_2^2}}$\n(II) $\\frac{|(\\vec{a}_2 - \\vec{a}_1) \\times \\vec{b}|}{|\\vec{b}|}$\n(III) $l^2 + m^2 + n^2 = 1$\n(IV) $a_1 a_2 + b_1 b_2 + c_1 c_2 = 0$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match the unit-vector identity for direction cosines, angle formula, dot-product orthogonality, and parallel-line distance.",
+    "explanation": "Direction cosines satisfy $l^2 + m^2 + n^2 = 1$ (III); the acute angle uses the normalized dot product (I); perpendicularity means $a_1a_2 + b_1b_2 + c_1c_2 = 0$ (IV); and distance between parallel lines is $\\frac{|(\\vec{a}_2 - \\vec{a}_1) \\times \\vec{b}|}{|\\vec{b}|}$ (II).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-va-391-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: The area of a parallelogram with adjacent sides $\\vec{a}$ and $\\vec{b}$ is $|\\vec{a} \\times \\vec{b}|$, while the area of a triangle with adjacent sides $\\vec{a}$ and $\\vec{b}$ is $\\frac{1}{2}|\\vec{a} \\times \\vec{b}|$.\nStatement-II: The scalar projection of vector $\\vec{a}$ on a non-zero vector $\\vec{b}$ is $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall geometric interpretations of cross product and dot product projection.",
+    "explanation": "Cross-product magnitude $|\\vec{a} \\times \\vec{b}|$ gives parallelogram area and half of it gives triangle area (Statement-I is true); scalar projection of $\\vec{a}$ along $\\vec{b}$ is $\\vec{a} \\cdot \\hat{b} = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$ (Statement-II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ac-391-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Case Study: An ideal step-down transformer has $2{,}000$ turns in the primary coil and $100$ turns in the secondary coil. If a $220\\text{ V}$ rms AC supply is connected to the primary and a pure $22\\,\\Omega$ resistor is connected across the secondary, what are the secondary voltage $V_s$ and primary current $I_p$?",
+    "options": [
+      "$V_s = 11\\text{ V}$ and $I_p = 0.025\\text{ A}$",
+      "$V_s = 11\\text{ V}$ and $I_p = 0.5\\text{ A}$",
+      "$V_s = 22\\text{ V}$ and $I_p = 0.05\\text{ A}$",
+      "$V_s = 440\\text{ V}$ and $I_p = 1.0\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $V_s = V_p \\frac{N_s}{N_p}$, then $I_s = \\frac{V_s}{R}$, and use $V_p I_p = V_s I_s$ for an ideal transformer.",
+    "explanation": "$V_s = 220 \\times \\frac{100}{2{,}000} = 11\\text{ V}$. Secondary current $I_s = \\frac{11}{22} = 0.5\\text{ A}$. Since $V_p I_p = V_s I_s$, $I_p = \\frac{11 \\times 0.5}{220} = 0.025\\text{ A}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-at-391-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): In Bohr's model of the hydrogen atom, the total energy $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ of an electron in any stationary orbit is negative.\nReason (R): The negative sign signifies that the electron is bound to the nucleus, so positive external work is needed to free it to infinity where potential and kinetic energies are zero.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect negative total mechanical energy with a bound Coulomb system.",
+    "explanation": "A negative total energy means the electron is bound to the proton and requires at least $|E_n|$ of external energy to escape to $r \\to \\infty$ ($E = 0$). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ce-391-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A cell of EMF $\\mathcal{E} = 2.0\\text{ V}$ and internal resistance $r = 0.5\\,\\Omega$ is connected across an external resistor $R = 3.5\\,\\Omega$. What are the circuit current $I$ and the terminal potential difference $V$ across the cell?",
+    "options": [
+      "$0.5\\text{ A}$ and $1.75\\text{ V}$",
+      "$0.5\\text{ A}$ and $2.00\\text{ V}$",
+      "$0.57\\text{ A}$ and $1.75\\text{ V}$",
+      "$0.4\\text{ A}$ and $1.60\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $I = \\frac{\\mathcal{E}}{R + r}$ and $V = \\mathcal{E} - Ir$.",
+    "explanation": "Circuit current $I = \\frac{2.0}{3.5 + 0.5} = 0.5\\text{ A}$. Terminal potential difference $V = \\mathcal{E} - Ir = 2.0 - 0.5(0.5) = 1.75\\text{ V}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-dnrm-391-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Calculate the de Broglie wavelength (in $\\text{\\AA}$) of an electron accelerated from rest through a potential difference of $144\\text{ V}$. (Use $\\lambda \\approx \\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$)",
+    "options": [
+      "$1.02\\text{ \\AA}$",
+      "$0.51\\text{ \\AA}$",
+      "$2.04\\text{ \\AA}$",
+      "$12.27\\text{ \\AA}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $V = 144\\text{ V}$ into $\\lambda = \\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$.",
+    "explanation": "$\\lambda = \\frac{12.27}{\\sqrt{144}} = \\frac{12.27}{12} = 1.0225\\text{ \\AA} \\approx 1.02\\text{ \\AA}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ecf-391-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A point charge $q = +8.854 \\times 10^{-12}\\text{ C}$ is placed at the centre of a closed cube of side $10\\text{ cm}$ in vacuum ($\\varepsilon_0 = 8.854 \\times 10^{-12}\\text{ C}^2\\text{ N}^{-1}\\text{ m}^{-2}$). What is the electric flux passing through **each single face** of the cube?",
+    "options": [
+      "$\\frac{1}{6}\\text{ N}\\cdot\\text{m}^2/\\text{C}$",
+      "$1\\text{ N}\\cdot\\text{m}^2/\\text{C}$",
+      "$6\\text{ N}\\cdot\\text{m}^2/\\text{C}$",
+      "$\\frac{1}{12}\\text{ N}\\cdot\\text{m}^2/\\text{C}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find total flux $\\Phi_{\\text{total}} = \\frac{q}{\\varepsilon_0}$ by Gauss's law and divide symmetrically among $6$ faces.",
+    "explanation": "By Gauss's law, total flux through the cube is $\\frac{q}{\\varepsilon_0} = \\frac{8.854 \\times 10^{-12}}{8.854 \\times 10^{-12}} = 1\\text{ N}\\cdot\\text{m}^2/\\text{C}$. Since the charge is at the centre, flux through each of the $6$ identical faces is $\\frac{1}{6}\\text{ N}\\cdot\\text{m}^2/\\text{C}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emi-391-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: Lenz's law states that the polarity of an induced EMF opposes the change in magnetic flux that produces it, which is a direct consequence of the law of conservation of energy.\nStatement-II: A straight conducting rod of length $l$ moving at speed $v$ perpendicular to a uniform magnetic field $B$ (with $B, l, v$ mutually perpendicular) develops a motional EMF of magnitude $\\mathcal{E} = Blv$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the physical basis of Lenz's law and Faraday's formula for motional EMF.",
+    "explanation": "Opposing the flux change requires mechanical work that converts into electrical energy, upholding conservation of energy (Statement-I is true); motional EMF across a rod with mutually perpendicular $B, l, v$ is $\\mathcal{E} = Blv$ (Statement-II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emw-391-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): Microwaves are widely used in radar systems for aircraft navigation as well as in microwave ovens.\nReason (R): Microwaves have short wavelengths suitable for directional radar beams, and their frequency matches the resonant frequency of water molecules to transfer energy efficiently to food.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the applications of microwaves in NCERT Class 12 Ch. 8.",
+    "explanation": "Short wavelengths allow narrow, directional radar beams, while resonant absorption by water molecules heats food uniformly in microwave ovens. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-epc-391-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Electrostatic quantity) with List-II (Expression):\nList-I:\n(A) Electric potential due to a point charge $q$ at distance $r$\n(B) Potential energy of an electric dipole $\\vec{p}$ in a uniform field $\\vec{E}$\n(C) Energy density of an electric field $E$ in vacuum\n(D) Equivalent capacitance of $n$ identical capacitors $C$ in series\nList-II:\n(I) $-\\vec{p} \\cdot \\vec{E} = -pE\\cos\\theta$\n(II) $\\frac{C}{n}$\n(III) $\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r}$\n(IV) $\\frac{1}{2}\\varepsilon_0 E^2$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match point-charge potential, dipole potential energy, capacitor field energy density, and series capacitance.",
+    "explanation": "Point-charge potential is $\\frac{1}{4\\pi\\varepsilon_0}\\frac{q}{r}$ (III); dipole energy is $-\\vec{p} \\cdot \\vec{E}$ (I); electric field energy density is $\\frac{1}{2}\\varepsilon_0 E^2$ (IV); and $n$ equal capacitors in series give $\\frac{C}{n}$ (II).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mm-391-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Three cylindrical specimens—bismuth, aluminium, and soft iron—are placed in a non-uniform external magnetic field. How do the magnetic field lines behave inside each specimen?",
+    "options": [
+      "Field lines are weakly expelled from bismuth, weakly concentrated in aluminium, and strongly concentrated in soft iron",
+      "Field lines are strongly concentrated in bismuth and expelled from soft iron",
+      "Field lines pass uniformly without distortion through all three materials",
+      "Field lines are expelled from both aluminium and soft iron, but concentrated in bismuth"
+    ],
+    "correctIndex": 0,
+    "hint": "Classify bismuth (diamagnetic), aluminium (paramagnetic), and soft iron (ferromagnetic).",
+    "explanation": "Bismuth is diamagnetic ($\\mu_r < 1$) so it weakly expels field lines; aluminium is paramagnetic ($\\mu_r > 1$ slightly) so it weakly concentrates them; and soft iron is ferromagnetic ($\\mu_r \\gg 1$) so it strongly concentrates field lines.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mcm-391-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "A moving-coil galvanometer of coil resistance $G = 99\\,\\Omega$ gives full-scale deflection for a current $I_g = 10\\text{ mA}$. What shunt resistance $S$ should be connected to convert it into an ammeter of range $0\\text{–}1\\text{ A}$?",
+    "options": [
+      "$1.0\\,\\Omega$ in parallel",
+      "$99\\,\\Omega$ in series",
+      "$0.1\\,\\Omega$ in parallel",
+      "$10\\,\\Omega$ in parallel"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $S = \\frac{I_g G}{I - I_g}$ connected in parallel with the galvanometer.",
+    "explanation": "Here $I_g = 0.01\\text{ A}$, $G = 99\\,\\Omega$, and $I = 1\\text{ A}$. The required parallel shunt is $S = \\frac{0.01 \\times 99}{1 - 0.01} = \\frac{0.99}{0.99} = 1.0\\,\\Omega$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-nuc-391-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: Nuclear density is virtually independent of mass number $A$ ($\\approx 2.3 \\times 10^{17}\\text{ kg/m}^3$) because nuclear radius scales as $R = R_0 A^{1/3}$, making nuclear volume directly proportional to $A$.\nStatement-II: Both nuclear fission of heavy nuclei and nuclear fusion of light nuclei release energy because the product nuclei have a higher binding energy per nucleon than the initial nuclei.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $V \\propto R^3 \\propto A$ and the binding energy per nucleon curve.",
+    "explanation": "Since both nuclear mass and nuclear volume ($\\frac{4}{3}\\pi R_0^3 A$) are proportional to $A$, nuclear density is constant across nuclei (Statement-I is true). Moving toward the iron-56 peak from either end of the binding-energy curve increases binding energy per nucleon and releases energy (Statement-II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-rooi-391-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "An astronomical refracting telescope in normal adjustment (final image at infinity) uses an objective lens of focal length $f_o = 100\\text{ cm}$ and an eyepiece of focal length $f_e = 5\\text{ cm}$. What are its angular magnifying power $m$ and the length $L$ of the telescope tube?",
+    "options": [
+      "$m = 20$ and $L = 105\\text{ cm}$",
+      "$m = 20$ and $L = 95\\text{ cm}$",
+      "$m = 25$ and $L = 105\\text{ cm}$",
+      "$m = 10$ and $L = 100\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In normal adjustment, $m = \\frac{f_o}{f_e}$ and $L = f_o + f_e$.",
+    "explanation": "For a telescope in normal adjustment, angular magnification is $m = \\frac{f_o}{f_e} = \\frac{100}{5} = 20$ and tube length is $L = f_o + f_e = 100 + 5 = 105\\text{ cm}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

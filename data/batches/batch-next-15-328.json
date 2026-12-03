@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jm-che-och-328-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "$13.7\\text{ g}$ of $1$-bromobutane ($\\text{C}_4\\text{H}_9\\text{Br}$, molar mass $= 137\\text{ g/mol}$) is heated with excess aqueous $\\text{KOH}$ to undergo $S_N2$ hydrolysis, yielding $1$-butanol ($\\text{C}_4\\text{H}_9\\text{OH}$, molar mass $= 74\\text{ g/mol}$) with an $80\\%$ yield. Calculate the mass of $1$-butanol obtained.",
+    "options": [
+      "$5.92\\text{ g}$",
+      "$7.40\\text{ g}$",
+      "$4.44\\text{ g}$",
+      "$6.25\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the moles of $1$-bromobutane, multiply by $0.80$ for percentage yield, and multiply by $74\\text{ g/mol}$.",
+    "explanation": "Moles of $1$-bromobutane $= \\frac{13.7}{137} = 0.10\\text{ mol}$.\\nWith $80\\%$ yield, moles of $1$-butanol formed $= 0.80 \\times 0.10 = 0.08\\text{ mol}$.\\nMass of $1$-butanol $= 0.08 \\times 74 = 5.92\\text{ g}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-che-onoc-328-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Named reaction) with List-II (Reagents & Major product):\\n\\n**List-I**\\n(P) Reimer–Tiemann reaction\\n(Q) Kolbe's reaction\\n(R) Hoffmann bromamide degradation\\n(S) Gabriel phthalimide synthesis\\n\\n**List-II**\\n(1) $\\text{RCONH}_2 + \\text{Br}_2 + 4\\text{NaOH} \\rightarrow \\text{RNH}_2$ (one carbon less)\\n(2) Phthalimide $+\\ \\text{KOH} + \\text{R–X} \\rightarrow$ Pure $1^\\circ$ aliphatic amine\\n(3) Phenol $+\\ \\text{CHCl}_3 + \\text{aq. NaOH} \\rightarrow$ Salicylaldehyde\\n(4) Sodium phenoxide $+\\ \\text{CO}_2\\ (400\\text{ K}, 4\\text{–}7\\text{ atm}),\\ \\text{H}^+ \\rightarrow$ Salicylic acid",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the classic phenol and amine named reactions from NCERT Class 12.",
+    "explanation": "(P) Reimer–Tiemann $\\rightarrow$ Salicylaldehyde (3).\\n(Q) Kolbe's reaction $\\rightarrow$ Salicylic acid (4).\\n(R) Hoffmann bromamide $\\rightarrow$ Step-down $1^\\circ$ amine (1).\\n(S) Gabriel phthalimide $\\rightarrow$ Pure $1^\\circ$ aliphatic amine (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-che-pb-328-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Using VSEPR theory, determine the hybridisation of Xenon, the number of bond pairs (BP) and lone pairs (LP) on Xenon, and the molecular geometry of $\\text{XeF}_4$.",
+    "options": [
+      "$sp^3d^2$, square planar ($4$ BP, $2$ LP)",
+      "$sp^3d$, see-saw ($4$ BP, $1$ LP)",
+      "$sp^3$, tetrahedral ($4$ BP, $0$ LP)",
+      "$sp^3d^2$, octahedral ($6$ BP, $0$ LP)"
+    ],
+    "correctIndex": 0,
+    "hint": "Xe has $8$ valence electrons; $4$ form $\\sigma$-bonds with F, leaving $4$ electrons ($2$ lone pairs).",
+    "explanation": "Xe has $8$ valence electrons: $4$ bond pairs with F and $2$ lone pairs, giving a steric number of $6$ ($sp^3d^2$ hybridisation). The $2$ lone pairs occupy opposite axial positions, resulting in a **square planar** geometry.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-che-pboc-328-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "In Dumas' method for estimation of nitrogen, $0.30\\text{ g}$ of an organic compound gave $50\\text{ mL}$ of nitrogen gas collected over water at $300\\text{ K}$ and $715\\text{ mm Hg}$ total pressure (aqueous tension at $300\\text{ K} = 15\\text{ mm Hg}$). Calculate the percentage of nitrogen in the compound (molar volume of $\\text{N}_2$ at STP $= 22{,}400\\text{ mL}$).",
+    "options": [
+      "17.46%",
+      "14.25%",
+      "21.80%",
+      "11.64%"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract aqueous tension ($15\\text{ mm Hg}$) to get dry $\\text{N}_2$ pressure, convert volume to STP ($760\\text{ mm Hg}, 273\\text{ K}$), and then compute $\\%\\text{N}$.",
+    "explanation": "Pressure of dry $\\text{N}_2$: $P_1 = 715 - 15 = 700\\text{ mm Hg}$.\\nVolume at STP: $V_{\\text{STP}} = \\frac{700 \\times 50 \\times 273}{760 \\times 300} \\approx 41.91\\text{ mL}$.\\nPercentage of nitrogen: $\\%\\text{N} = \\frac{28 \\times 41.91 \\times 100}{22{,}400 \\times 0.30} \\approx 17.46\\%$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-che-re-328-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Given the standard reduction potentials $E^\\circ_{\\text{Fe}^{3+}/\\text{Fe}^{2+}} = +0.77\\text{ V}$ and $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0.44\\text{ V}$, calculate the standard reduction potential $E^\\circ_{\\text{Fe}^{3+}/\\text{Fe}}$.",
+    "options": [
+      "$-0.037\\text{ V}$",
+      "$+0.330\\text{ V}$",
+      "$-0.110\\text{ V}$",
+      "$+0.165\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Add $\\Delta G^\\circ = -nFE^\\circ$ for the two half-reactions (potentials are intensive and cannot be added directly).",
+    "explanation": "1. $\\text{Fe}^{3+} + e^- \\rightarrow \\text{Fe}^{2+}$ ($n_1 = 1, E_1^\\circ = +0.77\\text{ V}$)\\n2. $\\text{Fe}^{2+} + 2e^- \\rightarrow \\text{Fe}$ ($n_2 = 2, E_2^\\circ = -0.44\\text{ V}$)\\nAdding gives $\\text{Fe}^{3+} + 3e^- \\rightarrow \\text{Fe}$ ($n_3 = 3$).\\nBy $\\Delta G_3^\\circ = \\Delta G_1^\\circ + \\Delta G_2^\\circ$:\\n$$3 E_3^\\circ = 1(0.77) + 2(-0.44) = 0.77 - 0.88 = -0.11 \\Rightarrow E_3^\\circ = -\\frac{0.11}{3} \\approx -0.037\\text{ V}.$$",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-che-sol-328-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** A $0.1\\text{ M}$ aqueous solution of $\\text{KCl}$ exhibits nearly twice the depression in freezing point ($\\Delta T_f$) as a $0.1\\text{ M}$ aqueous solution of glucose.\\n**Reason (R):** Freezing point depression $\\Delta T_f = i\\,K_f\\,m$ is a colligative property depending on the total number of solute particles; $\\text{KCl}$ is a strong electrolyte ($i \\approx 2$) whereas glucose is a non-electrolyte ($i = 1$).",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the van 't Hoff factors ($i$) of $\\text{KCl}$ and glucose in water.",
+    "explanation": "$\\text{KCl}$ dissociates almost completely into $\\text{K}^+$ and $\\text{Cl}^-$ ($i \\approx 2$), doubling the effective particle concentration compared to non-dissociating glucose ($i = 1$). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-che-sbcc-328-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Substance quantity) with List-II (Number of moles):\\n\\n**List-I**\\n(P) $44\\text{ g}$ of $\\text{CO}_2$\\n(Q) $5.6\\text{ L}$ of $\\text{O}_2$ gas at STP ($22.4\\text{ L/mol}$)\\n(R) $9\\text{ g}$ of $\\text{H}_2\\text{O}$\\n(S) $36\\text{ g}$ of $\\text{H}_2\\text{O}$\\n\\n**List-II**\\n(1) $0.50\\text{ mol}$\\n(2) $2.00\\text{ mol}$\\n(3) $1.00\\text{ mol}$\\n(4) $0.25\\text{ mol}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $n = \\frac{\\text{mass}}{\\text{molar mass}}$ and $n = \\frac{V_{\\text{STP}}}{22.4\\text{ L}}$.",
+    "explanation": "(P) $\\frac{44}{44} = 1.00\\text{ mol}$ $\\rightarrow$ (3).\\n(Q) $\\frac{5.6}{22.4} = 0.25\\text{ mol}$ $\\rightarrow$ (4).\\n(R) $\\frac{9}{18} = 0.50\\text{ mol}$ $\\rightarrow$ (1).\\n(S) $\\frac{36}{18} = 2.00\\text{ mol}$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-che-td-328-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** For an ideal gas undergoing adiabatic free expansion into a vacuum ($P_{\\text{ext}} = 0$, $q = 0$), both work done ($w$) and internal energy change ($\\Delta U$) are zero, so $\\Delta T = 0$.\\n**Statement-II:** For an endothermic process ($\\Delta H > 0$) to be spontaneous at constant temperature and pressure, the entropy change $\\Delta S$ must be positive and $T\\,\\Delta S > \\Delta H$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the First Law $\\Delta U = q + w$ for free expansion and $\\Delta G = \\Delta H - T\\Delta S < 0$ for spontaneity.",
+    "explanation": "In adiabatic free expansion of an ideal gas, $q = 0$ and $w = -P_{\\text{ext}}\\Delta V = 0 \\Rightarrow \\Delta U = 0 \\Rightarrow \\Delta T = 0$ (Statement-I is true). For $\\Delta G = \\Delta H - T\\Delta S < 0$ when $\\Delta H > 0$, we need $\\Delta S > 0$ and $T\\Delta S > \\Delta H$ (Statement-II is true).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-bt-328-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "**Assertion (A):** The term independent of $x$ in the binomial expansion of $\\left(x^2 - \\frac{1}{x}\\right)^9$ is $84$.\\n**Reason (R):** In the general term $T_{r+1} = \\binom{9}{r}(x^2)^{9-r}\\left(-\\frac{1}{x}\\right)^r = (-1)^r\\binom{9}{r}x^{18-3r}$, setting $18 - 3r = 0$ gives $r = 6$, so $T_7 = (-1)^6\\binom{9}{6} = 84$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify $\\binom{9}{6} = \\binom{9}{3} = \\frac{9 \\times 8 \\times 7}{6}$.",
+    "explanation": "Setting the power of $x$ to zero in $T_{r+1}$ gives $18 - 3r = 0 \\Rightarrow r = 6$, and $(-1)^6\\binom{9}{6} = +\\frac{9 \\times 8 \\times 7}{3 \\times 2 \\times 1} = 84$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-cnqe-328-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** If $z = x + iy$ is any complex number, then $z\\bar{z} = |z|^2 = x^2 + y^2$.\\n**Statement-II:** The principal argument of $z = -1 - i\\sqrt{3}$ is $\\frac{2\\pi}{3}$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check which quadrant $z = -1 - i\\sqrt{3}$ lies in, and recall that the principal argument lies in $(-\\pi, \\pi]$.",
+    "explanation": "Statement-I is true: $(x + iy)(x - iy) = x^2 + y^2 = |z|^2$. Statement-II is false because $z = -1 - i\\sqrt{3}$ lies in the third quadrant, so its principal argument is $-\\left(\\pi - \\frac{\\pi}{3}\\right) = -\\frac{2\\pi}{3}$ (not $+\\frac{2\\pi}{3}$).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-cg-328-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Find the equation and radius of the circle passing through the origin $(0, 0)$ and making intercepts $6$ and $8$ on the positive $x$-axis and positive $y$-axis respectively.",
+    "options": [
+      "$x^2 + y^2 - 6x - 8y = 0$; radius $= 5$",
+      "$x^2 + y^2 + 6x + 8y = 0$; radius $= 5$",
+      "$x^2 + y^2 - 3x - 4y = 0$; radius $= 10$",
+      "$x^2 + y^2 - 6x - 8y = 0$; radius $= 10$"
+    ],
+    "correctIndex": 0,
+    "hint": "The points $(6, 0)$ and $(0, 8)$ subtend a $90^\\circ$ angle at $(0, 0)$, so they form the endpoints of a diameter.",
+    "explanation": "Since $(6, 0)$ and $(0, 8)$ subtend $90^\\circ$ at the origin, the diameter joins $(6, 0)$ and $(0, 8)$.\\nEquation in diameter form: $x(x - 6) + y(y - 8) = 0 \\Rightarrow x^2 + y^2 - 6x - 8y = 0$.\\nCentre $= (3, 4)$ and radius $= \\sqrt{3^2 + 4^2} = 5$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-di-328-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "**Assertion (A):** $\\int_{0}^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}}\\,dx = \\frac{\\pi}{4}$.\\n**Reason (R):** Applying the property $\\int_{0}^{a} f(x)\\,dx = \\int_{0}^{a} f(a - x)\\,dx$ and adding the original integral $I$ to the transformed integral gives $2I = \\int_{0}^{\\pi/2} 1\\,dx = \\frac{\\pi}{2}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Replace $x$ with $\\frac{\\pi}{2} - x$ so $\\sin x \\leftrightarrow \\cos x$.",
+    "explanation": "Let $I = \\int_0^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x}+\\sqrt{\\cos x}}\\,dx$. Replacing $x$ with $\\frac{\\pi}{2} - x$ gives $I = \\int_0^{\\pi/2} \\frac{\\sqrt{\\cos x}}{\\sqrt{\\cos x}+\\sqrt{\\sin x}}\\,dx$. Adding both gives $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\Rightarrow I = \\frac{\\pi}{4}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-de-328-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "If $y(x)$ is the solution of the differential equation $\\frac{dy}{dx} + y\\tan x = \\sec x$ ($x \\in (-\\frac{\\pi}{2}, \\frac{\\pi}{2})$) satisfying $y(0) = 0$, find $y\\left(\\frac{\\pi}{4}\\right)$.",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\sqrt{2}$",
+      "$\\frac{1}{2}$",
+      "$1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the integrating factor $\\text{IF} = e^{\\int \\tan x\\,dx} = \\sec x$.",
+    "explanation": "The integrating factor is $\\text{IF} = e^{\\int \\tan x\\,dx} = \\sec x$.\\nMultiplying through: $\\frac{d}{dx}(y\\sec x) = \\sec^2 x \\Rightarrow y\\sec x = \\tan x + C$.\\nUsing $y(0) = 0$ gives $C = 0$, so $y = \\frac{\\tan x}{\\sec x} = \\sin x$.\\nHence $y\\left(\\frac{\\pi}{4}\\right) = \\sin\\frac{\\pi}{4} = \\frac{1}{\\sqrt{2}}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-ic-328-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Evaluate the definite integral $I = \\int_{1}^{e} \\frac{\\ln x}{x}\\,dx$.",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\frac{e}{2}$",
+      "$\\ln 2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $t = \\ln x$, so $dt = \\frac{dx}{x}$.",
+    "explanation": "Putting $t = \\ln x$ gives $dt = \\frac{dx}{x}$, with limits $t(1) = 0$ and $t(e) = 1$.\\n$$I = \\int_{0}^{1} t\\,dt = \\left[\\frac{t^2}{2}\\right]_{0}^{1} = \\frac{1}{2}.$$",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-lcd-328-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "For what value of $k$ is the function $f(x) = \\begin{cases} \\dfrac{1 - \\cos 4x}{x^2}, & x \\ne 0 \\\\[6pt] k, & x = 0 \\end{cases}$ continuous at $x = 0$?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $1 - \\cos 4x = 2\\sin^2(2x)$ and $\\lim_{\\theta \\to 0}\\frac{\\sin\\theta}{\\theta} = 1$.",
+    "explanation": "For continuity at $x = 0$, $k = \\lim_{x \\to 0} \\frac{1 - \\cos 4x}{x^2} = \\lim_{x \\to 0} \\frac{2\\sin^2(2x)}{x^2} = 8\\lim_{x \\to 0} \\left(\\frac{\\sin 2x}{2x}\\right)^2 = 8(1)^2 = 8$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

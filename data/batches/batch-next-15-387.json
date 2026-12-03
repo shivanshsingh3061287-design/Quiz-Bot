@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-math-prob-387-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Two fair six-sided dice are rolled simultaneously. What is the probability of obtaining a sum that is neither $7$ nor a multiple of $3$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{5}{12}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Count outcomes with sum $7$ ($6$ outcomes) and sum $\\in \\{3, 6, 9, 12\\}$ ($12$ outcomes), then subtract from $36$.",
+    "explanation": "Out of $36$ equally likely outcomes, $6$ give sum $7$, and $2 + 5 + 4 + 1 = 12$ give sums $3, 6, 9,$ or $12$. These two events are mutually exclusive, leaving $36 - (6 + 12) = 18$ favourable outcomes. Thus $P = \\frac{18}{36} = \\frac{1}{2}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-rf-387-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Match List-I (Real function $f(x)$) with List-II (Domain and Range):\nList-I:\n(A) $f(x) = \\sqrt{9 - x^2}$\n(B) $f(x) = |x - 2|$\n(C) $f(x) = \\frac{1}{\\sqrt{x - 4}}$\n(D) $f(x) = \\operatorname{sgn}(x)$ (Signum function)\nList-II:\n(I) Domain $= \\mathbb{R}$, Range $= [0, \\infty)$\n(II) Domain $= \\mathbb{R}$, Range $= \\{-1, 0, 1\\}$\n(III) Domain $= [-3, 3]$, Range $= [0, 3]$\n(IV) Domain $= (4, \\infty)$, Range $= (0, \\infty)$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Check where radicals are defined and non-negative, and recall the three-value range of the signum function.",
+    "explanation": "$\\sqrt{9 - x^2}$ requires $9 - x^2 \\ge 0 \\implies [-3, 3]$ with range $[0, 3]$ (III). $|x - 2|$ is defined on $\\mathbb{R}$ with non-negative range $[0, \\infty)$ (I). $\\frac{1}{\\sqrt{x - 4}}$ requires $x > 4$ with range $(0, \\infty)$ (IV). $\\operatorname{sgn}(x)$ has domain $\\mathbb{R}$ and range $\\{-1, 0, 1\\}$ (II).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ss-387-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Geometric progression quantity) with List-II (Value):\nList-I:\n(A) $5\\text{th}$ term of the G.P. $3, 6, 12, \\dots$\n(B) Geometric mean of $4$ and $25$\n(C) Sum to infinity of $1 + \\frac{1}{3} + \\frac{1}{9} + \\dots$\n(D) Sum of the first $4$ terms of the G.P. $2, 6, 18, \\dots$\nList-II:\n(I) $10$\n(II) $80$\n(III) $48$\n(IV) $\\frac{3}{2}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $a_n = ar^{n-1}$, $\\text{GM} = \\sqrt{ab}$, $S_\\infty = \\frac{a}{1 - r}$, and $S_n = \\frac{a(r^n - 1)}{r - 1}$.",
+    "explanation": "(A) $a_5 = 3 \\times 2^4 = 48$ (III). (B) $\\sqrt{4 \\times 25} = 10$ (I). (C) $S_\\infty = \\frac{1}{1 - 1/3} = \\frac{3}{2}$ (IV). (D) $S_4 = \\frac{2(3^4 - 1)}{3 - 1} = 80$ (II).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sets-387-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In a survey of $100$ students, $65$ like Mathematics, $48$ like Physics, and $30$ like both Mathematics and Physics. How many students like neither subject, and how many like Mathematics only?",
+    "options": [
+      "$17$ like neither and $35$ like Mathematics only",
+      "$17$ like neither and $30$ like Mathematics only",
+      "$23$ like neither and $35$ like Mathematics only",
+      "$13$ like neither and $18$ like Mathematics only"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $n(M \\cup P) = n(M) + n(P) - n(M \\cap P)$ and $n(M - P) = n(M) - n(M \\cap P)$.",
+    "explanation": "$n(M \\cup P) = 65 + 48 - 30 = 83$, so $100 - 83 = 17$ students like neither. Students liking Mathematics only $= n(M) - n(M \\cap P) = 65 - 30 = 35$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-stat-387-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: If every observation in a dataset is multiplied by a non-zero constant $k$, the standard deviation is multiplied by $|k|$ and the variance is multiplied by $k^2$.\nStatement-II: Adding a constant $c$ to every observation in a dataset shifts the mean by $+c$ while leaving the variance and standard deviation unchanged.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the effect of change of scale ($y_i = kx_i$) and change of origin ($y_i = x_i + c$) on measures of dispersion.",
+    "explanation": "Variance and standard deviation depend on scale ($\\operatorname{Var}(kX) = k^2\\operatorname{Var}(X)$, $\\sigma_{kX} = |k|\\sigma_X$) (Statement-I is true), and are invariant under shift of origin ($\\operatorname{Var}(X + c) = \\operatorname{Var}(X)$) (Statement-II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sl-387-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: A straight line passes through the point $(2, 3)$ and is perpendicular to the line $3x + 4y - 12 = 0$. What is the perpendicular distance from the origin $(0, 0)$ to this new line?",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{12}{5}$",
+      "$\\frac{7}{5}$",
+      "$\\frac{3}{5}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the perpendicular slope $m = \\frac{4}{3}$, write the line equation through $(2, 3)$, and apply $d = \\frac{|c|}{\\sqrt{a^2 + b^2}}$.",
+    "explanation": "The given line has slope $-\\frac{3}{4}$, so the perpendicular line has slope $\\frac{4}{3}$. Passing through $(2, 3)$ gives $y - 3 = \\frac{4}{3}(x - 2) \\implies 4x - 3y + 1 = 0$. Its distance from $(0, 0)$ is $\\frac{|1|}{\\sqrt{4^2 + (-3)^2}} = \\frac{1}{5}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-tf-387-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The exact value of $\\cos 15^\\circ$ is $\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$.\nStatement-II: The general solution of $\\sin x = 0$ is $x = n\\pi$, where $n \\in \\mathbb{Z}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Expand $\\cos(45^\\circ - 30^\\circ)$ and recall the zeros of $\\sin x$.",
+    "explanation": "$\\cos(45^\\circ - 30^\\circ) = \\cos 45^\\circ\\cos 30^\\circ + \\sin 45^\\circ\\sin 30^\\circ = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$ (Statement-I is true), and $\\sin x = 0 \\iff x = n\\pi,\\ n \\in \\mathbb{Z}$ (Statement-II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-grav-387-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "An object weighs $72\\text{ N}$ on the surface of the Earth (radius $R$). What is the gravitational force on it at a height $h = \\frac{R}{2}$ above the Earth's surface?",
+    "options": [
+      "$32\\text{ N}$",
+      "$36\\text{ N}$",
+      "$18\\text{ N}$",
+      "$48\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $W(h) = W_0 \\left(\\frac{R}{R + h}\\right)^2$.",
+    "explanation": "At height $h = \\frac{R}{2}$, $g(h) = g\\left(\\frac{R}{R + R/2}\\right)^2 = \\frac{4}{9}g$. Therefore the weight is $W(h) = \\frac{4}{9} \\times 72 = 32\\text{ N}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-kt-387-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A rigid vessel contains a mixture of $2\\text{ moles}$ of a monoatomic ideal gas ($C_V = \\frac{3}{2}R$) and $3\\text{ moles}$ of a rigid diatomic ideal gas ($C_V = \\frac{5}{2}R$). What is the molar specific heat at constant volume ($C_{V,\\text{mix}}$) of the gas mixture?",
+    "options": [
+      "$2.1R$",
+      "$1.9R$",
+      "$2.5R$",
+      "$1.5R$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $C_{V,\\text{mix}} = \\frac{n_1 C_{V1} + n_2 C_{V2}}{n_1 + n_2}$.",
+    "explanation": "$C_{V,\\text{mix}} = \\frac{2\\left(\\frac{3}{2}R\\right) + 3\\left(\\frac{5}{2}R\\right)}{2 + 3} = \\frac{3R + 7.5R}{5} = \\frac{10.5R}{5} = 2.1R$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-lom-387-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Two blocks of masses $m_1 = 4\\text{ kg}$ and $m_2 = 6\\text{ kg}$ are connected by a light inextensible string passing over a frictionless, massless pulley. Released from rest, what are the tension $T$ in the string and the acceleration $a$ of the blocks? (Take $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$T = 48\\text{ N}$ and $a = 2\\text{ m/s}^2$",
+      "$T = 24\\text{ N}$ and $a = 2\\text{ m/s}^2$",
+      "$T = 48\\text{ N}$ and $a = 4\\text{ m/s}^2$",
+      "$T = 60\\text{ N}$ and $a = 2\\text{ m/s}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $a = \\frac{m_2 - m_1}{m_1 + m_2}g$ and $T = \\frac{2m_1 m_2}{m_1 + m_2}g$.",
+    "explanation": "Here $a = \\frac{6 - 4}{6 + 4}(10) = 2\\text{ m/s}^2$, and $T = \\frac{2(4)(6)}{4 + 6}(10) = 48\\text{ N}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mpf-387-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case Study: In a hydraulic lift, the small piston has a cross-sectional area of $5\\text{ cm}^2$ and the large piston has a cross-sectional area of $250\\text{ cm}^2$. If a car of mass $1{,}500\\text{ kg}$ rests on the large piston (take $g = 10\\text{ m/s}^2$), what minimum downward force must be applied to the small piston to support the car at the same level?",
+    "options": [
+      "$300\\text{ N}$",
+      "$750\\text{ N}$",
+      "$150\\text{ N}$",
+      "$3{,}000\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Pascal's law: $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$.",
+    "explanation": "The load on the large piston is $F_2 = 1{,}500 \\times 10 = 15{,}000\\text{ N}$. By Pascal's law, $F_1 = F_2 \\frac{A_1}{A_2} = 15{,}000 \\times \\frac{5}{250} = 300\\text{ N}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mps-387-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "On a standard tensile stress–strain curve for a ductile metal wire, what do the **yield point** and the **slope of the initial linear region** respectively represent?",
+    "options": [
+      "Yield point marks the onset of permanent plastic deformation; slope of the linear region equals Young's modulus",
+      "Yield point marks the fracture point; slope of the linear region equals Bulk modulus",
+      "Yield point marks zero strain; slope of the linear region equals Poisson's ratio",
+      "Yield point applies only to brittle glass; slope equals shear strain"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Hooke's law ($\\sigma = Y\\varepsilon$) in the proportional region and what happens beyond the elastic limit.",
+    "explanation": "In the initial linear region, stress is proportional to strain with slope $Y$ (Young's modulus). Beyond the yield point (elastic limit), the material undergoes permanent plastic deformation.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mp-387-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A river $400\\text{ m}$ wide flows due East at $3\\text{ m/s}$. A boatman steers his boat perpendicular to the river current (due North relative to the water) at a speed of $4\\text{ m/s}$. How long does it take to cross the river, and how far downstream does the boat drift?",
+    "options": [
+      "$100\\text{ s}$ and $300\\text{ m}$",
+      "$80\\text{ s}$ and $240\\text{ m}$",
+      "$100\\text{ s}$ and $400\\text{ m}$",
+      "$133.3\\text{ s}$ and $300\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Crossing time depends on the velocity component perpendicular to the banks ($4\\text{ m/s}$), and drift equals $v_{\\text{river}} \\times t$.",
+    "explanation": "Crossing time $t = \\frac{400}{4} = 100\\text{ s}$. During this time, the river carries the boat downstream by $v_{\\text{river}} \\cdot t = 3 \\times 100 = 300\\text{ m}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-msl-387-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): A ball thrown vertically upward under gravity has zero instantaneous velocity at its highest point, yet its acceleration at that instant is non-zero ($g$ downward).\nReason (R): Earth's gravity acts continuously on the ball throughout its flight, maintaining a constant downward acceleration $g$ even at the turnaround point where $v = 0$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish instantaneous velocity ($v = 0$) from its rate of change ($a = \\frac{dv}{dt} = -g$).",
+    "explanation": "At the peak, $v = 0$ instantaneously, while the velocity is changing from positive to negative at rate $g$ downward due to the continuous gravitational force. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-osc-387-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (SHM quantity for $x = A\\sin(\\omega t)$) with List-II (Expression):\nList-I:\n(A) Maximum speed ($v_{\\max}$)\n(B) Maximum acceleration ($a_{\\max}$)\n(C) Total mechanical energy ($E$)\n(D) Time period of a mass $m$ on a spring of constant $k$\nList-II:\n(I) $\\omega^2 A$\n(II) $2\\pi\\sqrt{\\frac{m}{k}}$\n(III) $\\omega A$\n(IV) $\\frac{1}{2} m \\omega^2 A^2$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate $x = A\\sin(\\omega t)$ for $v_{\\max}$ and $a_{\\max}$, and recall spring-mass period and total SHM energy.",
+    "explanation": "$v_{\\max} = \\omega A$ (III), $a_{\\max} = \\omega^2 A$ (I), $E = \\frac{1}{2}m\\omega^2 A^2$ (IV), and $T = 2\\pi\\sqrt{\\frac{m}{k}}$ (II).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

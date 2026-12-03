@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9-gm-cir-416-01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** If two chords $AB$ and $CD$ of a circle with centre $O$ are equidistant from $O$, then the chords are equal in length ($AB = CD$).\n**Reason (R):** The perpendicular from the centre of a circle to a chord bisects the chord, and by RHS congruence of the right triangles formed with equal radii as hypotenuses and equal perpendicular distances as legs, the half-chords are equal.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Drop perpendiculars $OM \\perp AB$ and $ON \\perp CD$ and compare right triangles $\\triangle OMA$ and $\\triangle ONC$.",
+    "explanation": "With $OM \\perp AB$ and $ON \\perp CD$ ($OM = ON$) and radii $OA = OC$, $\\triangle OMA \\cong \\triangle ONC$ by RHS congruence, giving $AM = CN$. Since the perpendicular from the centre bisects each chord, $AB = 2AM = 2CN = CD$. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-cg-416-02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** The point $P(-4, 0)$ lies on the negative $x$-axis and does not belong to any of the four quadrants.\n**Statement II:** The distance between the two points $A(3, 5)$ and $B(3, -2)$ in the Cartesian plane is $3$ units.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Points on the coordinate axes do not lie in any quadrant; for two points with the same $x$-coordinate, find $|y_1 - y_2|$.",
+    "explanation": "Since the $y$-coordinate of $P(-4, 0)$ is $0$ and $x = -4 < 0$, $P$ lies on the negative $x$-axis, not inside any quadrant (Statement I is true). Both $A(3, 5)$ and $B(3, -2)$ lie on the vertical line $x = 3$, so the distance between them is $|5 - (-2)| = 7$ units, not $3$ (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-hf-416-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Given below are two statements:\n**Statement I:** A triangle with side lengths $13\\text{ cm}$, $14\\text{ cm}$, and $15\\text{ cm}$ has semi-perimeter $21\\text{ cm}$ and area $84\\text{ cm}^2$.\n**Statement II:** If each side of any triangle is doubled, the area of the new triangle becomes exactly double the original area.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\sqrt{s(s-a)(s-b)(s-c)}$ for $13, 14, 15$, and check how Heron's formula scales when $a, b, c, s$ are all multiplied by $2$.",
+    "explanation": "For sides $13, 14, 15$: $s = \\frac{13+14+15}{2} = 21\\text{ cm}$, and $\\text{Area} = \\sqrt{21(8)(7)(6)} = \\sqrt{7056} = 84\\text{ cm}^2$ (Statement I is true). When each side is doubled, $s$ also doubles, so $\\text{Area}' = \\sqrt{2s \\cdot 2(s-a) \\cdot 2(s-b) \\cdot 2(s-c)} = 4\\,\\text{Area}$—four times, not double (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-le2v-416-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** A linear equation $ax + by + c = 0$ (where $a, b$ are not both zero) represents a straight line in the Cartesian plane and possesses infinitely many real solutions.\n**Statement II:** The graph of the equation $x = 5$ is a straight line parallel to the $x$-axis at a distance of $5$ units from it.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check which axis has constant $x = 5$ along a line.",
+    "explanation": "Every linear equation in two variables defines a straight line with infinitely many points $(x, y)$ satisfying it (Statement I is true). The equation $x = 5$ has constant abscissa $5$ for all $y$, so its graph is parallel to the $y$-axis, not the $x$-axis (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-la-416-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** If a transversal intersects two parallel lines such that a pair of interior angles on the same side of the transversal are in the ratio $2 : 3$, then the two angles measure $72^\\circ$ and $108^\\circ$.\n**Reason (R):** When a transversal intersects two parallel lines, each pair of consecutive (co-interior) angles on the same side of the transversal is supplementary.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $2k + 3k = 180^\\circ$.",
+    "explanation": "Consecutive interior angles between parallel lines sum to $180^\\circ$ (R is true). Setting $2k + 3k = 180^\\circ$ gives $5k = 180^\\circ \\implies k = 36^\\circ$, so the angles are $2(36^\\circ) = 72^\\circ$ and $3(36^\\circ) = 108^\\circ$ (A is true, and R explains A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-nps-416-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements regarding the sequence of triangular numbers $T_1 = 1, T_2 = 3, T_3 = 6, T_4 = 10, \\dots$:\n**Statement I:** For every positive integer $n$, the $n$-th triangular number is given by $T_n = \\frac{n(n+1)}{2}$.\n**Statement II:** For every integer $n \\ge 2$, the sum of two consecutive triangular numbers $T_n + T_{n-1}$ equals $n^2$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Add $\\frac{n(n+1)}{2} + \\frac{(n-1)n}{2}$ algebraically.",
+    "explanation": "The $n$-th triangular number is $1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$ (Statement I is true). Adding $T_n + T_{n-1} = \\frac{n(n+1)}{2} + \\frac{n(n-1)}{2} = \\frac{n(2n)}{2} = n^2$ (Statement II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-ns-416-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** The decimal expansion of every rational number is either terminating or non-terminating recurring, whereas every irrational number has a non-terminating non-recurring decimal expansion.\n**Statement II:** The sum of any two irrational numbers is always an irrational number.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Test $(2 + \\sqrt{3}) + (2 - \\sqrt{3})$.",
+    "explanation": "Rational numbers have terminating or repeating decimals, while irrational numbers have non-terminating non-repeating decimals (Statement I is true). However, the sum of two irrational numbers can be rational, e.g., $(2 + \\sqrt{3}) + (2 - \\sqrt{3}) = 4 \\in \\mathbb{Q}$ (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-pgr-416-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** For any convex $n$-sided polygon ($n \\ge 3$), the sum of all exterior angles (one at each vertex, taken in order) is always $360^\\circ$.\n**Statement II:** Each interior angle of a regular octagon ($n = 8$) measures $120^\\circ$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Find each exterior angle of a regular octagon as $360^\\circ / 8$ and subtract from $180^\\circ$.",
+    "explanation": "The sum of exterior angles of any convex polygon is $360^\\circ$ (Statement I is true). For a regular octagon ($n = 8$), each exterior angle is $\\frac{360^\\circ}{8} = 45^\\circ$, so each interior angle is $180^\\circ - 45^\\circ = 135^\\circ$, not $120^\\circ$ (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-poly-416-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** By the Factor Theorem, $(x - a)$ is a factor of a polynomial $p(x)$ of degree $n \\ge 1$ if and only if $p(a) = 0$.\n**Statement II:** If $x + y + z = 0$, then $x^3 + y^3 + z^3 = 0$ for all real numbers $x, y, z$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the identity $x^3 + y^3 + z^3 - 3xyz = (x+y+z)(x^2+y^2+z^2-xy-yz-zx)$.",
+    "explanation": "The Factor Theorem states $(x - a) \\mid p(x) \\iff p(a) = 0$ (Statement I is true). When $x + y + z = 0$, the identity gives $x^3 + y^3 + z^3 = 3xyz$, which is non-zero whenever $x, y, z$ are all non-zero, e.g., $1^3 + 1^3 + (-2)^3 = -6 \\neq 0$ (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-quad-416-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** According to the Mid-point Theorem, the line segment joining the midpoints of two sides of a triangle is parallel to the third side and equal to half of its length.\n**Statement II:** The diagonals of every rhombus are equal in length and bisect each other at $60^\\circ$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the angle at which diagonals of a rhombus intersect and whether they are necessarily equal.",
+    "explanation": "The Mid-point Theorem states that the segment joining midpoints of two sides is parallel to and half the length of the third side (Statement I is true). Diagonals of a rhombus bisect each other perpendicularly at $90^\\circ$ (not $60^\\circ$) and need not be equal unless the rhombus is a square (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-stat-416-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** When constructing a histogram for grouped data with unequal class widths, the heights of the rectangles must be adjusted proportionally to frequency density so that the areas of the rectangles remain proportional to the frequencies.\n**Statement II:** A frequency polygon can only be drawn after first constructing a histogram and can never be plotted directly from class marks and frequencies.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check if you can plot $(\\text{class mark}, \\text{frequency})$ directly to form a frequency polygon.",
+    "explanation": "In a histogram, area represents frequency; with varying class widths, height must be scaled as $\\frac{\\text{frequency}}{\\text{class width}} \\times \\text{minimum class width}$ (Statement I is true). A frequency polygon can also be drawn independently without a histogram by plotting class marks against frequencies and closing at the horizontal axis (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-sav-416-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "**Case Study:** A hemispherical dome of a community hall has an outer radius of $7\\text{ m}$. Its outer curved surface is to be painted at a rate of $₹\\,15$ per $\\text{m}^2$ (take $\\pi = \\frac{22}{7}$). What are the curved surface area to be painted and the total painting cost?",
+    "options": [
+      "$308\\text{ m}^2$ and $₹\\,4620$",
+      "$154\\text{ m}^2$ and $₹\\,2310$",
+      "$462\\text{ m}^2$ and $₹\\,6930$",
+      "$616\\text{ m}^2$ and $₹\\,9240$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use curved surface area of a hemisphere $= 2\\pi r^2$, then multiply by $15$.",
+    "explanation": "The curved surface area of the hemisphere is $2\\pi r^2 = 2 \\times \\frac{22}{7} \\times 7 \\times 7 = 308\\text{ m}^2$. Multiplying by the rate of $₹\\,15\\text{ per m}^2$ gives total cost $= 308 \\times 15 = ₹\\,4620$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-tri-416-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** In $\\triangle ABC$, if $AB = AC$ and $\\angle B = 50^\\circ$, then $\\angle A = 80^\\circ$.\n**Reason (R):** Angles opposite to equal sides of an isosceles triangle are equal, and the sum of the interior angles of a triangle is $180^\\circ$.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $AB = AC \\implies \\angle C = \\angle B$ and $\\angle A + \\angle B + \\angle C = 180^\\circ$.",
+    "explanation": "Since $AB = AC$, angles opposite to them are equal: $\\angle C = \\angle B = 50^\\circ$. By the angle-sum property, $\\angle A = 180^\\circ - (50^\\circ + 50^\\circ) = 80^\\circ$. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-ap-416-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "अपठित गद्यांश एवं पद्यांश से संबंधित निम्नलिखित दो कथनों पर विचार कीजिए:\n**कथन I:** अपठित गद्यांश या पद्यांश का शीर्षक संक्षिप्त, सार्थक और संपूर्ण अनुच्छेद के केंद्रीय भाव को स्पष्ट करने वाला होना चाहिए।\n**कथन II:** अपठित गद्यांश के प्रश्नों के उत्तर लिखते समय पाठक को अपनी कल्पना से नए तथ्य जोड़कर अनुच्छेद के मूल भाव से बाहर जाना चाहिए।\nसही विकल्प चुनिए।",
+    "options": [
+      "कथन I और कथन II दोनों सत्य हैं",
+      "कथन I और कथन II दोनों असत्य हैं",
+      "कथन I सत्य है, लेकिन कथन II असत्य है",
+      "कथन I असत्य है, लेकिन कथन II सत्य है"
+    ],
+    "correctIndex": 2,
+    "hint": "सोचिए कि अपठित बोध में उत्तर गद्यांश पर आधारित होने चाहिए या बाहरी कल्पना पर।",
+    "explanation": "अपठित गद्यांश/पद्यांश का शीर्षक संक्षिप्त व केंद्रीय भाव पर केंद्रित होना चाहिए (कथन I सत्य है)। प्रश्नों के उत्तर सदैव दिए गए अनुच्छेद के तथ्यों और मूल भाव पर आधारित होने चाहिए, न कि बाहर से काल्पनिक तथ्य जोड़कर (कथन II असत्य है)।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-va-416-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "स्तंभ I (वाक्य / काव्य-पंक्ति) को स्तंभ II (वाक्य भेद / अलंकार) से सुमेलित कीजिए:\n**स्तंभ I**\nA. \"शायद आज शाम तक वर्षा हो जाए।\"\nB. \"ईश्वर करे, तुम्हारी यात्रा मंगलमय हो!\"\nC. \"काली घटा का घमंड घटा।\"\nD. \"पीपर पात सरिस मन डोला।\"\n\n**स्तंभ II**\n(i) यमक अलंकार\n(ii) संदेहवाचक वाक्य\n(iii) उपमा अलंकार\n(iv) इच्छावाचक वाक्य",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "'शायद' से संदेह, शुभकामना से इच्छा, 'घटा' के दो अर्थों से यमक और 'सरिस' वाचक शब्द से उपमा की पहचान करें।",
+    "explanation": "'शायद' शब्द संदेह प्रकट करता है अतः संदेहवाचक [A-(ii)]। शुभकामना होने से इच्छावाचक [B-(iv)]। 'घटा' शब्द दो बार भिन्न अर्थों (बादल और कम होना) में प्रयुक्त होने से यमक अलंकार [C-(i)]। 'सरिस' वाचक शब्द द्वारा मन की तुलना पीपल के पत्ते से होने के कारण उपमा अलंकार [D-(iii)]।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

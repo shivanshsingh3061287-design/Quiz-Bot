@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_ga_sgca_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Who became the first Indian woman to win an Olympic medal (bronze in weightlifting at the 2000 Sydney Olympics)?",
+    "options": [
+      "P.T. Usha",
+      "Karnam Malleswari",
+      "Mary Kom",
+      "Saina Nehwal"
+    ],
+    "correctIndex": 1,
+    "hint": "She won the bronze medal in the women's 69 kg weightlifting category.",
+    "explanation": "Karnam Malleswari won the bronze medal in the 69 kg weightlifting event at the 2000 Sydney Olympics, becoming the first Indian woman to win an Olympic medal.",
+    "source": "SSC CGL Static GK — Sports & Firsts in India"
+  },
+  {
+    "id": "ssc_gi_brds_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A man walks $5\\text{ km}$ toward South, turns right and walks $3\\text{ km}$, and then turns left and walks $5\\text{ km}$. Which direction is he facing now?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "correctIndex": 1,
+    "hint": "Track the direction after a right turn from South, then a left turn.",
+    "explanation": "Starting facing South, a right turn makes him face West. Then a left turn from West makes him face South again.",
+    "source": "SSC CGL General Intelligence — Direction Sense"
+  },
+  {
+    "id": "ssc_gi_ca_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Select the option that is related to the third word in the same way as the second word is related to the first word:\n`Thermometer : Temperature :: Barometer : ?`",
+    "options": [
+      "Humidity",
+      "Atmospheric pressure",
+      "Wind speed",
+      "Electric current"
+    ],
+    "correctIndex": 1,
+    "hint": "A thermometer measures temperature; a barometer measures a meteorological quantity.",
+    "explanation": "A thermometer is an instrument used to measure temperature; similarly, a barometer is used to measure atmospheric pressure.",
+    "source": "SSC CGL General Intelligence — Word Analogy"
+  },
+  {
+    "id": "ssc_gi_nvsr_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In a standard six-faced die, the sum of dots on any two opposite faces is always $7$. If $2$ is on the top face, which number is on the bottom face?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "correctIndex": 2,
+    "hint": "Subtract $2$ from $7$.",
+    "explanation": "In a standard die, opposite faces sum to $7$. Therefore, opposite to $2$ is $7 - 2 = 5$.",
+    "source": "SSC CGL General Intelligence — Dice & Spatial Reasoning"
+  },
+  {
+    "id": "ssc_gi_sc_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Four words have been given, out of which three are alike in some manner and one is different. Select the odd one out:",
+    "options": [
+      "Copper",
+      "Iron",
+      "Brass",
+      "Aluminium"
+    ],
+    "correctIndex": 2,
+    "hint": "Check which one is an alloy rather than a pure metallic element.",
+    "explanation": "Copper, Iron, and Aluminium are pure metallic elements, whereas Brass is an alloy (of copper and zinc).",
+    "source": "SSC CGL General Intelligence — Classification"
+  },
+  {
+    "id": "ssc_gi_svd_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Read the given statements and conclusions carefully:\nStatements:\n1. All dogs are mammals.\n2. All mammals are animals.\nConclusions:\nI. All dogs are animals.\nII. Some animals are dogs.",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both conclusions I and II follow",
+      "Neither conclusion I nor II follows"
+    ],
+    "correctIndex": 2,
+    "hint": "Dogs $\\subset$ Mammals $\\subset$ Animals.",
+    "explanation": "Since all dogs are mammals and all mammals are animals, all dogs are animals (Conclusion I follows). Because 'All A are B' implies 'Some B are A', some animals are dogs (Conclusion II also follows).",
+    "source": "SSC CGL General Intelligence — Syllogism"
+  },
+  {
+    "id": "ssc_qa_as_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "If $a - b = 4$ and $ab = 21$, what is the value of $a^3 - b^3$?",
+    "options": [
+      "$188$",
+      "$252$",
+      "$316$",
+      "$340$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the identity $a^3 - b^3 = (a - b)^3 + 3ab(a - b)$.",
+    "explanation": "$a^3 - b^3 = (a - b)^3 + 3ab(a - b) = 4^3 + 3(21)(4) = 64 + 252 = 316$.",
+    "source": "SSC CGL Quantitative Aptitude — Algebra"
+  },
+  {
+    "id": "ssc_qa_di_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "A factory produced $40{,}000$ cars in 2023 and $50{,}000$ cars in 2024. What was the percentage increase in car production from 2023 to 2024?",
+    "options": [
+      "$20\\%$",
+      "$25\\%$",
+      "$30\\%$",
+      "$10\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "Percentage increase $= \\frac{\\text{Increase}}{\\text{Original value}} \\times 100\\%$.",
+    "explanation": "Percentage increase $= \\frac{50{,}000 - 40{,}000}{40{,}000} \\times 100\\% = \\frac{10{,}000}{40{,}000} \\times 100\\% = 25\\%$.",
+    "source": "SSC CGL Quantitative Aptitude — Data Interpretation"
+  },
+  {
+    "id": "ssc_qa_gm_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the area of an equilateral triangle each of whose sides is $6\\text{ cm}$?",
+    "options": [
+      "$6\\sqrt{3}\\text{ cm}^2$",
+      "$9\\sqrt{3}\\text{ cm}^2$",
+      "$12\\sqrt{3}\\text{ cm}^2$",
+      "$18\\sqrt{3}\\text{ cm}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Area of an equilateral triangle of side $a$ is $\\frac{\\sqrt{3}}{4}a^2$.",
+    "explanation": "Area $= \\frac{\\sqrt{3}}{4} \\times 6^2 = \\frac{\\sqrt{3}}{4} \\times 36 = 9\\sqrt{3}\\text{ cm}^2$.",
+    "source": "SSC CGL Quantitative Aptitude — Geometry & Mensuration"
+  },
+  {
+    "id": "ssc_qa_nss_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the smallest $4$-digit number that is exactly divisible by $15$?",
+    "options": [
+      "$1000$",
+      "$1005$",
+      "$1010$",
+      "$1015$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide $1000$ by $15$ and add the deficit to reach the next multiple.",
+    "explanation": "Dividing $1000$ by $15$ gives $1000 = 15 \\times 66 + 10$. Adding $15 - 10 = 5$ gives $1005 = 15 \\times 67$, which is the smallest $4$-digit multiple of $15$.",
+    "source": "SSC CGL Quantitative Aptitude — Number System"
+  },
+  {
+    "id": "ssc_qa_ppl_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "If the price of sugar increases by $25\\%$, by what percentage must a household reduce its consumption so that its total expenditure on sugar remains unchanged?",
+    "options": [
+      "$15\\%$",
+      "$20\\%$",
+      "$25\\%$",
+      "$33.33\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\text{Percentage reduction} = \\frac{r}{100 + r} \\times 100\\%$ for an $r\\%$ price rise.",
+    "explanation": "Required reduction in consumption $= \\frac{25}{100 + 25} \\times 100\\% = \\frac{25}{125} \\times 100\\% = 20\\%$.",
+    "source": "SSC CGL Quantitative Aptitude — Percentage"
+  },
+  {
+    "id": "ssc_qa_rmp_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "$A$ and $B$ start a business by investing ₹$12{,}000$ and ₹$18{,}000$, respectively, for the same period. Out of a total profit of ₹$15{,}000$, what is $B$'s share?",
+    "options": [
+      "₹$6{,}000$",
+      "₹$7{,}500$",
+      "₹$9{,}000$",
+      "₹$10{,}000$"
+    ],
+    "correctIndex": 2,
+    "hint": "For equal investment durations, profit is shared in the ratio of investments.",
+    "explanation": "Ratio of investments $A : B = 12{,}000 : 18{,}000 = 2 : 3$. Therefore, $B$'s share of profit $= \\frac{3}{2 + 3} \\times 15{,}000 = \\frac{3}{5} \\times 15{,}000 = ₹9{,}000$.",
+    "source": "SSC CGL Quantitative Aptitude — Partnership"
+  },
+  {
+    "id": "ssc_qa_sci_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the compound interest on ₹$10{,}000$ for $2$ years at $10\\%$ per annum, compounded annually?",
+    "options": [
+      "₹$2{,}000$",
+      "₹$2{,}100$",
+      "₹$2{,}200$",
+      "₹$1{,}210$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $A = P\\left(1 + \\frac{R}{100}\\right)^n$ and $\\text{CI} = A - P$.",
+    "explanation": "$A = 10{,}000 \\times (1.1)^2 = 10{,}000 \\times 1.21 = ₹12{,}100$. Hence, $\\text{CI} = 12{,}100 - 10{,}000 = ₹2{,}100$.",
+    "source": "SSC CGL Quantitative Aptitude — Compound Interest"
+  },
+  {
+    "id": "ssc_qa_tw_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If $12$ men can complete a piece of work in $15$ days, in how many days can $20$ men complete the same work?",
+    "options": [
+      "$8$ days",
+      "$9$ days",
+      "$10$ days",
+      "$12$ days"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $M_1 D_1 = M_2 D_2$.",
+    "explanation": "Since total man-days remain constant, $12 \\times 15 = 20 \\times D_2 \\implies D_2 = \\frac{180}{20} = 9$ days.",
+    "source": "SSC CGL Quantitative Aptitude — Time and Work"
+  },
+  {
+    "id": "ssc_qa_tsd_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A car travels from town A to town B at $60\\text{ km h}^{-1}$ and returns along the same route at $40\\text{ km h}^{-1}$. What is the average speed for the entire round trip?",
+    "options": [
+      "$45\\text{ km h}^{-1}$",
+      "$48\\text{ km h}^{-1}$",
+      "$50\\text{ km h}^{-1}$",
+      "$52\\text{ km h}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For equal distances at speeds $v_1$ and $v_2$, average speed is the harmonic mean $\\frac{2 v_1 v_2}{v_1 + v_2}$.",
+    "explanation": "Average speed $= \\frac{2 \\times 60 \\times 40}{60 + 40} = \\frac{4800}{100} = 48\\text{ km h}^{-1}$.",
+    "source": "SSC CGL Quantitative Aptitude — Time, Speed and Distance"
+  }
+]

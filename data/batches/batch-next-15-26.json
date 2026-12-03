@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_p_tpm_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "At what temperature do the Celsius and Fahrenheit scales show the exact same numerical reading?",
+    "options": [
+      "$0^\\circ$",
+      "$-40^\\circ$",
+      "$32^\\circ$",
+      "$-273^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set $C = F = x$ in $\\frac{C}{5} = \\frac{F - 32}{9}$.",
+    "explanation": "Solving $\\frac{x}{5} = \\frac{x - 32}{9}$ gives $9x = 5x - 160 \\implies 4x = -160 \\implies x = -40$. Thus, $-40^\\circ\\text{C} = -40^\\circ\\text{F}$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_td_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "When an ideal gas undergoes an adiabatic expansion ($\\Delta Q = 0$), what happens to its internal energy and temperature?",
+    "options": [
+      "Both internal energy and temperature increase",
+      "Both internal energy and temperature decrease",
+      "Temperature remains constant",
+      "Internal energy remains constant"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\Delta Q = \\Delta U + \\Delta W = 0$ with positive expansion work $\\Delta W > 0$.",
+    "explanation": "In an adiabatic expansion, $\\Delta Q = 0$ and the gas does positive work ($\\Delta W > 0$). By the First Law, $\\Delta U = -\\Delta W < 0$, so internal energy decreases and consequently temperature falls.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_um_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following physical quantities is dimensionless?",
+    "options": [
+      "Force",
+      "Pressure",
+      "Strain",
+      "Momentum"
+    ],
+    "correctIndex": 2,
+    "hint": "It is defined as the ratio of change in dimension to the original dimension.",
+    "explanation": "Strain ($\\frac{\\Delta L}{L}$, $\\frac{\\Delta V}{V}$, etc.) is a ratio of two quantities having the same dimensions, so it is dimensionless ($[M^0 L^0 T^0]$).",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_wv_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In a stationary (standing) wave of wavelength $\\lambda$, what is the distance between two consecutive nodes?",
+    "options": [
+      "$\\frac{\\lambda}{4}$",
+      "$\\frac{\\lambda}{2}$",
+      "$\\lambda$",
+      "$2\\lambda$"
+    ],
+    "correctIndex": 1,
+    "hint": "One full wavelength contains two half-wavelength loops.",
+    "explanation": "In a stationary wave, the distance between two successive nodes (or two successive antinodes) is $\\frac{\\lambda}{2}$, while the distance between a node and the adjacent antinode is $\\frac{\\lambda}{4}$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_wep_02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of mechanical power, equivalent to $1\\text{ J/s}$?",
+    "options": [
+      "Joule ($\\text{J}$)",
+      "Watt ($\\text{W}$)",
+      "Newton ($\\text{N}$)",
+      "Pascal ($\\text{Pa}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Power is the time rate of doing work ($P = \\frac{W}{t}$).",
+    "explanation": "The SI unit of power is the Watt ($\\text{W}$), named after James Watt, where $1\\text{ W} = 1\\text{ J/s}$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c12_b_bc_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is an example of *in-situ* (on-site) conservation of biodiversity?",
+    "options": [
+      "Zoological park",
+      "Botanical garden",
+      "National Park",
+      "Seed bank"
+    ],
+    "correctIndex": 2,
+    "hint": "*In-situ* conservation protects species within their natural ecosystems.",
+    "explanation": "National Parks, Wildlife Sanctuaries, Biosphere Reserves, and Sacred Groves are examples of *in-situ* (on-site) conservation, whereas zoological parks, botanical gardens, and seed banks are *ex-situ* (off-site) conservation.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_ba_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Mature, functional human insulin consists of:",
+    "options": [
+      "One single polypeptide chain",
+      "Two short polypeptide chains (Chain A and Chain B) linked together by disulphide bridges",
+      "Three polypeptide chains (A, B, and C) joined by peptide bonds",
+      "Four identical polypeptide subunits"
+    ],
+    "correctIndex": 1,
+    "hint": "The C-peptide present in pro-insulin is removed during maturation.",
+    "explanation": "In mammals, insulin is synthesised as a pro-hormone containing an extra stretch called the C-peptide. During maturation into functional insulin, the C-peptide is removed, leaving two short polypeptide chains (Chain A and Chain B) linked by disulphide bridges.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_bpp_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "During agarose gel electrophoresis, towards which electrode do DNA fragments migrate under the influence of an electric field?",
+    "options": [
+      "Cathode (negative electrode)",
+      "Anode (positive electrode)",
+      "They remain stationary in the loading wells",
+      "Equally towards both cathode and anode"
+    ],
+    "correctIndex": 1,
+    "hint": "DNA molecules carry a net negative charge due to their phosphate backbone.",
+    "explanation": "Since DNA fragments are negatively charged molecules, they can be separated by forcing them to move towards the anode (positive electrode) under an electric field through an agarose gel matrix.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_eco_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In an ecosystem, how is Net Primary Productivity (NPP) related to Gross Primary Productivity (GPP) and respiration losses ($R$)?",
+    "options": [
+      "$\\text{NPP} = \\text{GPP} + R$",
+      "$\\text{NPP} = \\text{GPP} - R$",
+      "$\\text{GPP} = \\text{NPP} - R$",
+      "$\\text{NPP} = \\frac{\\text{GPP}}{R}$"
+    ],
+    "correctIndex": 1,
+    "hint": "A considerable amount of GPP is utilised by plants in respiration.",
+    "explanation": "Gross Primary Productivity (GPP) minus respiration losses ($R$) equals Net Primary Productivity (NPP): $\\text{GPP} - R = \\text{NPP}$. NPP is the available biomass for consumption by heterotrophs.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_ev_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In a population in Hardy-Weinberg equilibrium, if the frequency of allele $A$ is $p$ and allele $a$ is $q$ ($p + q = 1$), what is the frequency of heterozygous individuals ($Aa$)?",
+    "options": [
+      "$p^2$",
+      "$q^2$",
+      "$2pq$",
+      "$pq$"
+    ],
+    "correctIndex": 2,
+    "hint": "Expand $(p + q)^2 = 1$.",
+    "explanation": "In the Hardy-Weinberg equation $p^2 + 2pq + q^2 = 1$, $p^2$ represents homozygous dominant ($AA$), $q^2$ represents homozygous recessive ($aa$), and $2pq$ represents heterozygous ($Aa$) individuals.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_hhd_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Malaria is caused by the protozoan Plasmodium. Which insect vector transmits Plasmodium from an infected person to a healthy person?",
+    "options": [
+      "Male Anopheles mosquito",
+      "Female Anopheles mosquito",
+      "Female Aedes mosquito",
+      "Housefly"
+    ],
+    "correctIndex": 1,
+    "hint": "Only female mosquitoes feed on blood to nourish their eggs.",
+    "explanation": "Plasmodium enters the human body as sporozoites through the bite of an infected female Anopheles mosquito, which serves as the vector and primary host.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_hr_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which cells located in the interstitial spaces outside the seminiferous tubules of the human testis synthesise and secrete testicular hormones called androgens?",
+    "options": [
+      "Sertoli cells",
+      "Leydig cells (Interstitial cells)",
+      "Spermatogonia",
+      "Primary spermatocytes"
+    ],
+    "correctIndex": 1,
+    "hint": "Sertoli cells provide nutrition to the germ cells; these interstitial cells secrete testosterone.",
+    "explanation": "The regions outside the seminiferous tubules (interstitial spaces) contain small blood vessels and interstitial cells or Leydig cells, which synthesise and secrete testicular hormones called androgens.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_mhw_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which group of microorganisms converts milk into curd and improves its nutritional quality by increasing Vitamin $\\text{B}_{12}$ content?",
+    "options": [
+      "Saccharomyces cerevisiae",
+      "Lactobacillus (Lactic Acid Bacteria)",
+      "Aspergillus niger",
+      "Acetobacter aceti"
+    ],
+    "correctIndex": 1,
+    "hint": "These bacteria produce acids that coagulate and partially digest the milk proteins.",
+    "explanation": "Microorganisms such as Lactobacillus and others commonly called Lactic Acid Bacteria (LAB) grow in milk and convert it to curd, while also increasing Vitamin $\\text{B}_{12}$ content.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_mbi_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which mRNA codon has dual functions—coding for the amino acid methionine and acting as the initiator (start) codon during translation?",
+    "options": [
+      "UAA",
+      "UAG",
+      "AUG",
+      "UGA"
+    ],
+    "correctIndex": 2,
+    "hint": "UAA, UAG, and UGA are stop (terminator) codons.",
+    "explanation": "AUG has dual functions: it codes for Methionine (met) and also acts as the initiator codon for protein synthesis.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_op_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In population ecology, which differential equation describes exponential (geometric) growth when resources are unlimited ($N$ = population density, $r$ = intrinsic rate of natural increase)?",
+    "options": [
+      "$\\frac{dN}{dt} = rN \\left(\\frac{K - N}{K}\\right)$",
+      "$\\frac{dN}{dt} = rN$",
+      "$\\frac{dN}{dt} = \\frac{r}{N}$",
+      "$\\frac{dN}{dt} = K - N$"
+    ],
+    "correctIndex": 1,
+    "hint": "Exponential growth produces a J-shaped curve and does not include carrying capacity $K$.",
+    "explanation": "When resources in a habitat are unlimited, population growth is exponential, described by $\\frac{dN}{dt} = rN$. (Verhulst-Pearl logistic growth includes carrying capacity $K$: $\\frac{dN}{dt} = rN\\left(\\frac{K-N}{K}\\right)$.)",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_phy_ce_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Two identical cells, each of emf $E = 2.0\\text{ V}$ and internal resistance $r = 1.0\\text{ }\\Omega$, are connected in parallel across an external resistor $R = 3.5\\text{ }\\Omega$. Calculate the terminal potential difference across the parallel combination of cells.",
+    "options": [
+      "$1.50\\text{ V}$",
+      "$1.75\\text{ V}$",
+      "$2.00\\text{ V}$",
+      "$3.50\\text{ V}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For two identical cells in parallel, $E_{\\text{eq}} = E$ and $r_{\\text{eq}} = \\frac{r}{2}$.",
+    "explanation": "For two identical cells in parallel, $E_{\\text{eq}} = 2.0\\text{ V}$ and $r_{\\text{eq}} = \\frac{1.0}{2} = 0.5\\text{ }\\Omega$. The total circuit resistance is $R_{\\text{total}} = R + r_{\\text{eq}} = 3.5 + 0.5 = 4.0\\text{ }\\Omega$, so the current is $I = \\frac{2.0}{4.0} = 0.50\\text{ A}$. Hence the terminal potential difference is $V = IR = 0.50 \\times 3.5 = 1.75\\text{ V}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Current Electricity)"
+  },
+  {
+    "id": "cbse12_phy_dn_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In photoelectric emission, increasing the intensity of incident monochromatic light (with frequency $\\nu > \\nu_0$) increases the photoelectric current without changing the maximum kinetic energy of the photoelectrons.\\nReason (R): Higher intensity means more photons strike the metal surface per second, while $K_{\\max} = h\\nu - \\phi_0$ depends only on the incident frequency and work function.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Einstein's photoelectric equation $K_{\\max} = h\\nu - \\phi_0$.",
+    "explanation": "In the photon picture, each incident photon of energy $h\\nu > \\phi_0$ interacts with one electron. Increasing intensity increases the photon flux (and thus photocurrent), but does not alter the energy $h\\nu$ of individual photons, leaving $K_{\\max} = h\\nu - \\phi_0$ unchanged. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Dual Nature of Radiation and Matter)"
+  },
+  {
+    "id": "cbse12_phy_ecf_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\\nStatement I: The net electric flux through any closed Gaussian surface enclosing an electric dipole is zero.\\nStatement II: By Gauss's law, $\\Phi_E = \\frac{q_{\\text{enc}}}{\\varepsilon_0}$, and an electric dipole consists of two equal and opposite charges $+q$ and $-q$, making $q_{\\text{enc}} = 0$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Sum the enclosed charges of the dipole inside the closed surface.",
+    "explanation": "Both statements are true. An electric dipole has total charge $+q + (-q) = 0$. By Gauss's law, $\\Phi_E = \\frac{q_{\\text{enc}}}{\\varepsilon_0} = 0$, regardless of the shape or size of the closed surface enclosing the dipole.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Electric Charges and Fields)"
+  },
+  {
+    "id": "cbse12_phy_emi_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Electromagnetic Induction Quantity) with List II (Expression):\\nList I:\\n(A) Motional emf in a straight conductor of length $l$ moving with velocity $v \\perp B$\\n(B) Self-inductance of a long solenoid of length $l$, area $A$, and $n$ turns per unit length\\n(C) Magnetic energy stored in an inductor $L$ carrying current $I$\\n(D) Peak emf induced in a rotating AC generator coil\\n\\nList II:\\n(I) $\\mu_0 n^2 A l$\\n(II) $NBA\\omega$\\n(III) $Blv$\\n(IV) $\\frac{1}{2}LI^2$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(IV), (B)-(I), (C)-(III), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\varepsilon = Blv$, $L = \\mu_0 n^2 Al$, $U = \\frac{1}{2}LI^2$, and $\\varepsilon_0 = NBA\\omega$.",
+    "explanation": "Motional emf is $Blv$ (A-III); self-inductance of a long air-core solenoid is $\\mu_0 n^2 A l$ (B-I); magnetic energy stored is $\\frac{1}{2}LI^2$ (C-IV); and peak emf of an AC generator is $NBA\\omega$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Electromagnetic Induction)"
+  },
+  {
+    "id": "cbse12_phy_emw_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case-Based Data: A plane electromagnetic wave propagates in vacuum along the $+z$-direction with electric field $\\vec{E} = 60\\sin(kz - \\omega t)\\,\\hat{i}\\text{ V m}^{-1}$ (speed of light $c = 3 \\times 10^8\\text{ m s}^{-1}$). What are the amplitude $B_0$ and direction of the associated magnetic field vector $\\vec{B}$?",
+    "options": [
+      "$2.0 \\times 10^{-7}\\text{ T}$ along $+y$-direction ($+\\hat{j}$)",
+      "$2.0 \\times 10^{-7}\\text{ T}$ along $-y$-direction ($-\\hat{j}$)",
+      "$1.8 \\times 10^{10}\\text{ T}$ along $+y$-direction ($+\\hat{j}$)",
+      "$2.0 \\times 10^{-7}\\text{ T}$ along $+x$-direction ($+\\hat{i}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $B_0 = \\frac{E_0}{c}$ and ensure $\\vec{E} \\times \\vec{B}$ points along the propagation direction $+\\hat{k}$.",
+    "explanation": "The magnetic field amplitude is $B_0 = \\frac{E_0}{c} = \\frac{60}{3 \\times 10^8} = 2.0 \\times 10^{-7}\\text{ T}$. Since the wave propagates along $+\\hat{k}$ and $\\vec{E}$ is along $+\\hat{i}$, the cross product $\\hat{i} \\times \\hat{j} = \\hat{k}$ shows that $\\vec{B}$ is directed along $+\\hat{j}$ ($+y$-direction).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Electromagnetic Waves)"
+  },
+  {
+    "id": "cbse12_phy_epc_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "In a circuit diagram, two identical air-filled parallel-plate capacitors $C_1 = C_2 = 6\\text{ }\\mu\\text{F}$ are connected in series across a $100\\text{ V}$ DC battery. While the battery remains connected, a dielectric slab of dielectric constant $K = 3$ is completely inserted into $C_1$. What are the new potential differences $V_1$ across $C_1$ and $V_2$ across $C_2$, respectively?",
+    "options": [
+      "$25\\text{ V}$ and $75\\text{ V}$",
+      "$75\\text{ V}$ and $25\\text{ V}$",
+      "$50\\text{ V}$ and $50\\text{ V}$",
+      "$33.3\\text{ V}$ and $66.7\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "After inserting the dielectric, $C_1' = K C_1 = 18\\text{ }\\mu\\text{F}$. In series, $V \\propto \\frac{1}{C}$ and $V_1 + V_2 = 100\\text{ V}$.",
+    "explanation": "Inserting the dielectric increases $C_1$ to $C_1' = 3 \\times 6 = 18\\text{ }\\mu\\text{F}$, while $C_2 = 6\\text{ }\\mu\\text{F}$. Because they are in series, both carry the same charge $Q$, so $\\frac{V_1}{V_2} = \\frac{C_2}{C_1'} = \\frac{6}{18} = \\frac{1}{3}$. With $V_1 + V_2 = 100\\text{ V}$, we get $V_1 = 25\\text{ V}$ and $V_2 = 75\\text{ V}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Electrostatic Potential and Capacitance)"
+  },
+  {
+    "id": "cbse12_phy_mm_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A short bar magnet has a magnetic dipole moment $M = 0.40\\text{ J T}^{-1}$. Calculate the magnitude of the magnetic field at a point on its equatorial line at a distance $r = 0.10\\text{ m}$ from its centre. (Take $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m A}^{-1}$)",
+    "options": [
+      "$4.0 \\times 10^{-5}\\text{ T}$",
+      "$8.0 \\times 10^{-5}\\text{ T}$",
+      "$2.0 \\times 10^{-5}\\text{ T}$",
+      "$4.0 \\times 10^{-6}\\text{ T}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the equatorial field formula for a short magnetic dipole: $B_{\\text{eq}} = \\frac{\\mu_0}{4\\pi}\\frac{M}{r^3}$.",
+    "explanation": "For a short bar magnet, the equatorial magnetic field at distance $r$ is $B_{\\text{eq}} = \\frac{\\mu_0}{4\\pi}\\frac{M}{r^3} = 10^{-7} \\times \\frac{0.40}{(0.10)^3} = 10^{-7} \\times \\frac{0.40}{10^{-3}} = 4.0 \\times 10^{-5}\\text{ T}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Magnetism and Matter)"
+  },
+  {
+    "id": "cbse12_phy_mcm_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): A charged particle moving in a uniform magnetic field never undergoes a change in its kinetic energy or speed.\\nReason (R): The magnetic Lorentz force $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ always acts perpendicular to the instantaneous velocity $\\vec{v}$, so the work done by the magnetic force is zero.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the instantaneous power $\\vec{F} \\cdot \\vec{v}$ delivered by the magnetic Lorentz force.",
+    "explanation": "Since $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ is always perpendicular to $\\vec{v}$, the power $\\vec{F}\\cdot\\vec{v} = 0$ and work done $dW = \\vec{F}\\cdot d\\vec{r} = 0$. By the work-energy theorem, kinetic energy and speed remain constant. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Moving Charges and Magnetism)"
+  },
+  {
+    "id": "cbse12_phy_nuc_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Nuclear Concept) with List II (Characteristic Property):\\nList I:\\n(A) Nuclear density\\n(B) Nuclear radius $R$\\n(C) Nuclear force\\n(D) Mass defect $\\Delta m$\\n\\nList II:\\n(I) Proportional to $A^{1/3}$ ($R = R_0 A^{1/3}$)\\n(II) $\\left[Z m_p + (A - Z)m_n - M_{\\text{nucleus}}\\right]$\\n(III) Independent of mass number $A$ ($\\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3}$)\\n(IV) Short-range, charge-independent, and saturating",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Since volume $V \\propto R^3 \\propto A$, nuclear density $M/V$ cancels $A$ out.",
+    "explanation": "Nuclear density is independent of $A$ (A-III); nuclear radius scales as $R = R_0 A^{1/3}$ (B-I); the strong nuclear force is short-range, charge-independent, and exhibits saturation (C-IV); and mass defect is the difference between total nucleon mass and nuclear mass (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Nuclei)"
+  },
+  {
+    "id": "cbse12_phy_ro_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case-Based Data: An equiconvex glass lens ($\\mu_g = 1.5$) has a focal length $f = 20\\text{ cm}$ in air ($\\mu_{\\text{air}} = 1$). It is completely immersed in a transparent liquid of refractive index $\\mu_l = 1.25$. What is the new focal length of the lens in the liquid?",
+    "options": [
+      "$+50\\text{ cm}$",
+      "$+25\\text{ cm}$",
+      "$+40\\text{ cm}$",
+      "$-50\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Lens Maker's formula $\\frac{1}{f} = \\left(\\frac{\\mu_g}{\\mu_{\\text{med}}} - 1\\right)\\left(\\frac{2}{R}\\right)$ in air and in the liquid.",
+    "explanation": "In air, $\\frac{1}{20} = (1.5 - 1)\\frac{2}{R} = \\frac{1}{R} \\implies R = 20\\text{ cm}$. In the liquid ($\\mu_l = 1.25$), $\\frac{1}{f_l} = \\left(\\frac{1.5}{1.25} - 1\\right)\\frac{2}{20} = (1.2 - 1)(0.1) = 0.02\\text{ cm}^{-1}$, giving $f_l = +50\\text{ cm}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Ray Optics and Optical Instruments)"
+  },
+  {
+    "id": "cbse12_phy_semi_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case-Based Data: A centre-tapped full-wave rectifier using two $p$-$n$ junction diodes $D_1$ and $D_2$ is fed from a $50\\text{ Hz}$ AC mains supply through a step-down transformer, delivering power to a load resistor $R_L$. What is the fundamental ripple frequency of the pulsating DC output across $R_L$, and how do $D_1$ and $D_2$ conduct?",
+    "options": [
+      "$100\\text{ Hz}$; $D_1$ and $D_2$ conduct alternately on positive and negative half-cycles, driving current in the same direction through $R_L$",
+      "$50\\text{ Hz}$; $D_1$ conducts on both half-cycles while $D_2$ remains reverse-biased",
+      "$100\\text{ Hz}$; both $D_1$ and $D_2$ conduct simultaneously during the positive half-cycle only",
+      "$25\\text{ Hz}$; $D_1$ and $D_2$ conduct alternately, cancelling alternate pulses across $R_L$"
+    ],
+    "correctIndex": 0,
+    "hint": "In a full-wave rectifier, both half-cycles of the input AC wave produce unidirectional pulses across $R_L$.",
+    "explanation": "During the positive half-cycle, $D_1$ is forward-biased and conducts while $D_2$ is reverse-biased; during the negative half-cycle, $D_2$ conducts while $D_1$ is reverse-biased. Both drive current in the same direction through $R_L$, producing two output pulses per input cycle, so the output ripple frequency is $2f = 2 \\times 50 = 100\\text{ Hz}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Semiconductor Electronics)"
+  },
+  {
+    "id": "cbse12_phy_wo_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In a Young's double-slit experiment (YDSE) setup diagram, the slit separation is $d = 1.0\\text{ mm}$, the screen distance is $D = 1.0\\text{ m}$, and monochromatic light of wavelength $\\lambda = 600\\text{ nm}$ is incident normally. Find the distance between the $3^{\\text{rd}}$ bright fringe and the $5^{\\text{th}}$ dark fringe on the same side of the central maximum.",
+    "options": [
+      "$0.90\\text{ mm}$",
+      "$1.20\\text{ mm}$",
+      "$0.60\\text{ mm}$",
+      "$1.50\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute fringe width $\\beta = \\frac{\\lambda D}{d}$ and use $y_{nB} = n\\beta$ and $y_{mD} = \\left(m - \\frac{1}{2}\\right)\\beta$.",
+    "explanation": "The fringe width is $\\beta = \\frac{\\lambda D}{d} = \\frac{600 \\times 10^{-9} \\times 1.0}{1.0 \\times 10^{-3}} = 0.60\\text{ mm}$. On the same side of the central maximum, the $3^{\\text{rd}}$ bright fringe is at $y_{3B} = 3\\beta$ and the $5^{\\text{th}}$ dark fringe is at $y_{5D} = 4.5\\beta$. Their separation is $(4.5 - 3)\\beta = 1.5 \\times 0.60 = 0.90\\text{ mm}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Wave Optics)"
+  },
+  {
+    "id": "cbse9_exp_am_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): $1\\text{ mole}$ of $\\text{CO}_2$ gas and $1\\text{ mole}$ of $\\text{H}_2\\text{O}$ vapour contain the exact same number of molecules ($6.022 \\times 10^{23}$), even though their molar masses are different ($44\\text{ g}$ vs $18\\text{ g}$).\\nReason (R): One mole of any substance always contains Avogadro's number ($6.022 \\times 10^{23}$) of elementary entities, regardless of the mass of each individual molecule.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the definition of a mole as a counting unit (like a dozen) with molar mass.",
+    "explanation": "A mole is a fixed count ($N_A = 6.022 \\times 10^{23}$ particles), just like a dozen is $12$. Because individual $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ molecules have different molecular masses ($44\\text{ u}$ vs $18\\text{ u}$), $1\\text{ mole}$ of each has a different mass in grams but the exact same number of molecules. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Atoms and Molecules)"
+  },
+  {
+    "id": "cbse9_exp_flm_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding Newton's third law of motion:\\nStatement I: Action and reaction forces are equal in magnitude and opposite in direction, yet they never cancel each other out.\\nStatement II: Action and reaction forces always act simultaneously on two different bodies rather than on the same body.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Two equal and opposite forces cancel out only when they act on the same object.",
+    "explanation": "Both statements are true. Forces can balance or cancel each other only when they act on the same body. Because action acts on body $B$ and reaction acts on body $A$, they accelerate different bodies and never cancel each other.",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Force and Laws of Motion)"
+  },
+  {
+    "id": "cbse9_exp_fwsm_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Simple Machine Concept) with List II (Definition / Example):\\nList I:\\n(A) Mechanical Advantage (MA)\\n(B) Velocity Ratio (VR)\\n(C) Efficiency ($\\eta$)\\n(D) Class II lever (load between fulcrum and effort)\\n\\nList II:\\n(I) $\\frac{\\text{Distance moved by effort}}{\\text{Distance moved by load}}$\\n(II) Nutcracker or wheelbarrow\\n(III) $\\frac{\\text{Load}}{\\text{Effort}}$\\n(IV) $\\frac{\\text{MA}}{\\text{VR}} \\times 100\\%$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that $\\eta = \\frac{\\text{Work Output}}{\\text{Work Input}} = \\frac{\\text{MA}}{\\text{VR}}$.",
+    "explanation": "Mechanical Advantage is the ratio of Load to Effort (A-III); Velocity Ratio is the ratio of effort displacement to load displacement (B-I); Efficiency is $\\frac{\\text{MA}}{\\text{VR}} \\times 100\\%$ (C-IV); and a nutcracker or wheelbarrow places the load between the fulcrum and effort, making it a Class II lever (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Force, Work & Simple Machines)"
+  }
+]

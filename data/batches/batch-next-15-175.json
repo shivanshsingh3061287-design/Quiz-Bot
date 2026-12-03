@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10_math_prob_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "One card is drawn at random from a well-shuffled deck of $52$ playing cards. Find the probability of getting a king of red colour.",
+    "options": [
+      "$\\frac{1}{13}$",
+      "$\\frac{1}{26}$",
+      "$\\frac{1}{52}$",
+      "$\\frac{2}{13}$"
+    ],
+    "correctIndex": 1,
+    "hint": "There are $2$ red kings in a standard deck (King of Hearts and King of Diamonds).",
+    "explanation": "Number of red kings $= 2$ (hearts and diamonds). Total cards $= 52$. Thus, $P(\\text{red king}) = \\frac{2}{52} = \\frac{1}{26}$.",
+    "source": "NCERT Class 10 Mathematics — Probability"
+  },
+  {
+    "id": "cbse10_math_qe_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Find the values of $k$ for which the quadratic equation $2x^2 + kx + 3 = 0$ has two equal real roots.",
+    "options": [
+      "$\\pm\\sqrt{6}$",
+      "$\\pm 2\\sqrt{6}$",
+      "$\\pm 6$",
+      "$\\pm 12$"
+    ],
+    "correctIndex": 1,
+    "hint": "For two equal real roots, set the discriminant $D = b^2 - 4ac = 0$.",
+    "explanation": "For equal roots, $b^2 - 4ac = 0 \\implies k^2 - 4(2)(3) = 0 \\implies k^2 = 24 \\implies k = \\pm\\sqrt{24} = \\pm 2\\sqrt{6}$.",
+    "source": "NCERT Class 10 Mathematics — Quadratic Equations"
+  },
+  {
+    "id": "cbse10_math_rn_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Consider the number $N = 7 \\times 11 \\times 13 + 13$. Which of the following prime numbers is a factor of $N$?",
+    "options": [
+      "$7$",
+      "$11$",
+      "$13$",
+      "$17$"
+    ],
+    "correctIndex": 2,
+    "hint": "Factor out $13$ from both terms.",
+    "explanation": "$7 \\times 11 \\times 13 + 13 = 13(7 \\times 11 + 1) = 13 \\times 78$. Clearly $13$ is a prime factor of $N$ (proving $N$ is composite).",
+    "source": "NCERT Class 10 Mathematics — Real Numbers"
+  },
+  {
+    "id": "cbse10_math_sat_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A circus artist is climbing a $20\\text{ m}$ long rope, which is tightly stretched and tied from the top of a vertical pole to the ground. Find the height of the pole if the angle made by the rope with the ground level is $30^\\circ$.",
+    "options": [
+      "$10\\text{ m}$",
+      "$10\\sqrt{3}\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$40\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\sin 30^\\circ = \\frac{\\text{Height of pole}}{\\text{Length of rope}}$.",
+    "explanation": "Let $h$ be the height of the pole. Then $\\sin 30^\\circ = \\frac{h}{20} \\implies \\frac{1}{2} = \\frac{h}{20} \\implies h = 10\\text{ m}$.",
+    "source": "NCERT Class 10 Mathematics — Some Applications of Trigonometry"
+  },
+  {
+    "id": "cbse10_math_stat_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the median of the first $5$ prime numbers?",
+    "options": [
+      "$3$",
+      "$5$",
+      "$5.6$",
+      "$7$"
+    ],
+    "correctIndex": 1,
+    "hint": "List the first $5$ prime numbers in ascending order and pick the middle value.",
+    "explanation": "The first $5$ prime numbers are $2, 3, 5, 7, 11$. The middle (3rd) observation is $5$, so the median is $5$.",
+    "source": "NCERT Class 10 Mathematics — Statistics"
+  },
+  {
+    "id": "cbse10_math_sav_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 30,
+    "question": "Two cubes each of volume $64\\text{ cm}^3$ are joined end to end. Find the total surface area of the resulting cuboid.",
+    "options": [
+      "$128\\text{ cm}^2$",
+      "$160\\text{ cm}^2$",
+      "$192\\text{ cm}^2$",
+      "$256\\text{ cm}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the side $a$ of each cube from $a^3 = 64$, then use cuboid dimensions $2a \\times a \\times a$.",
+    "explanation": "Side of each cube $a = \\sqrt[3]{64} = 4\\text{ cm}$. Joining two cubes gives a cuboid of dimensions $l = 8\\text{ cm}$, $b = 4\\text{ cm}$, $h = 4\\text{ cm}$. Surface area $= 2(lb + bh + hl) = 2(32 + 16 + 32) = 160\\text{ cm}^2$.",
+    "source": "NCERT Class 10 Mathematics — Surface Areas and Volumes"
+  },
+  {
+    "id": "cbse10_math_tri_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "If the corresponding sides of two similar triangles are in the ratio $4 : 9$, what is the ratio of their perimeters?",
+    "options": [
+      "$2 : 3$",
+      "$4 : 9$",
+      "$16 : 81$",
+      "$9 : 4$"
+    ],
+    "correctIndex": 1,
+    "hint": "The ratio of perimeters of two similar triangles is equal to the ratio of their corresponding sides.",
+    "explanation": "If $\\triangle ABC \\sim \\triangle DEF$ with $\\frac{AB}{DE} = \\frac{BC}{EF} = \\frac{CA}{FD} = \\frac{4}{9}$, then $\\frac{AB + BC + CA}{DE + EF + FD} = \\frac{4}{9}$ ($4 : 9$).",
+    "source": "NCERT Class 10 Mathematics — Triangles"
+  },
+  {
+    "id": "cbse10_sci_cre_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "When an iron nail is dipped in copper sulphate ($\\text{CuSO}_4$) solution, the blue colour of the solution fades to light green and a brownish coating forms on the nail. This is an example of a:",
+    "options": [
+      "Combination reaction",
+      "Decomposition reaction",
+      "Displacement reaction",
+      "Double displacement reaction"
+    ],
+    "correctIndex": 2,
+    "hint": "Iron is more reactive than copper and displaces it from its salt solution.",
+    "explanation": "In $\\text{Fe}(s) + \\text{CuSO}_4(aq) \\to \\text{FeSO}_4(aq) + \\text{Cu}(s)$, iron displaces copper from copper sulphate solution, making it a displacement reaction.",
+    "source": "NCERT Class 10 Science — Chemical Reactions and Equations"
+  },
+  {
+    "id": "cbse10_sci_lrr_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which type of mirror is used by dentists to see large (magnified) images of the teeth of patients?",
+    "options": [
+      "Plane mirror",
+      "Convex mirror",
+      "Concave mirror",
+      "Parabolic convex mirror"
+    ],
+    "correctIndex": 2,
+    "hint": "When an object is placed between the pole and principal focus of this mirror, it forms a virtual, erect, and magnified image.",
+    "explanation": "Dentists use concave mirrors because when held close to a tooth (within the focal length), a concave mirror produces an enlarged, erect image.",
+    "source": "NCERT Class 10 Science — Light: Reflection and Refraction"
+  },
+  {
+    "id": "cbse10_sst_ds_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which report, published by the United Nations Development Programme (UNDP), compares countries based on the educational levels of the people, their health status, and per capita income?",
+    "options": [
+      "World Development Report",
+      "Human Development Report",
+      "Global Hunger Index",
+      "World Economic Outlook"
+    ],
+    "correctIndex": 1,
+    "hint": "The World Bank publishes the World Development Report, whereas UNDP publishes this report.",
+    "explanation": "The Human Development Report published by UNDP compares countries based on the educational levels of the people, their health status, and per capita income.",
+    "source": "NCERT Class 10 Economics — Development"
+  },
+  {
+    "id": "cbse10_sst_fwr_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Under the Indian forest classification, which category of forests is regarded as the most valuable as far as the conservation of forest and wildlife resources is concerned (comprising more than half of total forest land)?",
+    "options": [
+      "Unclassed Forests",
+      "Protected Forests",
+      "Reserved Forests",
+      "Community Forests"
+    ],
+    "correctIndex": 2,
+    "hint": "More than half of the total forest land in India has been declared under this category.",
+    "explanation": "Reserved Forests make up more than half of India's total forest land and are regarded as the most valuable for the conservation of forest and wildlife resources.",
+    "source": "NCERT Class 10 Geography — Forest and Wildlife Resources"
+  },
+  {
+    "id": "cbse10_sst_grc_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the term for a woman or a man who believes in equal rights and opportunities for women and men?",
+    "options": [
+      "Patriarch",
+      "Feminist",
+      "Communalist",
+      "Casteist"
+    ],
+    "correctIndex": 1,
+    "hint": "Movements advocating equality for women in personal and family life as well as public life are called by this name.",
+    "explanation": "A Feminist is a woman or a man who believes in equal rights and opportunities for women and men.",
+    "source": "NCERT Class 10 Political Science — Gender, Religion and Caste"
+  },
+  {
+    "id": "cbse10_sst_gie_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is a Multinational Corporation (MNC)?",
+    "options": [
+      "A company that sells goods only within its home country",
+      "A company that owns or controls production in more than one nation",
+      "A government-owned public sector bank",
+      "A small-scale village cooperative"
+    ],
+    "correctIndex": 1,
+    "hint": "'Multi-national' literally refers to operating across multiple countries.",
+    "explanation": "An MNC is a company that owns or controls production in more than one nation, setting up offices and factories in regions where it can get cheap labour and other resources.",
+    "source": "NCERT Class 10 Economics — Globalisation and the Indian Economy"
+  },
+  {
+    "id": "cbse10_sst_mi_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which plateau region in India has the maximum concentration of iron and steel industries due to low cost of iron ore, high-grade raw materials in proximity, and cheap labour?",
+    "options": [
+      "Malwa Plateau",
+      "Chota Nagpur Plateau",
+      "Deccan Trap",
+      "Bundelkhand Plateau"
+    ],
+    "correctIndex": 1,
+    "hint": "It spans Jharkhand, northern Odisha, and western West Bengal.",
+    "explanation": "The Chota Nagpur plateau region has the maximum concentration of iron and steel industries due to the relative advantages of low-cost iron ore, high-grade raw materials nearby, cheap labour, and vast growth potential in the home market.",
+    "source": "NCERT Class 10 Geography — Manufacturing Industries"
+  },
+  {
+    "id": "cbse10_sst_mer_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which non-metallic mineral splits easily into thin sheets and is indispensable in the electric and electronic industries due to its excellent di-electric strength and insulating properties?",
+    "options": [
+      "Bauxite",
+      "Mica",
+      "Gypsum",
+      "Dolomite"
+    ],
+    "correctIndex": 1,
+    "hint": "It is made up of a series of plates or leaves and can be clear, black, green, red, yellow, or brown.",
+    "explanation": "Mica is a mineral made up of a series of plates or leaves that splits easily into thin sheets. Due to its excellent di-electric strength, low power loss factor, and insulating properties, it is indispensable in electric and electronic industries.",
+    "source": "NCERT Class 10 Geography — Minerals and Energy Resources"
+  }
+]

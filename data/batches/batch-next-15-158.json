@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_math_cs_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the coordinates of the focus and the equation of the directrix of the parabola $y^2 = 12x$.",
+    "options": [
+      "Focus $(3, 0)$, directrix $x = -3$",
+      "Focus $(-3, 0)$, directrix $x = 3$",
+      "Focus $(0, 3)$, directrix $y = -3$",
+      "Focus $(12, 0)$, directrix $x = -12$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare with $y^2 = 4ax$, which has focus $(a, 0)$ and directrix $x = -a$.",
+    "explanation": "Comparing $y^2 = 12x$ with $y^2 = 4ax$ gives $4a = 12 \\implies a = 3$. Hence, the focus is $(3, 0)$ and the directrix is $x = -3$.",
+    "source": "NCERT Class 11 Mathematics — Conic Sections"
+  },
+  {
+    "id": "cbse11_math_itdg_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In which octant does the point $(-3, 1, -2)$ lie?",
+    "options": [
+      "Octant II",
+      "Octant IV",
+      "Octant VI",
+      "Octant VII"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the signs $(x, y, z) = (-, +, -)$ in the standard octant numbering.",
+    "explanation": "In the 3D coordinate system, $(-, +, +)$ is Octant II, and flipping $z$ to negative gives $(-, +, -)$, which is Octant VI.",
+    "source": "NCERT Class 11 Mathematics — Introduction to Three Dimensional Geometry"
+  },
+  {
+    "id": "cbse11_math_ld_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the derivative of $f(x) = x \\sin x$ with respect to $x$.",
+    "options": [
+      "$x\\cos x$",
+      "$\\cos x$",
+      "$x\\cos x + \\sin x$",
+      "$x\\cos x - \\sin x$"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply the product rule: $(uv)' = u'v + uv'$.",
+    "explanation": "By the product rule, $f'(x) = \\frac{d}{dx}(x)\\cdot \\sin x + x\\cdot \\frac{d}{dx}(\\sin x) = \\sin x + x\\cos x$.",
+    "source": "NCERT Class 11 Mathematics — Limits and Derivatives"
+  },
+  {
+    "id": "cbse11_math_li_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Ravi obtained $70$ and $75$ marks in the first two unit tests. Find the minimum marks he should get in the third test to have an average of at least $60$ marks.",
+    "options": [
+      "$30$",
+      "$35$",
+      "$40$",
+      "$45$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set up the inequality $\\frac{70 + 75 + x}{3} \\ge 60$.",
+    "explanation": "Let $x$ be the marks in the third test. Then $\\frac{70 + 75 + x}{3} \\ge 60 \\implies 145 + x \\ge 180 \\implies x \\ge 35$. Thus, the minimum marks required is $35$.",
+    "source": "NCERT Class 11 Mathematics — Linear Inequalities"
+  },
+  {
+    "id": "cbse11_math_pc_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If ${^nC_8} = {^nC_2}$, find the value of ${^nC_2}$.",
+    "options": [
+      "$10$",
+      "$20$",
+      "$45$",
+      "$90$"
+    ],
+    "correctIndex": 2,
+    "hint": "If ${^nC_a} = {^nC_b}$ with $a \\neq b$, then $n = a + b$.",
+    "explanation": "Since ${^nC_8} = {^nC_2}$ and $8 \\neq 2$, we have $n = 8 + 2 = 10$. Therefore, ${^{10}C_2} = \\frac{10 \\times 9}{2 \\times 1} = 45$.",
+    "source": "NCERT Class 11 Mathematics — Permutations and Combinations"
+  },
+  {
+    "id": "cbse11_math_prob_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Three fair coins are tossed once. What is the probability of getting at least $2$ heads?",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{8}$"
+    ],
+    "correctIndex": 2,
+    "hint": "List the outcomes in the sample space of $8$ outcomes that have $2$ or $3$ heads.",
+    "explanation": "Total outcomes $= 2^3 = 8$. Favourable outcomes (at least $2$ heads) are $\\{\\text{HHH}, \\text{HHT}, \\text{HTH}, \\text{THH}\\}$, which is $4$ outcomes. Hence, $P(\\text{at least 2 heads}) = \\frac{4}{8} = \\frac{1}{2}$.",
+    "source": "NCERT Class 11 Mathematics — Probability"
+  },
+  {
+    "id": "cbse11_math_rf_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the domain of the real-valued function $f(x) = \\sqrt{9 - x^2}$.",
+    "options": [
+      "$(-3, 3)$",
+      "$[-3, 3]$",
+      "$[0, 3]$",
+      "$(-\\infty, 3]$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $\\sqrt{9 - x^2}$ to be real, we must have $9 - x^2 \\ge 0$.",
+    "explanation": "$f(x)$ is defined when $9 - x^2 \\ge 0 \\implies x^2 \\le 9 \\implies -3 \\le x \\le 3$. Thus, the domain is $[-3, 3]$.",
+    "source": "NCERT Class 11 Mathematics — Relations and Functions"
+  },
+  {
+    "id": "cbse11_math_ss_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Find the geometric mean (G.M.) of the two positive numbers $4$ and $9$.",
+    "options": [
+      "$5$",
+      "$6$",
+      "$6.5$",
+      "$13$"
+    ],
+    "correctIndex": 1,
+    "hint": "The geometric mean of $a$ and $b$ is $\\sqrt{ab}$.",
+    "explanation": "The geometric mean of $4$ and $9$ is $\\sqrt{4 \\times 9} = \\sqrt{36} = 6$.",
+    "source": "NCERT Class 11 Mathematics — Sequences and Series"
+  },
+  {
+    "id": "cbse11_math_sets_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "If $X$ and $Y$ are two sets such that $n(X) = 17$, $n(Y) = 23$, and $n(X \\cup Y) = 38$, find $n(X \\cap Y)$.",
+    "options": [
+      "$2$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $n(X \\cup Y) = n(X) + n(Y) - n(X \\cap Y)$.",
+    "explanation": "$n(X \\cap Y) = n(X) + n(Y) - n(X \\cup Y) = 17 + 23 - 38 = 40 - 38 = 2$.",
+    "source": "NCERT Class 11 Mathematics — Sets"
+  },
+  {
+    "id": "cbse11_math_stat_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "If the standard deviation of a data set is $4$, what is its variance?",
+    "options": [
+      "$2$",
+      "$4$",
+      "$8$",
+      "$16$"
+    ],
+    "correctIndex": 3,
+    "hint": "Variance is the square of the standard deviation.",
+    "explanation": "Variance ($\\sigma^2$) is the square of the standard deviation ($\\sigma$). Here, $\\sigma^2 = 4^2 = 16$.",
+    "source": "NCERT Class 11 Mathematics — Statistics"
+  },
+  {
+    "id": "cbse11_math_sl_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Find the equation of the line passing through $(1, 2)$ and perpendicular to the line $x + y + 7 = 0$.",
+    "options": [
+      "$x - y + 1 = 0$",
+      "$x + y - 3 = 0$",
+      "$x - y - 1 = 0$",
+      "$x + y + 1 = 0$"
+    ],
+    "correctIndex": 0,
+    "hint": "The slope of $x + y + 7 = 0$ is $-1$, so the perpendicular line has slope $1$.",
+    "explanation": "The given line $y = -x - 7$ has slope $m_1 = -1$. A line perpendicular to it has slope $m_2 = 1$. Using point-slope form at $(1, 2)$: $y - 2 = 1(x - 1) \\implies x - y + 1 = 0$.",
+    "source": "NCERT Class 11 Mathematics — Straight Lines"
+  },
+  {
+    "id": "cbse11_math_tf_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the value of $\\sin\\left(\\frac{31\\pi}{3}\\right)$.",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$-\\frac{\\sqrt{3}}{2}$",
+      "$-\\frac{1}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Write $\\frac{31\\pi}{3} = 10\\pi + \\frac{\\pi}{3}$ and use the $2\\pi$ periodicity of $\\sin x$.",
+    "explanation": "$\\sin\\left(\\frac{31\\pi}{3}\\right) = \\sin\\left(10\\pi + \\frac{\\pi}{3}\\right) = \\sin\\left(\\frac{\\pi}{3}\\right) = \\frac{\\sqrt{3}}{2}$.",
+    "source": "NCERT Class 11 Mathematics — Trigonometric Functions"
+  },
+  {
+    "id": "cbse11_phy_grav_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to Kepler's third law (Law of Periods), the square of the time period ($T$) of revolution of a planet around the Sun is proportional to:",
+    "options": [
+      "The semi-major axis ($a$)",
+      "The square of the semi-major axis ($a^2$)",
+      "The cube of the semi-major axis ($a^3$)",
+      "The inverse square of the semi-major axis ($a^{-2}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall $T^2 \\propto a^3$.",
+    "explanation": "Kepler's third law states that the square of the time period of revolution of a planet is proportional to the cube of the semi-major axis of the ellipse traced out by the planet ($T^2 \\propto a^3$).",
+    "source": "NCERT Class 11 Physics — Gravitation"
+  },
+  {
+    "id": "cbse11_phy_kt_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the ratio of molar specific heats $\\gamma = \\frac{C_p}{C_v}$ for an ideal monoatomic gas (such as helium)?",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{7}{5}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{9}{7}$"
+    ],
+    "correctIndex": 2,
+    "hint": "A monoatomic gas has $3$ translational degrees of freedom, so $C_v = \\frac{3}{2}R$ and $C_p = \\frac{5}{2}R$.",
+    "explanation": "For a monoatomic gas ($f = 3$), $C_v = \\frac{3}{2}R$ and $C_p = C_v + R = \\frac{5}{2}R$. Therefore, $\\gamma = \\frac{C_p}{C_v} = \\frac{5}{3}$.",
+    "source": "NCERT Class 11 Physics — Kinetic Theory"
+  },
+  {
+    "id": "cbse11_phy_lm_08",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 35,
+    "question": "A bullet of mass $0.04\\text{ kg}$ moving with a speed of $90\\text{ m/s}$ enters a heavy wooden block and is stopped after a distance of $60\\text{ cm}$. What is the average resistive force exerted by the block on the bullet?",
+    "options": [
+      "$135\\text{ N}$",
+      "$270\\text{ N}$",
+      "$540\\text{ N}$",
+      "$675\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v^2 - u^2 = 2as$ (with $s = 0.6\\text{ m}$) to find the retardation, then compute $F = ma$.",
+    "explanation": "Retardation $a = \\frac{0 - 90^2}{2 \\times 0.6} = \\frac{-8100}{1.2} = -6750\\text{ m/s}^2$. Magnitude of average resistive force $= m|a| = 0.04 \\times 6750 = 270\\text{ N}$.",
+    "source": "NCERT Class 11 Physics — Laws of Motion"
+  }
+]

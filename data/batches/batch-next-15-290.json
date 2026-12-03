@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10_math_cir_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Circles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two tangents $PA$ and $PB$ are drawn from an external point $P$ to a circle with centre $O$ and radius $r = 5\\text{ cm}$ such that $\\angle APB = 60^\\circ$. Calculate the length of tangent $PA$ and the distance $OP$.",
+    "options": [
+      "$PA = 5\\sqrt{3}\\text{ cm}$, $OP = 10\\text{ cm}$",
+      "$PA = 5\\text{ cm}$, $OP = 5\\sqrt{2}\\text{ cm}$",
+      "$PA = \\frac{5}{\\sqrt{3}}\\text{ cm}$, $OP = 10\\text{ cm}$",
+      "$PA = 10\\text{ cm}$, $OP = 5\\sqrt{3}\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$OP$ bisects $\\angle APB$ so $\\angle OPA = 30^\\circ$, and $\\angle OAP = 90^\\circ$.",
+    "explanation": "Since $\\triangle OAP \\cong \\triangle OBP$, $OP$ bisects $\\angle APB$, giving $\\angle OPA = 30^\\circ$ in right-angled $\\triangle OAP$. Thus $\\tan 30^\\circ = \\frac{OA}{PA} \\implies PA = 5\\sqrt{3}\\text{ cm}$, and $\\sin 30^\\circ = \\frac{OA}{OP} \\implies OP = 10\\text{ cm}$.",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Circles)"
+  },
+  {
+    "id": "cbse10_math_cg_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): The point $P(-4, 6)$ divides the line segment joining $A(-6, 10)$ and $B(3, -8)$ internally in the ratio $2 : 7$.\\nReason (R): By the section formula, the coordinates of the point dividing $(x_1, y_1)$ and $(x_2, y_2)$ internally in the ratio $m : n$ are $\\left(\\frac{mx_2 + nx_1}{m + n}, \\frac{my_2 + ny_1}{m + n}\\right)$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $m = 2, n = 7$ into the section formula.",
+    "explanation": "Applying the section formula with $m = 2, n = 7$: $x = \\frac{2(3) + 7(-6)}{9} = \\frac{-36}{9} = -4$ and $y = \\frac{2(-8) + 7(10)}{9} = \\frac{54}{9} = 6$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Coordinate Geometry)"
+  },
+  {
+    "id": "cbse10_math_it_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Introduction to Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List I (Trigonometric Expression) with List II (Simplified Value for acute angle $A$):\\nList I:\\n(A) $(\\sec A + \\tan A)(1 - \\sin A)$\\n(B) $\\frac{1 + \\tan^2 A}{1 + \\cot^2 A}$\\n(C) $9\\sec^2 A - 9\\tan^2 A$\\n(D) $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2 - (\\tan^2 A + \\cot^2 A)$\\n\\nList II:\\n(I) $\\tan^2 A$\\n(II) $7$\\n(III) $\\cos A$\\n(IV) $9$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\sec^2 A - \\tan^2 A = 1$, $\\csc^2 A - \\cot^2 A = 1$, and $\\sin^2 A + \\cos^2 A = 1$.",
+    "explanation": "$(\\sec A + \\tan A)(1 - \\sin A) = \\frac{1 - \\sin^2 A}{\\cos A} = \\cos A$ (A-III); $\\frac{\\sec^2 A}{\\csc^2 A} = \\tan^2 A$ (B-I); $9(\\sec^2 A - \\tan^2 A) = 9$ (C-IV); and expanding $(\\sin A + \\csc A)^2 + (\\cos A + \\sec A)^2$ gives $5 + \\sec^2 A + \\csc^2 A$, so subtracting $\\tan^2 A + \\cot^2 A$ leaves $5 + 1 + 1 = 7$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Introduction to Trigonometry)"
+  },
+  {
+    "id": "cbse10_math_ple_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "For a pair of linear equations $a_1x + b_1y + c_1 = 0$ and $a_2x + b_2y + c_2 = 0$, match List I (Condition / System) with List II (Geometric & Algebraic Behaviour):\\nList I:\\n(A) $\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$\\n(B) $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$\\n(C) $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$\\n(D) $x = 3$ and $y = -2$\\n\\nList II:\\n(I) Coincident lines; infinitely many solutions (consistent)\\n(II) Perpendicular lines intersecting at $(3, -2)$\\n(III) Intersecting lines; unique solution (consistent)\\n(IV) Parallel lines; no solution (inconsistent)",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three coefficient-ratio cases for consistency and graphical representation.",
+    "explanation": "$\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$ gives intersecting lines with a unique solution (A-III); all three ratios equal gives coincident lines (B-I); $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\neq \\frac{c_1}{c_2}$ gives parallel lines with no solution (C-IV); and $x = 3, y = -2$ are vertical and horizontal lines meeting perpendicularly at $(3, -2)$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Pair of Linear Equations)"
+  },
+  {
+    "id": "cbse10_math_poly_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: The quadratic polynomial $p(x) = 3x^2 - kx + 6$ has zeroes $\\alpha$ and $\\beta$ satisfying $\\alpha^2 + \\beta^2 = 5$. What is the positive value of $k$?",
+    "options": [
+      "$9$",
+      "$3$",
+      "$6$",
+      "$12$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\alpha + \\beta = \\frac{k}{3}$, $\\alpha\\beta = 2$, and $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$.",
+    "explanation": "For $p(x) = 3x^2 - kx + 6$, $\\alpha + \\beta = \\frac{k}{3}$ and $\\alpha\\beta = \\frac{6}{3} = 2$. Substituting into $(\\alpha + \\beta)^2 - 2\\alpha\\beta = 5$ gives $\\frac{k^2}{9} - 4 = 5 \\implies k^2 = 81$, so the positive value is $k = 9$.",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Polynomials)"
+  },
+  {
+    "id": "cbse10_math_prob_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In a circular dartboard diagram of radius $10\\text{ cm}$, a concentric inner bullseye circle has radius $2\\text{ cm}$. If a dart thrown at random is guaranteed to hit the dartboard, what is the probability that it lands inside the bullseye?",
+    "options": [
+      "$0.04$",
+      "$0.20$",
+      "$0.02$",
+      "$0.25$"
+    ],
+    "correctIndex": 0,
+    "hint": "Geometric probability equals the ratio of the favourable area ($\\pi r^2$) to the total area ($\\pi R^2$).",
+    "explanation": "The probability is $\\frac{\\text{Area of bullseye}}{\\text{Total area}} = \\frac{\\pi (2)^2}{\\pi (10)^2} = \\frac{4}{100} = 0.04$.",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Probability)"
+  },
+  {
+    "id": "cbse10_math_qe_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A train travels $360\\text{ km}$ at a uniform speed. If the speed had been $5\\text{ km h}^{-1}$ more, it would have taken $1\\text{ hour}$ less for the same journey. Calculate the original speed of the train.",
+    "options": [
+      "$40\\text{ km h}^{-1}$",
+      "$45\\text{ km h}^{-1}$",
+      "$36\\text{ km h}^{-1}$",
+      "$30\\text{ km h}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Form the equation $\\frac{360}{v} - \\frac{360}{v + 5} = 1$ and solve the resulting quadratic.",
+    "explanation": "Let the original speed be $v\\text{ km h}^{-1}$. Then $\\frac{360}{v} - \\frac{360}{v + 5} = 1 \\implies v(v + 5) = 1800 \\implies v^2 + 5v - 1800 = 0 \\implies (v + 45)(v - 40) = 0$. Since $v > 0$, $v = 40\\text{ km h}^{-1}$.",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Quadratic Equations)"
+  },
+  {
+    "id": "cbse10_math_rn_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): For any positive integer $n$, the number $6^n$ can never end with the digit $0$.\\nReason (R): A number ending with $0$ must have both $2$ and $5$ in its prime factorisation, whereas by the Fundamental Theorem of Arithmetic, $6^n = 2^n \\times 3^n$ contains only the primes $2$ and $3$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Invoke the uniqueness of prime factorisation (Fundamental Theorem of Arithmetic).",
+    "explanation": "Any integer ending in $0$ is divisible by $10 = 2 \\times 5$. Because $6^n = 2^n \\times 3^n$ has unique prime factors $2$ and $3$ only, $5$ never appears in its factorisation. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Real Numbers)"
+  },
+  {
+    "id": "cbse10_math_sat_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements on heights and distances:\\nStatement I: As an observer walks horizontally towards the foot of a vertical tower, the angle of elevation of the top of the tower increases.\\nStatement II: If the length of the shadow of a vertical pole on level ground is $\\sqrt{3}$ times the height of the pole, then the angle of elevation of the Sun is $30^\\circ$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\tan\\theta = \\frac{\\text{height}}{\\text{horizontal distance}}$.",
+    "explanation": "Both statements are true. As horizontal distance $x$ decreases, $\\tan\\theta = \\frac{h}{x}$ increases, so $\\theta$ increases. When shadow $= \\sqrt{3}h$, $\\tan\\theta = \\frac{h}{\\sqrt{3}h} = \\frac{1}{\\sqrt{3}} \\implies \\theta = 30^\\circ$.",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Applications of Trigonometry)"
+  },
+  {
+    "id": "cbse10_math_stat_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Grouped Data Statistic) with List II (Formula / Empirical Relation):\\nList I:\\n(A) Empirical relation among Mean, Median, and Mode\\n(B) Mode of grouped data\\n(C) Median of grouped data\\n(D) Class mark of a class interval\\n\\nList II:\\n(I) $l + \\left(\\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\\right) \\times h$\\n(II) $\\frac{\\text{Upper limit} + \\text{Lower limit}}{2}$\\n(III) $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$\\n(IV) $l + \\left(\\frac{\\frac{n}{2} - cf}{f}\\right) \\times h$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT Class 10 Statistics formulas for grouped Mode, Median, and Class Mark.",
+    "explanation": "Empirical relation: $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$ (A-III); grouped Mode uses $f_1, f_0, f_2$ (B-I); grouped Median uses $\\frac{n}{2} - cf$ (C-IV); and Class mark is the midpoint of the interval (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Statistics)"
+  },
+  {
+    "id": "cbse10_math_sav_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case-Based Data: A solid toy is in the form of a hemisphere surmounted by a right circular cone of the same radius $r = 3.5\\text{ cm}$. The total height of the toy is $15.5\\text{ cm}$. Find the total surface area of the toy (take $\\pi = \\frac{22}{7}$).",
+    "options": [
+      "$214.5\\text{ cm}^2$",
+      "$137.5\\text{ cm}^2$",
+      "$77.0\\text{ cm}^2$",
+      "$253.0\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Cone height $h = 15.5 - 3.5 = 12\\text{ cm}$, slant height $l = \\sqrt{3.5^2 + 12^2} = 12.5\\text{ cm}$, and $\\text{TSA} = \\pi r l + 2\\pi r^2$.",
+    "explanation": "Height of the cone is $h = 15.5 - 3.5 = 12\\text{ cm}$, so slant height $l = \\sqrt{3.5^2 + 12^2} = \\sqrt{156.25} = 12.5\\text{ cm}$. Total surface area $= \\pi r l + 2\\pi r^2 = \\pi r(l + 2r) = \\left(\\frac{22}{7} \\times 3.5\\right)(12.5 + 7) = 11 \\times 19.5 = 214.5\\text{ cm}^2$.",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Surface Areas and Volumes)"
+  },
+  {
+    "id": "cbse10_math_tri_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "In the geometric figure of $\\triangle ABC$, segment $DE \\parallel BC$ with $D$ on $AB$ and $E$ on $AC$. If $AD = 2\\text{ cm}$, $DB = 3\\text{ cm}$, and $DE = 4\\text{ cm}$, find the length of $BC$.",
+    "options": [
+      "$10\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$8\\text{ cm}$",
+      "$12\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use AA similarity $\\triangle ADE \\sim \\triangle ABC$ with $AB = AD + DB = 5\\text{ cm}$ (not $\\frac{AD}{DB}$).",
+    "explanation": "Since $DE \\parallel BC$, $\\triangle ADE \\sim \\triangle ABC$ by AA similarity. Therefore $\\frac{AD}{AB} = \\frac{DE}{BC}$, where $AB = 2 + 3 = 5\\text{ cm}$. Substituting gives $\\frac{2}{5} = \\frac{4}{BC} \\implies BC = 10\\text{ cm}$.",
+    "source": "PYQ-Pattern (CBSE Class 10 Mathematics — Triangles)"
+  },
+  {
+    "id": "cbse10_sci_cre_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "In the balanced chemical equation for the thermal decomposition of lead(II) nitrate:\\n$a\\,\\text{Pb(NO}_3)_2(s) \\xrightarrow{\\Delta} b\\,\\text{PbO}(s) + c\\,\\text{NO}_2(g) + d\\,\\text{O}_2(g)$,\\nwhere $a, b, c, d$ are the smallest positive integer stoichiometric coefficients, calculate $(a + b + c + d)$.",
+    "options": [
+      "$9$",
+      "$7$",
+      "$8$",
+      "$10$"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance $\\text{Pb}$, $\\text{N}$, and $\\text{O}$ atoms on both sides: $2\\,\\text{Pb(NO}_3)_2 \\rightarrow 2\\,\\text{PbO} + 4\\,\\text{NO}_2 + \\text{O}_2$.",
+    "explanation": "The smallest integer balanced equation is $2\\,\\text{Pb(NO}_3)_2(s) \\rightarrow 2\\,\\text{PbO}(s) + 4\\,\\text{NO}_2(g) + 1\\,\\text{O}_2(g)$. Thus $a = 2, b = 2, c = 4, d = 1$, and $a + b + c + d = 9$.",
+    "source": "PYQ-Pattern (CBSE Class 10 Science — Chemical Reactions & Equations)"
+  },
+  {
+    "id": "cbse10_sci_lrr_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): A convex mirror always forms a virtual, erect, and diminished image for any real object in front of it, making it suitable as a rear-view mirror in vehicles.\\nReason (R): Because a convex mirror curves outward, it diverges parallel incident rays so they appear to come from its principal focus behind the mirror, providing a wider field of view than a plane mirror.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Connect the outward curvature of a convex mirror with upright diminished images and wide field of view.",
+    "explanation": "A convex mirror always produces an erect, diminished image between pole $P$ and focus $F$ behind the mirror and offers a much wider field of view than a plane mirror. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 10 Science — Light: Reflection & Refraction)"
+  },
+  {
+    "id": "cbse10_sst_ds_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding employment sectors in India:\\nStatement I: Underemployment (disguised unemployment) is most widespread in India's agricultural sector because more people work on family plots than required, so withdrawing surplus workers does not reduce output.\\nStatement II: Under MGNREGA (2005), the government guarantees $100$ days of wage employment per year to eligible rural households, or an unemployment allowance if work is not provided within $15$ days.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall NCERT Class 10 Economics Ch. 2 (Sectors of the Indian Economy).",
+    "explanation": "Both statements are true. Disguised unemployment is concentrated in agriculture where marginal productivity of extra workers is zero, and MGNREGA (2005) provides a $100$-day legal Right to Work guarantee in rural areas.",
+    "source": "PYQ-Pattern (CBSE Class 10 Social Science — Sectors of the Indian Economy)"
+  }
+]

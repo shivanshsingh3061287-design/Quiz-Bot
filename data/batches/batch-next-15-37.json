@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_p_es_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Two point charges $+4\\ \\mu\\text{C}$ and $-4\\ \\mu\\text{C}$ are separated by a distance of $2\\text{ m}$ in vacuum. What is the net electric potential at the midpoint of the line joining the two charges?",
+    "options": [
+      "$7.2 \\times 10^4\\text{ V}$",
+      "$3.6 \\times 10^4\\text{ V}$",
+      "$0\\text{ V}$",
+      "$-3.6 \\times 10^4\\text{ V}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Electric potential is a scalar quantity: $V = V_1 + V_2 = \\frac{k q_1}{r} + \\frac{k q_2}{r}$.",
+    "explanation": "At the midpoint ($r = 1\\text{ m}$ from each charge), $V = \\frac{k(+4\\ \\mu\\text{C})}{1} + \\frac{k(-4\\ \\mu\\text{C})}{1} = 0\\text{ V}$. (Note that the electric field at the midpoint is non-zero, whereas the potential is zero.)",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_emi_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the self-inductance $L$ of a long air-core solenoid of length $l$, cross-sectional area $A$, and total number of turns $N$?",
+    "options": [
+      "$\\frac{\\mu_0 N A}{l}$",
+      "$\\frac{\\mu_0 N^2 A}{l}$",
+      "$\\frac{\\mu_0 N^2 l}{A}$",
+      "$\\frac{\\mu_0 N A}{l^2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $N\\Phi_B = LI$ with $B = \\mu_0 n I$ where $n = \\frac{N}{l}$.",
+    "explanation": "For a long solenoid, $B = \\mu_0 \\frac{N}{l} I$, and total flux linkage $N\\Phi_B = N(BA) = \\frac{\\mu_0 N^2 A}{l} I$. Comparing with $N\\Phi_B = LI$ gives $L = \\frac{\\mu_0 N^2 A}{l}$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_kin_sb_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "A particle moves along the $x$-axis such that its position is given by $x(t) = 3t^2 - 4t + 5$ (in metres, with $t$ in seconds). What is its instantaneous acceleration at $t = 2\\text{ s}$?",
+    "options": [
+      "$4\\text{ m/s}^2$",
+      "$6\\text{ m/s}^2$",
+      "$8\\text{ m/s}^2$",
+      "$12\\text{ m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Differentiate $x(t)$ twice with respect to time $t$: $a = \\frac{d^2 x}{dt^2}$.",
+    "explanation": "Velocity $v = \\frac{dx}{dt} = 6t - 4$. Acceleration $a = \\frac{dv}{dt} = 6\\text{ m/s}^2$ (constant, independent of $t$).",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_mem_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A charged particle enters a uniform magnetic field $\\vec{B}$ perpendicularly with velocity $\\vec{v}$. What is the shape of its trajectory?",
+    "options": [
+      "Straight line",
+      "Parabolic path",
+      "Circular path",
+      "Elliptical path"
+    ],
+    "correctIndex": 2,
+    "hint": "The magnetic Lorentz force $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ is always perpendicular to $\\vec{v}$ and constant in magnitude.",
+    "explanation": "Because the magnetic force is constant in magnitude ($qvB$) and always perpendicular to the velocity $\\vec{v}$, it acts as a centripetal force, causing the particle to move in a uniform circular path of radius $r = \\frac{mv}{qB}$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_opt_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Two thin lenses of power $+5\\text{ D}$ and $-3\\text{ D}$ are placed coaxially in contact. What is the focal length of the combination?",
+    "options": [
+      "$+25\\text{ cm}$",
+      "$+50\\text{ cm}$",
+      "$-50\\text{ cm}$",
+      "$+200\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add the powers ($P = P_1 + P_2$) and use $f(\\text{in m}) = \\frac{1}{P}$.",
+    "explanation": "Net power $P = P_1 + P_2 = +5 + (-3) = +2\\text{ D}$. Focal length $f = \\frac{1}{2}\\text{ m} = +0.5\\text{ m} = +50\\text{ cm}$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_ow_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "An organ pipe closed at one end and open at the other produces a fundamental frequency $f$. Which harmonics are present in its normal modes of vibration?",
+    "options": [
+      "All integer harmonics ($1f, 2f, 3f, 4f, \\dots$)",
+      "Only odd harmonics ($1f, 3f, 5f, 7f, \\dots$)",
+      "Only even harmonics ($2f, 4f, 6f, \\dots$)",
+      "Only prime-numbered harmonics"
+    ],
+    "correctIndex": 1,
+    "hint": "A closed end must always be a displacement node and an open end an antinode.",
+    "explanation": "In a pipe closed at one end, the boundary conditions require a node at the closed end and an antinode at the open end, allowing only odd harmonics ($f, 3f, 5f, \\dots$).",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_psl_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to Wien's displacement law for blackbody radiation, the wavelength $\\lambda_m$ corresponding to maximum spectral intensity is inversely proportional to:",
+    "options": [
+      "$T^2$",
+      "$T$ (absolute temperature)",
+      "$T^4$",
+      "$\\sqrt{T}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $\\lambda_m T = b$ (Wien's constant).",
+    "explanation": "Wien's displacement law states that $\\lambda_m T = \\text{constant}$ ($b \\approx 2.9 \\times 10^{-3}\\text{ m}\\cdot\\text{K}$), meaning $\\lambda_m \\propto \\frac{1}{T}$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_wep_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In a perfectly elastic head-on collision between two identical bodies of equal mass, if the second body is initially at rest, what happens after the collision?",
+    "options": [
+      "Both bodies stick together and move with half the initial velocity",
+      "The first body comes to rest and the second body moves away with the initial velocity of the first",
+      "Both bodies bounce back with equal and opposite velocities",
+      "Half of the kinetic energy is lost as heat"
+    ],
+    "correctIndex": 1,
+    "hint": "In an elastic 1D collision between equal masses, the two bodies simply exchange their velocities.",
+    "explanation": "When $m_1 = m_2$ in a head-on elastic collision, the bodies exchange velocities: $v_1 = u_2 = 0$ and $v_2 = u_1$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "neet_b_bhw_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Statins, which are commercialised as blood-cholesterol lowering agents, are produced by which yeast (fungus)?",
+    "options": [
+      "Penicillium notatum",
+      "Monascus purpureus",
+      "Aspergillus niger",
+      "Trichoderma polysporum"
+    ],
+    "correctIndex": 1,
+    "hint": "Statins act by competitively inhibiting the enzyme responsible for synthesis of cholesterol.",
+    "explanation": "Statins produced by the yeast Monascus purpureus have been commercialised as blood-cholesterol lowering agents; they competitively inhibit the enzyme responsible for cholesterol synthesis.",
+    "source": "NCERT Biology Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_ba_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "The first clinical gene therapy (in 1990) was administered to a 4-year-old girl suffering from a deficiency of which crucial immune-system enzyme?",
+    "options": [
+      "Insulin",
+      "Adenosine deaminase (ADA)",
+      "Alpha-1-antitrypsin",
+      "Taq polymerase"
+    ],
+    "correctIndex": 1,
+    "hint": "This enzyme is crucial for the immune system to function (SCID).",
+    "explanation": "The first clinical gene therapy was given in 1990 to a 4-year-old girl with adenosine deaminase (ADA) deficiency, caused by deletion of the gene for adenosine deaminase.",
+    "source": "NCERT Biology Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_csf_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the sedimentation coefficient (in Svedberg units) of eukaryotic cytoplasmic ribosomes?",
+    "options": [
+      "$70\\text{S}$",
+      "$80\\text{S}$",
+      "$50\\text{S}$",
+      "$30\\text{S}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Eukaryotic cytoplasmic ribosomes consist of $60\\text{S}$ and $40\\text{S}$ subunits.",
+    "explanation": "Eukaryotic cytoplasmic ribosomes are $80\\text{S}$ (composed of $60\\text{S}$ large and $40\\text{S}$ small subunits), whereas prokaryotic ribosomes are $70\\text{S}$.",
+    "source": "NCERT Biology Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_dlw_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Who discovered viroids—infectious agents smaller than viruses consisting of free RNA without a protein coat—in 1971?",
+    "options": [
+      "Dmitri Ivanovsky",
+      "M.W. Beijerinck",
+      "T.O. Diener",
+      "W.M. Stanley"
+    ],
+    "correctIndex": 2,
+    "hint": "They were discovered as the causal agent of potato spindle tuber disease.",
+    "explanation": "In 1971, T.O. Diener discovered a new infectious agent that was smaller than viruses and caused potato spindle tuber disease; it was found to be a free RNA lacking the protein coat found in viruses, hence named a viroid.",
+    "source": "NCERT Biology Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_ee_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "On a logarithmic scale, which equation represents Alexander von Humboldt's species-area relationship ($S$ = species richness, $A$ = area, $Z$ = slope, $C$ = $Y$-intercept)?",
+    "options": [
+      "$\\log S = \\log C - Z\\log A$",
+      "$\\log S = \\log C + Z\\log A$",
+      "$S = C + ZA$",
+      "$\\log A = \\log C + Z\\log S$"
+    ],
+    "correctIndex": 1,
+    "hint": "Take $\\log$ on both sides of $S = C A^Z$.",
+    "explanation": "Taking logarithm on both sides of $S = C A^Z$ gives the linear equation $\\log S = \\log C + Z\\log A$, where $Z$ is the slope of the line (regression coefficient).",
+    "source": "NCERT Biology Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_ep_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which hormone, released from the neurohypophysis (posterior pituitary), facilitates water reabsorption from the latter parts of the renal tubule to prevent diuresis?",
+    "options": [
+      "Aldosterone",
+      "Antidiuretic hormone (ADH / Vasopressin)",
+      "Atrial Natriuretic Factor (ANF)",
+      "Renin"
+    ],
+    "correctIndex": 1,
+    "hint": "Its name literally means 'against excessive urination (diuresis)'.",
+    "explanation": "Antidiuretic hormone (ADH), also called vasopressin, is released from the neurohypophysis in response to low blood volume/high osmolarity and promotes water reabsorption from the latter parts of the tubule, preventing diuresis.",
+    "source": "NCERT Biology Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_ge_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In the *lac* operon of *E. coli*, which structural gene codes for the enzyme $\\beta$-galactosidase?",
+    "options": [
+      "*lac i*",
+      "*lac z*",
+      "*lac y*",
+      "*lac a*"
+    ],
+    "correctIndex": 1,
+    "hint": "*lac i* codes for the repressor, *lac y* for permease, and *lac a* for transacetylase.",
+    "explanation": "In the *lac* operon, the *z* gene codes for $\\beta$-galactosidase (which hydrolyses lactose into galactose and glucose), the *y* gene codes for permease, and the *a* gene codes for transacetylase.",
+    "source": "NCERT Biology Class 12 / NEET-UG (pattern-based)"
+  }
+]

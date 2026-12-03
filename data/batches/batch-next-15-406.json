@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-math-sav-406-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "A solid wooden toy is in the shape of a right circular cone of radius $r = 3.5\\text{ cm}$ mounted on a hemisphere of the same radius. If the total height of the toy is $15.5\\text{ cm}$, find the total surface area of the toy. (Take $\\pi = \\frac{22}{7}$)",
+    "options": [
+      "$214.5\\text{ cm}^2$",
+      "$137.5\\text{ cm}^2$",
+      "$231.0\\text{ cm}^2$",
+      "$192.5\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find cone height $h = 15.5 - 3.5 = 12\\text{ cm}$, slant height $l = \\sqrt{r^2 + h^2} = 12.5\\text{ cm}$, and sum $\\pi r l + 2\\pi r^2$.",
+    "explanation": "Cone height $h = 15.5 - 3.5 = 12\\text{ cm}$, giving slant height $l = \\sqrt{3.5^2 + 12^2} = \\sqrt{156.25} = 12.5\\text{ cm}$. Total surface area $= \\pi r l + 2\\pi r^2 = \\pi r(l + 2r) = \\frac{22}{7}(3.5)(12.5 + 7) = 11 \\times 19.5 = 214.5\\text{ cm}^2$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-tri-406-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: If $\\triangle ABC \\sim \\triangle PQR$ with $\\frac{AB}{PQ} = \\frac{3}{5}$, then the ratio of their perimeters $\\frac{\\operatorname{Perimeter}(\\triangle ABC)}{\\operatorname{Perimeter}(\\triangle PQR)}$ is also $\\frac{3}{5}$.\nStatement-II: By the SAS similarity criterion, if one angle of a triangle equals one angle of another triangle and the sides including these angles are proportional, then the two triangles are similar.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that the ratio of perimeters of similar triangles equals the ratio of their corresponding sides.",
+    "explanation": "In similar triangles, corresponding sides are in the same ratio $k$, so their perimeters are also in the ratio $k = \\frac{3}{5}$ (Statement-I is true). Statement-II accurately states the SAS similarity theorem (true).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-cre-406-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "During the electrolysis of acidified water using inert platinum electrodes, gases are collected in two inverted test tubes over the cathode and anode. Which gases are collected at the cathode and anode respectively, and in what volume ratio?",
+    "options": [
+      "$\\text{H}_2$ at the cathode and $\\text{O}_2$ at the anode in a $2 : 1$ volume ratio",
+      "$\\text{O}_2$ at the cathode and $\\text{H}_2$ at the anode in a $2 : 1$ volume ratio",
+      "$\\text{H}_2$ at the cathode and $\\text{O}_2$ at the anode in a $1 : 1$ volume ratio",
+      "$\\text{H}_2$ at the cathode and $\\text{Cl}_2$ at the anode in a $1 : 2$ volume ratio"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance $2\\text{H}_2\\text{O}(l) \\rightarrow 2\\text{H}_2(g) + \\text{O}_2(g)$ and recall that cations ($\text{H}^+$) reduce at the cathode.",
+    "explanation": "Electrolysis of water follows $2\\text{H}_2\\text{O}(l) \\rightarrow 2\\text{H}_2(g) + \\text{O}_2(g)$, liberating hydrogen gas at the cathode and oxygen gas at the anode in a $2 : 1$ volume ratio.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-lrr-406-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "An object $4.0\\text{ cm}$ tall is placed $25\\text{ cm}$ in front of a concave mirror of focal length $15\\text{ cm}$. At what distance from the mirror should a screen be placed to obtain a sharp image, and what are the nature and height of the image?",
+    "options": [
+      "$37.5\\text{ cm}$ in front of the mirror; real, inverted, and $6.0\\text{ cm}$ tall",
+      "$37.5\\text{ cm}$ behind the mirror; virtual, erect, and $6.0\\text{ cm}$ tall",
+      "$18.75\\text{ cm}$ in front of the mirror; real, inverted, and $3.0\\text{ cm}$ tall",
+      "$37.5\\text{ cm}$ in front of the mirror; real, inverted, and $2.67\\text{ cm}$ tall"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the mirror formula $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$ with $u = -25\\text{ cm}$, $f = -15\\text{ cm}$, and magnification $m = -\\frac{v}{u}$.",
+    "explanation": "$\\frac{1}{v} = \\frac{1}{-15} - \\frac{1}{-25} = -\\frac{2}{75} \\implies v = -37.5\\text{ cm}$ (in front of the mirror). Magnification $m = -\\frac{-37.5}{-25} = -1.5$, giving image height $h' = -1.5 \\times 4.0 = -6.0\\text{ cm}$ (real, inverted, $6.0\\text{ cm}$ tall).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ds-406-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: In an economy's sectoral distribution, the Primary sector employs $44\\%$ of the workforce yet contributes only $18\\%$ of GDP, whereas the Tertiary sector employs $31\\%$ of the workforce and contributes $54\\%$ of GDP. What structural issue in the Primary sector does this disparity primarily reflect?",
+    "options": [
+      "Disguised unemployment (underemployment) in the Primary sector, resulting in low labour productivity",
+      "Acute labour shortage in agriculture compared to services",
+      "Higher capital intensity per worker in agriculture than in IT and banking",
+      "Complete absence of informal-sector employment in the Tertiary sector"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the high employment share ($44\\%$) with the low output share ($18\\%$) in agriculture.",
+    "explanation": "A disproportionately large workforce producing a small share of GDP indicates disguised unemployment (more people working on farms than needed), keeping output per worker low.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-fwr-406-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: In Alwar district of Rajasthan, inhabitants of five villages declared $1{,}200$ hectares of forest as the *Bhairodev Dakav 'Sonchuri'*, establishing their own rules prohibiting hunting and protecting wildlife against outside encroachments. Which conservation approach does this exemplify?",
+    "options": [
+      "Community-led forest and wildlife conservation",
+      "Commercial monoculture plantation forestry",
+      "Unregulated open-access timber extraction",
+      "Ex-situ conservation in zoological parks"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice that local villagers initiated and enforced the rules protecting the forest.",
+    "explanation": "The *Bhairodev Dakav 'Sonchuri'* initiative is a classic NCERT example of community-led conservation, where local residents actively protect habitats and wildlife.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-grc-406-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Case Study: To address the historically low representation of women in India's Lok Sabha and State Legislative Assemblies, which landmark constitutional amendment was enacted in $2023$?",
+    "options": [
+      "The $106\\text{th}$ Constitutional Amendment Act ($2023$), providing $33\\%$ reservation for women in the Lok Sabha and State Legislative Assemblies",
+      "The $42\\text{nd}$ Constitutional Amendment Act ($1976$), abolishing all reserved constituencies",
+      "The $86\\text{th}$ Constitutional Amendment Act ($2002$), lowering the voting age to $18$ years",
+      "The $101\\text{st}$ Constitutional Amendment Act ($2016$), introducing women's reservation in Municipalities"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the *Nari Shakti Vandan Adhiniyam* enacted in 2023.",
+    "explanation": "The $106\\text{th}$ Constitutional Amendment Act (*Nari Shakti Vandan Adhiniyam*, $2023$) provides one-third ($33\\%$) reservation of seats for women in the Lok Sabha and State Legislative Assemblies.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-gie-406-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "An electronics company designs its smartphones in California, manufactures microchips in Taiwan, assembles components in Tamil Nadu (India) to leverage skilled engineers and lower costs, and sells the phones globally. Which economic process does this supply chain illustrate?",
+    "options": [
+      "Global dispersion of production and integration of markets by Multinational Corporations (MNCs)",
+      "Autarky and complete import-substitution trade barriers",
+      "Bilateral barter trade restricted to neighbouring villages",
+      "De-industrialization of export-oriented manufacturing hubs"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about how MNCs interlink production across multiple countries to optimize costs and markets.",
+    "explanation": "Spreading R&D, component manufacturing, and assembly across different countries illustrates how MNCs organize global production networks and integrate world markets.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mi-406-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: In recent decades, India's sugar industry has shown a noticeable shift from northern states (such as Uttar Pradesh and Bihar) toward southern and western states, especially Maharashtra. Which combination of factors explains this shift?",
+    "options": [
+      "Higher sucrose content in cane, cooler maritime climate allowing a longer crushing season, and more successful cooperatives",
+      "Complete absence of sugarcane cultivation in Uttar Pradesh and Bihar",
+      "Availability of cheap imported raw sugar from Europe at Mumbai port",
+      "Lower water requirements because southern sugar mills operate without water"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three NCERT reasons favouring Maharashtra's sugar industry.",
+    "explanation": "Sugarcane in Maharashtra and southern India has higher sucrose content, the cooler climate supports a longer crushing season, and cooperative sugar mills have performed more successfully there.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mer-406-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: Anthracite is the highest-quality hard coal, whereas lignite is a low-grade brown coal that is soft with high moisture content (found in Neyveli, Tamil Nadu).\nStatement-II: Solar energy, wind power, and biogas are non-conventional (renewable) sources of energy that reduce reliance on exhaustible fossil fuels.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the ranks of coal (anthracite vs. lignite) and examples of non-conventional energy.",
+    "explanation": "Anthracite is the highest-grade coal and lignite is soft brown coal with Neyveli as a major reserve (Statement-I is true); solar, wind, and biogas are renewable non-conventional energy sources (Statement-II is true).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mc-406-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Banking / Credit term) with List-II (Meaning / Role):\nList-I:\n(A) Collateral\n(B) Terms of credit\n(C) Demand deposits\n(D) Reserve Bank of India (RBI)\nList-II:\n(I) Interest rate, collateral, documentation, and mode of repayment\n(II) Supervises formal credit sources and monitors bank lending to small borrowers\n(III) Asset owned by the borrower pledged as guarantee until loan repayment\n(IV) Bank deposits withdrawable on demand, against which cheques can be issued",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match each credit/banking term with its NCERT Economics definition.",
+    "explanation": "Collateral is a pledged asset (III); terms of credit bundle interest, collateral, docs, and repayment (I); demand deposits are cheque-withdrawable deposits (IV); and RBI supervises formal banks (II).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ne-406-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In $19\\text{th}$-century European nationalist art, Germania—the female allegory of the German nation—was depicted wearing a **crown of oak leaves**. What did the crown of oak leaves symbolize?",
+    "options": [
+      "Heroism",
+      "Willingness to make peace",
+      "Being freed from bondage",
+      "Readiness to fight"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT symbol table: broken chains (being freed), sword (readiness to fight), olive branch (peace), and oak leaves.",
+    "explanation": "In German iconography, the oak stands for heroism; hence Germania's crown of oak leaves symbolized heroism.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ni-406-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in India",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "During the $1921$ Non-Cooperation boycott of foreign cloth, the value of foreign cloth imports into India dropped from ₹$102\\text{ crore}$ to ₹$57\\text{ crore}$ between $1921$ and $1922$. What was the approximate percentage decline in the value of foreign cloth imports (to the nearest whole percent)?",
+    "options": [
+      "$44\\%$",
+      "$57\\%$",
+      "$45\\%$",
+      "$56\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{102 - 57}{102} \\times 100\\%$.",
+    "explanation": "The drop in import value was $102 - 57 = ₹45\\text{ crore}$. The percentage decline is $\\frac{45}{102} \\times 100\\% \\approx 44.1\\%$, or $44\\%$ to the nearest whole percent.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-od-406-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Outcomes of Democracy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Democratic outcome) with List-II (Key indicator):\nList-I:\n(A) Accountable government\n(B) Transparency\n(C) Accommodation of social diversity\n(D) Dignity and freedom of citizens\nList-II:\n(I) Citizens have the right and means to examine the decision-making process\n(II) Legal recognition of equal status for women and disadvantaged castes\n(III) Regular, free, and fair elections along with citizen oversight\n(IV) Majority works with minority so government represents the general view",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match accountability, transparency, majority–minority accommodation, and citizen dignity.",
+    "explanation": "Accountability relies on free elections (III); transparency lets citizens inspect decisions (I); social diversity requires majority–minority cooperation (IV); and dignity/freedom upholds equal legal status (II).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-pp-406-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Political Parties",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Political party reform / term) with List-II (Description):\nList-I:\n(A) Anti-defection law\n(B) Mandatory candidate affidavit\n(C) Partisanship\n(D) Ruling party\nList-II:\n(I) Supreme Court directive requiring candidates to declare assets and criminal cases\n(II) Political party that runs the government after winning a majority (or coalition)\n(III) Constitutional rule under which an MP/MLA loses their seat upon changing party after election\n(IV) Strong commitment to a party, faction, or group with inability to take a balanced view",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match the two major Indian political reforms (anti-defection, affidavit) and basic party terms.",
+    "explanation": "Anti-defection law disqualifies elected legislators who defect (III); mandatory affidavits disclose assets and criminal records (I); partisanship denotes one-sided party loyalty (IV); and the ruling party runs the government (II).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  }
+]

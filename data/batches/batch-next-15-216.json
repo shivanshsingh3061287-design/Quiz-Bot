@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_chem_cb_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which of the following diatomic molecules is paramagnetic according to Molecular Orbital Theory?",
+    "options": [
+      "$\\text{N}_2$",
+      "$\\text{O}_2$",
+      "$\\text{F}_2$",
+      "$\\text{C}_2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check which molecule has unpaired electrons in its $\\pi^*_{2p}$ antibonding molecular orbitals.",
+    "explanation": "In $\\text{O}_2$ ($16$ electrons), the two highest-energy electrons occupy $\\pi^*_{2p_x}$ and $\\pi^*_{2p_y}$ singly with parallel spins, making $\\text{O}_2$ paramagnetic.",
+    "source": "NEET-UG Chemistry Syllabus (Chemical Bonding)"
+  },
+  {
+    "id": "neet_chem_ck_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "How does a positive catalyst increase the rate of a chemical reaction?",
+    "options": [
+      "By increasing the enthalpy change $\\Delta H$ of the reaction",
+      "By providing an alternate pathway with a lower activation energy $E_a$",
+      "By changing the equilibrium constant $K_c$ of the reaction",
+      "By increasing the kinetic energy of the reactant molecules"
+    ],
+    "correctIndex": 1,
+    "hint": "A catalyst lowers the potential energy barrier without altering $\\Delta G$ or $\\Delta H$.",
+    "explanation": "A positive catalyst provides an alternate reaction mechanism with a lower activation energy ($E_a$), enabling a larger fraction of molecules to cross the barrier.",
+    "source": "NEET-UG Chemistry Syllabus (Chemical Kinetics)"
+  },
+  {
+    "id": "neet_chem_ct_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which of the following thermodynamic quantities is NOT a state function?",
+    "options": [
+      "Enthalpy ($H$)",
+      "Entropy ($S$)",
+      "Work ($w$)",
+      "Gibbs energy ($G$)"
+    ],
+    "correctIndex": 2,
+    "hint": "State functions depend only on the initial and final states, whereas path functions depend on how the change is carried out.",
+    "explanation": "Enthalpy ($H$), entropy ($S$), and Gibbs energy ($G$) are state functions, whereas work ($w$) and heat ($q$) are path functions.",
+    "source": "NEET-UG Chemistry Syllabus (Thermodynamics)"
+  },
+  {
+    "id": "neet_chem_cc_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "What are the hybridisation and geometry of the complex ion $[\\text{Ni(CN)}_4]^{2-}$?",
+    "options": [
+      "$sp^3$, tetrahedral",
+      "$dsp^2$, square planar",
+      "$sp^3d^2$, octahedral",
+      "$dsp^3$, trigonal bipyramidal"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\text{Ni}^{2+}$ is $3d^8$ and $\\text{CN}^-$ is a strong-field ligand that pairs up the $3d$ electrons.",
+    "explanation": "In $[\\text{Ni(CN)}_4]^{2-}$, $\\text{Ni}^{2+}$ ($3d^8$) undergoes electron pairing under the strong-field $\\text{CN}^-$ ligands, vacating one $3d$ orbital for $dsp^2$ hybridisation and a square planar geometry.",
+    "source": "NEET-UG Chemistry Syllabus (Coordination Compounds)"
+  },
+  {
+    "id": "neet_chem_hon_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which test uses benzenesulfonyl chloride ($\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$) to distinguish between primary ($1^\\circ$), secondary ($2^\\circ$), and tertiary ($3^\\circ$) amines?",
+    "options": [
+      "Lucas test",
+      "Hinsberg's test",
+      "Tollens' test",
+      "Iodoform test"
+    ],
+    "correctIndex": 1,
+    "hint": "Benzenesulfonyl chloride is also known by the name of this test's reagent.",
+    "explanation": "Hinsberg's reagent (benzenesulfonyl chloride) reacts with $1^\\circ$ amines to form an alkali-soluble sulfonamide, with $2^\\circ$ amines to form an alkali-insoluble sulfonamide, and does not react with $3^\\circ$ amines.",
+    "source": "NEET-UG Chemistry Syllabus (Amines)"
+  },
+  {
+    "id": "neet_chem_ocph_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which of the following cyclic hydrocarbons is aromatic according to Hückel's $(4n + 2)\\pi$ electron rule?",
+    "options": [
+      "Cyclobutadiene",
+      "Cyclooctatetraene",
+      "Benzene",
+      "Cyclohexene"
+    ],
+    "correctIndex": 2,
+    "hint": "Aromaticity requires a planar, cyclic, completely conjugated system with $(4n + 2)\\pi$ electrons (e.g., $6\\pi$ electrons for $n = 1$).",
+    "explanation": "Benzene is planar, cyclic, and fully conjugated with $6\\pi$ electrons ($4(1) + 2 = 6$), satisfying Hückel's rule for aromaticity.",
+    "source": "NEET-UG Chemistry Syllabus (Hydrocarbons)"
+  },
+  {
+    "id": "neet_chem_ppdf_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Among the Group 16 hydrides, which one has the highest boiling point?",
+    "options": [
+      "$\\text{H}_2\\text{O}$",
+      "$\\text{H}_2\\text{S}$",
+      "$\\text{H}_2\\text{Se}$",
+      "$\\text{H}_2\\text{Te}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider the effect of strong intermolecular hydrogen bonding.",
+    "explanation": "Water ($\\text{H}_2\\text{O}$) has an anomalously high boiling point ($373\\text{ K}$) compared to $\\text{H}_2\\text{S}$, $\\text{H}_2\\text{Se}$, and $\\text{H}_2\\text{Te}$ due to extensive intermolecular hydrogen bonding.",
+    "source": "NEET-UG Chemistry Syllabus (p-Block Elements)"
+  },
+  {
+    "id": "neet_chem_rre_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In a Daniell cell ($\\text{Zn}(s) \\mid \\text{Zn}^{2+}(aq) \\parallel \\text{Cu}^{2+}(aq) \\mid \\text{Cu}(s)$), in which direction do electrons flow in the external circuit?",
+    "options": [
+      "From the copper electrode to the zinc electrode",
+      "From the zinc electrode to the copper electrode",
+      "Only through the salt bridge",
+      "No electrons flow in the external circuit"
+    ],
+    "correctIndex": 1,
+    "hint": "Oxidation occurs at the zinc anode, releasing electrons.",
+    "explanation": "At the zinc anode, $\\text{Zn} \\to \\text{Zn}^{2+} + 2e^-$. These electrons flow through the external wire from the zinc electrode to the copper cathode, where $\\text{Cu}^{2+}$ is reduced.",
+    "source": "NEET-UG Chemistry Syllabus (Electrochemistry)"
+  },
+  {
+    "id": "neet_chem_se_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "According to Le Chatelier's principle, for an exothermic reaction at equilibrium ($\\Delta H < 0$), increasing the temperature will:",
+    "options": [
+      "Shift the equilibrium in the forward direction",
+      "Shift the equilibrium in the backward direction",
+      "Have no effect on the equilibrium",
+      "Increase the equilibrium constant $K_c$"
+    ],
+    "correctIndex": 1,
+    "hint": "Increasing temperature favours the endothermic direction to absorb the added heat.",
+    "explanation": "When temperature is raised, the equilibrium shifts in the endothermic direction (backward for an exothermic forward reaction), lowering $K_c$.",
+    "source": "NEET-UG Chemistry Syllabus (Equilibrium)"
+  },
+  {
+    "id": "neet_chem_sbcc_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the mass percentage of carbon in methane ($\\text{CH}_4$)? (Atomic masses: $\\text{C} = 12\\text{ u}$, $\\text{H} = 1\\text{ u}$)",
+    "options": [
+      "$25\\%$",
+      "$50\\%$",
+      "$75\\%$",
+      "$80\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "Divide the mass of carbon ($12\\text{ g}$) by the molar mass of $\\text{CH}_4$ ($16\\text{ g}$) and multiply by $100$.",
+    "explanation": "Molar mass of $\\text{CH}_4 = 12 + 4(1) = 16\\text{ g/mol}$. Mass percentage of carbon $= \\frac{12}{16} \\times 100\\% = 75\\%$.",
+    "source": "NEET-UG Chemistry Syllabus (Some Basic Concepts of Chemistry)"
+  },
+  {
+    "id": "neet_chem_sa_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "How many radial (spherical) nodes are present in a $3p$ orbital?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "The number of radial nodes is given by $n - l - 1$.",
+    "explanation": "For a $3p$ orbital, $n = 3$ and $l = 1$. Number of radial nodes $= n - l - 1 = 3 - 1 - 1 = 1$.",
+    "source": "NEET-UG Chemistry Syllabus (Structure of Atom)"
+  },
+  {
+    "id": "neet_phy_ce_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "How does the electrical resistivity ($\\rho$) of an intrinsic semiconductor (such as silicon) change when its temperature increases?",
+    "options": [
+      "It increases linearly",
+      "It decreases",
+      "It remains strictly constant",
+      "It becomes infinite"
+    ],
+    "correctIndex": 1,
+    "hint": "Semiconductors have a negative temperature coefficient of resistivity ($\\alpha < 0$).",
+    "explanation": "As temperature increases in a semiconductor, the number density of charge carriers ($n$) increases exponentially, causing resistivity $\\rho$ to decrease.",
+    "source": "NEET-UG Physics Syllabus (Current Electricity)"
+  },
+  {
+    "id": "neet_phy_dnan_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "How does the nuclear mass density of an atomic nucleus depend on its mass number $A$?",
+    "options": [
+      "Directly proportional to $A$",
+      "Directly proportional to $A^{1/3}$",
+      "Independent of $A$",
+      "Inversely proportional to $A$"
+    ],
+    "correctIndex": 2,
+    "hint": "Since nuclear radius $R = R_0 A^{1/3}$, nuclear volume $V = \\frac{4}{3}\\pi R_0^3 A$ is proportional to $A$.",
+    "explanation": "Nuclear mass is proportional to $A$ and nuclear volume $\\frac{4}{3}\\pi R^3 = \\frac{4}{3}\\pi R_0^3 A$ is also proportional to $A$, so nuclear density is approximately constant ($\\approx 2.3 \\times 10^{17}\\text{ kg/m}^3$) and independent of $A$.",
+    "source": "NEET-UG Physics Syllabus (Nuclei)"
+  },
+  {
+    "id": "neet_phy_emwo_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which of the following electromagnetic radiations has the shortest wavelength?",
+    "options": [
+      "X-rays",
+      "Ultraviolet rays",
+      "Gamma rays",
+      "Microwaves"
+    ],
+    "correctIndex": 2,
+    "hint": "Shortest wavelength corresponds to the highest frequency and highest photon energy.",
+    "explanation": "Gamma rays lie at the highest-frequency, shortest-wavelength end of the electromagnetic spectrum ($\\lambda < 10^{-3}\\text{ nm}$).",
+    "source": "NEET-UG Physics Syllabus (Electromagnetic Waves)"
+  },
+  {
+    "id": "neet_phy_ed_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which statement correctly describes the output of a two-input OR gate?",
+    "options": [
+      "Output is 1 only when both inputs are 1",
+      "Output is 1 when at least one input is 1",
+      "Output is 0 when both inputs are 1",
+      "Output is always the complement of the first input"
+    ],
+    "correctIndex": 1,
+    "hint": "The Boolean expression for an OR gate is $Y = A + B$.",
+    "explanation": "An OR gate produces a HIGH ($1$) output if either input A, input B, or both inputs are HIGH ($1$), and outputs $0$ only when both inputs are $0$.",
+    "source": "NEET-UG Physics Syllabus (Electronic Devices)"
+  }
+]

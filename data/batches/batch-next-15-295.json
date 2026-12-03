@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_math_stat_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "The mean and variance of $5$ observations are $4.4$ and $8.24$, respectively. If three of the observations are $1$, $2$, and $6$, calculate the remaining two observations.",
+    "options": [
+      "$4$ and $9$",
+      "$5$ and $8$",
+      "$3$ and $10$",
+      "$6$ and $7$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\bar{x} = 4.4$ to find $x + y = 13$ and $\\sigma^2 = \\frac{\\sum x_i^2}{5} - (4.4)^2 = 8.24$ to find $x^2 + y^2 = 97$.",
+    "explanation": "Let the two remaining observations be $x$ and $y$. From the mean, $\\frac{1 + 2 + 6 + x + y}{5} = 4.4 \\implies x + y = 13$. From the variance, $\\frac{1 + 4 + 36 + x^2 + y^2}{5} - 19.36 = 8.24 \\implies 41 + x^2 + y^2 = 138 \\implies x^2 + y^2 = 97$. Thus $2xy = (x + y)^2 - (x^2 + y^2) = 169 - 97 = 72 \\implies xy = 36$. Solving $x + y = 13, xy = 36$ gives $4$ and $9$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Mathematics — Statistics)"
+  },
+  {
+    "id": "cbse11_math_sl_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The perpendicular distance between the two parallel lines $3x - 4y + 7 = 0$ and $3x - 4y + 22 = 0$ is $3\\text{ units}$.\\nReason (R): The distance between two parallel lines $Ax + By + C_1 = 0$ and $Ax + By + C_2 = 0$ is given by $d = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}}$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $A = 3, B = -4, C_1 = 7, C_2 = 22$ into the parallel-lines distance formula.",
+    "explanation": "Applying $d = \\frac{|22 - 7|}{\\sqrt{3^2 + (-4)^2}} = \\frac{15}{5} = 3\\text{ units}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 11 Mathematics — Straight Lines)"
+  },
+  {
+    "id": "cbse11_math_tf_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match List I (Trigonometric Value) with List II (Exact Result):\\nList I:\\n(A) $\\cos 75^\\circ$\\n(B) $\\tan 15^\\circ$\\n(C) $\\sin\\left(\\frac{31\\pi}{3}\\right)$\\n(D) $\\cos(-1710^\\circ)$\\n\\nList II:\\n(I) $2 - \\sqrt{3}$\\n(II) $0$\\n(III) $\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$\\n(IV) $\\frac{\\sqrt{3}}{2}$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $75^\\circ = 45^\\circ + 30^\\circ$, $15^\\circ = 45^\\circ - 30^\\circ$, $\\frac{31\\pi}{3} = 10\\pi + \\frac{\\pi}{3}$, and $1710^\\circ = 4(360^\\circ) + 270^\\circ$.",
+    "explanation": "$\\cos(45^\\circ + 30^\\circ) = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$ (A-III); $\\tan(45^\\circ - 30^\\circ) = \\frac{\\sqrt{3} - 1}{\\sqrt{3} + 1} = 2 - \\sqrt{3}$ (B-I); $\\sin\\left(10\\pi + \\frac{\\pi}{3}\\right) = \\frac{\\sqrt{3}}{2}$ (C-IV); and $\\cos(-1710^\\circ) = \\cos 270^\\circ = 0$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 11 Mathematics — Trigonometric Functions)"
+  },
+  {
+    "id": "cbse11_phy_grav_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Gravitational / Orbital Quantity) with List II (Expression for Earth of mass $M$, radius $R$):\\nList I:\\n(A) Escape speed from Earth's surface\\n(B) Orbital speed of a low-altitude satellite ($h \\ll R$)\\n(C) Total mechanical energy of a satellite of mass $m$ in circular orbit of radius $r$\\n(D) Kepler's third law of planetary periods\\n\\nList II:\\n(I) $\\sqrt{\\frac{GM}{R}}$\\n(II) $T^2 \\propto r^3$\\n(III) $\\sqrt{\\frac{2GM}{R}}$\\n(IV) $-\\frac{GMm}{2r}$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Note that $v_e = \\sqrt{2}\\,v_o$ and total energy $E = -K = \\frac{U}{2}$.",
+    "explanation": "Escape speed is $\\sqrt{\\frac{2GM}{R}}$ (A-III); surface orbital speed is $\\sqrt{\\frac{GM}{R}}$ (B-I); total circular orbital energy is $-\\frac{GMm}{2r}$ (C-IV); and Kepler's third law states $T^2 \\propto r^3$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Gravitation)"
+  },
+  {
+    "id": "cbse11_phy_kt_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: A gas mixture consists of $1\\text{ mol}$ of a monoatomic ideal gas ($C_{V1} = \\frac{3}{2}R$) and $1\\text{ mol}$ of a rigid diatomic ideal gas ($C_{V2} = \\frac{5}{2}R$) at $300\\text{ K}$. Calculate the molar specific heat at constant volume ($C_{V,\\text{mix}}$) and the adiabatic exponent ($\\gamma_{\\text{mix}}$) of the mixture.",
+    "options": [
+      "$C_{V,\\text{mix}} = 2R$, $\\gamma_{\\text{mix}} = 1.5$",
+      "$C_{V,\\text{mix}} = 3R$, $\\gamma_{\\text{mix}} = 1.33$",
+      "$C_{V,\\text{mix}} = 2R$, $\\gamma_{\\text{mix}} = 1.4$",
+      "$C_{V,\\text{mix}} = 1.5R$, $\\gamma_{\\text{mix}} = 1.67$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $C_{V,\\text{mix}} = \\frac{n_1 C_{V1} + n_2 C_{V2}}{n_1 + n_2}$ and $\\gamma_{\\text{mix}} = 1 + \\frac{R}{C_{V,\\text{mix}}}$.",
+    "explanation": "For an equimolar mixture, $C_{V,\\text{mix}} = \\frac{1(\\frac{3}{2}R) + 1(\\frac{5}{2}R)}{1 + 1} = 2R$. By Mayer's relation, $C_{P,\\text{mix}} = 2R + R = 3R$, so $\\gamma_{\\text{mix}} = \\frac{3R}{2R} = 1.5$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Kinetic Theory)"
+  },
+  {
+    "id": "cbse11_phy_lom_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In an Atwood machine diagram, two blocks of masses $m_1 = 6\\text{ kg}$ and $m_2 = 4\\text{ kg}$ are connected by a light inextensible string passing over a frictionless, massless pulley ($g = 10\\text{ m s}^{-2}$). Find the magnitude of acceleration $a$ of the blocks and the tension $T$ in the string.",
+    "options": [
+      "$a = 2\\text{ m s}^{-2}$, $T = 48\\text{ N}$",
+      "$a = 2\\text{ m s}^{-2}$, $T = 40\\text{ N}$",
+      "$a = 4\\text{ m s}^{-2}$, $T = 48\\text{ N}$",
+      "$a = 1\\text{ m s}^{-2}$, $T = 50\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $a = \\frac{m_1 - m_2}{m_1 + m_2}g$ and $T = \\frac{2m_1 m_2}{m_1 + m_2}g$.",
+    "explanation": "Net driving force is $(6 - 4)g = 20\\text{ N}$ on total mass $6 + 4 = 10\\text{ kg}$, giving $a = \\frac{20}{10} = 2\\text{ m s}^{-2}$. For the $4\\text{ kg}$ block moving upward, $T - m_2 g = m_2 a \\implies T = 4(10 + 2) = 48\\text{ N}$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Laws of Motion)"
+  },
+  {
+    "id": "cbse11_phy_mpf_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Calculate the excess pressure inside a spherical soap bubble of radius $r = 2.0\\text{ mm}$ blown from a soap solution of surface tension $S = 0.030\\text{ N m}^{-1}$, and the total surface energy stored in the bubble.",
+    "options": [
+      "$60\\text{ Pa}$ and $3.02 \\times 10^{-6}\\text{ J}$",
+      "$30\\text{ Pa}$ and $1.51 \\times 10^{-6}\\text{ J}$",
+      "$60\\text{ Pa}$ and $1.51 \\times 10^{-6}\\text{ J}$",
+      "$120\\text{ Pa}$ and $3.02 \\times 10^{-6}\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "A soap bubble in air has TWO free surfaces, so $\\Delta P = \\frac{4S}{r}$ and surface area $= 2 \\times 4\\pi r^2$.",
+    "explanation": "Because a soap bubble has two air–liquid interfaces, $\\Delta P = \\frac{4S}{r} = \\frac{4 \\times 0.030}{2.0 \\times 10^{-3}} = 60\\text{ Pa}$. Its surface energy is $U = S(8\\pi r^2) = 0.030 \\times 8\\pi (2.0 \\times 10^{-3})^2 = 0.96\\pi \\times 10^{-6}\\text{ J} \\approx 3.02 \\times 10^{-6}\\text{ J}$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Mechanical Properties of Fluids)"
+  },
+  {
+    "id": "cbse11_phy_mps_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Steel is more elastic than rubber under identical deforming tensile stresses.\\nReason (R): Young's modulus is $Y = \\frac{\\text{Stress}}{\\text{Strain}}$; for the same applied tensile stress, steel undergoes a much smaller longitudinal strain than rubber, making $Y_{\\text{steel}} \\gg Y_{\\text{rubber}}$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "In physics, higher elasticity means stronger resistance to deformation (larger elastic modulus).",
+    "explanation": "Elasticity measures a body's ability to resist deformation and restore its shape, quantified by Young's modulus $Y$. Since steel exhibits far less strain than rubber for the same stress, $Y_{\\text{steel}} \\gg Y_{\\text{rubber}}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Mechanical Properties of Solids)"
+  },
+  {
+    "id": "cbse11_phy_mp_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding projectile motion on level ground (neglecting air resistance):\\nStatement I: Maximum horizontal range is achieved at a launch angle of $45^\\circ$, and complementary launch angles $\\theta$ and $(90^\\circ - \\theta)$ yield identical horizontal ranges for the same initial speed.\\nStatement II: At the highest point of the trajectory, the projectile's velocity and acceleration vectors are mutually perpendicular.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Use $R = \\frac{u^2\\sin 2\\theta}{g}$ and check the direction of $\\vec{v}$ and $\\vec{g}$ at the apex.",
+    "explanation": "Both statements are true. Since $\\sin 2(90^\\circ - \\theta) = \\sin 2\\theta$, complementary angles give equal range (maximum at $2\\theta = 90^\\circ \\implies \\theta = 45^\\circ$). At the apex, $\\vec{v} = u\\cos\\theta\\,\\hat{i}$ is horizontal while $\\vec{g} = -g\\hat{j}$ is vertical.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Motion in a Plane)"
+  },
+  {
+    "id": "cbse11_phy_msl_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: A particle moves along the $x$-axis according to $x(t) = 2t^3 - 9t^2 + 12t + 5$ (with $x$ in metres and $t$ in seconds). At what times $t$ is the instantaneous velocity zero, and what is the acceleration at $t = 2\\text{ s}$?",
+    "options": [
+      "$v = 0$ at $t = 1\\text{ s}$ and $2\\text{ s}$; $a(2) = 6\\text{ m s}^{-2}$",
+      "$v = 0$ at $t = 1\\text{ s}$ and $3\\text{ s}$; $a(2) = 6\\text{ m s}^{-2}$",
+      "$v = 0$ at $t = 1\\text{ s}$ and $2\\text{ s}$; $a(2) = -6\\text{ m s}^{-2}$",
+      "$v = 0$ at $t = 2\\text{ s}$ only; $a(2) = 12\\text{ m s}^{-2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate $x(t)$ once for $v(t)$ and twice for $a(t)$.",
+    "explanation": "Velocity $v(t) = \\frac{dx}{dt} = 6t^2 - 18t + 12 = 6(t - 1)(t - 2)$, which is zero at $t = 1\\text{ s}$ and $t = 2\\text{ s}$. Acceleration $a(t) = \\frac{dv}{dt} = 12t - 18$, so $a(2) = 24 - 18 = 6\\text{ m s}^{-2}$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Motion in a Straight Line)"
+  },
+  {
+    "id": "cbse11_phy_osc_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case-Based Data: A particle executes simple harmonic motion (SHM) described by $x(t) = 0.05\\sin\\left(10t + \\frac{\\pi}{4}\\right)\\text{ m}$, where $t$ is in seconds. What are its maximum speed $v_{\\max}$ and maximum acceleration magnitude $a_{\\max}$?",
+    "options": [
+      "$v_{\\max} = 0.5\\text{ m s}^{-1}$, $a_{\\max} = 5.0\\text{ m s}^{-2}$",
+      "$v_{\\max} = 0.05\\text{ m s}^{-1}$, $a_{\\max} = 0.5\\text{ m s}^{-2}$",
+      "$v_{\\max} = 5.0\\text{ m s}^{-1}$, $a_{\\max} = 50\\text{ m s}^{-2}$",
+      "$v_{\\max} = 0.25\\text{ m s}^{-1}$, $a_{\\max} = 2.5\\text{ m s}^{-2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify $A = 0.05\\text{ m}$ and $\\omega = 10\\text{ rad s}^{-1}$, then use $v_{\\max} = \\omega A$ and $a_{\\max} = \\omega^2 A$.",
+    "explanation": "Comparing with $x = A\\sin(\\omega t + \\phi)$, $A = 0.05\\text{ m}$ and $\\omega = 10\\text{ rad s}^{-1}$. Thus $v_{\\max} = \\omega A = 10 \\times 0.05 = 0.5\\text{ m s}^{-1}$ and $a_{\\max} = \\omega^2 A = 100 \\times 0.05 = 5.0\\text{ m s}^{-2}$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Oscillations)"
+  },
+  {
+    "id": "cbse11_phy_sprm_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "On an inclined plane diagram of angle $\\theta = 30^\\circ$, a uniform solid sphere ($I = \\frac{2}{5}MR^2$) rolls without slipping from rest down the incline (take $g = 9.8\\text{ m s}^{-2}$). Calculate its linear acceleration $a$ down the incline.",
+    "options": [
+      "$3.5\\text{ m s}^{-2}$",
+      "$4.9\\text{ m s}^{-2}$",
+      "$2.45\\text{ m s}^{-2}$",
+      "$7.0\\text{ m s}^{-2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $a = \\frac{g\\sin\\theta}{1 + \\frac{I}{MR^2}}$ with $\\frac{I}{MR^2} = \\frac{2}{5}$.",
+    "explanation": "For rolling without slipping, $a = \\frac{g\\sin\\theta}{1 + k^2/R^2} = \\frac{9.8 \\times \\sin 30^\\circ}{1 + 2/5} = \\frac{4.9}{7/5} = 4.9 \\times \\frac{5}{7} = 3.5\\text{ m s}^{-2}$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Rotational Motion)"
+  },
+  {
+    "id": "cbse11_phy_tpm_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a thermally insulated calorimeter of negligible heat capacity, $100\\text{ g}$ of ice at $0^\\circ\\text{C}$ is mixed with $100\\text{ g}$ of water at $80^\\circ\\text{C}$. Calculate the final equilibrium temperature of the mixture ($c_w = 1\\text{ cal g}^{-1\\,^\\circ\\text{C}^{-1}}$, $L_f = 80\\text{ cal g}^{-1}$).",
+    "options": [
+      "$0^\\circ\\text{C}$",
+      "$20^\\circ\\text{C}$",
+      "$40^\\circ\\text{C}$",
+      "$10^\\circ\\text{C}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the heat needed to melt all the ice ($mL_f$) with the maximum heat water can release cooling to $0^\\circ\\text{C}$.",
+    "explanation": "Heat required to melt $100\\text{ g}$ of ice at $0^\\circ\\text{C}$ is $100 \\times 80 = 8000\\text{ cal}$. Heat released by $100\\text{ g}$ of water cooling from $80^\\circ\\text{C}$ to $0^\\circ\\text{C}$ is $100 \\times 1 \\times 80 = 8000\\text{ cal}$. Since both are exactly equal, all ice melts and the final equilibrium temperature is $0^\\circ\\text{C}$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Thermal Properties of Matter)"
+  },
+  {
+    "id": "cbse11_phy_th_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): For an ideal gas, the molar specific heat at constant pressure ($C_P$) is always greater than the molar specific heat at constant volume ($C_V$), satisfying $C_P - C_V = R$.\\nReason (R): At constant volume, all heat supplied increases internal energy ($dQ = dU$), whereas at constant pressure, additional heat is required to perform external expansion work ($P\\,dV = R\\,dT$ per mole) for the same temperature rise.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the First Law of Thermodynamics $dQ = dU + P\\,dV$ for $1\\text{ mol}$ of ideal gas.",
+    "explanation": "By the First Law, for $1\\text{ mol}$ of ideal gas, $C_V = \\left(\\frac{dU}{dT}\\right)$ while $C_P = \\frac{dU}{dT} + P\\frac{dV}{dT} = C_V + R$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Thermodynamics)"
+  },
+  {
+    "id": "cbse11_phy_um_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case-Based Data: A physical quantity $P$ is related to four observables $a, b, c, d$ as $P = \\frac{a^3 b^2}{\\sqrt{c}\\,d}$. The percentage errors in measuring $a, b, c,$ and $d$ are $1\\%$, $3\\%$, $4\\%$, and $2\\%$, respectively. What is the maximum percentage error in $P$?",
+    "options": [
+      "$13\\%$",
+      "$10\\%$",
+      "$11\\%$",
+      "$15\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Combine relative errors: $\\frac{\\Delta P}{P}\\% = 3\\frac{\\Delta a}{a}\\% + 2\\frac{\\Delta b}{b}\\% + \\frac{1}{2}\\frac{\\Delta c}{c}\\% + \\frac{\\Delta d}{d}\\%$.",
+    "explanation": "Maximum percentage error is $3(1\\%) + 2(3\\%) + \\frac{1}{2}(4\\%) + 1(2\\%) = 3\\% + 6\\% + 2\\% + 2\\% = 13\\%$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Units and Measurements)"
+  }
+]

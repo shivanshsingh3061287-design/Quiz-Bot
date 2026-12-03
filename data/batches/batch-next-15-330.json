@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jm-phy-kinb-330-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Two projectiles launched from level ground with the same speed $u$ at complementary angles $\\theta$ and $(90^\\circ - \\theta)$ with the horizontal attain the same horizontal range.\\n**Reason (R):** The horizontal range $R = \\frac{u^2 \\sin 2\\theta}{g}$ satisfies $\\sin[2(90^\\circ - \\theta)] = \\sin(180^\\circ - 2\\theta) = \\sin(2\\theta)$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $R(\\theta)$ and $R(90^\\circ - \\theta)$.",
+    "explanation": "Since $\\sin(180^\\circ - 2\\theta) = \\sin(2\\theta)$, replacing $\\theta$ by $(90^\\circ - \\theta)$ leaves $R = \\frac{u^2\\sin 2\\theta}{g}$ unchanged. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-mem-330-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "**Assertion (A):** A charged particle entering a uniform magnetic field $\\vec{B}$ at an acute angle $\\theta$ ($0^\\circ < \\theta < 90^\\circ$) with $\\vec{B}$ follows a helical trajectory of constant pitch.\\n**Reason (R):** The perpendicular velocity component $v\\sin\\theta$ produces uniform circular motion of constant period $T = \\frac{2\\pi m}{qB}$, while the parallel component $v\\cos\\theta$ experiences zero magnetic force and remains constant along $\\vec{B}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Decompose $\\vec{v}$ into components parallel and perpendicular to $\\vec{B}$ in $\\vec{F} = q(\\vec{v} \\times \\vec{B})$.",
+    "explanation": "Because $q(\\vec{v}_{\\parallel} \\times \\vec{B}) = 0$, $v\\cos\\theta$ stays constant along $\\vec{B}$ while $v\\sin\\theta$ drives circular motion with $T = \\frac{2\\pi m}{qB}$, producing a helix of constant pitch $p = (v\\cos\\theta)T$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-opt-330-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Thin lens setup) with List-II (Power / Focal length):\\n\\n**List-I**\\n(P) Convex lens of focal length $+25\\text{ cm}$\\n(Q) Concave lens of focal length $-50\\text{ cm}$\\n(R) Two thin lenses of powers $+5\\text{ D}$ and $-3\\text{ D}$ in contact\\n(S) Equiconvex glass lens ($n = 1.5$) in air with radii of curvature $R$\\n\\n**List-II**\\n(1) Net power $= +2\\text{ D}$ ($f = +50\\text{ cm}$)\\n(2) Focal length $f = R$\\n(3) Power $= +4\\text{ D}$\\n(4) Power $= -2\\text{ D}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $P = \\frac{100}{f\\text{ (cm)}}$, $P_{\\text{net}} = P_1 + P_2$, and the lensmaker's formula.",
+    "explanation": "(P) $P = \\frac{100}{+25} = +4\\text{ D}$ $\\rightarrow$ (3).\\n(Q) $P = \\frac{100}{-50} = -2\\text{ D}$ $\\rightarrow$ (4).\\n(R) $P_{\\text{net}} = +5 - 3 = +2\\text{ D}$ $\\rightarrow$ (1).\\n(S) $\\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{R} - \\frac{1}{-R}\\right) = \\frac{1}{R} \\Rightarrow f = R$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-ow-330-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A progressive transverse wave on a stretched string is given by $y(x, t) = 0.05\\sin(4\\pi t - 0.2\\pi x)\\text{ m}$, where $x$ is in metres and $t$ is in seconds. Find the wave speed $v$ and wavelength $\\lambda$.",
+    "options": [
+      "$v = 20\\text{ m/s},\\ \\lambda = 10\\text{ m}$",
+      "$v = 10\\text{ m/s},\\ \\lambda = 20\\text{ m}$",
+      "$v = 20\\text{ m/s},\\ \\lambda = 5\\text{ m}$",
+      "$v = 40\\text{ m/s},\\ \\lambda = 10\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare with $y = A\\sin(\\omega t - kx)$ and use $\\lambda = \\frac{2\\pi}{k}$ and $v = \\frac{\\omega}{k}$.",
+    "explanation": "Here $\\omega = 4\\pi\\text{ rad/s}$ and $k = 0.2\\pi\\text{ m}^{-1}$.\\nWavelength: $\\lambda = \\frac{2\\pi}{k} = \\frac{2\\pi}{0.2\\pi} = 10\\text{ m}$.\\nWave speed: $v = \\frac{\\omega}{k} = \\frac{4\\pi}{0.2\\pi} = 20\\text{ m/s}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-psl-330-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Water rises to a height of $6.0\\text{ cm}$ in a clean glass capillary tube of internal radius $r$. If another clean glass capillary tube of internal radius $2r$ is dipped vertically in the same water, to what height will the water rise?",
+    "options": [
+      "$1.5\\text{ cm}$",
+      "$3.0\\text{ cm}$",
+      "$6.0\\text{ cm}$",
+      "$12.0\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use Jurin's law: capillary rise $h = \\frac{2T\\cos\\theta}{r\\rho g} \\propto \\frac{1}{r}$.",
+    "explanation": "Since $h \\propto \\frac{1}{r}$ for the same liquid and tube material, doubling the radius from $r$ to $2r$ halves the capillary rise: $h' = \\frac{6.0}{2} = 3.0\\text{ cm}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-wep-330-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A bullet of mass $20\\text{ g}$ moving horizontally at $500\\text{ m/s}$ strikes a wooden block of mass $1.98\\text{ kg}$ resting on a frictionless horizontal surface and remains embedded inside it. Calculate the loss of kinetic energy during this collision.",
+    "options": [
+      "$2475\\text{ J}$",
+      "$2500\\text{ J}$",
+      "$2450\\text{ J}$",
+      "$2250\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use momentum conservation to find the common final speed $v_f$, then compute $K_i - K_f$.",
+    "explanation": "Initial KE: $K_i = \\frac{1}{2}(0.02)(500)^2 = 2500\\text{ J}$.\\nBy conservation of linear momentum: $v_f = \\frac{0.02 \\times 500}{0.02 + 1.98} = \\frac{10}{2.00} = 5\\text{ m/s}$.\\nFinal KE: $K_f = \\frac{1}{2}(2.00)(5)^2 = 25\\text{ J}$.\\nLoss in KE $= 2500 - 25 = 2475\\text{ J}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-bhw-330-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Active immunity is slow to develop after vaccination or natural infection and confers long-lasting protection, whereas passive immunity (such as anti-tetanus serum or colostrum IgA) provides rapid but short-lived protection.\\n**Reason (R):** Active immunity stimulates the host's own immune system to produce antibodies and memory B/T cells, whereas passive immunity directly delivers pre-formed antibodies without generating host memory cells.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare host memory-cell generation in active vs passive immunity.",
+    "explanation": "Active immunity takes time to mount a primary response but creates immunological memory for long-term protection. Passive immunity injects ready-made antibodies for immediate relief in emergencies, which are gradually cleared without leaving memory cells. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-ba-330-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A $4$-year-old child with adenosine deaminase (ADA) deficiency receives gene therapy in which autologous lymphocytes are cultured, transduced with a functional ADA cDNA using a retroviral vector, and re-infused into the patient. Why does this treatment require periodic infusions rather than providing a permanent one-time cure?",
+    "options": [
+      "Because genetically engineered lymphocytes are not immortal and have a finite lifespan; a permanent cure requires introducing the ADA gene into bone marrow cells at an early embryonic stage",
+      "Because retroviral vectors permanently destroy all T-cells within 24 hours of infusion",
+      "Because ADA enzyme is only active outside human cells in the blood plasma",
+      "Because human lymphocytes cannot transcribe cDNA of any human gene"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT explanation of the first clinical gene therapy (1990) for ADA deficiency.",
+    "explanation": "Mature lymphocytes do not divide indefinitely and eventually die, so the patient requires periodic infusions of genetically engineered lymphocytes. Introducing the functional ADA gene isolated from marrow cells into cells at early embryonic stages could provide a permanent cure.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-csf-330-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** According to the fluid mosaic model of Singer and Nicolson (1972), the quasi-fluid nature of the lipid bilayer allows lateral movement of proteins within the overall bilayer.\\n**Reason (R):** This ability to move laterally within the membrane is measured as its fluidity, which is essential for functions like cell growth, formation of intercellular junctions, secretion, endocytosis, and cell division.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT discussion of plasma membrane fluidity.",
+    "explanation": "The quasi-fluid lipid bilayer permits lateral diffusion of integral and peripheral proteins, giving the membrane its functional fluidity needed for dynamic cellular processes like secretion, endocytosis, and cell division. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-dlw-330-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In the life cycle of a moss (such as *Funaria* or *Sphagnum*), which stage develops directly from the haploid spore upon germination, and which stage bears the sex organs (antheridia and archegonia)?",
+    "options": [
+      "The creeping, green, branched, filamentous protonema develops from the spore; the leafy stage bears the sex organs",
+      "The leafy stage develops directly from the spore; the protonema bears the sex organs",
+      "The diploid sporophyte develops directly from the spore; the capsule bears the sex organs",
+      "The prothallus develops from the spore; the rhizoids bear the sex organs"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the two stages of the moss gametophyte in NCERT Class 11 Plant Kingdom.",
+    "explanation": "In mosses, the first gametophytic stage is the **protonema** (creeping, green, branched, filamentous), which develops directly from a spore. The second stage is the **leafy stage**, which arises from the secondary protonema as a lateral bud and bears the sex organs.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-ee-330-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Statement-I:** In primary succession on bare rock (xerarch succession), lichens act as pioneer species by secreting acids to dissolve rock, aiding in weathering and soil formation.\\n**Statement-II:** Secondary succession proceeds faster than primary succession because some soil or sediment is already present in the disturbed area.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare pioneer species in primary succession with the starting substrate of secondary succession.",
+    "explanation": "Lichens are classic pioneer species on bare rock, initiating soil formation (Statement-I is true). Because secondary succession begins on areas where soil already exists (e.g., after fire or abandoned farmland), it reaches climax much faster than primary succession (Statement-II is true).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-ep-330-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the counter-current mechanism operating between Henle's loop and the vasa recta in the human kidney, what is the approximate medullary interstitial osmolarity gradient from the renal cortex down to the inner medulla?",
+    "options": [
+      "$300\\text{ mOsmol L}^{-1}$ in the cortex to $1200\\text{ mOsmol L}^{-1}$ in the inner medulla",
+      "$1200\\text{ mOsmol L}^{-1}$ in the cortex to $300\\text{ mOsmol L}^{-1}$ in the inner medulla",
+      "$100\\text{ mOsmol L}^{-1}$ in the cortex to $300\\text{ mOsmol L}^{-1}$ in the inner medulla",
+      "$300\\text{ mOsmol L}^{-1}$ uniformly throughout both cortex and medulla"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT diagram of the nephron and vasa recta showing cortical vs deep medullary osmolarity.",
+    "explanation": "The counter-current mechanism maintains an increasing osmolarity gradient in the medullary interstitium, rising from $300\\text{ mOsmol L}^{-1}$ in the cortex to about $1200\\text{ mOsmol L}^{-1}$ in the inner medulla (driven mainly by $\\text{NaCl}$ and urea).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-ge-330-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In a large randomly mating population in Hardy–Weinberg equilibrium, the frequency of an autosomal recessive trait ($aa$) is $0.09$ ($9\\%$). Calculate the frequency of the recessive allele ($q$), the dominant allele ($p$), and the percentage of heterozygous carriers ($2pq$).",
+    "options": [
+      "$q = 0.3,\\ p = 0.7$, carriers $= 42\\%$",
+      "$q = 0.09,\\ p = 0.91$, carriers $= 16.4\\%$",
+      "$q = 0.3,\\ p = 0.7$, carriers $= 21\\%$",
+      "$q = 0.4,\\ p = 0.6$, carriers $= 48\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $q^2 = 0.09$, $p + q = 1$, and heterozygote frequency $= 2pq$.",
+    "explanation": "Given $q^2 = 0.09$, taking the square root gives $q = 0.3$.\\nThen $p = 1 - q = 1 - 0.3 = 0.7$.\\nHeterozygous carrier frequency $= 2pq = 2(0.7)(0.3) = 0.42 = 42\\%$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-hp-330-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In a resting healthy adult, the partial pressure of oxygen ($p\\text{O}_2$) in oxygenated arterial blood is $95\\text{ mm Hg}$ and in deoxygenated venous blood at the tissues is $40\\text{ mm Hg}$. What is the approximate percentage saturation of haemoglobin with $\\text{O}_2$ at $p\text{O}_2 = 40\\text{ mm Hg}$, and how much $\\text{O}_2$ is delivered to the tissues by every $100\\text{ mL}$ of oxygenated blood under normal physiological conditions?",
+    "options": [
+      "$\\approx 75\\%$ saturation; $5\\text{ mL}$ $\\text{O}_2$ per $100\\text{ mL}$ blood",
+      "$\\approx 50\\%$ saturation; $10\\text{ mL}$ $\\text{O}_2$ per $100\\text{ mL}$ blood",
+      "$\\approx 97\\%$ saturation; $20\\text{ mL}$ $\\text{O}_2$ per $100\\text{ mL}$ blood",
+      "$\\approx 25\\%$ saturation; $4\\text{ mL}$ $\\text{O}_2$ per $100\\text{ mL}$ blood"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT oxygen-haemoglobin dissociation curve values at $40\\text{ mm Hg}$ and $95\\text{ mm Hg}$.",
+    "explanation": "On the sigmoid $\\text{O}_2$–haemoglobin dissociation curve, haemoglobin is $\\approx 97\\%$ saturated at $95\\text{ mm Hg}$ and $\\approx 75\\%$ saturated at $40\\text{ mm Hg}$. Under normal physiological conditions, every $100\\text{ mL}$ of oxygenated blood delivers around $5\\text{ mL}$ of $\\text{O}_2$ to tissues.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-mbi-330-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "During eukaryotic transcription, which enzyme transcribes **hnRNA** (heterogeneous nuclear RNA), and what three post-transcriptional processing steps convert hnRNA into mature mRNA?",
+    "options": [
+      "RNA Polymerase II; capping at $5'$-end, splicing of introns, and polyadenylation (tailing) at $3'$-end",
+      "RNA Polymerase I; capping at $3'$-end, splicing of exons, and polyadenylation at $5'$-end",
+      "RNA Polymerase III; methylation of DNA, splicing of introns, and tailing at $5'$-end",
+      "DNA Polymerase I; capping, reverse transcription, and polyadenylation"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the division of labour among eukaryotic RNA polymerases I, II, and III.",
+    "explanation": "In eukaryotes, **RNA Polymerase II** transcribes the precursor of mRNA, called hnRNA. Mature mRNA is formed by (1) **capping** (methyl guanosine triphosphate at $5'$-end), (2) **splicing** (removing introns, joining exons), and (3) **tailing** (adding $200\\text{–}300$ adenylate residues at $3'$-end).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

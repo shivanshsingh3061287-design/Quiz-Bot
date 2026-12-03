@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10_math_sat_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A ladder $10\\text{ m}$ long leans against a vertical wall and reaches a window $5\\sqrt{3}\\text{ m}$ above the ground. What angle does the ladder make with the horizontal ground?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\sin\\theta = \\frac{\\text{height}}{\\text{length of ladder}}$.",
+    "explanation": "In the right triangle formed, $\\sin\\theta = \\frac{5\\sqrt{3}}{10} = \\frac{\\sqrt{3}}{2}$, which gives $\\theta = 60^\\circ$.",
+    "source": "NCERT Class 10 Mathematics — Some Applications of Trigonometry"
+  },
+  {
+    "id": "cbse10_math_stat_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In a grouped frequency distribution with equal class sizes, how is the 'modal class' identified?",
+    "options": [
+      "The class interval with the lowest frequency",
+      "The class interval with the maximum frequency",
+      "The middle class interval in the table",
+      "The class interval whose upper limit is largest"
+    ],
+    "correctIndex": 1,
+    "hint": "Mode corresponds to the most frequently occurring value or class.",
+    "explanation": "In grouped data, the modal class is the class interval that has the maximum frequency.",
+    "source": "NCERT Class 10 Mathematics — Statistics"
+  },
+  {
+    "id": "cbse10_math_sav_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the curved surface area of a right circular cone of base radius $7\\text{ cm}$ and slant height $10\\text{ cm}$? (Use $\\pi = \\frac{22}{7}$)",
+    "options": [
+      "$110\\text{ cm}^2$",
+      "$220\\text{ cm}^2$",
+      "$374\\text{ cm}^2$",
+      "$440\\text{ cm}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Curved surface area of a cone is $\\pi r l$.",
+    "explanation": "Curved surface area $= \\pi r l = \\frac{22}{7} \\times 7 \\times 10 = 220\\text{ cm}^2$.",
+    "source": "NCERT Class 10 Mathematics — Surface Areas and Volumes"
+  },
+  {
+    "id": "cbse10_math_tri_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If $\\triangle ABC \\sim \\triangle DEF$ such that $AB = 3\\text{ cm}$, $DE = 6\\text{ cm}$, and $BC = 4\\text{ cm}$, what is the length of $EF$?",
+    "options": [
+      "$2\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$8\\text{ cm}$",
+      "$12\\text{ cm}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Corresponding sides of similar triangles are proportional: $\\frac{AB}{DE} = \\frac{BC}{EF}$.",
+    "explanation": "Since $\\triangle ABC \\sim \\triangle DEF$, $\\frac{AB}{DE} = \\frac{BC}{EF} \\implies \\frac{3}{6} = \\frac{4}{EF} \\implies EF = 8\\text{ cm}$.",
+    "source": "NCERT Class 10 Mathematics — Triangles"
+  },
+  {
+    "id": "cbse10_sci_cre_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In the redox reaction $\\text{CuO}(s) + \\text{H}_2(g) \\xrightarrow{\\Delta} \\text{Cu}(s) + \\text{H}_2\\text{O}(g)$, which substance is oxidized?",
+    "options": [
+      "$\\text{CuO}$",
+      "$\\text{H}_2$",
+      "$\\text{Cu}$",
+      "$\\text{H}_2\\text{O}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Oxidation is the gain of oxygen (or increase in oxidation state).",
+    "explanation": "Hydrogen ($\\text{H}_2$) gains oxygen to form $\\text{H}_2\\text{O}$, so $\\text{H}_2$ is oxidized, while $\\text{CuO}$ loses oxygen to form $\\text{Cu}$ (reduced).",
+    "source": "NCERT Class 10 Science — Chemical Reactions and Equations"
+  },
+  {
+    "id": "cbse10_sci_lrr_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which type of mirror is used by dentists to observe a magnified, erect image of a patient's teeth?",
+    "options": [
+      "Plane mirror",
+      "Convex mirror",
+      "Concave mirror",
+      "Cylindrical mirror"
+    ],
+    "correctIndex": 2,
+    "hint": "When an object is placed between the pole and focus of this mirror, it forms a virtual, erect, and magnified image.",
+    "explanation": "Dentists use a concave mirror because when a tooth is within its focal length, the mirror produces a virtual, erect, and enlarged image.",
+    "source": "NCERT Class 10 Science — Light: Reflection and Refraction"
+  },
+  {
+    "id": "cbse10_sst_ds_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which international body publishes the *Human Development Report* (HDR), comparing countries on educational levels, health status, and per capita income?",
+    "options": [
+      "World Bank",
+      "United Nations Development Programme (UNDP)",
+      "International Monetary Fund (IMF)",
+      "World Trade Organization (WTO)"
+    ],
+    "correctIndex": 1,
+    "hint": "The World Bank uses per capita income in its World Development Reports, whereas this UN agency publishes the Human Development Index (HDI).",
+    "explanation": "The United Nations Development Programme (UNDP) publishes the *Human Development Report*, ranking countries using health, education, and income indicators.",
+    "source": "NCERT Class 10 Economics — Development"
+  },
+  {
+    "id": "cbse10_sst_fwr_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which famous community-led conservation movement in the Himalayas resisted deforestation by hugging trees and promoted afforestation with indigenous species?",
+    "options": [
+      "Narmada Bachao Andolan",
+      "Chipko Movement",
+      "Silent Valley Movement",
+      "Appiko Movement"
+    ],
+    "correctIndex": 1,
+    "hint": "Its name comes from the Hindi word meaning 'to hug or cling'.",
+    "explanation": "The Chipko Movement in the Himalayan region (Uttarakhand) successfully resisted commercial logging and demonstrated community-led forest conservation.",
+    "source": "NCERT Class 10 Geography — Forest and Wildlife Resources"
+  },
+  {
+    "id": "cbse10_sst_grc_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In India, at least what fraction of seats are reserved for women in local government bodies (Panchayats and Municipalities)?",
+    "options": [
+      "One-fourth ($1/4$)",
+      "One-third ($1/3$)",
+      "One-half ($1/2$)",
+      "One-fifth ($1/5$)"
+    ],
+    "correctIndex": 1,
+    "hint": "This constitutional mandate was introduced by the 73rd and 74th Amendments in 1992.",
+    "explanation": "At least one-third ($1/3$) of all seats and chairperson positions in Panchayats and Municipalities are constitutionally reserved for women in India.",
+    "source": "NCERT Class 10 Democratic Politics II — Gender, Religion and Caste"
+  },
+  {
+    "id": "cbse10_sst_gie_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the primary aim of the World Trade Organization (WTO)?",
+    "options": [
+      "To provide military security to developing nations",
+      "To liberalize international trade and establish rules for trade among member countries",
+      "To print a single global currency",
+      "To regulate domestic income taxes in every country"
+    ],
+    "correctIndex": 1,
+    "hint": "It was started at the initiative of developed countries to promote free trade across borders.",
+    "explanation": "The World Trade Organization (WTO) aims to liberalize international trade by establishing rules and ensuring that member countries remove trade barriers.",
+    "source": "NCERT Class 10 Economics — Globalisation and the Indian Economy"
+  },
+  {
+    "id": "cbse10_sst_mi_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Why is the iron and steel industry referred to as a 'basic industry'?",
+    "options": [
+      "It requires only unskilled labour and zero electricity.",
+      "All other heavy, medium, and light industries depend on it for their machinery.",
+      "It is located exclusively in coastal port cities.",
+      "It produces only consumer goods for households."
+    ],
+    "correctIndex": 1,
+    "hint": "Steel is needed to manufacture engineering goods, construction material, defence, medical, and scientific equipment.",
+    "explanation": "The iron and steel industry is called a basic industry because all other industries (heavy, medium, and light) depend on it for their machinery and tools.",
+    "source": "NCERT Class 10 Geography — Manufacturing Industries"
+  },
+  {
+    "id": "cbse10_sst_mer_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which non-conventional energy source utilizes heat from the interior of the Earth, with experimental projects in Parvati Valley (Himachal Pradesh) and Puga Valley (Ladakh)?",
+    "options": [
+      "Tidal energy",
+      "Geothermal energy",
+      "Biogas",
+      "Wind energy"
+    ],
+    "correctIndex": 1,
+    "hint": "Hot springs and steam from underground rocks are used to drive turbines.",
+    "explanation": "Geothermal energy harnesses heat and electricity produced using heat from Earth's interior; Parvati Valley near Manikaran and Puga Valley in Ladakh are India's two well-known experimental sites.",
+    "source": "NCERT Class 10 Geography — Minerals and Energy Resources"
+  },
+  {
+    "id": "cbse10_sst_mc_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In credit transactions, what is 'collateral'?",
+    "options": [
+      "The interest rate charged by a moneylender",
+      "An asset owned by the borrower (such as land, building, or deposits) pledged as a guarantee to the lender until the loan is repaid",
+      "A government subsidy given to small farmers",
+      "The total amount of paper currency in circulation"
+    ],
+    "correctIndex": 1,
+    "hint": "If the borrower fails to repay, the lender has the right to sell this asset to recover payment.",
+    "explanation": "Collateral is an asset that the borrower owns (like land, building, vehicle, livestock, or bank deposits) and uses as a guarantee to a lender until the loan is repaid.",
+    "source": "NCERT Class 10 Economics — Money and Credit"
+  },
+  {
+    "id": "cbse10_sst_ne_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What was the *Zollverein*, formed in 1834 at the initiative of Prussia and joined by most German states?",
+    "options": [
+      "A secret revolutionary society",
+      "A customs union that abolished tariff barriers and reduced the number of currencies",
+      "A military alliance against Napoleon",
+      "A parliament of German monarchs"
+    ],
+    "correctIndex": 1,
+    "hint": "It unified German economic interests by removing internal trade duties and cutting currencies from over thirty to two.",
+    "explanation": "The *Zollverein* was a German customs union formed in 1834 under Prussian leadership; it abolished internal tariff barriers and reduced the number of currencies from over thirty to two.",
+    "source": "NCERT Class 10 History — The Rise of Nationalism in Europe"
+  },
+  {
+    "id": "cbse10_sst_ni_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in India",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Who wrote the famous hymn *Vande Mataram* in the 1870s, later included in his novel *Anandamath*?",
+    "options": [
+      "Rabindranath Tagore",
+      "Bankim Chandra Chattopadhyay",
+      "Abanindranath Tagore",
+      "Subramania Bharati"
+    ],
+    "correctIndex": 1,
+    "hint": "It was widely sung during the Swadeshi movement in Bengal.",
+    "explanation": "Bankim Chandra Chattopadhyay wrote *Vande Mataram* in the 1870s as a hymn to the motherland and later included it in his novel *Anandamath*.",
+    "source": "NCERT Class 10 History — Nationalism in India"
+  }
+]

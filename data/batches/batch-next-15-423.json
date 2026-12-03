@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-bio-ep-423-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** The descending limb of the loop of Henle is permeable to water and almost impermeable to electrolytes, thereby concentrating the filtrate as it moves down into the hyperosmotic medullary interstitium.\n**Statement II:** Antidiuretic hormone (ADH / vasopressin) inhibits water reabsorption from the distal convoluted tubule and collecting duct, thus promoting diuresis.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the meaning of *anti-diuretic* hormone (prevents excess water loss in urine).",
+    "explanation": "The descending limb of Henle's loop allows water to exit osmotically while retaining electrolytes, concentrating the filtrate (Statement I is true). ADH *facilitates* water reabsorption from the latter parts of the tubule (DCT and collecting duct), preventing diuresis and producing concentrated urine (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ge-423-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Genetic / Evolutionary Phenomenon) with Column II (Example / Explanation):\n**Column I**\nA. Incomplete dominance\nB. Co-dominance\nC. Pleiotropy\nD. Saltation\n\n**Column II**\n(i) Phenylketonuria (single gene mutation causing multiple phenotypic effects)\n(ii) *Antirrhinum majus* flower colour ($1:2:1$ phenotypic ratio)\n(iii) Single-step large mutation causing speciation (Hugo de Vries)\n(iv) Human $\\text{ABO}$ blood group alleles $I^A$ and $I^B$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish incomplete dominance (blended pink $F_1$ in snapdragon) from co-dominance (both $I^A$ and $I^B$ sugars expressed equally).",
+    "explanation": "*Antirrhinum majus* (snapdragon) shows incomplete dominance [A-(ii)]. Alleles $I^A$ and $I^B$ in $I^AI^B$ heterozygotes exhibit co-dominance [B-(iv)]. Phenylketonuria is a classic example of pleiotropy [C-(i)]. Hugo de Vries proposed saltation as a single-step large mutation driving speciation [D-(iii)].",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-hp-423-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "On a standard human Electrocardiogram (ECG) tracing consisting of P, QRS, and T waves, what cardiac electrical events do the **QRS complex** and the **T-wave** represent, respectively?",
+    "options": [
+      "QRS complex: ventricular depolarization; T-wave: ventricular repolarization",
+      "QRS complex: atrial depolarization; T-wave: ventricular depolarization",
+      "QRS complex: ventricular repolarization; T-wave: atrial repolarization",
+      "QRS complex: ventricular depolarization; T-wave: atrial depolarization"
+    ],
+    "correctIndex": 0,
+    "hint": "P-wave represents atrial depolarization; the subsequent major spike and final wave belong to the ventricles.",
+    "explanation": "In a standard ECG, the P-wave represents atrial depolarization, the **QRS complex** represents depolarization of the ventricles (initiating ventricular systole), and the **T-wave** represents repolarization (return from excited to normal state) of the ventricles.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-mbi-423-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Given below are two statements:\n**Statement I:** In the *lac* operon of *E. coli*, lactose acts as an inducer that binds to and inactivates the repressor protein encoded by the *i* gene, allowing RNA polymerase to transcribe the structural genes *lacZ*, *lacY*, and *lacA*.\n**Statement II:** During DNA replication, both the leading strand and the lagging strand are synthesized continuously in the $3' \\to 5'$ direction by DNA polymerase.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the strict $5' \\to 3'$ polymerization polarity of DNA-dependent DNA polymerase.",
+    "explanation": "In the presence of lactose (allolactose), the repressor is inactivated and transcription of *lacZ, lacY, lacA* proceeds (Statement I is true). DNA polymerase synthesizes DNA **only** in the $5' \\to 3'$ direction; consequently, the leading strand ($3' \\to 5'$ template) is continuous while the lagging strand ($5' \\to 3'$ template) is discontinuous (Okazaki fragments) (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-php-423-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In the Calvin cycle ($\\text{C}_3$ pathway), fixing $1$ molecule of $\\text{CO}_2$ consumes $3\\text{ ATP}$ and $2\\text{ NADPH}$. How many $\\text{ATP}$ and $\\text{NADPH}$ molecules are required in total to synthesize $1$ molecule of glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$)?",
+    "options": [
+      "$18\\text{ ATP}$ and $12\\text{ NADPH}$",
+      "$12\\text{ ATP}$ and $18\\text{ NADPH}$",
+      "$30\\text{ ATP}$ and $12\\text{ NADPH}$",
+      "$6\\text{ ATP}$ and $12\\text{ NADPH}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Synthesizing one $6$-carbon glucose molecule requires $6$ turns of the Calvin cycle ($6\\text{ CO}_2$).",
+    "explanation": "Because $6$ turns of the Calvin cycle are needed to fix $6\\text{ CO}_2$ into $1$ molecule of glucose, the total requirement is $6 \\times 3 = 18\\text{ ATP}$ and $6 \\times 2 = 12\\text{ NADPH}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ppg-423-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In Went's classic *Avena* coleoptile bioassay performed in the dark, an agar block containing auxin from a coleoptile tip is placed asymmetrically on the **left** edge of a decapitated coleoptile stump. Which side elongates faster, and in which direction does the coleoptile bend?",
+    "options": [
+      "The left side elongates faster, causing the coleoptile to bend toward the right",
+      "The right side elongates faster, causing the coleoptile to bend toward the left",
+      "Both sides elongate equally, so the coleoptile grows straight upward",
+      "Auxin inhibits left-side elongation, causing the coleoptile to bend toward the left"
+    ],
+    "correctIndex": 0,
+    "hint": "Auxin promotes cell elongation in shoot/coleoptile tissues.",
+    "explanation": "Auxin diffuses downward from the agar block into the **left** side of the decapitated coleoptile, stimulating cell elongation on the left side. Because the left side grows faster than the right side, the coleoptile curves toward the **right**.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-rep-423-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In human females, oogenesis is initiated during embryonic development, and primary oocytes remain arrested at prophase-I of meiosis until puberty.\n**Statement II:** In angiosperms, the filiform apparatus is located at the chalazal end of the embryo sac and guides the pollen tube into the antipodal cells.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall which cells (synergids vs antipodals) contain the filiform apparatus and at which end of the embryo sac.",
+    "explanation": "Oogenesis starts in the foetal ovary, arresting primary oocytes at prophase-I (diplotene) until puberty (Statement I is true). In angiosperms, the filiform apparatus is a cellular thickening of the **synergids** at the **micropylar** end, guiding the pollen tube into one of the synergids (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-soap-423-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In a dorsiventral (dicot) leaf, the mesophyll is differentiated into palisade and spongy parenchyma, and the abaxial (lower) epidermis generally bears more stomata than the adaxial (upper) epidermis.\n**Statement II:** Cardiac muscle tissue is involuntary, unstriated, and lacks intercalated discs between adjacent muscle cells.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether cardiac muscle is striated or unstriated and whether it has intercalated discs.",
+    "explanation": "Dicot (dorsiventral) leaves have palisade + spongy mesophyll and hypostomatic distribution with more stomata on the lower epidermis (Statement I is true). Cardiac muscle is involuntary, **striated**, and possesses **intercalated discs** (communication junctions) enabling synchronized contraction (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-bpc-423-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A linear tripeptide is formed by the condensation of glycine ($75\\text{ g mol}^{-1}$), alanine ($89\\text{ g mol}^{-1}$), and serine ($105\\text{ g mol}^{-1}$). How many peptide bonds are present in this tripeptide, and what is its molar mass?",
+    "options": [
+      "$2$ peptide bonds and $233\\text{ g mol}^{-1}$",
+      "$3$ peptide bonds and $215\\text{ g mol}^{-1}$",
+      "$2$ peptide bonds and $269\\text{ g mol}^{-1}$",
+      "$3$ peptide bonds and $233\\text{ g mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Each peptide bond formation eliminates $1$ molecule of $\\text{H}_2\\text{O}$ ($18\\text{ g mol}^{-1}$).",
+    "explanation": "Three amino acids linked linearly form $3 - 1 = 2$ peptide bonds, eliminating $2\\text{ mol H}_2\\text{O}$ ($2 \\times 18 = 36\\text{ g mol}^{-1}$). Molar mass of the tripeptide $= (75 + 89 + 105) - 36 = 269 - 36 = 233\\text{ g mol}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cb-423-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** The boiling point of $\\text{H}_2\\text{O}$ ($373\\text{ K}$) is substantially higher than that of $\\text{H}_2\\text{S}$ ($213\\text{ K}$), even though sulphur has a higher molar mass than oxygen.\n**Reason (R):** $\\text{H}_2\\text{O}$ molecules form extensive intermolecular hydrogen bonds due to oxygen's high electronegativity and small atomic size, whereas $\\text{H}_2\\text{S}$ molecules are held together only by weak dipole-dipole and dispersion forces.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare intermolecular hydrogen bonding in $\\text{H}_2\\text{O}$ with van der Waals forces in $\\text{H}_2\\text{S}$.",
+    "explanation": "Oxygen's small size and high electronegativity allow $\\text{H}_2\\text{O}$ to form extensive 3D intermolecular hydrogen bonds, requiring far more thermal energy to vaporize than $\\text{H}_2\\text{S}$. Both A and R are true, and R correctly explains A.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ck-423-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "For a first-order reaction, $75\\%$ of the initial reactant is consumed in $40\\text{ minutes}$. What is the half-life ($t_{1/2}$) of the reaction, and how long will it take for $87.5\\%$ of the initial reactant to be consumed?",
+    "options": [
+      "$20\\text{ min}$ and $60\\text{ min}$",
+      "$10\\text{ min}$ and $30\\text{ min}$",
+      "$20\\text{ min}$ and $80\\text{ min}$",
+      "$40\\text{ min}$ and $120\\text{ min}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$75\\%$ consumed means $\\frac{1}{4} = \\left(\\frac{1}{2}\\right)^2$ remains ($2$ half-lives); $87.5\\%$ consumed means $\\frac{1}{8} = \\left(\\frac{1}{2}\\right)^3$ remains ($3$ half-lives).",
+    "explanation": "Leaving $25\\% = \\frac{1}{4}$ requires $2$ half-lives, so $2t_{1/2} = 40\\text{ min} \\implies t_{1/2} = 20\\text{ min}$. Leaving $12.5\\% = \\frac{1}{8}$ requires $3$ half-lives, so $t_{87.5\\%} = 3 \\times 20 = 60\\text{ min}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ct-423-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "**Case Study:** A chemical reaction has $\\Delta H = -45.0\\text{ kJ mol}^{-1}$ and $\\Delta S = -150\\text{ J K}^{-1}\\text{ mol}^{-1}$ (assumed temperature-independent). Calculate $\\Delta G$ at $300\\text{ K}$ and determine the temperature condition for spontaneity.",
+    "options": [
+      "$\\Delta G = 0\\text{ kJ mol}^{-1}$; at equilibrium at $300\\text{ K}$ and spontaneous below $300\\text{ K}$",
+      "$\\Delta G = -90\\text{ kJ mol}^{-1}$; spontaneous at all temperatures",
+      "$\\Delta G = +45\\text{ kJ mol}^{-1}$; non-spontaneous below $300\\text{ K}$",
+      "$\\Delta G = 0\\text{ kJ mol}^{-1}$; spontaneous above $300\\text{ K}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $\\Delta S$ to $\\text{kJ K}^{-1}\\text{ mol}^{-1}$ ($-0.150$) and evaluate $\\Delta G = \\Delta H - T\\Delta S$.",
+    "explanation": "At $T = 300\\text{ K}$, $\\Delta G = -45.0 - 300(-0.150) = -45.0 + 45.0 = 0\\text{ kJ mol}^{-1}$, so the reaction is at equilibrium at $300\\text{ K}$. Since $\\Delta H < 0$ and $\\Delta S < 0$, $\\Delta G < 0$ when $|\\Delta H| > |T\\Delta S|$, i.e., for $T < 300\\text{ K}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cc-423-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** Linkage isomerism occurs in coordination compounds containing ambidentate ligands such as $\\text{NO}_2^-$ and $\\text{SCN}^-$, which can coordinate through two different donor atoms.\n**Statement II:** Tetrahedral complexes of the formula $[Ma_2b_2]$ exhibit *cis*-*trans* geometrical isomerism.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether all four vertices of a regular tetrahedron are equivalent relative to each other.",
+    "explanation": "Ambidentate ligands like $\\text{NO}_2^-$ ($\\text{N}$- or $\\text{O}$-bonded) and $\\text{SCN}^-$ ($\\text{S}$- or $\\text{N}$-bonded) produce linkage isomers (Statement I is true). In a tetrahedral $[Ma_2b_2]$ complex, all bond angles are equivalent ($\\approx 109.5^\\circ$), so *cis*-*trans* geometrical isomerism is impossible (unlike square planar $[Ma_2b_2]$) (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-honc-423-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Aldehydes are generally more reactive than ketones toward nucleophilic addition reactions due to lesser steric hindrance and greater electrophilicity of the carbonyl carbon.\n**Statement II:** Gabriel phthalimide synthesis is a standard method for preparing pure aromatic primary amines such as aniline.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check if aryl halides undergo $\\text{S}_\\text{N}2$ reaction with potassium phthalimide.",
+    "explanation": "Aldehydes have only one $+I$ alkyl group and less steric crowding than ketones, making them more reactive toward nucleophiles (Statement I is true). Aromatic primary amines cannot be prepared by Gabriel phthalimide synthesis because aryl halides do not undergo nucleophilic substitution with the phthalimide anion (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ocph-423-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (Organic Concept / Reaction) with Column II (Outcome / Description):\n**Column I**\nA. Carbocation stability order\nB. Hyperconjugation\nC. Reductive ozonolysis of ethene\nD. Addition of $\\text{HBr}$ to propene (Markovnikov)\n\n**Column II**\n(i) Yields $2$ molecules of methanal ($\\text{HCHO}$)\n(ii) $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$\n(iii) Major product is $2$-bromopropane\n(iv) Delocalization of $\\text{C--H}$ $\\sigma$-electrons into an adjacent empty $p$ or $\\pi^*$ orbital",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Check Markovnikov regioselectivity via the more stable $2^\\circ$ carbocation intermediate.",
+    "explanation": "Carbocation stability follows $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$ [A-(ii)]. Hyperconjugation involves $\\sigma$-bond delocalization into an adjacent vacant $p$ or $\\pi^*$ orbital [B-(iv)]. Reductive ozonolysis of $\\text{CH}_2=\\text{CH}_2$ yields $2\\text{ HCHO}$ [C-(i)]. $\\text{HBr}$ adds to propene via a $2^\\circ$ carbocation to give $2$-bromopropane [D-(iii)].",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

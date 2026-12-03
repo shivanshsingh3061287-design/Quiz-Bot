@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_m_prob_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Two events $A$ and $B$ are mutually exclusive with $P(A) = 0.35$ and $P(B) = 0.45$. What is $P(A \\cup B)$?",
+    "options": [
+      "$0.10$",
+      "$0.1575$",
+      "$0.80$",
+      "$0.90$"
+    ],
+    "correctIndex": 2,
+    "hint": "For mutually exclusive events, $P(A \\cap B) = 0$.",
+    "explanation": "Since $A$ and $B$ are mutually exclusive, $P(A \\cap B) = 0$. Therefore, $P(A \\cup B) = P(A) + P(B) = 0.35 + 0.45 = 0.80$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 14 (pattern-based)"
+  },
+  {
+    "id": "c11_m_rf_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the domain of the real-valued function $f(x) = \\sqrt{9 - x^2}$?",
+    "options": [
+      "$(-3, 3)$",
+      "$[-3, 3]$",
+      "$[0, 3]$",
+      "$(-\\infty, 3]$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $\\sqrt{9 - x^2}$ to be real, we require $9 - x^2 \\ge 0$.",
+    "explanation": "The square root is defined for real $x$ when $9 - x^2 \\ge 0 \\implies x^2 \\le 9 \\implies -3 \\le x \\le 3$. Thus, the domain is $[-3, 3]$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c11_m_ss_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the geometric mean ($\\text{G.M.}$) of the two positive numbers $4$ and $16$?",
+    "options": [
+      "$6$",
+      "$8$",
+      "$10$",
+      "$12$"
+    ],
+    "correctIndex": 1,
+    "hint": "The geometric mean of two positive numbers $a$ and $b$ is $\\sqrt{ab}$.",
+    "explanation": "$\\text{G.M.} = \\sqrt{4 \\times 16} = \\sqrt{64} = 8$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 8 (pattern-based)"
+  },
+  {
+    "id": "c11_m_set_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "If $n(A) = 20$, $n(B) = 25$, and $n(A \\cup B) = 38$, what is $n(A \\cap B)$?",
+    "options": [
+      "$5$",
+      "$7$",
+      "$13$",
+      "$45$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.",
+    "explanation": "$n(A \\cap B) = n(A) + n(B) - n(A \\cup B) = 20 + 25 - 38 = 7$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c11_m_stat_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the mean deviation about the mean for the data set $\\{3, 5, 7, 9, 11\\}$?",
+    "options": [
+      "$2.0$",
+      "$2.4$",
+      "$3.0$",
+      "$4.0$"
+    ],
+    "correctIndex": 1,
+    "hint": "First find the mean $\\bar{x} = 7$, then average the absolute deviations $|x_i - 7|$.",
+    "explanation": "The mean is $\\bar{x} = \\frac{3 + 5 + 7 + 9 + 11}{5} = 7$. The absolute deviations are $4, 2, 0, 2, 4$, whose sum is $12$. Thus, mean deviation $= \\frac{12}{5} = 2.4$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 13 (pattern-based)"
+  },
+  {
+    "id": "c11_m_sl_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the equation of the straight line passing through the point $(2, 3)$ with slope $m = 4$?",
+    "options": [
+      "$4x - y - 5 = 0$",
+      "$4x + y - 5 = 0$",
+      "$4x - y + 5 = 0$",
+      "$x - 4y + 10 = 0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the point-slope form $y - y_1 = m(x - x_1)$.",
+    "explanation": "Using $y - y_1 = m(x - x_1)$, we get $y - 3 = 4(x - 2) \\implies y - 3 = 4x - 8 \\implies 4x - y - 5 = 0$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 9 (pattern-based)"
+  },
+  {
+    "id": "c11_m_tf_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the value of $\\cos(\\pi - x)$?",
+    "options": [
+      "$\\cos x$",
+      "$-\\cos x$",
+      "$\\sin x$",
+      "$-\\sin x$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $x$ in the first quadrant, $\\pi - x$ lies in the second quadrant where cosine is negative.",
+    "explanation": "By allied angle identities, $\\cos(\\pi - x) = -\\cos x$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 3 (pattern-based)"
+  },
+  {
+    "id": "c11_p_gr_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to Kepler's third law of planetary motion (law of periods), how is the time period $T$ of revolution of a planet related to the semi-major axis $a$ of its elliptical orbit?",
+    "options": [
+      "$T^2 \\propto a$",
+      "$T^2 \\propto a^2$",
+      "$T^2 \\propto a^3$",
+      "$T^3 \\propto a^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "The square of the time period is proportional to the cube of the semi-major axis.",
+    "explanation": "Kepler's third law states that the square of the time period of revolution of a planet is proportional to the cube of the semi-major axis of the ellipse traced out by the planet: $T^2 \\propto a^3$.",
+    "source": "NCERT Class 11 Physics, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c11_p_kt_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to the law of equipartition of energy, what is the average energy associated with each degree of freedom of a molecule in thermal equilibrium at absolute temperature $T$?",
+    "options": [
+      "$\\frac{1}{2}k_B T$",
+      "$k_B T$",
+      "$\\frac{3}{2}k_B T$",
+      "$2k_B T$"
+    ],
+    "correctIndex": 0,
+    "hint": "A monatomic gas molecule has $3$ degrees of freedom and total average kinetic energy $\\frac{3}{2}k_B T$.",
+    "explanation": "The law of equipartition of energy states that in thermal equilibrium, the total energy is equally distributed among all degrees of freedom, with each degree of freedom having an average energy of $\\frac{1}{2}k_B T$.",
+    "source": "NCERT Class 11 Physics, Chapter 12 (pattern-based)"
+  },
+  {
+    "id": "c11_p_lm_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "A constant force acts on a body of mass $5\\text{ kg}$ for $2\\text{ s}$ and increases its velocity from $3\\text{ m s}^{-1}$ to $7\\text{ m s}^{-1}$. What is the magnitude of the applied force?",
+    "options": [
+      "$5\\text{ N}$",
+      "$10\\text{ N}$",
+      "$15\\text{ N}$",
+      "$20\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $F = m\\frac{v - u}{t}$.",
+    "explanation": "Acceleration $a = \\frac{v - u}{t} = \\frac{7 - 3}{2} = 2\\text{ m s}^{-2}$. Therefore, the force is $F = ma = 5 \\times 2 = 10\\text{ N}$.",
+    "source": "NCERT Class 11 Physics, Chapter 4 (pattern-based)"
+  },
+  {
+    "id": "c11_p_mpf_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to the equation of continuity for steady, incompressible fluid flow through a pipe of cross-sectional area $A$ and flow speed $v$, which quantity remains constant?",
+    "options": [
+      "$\\frac{A}{v}$",
+      "$Av$",
+      "$A^2 v$",
+      "$\\frac{v}{A}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Conservation of mass for an incompressible fluid implies a constant volume flow rate.",
+    "explanation": "The equation of continuity for steady flow of an incompressible fluid states that the volume flux $Av$ remains constant throughout the pipe.",
+    "source": "NCERT Class 11 Physics, Chapter 9 (pattern-based)"
+  },
+  {
+    "id": "c11_p_mps_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which modulus of elasticity is defined as the ratio of hydraulic stress to the corresponding hydraulic strain (with a negative sign)?",
+    "options": [
+      "Young's modulus",
+      "Shear modulus",
+      "Bulk modulus",
+      "Poisson's ratio"
+    ],
+    "correctIndex": 2,
+    "hint": "It measures the resistance of a substance to uniform compression.",
+    "explanation": "Bulk modulus ($B$) is defined as the ratio of hydraulic stress to the corresponding hydraulic strain: $B = -\\frac{p}{\\Delta V / V}$.",
+    "source": "NCERT Class 11 Physics, Chapter 8 (pattern-based)"
+  },
+  {
+    "id": "c11_p_mp_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Two vectors $\\vec{A}$ and $\\vec{B}$ of equal magnitude $A$ are inclined at an angle of $90^\\circ$ to each other. What is the magnitude of their resultant $\\vec{A} + \\vec{B}$?",
+    "options": [
+      "$0$",
+      "$A$",
+      "$\\sqrt{2}A$",
+      "$2A$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$ with $B = A$ and $\\theta = 90^\\circ$.",
+    "explanation": "$R = \\sqrt{A^2 + A^2 + 2A^2\\cos 90^\\circ} = \\sqrt{2A^2} = \\sqrt{2}A$.",
+    "source": "NCERT Class 11 Physics, Chapter 3 (pattern-based)"
+  },
+  {
+    "id": "c11_p_msl_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In a velocity–time ($v$–$t$) graph for rectilinear motion, what physical quantity does the area under the curve between $t = t_1$ and $t = t_2$ represent?",
+    "options": [
+      "Acceleration",
+      "Displacement",
+      "Instantaneous speed",
+      "Rate of change of acceleration"
+    ],
+    "correctIndex": 1,
+    "hint": "Velocity multiplied by time interval gives change in position.",
+    "explanation": "The area under the velocity–time curve over a time interval equals the displacement of the object during that interval.",
+    "source": "NCERT Class 11 Physics, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c11_p_osc_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "For a particle executing Simple Harmonic Motion (SHM) with angular frequency $\\omega$ and displacement $x$ from the mean position, what is its acceleration $a$?",
+    "options": [
+      "$a = \\omega x$",
+      "$a = -\\omega x$",
+      "$a = \\omega^2 x$",
+      "$a = -\\omega^2 x$"
+    ],
+    "correctIndex": 3,
+    "hint": "Acceleration is proportional to displacement and directed towards the mean position.",
+    "explanation": "In SHM, the restoring acceleration is directly proportional to the displacement from the mean position and opposite in direction: $a(t) = -\\omega^2 x(t)$.",
+    "source": "NCERT Class 11 Physics, Chapter 13 (pattern-based)"
+  }
+]

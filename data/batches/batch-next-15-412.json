@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-bio-mbi-412-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** In eukaryotes, RNA polymerase II transcribes the precursor of mRNA (hnRNA), whereas RNA polymerase III transcribes tRNA, $5\\text{s}$rRNA, and snRNAs.\n**Statement II:** In prokaryotes, transcription and translation occur in separate membrane-bound compartments, so prokaryotic mRNA must undergo $5'$-capping, polyadenylation, and intron splicing before translation.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the division of labour among eukaryotic RNA polymerases I, II, III and the absence of a nucleus in prokaryotes.",
+    "explanation": "In eukaryotes, RNA polymerase I transcribes rRNAs ($28\\text{S}, 18\\text{S}, 5.8\\text{S}$), RNA polymerase II transcribes hnRNA, and RNA polymerase III transcribes tRNA, $5\\text{s}$rRNA, and snRNAs (Statement I is true). Prokaryotes lack a nuclear envelope, so transcription and translation are coupled in the cytoplasm and prokaryotic mRNA does not undergo capping, tailing, or splicing (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-op-412-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match Column I (Population Interaction) with Column II (Net Effect on Species A, Species B):\n**Column I**\nA. Mutualism\nB. Commensalism\nC. Parasitism\nD. Amensalism\n\n**Column II**\n(i) $(+, -)$\n(ii) $(+, +)$\n(iii) $(-, 0)$\n(iv) $(+, 0)$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $+$ for benefit, $-$ for harm, and $0$ for neutral/unaffected.",
+    "explanation": "In mutualism, both species benefit $(+, +)$ [A-(ii)]. In commensalism, one benefits and the other is unaffected $(+, 0)$ [B-(iv)]. In parasitism, the parasite benefits while the host is harmed $(+, -)$ [C-(i)]. In amensalism, one species is harmed while the other is unaffected $(-, 0)$ [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-piv-412-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Genetic Disorder) with Column II (Chromosomal / Molecular Basis):\n**Column I**\nA. Down's syndrome\nB. Klinefelter's syndrome\nC. Turner's syndrome\nD. Sickle-cell anaemia\n\n**Column II**\n(i) $47$, $\\text{XXY}$ karyotype (masculine development with gynaecomastia)\n(ii) Autosomal recessive point mutation ($\\text{GAG} \\rightarrow \\text{GUG}$ in $\\beta$-globin)\n(iii) Trisomy of chromosome $21$ ($47$, $+21$)\n(iv) $45$, $\\text{XO}$ karyotype (sterile female with rudimentary ovaries)",
+    "options": [
+      "A-(iii), B-(i), C-(iv), D-(ii)",
+      "A-(i), B-(iii), C-(iv), D-(ii)",
+      "A-(iii), B-(iv), C-(i), D-(ii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish autosomal trisomy ($+21$) from sex-chromosome aneuploidies ($\text{XXY}$ and $\text{XO}$) and single-gene point mutation.",
+    "explanation": "Down's syndrome results from trisomy of chromosome $21$ [A-(iii)]. Klinefelter's syndrome has an extra X chromosome ($47, \\text{XXY}$) [B-(i)]. Turner's syndrome lacks one X chromosome ($45, \\text{XO}$) [C-(iv)]. Sickle-cell anaemia is an autosomal recessive point mutation substituting $\\text{Val}$ for $\\text{Glu}$ at position $6$ of the $\\beta$-globin chain [D-(ii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-rh-412-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In a clinical Assisted Reproductive Technology (ART) decision workflow, a couple presents with normal ovum production and a healthy uterus, but the male partner has severe oligospermia (very low sperm count) with poor sperm motility. Which specialized fertilization technique directly overcomes this male-factor infertility, and which transfer procedure places the resulting early embryo (up to $8$ blastomeres) into the fallopian tube?",
+    "options": [
+      "ICSI followed by ZIFT",
+      "GIFT followed by IUI",
+      "IVF followed by AI",
+      "ZIFT followed by GIFT"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the abbreviation for directly injecting a single sperm into an ovum in vitro, and the transfer method for $\\le 8$-blastomere embryos.",
+    "explanation": "Intracytoplasmic Sperm Injection (ICSI) injects a single sperm directly into the ovum in the laboratory, making it ideal for severe oligospermia/poor motility. The zygote or early embryo with up to $8$ blastomeres is then transferred into the fallopian tube via Zygote Intra Fallopian Transfer (ZIFT).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-srfp-412-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Structure in Angiosperm Ovule / Seed) with Column II (Ploidy & Post-Fertilization Fate):\n**Column I**\nA. Egg cell\nB. Primary Endosperm Nucleus (PEN)\nC. Persistent nucellus (in black pepper/beet)\nD. Integuments of ovule\n\n**Column II**\n(i) Diploid ($2n$); forms residual nutritive perisperm\n(ii) Haploid ($n$); fuses with male gamete to form diploid zygote\n(iii) Diploid ($2n$); harden into protective seed coats\n(iv) Triploid ($3n$); develops into nutritive endosperm",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "PEN forms via triple fusion ($3n$), while nucellus and integuments are maternal sporophytic ($2n$) tissues.",
+    "explanation": "The haploid egg cell ($n$) forms the zygote ($2n$) [A-(ii)]. The triploid PEN ($3n$) develops into endosperm [B-(iv)]. Persistent diploid nucellus ($2n$) forms perisperm [C-(i)]. Ovule integuments ($2n$) form the seed coats (testa and tegmen) [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ape-412-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Consider the two parallel reaction pathways starting from phenol:\nPathway 1: $\\text{Phenol} \\xrightarrow{\\text{NaOH}} \\text{Sodium phenoxide} \\xrightarrow{\\text{CO}_2,\\; 400\\text{ K},\\; 4\\text{--}7\\text{ atm}} \\xrightarrow{\\text{H}^+} X$\nPathway 2: $\\text{Phenol} \\xrightarrow{\\text{CHCl}_3 + \\text{aq. NaOH}} \\xrightarrow{\\text{H}^+} Y$\nIdentify products $X$ and $Y$ along with their respective named reactions.",
+    "options": [
+      "$X =$ Salicylic acid (Kolbe's reaction), $Y =$ Salicylaldehyde (Reimer-Tiemann reaction)",
+      "$X =$ Salicylaldehyde (Kolbe's reaction), $Y =$ Salicylic acid (Reimer-Tiemann reaction)",
+      "$X =$ Benzoic acid (Kolbe's reaction), $Y =$ Benzaldehyde (Reimer-Tiemann reaction)",
+      "$X =$ Aspirin (Reimer-Tiemann reaction), $Y =$ Picric acid (Kolbe's reaction)"
+    ],
+    "correctIndex": 0,
+    "hint": "CO$_2$ introduces a $-\\text{COOH}$ group at the ortho position (Kolbe), whereas $\\text{CHCl}_3/\\text{NaOH}$ introduces a $-\\text{CHO}$ group (Reimer-Tiemann).",
+    "explanation": "In Pathway 1 (Kolbe's reaction), sodium phenoxide reacts with $\\text{CO}_2$ followed by acidification to yield $2$-hydroxybenzoic acid (salicylic acid, $X$). In Pathway 2 (Reimer-Tiemann reaction), phenol reacts with $\\text{CHCl}_3$ and aqueous $\\text{NaOH}$ followed by acidification to introduce a $-\\text{CHO}$ group ortho to $-\\text{OH}$, giving salicylaldehyde ($Y$).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-akc-412-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Match Column I (Named Reaction) with Column II (Reagent / Key Transformation):\n**Column I**\nA. Rosenmund reduction\nB. Wolff-Kishner reduction\nC. Cannizzaro reaction\nD. Hell-Volhard-Zelinsky (HVZ) reaction\n\n**Column II**\n(i) $\\text{R}_2\\text{C=O} \\xrightarrow{\\text{NH}_2\\text{NH}_2,\\; \\text{KOH/ethylene glycol},\\; \\Delta} \\text{R}_2\\text{CH}_2$\n(ii) $\\alpha$-Halogenation of carboxylic acids with $\\text{X}_2/\\text{red P}$\n(iii) $\\text{RCOCl} \\xrightarrow{\\text{H}_2/\\text{Pd-BaSO}_4} \\text{RCHO}$\n(iv) Disproportionation of aldehydes lacking $\\alpha$-H in conc. $\\text{NaOH}$",
+    "options": [
+      "A-(iii), B-(i), C-(iv), D-(ii)",
+      "A-(i), B-(iii), C-(iv), D-(ii)",
+      "A-(iii), B-(iv), C-(i), D-(ii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 0,
+    "hint": "Rosenmund uses Lindlar-like $\\text{Pd-BaSO}_4$ on acid chlorides; Wolff-Kishner uses hydrazine and strong base.",
+    "explanation": "Rosenmund reduction converts acyl chlorides to aldehydes using $\\text{H}_2/\\text{Pd-BaSO}_4$ [A-(iii)]. Wolff-Kishner reduces carbonyls to alkanes using $\\text{NH}_2\\text{NH}_2$ and $\\text{KOH}$ in ethylene glycol [B-(i)]. Cannizzaro is self-oxidation-reduction of non-enolizable aldehydes in conc. alkali [C-(iv)]. HVZ halogenates the $\\alpha$-carbon of carboxylic acids using $\\text{X}_2/\\text{red P}$ [D-(ii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-am-412-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Given below are two statements:\n**Statement I:** In aqueous solution, the basic strength of ethylamines follows the order $(\\text{C}_2\\text{H}_5)_2\\text{NH} > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{C}_2\\text{H}_5\\text{NH}_2 > \\text{NH}_3$ due to the combined effects of $+I$ induction, solvation of the conjugate acid, and steric hindrance.\n**Statement II:** Aniline readily undergoes Friedel-Crafts alkylation and acylation with anhydrous $\\text{AlCl}_3$ because $-\\text{NH}_2$ is a strongly activating group.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Remember what happens when the Lewis base aniline reacts with the Lewis acid catalyst $\\text{AlCl}_3$.",
+    "explanation": "In water, $2^\\circ$ ethylamine is strongest, followed by $3^\\circ$, $1^\\circ$, and $\\text{NH}_3$ (Statement I is true). However, aniline does NOT undergo Friedel-Crafts reaction because it reacts with the Lewis acid $\\text{AlCl}_3$ to form a salt ($\\text{C}_6\\text{H}_5\\text{NH}_2^+\\text{AlCl}_3^-$), placing a positive charge on nitrogen that strongly deactivates the ring (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-biom-412-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match Column I (Biomolecule / Structural Feature) with Column II (Chemical Nature / Bonding):\n**Column I**\nA. Sucrose\nB. Maltose\nC. $\\alpha$-Helix of proteins\nD. Zwitterion of an $\\alpha$-amino acid\n\n**Column II**\n(i) Stabilized by intramolecular H-bonding between $-\\text{NH}-$ and $-\\text{C=O}$ groups\n(ii) Non-reducing disaccharide ($\\text{C1--C2}$ glycosidic linkage)\n(iii) Dipolar ion $\\text{R--CH}(\\text{NH}_3^+)(\\text{COO}^-)$ in aqueous solution\n(iv) Reducing disaccharide ($\\text{C1--C4}$ glycosidic linkage)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Sucrose links both anomeric carbons ($\\text{C1}$ of glucose and $\\text{C2}$ of fructose), leaving no free hemiacetal group.",
+    "explanation": "Sucrose has a $\\text{C1--C2}$ linkage involving both reducing centres, making it non-reducing [A-(ii)]. Maltose has a $\\text{C1--C4}$ linkage leaving one free anomeric carbon, making it reducing [B-(iv)]. The $\\alpha$-helix is stabilized by intramolecular H-bonds [C-(i)]. Amino acids exist as dipolar zwitterions in aqueous solution [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ck-412-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** For a first-order reaction, the half-life $t_{1/2} = \\frac{0.693}{k}$ is independent of the initial concentration of the reactant.\n**Statement II:** The molecularity of an elementary reaction can be zero, fractional, or negative.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between reaction order (experimental, can be $0$ or fractional) and molecularity (number of colliding species in an elementary step).",
+    "explanation": "For a first-order reaction, $t_{1/2} = \\frac{\\ln 2}{k} \\approx \\frac{0.693}{k}$ has no $[R]_0$ term (Statement I is true). Molecularity is the number of reacting species taking part in an elementary reaction and must be a positive integer ($1, 2,$ or $3$); it can never be zero, fractional, or negative (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-cc-412-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Given below are two statements:\n**Statement I:** The complex ion $[\\text{Ni(CN)}_4]^{2-}$ is square planar and diamagnetic because $\\text{CN}^-$ is a strong-field ligand that pairs the $3d^8$ electrons of $\\text{Ni}^{2+}$, resulting in $dsp^2$ hybridization.\n**Statement II:** The complex ion $[\\text{NiCl}_4]^{2-}$ is also square planar and diamagnetic because $\\text{Cl}^-$ pairs all $3d$ electrons of $\\text{Ni}^{2+}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare the ligand field strength of $\\text{CN}^-$ vs $\\text{Cl}^-$ for $d^8$ $\\text{Ni}^{2+}$.",
+    "explanation": "With strong-field $\\text{CN}^-$, $\\text{Ni}^{2+}$ ($3d^8$) pairs all electrons into four $3d$ orbitals, freeing one $3d$ orbital for $dsp^2$ square-planar hybridization and zero unpaired electrons (diamagnetic) (Statement I is true). Weak-field $\\text{Cl}^-$ does not cause pairing, so $[\\text{NiCl}_4]^{2-}$ is $sp^3$ hybridized, tetrahedral, and paramagnetic with $2$ unpaired electrons (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ec-412-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Electrochemical Concept) with Column II (Mathematical Expression / SI Unit):\n**Column I**\nA. Kohlrausch's law of independent migration\nB. Molar conductivity ($\\Lambda_m$) SI unit\nC. Nernst equation at $298\\text{ K}$\nD. Standard Gibbs energy of cell reaction\n\n**Column II**\n(i) $E_{\\text{cell}} = E_{\\text{cell}}^\\circ - \\frac{0.059}{n}\\log Q$\n(ii) $\\Lambda_m^\\circ = \\nu_+ \\lambda_+^\\circ + \\nu_- \\lambda_-^\\circ$\n(iii) $\\Delta_r G^\\circ = -nFE_{\\text{cell}}^\\circ$\n(iv) $\\text{S m}^2\\text{ mol}^{-1}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $\\Lambda_m = \\kappa / c$ with $\\kappa$ in $\\text{S m}^{-1}$ and $c$ in $\\text{mol m}^{-3}$.",
+    "explanation": "Kohlrausch's law expresses limiting molar conductivity as $\\Lambda_m^\\circ = \\nu_+ \\lambda_+^\\circ + \\nu_- \\lambda_-^\\circ$ [A-(ii)]. The SI unit of $\\Lambda_m$ is $\\text{S m}^2\\text{ mol}^{-1}$ [B-(iv)]. The Nernst equation at $298\\text{ K}$ is $E_{\\text{cell}} = E_{\\text{cell}}^\\circ - \\frac{0.059}{n}\\log Q$ [C-(i)], and $\\Delta_r G^\\circ = -nFE_{\\text{cell}}^\\circ$ [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-hh-412-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** An $\\text{S}_\\text{N}2$ reaction proceeds via a single-step concerted backside nucleophilic attack, causing complete inversion of configuration at a stereogenic carbon.\n**Statement II:** The reactivity order of alkyl halides toward the $\\text{S}_\\text{N}2$ mechanism is $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3\\text{X}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Backside attack in $\\text{S}_\\text{N}2$ is sensitive to steric crowding around the electrophilic carbon.",
+    "explanation": "$\text{S}_\\text{N}2$ involves concerted backside attack through a pentacoordinate transition state, yielding Walden inversion (Statement I is true). Because bulky alkyl groups sterically hinder backside attack, $\\text{S}_\\text{N}2$ reactivity follows $\\text{CH}_3\\text{X} > 1^\\circ > 2^\\circ > 3^\\circ$, not $3^\\circ > 2^\\circ > 1^\\circ$ (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-sol-412-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Solution / Colligative Property Concept) with Column II (Characteristic Behaviour / Value):\n**Column I**\nA. Ideal solution (e.g., $n$-hexane + $n$-heptane)\nB. Positive deviation from Raoult's law (e.g., ethanol + acetone)\nC. van 't Hoff factor ($i$) for complete dissociation of $\\text{K}_2\\text{SO}_4$\nD. Osmotic pressure ($\\Pi$)\n\n**Column II**\n(i) Forms a minimum-boiling azeotrope\n(ii) $\\Pi = iCRT$\n(iii) $\\Delta H_{\\text{mix}} = 0,\\; \\Delta V_{\\text{mix}} = 0$\n(iv) $i = 3$",
+    "options": [
+      "A-(iii), B-(i), C-(iv), D-(ii)",
+      "A-(i), B-(iii), C-(iv), D-(ii)",
+      "A-(iii), B-(iv), C-(i), D-(ii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 0,
+    "hint": "Count total ions per formula unit of $\\text{K}_2\\text{SO}_4 \\rightarrow 2\\text{K}^+ + \\text{SO}_4^{2-}$, and remember positive deviation increases vapour pressure.",
+    "explanation": "Ideal solutions obey $\\Delta H_{\\text{mix}} = 0$ and $\\Delta V_{\\text{mix}} = 0$ [A-(iii)]. Positive deviation raises total vapour pressure, producing a minimum-boiling azeotrope [B-(i)]. Complete dissociation of $\\text{K}_2\\text{SO}_4$ yields $2\\text{K}^+ + 1\\text{SO}_4^{2-} = 3$ ions ($i = 3$) [C-(iv)]. Osmotic pressure is given by $\\Pi = iCRT$ [D-(ii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-df-412-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** Lanthanoid contraction is the steady decrease in atomic and ionic radii across the lanthanoid series ($\text{La}$ to $\text{Lu}$) due to imperfect shielding of nuclear charge by $4f$ electrons.\n**Statement II:** As a consequence of lanthanoid contraction, pairs of $4d$ and $5d$ transition elements in the same group (such as $\\text{Zr}$ and $\\text{Hf}$) have nearly identical atomic radii.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the shielding order $s > p > d > f$ and its effect on post-lanthanoid $5d$ elements.",
+    "explanation": "Because $4f$ orbitals are diffuse and shield nuclear charge poorly, effective nuclear charge increases steadily from $\\text{La}$ to $\\text{Lu}$, shrinking atomic/ionic radii (Statement I is true). This contraction offsets the expected size increase from $4d$ to $5d$ orbitals, making $\\text{Zr}$ ($160\\text{ pm}$) and $\\text{Hf}$ ($159\\text{ pm}$) nearly identical in radius (Statement II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

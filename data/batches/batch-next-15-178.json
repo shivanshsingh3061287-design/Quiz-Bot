@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_chem_cep_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which of the following second-period elements has the largest atomic radius?",
+    "options": [
+      "$\\text{Li}$",
+      "$\\text{Be}$",
+      "$\\text{B}$",
+      "$\\text{C}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Atomic radius generally decreases from left to right across a period due to increasing effective nuclear charge.",
+    "explanation": "Across Period $2$ ($\\text{Li} \\to \\text{Be} \\to \\text{B} \\to \\text{C}$), electrons are added to the same valence shell while the nuclear charge increases, pulling electrons closer and decreasing the atomic radius. Hence, $\\text{Li}$ has the largest atomic radius among these.",
+    "source": "NCERT Class 11 Chemistry — Classification of Elements and Periodicity in Properties"
+  },
+  {
+    "id": "cbse11_chem_eq_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to Le Chatelier's principle, what happens when the temperature of an exothermic reversible reaction at equilibrium is increased?",
+    "options": [
+      "The equilibrium shifts in the forward direction.",
+      "The equilibrium shifts in the backward (reverse) direction.",
+      "The equilibrium constant $K$ increases.",
+      "There is no effect on the equilibrium."
+    ],
+    "correctIndex": 1,
+    "hint": "Increasing temperature favours the endothermic direction, which absorbs heat.",
+    "explanation": "For an exothermic reaction, the forward reaction releases heat and the reverse reaction is endothermic. Raising the temperature shifts the equilibrium in the backward (endothermic) direction and decreases $K$.",
+    "source": "NCERT Class 11 Chemistry — Equilibrium"
+  },
+  {
+    "id": "cbse11_chem_hc_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the state of hybridisation of each carbon atom in a benzene ($\\text{C}_6\\text{H}_6$) molecule?",
+    "options": [
+      "$sp$",
+      "$sp^2$",
+      "$sp^3$",
+      "$sp^3d$"
+    ],
+    "correctIndex": 1,
+    "hint": "Benzene is a planar hexagonal ring with $120^\\circ$ bond angles.",
+    "explanation": "Each carbon atom in benzene forms three $\\sigma$ bonds (two with adjacent carbons and one with hydrogen) and has one unhybridised $p$ orbital for delocalised $\\pi$ bonding, corresponding to $sp^2$ hybridisation.",
+    "source": "NCERT Class 11 Chemistry — Hydrocarbons"
+  },
+  {
+    "id": "cbse11_chem_ocbp_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which type of structural isomerism is exhibited by propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$) and propanone ($\\text{CH}_3\\text{COCH}_3$)?",
+    "options": [
+      "Chain isomerism",
+      "Position isomerism",
+      "Functional group isomerism",
+      "Metamerism"
+    ],
+    "correctIndex": 2,
+    "hint": "Both have the molecular formula $\\text{C}_3\\text{H}_6\\text{O}$, but one is an aldehyde and the other is a ketone.",
+    "explanation": "Propanal (aldehyde, $-\\text{CHO}$) and propanone (ketone, $-\\text{CO}-$) have the same molecular formula $\\text{C}_3\\text{H}_6\\text{O}$ but different functional groups, so they are functional group isomers.",
+    "source": "NCERT Class 11 Chemistry — Organic Chemistry: Some Basic Principles and Techniques"
+  },
+  {
+    "id": "cbse11_chem_rr_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the oxidation number of manganese ($\\text{Mn}$) in potassium permanganate ($\\text{KMnO}_4$)?",
+    "options": [
+      "$+4$",
+      "$+5$",
+      "$+6$",
+      "$+7$"
+    ],
+    "correctIndex": 3,
+    "hint": "Use $+1$ for $\\text{K}$ and $-2$ for each $\\text{O}$ atom.",
+    "explanation": "Let the oxidation number of $\\text{Mn}$ be $x$. Then $(+1) + x + 4(-2) = 0 \\implies 1 + x - 8 = 0 \\implies x = +7$.",
+    "source": "NCERT Class 11 Chemistry — Redox Reactions"
+  },
+  {
+    "id": "cbse11_chem_sbcc_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the mass percentage of carbon in carbon dioxide ($\\text{CO}_2$, molar mass $= 44\\text{ g mol}^{-1}$)?",
+    "options": [
+      "$12.00\\%$",
+      "$27.27\\%$",
+      "$44.00\\%$",
+      "$72.73\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "Mass percentage of $\\text{C} = \\frac{12}{44} \\times 100\\%$.",
+    "explanation": "In $1\\text{ mol}$ ($44\\text{ g}$) of $\\text{CO}_2$, the mass of carbon is $12\\text{ g}$. Thus, mass percentage of carbon $= \\frac{12}{44} \\times 100\\% = 27.27\\%$.",
+    "source": "NCERT Class 11 Chemistry — Some Basic Concepts of Chemistry"
+  },
+  {
+    "id": "cbse11_chem_sa_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which principle states that no two electrons in an atom can have the same set of all four quantum numbers?",
+    "options": [
+      "Aufbau principle",
+      "Pauli exclusion principle",
+      "Hund's rule of maximum multiplicity",
+      "Heisenberg uncertainty principle"
+    ],
+    "correctIndex": 1,
+    "hint": "As a consequence, an orbital can hold at most two electrons, and they must have opposite spins.",
+    "explanation": "The Pauli exclusion principle states that no two electrons in an atom can have the same set of four quantum numbers ($n, l, m_l, m_s$).",
+    "source": "NCERT Class 11 Chemistry — Structure of Atom"
+  },
+  {
+    "id": "cbse11_chem_td_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which of the following is a **state function** in thermodynamics?",
+    "options": [
+      "Heat ($q$)",
+      "Work ($w$)",
+      "Enthalpy ($H$)",
+      "Path length"
+    ],
+    "correctIndex": 2,
+    "hint": "A state function depends only on the initial and final states of the system, not on the path taken.",
+    "explanation": "Enthalpy ($H = U + PV$) is a state function, whereas heat ($q$) and work ($w$) are path functions.",
+    "source": "NCERT Class 11 Chemistry — Thermodynamics"
+  },
+  {
+    "id": "cbse11_cs_ctpp_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What will be the output of the following Python statement?\n`print('Python'[1:4])`",
+    "options": [
+      "`Pyt`",
+      "`yth`",
+      "`ytho`",
+      "`thon`"
+    ],
+    "correctIndex": 1,
+    "hint": "String slicing `s[start:stop]` includes index `start` ($1$) and excludes index `stop` ($4$).",
+    "explanation": "In `'Python'`, index `1` is `'y'`, index `2` is `'t'`, and index `3` is `'h'`. Index `4` (`'o'`) is excluded, so `'Python'[1:4]` outputs `yth`.",
+    "source": "NCERT Class 11 Computer Science — Strings in Python"
+  },
+  {
+    "id": "cbse11_cs_cso_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which type of computer memory is **volatile** (loses its stored data when power is turned off)?",
+    "options": [
+      "ROM (Read Only Memory)",
+      "RAM (Random Access Memory)",
+      "SSD (Solid State Drive)",
+      "Hard Disk Drive (HDD)"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the main primary memory used to hold active programs and data while the computer is running.",
+    "explanation": "RAM (Random Access Memory) is volatile memory: it retains data only as long as power is supplied, whereas ROM, SSDs, and HDDs are non-volatile.",
+    "source": "NCERT Class 11 Computer Science — Computer System"
+  },
+  {
+    "id": "cbse11_cs_sle_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What does IPR stand for in the context of software, inventions, and creative works?",
+    "options": [
+      "Internet Protocol Routing",
+      "Intellectual Property Rights",
+      "Internal Processing Register",
+      "Information Privacy Regulation"
+    ],
+    "correctIndex": 1,
+    "hint": "It covers copyrights, patents, and trademarks.",
+    "explanation": "IPR stands for Intellectual Property Rights, which legally protect creations of the mind such as inventions (patents), literary/artistic works and software (copyrights), and brand symbols (trademarks).",
+    "source": "NCERT Class 11 Computer Science — Society, Law and Ethics"
+  },
+  {
+    "id": "cbse11_eng_gtct_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Combine the two sentences into a single Complex Sentence using a relative pronoun:\n\"I met a girl. She won the national science prize.\"",
+    "options": [
+      "I met a girl and she won the national science prize.",
+      "I met a girl who won the national science prize.",
+      "Having met a girl, she won the national science prize.",
+      "I met a girl winning the national science prize."
+    ],
+    "correctIndex": 1,
+    "hint": "Use the relative pronoun 'who' to introduce an adjective clause modifying 'girl'.",
+    "explanation": "Using the relative pronoun 'who' joins the two sentences into a complex sentence with a relative clause: 'I met a girl who won the national science prize.'",
+    "source": "CBSE Class 11 English Core — Clauses & Synthesis"
+  },
+  {
+    "id": "cbse11_eng_hs_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In A.R. Williams's *Discovering Tut: the Saga Continues*, who was the British archaeologist who discovered King Tutankhamun's tomb in 1922?",
+    "options": [
+      "Zahi Hawass",
+      "Howard Carter",
+      "Ray Johnson",
+      "James Breasted"
+    ],
+    "correctIndex": 1,
+    "hint": "Zahi Hawass was the Secretary General of Egypt's Supreme Council of Antiquities in 2005, whereas this British archaeologist found the tomb in 1922.",
+    "explanation": "Howard Carter was the British archaeologist who, in 1922, discovered King Tut's tomb after years of futile searching.",
+    "source": "NCERT Class 11 English (Hornbill) — Discovering Tut: the Saga Continues"
+  },
+  {
+    "id": "cbse11_eng_rcnm_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the standard word limit for the 'Summary' written at the end of Note-Making in CBSE Class 11 English Core?",
+    "options": [
+      "$10\\text{–}15$ words",
+      "About $50$ words (roughly one-third of the passage)",
+      "$200$ words",
+      "$300$ words"
+    ],
+    "correctIndex": 1,
+    "hint": "The summary condenses all the main points from the notes into a brief single paragraph.",
+    "explanation": "In CBSE Class 11 English Core Note-Making, the Summary should be a concise paragraph of about $50$ words covering the key points from the notes.",
+    "source": "CBSE Class 11 English Core — Note-Making & Summarising"
+  },
+  {
+    "id": "cbse11_math_bt_09",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Using the Binomial Theorem, find the expansion of $(1 + x)^4$.",
+    "options": [
+      "$1 + 4x + 4x^2 + 4x^3 + x^4$",
+      "$1 + 4x + 6x^2 + 4x^3 + x^4$",
+      "$1 + 6x + 4x^2 + 6x^3 + x^4$",
+      "$1 + 2x + 6x^2 + 2x^3 + x^4$"
+    ],
+    "correctIndex": 1,
+    "hint": "The binomial coefficients for $n = 4$ (from Pascal's triangle) are $1, 4, 6, 4, 1$.",
+    "explanation": "$(1 + x)^4 = {^4C_0} + {^4C_1}x + {^4C_2}x^2 + {^4C_3}x^3 + {^4C_4}x^4 = 1 + 4x + 6x^2 + 4x^3 + x^4$.",
+    "source": "NCERT Class 11 Mathematics — Binomial Theorem"
+  }
+]

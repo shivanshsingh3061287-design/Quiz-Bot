@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-phy-ro-415-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "An equiconvex glass lens ($n = 1.5$) in air has radii of curvature $R_1 = +20\\text{ cm}$ and $R_2 = -20\\text{ cm}$. If an object is placed $30\\text{ cm}$ in front of this lens, what are the focal length $f$ of the lens and the image distance $v$?",
+    "options": [
+      "$f = +20\\text{ cm}$ and $v = +60\\text{ cm}$",
+      "$f = +20\\text{ cm}$ and $v = -60\\text{ cm}$",
+      "$f = +10\\text{ cm}$ and $v = +15\\text{ cm}$",
+      "$f = +40\\text{ cm}$ and $v = +120\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the lensmaker's formula $\\frac{1}{f} = (n - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$ and then $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$ with $u = -30\\text{ cm}$.",
+    "explanation": "Using the lensmaker's formula: $\\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{20} - \\frac{1}{-20}\\right) = 0.5 \\times \\frac{2}{20} = \\frac{1}{20}\\text{ cm}^{-1} \\implies f = +20\\text{ cm}$. Using the thin-lens formula with $u = -30\\text{ cm}$: $\\frac{1}{v} = \\frac{1}{20} + \\frac{1}{-30} = \\frac{3 - 2}{60} = \\frac{1}{60}\\text{ cm}^{-1} \\implies v = +60\\text{ cm}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-semi-415-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match Column I (Semiconductor Device / State) with Column II (Characteristic Behaviour):\n**Column I**\nA. Intrinsic silicon at $T > 0\\text{ K}$\nB. $p$-type silicon\nC. Forward-biased $p\\text{-}n$ junction\nD. Full-wave rectifier output frequency (for $50\\text{ Hz}$ AC input)\n\n**Column II**\n(i) Depletion width narrows and barrier potential decreases\n(ii) $n_e = n_h = n_i$\n(iii) $100\\text{ Hz}$\n(iv) Doped with trivalent acceptor impurity ($n_h \\gg n_e$)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "A full-wave rectifier produces two output pulses per AC cycle, doubling the fundamental ripple frequency.",
+    "explanation": "In an intrinsic semiconductor, thermally generated electrons and holes are equal ($n_e = n_h = n_i$) [A-(ii)]. A $p$-type semiconductor is doped with trivalent acceptors ($n_h \\gg n_e$) [B-(iv)]. Forward bias reduces the barrier potential and narrows the depletion region [C-(i)]. Full-wave rectification of a $50\\text{ Hz}$ input yields a $100\\text{ Hz}$ ripple [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-wo-415-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** In Young's double-slit experiment, when the entire apparatus is immersed in water of refractive index $n = 4/3$, the fringe width $\\beta$ decreases by a factor of $n$.\n**Statement II:** Diffraction occurs only for sound waves and not for light waves because light has a much longer wavelength than sound.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall $\\lambda_{\\text{medium}} = \\lambda_{\\text{air}} / n$ and compare typical wavelengths of visible light ($\\sim 500\\text{ nm}$) and audible sound ($\\sim \\text{metres}$).",
+    "explanation": "In a medium of refractive index $n$, wavelength becomes $\\lambda' = \\lambda/n$, so fringe width $\\beta' = \\frac{\\lambda' D}{d} = \\frac{\\beta}{n}$ decreases (Statement I is true). Light has a much *shorter* wavelength than audible sound, and light readily undergoes diffraction around obstacles/slits of comparable size (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-am-415-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** By the law of constant proportions, pure water ($\\text{H}_2\\text{O}$) from any source always contains hydrogen and oxygen combined in a fixed mass ratio of $1:8$.\n**Statement II:** The chemical formula of aluminium sulphate is $\\text{Al}_2(\\text{SO}_4)_3$, and its formula unit mass is $342\\text{ u}$ (given atomic masses: $\\text{Al} = 27\\text{ u}$, $\\text{S} = 32\\text{ u}$, $\\text{O} = 16\\text{ u}$).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $2(27) + 3[32 + 4(16)]$ for $\\text{Al}_2(\\text{SO}_4)_3$.",
+    "explanation": "In $\\text{H}_2\\text{O}$, mass of H : mass of O $= 2 : 16 = 1 : 8$ regardless of source (Statement I is true). Using valencies $\\text{Al}^{3+}$ and $\\text{SO}_4^{2-}$, the formula is $\\text{Al}_2(\\text{SO}_4)_3$, with formula unit mass $= 2(27) + 3(32 + 64) = 54 + 288 = 342\\text{ u}$ (Statement II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-flm-415-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** When a bullet is fired from a rifle, the rifle recoils backward with a much smaller speed than the forward speed of the bullet.\n**Reason (R):** By conservation of linear momentum, the rifle and bullet acquire equal and opposite momenta ($m_r v_r = m_b v_b$), and since the rifle's mass $m_r$ is much greater than the bullet's mass $m_b$, its recoil speed $v_r$ is much smaller.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply conservation of momentum: $0 = m_b v_b - m_r v_r \\implies v_r = (m_b/m_r)v_b$.",
+    "explanation": "Before firing, total momentum is zero. After firing, equal and opposite forces act for the same time, giving $m_r v_r = m_b v_b \\implies v_r = \\frac{m_b}{m_r}v_b$. Because $m_r \\gg m_b$, $v_r \\ll v_b$. Both A and R are true, and R correctly explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-fwsm-415-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** A single fixed pulley has an ideal mechanical advantage (MA) of $1$, so it does not multiply force, but makes lifting convenient by changing the direction of the applied effort downward.\n**Statement II:** For any practical simple machine with friction, its efficiency $\\eta = \\frac{\\text{MA}}{\\text{VR}}$ is always greater than $100\\%$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "By energy conservation, useful work output can never exceed total work input.",
+    "explanation": "A single fixed pulley ideally has $\\text{MA} = \\text{VR} = 1$ and redirects effort downward (Statement I is true). Because friction dissipates some input work as heat, output work is always less than input work, so $\\eta = \\frac{\\text{MA}}{\\text{VR}} < 100\\%$ for any real machine (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-grav-415-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** The acceleration due to gravity $g = \\frac{GM}{R^2}$ near a planet's surface depends on the planet's mass and radius, and is independent of the mass of the freely falling object.\n**Statement II:** An object weighing $60\\text{ N}$ on Earth ($g_E = 10\\text{ m s}^{-2}$) has a mass of $1\\text{ kg}$ on the Moon where $g_{\\text{Moon}} = \\frac{g_E}{6}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between mass (an invariant property of matter) and weight ($W = mg$).",
+    "explanation": "Since $g = \\frac{GM}{R^2}$ contains no object mass $m$, all objects fall with the same acceleration in vacuum (Statement I is true). On Earth, $m = \\frac{W}{g_E} = \\frac{60}{10} = 6\\text{ kg}$. Mass does not change with location, so on the Moon its mass is still $6\\text{ kg}$ (only its weight becomes $10\\text{ N}$) (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ifr-415-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Inter-cropping consists of growing two or more crops simultaneously on the same field in a definite row pattern (such as soybean and maize) to optimize nutrient use and limit the spread of pests and diseases.\n**Statement II:** Green manure is prepared by spraying synthetic urea and NPK chemical fertilizers onto standing cereal crops.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall how green manure (e.g., sun hemp or guar) is incorporated into the soil before sowing the main crop.",
+    "explanation": "Inter-cropping uses alternate/definite rows of crops with complementary nutrient needs, reducing pest spread and boosting total yield (Statement I is true). Green manure is formed by growing fast-growing plants (like sun hemp or guar) and ploughing them into the soil to enrich organic nitrogen and phosphorus—not by applying synthetic NPK (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mpn-415-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Evaporation produces a cooling effect because high-energy surface particles absorb latent heat of vaporization from the remaining liquid and surroundings to overcome intermolecular attractions.\n**Statement II:** While pure ice melts at $0^\\circ\\text{C}$ under $1\\text{ atm}$ pressure, the temperature of the ice-water mixture rises steadily as heat is supplied.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall what happens to thermometer readings during a phase change at constant pressure.",
+    "explanation": "During evaporation, escaping molecules draw latent heat from the liquid/surroundings, lowering the average kinetic energy and causing cooling (Statement I is true). During melting at $0^\\circ\\text{C}$, the supplied latent heat of fusion breaks intermolecular bonds without raising the temperature until all ice has melted (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mot-415-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** An object moving in a circular path with constant speed is in accelerated motion because the direction of its velocity vector changes continuously.\n**Statement II:** For an object moving along a straight line, the magnitude of its average velocity over a time interval is always strictly greater than its average speed over the same interval.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare $|\\text{displacement}|$ and $\\text{distance}$ over any motion.",
+    "explanation": "Velocity is a vector; changing its direction continuously in uniform circular motion means non-zero centripetal acceleration (Statement I is true). Since $|\\text{displacement}| \\le \\text{distance}$, the magnitude of average velocity is always less than or equal to average speed—never strictly greater (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-snd-415-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** Sound waves are longitudinal mechanical waves that require a material medium (solid, liquid, or gas) to travel and cannot propagate through a vacuum.\n**Statement II:** Given the speed of sound in air at $22^\\circ\\text{C}$ as $344\\text{ m s}^{-1}$ and human persistence of hearing as $0.1\\text{ s}$, the minimum distance to a reflecting surface for hearing a distinct echo is $17.2\\text{ m}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "For an echo, sound travels $2d$ (to the obstacle and back), so $2d = v \\times t$.",
+    "explanation": "Sound propagates via compressions and rarefactions of medium particles, so it cannot travel in vacuum (Statement I is true). For a distinct echo after $0.1\\text{ s}$, total distance $2d = 344 \\times 0.1 = 34.4\\text{ m} \\implies d = 17.2\\text{ m}$ (Statement II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-sa-415-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "**Case Study:** Naturally occurring chlorine exists as a mixture of two isotopes: ${}_{17}^{35}\\text{Cl}$ ($75\\%$ abundance) and ${}_{17}^{37}\\text{Cl}$ ($25\\%$ abundance). What is the average atomic mass of chlorine, and how many neutrons are present in a single atom of ${}_{17}^{37}\\text{Cl}$?",
+    "options": [
+      "$35.5\\text{ u}$ and $20$ neutrons",
+      "$36.0\\text{ u}$ and $20$ neutrons",
+      "$35.5\\text{ u}$ and $17$ neutrons",
+      "$35.5\\text{ u}$ and $18$ neutrons"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the weighted average $35(0.75) + 37(0.25)$ and subtract atomic number $Z=17$ from mass number $A=37$.",
+    "explanation": "Average atomic mass $= 35 \\times \\frac{75}{100} + 37 \\times \\frac{25}{100} = 26.25 + 9.25 = 35.5\\text{ u}$. In ${}_{17}^{37}\\text{Cl}$, the number of neutrons is $A - Z = 37 - 17 = 20$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ful-415-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** When a living plant cell is placed in a concentrated (hypertonic) sugar or salt solution, its contents shrink away from the cell wall, a phenomenon called plasmolysis.\n**Reason (R):** Water moves out of the cell through the selectively permeable plasma membrane by exosmosis, from higher water concentration inside the cell to lower water concentration in the surrounding hypertonic solution.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall osmosis across a selectively permeable membrane when the external solution has lower water potential.",
+    "explanation": "In a hypertonic medium, the external solution has a lower water concentration than the cell sap. Consequently, water leaves the cell by exosmosis across the plasma membrane, causing the protoplast to shrink away from the rigid cell wall (plasmolysis). Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-tis-415-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Plant meristematic cells have dense cytoplasm, thin cellulose cell walls, prominent nuclei, and lack vacuoles because they are actively dividing rather than storing food.\n**Statement II:** Xylem vessels and tracheids are living thin-walled cells that conduct prepared food bidirectionally from leaves to roots.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between xylem (water/mineral transport, mostly dead lignified cells) and phloem (food transport).",
+    "explanation": "Meristematic cells divide continuously and therefore possess dense cytoplasm, thin cellulose walls, large nuclei, and no vacuoles (Statement I is true). Xylem vessels and tracheids are dead, thick-walled lignified cells that transport water and minerals unidirectionally from roots to shoots—whereas phloem transports food (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-we-415-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** If the speed of a moving object is doubled while its mass remains constant, its kinetic energy becomes four times its original value.\n**Statement II:** A porter walking horizontally at constant speed on a level platform with a heavy suitcase on his head does positive work against gravity on the suitcase.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $W = Fs\\cos\\theta$ where $\\theta = 90^\\circ$ between vertical gravitational force and horizontal displacement.",
+    "explanation": "Kinetic energy is $K = \\frac{1}{2}mv^2$, so doubling $v$ multiplies $K$ by $2^2 = 4$ (Statement I is true). When the porter moves horizontally on a level platform, the gravitational force acts vertically downward at $90^\\circ$ to the displacement, so work done against gravity is $W = Fs\\cos 90^\\circ = 0$ (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

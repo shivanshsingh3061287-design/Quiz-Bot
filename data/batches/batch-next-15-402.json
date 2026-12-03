@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-phy-ow-402-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A transverse harmonic wave on a string is given by $y(x, t) = 0.04\\sin(20\\pi t - 0.5\\pi x)$, where $x$ and $y$ are in metres and $t$ is in seconds. What are the wavelength ($\\lambda$) and wave speed ($v$) of this wave?",
+    "options": [
+      "$\\lambda = 4\\text{ m}$ and $v = 40\\text{ m/s}$",
+      "$\\lambda = 2\\text{ m}$ and $v = 20\\text{ m/s}$",
+      "$\\lambda = 4\\text{ m}$ and $v = 20\\text{ m/s}$",
+      "$\\lambda = 8\\text{ m}$ and $v = 40\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare with $y = A\\sin(\\omega t - kx)$, then use $\\lambda = \\frac{2\\pi}{k}$ and $v = \\frac{\\omega}{k}$.",
+    "explanation": "Here $\\omega = 20\\pi\\text{ rad/s}$ and $k = 0.5\\pi\\text{ m}^{-1}$. Thus $\\lambda = \\frac{2\\pi}{0.5\\pi} = 4\\text{ m}$ and $v = \\frac{\\omega}{k} = \\frac{20\\pi}{0.5\\pi} = 40\\text{ m/s}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-pbm-402-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Elastic / Fluid property) with List-II (Expression):\nList-I:\n(A) Bulk modulus ($B$)\n(B) Terminal velocity ($v_t$) of a sphere of radius $r$ in a viscous fluid\n(C) Capillary rise height ($h$)\n(D) Equation of continuity for an incompressible fluid\nList-II:\n(I) $\\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$\n(II) $A_1 v_1 = A_2 v_2$\n(III) $-\\frac{\\Delta P}{\\Delta V / V}$\n(IV) $\\frac{2T\\cos\\theta}{r\\rho g}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match bulk elasticity, Stokes' terminal speed, Jurin's capillary rise formula, and mass conservation.",
+    "explanation": "Bulk modulus is $-\\frac{\\Delta P}{\\Delta V/V}$ (III); terminal velocity is $\\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$ (I); capillary rise is $\\frac{2T\\cos\\theta}{r\\rho g}$ (IV); and continuity gives $A_1v_1 = A_2v_2$ (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-tkt-402-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "An ideal gas undergoes a clockwise cyclic process $A \\rightarrow B \\rightarrow C \\rightarrow A$ on a $P$–$V$ diagram forming a triangle with vertices $A(2\\text{ L}, 1\\text{ atm})$, $B(2\\text{ L}, 5\\text{ atm})$, and $C(6\\text{ L}, 1\\text{ atm})$. Taking $1\\text{ atm} = 10^5\\text{ N/m}^2$ and $1\\text{ L} = 10^{-3}\\text{ m}^3$, what is the net work done by the gas in one cycle?",
+    "options": [
+      "$+800\\text{ J}$",
+      "$+1{,}600\\text{ J}$",
+      "$-800\\text{ J}$",
+      "$+400\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For a clockwise cycle on a $P$–$V$ plot, $W = +(\\text{area of the triangle}) = \\frac{1}{2}\\Delta V\\Delta P$.",
+    "explanation": "Here $\\Delta V = 6 - 2 = 4\\text{ L} = 4 \\times 10^{-3}\\text{ m}^3$ and $\\Delta P = 5 - 1 = 4\\text{ atm} = 4 \\times 10^5\\text{ N/m}^2$. Since the cycle is clockwise, $W = +\\frac{1}{2}(4 \\times 10^{-3})(4 \\times 10^5) = +800\\text{ J}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-um-402-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: The measured mass $0.00450\\text{ g}$ has $3$ significant figures because leading zeros are not significant while the trailing zero after the decimal point is significant.\nStatement-II: Pressure, stress, and Young's modulus all have the same dimensional formula $[M^1 L^{-1} T^{-2}]$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply significant-figure rules for decimals $< 1$ and check dimensions of force/area.",
+    "explanation": "In $0.00450\\text{ g}$, the digits `4`, `5`, and trailing `0` are significant ($3$ sig figs, Statement-I is true), and pressure, stress, and Young's modulus (stress/dimensionless strain) all have dimensions $[M^1 L^{-1} T^{-2}]$ (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-wep-402-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case Study: A water pump lifts $300\\text{ kg}$ of water per minute to an overhead tank at a vertical height of $20\\text{ m}$ (take $g = 10\\text{ m/s}^2$). If the electric motor driving the pump has an efficiency of $50\\%$, what is the input electric power consumed by the motor?",
+    "options": [
+      "$2\\text{ kW}$",
+      "$1\\text{ kW}$",
+      "$4\\text{ kW}$",
+      "$0.5\\text{ kW}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute useful output power $P_{\\text{out}} = \\frac{mgh}{t}$, then divide by efficiency $\\eta = 0.5$.",
+    "explanation": "Useful output power is $P_{\\text{out}} = \\frac{300 \\times 10 \\times 20}{60} = 1{,}000\\text{ W} = 1\\text{ kW}$. At $50\\%$ efficiency, input power is $P_{\\text{in}} = \\frac{1\\text{ kW}}{0.5} = 2\\text{ kW}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-apdi-402-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: The passive voice of \"Someone has stolen my bicycle\" is \"My bicycle has been stolen\".\nStatement-II: The indirect speech of \"She said, 'Alas! I have lost my purse'\" is \"She exclaimed with sorrow that she had lost her purse.\"\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check present perfect passive ('has been + V3' with indefinite agent omitted) and exclamatory reported speech.",
+    "explanation": "Vague agents like 'someone' are omitted in passive voice ('My bicycle has been stolen', Statement-I is true), and 'Alas!' converts to 'exclaimed with sorrow' with present perfect backshifting to past perfect (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-essi-402-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Sentence with italicized error) with List-II (Grammatically correct replacement):\nList-I:\n(A) He is *senior than* me by three years.\n(B) She *is knowing* the answer.\n(C) I look forward *to meet* you soon.\n(D) *One of my friend* lives in Pune.\nList-II:\n(I) `knows`\n(II) `One of my friends`\n(III) `senior to`\n(IV) `to meeting`",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Latin comparatives ('senior to'), stative verbs, gerunds after 'look forward to', and 'one of + plural noun'.",
+    "explanation": "'Senior' takes 'to' instead of 'than' (III); stative 'know' avoids continuous tense (I); 'look forward to' takes a gerund ('meeting', IV); and 'one of' takes a plural noun ('friends', II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-ioc-402-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement-I: The idiom \"to burn the midnight oil\" means to study or work late into the night.\nStatement-II: The one-word substitution for \"a speech delivered without any previous preparation\" is \"extempore\".\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the meaning of 'burn the midnight oil' and 'extempore'.",
+    "explanation": "'To burn the midnight oil' means working late at night (Statement-I is true), and 'extempore' means spoken or done without prior preparation (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gs-402-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: Baking soda is sodium hydrogencarbonate ($\\text{NaHCO}_3$), whereas washing soda is sodium carbonate decahydrate ($\\text{Na}_2\\text{CO}_3 \\cdot 10\\text{H}_2\\text{O}$).\nStatement-II: Myopia (short-sightedness) is corrected using a concave lens, whereas hypermetropia (far-sightedness) is corrected using a convex lens.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the chemical formulas of baking/washing soda and corrective lenses for eye defects.",
+    "explanation": "Baking soda is $\\text{NaHCO}_3$ and washing soda is $\\text{Na}_2\\text{CO}_3 \\cdot 10\\text{H}_2\\text{O}$ (Statement-I is true). Concave lenses diverge light to fix myopia, while convex lenses converge light to fix hypermetropia (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ge-402-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (National Park) with List-II (State / Union Territory):\nList-I:\n(A) Kaziranga National Park\n(B) Gir National Park\n(C) Silent Valley National Park\n(D) Hemis National Park\nList-II:\n(I) Gujarat\n(II) Ladakh\n(III) Assam\n(IV) Kerala",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match the famous habitats of the one-horned rhino, Asiatic lion, lion-tailed macaque, and snow leopard.",
+    "explanation": "Kaziranga is in Assam (III); Gir is in Gujarat (I); Silent Valley is in Kerala (IV); and Hemis is in Ladakh (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-hc-402-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Work / Monument) with List-II (Author / Patron):\nList-I:\n(A) *Arthashastra*\n(B) Brihadisvara Temple (Thanjavur)\n(C) *Akbarnama*\n(D) Sanchi Great Stupa (original brick core)\nList-II:\n(I) Rajaraja Chola I\n(II) Emperor Ashoka\n(III) Kautilya (Chanakya)\n(IV) Abul Fazl",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match the Mauryan, Chola, and Mughal literary and architectural landmarks.",
+    "explanation": "*Arthashastra* was authored by Kautilya (III); Brihadisvara Temple was built by Rajaraja Chola I (I); *Akbarnama* was written by Abul Fazl (IV); and the original brick stupa at Sanchi was commissioned by Ashoka (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ie-402-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Case Study: Under India's Goods and Services Tax (GST) regime, the GST Council—a joint constitutional body of the Centre and the States—was created by the $101\\text{st}$ Constitutional Amendment Act ($2016$). Under which Article is it constituted, and who chairs it?",
+    "options": [
+      "Article $279\\text{A}$; Union Finance Minister",
+      "Article $280$; Governor of the Reserve Bank of India",
+      "Article $312$; Prime Minister of India",
+      "Article $263$; Comptroller and Auditor General"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish Article 279A (GST Council) from Article 280 (Finance Commission).",
+    "explanation": "Article $279\\text{A}$, inserted by the $101\\text{st}$ Amendment Act, establishes the GST Council with the Union Finance Minister as its ex-officio Chairperson.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ip-402-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: Under Article $61$ of the Constitution of India, the President can be impeached for \"violation of the Constitution\" by a resolution passed by a majority of not less than two-thirds of the total membership of each House of Parliament.\nStatement-II: Under Article $352$, a Proclamation of National Emergency can be issued by the President only on the written recommendation of the Union Cabinet and must be approved by Parliament within one month.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the special majority for Presidential impeachment (Article 61) and 44th Amendment safeguards in Article 352.",
+    "explanation": "Article $61$ requires a two-thirds majority of the total membership of each House to impeach the President (Statement-I is true), and Article $352$ (after the 44th Amendment) requires written Cabinet recommendation and parliamentary approval within one month (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-sgk-402-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement-I: The headquarters of the World Health Organization (WHO) is located in Geneva, Switzerland.\nStatement-II: National Science Day in India is observed annually on $28$ February to commemorate Sir C.V. Raman's discovery of the Raman Effect ($1928$).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify WHO's headquarters and the date of India's National Science Day.",
+    "explanation": "WHO is headquartered in Geneva, Switzerland (Statement-I is true), and National Science Day is celebrated on $28$ February in honour of the Raman Effect discovery (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-brds-402-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Family description) with List-II (Relationship of $X$ to $Y$):\nList-I:\n(A) $X$ is the only son of $Y$'s paternal grandfather\n(B) $X$ is the daughter of $Y$'s mother's sister\n(C) $X$ is the brother of $Y$'s husband\n(D) $X$ is the sister of $Y$'s father\nList-II:\n(I) Maternal cousin\n(II) Paternal aunt\n(III) Father\n(IV) Brother-in-law",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace each blood relation step-by-step from $Y$'s perspective.",
+    "explanation": "Only son of $Y$'s paternal grandfather is $Y$'s father (III); mother's sister's daughter is maternal cousin (I); husband's brother is brother-in-law (IV); and father's sister is paternal aunt (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_chem_sol_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "A mixture of ethanol and water (~$95.6\\%$ ethanol by mass) shows a large positive deviation from Raoult's law. What type of azeotrope does it form?",
+    "options": [
+      "Maximum-boiling azeotrope",
+      "Minimum-boiling azeotrope",
+      "Ideal solution",
+      "Non-volatile azeotrope"
+    ],
+    "correctIndex": 1,
+    "hint": "Large positive deviation means higher vapour pressure, so the mixture boils at a lower temperature than either pure component.",
+    "explanation": "Solutions showing a large positive deviation from Raoult's law (such as ethanol + water) have higher vapour pressure and form a minimum-boiling azeotrope at a specific composition.",
+    "source": "JEE Main Chemistry Syllabus (Solutions)"
+  },
+  {
+    "id": "jeem_chem_sbcc_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "How many oxygen atoms are present in $0.1\\text{ mole}$ of $\\text{CO}_2$? ($N_A = 6.022 \\times 10^{23}\\text{ mol}^{-1}$)",
+    "options": [
+      "$6.022 \\times 10^{22}$",
+      "$1.2044 \\times 10^{23}$",
+      "$6.022 \\times 10^{23}$",
+      "$1.8066 \\times 10^{23}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Each molecule of $\\text{CO}_2$ contains $2$ oxygen atoms.",
+    "explanation": "$0.1\\text{ mol}$ of $\\text{CO}_2$ contains $2 \\times 0.1 = 0.2\\text{ mol}$ of oxygen atoms. Number of oxygen atoms $= 0.2 \\times 6.022 \\times 10^{23} = 1.2044 \\times 10^{23}$.",
+    "source": "JEE Main Chemistry Syllabus (Some Basic Concepts in Chemistry)"
+  },
+  {
+    "id": "jeem_chem_th_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "For the decomposition reaction $\\text{CaCO}_3(s) \\to \\text{CaO}(s) + \\text{CO}_2(g)$ at temperature $T$, how is $\\Delta H$ related to $\\Delta U$?",
+    "options": [
+      "$\\Delta H = \\Delta U - RT$",
+      "$\\Delta H = \\Delta U$",
+      "$\\Delta H = \\Delta U + RT$",
+      "$\\Delta H = \\Delta U + 2RT$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\Delta H = \\Delta U + \\Delta n_g RT$, counting only gaseous moles in $\\Delta n_g$.",
+    "explanation": "For $\\text{CaCO}_3(s) \\to \\text{CaO}(s) + \\text{CO}_2(g)$, $\\Delta n_g = 1 - 0 = 1$. Therefore, $\\Delta H = \\Delta U + RT$.",
+    "source": "JEE Main Chemistry Syllabus (Thermodynamics)"
+  },
+  {
+    "id": "jeem_math_bt_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the sum of all binomial coefficients $\\binom{8}{0} + \\binom{8}{1} + \\binom{8}{2} + \\dots + \\binom{8}{8}$?",
+    "options": [
+      "$64$",
+      "$128$",
+      "$256$",
+      "$512$"
+    ],
+    "correctIndex": 2,
+    "hint": "Put $x = 1$ in $(1 + x)^8 = \\sum_{r=0}^8 \\binom{8}{r} x^r$.",
+    "explanation": "Setting $x = 1$ in the binomial expansion of $(1 + x)^n$ gives $\\sum_{r=0}^n \\binom{n}{r} = 2^n$. For $n = 8$, the sum is $2^8 = 256$.",
+    "source": "JEE Main Mathematics Syllabus (Binomial Theorem)"
+  },
+  {
+    "id": "jeem_math_cn_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the value of $i^{2025}$, where $i = \\sqrt{-1}$?",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$i$",
+      "$-i$"
+    ],
+    "correctIndex": 2,
+    "hint": "Divide $2025$ by $4$ and use $i^4 = 1$.",
+    "explanation": "Since $2025 = 4 \\times 506 + 1$, we have $i^{2025} = (i^4)^{506} \\cdot i^1 = 1^{506} \\cdot i = i$.",
+    "source": "JEE Main Mathematics Syllabus (Complex Numbers)"
+  },
+  {
+    "id": "jeem_math_cg_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What are the centre and radius of the circle $x^2 + y^2 - 6x + 4y - 12 = 0$?",
+    "options": [
+      "Centre $(3, -2)$, radius $5$",
+      "Centre $(-3, 2)$, radius $5$",
+      "Centre $(3, -2)$, radius $25$",
+      "Centre $(6, -4)$, radius $5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare with $x^2 + y^2 + 2gx + 2fy + c = 0$, where centre is $(-g, -f)$ and radius is $\\sqrt{g^2 + f^2 - c}$.",
+    "explanation": "Here $2g = -6 \\implies g = -3$, $2f = 4 \\implies f = 2$, and $c = -12$. Centre $= (-g, -f) = (3, -2)$ and radius $= \\sqrt{(-3)^2 + 2^2 - (-12)} = \\sqrt{9 + 4 + 12} = 5$.",
+    "source": "JEE Main Mathematics Syllabus (Coordinate Geometry)"
+  },
+  {
+    "id": "jeem_math_di_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Evaluate $\\int_0^1 \\frac{1}{1 + x^2}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$"
+    ],
+    "correctIndex": 1,
+    "hint": "The antiderivative of $\\frac{1}{1 + x^2}$ is $\\tan^{-1} x$.",
+    "explanation": "$\\int_0^1 \\frac{1}{1 + x^2}\\,dx = [\\tan^{-1} x]_0^1 = \\tan^{-1}(1) - \\tan^{-1}(0) = \\frac{\\pi}{4} - 0 = \\frac{\\pi}{4}$.",
+    "source": "JEE Main Mathematics Syllabus (Definite Integration)"
+  },
+  {
+    "id": "jeem_math_de_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the general solution of the differential equation $\\frac{dy}{dx} = \\frac{1 + y^2}{1 + x^2}$?",
+    "options": [
+      "$\\tan^{-1} y = \\tan^{-1} x + C$",
+      "$\\tan^{-1} y + \\tan^{-1} x = C$",
+      "$\\log(1 + y^2) = \\log(1 + x^2) + C$",
+      "$y = x + C$"
+    ],
+    "correctIndex": 0,
+    "hint": "Separate the variables $x$ and $y$ and integrate both sides.",
+    "explanation": "Separating variables gives $\\frac{dy}{1 + y^2} = \\frac{dx}{1 + x^2}$. Integrating both sides yields $\\tan^{-1} y = \\tan^{-1} x + C$.",
+    "source": "JEE Main Mathematics Syllabus (Differential Equations)"
+  },
+  {
+    "id": "jeem_math_ic_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Evaluate $\\int \\sec^2(3x + 5)\\,dx$.",
+    "options": [
+      "$\\tan(3x + 5) + C$",
+      "$\\frac{1}{3}\\tan(3x + 5) + C$",
+      "$3\\tan(3x + 5) + C$",
+      "$\\frac{1}{3}\\sec(3x + 5) + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use substitution $u = 3x + 5$, so $du = 3\\,dx$.",
+    "explanation": "Let $u = 3x + 5$, so $dx = \\frac{du}{3}$. Then $\\int \\sec^2(3x + 5)\\,dx = \\frac{1}{3}\\int \\sec^2 u\\,du = \\frac{1}{3}\\tan(3x + 5) + C$.",
+    "source": "JEE Main Mathematics Syllabus (Integral Calculus)"
+  },
+  {
+    "id": "jeem_math_lcd_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$.",
+    "options": [
+      "$1$",
+      "$e^3$",
+      "$3$",
+      "$0$"
+    ],
+    "correctIndex": 2,
+    "hint": "Multiply and divide by $3$, then use $\\lim_{u \\to 0} \\frac{e^u - 1}{u} = 1$.",
+    "explanation": "$\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x} = 3 \\lim_{x \\to 0} \\frac{e^{3x} - 1}{3x} = 3 \\times 1 = 3$.",
+    "source": "JEE Main Mathematics Syllabus (Limits & Continuity)"
+  },
+  {
+    "id": "jeem_math_md_10",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If $A$ is a square matrix satisfying $A^2 = I$, then $A^{-1}$ is equal to:",
+    "options": [
+      "$I$",
+      "$-A$",
+      "$A$",
+      "$A^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "By definition, $A \\cdot A^{-1} = I$.",
+    "explanation": "Since $A \\cdot A = A^2 = I$, comparing with $A \\cdot A^{-1} = I$ gives $A^{-1} = A$.",
+    "source": "JEE Main Mathematics Syllabus (Matrices & Determinants)"
+  },
+  {
+    "id": "jeem_math_pc_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "In how many ways can $5$ distinct books be arranged on a shelf if $2$ particular books must always be placed together?",
+    "options": [
+      "$24$",
+      "$48$",
+      "$72$",
+      "$120$"
+    ],
+    "correctIndex": 1,
+    "hint": "Treat the $2$ books that must stay together as a single block, then arrange $4$ blocks and internal permutations of the $2$ books.",
+    "explanation": "Treating the $2$ particular books as $1$ unit gives $4$ units, which can be arranged in $4! = 24$ ways. The $2$ books inside the unit can be arranged in $2! = 2$ ways. Total arrangements $= 24 \\times 2 = 48$.",
+    "source": "JEE Main Mathematics Syllabus (Permutations & Combinations)"
+  },
+  {
+    "id": "jeem_math_qeb_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If $x = 2$ is a root of the quadratic equation $3x^2 - kx + 2 = 0$, what is the value of $k$?",
+    "options": [
+      "$5$",
+      "$6$",
+      "$7$",
+      "$8$"
+    ],
+    "correctIndex": 2,
+    "hint": "Substitute $x = 2$ into the equation and solve for $k$.",
+    "explanation": "Since $x = 2$ is a root, $3(2)^2 - k(2) + 2 = 0 \\implies 12 - 2k + 2 = 0 \\implies 2k = 14 \\implies k = 7$.",
+    "source": "JEE Main Mathematics Syllabus (Quadratic Equations)"
+  },
+  {
+    "id": "jeem_math_ss_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If the $n^{\\text{th}}$ term of an Arithmetic Progression is given by $a_n = 3n + 2$, what is its common difference?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find $a_1$ and $a_2$, then compute $d = a_2 - a_1$.",
+    "explanation": "Here $a_1 = 3(1) + 2 = 5$ and $a_2 = 3(2) + 2 = 8$. Thus, the common difference is $d = a_2 - a_1 = 8 - 5 = 3$.",
+    "source": "JEE Main Mathematics Syllabus (Sequences & Series)"
+  },
+  {
+    "id": "jeem_math_srf_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If $n(A) = 20$, $n(B) = 30$, and $n(A \\cup B) = 42$, what is the value of $n(A \\cap B)$?",
+    "options": [
+      "$8$",
+      "$10$",
+      "$12$",
+      "$18$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the inclusion-exclusion formula $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.",
+    "explanation": "$n(A \\cap B) = n(A) + n(B) - n(A \\cup B) = 20 + 30 - 42 = 8$.",
+    "source": "JEE Main Mathematics Syllabus (Sets, Relations & Functions)"
+  }
+]

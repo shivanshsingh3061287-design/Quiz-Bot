@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_p_lom_06",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A car moves at a speed of $10\\text{ m s}^{-1}$ along a flat, unbanked circular road of radius $50\\text{ m}$. Taking $g = 10\\text{ m s}^{-2}$, what is the minimum coefficient of static friction $\\mu_s$ required to prevent skidding?",
+    "options": [
+      "$0.1$",
+      "$0.2$",
+      "$0.4$",
+      "$0.5$"
+    ],
+    "correctIndex": 1,
+    "hint": "Maximum safe speed on a flat circular track is $v_{\\max} = \\sqrt{\\mu_s r g}$.",
+    "explanation": "For no skidding, $\\mu_s m g \\ge \\frac{m v^2}{r} \\implies \\mu_s \\ge \\frac{v^2}{rg} = \\frac{10^2}{50 \\times 10} = \\frac{100}{500} = 0.2$.",
+    "source": "NCERT Class 11 Physics — Laws of Motion"
+  },
+  {
+    "id": "neet_p_mecm_06",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the magnetic force acting on a stationary electric charge $q$ placed inside a uniform magnetic field $\\vec{B}$?",
+    "options": [
+      "$qB$",
+      "Zero",
+      "$\\frac{q}{B}$",
+      "$qB^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the magnetic Lorentz force $\\vec{F} = q(\\vec{v} \\times \\vec{B})$.",
+    "explanation": "Since the charge is stationary ($\\vec{v} = 0$), the magnetic Lorentz force $\\vec{F} = q(\\vec{v} \\times \\vec{B}) = 0$.",
+    "source": "NCERT Class 12 Physics — Moving Charges and Magnetism"
+  },
+  {
+    "id": "neet_p_msprb_06",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the radius of gyration $k$ of a uniform thin rod of length $L$ about an axis passing through its centre and perpendicular to its length?",
+    "options": [
+      "$\\frac{L}{\\sqrt{3}}$",
+      "$\\frac{L}{2\\sqrt{3}}$",
+      "$\\frac{L}{12}$",
+      "$\\frac{L}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equate $I = \\frac{M L^2}{12} = M k^2$.",
+    "explanation": "The moment of inertia about the central perpendicular axis is $I = \\frac{M L^2}{12}$. Setting $M k^2 = \\frac{M L^2}{12}$ gives $k = \\frac{L}{\\sqrt{12}} = \\frac{L}{2\\sqrt{3}}$.",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "neet_p_ow_06",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the phase difference between the displacement $x(t)$ and acceleration $a(t)$ of a particle executing simple harmonic motion?",
+    "options": [
+      "$0$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "correctIndex": 2,
+    "hint": "In SHM, $a(t) = -\\omega^2 x(t)$, which means acceleration is always opposite in sign to displacement.",
+    "explanation": "If $x = A\\sin(\\omega t)$, then $a = -\\omega^2 A\\sin(\\omega t) = \\omega^2 A\\sin(\\omega t + \\pi)$, so the phase difference between displacement and acceleration is $\\pi$ radians ($180^\\circ$).",
+    "source": "NCERT Class 11 Physics — Oscillations"
+  },
+  {
+    "id": "neet_p_pbm_06",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "How does the viscosity of a liquid and that of a gas generally change when temperature increases?",
+    "options": [
+      "Both increase",
+      "Both decrease",
+      "Viscosity of a liquid decreases, while that of a gas increases",
+      "Viscosity of a liquid increases, while that of a gas decreases"
+    ],
+    "correctIndex": 2,
+    "hint": "In liquids, viscosity is dominated by intermolecular cohesion; in gases, it arises from molecular momentum transfer.",
+    "explanation": "With rising temperature, cohesive forces in liquids weaken so liquid viscosity decreases, whereas random thermal speeds of gas molecules rise, increasing momentum transfer and gas viscosity.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  },
+  {
+    "id": "neet_p_tkt_06",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the mechanical work done by an ideal gas during an isochoric (constant-volume) thermodynamic process?",
+    "options": [
+      "$P \\Delta V$",
+      "$n R \\Delta T$",
+      "Zero",
+      "$-n R \\Delta T$"
+    ],
+    "correctIndex": 2,
+    "hint": "In an isochoric process, volume remains constant ($\\Delta V = 0$).",
+    "explanation": "Work done by a gas is $W = \\int P\\,dV$. Since volume does not change ($dV = 0$) in an isochoric process, $W = 0$.",
+    "source": "NCERT Class 11 Physics — Thermodynamics"
+  },
+  {
+    "id": "neet_p_um_06",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "How many significant figures are there in the measured length $0.004050\\text{ m}$?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Leading zeros before the first non-zero digit are never significant, whereas trailing zeros after a decimal point are significant.",
+    "explanation": "In $0.004050$, the three leading zeros are not significant, while `4`, `0`, `5`, and the trailing `0` are all significant—giving $4$ significant figures.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "neet_p_wep_06",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "A crane lifts a load of mass $200\\text{ kg}$ vertically upward at a constant speed of $2\\text{ m s}^{-1}$. Taking $g = 10\\text{ m s}^{-2}$, what is the power delivered by the crane?",
+    "options": [
+      "$1\\text{ kW}$",
+      "$2\\text{ kW}$",
+      "$4\\text{ kW}$",
+      "$8\\text{ kW}$"
+    ],
+    "correctIndex": 2,
+    "hint": "At constant speed, upward force $F = mg$, and instantaneous power $P = Fv$.",
+    "explanation": "Power $P = Fv = mgv = 200 \\times 10 \\times 2 = 4000\\text{ W} = 4\\text{ kW}$.",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "ssc_ec_apdis_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Select the correct indirect speech form of the exclamatory sentence:\nHe said, \"Alas! I have lost my wallet.\"",
+    "options": [
+      "He exclaimed with joy that he had lost his wallet.",
+      "He exclaimed with sorrow that he had lost his wallet.",
+      "He said that alas he has lost his wallet.",
+      "He asked with sorrow if he had lost his wallet."
+    ],
+    "correctIndex": 1,
+    "hint": "'Alas!' expresses grief/sorrow, and present perfect ('have lost') shifts to past perfect ('had lost').",
+    "explanation": "In indirect speech, 'Alas!' is replaced by 'exclaimed with sorrow', 'that' introduces the clause, 'I' becomes 'he', and 'have lost' shifts to 'had lost'.",
+    "source": "SSC CGL English Comprehension — Direct and Indirect Speech"
+  },
+  {
+    "id": "ssc_ec_essi_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Identify the segment in the sentence that contains a grammatical error:\n\"One of my friends / are planning to visit / Jaipur next month.\"",
+    "options": [
+      "One of my friends",
+      "are planning to visit",
+      "Jaipur next month",
+      "No error"
+    ],
+    "correctIndex": 1,
+    "hint": "The phrase 'One of + plural noun' takes a singular verb.",
+    "explanation": "The subject is 'One' (singular), so the plural verb 'are planning' must be replaced with the singular verb 'is planning'.",
+    "source": "SSC CGL English Comprehension — Error Spotting"
+  },
+  {
+    "id": "ssc_ec_iowct_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Select the most appropriate one-word substitution for:\n\"A form of government ruled by the wealthy.\"",
+    "options": [
+      "Aristocracy",
+      "Plutocracy",
+      "Autocracy",
+      "Theocracy"
+    ],
+    "correctIndex": 1,
+    "hint": "From the Greek *ploutos* meaning wealth.",
+    "explanation": "A 'Plutocracy' is a government or society governed by the wealthy (whereas Aristocracy is rule by nobility, Autocracy by one absolute ruler, and Theocracy by religious leaders).",
+    "source": "SSC CGL English Comprehension — One-Word Substitution"
+  },
+  {
+    "id": "ssc_ga_gs_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which metallic element is a liquid at standard room temperature ($25^\\circ\\text{C}$) and is traditionally used in clinical thermometers and barometers?",
+    "options": [
+      "Gallium",
+      "Mercury",
+      "Sodium",
+      "Lead"
+    ],
+    "correctIndex": 1,
+    "hint": "Its chemical symbol is $\\text{Hg}$ (from *hydrargyrum*).",
+    "explanation": "Mercury ($\\text{Hg}$) is the only metal that is liquid at standard room temperature ($25^\\circ\\text{C}$), with a melting point of $-38.8^\\circ\\text{C}$.",
+    "source": "NCERT Science & SSC CGL General Awareness"
+  },
+  {
+    "id": "ssc_ga_ge_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which is the largest brackish water lagoon in India, located on the east coast in Odisha?",
+    "options": [
+      "Pulicat Lake",
+      "Chilika Lake",
+      "Vembanad Lake",
+      "Kolleru Lake"
+    ],
+    "correctIndex": 1,
+    "hint": "It was also the first Indian wetland designated as a Ramsar Site in 1981.",
+    "explanation": "Chilika Lake in Odisha is the largest brackish water lagoon in India (and the second largest coastal lagoon in the world).",
+    "source": "NCERT Geography & SSC CGL General Awareness"
+  },
+  {
+    "id": "ssc_ga_hc_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Who founded the Maurya Empire in ancient India around 321 BCE after overthrowing the Nanda dynasty?",
+    "options": [
+      "Bindusara",
+      "Chandragupta Maurya",
+      "Ashoka",
+      "Bimbisara"
+    ],
+    "correctIndex": 1,
+    "hint": "He was guided and mentored by Chanakya (Kautilya).",
+    "explanation": "Chandragupta Maurya founded the Maurya Empire around 321 BCE with the help of Kautilya (Chanakya), establishing his capital at Pataliputra.",
+    "source": "NCERT Ancient India — Mauryan Empire"
+  },
+  {
+    "id": "ssc_ga_ie_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In India, which constitutional body constituted under Article 279A makes recommendations on Goods and Services Tax (GST) rates, exemptions, and laws?",
+    "options": [
+      "Finance Commission",
+      "GST Council",
+      "NITI Aayog",
+      "Monetary Policy Committee"
+    ],
+    "correctIndex": 1,
+    "hint": "It is chaired by the Union Finance Minister and includes Finance Ministers of all states/UTs with legislatures.",
+    "explanation": "The GST Council, constituted under Article 279A of the Constitution (inserted by the 101st Amendment Act, 2016), decides GST rates, exemptions, and policy recommendations.",
+    "source": "SSC CGL General Awareness — Indian Economy"
+  }
+]

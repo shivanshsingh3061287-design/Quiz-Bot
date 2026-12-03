@@ -1,0 +1,317 @@
+[
+  {
+    "id": "nu-phy-ce-309-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A uniform wire of total resistance $12\\ \\Omega$ is bent to form an equilateral triangle $ABC$. Find the equivalent resistance between any two vertices of the triangle.",
+    "options": [
+      "$\\frac{8}{3}\\ \\Omega$",
+      "$4\\ \\Omega$",
+      "$\\frac{12}{5}\\ \\Omega$",
+      "$6\\ \\Omega$"
+    ],
+    "correctIndex": 0,
+    "hint": "Each side has resistance $4\\ \\Omega$; between two vertices, one side is in parallel with the series combination of the other two sides.",
+    "explanation": "Resistance of each side $= \\frac{12}{3} = 4\\ \\Omega$.\\nBetween vertices $A$ and $B$, side $AB$ ($4\\ \\Omega$) is in parallel with $AC + CB$ ($4 + 4 = 8\\ \\Omega$).\\n$$R_{\\text{eq}} = \\frac{4 \\times 8}{4 + 8} = \\frac{32}{12} = \\frac{8}{3}\\ \\Omega.$$",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-dnan-309-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In Bohr's model of the hydrogen atom, the radius of the $n^{\\text{th}}$ stationary orbit is directly proportional to $n^2$.\\n**Statement-II:** The total energy of the electron in the $n^{\\text{th}}$ stationary orbit of hydrogen is given by $E_n = -\\frac{13.6}{n^2}\\text{ eV}$, which is inversely proportional to $n^2$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Bohr's formulas for $r_n$ and $E_n$ in a hydrogen atom ($Z = 1$).",
+    "explanation": "In Bohr's model for hydrogen ($Z=1$), $r_n = 0.529\\,n^2\\text{ \\AA}$ (proportional to $n^2$) and $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ (inversely proportional to $n^2$). Therefore, both Statement-I and Statement-II are true.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-emwo-309-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Electromagnetic waves) with List-II (Production / Applications):\\n\\n**List-I**\\n(P) X-rays\\n(Q) Microwaves\\n(R) Infrared waves\\n(S) Gamma rays\\n\\n**List-II**\\n(1) Vibrations of atoms and molecules; greenhouse effect\\n(2) Radioactive nuclear decay; radiotherapy\\n(3) Bombarding a metal target with high-energy electrons; medical radiography\\n(4) Klystron and magnetron valves; radar systems",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Match each EM spectrum band with its NCERT source and application.",
+    "explanation": "(P) X-rays are produced by bombarding a heavy metal target with high-energy electrons $\\rightarrow$ (3).\\n(Q) Microwaves are produced by klystron/magnetron valves and used in radar $\\rightarrow$ (4).\\n(R) Infrared waves arise from atomic/molecular vibrations and cause the greenhouse effect $\\rightarrow$ (1).\\n(S) Gamma rays are emitted in nuclear decay and used in cancer radiotherapy $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-ed-309-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "In a digital logic circuit, the output of a $2$-input NAND gate with inputs $A$ and $B$ is connected to the input of a NOT gate. What single logic gate is equivalent to this combination?",
+    "options": [
+      "AND gate",
+      "OR gate",
+      "NOR gate",
+      "XOR gate"
+    ],
+    "correctIndex": 0,
+    "hint": "Write the Boolean expression for NAND followed by NOT: $Y = \\overline{\\overline{A \\cdot B}}$.",
+    "explanation": "The output of the NAND gate is $Y_1 = \\overline{A \\cdot B}$. Passing $Y_1$ through a NOT gate inverts it again: $Y = \\overline{\\overline{A \\cdot B}} = A \\cdot B$, which is the Boolean expression for an AND gate.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-elec-309-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Three capacitors of capacitances $2\\ \\mu\\text{F}$, $3\\ \\mu\\text{F}$, and $6\\ \\mu\\text{F}$ are connected in series across a $12\\text{ V}$ battery. What is the potential difference across the $2\\ \\mu\\text{F}$ capacitor?",
+    "options": [
+      "$2\\text{ V}$",
+      "$4\\text{ V}$",
+      "$6\\text{ V}$",
+      "$12\\text{ V}$"
+    ],
+    "correctIndex": 2,
+    "hint": "In a series combination, the charge $Q$ is the same on all capacitors: $Q = C_{\\text{eq}} V$.",
+    "explanation": "Equivalent capacitance: $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = 1 \\Rightarrow C_{\\text{eq}} = 1\\ \\mu\\text{F}$.\\nCharge on each capacitor: $Q = C_{\\text{eq}} V = 1\\ \\mu\\text{F} \\times 12\\text{ V} = 12\\ \\mu\\text{C}$.\\nPotential difference across the $2\\ \\mu\\text{F}$ capacitor: $V_1 = \\frac{Q}{C_1} = \\frac{12}{2} = 6\\text{ V}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-emi-309-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** A step-up transformer increases the alternating voltage while decreasing the alternating current in the secondary coil (neglecting energy losses).\\n**Reason (R):** For an ideal transformer, input power equals output power ($V_p I_p = V_s I_s$) by conservation of energy.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $V_p I_p = V_s I_s$ to see how $I_s$ behaves when $V_s > V_p$.",
+    "explanation": "For an ideal transformer, $V_p I_p = V_s I_s$, so $\\frac{I_s}{I_p} = \\frac{V_p}{V_s}$. In a step-up transformer ($V_s > V_p$), the secondary current $I_s$ must be smaller than $I_p$ to conserve power. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-grav-309-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** The escape velocity of a body from the surface of the Earth ($\\approx 11.2\\text{ km/s}$) is independent of the mass of the body and the angle of projection (neglecting air resistance).\\n**Reason (R):** Escape velocity is given by $v_e = \\sqrt{\\frac{2GM}{R}}$, which depends only on the mass $M$ and radius $R$ of the planet.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Escape velocity is derived from energy conservation $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0$, where $m$ cancels.",
+    "explanation": "Equating initial mechanical energy to zero at infinity gives $\\frac{1}{2}mv_e^2 = \\frac{GMm}{R} \\Rightarrow v_e = \\sqrt{\\frac{2GM}{R}}$. Since kinetic energy is scalar and $m$ cancels out, $v_e$ depends on neither the body's mass nor the projection angle. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-kin-309-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A river $400\\text{ m}$ wide flows at a steady speed of $3\\text{ m/s}$. A boatman can row his boat at $5\\text{ m/s}$ in still water and wants to cross the river along the shortest possible path (perpendicular to the banks). At what angle upstream from the perpendicular should he steer, and how much time will he take to cross?",
+    "options": [
+      "$37^\\circ$ upstream from the perpendicular, $100\\text{ s}$",
+      "$53^\\circ$ upstream from the perpendicular, $100\\text{ s}$",
+      "$37^\\circ$ upstream from the perpendicular, $80\\text{ s}$",
+      "$30^\\circ$ upstream from the perpendicular, $120\\text{ s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For zero drift, $v_b\\sin\\theta = v_r$, and the crossing speed is $v_b\\cos\\theta$.",
+    "explanation": "To cross perpendicular to the flow, the upstream component of the boat's velocity must cancel the river current: $5\\sin\\theta = 3 \\Rightarrow \\sin\\theta = \\frac{3}{5} \\Rightarrow \\theta = 37^\\circ$.\\nThe net velocity across the river is $v_{\\perp} = 5\\cos 37^\\circ = 5 \\times \\frac{4}{5} = 4\\text{ m/s}$.\\nTime to cross: $t = \\frac{400}{4} = 100\\text{ s}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-lom-309-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Two blocks of masses $4\\text{ kg}$ and $6\\text{ kg}$ are connected by a light inextensible string passing over a smooth, massless pulley ($g = 10\\text{ m/s}^2$). Find the magnitude of acceleration of the blocks and the tension in the string.",
+    "options": [
+      "$2\\text{ m/s}^2$ and $48\\text{ N}$",
+      "$2\\text{ m/s}^2$ and $40\\text{ N}$",
+      "$4\\text{ m/s}^2$ and $48\\text{ N}$",
+      "$1\\text{ m/s}^2$ and $50\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $a = \\frac{(m_2 - m_1)g}{m_1 + m_2}$ and $T = \\frac{2m_1 m_2 g}{m_1 + m_2}$.",
+    "explanation": "Acceleration: $a = \\frac{(6 - 4) \\times 10}{6 + 4} = \\frac{20}{10} = 2\\text{ m/s}^2$.\\nTension: $T = \\frac{2 \\times 4 \\times 6 \\times 10}{6 + 4} = 48\\text{ N}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-mecm-309-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A proton and an $\\alpha$-particle enter a uniform magnetic field perpendicularly with the same kinetic energy. What is the ratio of the radii of their circular paths ($r_p : r_\\alpha$)?",
+    "options": [
+      "$1 : 1$",
+      "$1 : 2$",
+      "$2 : 1$",
+      "$1 : 4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Express the radius of the circular path in terms of kinetic energy $K$: $r = \\frac{\\sqrt{2mK}}{qB}$.",
+    "explanation": "Using $r = \\frac{\\sqrt{2mK}}{qB}$, for equal $K$ and $B$, $r \\propto \\frac{\\sqrt{m}}{q}$.\\nWith $m_\\alpha = 4m_p$ and $q_\\alpha = 2q_p$:\\n$$\\frac{r_p}{r_\\alpha} = \\frac{\\sqrt{m_p}}{q_p} \\cdot \\frac{2q_p}{\\sqrt{4m_p}} = \\frac{2}{2} = 1 : 1.$$",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-msprb-309-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A solid sphere of mass $2\\text{ kg}$ and radius $0.5\\text{ m}$ rolls without slipping on a horizontal surface with a linear speed of $4\\text{ m/s}$. Calculate its total kinetic energy.",
+    "options": [
+      "$16.0\\text{ J}$",
+      "$22.4\\text{ J}$",
+      "$24.0\\text{ J}$",
+      "$32.0\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Total kinetic energy of a rolling body is $K = \\frac{1}{2}Mv^2\\left(1 + \\frac{I}{MR^2}\\right)$, with $I = \\frac{2}{5}MR^2$ for a solid sphere.",
+    "explanation": "For a solid sphere rolling without slipping, $\\frac{I}{MR^2} = \\frac{2}{5}$.\\n$$K_{\\text{total}} = \\frac{1}{2}Mv^2\\left(1 + \\frac{2}{5}\\right) = \\frac{1}{2}(2)(4)^2\\left(\\frac{7}{5}\\right) = 16 \\times 1.4 = 22.4\\text{ J}.$$",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-ow-309-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** The speed of sound in air increases when the humidity of air increases at constant temperature and pressure.\\n**Reason (R):** Moist air has a lower density than dry air because the molar mass of water vapour ($18\\text{ g/mol}$) is less than the average molar mass of dry air ($\\approx 29\\text{ g/mol}$), and $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check how Laplace's formula $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$ depends on air density $\\rho$.",
+    "explanation": "Adding lighter water vapour molecules ($M = 18\\text{ g/mol}$) displaces heavier $\\text{N}_2$ and $\\text{O}_2$ molecules, lowering the density $\\rho$ of air at the same $P$ and $T$. Since $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$, the speed of sound increases. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-pbm-309-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Calculate the excess pressure inside a spherical soap bubble of radius $2\\text{ cm}$ if the surface tension of the soap solution is $0.03\\text{ N/m}$.",
+    "options": [
+      "$3\\text{ Pa}$",
+      "$6\\text{ Pa}$",
+      "$12\\text{ Pa}$",
+      "$1.5\\text{ Pa}$"
+    ],
+    "correctIndex": 1,
+    "hint": "A soap bubble has two free liquid-air surfaces, so $\\Delta P = \\frac{4T}{R}$.",
+    "explanation": "For a soap bubble of radius $R = 2\\text{ cm} = 0.02\\text{ m}$:\\n$$\\Delta P = \\frac{4T}{R} = \\frac{4 \\times 0.03}{0.02} = 6\\text{ N/m}^2 = 6\\text{ Pa}.$$",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-tkt-309-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "One mole of an ideal monoatomic gas is heated at constant pressure from $300\\text{ K}$ to $400\\text{ K}$ ($R = 8.31\\text{ J mol}^{-1}\\text{K}^{-1}$). Calculate the work done by the gas during this isobaric expansion.",
+    "options": [
+      "$415.5\\text{ J}$",
+      "$831\\text{ J}$",
+      "$1246.5\\text{ J}$",
+      "$2077.5\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For an isobaric process of an ideal gas, $W = P\\Delta V = nR\\Delta T$.",
+    "explanation": "In an isobaric process, $W = P\\Delta V = nR\\Delta T = 1 \\times 8.31 \\times (400 - 300) = 831\\text{ J}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-um-309-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In the measurement $0.00450\\text{ m}$, there are three significant figures.\\n**Statement-II:** Leading zeros to the left of the first non-zero digit are not significant, whereas trailing zeros to the right of the decimal point after a non-zero digit are significant.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the standard NCERT rules for counting significant figures in decimal numbers.",
+    "explanation": "In $0.00450\\text{ m}$, the leading zeros ($0.00$) are only placeholders and not significant, while the digits $4, 5,$ and the trailing zero ($0$) are significant, giving $3$ significant figures. Thus both Statement-I and Statement-II are true.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

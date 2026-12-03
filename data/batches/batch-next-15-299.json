@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_phy_atm_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In the Bohr model of the hydrogen atom, the radius of the first Bohr orbit is $r_1 = 0.53\\text{ \\AA}$ and the speed of the electron in it is $v_1 = 2.2 \\times 10^6\\text{ m s}^{-1}$. Calculate the radius of the third Bohr orbit ($n = 3$) and the speed of the electron in the second Bohr orbit ($n = 2$).",
+    "options": [
+      "$r_3 = 4.77\\text{ \\AA}$, $v_2 = 1.1 \\times 10^6\\text{ m s}^{-1}$",
+      "$r_3 = 1.59\\text{ \\AA}$, $v_2 = 4.4 \\times 10^6\\text{ m s}^{-1}$",
+      "$r_3 = 4.77\\text{ \\AA}$, $v_2 = 0.55 \\times 10^6\\text{ m s}^{-1}$",
+      "$r_3 = 2.12\\text{ \\AA}$, $v_2 = 1.1 \\times 10^6\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $r_n = n^2 r_1$ and $v_n = \\frac{v_1}{n}$ for hydrogen ($Z = 1$).",
+    "explanation": "In Bohr's hydrogen atom, $r_n = n^2 r_1$, so $r_3 = 3^2 \\times 0.53 = 4.77\\text{ \\AA}$. Meanwhile $v_n = \\frac{v_1}{n}$, so $v_2 = \\frac{2.2 \\times 10^6}{2} = 1.1 \\times 10^6\\text{ m s}^{-1}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Atoms)"
+  },
+  {
+    "id": "cbse12_phy_ce_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding Kirchhoff's laws:\\nStatement I: Kirchhoff's junction rule ($\\sum I = 0$) states that the sum of currents entering a node equals the sum of currents leaving it, which is a direct consequence of conservation of electric charge.\\nStatement II: Kirchhoff's loop rule ($\\sum \\Delta V = 0$) states that the algebraic sum of potential changes around any closed circuit loop is zero, reflecting conservation of energy.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Connect the first law to steady-state charge conservation and the second law to conservative potential energy.",
+    "explanation": "Both statements are true. Charge cannot accumulate at a steady-state node (junction rule), and a charge returning to its starting point in a closed loop experiences zero net change in electric potential energy (loop rule).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Current Electricity)"
+  },
+  {
+    "id": "cbse12_phy_dn_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Quantum / Photoelectric Concept) with List II (Definition / Formula):\\nList I:\\n(A) `Threshold frequency` ($\\nu_0$)\\n(B) `Work function` ($\\phi_0$)\\n(C) `Stopping potential` ($V_0$)\\n(D) `de Broglie wavelength` ($\\lambda$)\\n\\nList II:\\n(I) Minimum energy needed for an electron to escape from a metal surface\\n(II) $\\frac{h}{mv} = \\frac{h}{\\sqrt{2mK}}$\\n(III) Minimum frequency of incident light required to just eject photoelectrons\\n(IV) Minimum negative anode potential that stops the most energetic photoelectrons ($eV_0 = K_{\\max}$)",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair $\\nu_0$, $\\phi_0$, $V_0$, and $\\lambda = h/p$ with their definitions.",
+    "explanation": "Threshold frequency $\\nu_0$ is the cut-off frequency (A-III); work function $\\phi_0$ is the minimum escape energy (B-I); stopping potential $V_0$ satisfies $eV_0 = K_{\\max}$ (C-IV); and de Broglie wavelength is $\\lambda = \\frac{h}{p}$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Dual Nature of Radiation and Matter)"
+  },
+  {
+    "id": "cbse12_phy_ecf_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: An electric dipole consists of two charges $\\pm 2.0\\text{ }\\mu\\text{C}$ separated by a distance of $2.0\\text{ cm}$, placed in a uniform electric field $E = 5.0 \\times 10^5\\text{ N C}^{-1}$ at an angle $\\theta = 30^\\circ$ with the field. Calculate the dipole moment $p$ and the magnitude of torque $\\tau$ acting on the dipole.",
+    "options": [
+      "$p = 4.0 \\times 10^{-8}\\text{ C m}$, $\\tau = 1.0 \\times 10^{-2}\\text{ N m}$",
+      "$p = 4.0 \\times 10^{-8}\\text{ C m}$, $\\tau = 2.0 \\times 10^{-2}\\text{ N m}$",
+      "$p = 2.0 \\times 10^{-8}\\text{ C m}$, $\\tau = 1.0 \\times 10^{-2}\\text{ N m}$",
+      "$p = 4.0 \\times 10^{-6}\\text{ C m}$, $\\tau = 1.0\\text{ N m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $p = q \\cdot 2a$ (convert $2.0\\text{ cm} = 2.0 \\times 10^{-2}\\text{ m}$) and $\\tau = pE\\sin\\theta$.",
+    "explanation": "Dipole moment $p = (2.0 \\times 10^{-6}\\text{ C})(2.0 \\times 10^{-2}\\text{ m}) = 4.0 \\times 10^{-8}\\text{ C m}$. Torque $\\tau = pE\\sin 30^\\circ = (4.0 \\times 10^{-8})(5.0 \\times 10^5)(0.5) = 1.0 \\times 10^{-2}\\text{ N m}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Electric Charges and Fields)"
+  },
+  {
+    "id": "cbse12_phy_emi_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "The current in a coil of self-inductance $L = 0.40\\text{ H}$ decreases uniformly from $5.0\\text{ A}$ to $1.0\\text{ A}$ in $0.08\\text{ s}$. Calculate the magnitude of the induced emf in the coil and the magnetic energy initially stored at $5.0\\text{ A}$.",
+    "options": [
+      "$|\\varepsilon| = 20\\text{ V}$, $U = 5.0\\text{ J}$",
+      "$|\\varepsilon| = 25\\text{ V}$, $U = 5.0\\text{ J}$",
+      "$|\\varepsilon| = 20\\text{ V}$, $U = 10.0\\text{ J}$",
+      "$|\\varepsilon| = 16\\text{ V}$, $U = 2.5\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $|\\varepsilon| = L\\left|\\frac{\\Delta I}{\\Delta t}\\right|$ and $U = \\frac{1}{2}LI^2$.",
+    "explanation": "Magnitude of induced emf $= 0.40 \\times \\frac{5.0 - 1.0}{0.08} = 0.40 \\times 50 = 20\\text{ V}$. Initial stored magnetic energy $= \\frac{1}{2}(0.40)(5.0)^2 = 5.0\\text{ J}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Electromagnetic Induction)"
+  },
+  {
+    "id": "cbse12_phy_emw_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A radio station broadcasts electromagnetic waves at frequency $\\nu = 100\\text{ MHz}$ ($1.0 \\times 10^8\\text{ Hz}$) in vacuum ($c = 3.0 \\times 10^8\\text{ m s}^{-1}$). Calculate the wavelength $\\lambda$ and angular frequency $\\omega$ of the waves.",
+    "options": [
+      "$\\lambda = 3.0\\text{ m}$, $\\omega = 2\\pi \\times 10^8\\text{ rad s}^{-1}$",
+      "$\\lambda = 0.33\\text{ m}$, $\\omega = 2\\pi \\times 10^8\\text{ rad s}^{-1}$",
+      "$\\lambda = 3.0\\text{ m}$, $\\omega = \\pi \\times 10^8\\text{ rad s}^{-1}$",
+      "$\\lambda = 30\\text{ m}$, $\\omega = 2\\pi \\times 10^6\\text{ rad s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lambda = \\frac{c}{\\nu}$ and $\\omega = 2\\pi\\nu$.",
+    "explanation": "Wavelength $\\lambda = \\frac{3.0 \\times 10^8}{1.0 \\times 10^8} = 3.0\\text{ m}$, and angular frequency $\\omega = 2\\pi(1.0 \\times 10^8) = 2\\pi \\times 10^8\\text{ rad s}^{-1}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Electromagnetic Waves)"
+  },
+  {
+    "id": "cbse12_phy_epc_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Inside a charged hollow metallic conductor in electrostatic equilibrium, the electric field is zero everywhere, while the electrostatic potential is constant and equal to its value on the surface.\\nReason (R): Since $\\vec{E} = -\\nabla V$ and $\\vec{E} = \\vec{0}$ everywhere inside the conductor and its cavity, zero work is done in moving a test charge between any two interior points, keeping $V$ constant.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall electrostatic shielding and the relation $\\Delta V = -\\int \\vec{E}\\cdot d\\vec{r}$.",
+    "explanation": "Because $\\vec{E} = \\vec{0}$ inside a hollow conductor in equilibrium, $V_B - V_A = -\\int_A^B \\vec{E}\\cdot d\\vec{r} = 0$, making the entire interior an equipotential volume at the surface potential. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Electrostatic Potential and Capacitance)"
+  },
+  {
+    "id": "cbse12_phy_mm_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Magnetic Material / Quantity) with List II (Characteristic / Example):\\nList I:\\n(A) `Diamagnetic substance`\\n(B) `Paramagnetic substance`\\n(C) `Ferromagnetic substance`\\n(D) `Magnetic dipole moment of current loop`\\n\\nList II:\\n(I) Aluminium, Oxygen; small positive susceptibility ($\\mu_r > 1$)\\n(II) $\\vec{m} = N I \\vec{A}$ (SI unit: $\\text{A m}^2$ or $\\text{J T}^{-1}$)\\n(III) Bismuth, Copper; small negative susceptibility ($0 \\le \\mu_r < 1$)\\n(IV) Iron, Cobalt, Nickel; very large positive susceptibility ($\\mu_r \\gg 1$)",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Classify Bismuth, Aluminium, and Iron by their relative permeability $\\mu_r$.",
+    "explanation": "Bismuth/copper are diamagnetic ($\\mu_r < 1$, A-III); aluminium/oxygen are paramagnetic ($\\mu_r > 1$, B-I); iron/cobalt/nickel are ferromagnetic ($\\mu_r \\gg 1$, C-IV); and a planar loop's magnetic moment is $NIA$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Magnetism and Matter)"
+  },
+  {
+    "id": "cbse12_phy_mcm_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Case-Based Data: Two long, straight, parallel wires separated by $d = 0.20\\text{ m}$ in air carry steady currents $I_1 = 4.0\\text{ A}$ and $I_2 = 5.0\\text{ A}$ in the **same** direction ($\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$). Calculate the magnetic force per unit length between the wires and state its nature.",
+    "options": [
+      "$2.0 \\times 10^{-5}\\text{ N m}^{-1}$, attractive",
+      "$2.0 \\times 10^{-5}\\text{ N m}^{-1}$, repulsive",
+      "$4.0 \\times 10^{-5}\\text{ N m}^{-1}$, attractive",
+      "$1.0 \\times 10^{-5}\\text{ N m}^{-1}$, repulsive"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{F}{l} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$; parallel currents in the same direction attract.",
+    "explanation": "Force per unit length $\\frac{F}{l} = \\frac{2 \\times 10^{-7} \\times 4.0 \\times 5.0}{0.20} = 2.0 \\times 10^{-5}\\text{ N m}^{-1}$. By the right-hand rule and $\\vec{F} = I(\\vec{l} \\times \\vec{B})$, parallel currents in the same direction attract each other.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Moving Charges and Magnetism)"
+  },
+  {
+    "id": "cbse12_phy_nuc_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Heavy nuclei such as ${}^{235}\\text{U}$ undergo nuclear fission while very light nuclei such as ${}^{2}\\text{H}$ undergo nuclear fusion, and both reactions release large amounts of energy.\\nReason (R): The binding energy per nucleon curve peaks around $A \\approx 56$ ($\\text{Fe}$), so both splitting a heavy nucleus and fusing light nuclei yield products with higher binding energy per nucleon, converting mass defect into energy ($\\Delta m\\,c^2$).",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Any nuclear transition that moves toward the peak of the binding-energy-per-nucleon curve is exothermic.",
+    "explanation": "Both fission of heavy nuclei ($A > 200$) and fusion of light nuclei ($A < 10$) shift products toward more tightly bound intermediate nuclei ($A \\approx 56$), releasing binding energy via $E = \\Delta m\\,c^2$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Nuclei)"
+  },
+  {
+    "id": "cbse12_phy_ro_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding Total Internal Reflection (TIR):\\nStatement I: TIR occurs only when light travels from an optically denser medium to an optically rarer medium and the angle of incidence exceeds the critical angle $i_c = \\sin^{-1}\\left(\\frac{1}{\\mu}\\right)$ (for denser-to-air).\\nStatement II: Optical fibres transmit light signals over long distances with minimal loss by using repeated TIR inside a high-refractive-index core surrounded by a lower-refractive-index cladding.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Verify both necessary conditions for TIR and the core–cladding refractive index requirement in optical fibres.",
+    "explanation": "Both statements are true. TIR requires denser-to-rarer incidence with $i > i_c$, and optical fibres satisfy this by keeping $\\mu_{\\text{core}} > \\mu_{\\text{cladding}}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Ray Optics)"
+  },
+  {
+    "id": "cbse12_phy_semi_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Doping pure intrinsic silicon with a pentavalent impurity such as phosphorus produces an $n$-type extrinsic semiconductor.\\nReason (R): Each pentavalent donor atom contributes one extra loosely bound electron to the conduction band without creating a corresponding hole, making electrons the majority charge carriers ($n_e \\gg n_h$).",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Pentavalent dopants (P, As, Sb) have $5$ valence electrons vs $4$ for Si.",
+    "explanation": "Four valence electrons of phosphorus form covalent bonds with neighbouring Si atoms, while the fifth electron is easily ionised into the conduction band, raising $n_e \\gg n_h$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Semiconductor Electronics)"
+  },
+  {
+    "id": "cbse12_phy_wo_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding interference and diffraction:\\nStatement I: Two independent light sources (such as two separate sodium lamps) cannot produce a sustained interference pattern because their phase difference varies rapidly and randomly with time.\\nStatement II: In single-slit Fraunhofer diffraction of light of wavelength $\\lambda$ through slit width $a$, the angular width of the central bright maximum is $\\frac{2\\lambda}{a}$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall coherence requirements for interference and the first diffraction minima at $\\theta = \\pm\\frac{\\lambda}{a}$.",
+    "explanation": "Both statements are true. Sustained interference requires coherent sources with a constant phase difference, and in single-slit diffraction the first minima lie at $\\theta = \\pm\\frac{\\lambda}{a}$, giving a central angular width of $\\frac{2\\lambda}{a}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Physics — Wave Optics)"
+  },
+  {
+    "id": "cbse9_exp_am_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Chemical Formula / Quantity) with List II (Exact Value / Representation):\\nList I:\\n(A) Chemical formula of Calcium Hydroxide\\n(B) Chemical formula of Ammonium Sulphate\\n(C) Molecular mass of water ($\\text{H}_2\\text{O}$)\\n(D) Atomicity of Ozone ($\\text{O}_3$)\\n\\nList II:\\n(I) $(\\text{NH}_4)_2\\text{SO}_4$\\n(II) $3$\\n(III) $\\text{Ca(OH)}_2$\\n(IV) $18\\text{ u}$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply criss-cross valency: $\\text{Ca}^{2+}$ with $\\text{OH}^-$ and $\\text{NH}_4^+$ with $\\text{SO}_4^{2-}$.",
+    "explanation": "Calcium hydroxide is $\\text{Ca(OH)}_2$ (A-III); ammonium sulphate is $(\\text{NH}_4)_2\\text{SO}_4$ (B-I); molecular mass of $\\text{H}_2\\text{O}$ is $2(1) + 16 = 18\\text{ u}$ (C-IV); and ozone $\\text{O}_3$ has atomicity $3$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Atoms and Molecules)"
+  },
+  {
+    "id": "cbse9_exp_flm_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case-Based Data: A cricket ball of mass $150\\text{ g}$ moving horizontally at $20\\text{ m s}^{-1}$ is caught and brought to rest by a fielder in $0.10\\text{ s}$. Calculate the magnitude of the average retarding force exerted by the fielder's hands on the ball.",
+    "options": [
+      "$30\\text{ N}$",
+      "$300\\text{ N}$",
+      "$3.0\\text{ N}$",
+      "$15\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $150\\text{ g} = 0.15\\text{ kg}$ and apply Newton's second law $F = \\frac{|\\Delta p|}{\\Delta t}$.",
+    "explanation": "Mass $m = 0.15\\text{ kg}$, initial velocity $u = 20\\text{ m s}^{-1}$, final velocity $v = 0$. Magnitude of average force $|F| = \\frac{m|v - u|}{t} = \\frac{0.15 \\times 20}{0.10} = \\frac{3.0}{0.10} = 30\\text{ N}$.",
+    "source": "PYQ-Pattern (CBSE Class 9 Science — Force and Laws of Motion)"
+  }
+]

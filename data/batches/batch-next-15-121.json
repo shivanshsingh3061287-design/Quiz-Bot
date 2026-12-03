@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_math_lp_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the maximum value of the objective function $Z = 3x + 4y$ subject to the constraints $x + y \\le 4$, $x \\ge 0$, and $y \\ge 0$?",
+    "options": [
+      "$12$",
+      "$14$",
+      "$16$",
+      "$20$"
+    ],
+    "correctIndex": 2,
+    "hint": "Evaluate $Z$ at each corner point of the triangular feasible region: $(0, 0)$, $(4, 0)$, and $(0, 4)$.",
+    "explanation": "At $(0, 0)$, $Z = 0$; at $(4, 0)$, $Z = 12$; at $(0, 4)$, $Z = 16$. Therefore, the maximum value of $Z$ is $16$.",
+    "source": "NCERT Class 12 Mathematics — Linear Programming"
+  },
+  {
+    "id": "cbse12_math_mat_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $A$ is a matrix of order $2 \\times 3$ and $B$ is a matrix of order $3 \\times 4$, what is the order of the product matrix $AB$?",
+    "options": [
+      "$3 \\times 3$",
+      "$2 \\times 4$",
+      "$4 \\times 2$",
+      "$2 \\times 3$"
+    ],
+    "correctIndex": 1,
+    "hint": "An $(m \\times n)$ matrix multiplied by an $(n \\times p)$ matrix yields an $(m \\times p)$ matrix.",
+    "explanation": "Since the number of columns of $A$ ($3$) equals the number of rows of $B$ ($3$), the product $AB$ is defined and has order $2 \\times 4$.",
+    "source": "NCERT Class 12 Mathematics — Matrices"
+  },
+  {
+    "id": "cbse12_math_prob_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If $P(A) = 0.6$, $P(B) = 0.3$, and $P(A \\cap B) = 0.2$, what is the conditional probability $P(A \\mid B)$?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{5}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$.",
+    "explanation": "$P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{0.2}{0.3} = \\frac{2}{3}$.",
+    "source": "NCERT Class 12 Mathematics — Probability"
+  },
+  {
+    "id": "cbse12_math_rf_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Let $R$ be a relation on the set $A = \\{1, 2, 3\\}$ defined by $R = \\{(1, 1), (2, 2), (3, 3), (1, 2), (2, 1)\\}$. Which statement about $R$ is true?",
+    "options": [
+      "$R$ is reflexive and symmetric, but not transitive",
+      "$R$ is an equivalence relation (reflexive, symmetric, and transitive)",
+      "$R$ is symmetric and transitive, but not reflexive",
+      "$R$ is reflexive and transitive, but not symmetric"
+    ],
+    "correctIndex": 1,
+    "hint": "Check reflexivity $(a, a) \\in R$, symmetry, and transitivity for all pairs.",
+    "explanation": "$R$ contains $(1,1), (2,2), (3,3)$ so it is reflexive. Since $(1,2)$ and $(2,1)$ are both in $R$, it is symmetric. Also $(1,2), (2,1) \\in R \\implies (1,1) \\in R$ (and similarly for $(2,1), (1,2) \\implies (2,2)$), so it is transitive. Hence $R$ is an equivalence relation.",
+    "source": "NCERT Class 12 Mathematics — Relations and Functions"
+  },
+  {
+    "id": "cbse12_math_3dg_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the acute angle between two lines having direction ratios $(1, 1, 0)$ and $(0, 1, 1)$?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\cos\\theta = \\frac{|a_1 a_2 + b_1 b_2 + c_1 c_2|}{\\sqrt{a_1^2 + b_1^2 + c_1^2}\\sqrt{a_2^2 + b_2^2 + c_2^2}}$.",
+    "explanation": "$\\cos\\theta = \\frac{|(1)(0) + (1)(1) + (0)(1)|}{\\sqrt{1^2 + 1^2 + 0^2}\\sqrt{0^2 + 1^2 + 1^2}} = \\frac{1}{\\sqrt{2}\\sqrt{2}} = \\frac{1}{2}$, so $\\theta = 60^\\circ$.",
+    "source": "NCERT Class 12 Mathematics — Three Dimensional Geometry"
+  },
+  {
+    "id": "cbse12_math_va_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the unit vector $\\hat{a}$ in the direction of the vector $\\vec{a} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$?",
+    "options": [
+      "$\\frac{1}{3}(\\hat{i} + 2\\hat{j} + 2\\hat{k})$",
+      "$\\frac{1}{9}(\\hat{i} + 2\\hat{j} + 2\\hat{k})$",
+      "$\\frac{1}{\\sqrt{5}}(\\hat{i} + 2\\hat{j} + 2\\hat{k})$",
+      "$3(\\hat{i} + 2\\hat{j} + 2\\hat{k})$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $\\vec{a}$ by its magnitude $|\\vec{a}| = \\sqrt{1^2 + 2^2 + 2^2}$.",
+    "explanation": "Magnitude $|\\vec{a}| = \\sqrt{1 + 4 + 4} = \\sqrt{9} = 3$. Hence, $\\hat{a} = \\frac{\\vec{a}}{|\\vec{a}|} = \\frac{1}{3}(\\hat{i} + 2\\hat{j} + 2\\hat{k})$.",
+    "source": "NCERT Class 12 Mathematics — Vector Algebra"
+  },
+  {
+    "id": "cbse12_phy_ac_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the impedance $Z$ of a series $RL$ AC circuit with resistance $R = 3\\ \\Omega$ and inductive reactance $X_L = 4\\ \\Omega$?",
+    "options": [
+      "$1\\ \\Omega$",
+      "$5\\ \\Omega$",
+      "$7\\ \\Omega$",
+      "$12\\ \\Omega$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $Z = \\sqrt{R^2 + X_L^2}$.",
+    "explanation": "The impedance of a series $RL$ circuit is $Z = \\sqrt{R^2 + X_L^2} = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5\\ \\Omega$.",
+    "source": "NCERT Class 12 Physics — Alternating Current"
+  },
+  {
+    "id": "cbse12_phy_atm_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which spectral series of the hydrogen atom lies in the visible region of the electromagnetic spectrum?",
+    "options": [
+      "Lyman series",
+      "Balmer series",
+      "Paschen series",
+      "Brackett series"
+    ],
+    "correctIndex": 1,
+    "hint": "Transitions ending at $n_1 = 2$ produce this series.",
+    "explanation": "The Balmer series ($n_1 = 2$, $n_2 = 3, 4, \\dots$) lies in the visible region, whereas the Lyman series is in the UV region and Paschen/Brackett/Pfund are in the infrared region.",
+    "source": "NCERT Class 12 Physics — Atoms"
+  },
+  {
+    "id": "cbse12_phy_ce_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of electrical resistivity ($\\rho$)?",
+    "options": [
+      "$\\Omega$",
+      "$\\Omega\\text{ m}^{-1}$",
+      "$\\Omega\\text{ m}$",
+      "$\\text{S m}^{-1}$"
+    ],
+    "correctIndex": 2,
+    "hint": "From $R = \\rho\\frac{l}{A}$, solve for $\\rho = R\\frac{A}{l}$.",
+    "explanation": "Since $\\rho = R\\frac{A}{l}$, its SI unit is $\\Omega \\cdot \\frac{\\text{m}^2}{\\text{m}} = \\Omega\\text{ m}$ (ohm-metre).",
+    "source": "NCERT Class 12 Physics — Current Electricity"
+  },
+  {
+    "id": "cbse12_phy_dnrm_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "According to Planck's quantum theory, what is the energy $E$ of a single photon of frequency $\\nu$ and wavelength $\\lambda$ in vacuum?",
+    "options": [
+      "$E = \\frac{h}{\\nu}$",
+      "$E = h\\nu = \\frac{hc}{\\lambda}$",
+      "$E = \\frac{h\\lambda}{c}$",
+      "$E = h c \\nu$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $c = \\nu\\lambda$ together with $E = h\\nu$.",
+    "explanation": "Each photon carries a quantum of energy $E = h\\nu$, which using $\\nu = \\frac{c}{\\lambda}$ also equals $\\frac{hc}{\\lambda}$.",
+    "source": "NCERT Class 12 Physics — Dual Nature of Radiation and Matter"
+  },
+  {
+    "id": "cbse12_phy_ecf_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the torque $\\vec{\\tau}$ experienced by an electric dipole of dipole moment $\\vec{p}$ placed in a uniform external electric field $\\vec{E}$?",
+    "options": [
+      "$\\vec{\\tau} = \\vec{p} \\cdot \\vec{E}$",
+      "$\\vec{\\tau} = \\vec{p} \\times \\vec{E}$",
+      "$\\vec{\\tau} = \\vec{E} \\times \\vec{p}$",
+      "$\\vec{\\tau} = 0$ for all orientations"
+    ],
+    "correctIndex": 1,
+    "hint": "The torque tends to align $\\vec{p}$ parallel to $\\vec{E}$ and has magnitude $pE\\sin\\theta$.",
+    "explanation": "In a uniform electric field, the net force on an electric dipole is zero, while the torque is $\\vec{\\tau} = \\vec{p} \\times \\vec{E}$ (magnitude $pE\\sin\\theta$).",
+    "source": "NCERT Class 12 Physics — Electric Charges and Fields"
+  },
+  {
+    "id": "cbse12_phy_emi_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of self-inductance ($L$) and mutual inductance ($M$)?",
+    "options": [
+      "Weber ($\\text{Wb}$)",
+      "Tesla ($\\text{T}$)",
+      "Henry ($\\text{H}$)",
+      "Farad ($\\text{F}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "$1\\text{ unit} = 1\\text{ V s A}^{-1} = 1\\text{ Wb A}^{-1}$.",
+    "explanation": "The SI unit of both self-inductance and mutual inductance is the henry ($\\text{H}$), named after Joseph Henry.",
+    "source": "NCERT Class 12 Physics — Electromagnetic Induction"
+  },
+  {
+    "id": "cbse12_phy_emw_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the speed of electromagnetic waves in vacuum ($c$) in terms of the permeability of free space ($\\mu_0$) and permittivity of free space ($\\varepsilon_0$)?",
+    "options": [
+      "$c = \\sqrt{\\mu_0 \\varepsilon_0}$",
+      "$c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$",
+      "$c = \\frac{\\mu_0}{\\varepsilon_0}$",
+      "$c = \\frac{1}{\\mu_0 \\varepsilon_0}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall Maxwell's wave speed formula.",
+    "explanation": "From Maxwell's equations, electromagnetic waves propagate in vacuum at speed $c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}} \\approx 3.0 \\times 10^8\\text{ m s}^{-1}$.",
+    "source": "NCERT Class 12 Physics — Electromagnetic Waves"
+  },
+  {
+    "id": "cbse12_phy_epc_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Three capacitors, each of capacitance $6\\ \\mu\\text{F}$, are connected in series. What is the equivalent capacitance of the combination?",
+    "options": [
+      "$2\\ \\mu\\text{F}$",
+      "$6\\ \\mu\\text{F}$",
+      "$9\\ \\mu\\text{F}$",
+      "$18\\ \\mu\\text{F}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For capacitors in series, $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\frac{1}{C_3}$.",
+    "explanation": "For $n = 3$ identical capacitors of capacitance $C = 6\\ \\mu\\text{F}$ in series, $C_{\\text{eq}} = \\frac{C}{n} = \\frac{6}{3} = 2\\ \\mu\\text{F}$.",
+    "source": "NCERT Class 12 Physics — Electrostatic Potential and Capacitance"
+  },
+  {
+    "id": "cbse12_phy_mm_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of magnetic dipole moment ($m$)?",
+    "options": [
+      "$\\text{A m}^{-1}$",
+      "$\\text{A m}^2$",
+      "$\\text{T m}^2$",
+      "$\\text{Wb m}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For a current loop, magnetic dipole moment is $m = N I A$.",
+    "explanation": "Since $m = I A$ (current $\\times$ area), the SI unit of magnetic dipole moment is $\\text{A m}^2$ (which is equivalent to $\\text{J T}^{-1}$).",
+    "source": "NCERT Class 12 Physics — Magnetism and Matter"
+  }
+]

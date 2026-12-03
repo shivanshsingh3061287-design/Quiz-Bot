@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9_gm_ns_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The decimal expansion of $\\frac{7}{80}$ is terminating, whereas that of $\\frac{5}{21}$ is non-terminating repeating.\\nReason (R): A rational number $\\frac{p}{q}$ in lowest form ($q > 0$) has a terminating decimal expansion if and only if the prime factorisation of $q$ is of the form $2^m \\times 5^n$, where $m$ and $n$ are non-negative integers.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Factorise the denominators $80 = 2^4 \\times 5^1$ and $21 = 3 \\times 7$.",
+    "explanation": "Both $\\frac{7}{80}$ and $\\frac{5}{21}$ are in lowest form. Since $80 = 2^4 \\times 5^1$ has only $2$ and $5$ as prime factors, $\\frac{7}{80} = 0.0875$ terminates. Since $21 = 3 \\times 7$ has prime factors other than $2$ and $5$, $\\frac{5}{21}$ is non-terminating repeating. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Number Systems)"
+  },
+  {
+    "id": "cbse9_gm_pgr_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding convex polygons:\\nStatement I: The sum of all interior angles of a convex polygon with $n$ sides is $(n - 2) \\times 180^\\circ$.\\nStatement II: The sum of the exterior angles (one at each vertex, taken in order) of any convex polygon is always $360^\\circ$, regardless of the number of sides $n$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Triangulate an $n$-gon from one vertex into $(n - 2)$ triangles, and note that exterior angles complete one full turn.",
+    "explanation": "Both statements are true. Dividing an $n$-sided convex polygon from one vertex produces $(n - 2)$ triangles, giving interior angle sum $(n - 2) \\times 180^\\circ$. Meanwhile, walking around the perimeter turns through one exterior angle at each vertex for a total of $360^\\circ$.",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Polygons & Geometric Reasoning)"
+  },
+  {
+    "id": "cbse9_gm_poly_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Algebraic Identity / Theorem) with List II (Expanded / Equivalent Form):\\nList I:\\n(A) $(x + y + z)^2$\\n(B) $x^3 + y^3 + z^3 - 3xyz$\\n(C) Remainder when $p(x)$ is divided by $(x - a)$\\n(D) $(x - y)^3$\\n\\nList II:\\n(I) $(x + y + z)(x^2 + y^2 + z^2 - xy - yz - zx)$\\n(II) $x^3 - y^3 - 3xy(x - y)$\\n(III) $x^2 + y^2 + z^2 + 2xy + 2yz + 2zx$\\n(IV) $p(a)$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Remainder Theorem and standard cubic/trinomial identities.",
+    "explanation": "$(x + y + z)^2 = x^2 + y^2 + z^2 + 2xy + 2yz + 2zx$ (A-III); $x^3 + y^3 + z^3 - 3xyz = (x + y + z)(x^2 + y^2 + z^2 - xy - yz - zx)$ (B-I); by the Remainder Theorem, dividing $p(x)$ by $(x - a)$ leaves remainder $p(a)$ (C-IV); and $(x - y)^3 = x^3 - y^3 - 3xy(x - y)$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Polynomials)"
+  },
+  {
+    "id": "cbse9_gm_quad_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: In $\\triangle ABC$, points $D$, $E$, and $F$ are the mid-points of sides $AB$, $BC$, and $CA$, respectively. If the perimeter of $\\triangle ABC$ is $48\\text{ cm}$ and the area of $\\triangle ABC$ is $64\\text{ cm}^2$, what are the perimeter and area of $\\triangle DEF$?",
+    "options": [
+      "Perimeter $= 24\\text{ cm}$, Area $= 16\\text{ cm}^2$",
+      "Perimeter $= 24\\text{ cm}$, Area $= 32\\text{ cm}^2$",
+      "Perimeter $= 12\\text{ cm}$, Area $= 16\\text{ cm}^2$",
+      "Perimeter $= 16\\text{ cm}$, Area $= 8\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "By the Mid-point Theorem, each side of $\\triangle DEF$ is half the opposite side of $\\triangle ABC$, dividing $\\triangle ABC$ into $4$ congruent triangles.",
+    "explanation": "By the Mid-point Theorem, $DE = \\frac{1}{2}AC$, $EF = \\frac{1}{2}AB$, and $FD = \\frac{1}{2}BC$, so the perimeter of $\\triangle DEF$ is $\\frac{1}{2}(48) = 24\\text{ cm}$. Furthermore, the segments $DE, EF, FD$ divide $\\triangle ABC$ into four congruent triangles, so $\\text{Area}(\\triangle DEF) = \\frac{1}{4}\\text{Area}(\\triangle ABC) = \\frac{64}{4} = 16\\text{ cm}^2$.",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Quadrilaterals)"
+  },
+  {
+    "id": "cbse9_gm_stat_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): When constructing a histogram for grouped data with unequal class widths, the height of each rectangle is adjusted using frequency density rather than plotting raw frequency directly.\\nReason (R): In a histogram, the area of each rectangle—not merely its height—must be proportional to the corresponding class frequency.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that $\\text{Area} = \\text{Width} \\times \\text{Height} \\propto \\text{Frequency}$.",
+    "explanation": "Because the area of each bar in a histogram represents the class frequency, wider intervals would look disproportionately large if raw frequencies were used as heights. Scaling height as $\\frac{\\text{Frequency}}{\\text{Class width}} \\times \\text{min width}$ keeps bar areas proportional to frequencies. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Statistics)"
+  },
+  {
+    "id": "cbse9_gm_sav_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding a sphere:\\nStatement I: If the radius of a sphere is doubled, its surface area becomes $4$ times and its volume becomes $8$ times the original values.\\nStatement II: For a sphere of radius $r$, surface area $S = 4\\pi r^2$ (proportional to $r^2$) and volume $V = \\frac{4}{3}\\pi r^3$ (proportional to $r^3$).\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $r \\to 2r$ into $4\\pi r^2$ and $\\frac{4}{3}\\pi r^3$.",
+    "explanation": "Both statements are true. Replacing $r$ with $2r$ gives $S' = 4\\pi (2r)^2 = 4S$ and $V' = \\frac{4}{3}\\pi (2r)^3 = 8V$.",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Surface Areas and Volumes)"
+  },
+  {
+    "id": "cbse9_gm_tri_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Triangle Congruence Criterion / Theorem) with List II (Geometric Condition):\\nList I:\\n(A) `SAS` congruence rule\\n(B) `ASA` congruence rule\\n(C) `RHS` congruence rule\\n(D) Isosceles triangle theorem\\n\\nList II:\\n(I) Two angles and the included side of one triangle equal two angles and the included side of the other\\n(II) Angles opposite to equal sides of a triangle are equal\\n(III) Two sides and the included angle of one triangle equal two sides and the included angle of the other\\n(IV) In two right triangles, hypotenuse and one side are respectively equal",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Note the word 'included' in SAS and ASA, and 'hypotenuse' in RHS.",
+    "explanation": "SAS requires two sides and the included angle (A-III); ASA requires two angles and the included side (B-I); RHS applies to right triangles with equal hypotenuse and one leg (C-IV); and the isosceles triangle theorem states that angles opposite equal sides are equal (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Triangles)"
+  },
+  {
+    "id": "cbse9_hi_ap_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "निम्नलिखित गद्यांश को पढ़कर प्रश्न का उत्तर दीजिए:\\n\"डिजिटल युग ने सूचना तक पहुँच को अत्यंत सरल बना दिया है, किंतु सूचना की बाढ़ में सत्य और भ्रम के बीच अंतर कर पाना एक नई चुनौती है। बिना तथ्य-जाँच के किसी भी समाचार को साझा करना समाज में अविश्वास को बढ़ावा देता है। अतः वास्तविक डिजिटल साक्षरता केवल उपकरण चलाने की क्षमता नहीं, बल्कि विवेकपूर्ण विश्लेषण और उत्तरदायी संवाद की कला है।\"\\nगद्यांश के अनुसार लेखक ने 'वास्तविक डिजिटल साक्षरता' का मूल आधार किसे माना है?",
+    "options": [
+      "सूचनाओं की तथ्य-जाँच, विवेकपूर्ण विश्लेषण और उत्तरदायी संवाद को",
+      "अधिक से अधिक समाचारों को तीव्र गति से साझा करने को",
+      "केवल आधुनिक डिजिटल उपकरणों के तकनीकी संचालन को",
+      "सूचना के सभी स्रोतों पर आँख मूंदकर विश्वास करने को"
+    ],
+    "correctIndex": 0,
+    "hint": "गद्यांश के अंतिम वाक्य में 'केवल ... नहीं, बल्कि ...' पर ध्यान दें।",
+    "explanation": "गद्यांश स्पष्ट करता है कि डिजिटल साक्षरता केवल उपकरण चलाने तक सीमित नहीं है, बल्कि तथ्य-जाँच के साथ विवेकपूर्ण विश्लेषण और उत्तरदायी संवाद करना ही इसका मूल आधार है।",
+    "source": "PYQ-Pattern (CBSE Class 9 Hindi — अपठित गद्यांश)"
+  },
+  {
+    "id": "cbse9_hi_va_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "कथन (A): \"कनक कनक ते सौ गुनी, मादकता अधिकाय\" पंक्ति में यमक अलंकार है।\\nकारण (R): जहाँ एक ही शब्द की आवृत्ति एक से अधिक बार हो और प्रत्येक बार उसका अर्थ भिन्न हो (यहाँ पहले 'कनक' का अर्थ सोना तथा दूसरे का अर्थ धतूरा है), वहाँ यमक अलंकार होता है।",
+    "options": [
+      "कथन (A) और कारण (R) दोनों सत्य हैं, तथा कारण (R), कथन (A) की सही व्याख्या करता है।",
+      "कथन (A) और कारण (R) दोनों सत्य हैं, परंतु कारण (R), कथन (A) की सही व्याख्या नहीं करता है।",
+      "कथन (A) सत्य है, परंतु कारण (R) असत्य है।",
+      "कथन (A) असत्य है, परंतु कारण (R) सत्य है।"
+    ],
+    "correctIndex": 0,
+    "hint": "यमक और श्लेष अलंकार के अंतर को याद करें: यमक में शब्द की आवृत्ति भिन्न-भिन्न अर्थों में होती है।",
+    "explanation": "दोहे में 'कनक' शब्द दो बार प्रयुक्त हुआ है—पहली बार 'सोना' (स्वर्ण) के अर्थ में और दूसरी बार 'धतूरा' के अर्थ में। शब्द-आवृत्ति और भिन्न अर्थ होने के कारण यहाँ यमक अलंकार है। अतः (A) और (R) दोनों सत्य हैं और (R), (A) की सही व्याख्या करता है।",
+    "source": "PYQ-Pattern (CBSE Class 9 Hindi — अलंकार)"
+  },
+  {
+    "id": "cbse9_hi_gk_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "गद्य एवं काव्य खंड",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "नीचे दो कथन दिए गए हैं:\\nकथन I: संत कबीर की साखियाँ बाह्याडंबर, संकीर्णता और सांप्रदायिक भेदभाव का विरोध करते हुए सच्चे प्रेम, विनम्रता और आत्म-ज्ञान का संदेश देती हैं।\\nकथन II: रहीम के दोहे व्यावहारिक जीवन-विवेक, परोपकार और संबंधों की संवेदनशीलता को सहज दृष्टांतों के माध्यम से व्यक्त करते हैं।\\nउपर्युक्त कथनों के आलोक में सही विकल्प चुनिए:",
+    "options": [
+      "कथन I और कथन II दोनों सत्य हैं।",
+      "कथन I सत्य है, परंतु कथन II असत्य है।",
+      "कथन I असत्य है, परंतु कथन II सत्य है।",
+      "कथन I और कथन II दोनों असत्य हैं।"
+    ],
+    "correctIndex": 0,
+    "hint": "कबीर की साखियों और रहीम के नीतिपरक दोहों के मूल भाव का स्मरण करें।",
+    "explanation": "दोनों कथन सत्य हैं। कबीर के काव्य में पाखंड-विरोध और आत्मिक प्रेम की प्रधानता है, जबकि रहीम के दोहों में जीवन के व्यावहारिक अनुभव, परोपकार और मानवीय संबंधों की मर्यादा का सुंदर चित्रण मिलता है।",
+    "source": "PYQ-Pattern (CBSE Class 9 Hindi — गद्य एवं काव्य खंड)"
+  },
+  {
+    "id": "cbse9_hi_ups_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "व्याकरण — उपसर्ग, प्रत्यय एवं समास",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "सूची I (समस्तपद) का सूची II (समास के भेद) से मिलान कीजिए:\\nसूची I:\\n(A) नीलकमल\\n(B) चौराहा\\n(C) माता-पिता\\n(D) यथाशक्ति\\n\\nसूची II:\\n(I) द्विगु समास\\n(II) अव्ययीभाव समास\\n(III) कर्मधारय समास\\n(IV) द्वंद्व समास",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "विशेषण-विशेष्य = कर्मधारय, संख्यावाची पूर्वपद = द्विगु, दोनों पद प्रधान = द्वंद्व, अव्यय पूर्वपद = अव्ययीभाव।",
+    "explanation": "'नीलकमल' (नीला है जो कमल) में कर्मधारय समास (A-III), 'चौराहा' (चार राहों का समूह) में द्विगु समास (B-I), 'माता-पिता' (माता और पिता) में द्वंद्व समास (C-IV), तथा 'यथाशक्ति' (शक्ति के अनुसार) में अव्ययीभाव समास (D-II) है।",
+    "source": "PYQ-Pattern (CBSE Class 9 Hindi — समास)"
+  },
+  {
+    "id": "cbse9_kav_gvt_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Kaveri",
+    "chapter": "Grammar & Voice Transformation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case-Based Grammar Transformation: Read the active sentence carefully and choose the passive voice transformation that preserves its exact modal auxiliary, perfect aspect, and meaning:\\n\"The committee must have awarded the young scientist the national fellowship.\"",
+    "options": [
+      "The young scientist must have been awarded the national fellowship by the committee.",
+      "The young scientist must be awarded the national fellowship by the committee.",
+      "The young scientist had to be awarded the national fellowship by the committee.",
+      "The young scientist must have awarded the national fellowship by the committee."
+    ],
+    "correctIndex": 0,
+    "hint": "For a modal perfect (`must have + V3`), the passive structure is `must have been + V3`.",
+    "explanation": "In active voice, `must have awarded` uses the modal perfect (`must have + V3`). Its correct passive form is `must have been + V3` (`must have been awarded`), keeping the indirect object (`the young scientist`) as the grammatical subject and retaining `by the committee`.",
+    "source": "PYQ-Pattern (CBSE Class 9 English — Grammar & Voice Transformation)"
+  },
+  {
+    "id": "cbse9_kav_ppa_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Kaveri",
+    "chapter": "Prose & Poetry Analysis",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In literary analysis, a metaphor creates an implicit identification between two dissimilar things without using comparative words like *like* or *as*, whereas a simile makes the comparison explicit.\\nReason (R): Saying \"Time is a thief\" directly equates time with a thief (metaphor), while \"Time slips away like sand\" uses *like* to draw an explicit comparison (simile).",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Look for the presence or absence of explicit comparative markers (*like*, *as*).",
+    "explanation": "A simile explicitly compares two things using *like* or *as*, while a metaphor states that one thing *is* another. The examples in (R) directly illustrate and explain the distinction stated in (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 English — Prose & Poetry Analysis)"
+  },
+  {
+    "id": "cbse9_kav_rci_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Kaveri",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding critical reading:\\nStatement I: Distinguishing an author's *tone* (attitude toward the subject) from the *mood* (emotional atmosphere evoked in the reader) is essential for accurate literary inference.\\nStatement II: An author can adopt an objective, matter-of-fact tone while describing a tragic event, yet still evoke a sombre mood in the reader through carefully chosen factual details.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Tone belongs to the writer's voice; mood belongs to the reader's emotional experience.",
+    "explanation": "Both statements are true. Tone reflects the narrator's or author's attitude (e.g., restrained, clinical, ironic), whereas mood is the emotional response created in the audience—and a restrained, factual tone often intensifies a tragic or sombre mood.",
+    "source": "PYQ-Pattern (CBSE Class 9 English — Reading Comprehension & Inference)"
+  },
+  {
+    "id": "cbse9_kav_rs_13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Kaveri",
+    "chapter": "Reported Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Direct Speech Element) with List II (Reported Speech Transformation when the reporting verb is in the past tense):\\nList I:\\n(A) Present Continuous (`\"is writing\"`)\\n(B) Simple Past (`\"wrote\"`)\\n(C) `\"tomorrow\"`\\n(D) `\"may\"`\\n\\nList II:\\n(I) Past Perfect (`\"had written\"`)\\n(II) `\"might\"`\\n(III) Past Continuous (`\"was writing\"`)\\n(IV) `\"the next day\"`",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply standard tense backshift and time-adverbial shifts in indirect speech.",
+    "explanation": "When the reporting verb is in the past tense, Present Continuous backshifts to Past Continuous (A-III), Simple Past backshifts to Past Perfect (B-I), `tomorrow` changes to `the next day` (C-IV), and `may` changes to `might` (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 English — Reported Speech)"
+  }
+]

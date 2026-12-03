@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_math_mat_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If a square matrix $A$ is both symmetric and skew-symmetric, then $A$ is necessarily:",
+    "options": [
+      "A diagonal matrix with non-zero entries",
+      "A zero (null) matrix",
+      "An identity matrix",
+      "A scalar matrix with unit determinant"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $A^T = A$ and $A^T = -A$ simultaneously.",
+    "explanation": "Since $A$ is symmetric, $A^T = A$. Since $A$ is skew-symmetric, $A^T = -A$. Therefore, $A = -A \\implies 2A = O \\implies A = O$, a zero matrix.",
+    "source": "NCERT Class 12 Mathematics — Matrices"
+  },
+  {
+    "id": "cbse12_math_prob_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If $A$ and $B$ are two independent events with $P(A) = 0.4$ and $P(B) = 0.5$, what is $P(A \\cap B)$?",
+    "options": [
+      "$0.10$",
+      "$0.20$",
+      "$0.45$",
+      "$0.90$"
+    ],
+    "correctIndex": 1,
+    "hint": "For independent events, $P(A \\cap B) = P(A) \\cdot P(B)$.",
+    "explanation": "Since $A$ and $B$ are independent, $P(A \\cap B) = P(A) \\cdot P(B) = 0.4 \\times 0.5 = 0.20$.",
+    "source": "NCERT Class 12 Mathematics — Probability"
+  },
+  {
+    "id": "cbse12_math_rf_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Let the function $f : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = 3x + 2$. Which of the following correctly describes $f$?",
+    "options": [
+      "One-one but not onto",
+      "Onto but not one-one",
+      "Both one-one and onto (bijective)",
+      "Neither one-one nor onto"
+    ],
+    "correctIndex": 2,
+    "hint": "Check if $f(x_1) = f(x_2) \\implies x_1 = x_2$ and whether every $y \\in \\mathbb{R}$ has a pre-image $x = \\frac{y-2}{3}$.",
+    "explanation": "If $3x_1 + 2 = 3x_2 + 2$, then $x_1 = x_2$, so $f$ is one-one. For every $y \\in \\mathbb{R}$, $x = \\frac{y - 2}{3} \\in \\mathbb{R}$ satisfies $f(x) = y$, so $f$ is onto. Thus $f$ is bijective.",
+    "source": "NCERT Class 12 Mathematics — Relations and Functions"
+  },
+  {
+    "id": "cbse12_math_3dg_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "If a line makes angles $90^\\circ$, $135^\\circ$, and $45^\\circ$ with the positive $x$-, $y$-, and $z$-axes respectively, what are its direction cosines?",
+    "options": [
+      "$\\left(0, \\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$",
+      "$\\left(0, -\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$",
+      "$\\left(1, -\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$",
+      "$\\left(0, -\\frac{1}{2}, \\frac{\\sqrt{3}}{2}\\right)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Direction cosines are $(\\cos\\alpha, \\cos\\beta, \\cos\\gamma)$.",
+    "explanation": "The direction cosines are $l = \\cos 90^\\circ = 0$, $m = \\cos 135^\\circ = -\\frac{1}{\\sqrt{2}}$, and $n = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$.",
+    "source": "NCERT Class 12 Mathematics — Three Dimensional Geometry"
+  },
+  {
+    "id": "cbse12_math_va_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the acute angle $\\theta$ between two non-zero vectors $\\vec{a}$ and $\\vec{b}$ if $|\\vec{a} \\cdot \\vec{b}| = |\\vec{a} \\times \\vec{b}|$?",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $|\\vec{a} \\cdot \\vec{b}| = |\\vec{a}||\\vec{b}|\\cos\\theta$ and $|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}|\\sin\\theta$ for acute $\\theta$.",
+    "explanation": "For $0 < \\theta < \\frac{\\pi}{2}$, $|\\vec{a}||\\vec{b}|\\cos\\theta = |\\vec{a}||\\vec{b}|\\sin\\theta \\implies \\tan\\theta = 1 \\implies \\theta = \\frac{\\pi}{4}$.",
+    "source": "NCERT Class 12 Mathematics — Vector Algebra"
+  },
+  {
+    "id": "cbse12_phy_ac_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the power factor ($\\cos\\phi$) of a purely inductive AC circuit?",
+    "options": [
+      "$0$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$0.5$",
+      "$1$"
+    ],
+    "correctIndex": 0,
+    "hint": "In a pure inductor, voltage leads current by a phase angle of $\\frac{\\pi}{2}$.",
+    "explanation": "In a purely inductive AC circuit, the phase difference between voltage and current is $\\phi = \\frac{\\pi}{2}$, so the power factor is $\\cos\\phi = \\cos\\frac{\\pi}{2} = 0$.",
+    "source": "NCERT Class 12 Physics — Alternating Current"
+  },
+  {
+    "id": "cbse12_phy_atm_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "According to the Bohr model of the hydrogen atom, what is the energy of an electron in the first excited state ($n = 2$)?",
+    "options": [
+      "$-13.6\\text{ eV}$",
+      "$-6.8\\text{ eV}$",
+      "$-3.4\\text{ eV}$",
+      "$-1.51\\text{ eV}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ with $n = 2$.",
+    "explanation": "For $n = 2$, $E_2 = -\\frac{13.6}{2^2}\\text{ eV} = -\\frac{13.6}{4}\\text{ eV} = -3.4\\text{ eV}$.",
+    "source": "NCERT Class 12 Physics — Atoms"
+  },
+  {
+    "id": "cbse12_phy_ce_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Kirchhoff's first rule (junction rule) is a direct consequence of the law of conservation of:",
+    "options": [
+      "Energy",
+      "Electric charge",
+      "Linear momentum",
+      "Angular momentum"
+    ],
+    "correctIndex": 1,
+    "hint": "No charge accumulates at a steady-state circuit junction.",
+    "explanation": "Kirchhoff's junction rule states that the sum of currents entering a junction equals the sum of currents leaving it, which follows directly from conservation of electric charge.",
+    "source": "NCERT Class 12 Physics — Current Electricity"
+  },
+  {
+    "id": "cbse12_phy_dnrm_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In the photoelectric effect (above the threshold frequency), the maximum kinetic energy of emitted photoelectrons increases linearly with the:",
+    "options": [
+      "Intensity of incident light",
+      "Frequency of incident radiation",
+      "Wavelength of incident radiation",
+      "Area of the photosensitive plate"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall Einstein's photoelectric equation: $K_{\\max} = h\\nu - \\phi_0$.",
+    "explanation": "According to Einstein's photoelectric equation $K_{\\max} = h\\nu - \\phi_0$, the maximum kinetic energy of photoelectrons depends linearly on the frequency $\\nu$ of the incident radiation and is independent of intensity.",
+    "source": "NCERT Class 12 Physics — Dual Nature of Radiation and Matter"
+  },
+  {
+    "id": "cbse12_phy_ecf_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the SI unit of electric flux?",
+    "options": [
+      "$\\text{N C}^{-1}$",
+      "$\\text{N m}^2\\text{ C}^{-1}$",
+      "$\\text{N m C}^{-1}$",
+      "$\\text{J C}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Electric flux is $\\Phi_E = E A \\cos\\theta$.",
+    "explanation": "Since electric field $E$ has SI unit $\\text{N C}^{-1}$ and area $A$ has unit $\\text{m}^2$, electric flux $\\Phi_E = \\vec{E}\\cdot\\Delta\\vec{S}$ has SI unit $\\text{N m}^2\\text{ C}^{-1}$ (or $\\text{V m}$).",
+    "source": "NCERT Class 12 Physics — Electric Charges and Fields"
+  },
+  {
+    "id": "cbse12_phy_emi_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Lenz's law concerning the polarity of induced emf is a direct consequence of the law of conservation of:",
+    "options": [
+      "Charge",
+      "Mass",
+      "Energy",
+      "Momentum"
+    ],
+    "correctIndex": 2,
+    "hint": "Mechanical work must be done against the opposing magnetic force to generate electrical energy.",
+    "explanation": "Lenz's law states that the induced current opposes the change in magnetic flux that produces it, ensuring mechanical work is converted into electrical energy in accordance with conservation of energy.",
+    "source": "NCERT Class 12 Physics — Electromagnetic Induction"
+  },
+  {
+    "id": "cbse12_phy_emw_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which region of the electromagnetic spectrum is used in radar systems for aircraft navigation due to its short wavelengths?",
+    "options": [
+      "Radio waves",
+      "Microwaves",
+      "Infrared waves",
+      "Ultraviolet rays"
+    ],
+    "correctIndex": 1,
+    "hint": "These waves have wavelengths typically in the millimetre-to-centimetre range and can be formed into narrow beams.",
+    "explanation": "Microwaves, due to their short wavelengths (a few millimetres to centimetres), are suitable for radar systems used in aircraft navigation and speed guns.",
+    "source": "NCERT Class 12 Physics — Electromagnetic Waves"
+  },
+  {
+    "id": "cbse12_phy_epc_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the work done in moving a test charge $q$ between any two points on an equipotential surface?",
+    "options": [
+      "Positive and proportional to $q$",
+      "Negative and proportional to $q$",
+      "Zero",
+      "Dependent on the path taken"
+    ],
+    "correctIndex": 2,
+    "hint": "Every point on an equipotential surface has the same electric potential ($\\Delta V = 0$).",
+    "explanation": "Work done is $W = q(V_B - V_A)$. On an equipotential surface, $V_A = V_B$, so $W = 0$.",
+    "source": "NCERT Class 12 Physics — Electrostatic Potential and Capacitance"
+  },
+  {
+    "id": "cbse12_phy_mm_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which class of magnetic materials has a small, negative magnetic susceptibility ($\\chi < 0$) and is weakly repelled by a magnet?",
+    "options": [
+      "Paramagnetic",
+      "Ferromagnetic",
+      "Diamagnetic",
+      "Ferrimagnetic"
+    ],
+    "correctIndex": 2,
+    "hint": "Examples include bismuth, copper, water, and superconductors.",
+    "explanation": "Diamagnetic materials have a small negative magnetic susceptibility ($-1 \\le \\chi < 0$) and tend to move from stronger to weaker parts of an external magnetic field.",
+    "source": "NCERT Class 12 Physics — Magnetism and Matter"
+  },
+  {
+    "id": "cbse12_phy_mcm_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "How is a moving-coil galvanometer converted into an ammeter of a desired range?",
+    "options": [
+      "By connecting a high resistance in series with the galvanometer",
+      "By connecting a low resistance (shunt) in parallel with the galvanometer",
+      "By connecting a high resistance in parallel with the galvanometer",
+      "By connecting a low resistance in series with the galvanometer"
+    ],
+    "correctIndex": 1,
+    "hint": "An ideal ammeter should have very low resistance so it does not alter the circuit current.",
+    "explanation": "A moving-coil galvanometer is converted into an ammeter by connecting a small resistance (called a shunt) in parallel with the galvanometer coil.",
+    "source": "NCERT Class 12 Physics — Moving Charges and Magnetism"
+  }
+]

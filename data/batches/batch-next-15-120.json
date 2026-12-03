@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_chem_sol_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which law states that at a constant temperature, the solubility of a gas in a liquid is directly proportional to the partial pressure of the gas present above the surface of the liquid?",
+    "options": [
+      "Raoult's law",
+      "Henry's law",
+      "Dalton's law",
+      "Boyle's law"
+    ],
+    "correctIndex": 1,
+    "hint": "It is expressed as $p = K_H x$, where $x$ is the mole fraction of the gas in solution.",
+    "explanation": "Henry's law states that the partial pressure of a gas in the vapour phase ($p$) is proportional to the mole fraction ($x$) of the gas in the solution: $p = K_H x$.",
+    "source": "NCERT Class 12 Chemistry — Solutions"
+  },
+  {
+    "id": "cbse12_chem_df_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following $3d$-series elements shows only a single non-zero oxidation state ($+2$) in its stable compounds?",
+    "options": [
+      "Vanadium ($\\text{V}$)",
+      "Manganese ($\\text{Mn}$)",
+      "Zinc ($\\text{Zn}$)",
+      "Chromium ($\\text{Cr}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "This element has a completely filled $3d^{10} 4s^2$ configuration in the ground state.",
+    "explanation": "Zinc ($3d^{10} 4s^2$) loses only its two $4s$ electrons to form $\\text{Zn}^{2+}$ ($3d^{10}$); its filled $3d^{10}$ subshell is very stable and does not participate in bonding.",
+    "source": "NCERT Class 12 Chemistry — The d- and f-Block Elements"
+  },
+  {
+    "id": "cbse12_cs_dsn_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In computer networking, which topology connects every communicating device directly to a central hub or switch?",
+    "options": [
+      "Bus topology",
+      "Ring topology",
+      "Star topology",
+      "Mesh topology"
+    ],
+    "correctIndex": 2,
+    "hint": "All data traffic passes through the central node, resembling rays from a star.",
+    "explanation": "In a star topology, each node is connected by a dedicated point-to-point link to a central hub or switch.",
+    "source": "NCERT Class 12 Computer Science — Computer Networks"
+  },
+  {
+    "id": "cbse12_cs_dms_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In a relational database table, what is the chosen candidate key that uniquely identifies each row (tuple) and cannot contain `NULL` values called?",
+    "options": [
+      "Foreign key",
+      "Primary key",
+      "Alternate key",
+      "Composite attribute"
+    ],
+    "correctIndex": 1,
+    "hint": "Every relation can have only one such designated key.",
+    "explanation": "A Primary key is the attribute (or minimal set of attributes) selected from the candidate keys to uniquely identify each tuple in a relation; it cannot be `NULL`.",
+    "source": "NCERT Class 12 Computer Science — Database Concepts"
+  },
+  {
+    "id": "cbse12_cs_efh_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In Python exception handling, which clause inside a `try` statement is guaranteed to execute whether an exception occurs or not?",
+    "options": [
+      "`except`",
+      "`else`",
+      "`finally`",
+      "`raise`"
+    ],
+    "correctIndex": 2,
+    "hint": "It is commonly used for cleanup actions such as closing open files.",
+    "explanation": "The `finally` block in Python always executes after the `try` (and any matching `except` or `else`) block completes, regardless of whether an exception was raised.",
+    "source": "NCERT Class 12 Computer Science — Exception Handling in Python"
+  },
+  {
+    "id": "cbse12_eng_fpp_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In Pablo Neruda's poem *Keeping Quiet*, what does the poet urge humanity to do while he counts up to twelve?",
+    "options": [
+      "Declare war on neighbouring nations",
+      "Keep still, stop speaking in any language, and introspect quietly",
+      "Work twice as fast to increase industrial output",
+      "Travel around the world in silence"
+    ],
+    "correctIndex": 1,
+    "hint": "He calls for an 'exotic moment' without rush or engines.",
+    "explanation": "Neruda asks everyone to pause all frantic activity, remain still and silent for a brief moment, and engage in quiet self-introspection to foster peace and mutual understanding.",
+    "source": "NCERT Class 12 Flamingo — Keeping Quiet"
+  },
+  {
+    "id": "cbse12_eng_rccw_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In a standard CBSE Class 12 Job Application, where should the applicant's Bio-Data (Resume/CV) be placed?",
+    "options": [
+      "Before the sender's address at the top of the letter",
+      "Inside the subject line",
+      "As a clearly titled enclosure/attachment after the covering letter",
+      "Between the salutation and the opening paragraph"
+    ],
+    "correctIndex": 2,
+    "hint": "A job application has two parts: the covering letter and the bio-data.",
+    "explanation": "A formal job application consists of a concise covering letter followed by the Bio-Data (containing personal details, qualifications, experience, and references) attached at the end.",
+    "source": "CBSE Class 12 English Core — Creative Writing Skills (Job Application)"
+  },
+  {
+    "id": "cbse12_eng_vis_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In Kalki's satirical story *The Tiger King*, what was the Chief Astrologer's final warning to the Maharaja of Pratibandapuram?",
+    "options": [
+      "He would never become king.",
+      "He might kill ninety-nine tigers, but he must be very careful with the hundredth tiger.",
+      "He would be defeated in battle by a British officer.",
+      "He would die before turning twenty years old."
+    ],
+    "correctIndex": 1,
+    "hint": "The Maharaja vowed to attend to all other matters only after killing $100$ tigers.",
+    "explanation": "The Chief Astrologer predicted that the Maharaja's death would come from a tiger—specifically warning him to beware of the hundredth tiger.",
+    "source": "NCERT Class 12 Vistas — The Tiger King"
+  },
+  {
+    "id": "cbse12_math_ad_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "The radius of a circle is increasing uniformly at the rate of $3\\text{ cm s}^{-1}$. At what rate is the area of the circle increasing when its radius is $10\\text{ cm}$?",
+    "options": [
+      "$30\\pi\\text{ cm}^2\\text{ s}^{-1}$",
+      "$60\\pi\\text{ cm}^2\\text{ s}^{-1}$",
+      "$100\\pi\\text{ cm}^2\\text{ s}^{-1}$",
+      "$20\\pi\\text{ cm}^2\\text{ s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Differentiate $A = \\pi r^2$ with respect to $t$: $\\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt}$.",
+    "explanation": "Given $\\frac{dr}{dt} = 3\\text{ cm s}^{-1}$ and $r = 10\\text{ cm}$, $\\frac{dA}{dt} = 2\\pi r \\frac{dr}{dt} = 2\\pi(10)(3) = 60\\pi\\text{ cm}^2\\text{ s}^{-1}$.",
+    "source": "NCERT Class 12 Mathematics — Application of Derivatives"
+  },
+  {
+    "id": "cbse12_math_ai_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the total area enclosed by the circle $x^2 + y^2 = 4$?",
+    "options": [
+      "$2\\pi$ sq. units",
+      "$4\\pi$ sq. units",
+      "$8\\pi$ sq. units",
+      "$16\\pi$ sq. units"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare with $x^2 + y^2 = r^2$ to find the radius $r$.",
+    "explanation": "The circle $x^2 + y^2 = 2^2$ has radius $r = 2$. Using integration (or $\\pi r^2$), the enclosed area is $4\\int_0^2 \\sqrt{4 - x^2}\\,dx = 4\\pi$ sq. units.",
+    "source": "NCERT Class 12 Mathematics — Application of Integrals"
+  },
+  {
+    "id": "cbse12_math_cd_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is $\\frac{d}{dx}\\left(e^{\\tan x}\\right)$?",
+    "options": [
+      "$e^{\\sec^2 x}$",
+      "$e^{\\tan x}\\sec^2 x$",
+      "$e^{\\tan x}\\cot x$",
+      "$\\tan x\\,e^{\\tan x - 1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the chain rule: $\\frac{d}{dx}(e^u) = e^u \\frac{du}{dx}$.",
+    "explanation": "By the chain rule, $\\frac{d}{dx}(e^{\\tan x}) = e^{\\tan x} \\cdot \\frac{d}{dx}(\\tan x) = e^{\\tan x}\\sec^2 x$.",
+    "source": "NCERT Class 12 Mathematics — Continuity and Differentiability"
+  },
+  {
+    "id": "cbse12_math_det_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "For what value of $x$ is the matrix $A = \\begin{pmatrix} 2 & 4 \\\\ 3 & x \\end{pmatrix}$ singular?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$12$"
+    ],
+    "correctIndex": 2,
+    "hint": "A square matrix is singular when its determinant is zero.",
+    "explanation": "Setting $|A| = 0$ gives $2x - (4)(3) = 0 \\implies 2x = 12 \\implies x = 6$.",
+    "source": "NCERT Class 12 Mathematics — Determinants"
+  },
+  {
+    "id": "cbse12_math_de_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the general solution of the differential equation $\\frac{dy}{dx} = e^{x - y}$?",
+    "options": [
+      "$e^y = e^x + C$",
+      "$e^{-y} = e^x + C$",
+      "$e^y = -e^x + C$",
+      "$y = x + C$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $e^{x - y} = \\frac{e^x}{e^y}$ and separate the variables.",
+    "explanation": "Separating variables gives $e^y\\,dy = e^x\\,dx$. Integrating both sides yields $\\int e^y\\,dy = \\int e^x\\,dx \\implies e^y = e^x + C$.",
+    "source": "NCERT Class 12 Mathematics — Differential Equations"
+  },
+  {
+    "id": "cbse12_math_int_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Evaluate $\\int_0^1 \\frac{dx}{1 + x^2}$.",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$"
+    ],
+    "correctIndex": 1,
+    "hint": "The antiderivative of $\\frac{1}{1 + x^2}$ is $\\tan^{-1} x$.",
+    "explanation": "$\\int_0^1 \\frac{dx}{1 + x^2} = \\big[\\tan^{-1} x\\big]_0^1 = \\tan^{-1}(1) - \\tan^{-1}(0) = \\frac{\\pi}{4} - 0 = \\frac{\\pi}{4}$.",
+    "source": "NCERT Class 12 Mathematics — Integrals"
+  },
+  {
+    "id": "cbse12_math_itf_06",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the principal value of $\\cos^{-1}\\left(-\\frac{1}{2}\\right)$?",
+    "options": [
+      "$-\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{5\\pi}{6}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The principal value branch of $\\cos^{-1} x$ is $[0, \\pi]$, and $\\cos^{-1}(-x) = \\pi - \\cos^{-1} x$.",
+    "explanation": "$\\cos^{-1}\\left(-\\frac{1}{2}\\right) = \\pi - \\cos^{-1}\\left(\\frac{1}{2}\\right) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3} \\in [0, \\pi]$.",
+    "source": "NCERT Class 12 Mathematics — Inverse Trigonometric Functions"
+  }
+]

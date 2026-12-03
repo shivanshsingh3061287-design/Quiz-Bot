@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jm-math-md-329-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Find the value of $\\lambda$ for which the system of linear equations $x + y + z = 6$, $x + 2y + 3z = 10$, and $x + 2y + \\lambda z = 12$ has **no solution**.",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "correctIndex": 2,
+    "hint": "Subtract the second equation from the third equation and check when the system becomes inconsistent.",
+    "explanation": "Subtracting $x + 2y + 3z = 10$ from $x + 2y + \\lambda z = 12$ gives $(\\lambda - 3)z = 2$.\\nWhen $\\lambda = 3$, this reduces to $0 \\cdot z = 2$, which is impossible (and $\\det(A) = \\lambda - 3 = 0$ while $\\Delta_z \\ne 0$). Hence the system has no solution for $\\lambda = 3$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-pc-329-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "**Assertion (A):** The number of non-negative integral solutions of the equation $x_1 + x_2 + x_3 + x_4 = 10$ is $286$.\\n**Reason (R):** By the stars-and-bars method, the number of non-negative integral solutions of $x_1 + x_2 + \\cdots + x_r = n$ is $\\binom{n + r - 1}{r - 1}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $\\binom{10 + 4 - 1}{4 - 1} = \\binom{13}{3}$.",
+    "explanation": "With $n = 10$ and $r = 4$, the number of non-negative integral solutions is $\\binom{10 + 4 - 1}{4 - 1} = \\binom{13}{3} = \\frac{13 \\times 12 \\times 11}{6} = 286$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-qeb-329-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Find the number of integral values of $k$ for which the parabola $y = x^2 - 2(k - 1)x + (k + 5)$ lies strictly above the $x$-axis for all $x \\in \\mathbb{R}$.",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "correctIndex": 2,
+    "hint": "Since the leading coefficient $a = 1 > 0$, $y > 0$ for all $x \\in \\mathbb{R}$ iff the discriminant $D < 0$.",
+    "explanation": "Requiring $D < 0$:\\n$4(k - 1)^2 - 4(k + 5) < 0 \\Rightarrow k^2 - 2k + 1 - k - 5 < 0 \\Rightarrow k^2 - 3k - 4 < 0 \\Rightarrow (k - 4)(k + 1) < 0$.\\nThus $k \\in (-1, 4)$, which contains $4$ integers: $0, 1, 2, 3$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-ss-329-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "An infinite geometric progression has first term $a = 1$, and each term is equal to the sum of all the terms that follow it. Find its common ratio $r$ and sum to infinity $S_\\infty$.",
+    "options": [
+      "$r = \\frac{1}{2},\\ S_\\infty = 2$",
+      "$r = \\frac{1}{3},\\ S_\\infty = \\frac{3}{2}$",
+      "$r = \\frac{2}{3},\\ S_\\infty = 3$",
+      "$r = \\frac{1}{4},\\ S_\\infty = \\frac{4}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $a = ar + ar^2 + ar^3 + \\cdots = \\frac{ar}{1 - r}$.",
+    "explanation": "From $a = \\frac{ar}{1 - r}$ (with $a = 1$ and $|r| < 1$), we get $1 - r = r \\Rightarrow r = \\frac{1}{2}$.\\nTherefore, $S_\\infty = \\frac{a}{1 - r} = \\frac{1}{1 - 1/2} = 2$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-srf-329-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** The relation $R = \\{(a, b) \\in \\mathbb{Z} \\times \\mathbb{Z} : a - b \\text{ is divisible by } 5\\}$ is an equivalence relation on $\\mathbb{Z}$.\\n**Reason (R):** $R$ is reflexive ($5 \\mid (a - a)$), symmetric ($5 \\mid (a - b) \\Rightarrow 5 \\mid (b - a)$), and transitive ($5 \\mid (a - b)$ and $5 \\mid (b - c) \\Rightarrow 5 \\mid (a - c)$).",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the three defining properties of an equivalence relation.",
+    "explanation": "Since congruence modulo $5$ satisfies reflexivity, symmetry, and transitivity on $\\mathbb{Z}$, it is an equivalence relation. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-sp-329-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "The mean and variance of $5$ observations are $4.4$ and $8.24$ respectively. If three of the observations are $1, 2,$ and $6$, find the remaining two observations.",
+    "options": [
+      "$4$ and $9$",
+      "$5$ and $8$",
+      "$6$ and $7$",
+      "$3$ and $10$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\bar{x} = \\frac{\\sum x_i}{5}$ to find $x + y$ and $\\sigma^2 = \\frac{\\sum x_i^2}{5} - \\bar{x}^2$ to find $x^2 + y^2$.",
+    "explanation": "Let the remaining two observations be $x$ and $y$.\\nMean: $\\frac{1 + 2 + 6 + x + y}{5} = 4.4 \\Rightarrow x + y = 22 - 9 = 13$.\\nVariance: $\\frac{1^2 + 2^2 + 6^2 + x^2 + y^2}{5} - (4.4)^2 = 8.24 \\Rightarrow \\frac{41 + x^2 + y^2}{5} = 27.6 \\Rightarrow x^2 + y^2 = 97$.\\nThen $2xy = (x+y)^2 - (x^2+y^2) = 169 - 97 = 72 \\Rightarrow xy = 36$.\\nSolving $t^2 - 13t + 36 = 0$ gives $4$ and $9$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-3d-329-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "**Assertion (A):** The shortest distance between the parallel lines $\\vec{r} = (\\hat{i} + 2\\hat{j}) + \\lambda(2\\hat{i} - \\hat{j} + 2\\hat{k})$ and $\\vec{r} = (2\\hat{i} + \\hat{j} + 2\\hat{k}) + \\mu(2\\hat{i} - \\hat{j} + 2\\hat{k})$ is $\\frac{\\sqrt{5}}{3}$.\\n**Reason (R):** The shortest distance between two parallel lines $\\vec{r} = \\vec{a}_1 + \\lambda\\vec{b}$ and $\\vec{r} = \\vec{a}_2 + \\mu\\vec{b}$ is $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\times \\vec{b}|}{|\\vec{b}|}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $(\\vec{a}_2 - \\vec{a}_1) \\times \\vec{b} = (1, -1, 2) \\times (2, -1, 2)$.",
+    "explanation": "$\\vec{a}_2 - \\vec{a}_1 = \\hat{i} - \\hat{j} + 2\\hat{k}$ and $\\vec{b} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$ ($|\\vec{b}| = 3$).\\n$(\\vec{a}_2 - \\vec{a}_1) \\times \\vec{b} = \\det\\begin{pmatrix}\\hat{i} & \\hat{j} & \\hat{k}\\\\1 & -1 & 2\\\\2 & -1 & 2\\end{pmatrix} = 2\\hat{j} + \\hat{k}$, of magnitude $\\sqrt{5}$.\\nHence $d = \\frac{\\sqrt{5}}{3}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-trig-329-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "If $A$ and $B$ are acute angles such that $\\sin A = \\frac{3}{5}$ and $\\cos B = \\frac{5}{13}$, find the exact value of $\\sin(A + B)$.",
+    "options": [
+      "$\\frac{63}{65}$",
+      "$\\frac{33}{65}$",
+      "$\\frac{56}{65}$",
+      "$\\frac{16}{65}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $\\cos A = \\frac{4}{5}$ and $\\sin B = \\frac{12}{13}$, then use $\\sin(A + B) = \\sin A\\cos B + \\cos A\\sin B$.",
+    "explanation": "Since $A, B \\in (0, \\frac{\\pi}{2})$, $\\cos A = \\frac{4}{5}$ and $\\sin B = \\frac{12}{13}$.\\n$$\\sin(A + B) = \\sin A\\cos B + \\cos A\\sin B = \\frac{3}{5}\\cdot\\frac{5}{13} + \\frac{4}{5}\\cdot\\frac{12}{13} = \\frac{15 + 48}{65} = \\frac{63}{65}.$$",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-math-vec-329-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** For any two vectors $\\vec{a}$ and $\\vec{b}$, $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$.\\n**Reason (R):** Expanding in terms of the angle $\\theta$ between $\\vec{a}$ and $\\vec{b}$ gives $|\\vec{a}|^2 |\\vec{b}|^2(\\sin^2\\theta + \\cos^2\\theta) = |\\vec{a}|^2 |\\vec{b}|^2$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Lagrange's vector identity using $|\\vec{a}\\times\\vec{b}| = |\\vec{a}||\\vec{b}|\\sin\\theta$ and $\\vec{a}\\cdot\\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta$.",
+    "explanation": "Using $\\sin^2\\theta + \\cos^2\\theta = 1$, $|\\vec{a}\\times\\vec{b}|^2 + (\\vec{a}\\cdot\\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-ce-329-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In a balanced Wheatstone bridge, no current flows through the galvanometer, and interchanging the battery and the galvanometer preserves the balance condition.\\n**Statement-II:** A metre bridge operates on the principle of a balanced Wheatstone bridge, and to minimise percentage error in determining an unknown resistance, the null point is preferably kept near the middle ($50\\text{ cm}$) of the wire.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $\\frac{R_1}{R_2} = \\frac{R_3}{R_4} \\Leftrightarrow \\frac{R_1}{R_3} = \\frac{R_2}{R_4}$ and error propagation in $X = R\\frac{l}{100-l}$.",
+    "explanation": "Swapping cell and galvanometer transforms $\\frac{P}{Q} = \\frac{R}{S}$ into $\\frac{P}{R} = \\frac{Q}{S}$, leaving balance intact (Statement-I is true). In a metre bridge, $\\frac{\\Delta X}{X}$ is minimised when $l = 50\\text{ cm}$, where end-resistance effects are also minimised (Statement-II is true).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-dnan-329-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** The binding energy per nucleon reaches a maximum ($\\approx 8.75\\text{ MeV}$) near mass number $A = 56$ ($^{56}\\text{Fe}$) and is lower for both very light nuclei ($A < 20$) and very heavy nuclei ($A > 170$).\\n**Statement-II:** Both nuclear fission of heavy nuclei and nuclear fusion of light nuclei release energy because the product nuclei possess a higher binding energy per nucleon than the initial nuclei.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the binding energy per nucleon curve vs mass number $A$.",
+    "explanation": "Both statements accurately describe the binding energy per nucleon curve: iron-56 sits near the peak stability ($\\approx 8.75\\text{ MeV/nucleon}$), so moving towards intermediate $A$ via fission of heavy nuclei or fusion of light nuclei increases total binding energy and releases energy.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-emw-329-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** An oscillating (accelerated) electric charge radiates electromagnetic waves of the same frequency as its oscillation.\\n**Reason (R):** An accelerating charge produces a time-varying magnetic field, which induces a time-varying electric field, and these mutually perpendicular oscillating fields sustain each other as a self-propagating wave in space.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect Faraday's law and Maxwell's displacement current to the radiation of EM waves by accelerated charges.",
+    "explanation": "Stationary or uniformly moving charges do not radiate EM waves; an accelerating charge creates coupled time-varying $\\vec{E}$ and $\\vec{B}$ fields that propagate outward at speed $c$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-ed-329-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "In a Zener diode voltage regulator circuit, a $6\\text{ V}$ Zener diode is connected in parallel with a load resistor $R_L = 1\\text{ k}\\Omega$, and the combination is fed from a $10\\text{ V}$ unregulated DC source through a series resistor $R_s = 200\\ \\Omega$. Calculate the load current $I_L$ and the Zener current $I_Z$.",
+    "options": [
+      "$I_L = 6\\text{ mA},\\ I_Z = 14\\text{ mA}$",
+      "$I_L = 10\\text{ mA},\\ I_Z = 10\\text{ mA}$",
+      "$I_L = 6\\text{ mA},\\ I_Z = 20\\text{ mA}$",
+      "$I_L = 14\\text{ mA},\\ I_Z = 6\\text{ mA}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $I_s = \\frac{V_{\\text{in}} - V_Z}{R_s}$, $I_L = \\frac{V_Z}{R_L}$, and $I_Z = I_s - I_L$.",
+    "explanation": "Current through $R_s$: $I_s = \\frac{10 - 6}{200} = 0.020\\text{ A} = 20\\text{ mA}$.\\nLoad current: $I_L = \\frac{6\\text{ V}}{1000\\ \\Omega} = 6\\text{ mA}$.\\nZener current: $I_Z = I_s - I_L = 20 - 6 = 14\\text{ mA}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-elec-329-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Charge configuration) with List-II (Electric field magnitude $E$ at distance $r$):\\n\\n**List-I**\\n(P) Point charge $q$\\n(Q) Infinite uniformly charged straight wire (linear charge density $\\lambda$)\\n(R) Infinite uniformly charged plane sheet (surface charge density $\\sigma$)\\n(S) Inside a uniformly charged spherical shell ($r < R$)\\n\\n**List-II**\\n(1) $\\frac{\\sigma}{2\\varepsilon_0}$\\n(2) $0$\\n(3) $\\frac{q}{4\\pi\\varepsilon_0 r^2}$\\n(4) $\\frac{\\lambda}{2\\pi\\varepsilon_0 r}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the standard Gauss's law electric field formulas.",
+    "explanation": "(P) Point charge $\\rightarrow$ $\\frac{q}{4\\pi\\varepsilon_0 r^2}$ (3).\\n(Q) Infinite line charge $\\rightarrow$ $\\frac{\\lambda}{2\\pi\\varepsilon_0 r}$ (4).\\n(R) Infinite plane sheet $\\rightarrow$ $\\frac{\\sigma}{2\\varepsilon_0}$ (1).\\n(S) Inside spherical shell $\\rightarrow$ $0$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jm-phy-emi-329-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A step-down transformer operates on a $2200\\text{ V}$ AC primary supply and delivers $220\\text{ V}$ to a secondary load drawing $10\\text{ A}$ of current. If the efficiency of the transformer is $90\\%$, calculate the output power and the primary current $I_p$.",
+    "options": [
+      "$2200\\text{ W}$ and $1.11\\text{ A}$",
+      "$2200\\text{ W}$ and $1.00\\text{ A}$",
+      "$1980\\text{ W}$ and $0.90\\text{ A}$",
+      "$2200\\text{ W}$ and $0.90\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $P_{\\text{out}} = V_s I_s$ and $\\eta = \\frac{P_{\\text{out}}}{V_p I_p}$.",
+    "explanation": "Output power $P_{\\text{out}} = V_s I_s = 220 \\times 10 = 2200\\text{ W}$.\\nInput power $P_{\\text{in}} = \\frac{P_{\\text{out}}}{\\eta} = \\frac{2200}{0.90}\\text{ W}$.\\nPrimary current $I_p = \\frac{P_{\\text{in}}}{V_p} = \\frac{2200}{0.90 \\times 2200} = \\frac{10}{9}\\text{ A} \\approx 1.11\\text{ A}$.",
+    "source": "NTA JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

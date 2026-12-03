@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_qa_th_05",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 40,
+    "question": "If $\\sec\\theta + \\tan\\theta = 3$ for $0^\\circ < \\theta < 90^\\circ$, what is the value of $\\sec\\theta$?",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{3}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\sec^2\\theta - \\tan^2\\theta = 1$ to find $\\sec\\theta - \\tan\\theta$.",
+    "explanation": "Since $(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = 1$, we have $\\sec\\theta - \\tan\\theta = \\frac{1}{3}$. Adding this to $\\sec\\theta + \\tan\\theta = 3$ gives $2\\sec\\theta = 3 + \\frac{1}{3} = \\frac{10}{3} \\implies \\sec\\theta = \\frac{5}{3}$.",
+    "source": "SSC CGL Quantitative Aptitude — Trigonometry"
+  },
+  {
+    "id": "upsc_csat_bndi_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 45,
+    "question": "What is the remainder when $2^{100}$ is divided by $7$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$4$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Notice that $2^3 = 8 \\equiv 1 \\pmod 7$.",
+    "explanation": "Since $2^3 = 8 = 7 + 1 \\equiv 1 \\pmod 7$, we can write $2^{100} = (2^3)^{33} \\times 2^1 \\equiv 1^{33} \\times 2 \\equiv 2 \\pmod 7$. Thus, the remainder is $2$.",
+    "source": "UPSC CSE Prelims CSAT — Number System"
+  },
+  {
+    "id": "upsc_csat_clr_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 50,
+    "question": "Read the passage and answer the question:\n\"Public libraries are often judged solely by book circulation numbers, yet in many towns they also serve as quiet study halls, digital access centres, and civic meeting spaces for residents without private internet or workspaces.\"\nWhich of the following inferences is best supported by the passage?",
+    "options": [
+      "Book circulation is no longer a useful metric for any library.",
+      "Evaluating public libraries solely by book circulation underestimates their broader community role.",
+      "Residents without private internet prefer digital access centres over books.",
+      "Public libraries should stop lending physical books to focus on civic events."
+    ],
+    "correctIndex": 1,
+    "hint": "Look at the contrast between 'judged solely by book circulation' and 'also serve as...'.",
+    "explanation": "The passage points out that libraries perform multiple vital functions beyond book lending (study halls, digital access, civic spaces), implying that judging them only by circulation misses their broader value.",
+    "source": "UPSC CSE Prelims CSAT — Reading Comprehension"
+  },
+  {
+    "id": "upsc_gs1_amac_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Which ruler of the Kushan dynasty is credited with convening the Fourth Buddhist Council in Kashmir?",
+    "options": [
+      "Ashoka",
+      "Kanishka",
+      "Kalashoka",
+      "Harshavardhana"
+    ],
+    "correctIndex": 1,
+    "hint": "This council was presided over by Vasumitra, with Ashvaghosha as vice-president.",
+    "explanation": "The Fourth Buddhist Council was convened by Kushan emperor Kanishka at Kundalvana in Kashmir around the 1st–2nd century CE.",
+    "source": "NCERT Ancient India — Buddhism & Kushan Empire"
+  },
+  {
+    "id": "upsc_gs1_ce_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which international institution publishes the flagship *World Economic Outlook* report?",
+    "options": [
+      "World Bank",
+      "International Monetary Fund (IMF)",
+      "World Trade Organization (WTO)",
+      "United Nations Development Programme (UNDP)"
+    ],
+    "correctIndex": 1,
+    "hint": "It is published twice a year (April and October) alongside the *Global Financial Stability Report*.",
+    "explanation": "The International Monetary Fund (IMF) publishes the *World Economic Outlook* (WEO), providing global macroeconomic projections and analysis.",
+    "source": "UPSC GS Paper I — International Institutions & Reports"
+  },
+  {
+    "id": "upsc_gs1_ge_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Which cold ocean current flows northward along the western coast of South America, contributing to the extreme aridity of the Atacama Desert?",
+    "options": [
+      "Agulhas Current",
+      "Humboldt (Peru) Current",
+      "Kuroshio Current",
+      "Brazil Current"
+    ],
+    "correctIndex": 1,
+    "hint": "Weakening of this cold upwelling current is associated with El Niño events.",
+    "explanation": "The Humboldt (Peru) Current is a cold ocean current flowing north along Chile and Peru; it cools overlying air, suppresses convection, and contributes to the aridity of the Atacama Desert.",
+    "source": "NCERT Class 11 Fundamentals of Physical Geography — Movements of Ocean Water"
+  },
+  {
+    "id": "upsc_gs1_iesd_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In the context of Indian public finance, what does 'disinvestment' primarily refer to?",
+    "options": [
+      "Reducing direct income tax rates for individuals",
+      "Sale or liquidation of government equity in Public Sector Enterprises (PSEs)",
+      "Borrowing funds from foreign commercial banks",
+      "Increasing subsidies on agricultural fertilizers"
+    ],
+    "correctIndex": 1,
+    "hint": "Proceeds from this are recorded as capital receipts in the Union Budget.",
+    "explanation": "Disinvestment refers to the sale of a part or whole of the government's shareholding in Public Sector Undertakings (PSUs) to private investors or the public.",
+    "source": "NCERT Class 12 Macroeconomics — Government Budget and the Economy"
+  },
+  {
+    "id": "upsc_gs1_ip_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "The 'Anti-Defection Law', providing for the disqualification of Members of Parliament and State Legislatures on the ground of defection, is contained in which Schedule of the Constitution of India?",
+    "options": [
+      "Eighth Schedule",
+      "Ninth Schedule",
+      "Tenth Schedule",
+      "Eleventh Schedule"
+    ],
+    "correctIndex": 2,
+    "hint": "It was added by the 52nd Constitutional Amendment Act, 1985.",
+    "explanation": "The Tenth Schedule (inserted by the 52nd Amendment Act, 1985) lays down the process by which legislators may be disqualified on grounds of defection.",
+    "source": "Indian Polity — Schedules of the Constitution"
+  },
+  {
+    "id": "upsc_gs1_mih_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "During whose viceroyalty was the Ilbert Bill (1883) introduced, seeking to allow senior Indian magistrates to try European British subjects in criminal cases?",
+    "options": [
+      "Lord Lytton",
+      "Lord Ripon",
+      "Lord Curzon",
+      "Lord Dufferin"
+    ],
+    "correctIndex": 1,
+    "hint": "He is also remembered for repealing the Vernacular Press Act and promoting local self-government.",
+    "explanation": "The Ilbert Bill was introduced in 1883 during the viceroyalty of Lord Ripon to remove judicial disqualification based on race, though fierce European opposition forced a compromise.",
+    "source": "NCERT Class 8/12 Modern Indian History"
+  },
+  {
+    "id": "upsc_gs1_st_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Why is a geostationary orbit (around $35{,}786\\text{ km}$ above Earth's equator) widely used for communication and weather-monitoring satellites?",
+    "options": [
+      "It experiences zero gravitational pull from Earth.",
+      "The satellite's orbital period matches Earth's rotation ($24\\text{ hours}$), making it appear stationary over one equatorial longitude.",
+      "It allows satellites to capture higher-resolution optical images than low Earth orbit.",
+      "It shields satellites completely from solar radiation."
+    ],
+    "correctIndex": 1,
+    "hint": "Fixed ground dish antennas can point continuously at the satellite without tracking.",
+    "explanation": "A satellite in a circular equatorial geostationary orbit has a $24$-hour period matching Earth's sidereal rotation in the same direction, so it remains fixed relative to a point on Earth's surface.",
+    "source": "UPSC GS Paper I — Space Technology"
+  },
+  {
+    "id": "cbse10_eng_drs_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Convert the following imperative sentence into reported speech:\nRahul said to Priya, \"Please lend me your dictionary.\"",
+    "options": [
+      "Rahul ordered Priya to lend him her dictionary.",
+      "Rahul requested Priya to lend him her dictionary.",
+      "Rahul asked Priya that lend him your dictionary.",
+      "Rahul requested Priya lend me her dictionary."
+    ],
+    "correctIndex": 1,
+    "hint": "'Please' indicates a polite request, and pronouns 'me' and 'your' change according to speaker and listener.",
+    "explanation": "With 'Please', the reporting verb becomes 'requested', followed by the infinitive 'to lend', while 'me' changes to 'him' and 'your' changes to 'her'.",
+    "source": "CBSE Class 10 English Grammar — Reported Speech"
+  },
+  {
+    "id": "cbse10_eng_ffpp_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In G.L. Fuentes's *A Letter to God*, why did Lencho call the post office employees \"a bunch of crooks\"?",
+    "options": [
+      "They refused to accept his letter addressed to God.",
+      "He received only 70 pesos instead of 100 and assumed the staff had stolen the rest.",
+      "They charged him extra postage stamps for the envelope.",
+      "They lost his crop insurance documents."
+    ],
+    "correctIndex": 1,
+    "hint": "Lencho had unwavering faith that God could neither make a mistake nor deny his request.",
+    "explanation": "Although the postmaster and his colleagues generously pooled 70 pesos for Lencho, Lencho believed God had sent the full 100 pesos and suspected the post office employees of taking the remaining 30 pesos.",
+    "source": "NCERT Class 10 First Flight — A Letter to God"
+  },
+  {
+    "id": "cbse10_eng_fwf_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In Ruskin Bond's *The Thief's Story*, why did Hari Singh return to Anil after stealing his money?",
+    "options": [
+      "He missed the Lucknow Express by a few seconds.",
+      "He realized Anil's trust and the chance to learn to read and write were far more valuable than the stolen money.",
+      "The police were patrolling the railway station.",
+      "He found out the currency notes were counterfeit."
+    ],
+    "correctIndex": 1,
+    "hint": "Anil had promised to teach Hari Singh to write whole sentences and add numbers.",
+    "explanation": "Hari Singh realized that losing Anil's trust and the opportunity to become an educated, respected person would cost him far more than a few hundred rupees, so he returned and placed the damp notes back under the mattress.",
+    "source": "NCERT Class 10 Footprints Without Feet — The Thief's Story"
+  },
+  {
+    "id": "cbse10_eng_mc_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Modals & Clauses",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Identify the type of subordinate clause highlighted in the sentence:\n\"I know **where he lives**.\"",
+    "options": [
+      "Adjective (Relative) clause",
+      "Adverb clause of place",
+      "Noun clause",
+      "Principal clause"
+    ],
+    "correctIndex": 2,
+    "hint": "Ask 'I know what?'—the clause functions as the direct object of the transitive verb 'know'.",
+    "explanation": "The clause 'where he lives' acts as the direct object of the verb 'know' (answering 'what?'), so it is a Noun clause.",
+    "source": "CBSE Class 10 English Grammar — Clauses"
+  },
+  {
+    "id": "cbse10_eng_rcap_06",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Reading Comprehension & Analytical Paragraph",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the primary purpose of the concluding sentence in an analytical paragraph?",
+    "options": [
+      "To introduce a completely new dataset",
+      "To summarize the overall trend or key takeaway emerging from the given data",
+      "To express strong personal bias",
+      "To repeat the opening sentence word for word"
+    ],
+    "correctIndex": 1,
+    "hint": "It ties together the comparisons made in the body of the paragraph.",
+    "explanation": "The conclusion of an analytical paragraph concisely sums up the overarching pattern, trend, or insight supported by the visual or tabular data.",
+    "source": "CBSE Class 10 English Writing Skills — Analytical Paragraph"
+  }
+]

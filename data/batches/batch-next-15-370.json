@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9-math-hf-370-01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements for a triangular park whose sides are in the ratio $3 : 5 : 7$ and perimeter is $300\\text{ m}$:\nStatement-I: The area of the triangular park is $1500\\sqrt{3}\\text{ m}^2$.\nStatement-II: The side lengths are $60\\text{ m}$, $100\\text{ m}$, and $140\\text{ m}$ ($s = 150\\text{ m}$), so Heron's formula gives $\\sqrt{150 \\times 90 \\times 50 \\times 10} = 1500\\sqrt{3}\\text{ m}^2$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $3k + 5k + 7k = 300$ to find the sides, then apply $\\sqrt{s(s-a)(s-b)(s-c)}$.",
+    "explanation": "Since $3k + 5k + 7k = 15k = 300$, we get $k = 20$, so the sides are $60\\text{ m}, 100\\text{ m}, 140\\text{ m}$ and $s = 150\\text{ m}$.\n$\\text{Area} = \\sqrt{150 \\times 90 \\times 50 \\times 10} = \\sqrt{(3 \\times 50) \\times (9 \\times 10) \\times 50 \\times 10} = 50 \\times 10 \\times 3\\sqrt{3} = 1500\\sqrt{3}\\text{ m}^2$.\nBoth statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-letv-370-02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A city taxi charges ₹$20$ for the first kilometre and ₹$12$ for each subsequent kilometre. Taking the total distance covered as $x\\text{ km}$ ($x \\ge 1$) and the total fare as ₹$y$, find the linear equation relating $x$ and $y$, and the total fare for a $15\\text{ km}$ ride.",
+    "options": [
+      "$y = 12x + 8$; Fare $= ₹188$",
+      "$y = 20x + 12$; Fare $= ₹312$",
+      "$y = 12x + 20$; Fare $= ₹200$",
+      "$y = 12x - 8$; Fare $= ₹172$"
+    ],
+    "correctIndex": 0,
+    "hint": "The first kilometre costs ₹$20$ and the remaining $(x - 1)$ kilometres cost ₹$12$ each.",
+    "explanation": "Total fare: $y = 20 + 12(x - 1) = 20 + 12x - 12 = 12x + 8$.\nFor $x = 15\\text{ km}$: $y = 12(15) + 8 = 180 + 8 = ₹188$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-la-370-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match the angle descriptions in List I with their exact degree measures in List II:\n\nList I:\n(P) An angle equal to its own complement\n(Q) An angle equal to its own supplement\n(R) An angle equal to twice its supplement\n(S) The smaller of two linear-pair angles in the ratio $4 : 5$\n\nList II:\n(1) $120^\\circ$\n(2) $80^\\circ$\n(3) $45^\\circ$\n(4) $90^\\circ$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-4, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $x = 90 - x$, $x = 180 - x$, $x = 2(180 - x)$, and $4k + 5k = 180$.",
+    "explanation": "- (P) $x = 90^\\circ - x \\implies x = 45^\\circ$ $\\rightarrow$ (3).\n- (Q) $x = 180^\\circ - x \\implies x = 90^\\circ$ $\\rightarrow$ (4).\n- (R) $x = 2(180^\\circ - x) \\implies 3x = 360^\\circ \\implies x = 120^\\circ$ $\\rightarrow$ (1).\n- (S) $4k + 5k = 180^\\circ \\implies k = 20^\\circ$; smaller angle $= 4(20^\\circ) = 80^\\circ$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-nps-370-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: The triangular numbers are given by $T_n = \\frac{n(n + 1)}{2}$ ($T_1 = 1, T_2 = 3, T_3 = 6, \\dots$). Find the $10$th triangular number $T_{10}$ and the sum $T_9 + T_{10}$.",
+    "options": [
+      "$T_{10} = 55$; $T_9 + T_{10} = 100$",
+      "$T_{10} = 45$; $T_9 + T_{10} = 81$",
+      "$T_{10} = 55$; $T_9 + T_{10} = 110$",
+      "$T_{10} = 66$; $T_9 + T_{10} = 121$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $T_9 = \\frac{9 \\times 10}{2}$ and $T_{10} = \\frac{10 \\times 11}{2}$.",
+    "explanation": "- $T_{10} = \\frac{10 \\times 11}{2} = 55$.\n- $T_9 = \\frac{9 \\times 10}{2} = 45$.\n- $T_9 + T_{10} = 45 + 55 = 100 = 10^2$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-ns-370-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for $x = 3 + 2\\sqrt{2}$:\nStatement-I: $x + \\frac{1}{x} = 6$.\nStatement-II: Rationalising the denominator of $\\frac{1}{3 + 2\\sqrt{2}}$ by multiplying numerator and denominator by $(3 - 2\\sqrt{2})$ gives $\\frac{3 - 2\\sqrt{2}}{9 - 8} = 3 - 2\\sqrt{2}$, so $(3 + 2\\sqrt{2}) + (3 - 2\\sqrt{2}) = 6$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $(3 + 2\\sqrt{2})(3 - 2\\sqrt{2}) = 3^2 - (2\\sqrt{2})^2 = 9 - 8 = 1$.",
+    "explanation": "Since $(3 + 2\\sqrt{2})(3 - 2\\sqrt{2}) = 9 - 8 = 1$, we have $\\frac{1}{x} = 3 - 2\\sqrt{2}$, and $x + \\frac{1}{x} = (3 + 2\\sqrt{2}) + (3 - 2\\sqrt{2}) = 6$. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-pgr-370-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a regular octagon ($n = 8$ sides):\nStatement-I: Each interior angle of a regular octagon measures $135^\\circ$.\nStatement-II: Because each exterior angle of a regular $n$-gon is $\\frac{360^\\circ}{n}$, for $n = 8$ each exterior angle is $45^\\circ$, making each interior angle $180^\\circ - 45^\\circ = 135^\\circ$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{Exterior angle} = \\frac{360^\\circ}{8} = 45^\\circ$.",
+    "explanation": "In a regular octagon ($n = 8$), each exterior angle is $\\frac{360^\\circ}{8} = 45^\\circ$, so each interior angle is $180^\\circ - 45^\\circ = 135^\\circ$. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-poly-370-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for the polynomial $p(x) = x^3 - 3x^2 + 4x - 5$:\nStatement-I: By the Remainder Theorem, when $p(x)$ is divided by $(x - 2)$, the remainder is $-1$.\nStatement-II: Evaluating $p(2)$ gives $2^3 - 3(2)^2 + 4(2) - 5 = 8 - 12 + 8 - 5 = -1$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "By the Remainder Theorem, dividing $p(x)$ by $(x - a)$ leaves remainder $p(a)$.",
+    "explanation": "With $a = 2$, $p(2) = 8 - 12 + 8 - 5 = -1$, which is the remainder upon division by $(x - 2)$. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-quad-370-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: A rhombus $ABCD$ has diagonals $AC = 16\\text{ cm}$ and $BD = 12\\text{ cm}$ intersecting at $O$. Find the length of each side of the rhombus and its perimeter.",
+    "options": [
+      "Side $= 10\\text{ cm}$; Perimeter $= 40\\text{ cm}$",
+      "Side $= 14\\text{ cm}$; Perimeter $= 56\\text{ cm}$",
+      "Side $= 20\\text{ cm}$; Perimeter $= 80\\text{ cm}$",
+      "Side $= 10\\text{ cm}$; Perimeter $= 20\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The diagonals of a rhombus bisect each other at $90^\\circ$, forming right triangles with legs $8\\text{ cm}$ and $6\\text{ cm}$.",
+    "explanation": "Since the diagonals of a rhombus bisect each other at right angles, $OA = 8\\text{ cm}$ and $OB = 6\\text{ cm}$ with $\\angle AOB = 90^\\circ$.\nThus $AB = \\sqrt{8^2 + 6^2} = \\sqrt{100} = 10\\text{ cm}$, and Perimeter $= 4 \\times 10 = 40\\text{ cm}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-stat-370-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding histograms with varying class widths:\nStatement-I: When class intervals have unequal widths, the heights of the histogram rectangles must be adjusted using frequency density ($\\text{Adjusted height} = \\frac{\\text{Frequency}}{\\text{Class width}} \\times \\text{Minimum class width}$).\nStatement-II: In a histogram, the **area** of each rectangle (not just its height) must be proportional to the corresponding class frequency.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "If width doubles and height is not halved, the rectangle area would falsely double.",
+    "explanation": "In a histogram, areas of rectangles represent frequencies. When class widths vary, dividing frequency by class width (and scaling by the minimum width) ensures area remains proportional to frequency. Both statements are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-sav-370-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A conical tent has a base radius of $7\\text{ m}$ and a vertical height of $24\\text{ m}$. Taking $\\pi = \\frac{22}{7}$, find the slant height $l$ and the area of canvas required for its curved surface.",
+    "options": [
+      "$l = 25\\text{ m}$; Canvas area $= 550\\text{ m}^2$",
+      "$l = 25\\text{ m}$; Canvas area $= 1100\\text{ m}^2$",
+      "$l = 31\\text{ m}$; Canvas area $= 682\\text{ m}^2$",
+      "$l = 25\\text{ m}$; Canvas area $= 704\\text{ m}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $l = \\sqrt{r^2 + h^2}$ and $\\text{CSA} = \\pi r l$.",
+    "explanation": "- Slant height: $l = \\sqrt{7^2 + 24^2} = \\sqrt{49 + 576} = \\sqrt{625} = 25\\text{ m}$.\n- Canvas area (CSA) $= \\pi r l = \\frac{22}{7} \\times 7 \\times 25 = 550\\text{ m}^2$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-math-tri-370-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the triangle congruence criteria in List I with their exact geometric conditions in List II:\n\nList I:\n(P) SAS criterion\n(Q) ASA criterion\n(R) SSS criterion\n(S) RHS criterion\n\nList II:\n(1) Three sides of one triangle equal the three corresponding sides of the other\n(2) In two right triangles, hypotenuse and one side of one equal hypotenuse and one side of the other\n(3) Two sides and the **included** angle of one triangle equal two sides and the included angle of the other\n(4) Two angles and the **included** side of one triangle equal two angles and the included side of the other",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-2, Q-4, R-1, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice the placement of the letter `A` or `S` in the middle of SAS and ASA (included angle vs included side).",
+    "explanation": "- (P) SAS: two sides and the included angle $\\rightarrow$ (3).\n- (Q) ASA: two angles and the included side $\\rightarrow$ (4).\n- (R) SSS: three sides $\\rightarrow$ (1).\n- (S) RHS: right angle, hypotenuse, and one side $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-ap-370-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "निम्नलिखित गद्यांशांश को पढ़कर सही निष्कर्ष चुनिए:\n\"सच्चा परिश्रम केवल शारीरिक थकान नहीं, बल्कि लक्ष्य के प्रति निष्ठा, निरंतर अभ्यास और समय के सदुपयोग का संगम है। जो विद्यार्थी असफलता से घबराकर प्रयास छोड़ देता है, वह अपनी संभावनाओं को स्वयं सीमित कर लेता है; जबकि धैर्यवान साधक प्रत्येक भूल से सीखकर सफलता की ओर बढ़ता है।\"\nगद्यांश के अनुसार असफलता के प्रति धैर्यवान विद्यार्थी का दृष्टिकोण क्या होना चाहिए?",
+    "options": [
+      "प्रत्येक भूल से सीखकर धैर्य और निरंतर अभ्यास के साथ लक्ष्य की ओर बढ़ते रहना",
+      "असफलता मिलने पर लक्ष्य बदलकर प्रयास करना छोड़ देना",
+      "केवल शारीरिक थकान को ही सफलता का एकमात्र मापदंड मानना",
+      "समय के सदुपयोग की उपेक्षा कर परिणाम की प्रतीक्षा करना"
+    ],
+    "correctIndex": 0,
+    "hint": "गद्यांश के अंतिम वाक्य में 'धैर्यवान साधक' के व्यवहार को देखिए।",
+    "explanation": "गद्यांश स्पष्ट करता है कि असफलता से घबराकर प्रयास नहीं छोड़ना चाहिए, बल्कि धैर्यवान विद्यार्थी को प्रत्येक भूल से सीखकर निरंतर अभ्यास और समय के सदुपयोग द्वारा आगे बढ़ना चाहिए।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-vb-370-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "कथन (A): \"काली घटा का घमंड घटा\" पंक्ति में यमक अलंकार है।\nकारण (R): जब एक ही शब्द दो या अधिक बार आए और प्रत्येक बार उसका अर्थ भिन्न हो (यहाँ प्रथम 'घटा' = काले बादल, द्वितीय 'घटा' = कम हुआ), तब यमक अलंकार होता है।\nसही विकल्प चुनिए:",
+    "options": [
+      "कथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या करता है",
+      "कथन (A) और कारण (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं करता है",
+      "कथन (A) सही है, किंतु कारण (R) गलत है",
+      "कथन (A) गलत है, किंतु कारण (R) सही है"
+    ],
+    "correctIndex": 0,
+    "hint": "यमक अलंकार में शब्द की आवृत्ति भिन्न-भिन्न अर्थों में होती है।",
+    "explanation": "'घटा' शब्द दो बार प्रयुक्त हुआ है—पहला अर्थ 'बादलों का समूह' और दूसरा अर्थ 'कम होना'। अतः यहाँ यमक अलंकार है। कथन (A) और कारण (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या करता है।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-gk-370-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "गद्य एवं काव्य खंड",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "रहीम के दोहों (स्पर्श भाग-1) के आधार पर निम्नलिखित दो कथनों पर विचार कीजिए:\nकथन-I: रहीम के अनुसार सच्चे मित्र की पहचान विपत्ति (संकट) की कसौटी पर होती है (\"बिपति कसौटी जे कसे, तेई साँचे मीत\")।\nकथन-II: रहीम ने यह भी सीख दी है कि प्रेम रूपी धागे को चटकाकर नहीं तोड़ना चाहिए, क्योंकि टूटने पर वह जुड़ता नहीं और यदि जुड़े भी तो उसमें गाँठ पड़ जाती है।\nसही विकल्प चुनिए:",
+    "options": [
+      "कथन-I और कथन-II दोनों सही हैं",
+      "कथन-I और कथन-II दोनों गलत हैं",
+      "कथन-I सही है, किंतु कथन-II गलत है",
+      "कथन-I गलत है, किंतु कथन-II सही है"
+    ],
+    "correctIndex": 0,
+    "hint": "'रहिमन धागा प्रेम का...' और 'कहि रहीम संपति सगे...' दोहों का भाव याद कीजिए।",
+    "explanation": "रहीम ने अपने दोहों में सच्चे मित्र की पहचान संकट के समय बताई है और प्रेम के धागे को सँभालकर रखने की सीख दी है क्योंकि टूटने के बाद जुड़ने पर गाँठ पड़ जाती है। दोनों कथन सही हैं।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-vyak-370-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "व्याकरण — उपसर्ग, प्रत्यय एवं समास",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "सूची-I में दिए गए समस्तपदों को सूची-II में उनके सही समास भेद से सुमेलित कीजिए:\n\nसूची-I:\n(P) यथाशक्ति\n(Q) राजपुत्र\n(R) चौराहा\n(S) माता-पिता\n\nसूची-II:\n(1) द्विगु समास\n(2) द्वंद्व समास\n(3) अव्ययीभाव समास\n(4) तत्पुरुष समास",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-4, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "'यथा' अव्यय है, 'चौराहा' में संख्यावाचक 'चौ' है, और 'माता-पिता' में दोनों पद प्रधान हैं।",
+    "explanation": "- (P) यथाशक्ति (शक्ति के अनुसार): अव्ययीभाव समास $\\rightarrow$ (3)।\n- (Q) राजपुत्र (राजा का पुत्र): तत्पुरुष समास $\\rightarrow$ (4)।\n- (R) चौराहा (चार राहों का समूह): द्विगु समास $\\rightarrow$ (1)।\n- (S) माता-पिता (माता और पिता): द्वंद्व समास $\\rightarrow$ (2)।\nअतः सही मिलान P-3, Q-4, R-1, S-2 है।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

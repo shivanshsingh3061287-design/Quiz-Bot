@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9-exp-flm-323-01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** When a bullet is fired from a rifle, the rifle recoils backward with a much smaller speed than the forward speed of the bullet.\\n**Reason (R):** By the law of conservation of linear momentum, the magnitude of recoil momentum of the rifle equals the magnitude of forward momentum of the bullet ($MV = mv$), so $M \\gg m$ implies $V \\ll v$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $m_1 v_1 + m_2 v_2 = 0$ to the rifle–bullet system.",
+    "explanation": "Before firing, total momentum is zero. After firing, $MV + mv = 0 \\Rightarrow V = -\\frac{m}{M}v$. Since the rifle's mass $M$ is much larger than the bullet's mass $m$, the recoil speed $V$ is much smaller than $v$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-fwsm-323-02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A gardener pushes a lawnmower with a constant force of $50\\text{ N}$ along a horizontal path for a distance of $20\\text{ m}$ at an angle of $60^\\circ$ to the horizontal ($\\cos 60^\\circ = 0.5$). Calculate the work done by the gardener on the lawnmower.",
+    "options": [
+      "$250\\text{ J}$",
+      "$500\\text{ J}$",
+      "$866\\text{ J}$",
+      "$1000\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $W = F s \\cos\\theta$.",
+    "explanation": "$$W = F s \\cos 60^\\circ = 50 \\times 20 \\times 0.5 = 500\\text{ J}.$$",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-grav-323-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** The mass of an object remains constant everywhere in the universe, whereas its weight ($W = mg$) varies from place to place because $g$ varies (e.g., weight on the Moon is $\\frac{1}{6}$ of weight on Earth).\\n**Statement-II:** According to Archimedes' principle, when a body is immersed fully or partially in a fluid, it experiences an upward buoyant force equal to the weight of the fluid displaced by it.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify both fundamental NCERT concepts: mass vs weight and Archimedes' principle.",
+    "explanation": "Mass measures inertia and is invariant, while weight depends on local $g$ (Statement-I is true). Archimedes' principle states that upthrust equals the weight of displaced fluid (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ifr-323-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Agricultural / Animal husbandry practice) with List-II (Example / Detail):\\n\\n**List-I**\\n(P) Macronutrients for plants\\n(Q) Mixed cropping\\n(R) Apiculture\\n(S) Composite fish culture\\n\\n**List-II**\\n(1) Rearing *Apis mellifera* for commercial honey production\\n(2) Culturing Catla (surface), Rohu (middle), and Mrigal (bottom) together\\n(3) Nitrogen, Phosphorus, Potassium (NPK)\\n(4) Growing wheat and gram simultaneously on the same field",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the NCERT examples of cropping patterns, beekeeping, and aquaculture.",
+    "explanation": "(P) NPK are primary macronutrients $\\rightarrow$ (3).\\n(Q) Wheat + gram is mixed cropping $\\rightarrow$ (4).\\n(R) *Apis mellifera* is used in apiculture $\\rightarrow$ (1).\\n(S) Catla, Rohu, and Mrigal occupy different pond zones in composite fish culture $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mpn-323-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** Evaporation is a surface phenomenon that causes cooling because high-energy surface particles absorb latent heat of vaporisation from the surroundings to escape as vapour.\\n**Statement-II:** The rate of evaporation of a liquid decreases when the exposed surface area increases or when wind speed increases.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Think about how spreading wet clothes out (surface area) and turning on a fan (wind speed) affect drying.",
+    "explanation": "Statement-I is true (evaporative cooling). Statement-II is false because increasing surface area and increasing wind speed both **increase** the rate of evaporation.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mot-323-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Motion concept / Graph feature) with List-II (Physical meaning):\\n\\n**List-I**\\n(P) Slope of distance-time ($s$-$t$) graph\\n(Q) Slope of velocity-time ($v$-$t$) graph\\n(R) Area under velocity-time ($v$-$t$) graph\\n(S) Uniform circular motion\\n\\n**List-II**\\n(1) Displacement\\n(2) Constant speed with continuously changing velocity\\n(3) Speed\\n(4) Acceleration",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish between slopes and areas of $s$-$t$ and $v$-$t$ graphs.",
+    "explanation": "(P) Slope of $s$-$t$ graph $\\rightarrow$ Speed (3).\\n(Q) Slope of $v$-$t$ graph $\\rightarrow$ Acceleration (4).\\n(R) Area under $v$-$t$ graph $\\rightarrow$ Displacement (1).\\n(S) Uniform circular motion has constant speed but changing direction of velocity $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-snd-323-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Statement-I:** Sound waves are mechanical longitudinal waves that require a material medium (solid, liquid, or gas) to propagate and cannot travel through a vacuum.\\n**Statement-II:** The pitch of a sound depends on its frequency, whereas the loudness of a sound depends on its amplitude.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the bell-jar vacuum experiment and the wave characteristics corresponding to pitch and loudness.",
+    "explanation": "Both Statement-I (sound is a mechanical wave needing a medium) and Statement-II (pitch $\\leftrightarrow$ frequency; loudness $\\leftrightarrow$ amplitude) are true.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-sa-323-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A neutral atom of an element $X$ has mass number $A = 35$ and contains $18$ neutrons in its nucleus. Determine its atomic number ($Z$), number of valence electrons, and valency.",
+    "options": [
+      "$Z = 17$, $7$ valence electrons, valency $= 1$",
+      "$Z = 18$, $8$ valence electrons, valency $= 0$",
+      "$Z = 17$, $1$ valence electron, valency $= 1$",
+      "$Z = 17$, $7$ valence electrons, valency $= 7$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $Z = A - \\text{neutrons}$, write the K, L, M shell configuration, and compute $8 - \\text{valence electrons}$.",
+    "explanation": "Atomic number $Z = 35 - 18 = 17$ (Chlorine).\\nElectronic configuration: $K=2, L=8, M=7$, so it has $7$ valence electrons.\\nValency $= 8 - 7 = 1$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ful-323-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** When placed in a hypotonic solution, an animal cell (such as a red blood cell) swells and may burst, whereas a plant cell becomes turgid without bursting.\\n**Reason (R):** Plant cells possess a rigid cellulose cell wall outside the plasma membrane that exerts an equal and opposite wall pressure against the swollen cell, preventing bursting.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the structural boundary of animal cells vs plant cells during endosmosis.",
+    "explanation": "Endosmosis causes water to enter both cells in a hypotonic medium. Animal cells lack a cell wall and may lyse, whereas plant cells are protected by their rigid cell wall exerting counter-pressure. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-tis-323-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** Plant meristematic cells have dense cytoplasm, thin cellulose walls, prominent nuclei, and lack vacuoles because they are actively dividing and do not store reserve food.\\n**Statement-II:** Xylem is a complex permanent tissue in which xylem parenchyma is the only living element, whereas tracheids, vessels, and xylem fibres are dead at maturity.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the cellular features of meristematic tissue and the four components of xylem.",
+    "explanation": "Both Statement-I (characteristics of meristematic cells) and Statement-II (xylem elements: living parenchyma vs dead tracheids, vessels, fibres) are accurate NCERT facts.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-we-323-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I with List-II (take $g = 10\\text{ m/s}^2$):\\n\\n**List-I**\\n(P) Kinetic energy of a $4\\text{ kg}$ body moving at $5\\text{ m/s}$\\n(Q) Potential energy of a $2\\text{ kg}$ body at height $5\\text{ m}$\\n(R) Power of a machine doing $600\\text{ J}$ of work in $10\\text{ s}$\\n(S) Commercial energy unit $1\\text{ kWh}$ in MJ\\n\\n**List-II**\\n(1) $60\\text{ W}$\\n(2) $3.6\\text{ MJ}$\\n(3) $50\\text{ J}$\\n(4) $100\\text{ J}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\text{KE} = \\frac{1}{2}mv^2$, $\\text{PE} = mgh$, $P = \\frac{W}{t}$, and $1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$.",
+    "explanation": "(P) $\\frac{1}{2}(4)(5^2) = 50\\text{ J}$ $\\rightarrow$ (3).\\n(Q) $2 \\times 10 \\times 5 = 100\\text{ J}$ $\\rightarrow$ (4).\\n(R) $\\frac{600}{10} = 60\\text{ W}$ $\\rightarrow$ (1).\\n(S) $1\\text{ kWh} = 3.6 \\times 10^6\\text{ J} = 3.6\\text{ MJ}$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-cir-323-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In a circular park of radius $13\\text{ m}$ with centre $O$, a straight walking path forms a chord $AB$ of length $24\\text{ m}$. Find the perpendicular distance of the chord $AB$ from the centre $O$.",
+    "options": [
+      "$5\\text{ m}$",
+      "$6\\text{ m}$",
+      "$7\\text{ m}$",
+      "$8\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The perpendicular from the centre to a chord bisects the chord.",
+    "explanation": "Let $OM \\perp AB$. Then $AM = \\frac{24}{2} = 12\\text{ m}$.\\nIn right $\\triangle OMA$, $OM = \\sqrt{OA^2 - AM^2} = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = \\sqrt{25} = 5\\text{ m}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-cg-323-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** The point $(-4, 0)$ lies on the negative $x$-axis and does not belong to any of the four quadrants.\\n**Reason (R):** Any point whose $y$-coordinate (ordinate) is zero lies on the $x$-axis, and points on the coordinate axes do not lie in any quadrant.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the sign of $x = -4$ and $y = 0$.",
+    "explanation": "Since $y = 0$ and $x = -4 < 0$, $(-4, 0)$ lies on the negative $x$-axis, which forms a boundary between Quadrants II and III and belongs to neither. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-hf-323-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Match List-I (Side lengths of a triangle) with List-II (Area calculated using Heron's formula):\\n\\n**List-I**\\n(P) $3\\text{ cm}, 4\\text{ cm}, 5\\text{ cm}$\\n(Q) $5\\text{ cm}, 12\\text{ cm}, 13\\text{ cm}$\\n(R) $13\\text{ cm}, 14\\text{ cm}, 15\\text{ cm}$\\n(S) Equilateral triangle of side $4\\text{ cm}$\\n\\n**List-II**\\n(1) $84\\text{ cm}^2$\\n(2) $4\\sqrt{3}\\text{ cm}^2$\\n(3) $6\\text{ cm}^2$\\n(4) $30\\text{ cm}^2$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $s = \\frac{a+b+c}{2}$ and $\\text{Area} = \\sqrt{s(s-a)(s-b)(s-c)}$.",
+    "explanation": "(P) $s=6$: $\\sqrt{6\\cdot 3\\cdot 2\\cdot 1} = 6\\text{ cm}^2$ $\\rightarrow$ (3).\\n(Q) $s=15$: $\\sqrt{15\\cdot 10\\cdot 3\\cdot 2} = 30\\text{ cm}^2$ $\\rightarrow$ (4).\\n(R) $s=21$: $\\sqrt{21\\cdot 8\\cdot 7\\cdot 6} = 84\\text{ cm}^2$ $\\rightarrow$ (1).\\n(S) $s=6$: $\\sqrt{6\\cdot 2\\cdot 2\\cdot 2} = 4\\sqrt{3}\\text{ cm}^2$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-le2v-323-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** A linear equation in two variables $ax + by + c = 0$ (where $a, b$ are not both zero) has infinitely many solutions, and its graph is a straight line.\\n**Statement-II:** If $(2, k)$ is a solution of the linear equation $3x + 2y = 12$, then $k = 3$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $x = 2, y = k$ into $3x + 2y = 12$.",
+    "explanation": "Every linear equation in two variables represents a straight line with infinitely many points/solutions (Statement-I is true). Substituting $(2, k)$ gives $3(2) + 2k = 12 \\Rightarrow 2k = 6 \\Rightarrow k = 3$ (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9_exp_we_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "An electric bulb of $60\\text{ W}$ is used for $5\\text{ hours}$ per day. How many commercial units ($\\text{kWh}$) of electrical energy are consumed by the bulb in one day?",
+    "options": [
+      "$0.03\\text{ units}$",
+      "$0.3\\text{ units}$",
+      "$3.0\\text{ units}$",
+      "$30\\text{ units}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert power from watts to kilowatts ($1000\\text{ W} = 1\\text{ kW}$) and multiply by time in hours.",
+    "explanation": "Power $P = 60\\text{ W} = 0.06\\text{ kW}$. Energy consumed in $5\\text{ hours}$ is $E = P \\times t = 0.06\\text{ kW} \\times 5\\text{ h} = 0.3\\text{ kWh} = 0.3\\text{ units}$.",
+    "source": "NCERT Class 9 Science — Work and Energy"
+  },
+  {
+    "id": "cbse9_gm_cir_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "The angle subtended by an arc of a circle at its centre is $110^\\circ$. What is the angle subtended by the same arc at any point on the remaining part of the circle?",
+    "options": [
+      "$45^\\circ$",
+      "$55^\\circ$",
+      "$110^\\circ$",
+      "$220^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "The angle subtended by an arc at the centre is double the angle subtended by it at any point on the remaining part of the circle.",
+    "explanation": "By the circle angle theorem, the inscribed angle is half the central angle: $\\frac{110^\\circ}{2} = 55^\\circ$.",
+    "source": "NCERT Class 9 Mathematics — Circles"
+  },
+  {
+    "id": "cbse9_gm_cg_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In which quadrant of the Cartesian plane does the point $(-4, 5)$ lie?",
+    "options": [
+      "Quadrant I",
+      "Quadrant II",
+      "Quadrant III",
+      "Quadrant IV"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the signs $(x, y) = (-, +)$.",
+    "explanation": "Since the abscissa ($x = -4$) is negative and the ordinate ($y = 5$) is positive, the point $(-4, 5)$ lies in Quadrant II.",
+    "source": "NCERT Class 9 Mathematics — Coordinate Geometry"
+  },
+  {
+    "id": "cbse9_gm_hf_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Using Heron's formula, what is the area of a triangle whose sides are $3\\text{ cm}$, $4\\text{ cm}$, and $5\\text{ cm}$?",
+    "options": [
+      "$6\\text{ cm}^2$",
+      "$7.5\\text{ cm}^2$",
+      "$10\\text{ cm}^2$",
+      "$12\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute semi-perimeter $s = \\frac{a + b + c}{2}$ and $\\text{Area} = \\sqrt{s(s-a)(s-b)(s-c)}$.",
+    "explanation": "Semi-perimeter $s = \\frac{3 + 4 + 5}{2} = 6\\text{ cm}$. Area $= \\sqrt{6(6-3)(6-4)(6-5)} = \\sqrt{6 \\times 3 \\times 2 \\times 1} = \\sqrt{36} = 6\\text{ cm}^2$.",
+    "source": "NCERT Class 9 Mathematics — Heron's Formula"
+  },
+  {
+    "id": "cbse9_gm_letv_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following points is a solution of the linear equation $2x + y = 7$?",
+    "options": [
+      "$(1, 4)$",
+      "$(2, 3)$",
+      "$(3, 2)$",
+      "$(4, 1)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Substitute $(x, y)$ into $2x + y$ and check which pair gives $7$.",
+    "explanation": "Substituting $(2, 3)$ into $2x + y$ gives $2(2) + 3 = 4 + 3 = 7$, so $(2, 3)$ satisfies the equation.",
+    "source": "NCERT Class 9 Mathematics — Linear Equations in Two Variables"
+  },
+  {
+    "id": "cbse9_gm_la_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Two supplementary angles are in the ratio $4 : 5$. What is the measure of the smaller angle?",
+    "options": [
+      "$60^\\circ$",
+      "$72^\\circ$",
+      "$80^\\circ$",
+      "$100^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Supplementary angles add up to $180^\\circ$.",
+    "explanation": "Let the angles be $4x$ and $5x$. Then $4x + 5x = 180^\\circ \\implies 9x = 180^\\circ \\implies x = 20^\\circ$. The smaller angle is $4 \\times 20^\\circ = 80^\\circ$.",
+    "source": "NCERT Class 9 Mathematics — Lines and Angles"
+  },
+  {
+    "id": "cbse9_gm_nps_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the sum of the first $10$ odd natural numbers ($1 + 3 + 5 + \\dots + 19$)?",
+    "options": [
+      "$81$",
+      "$90$",
+      "$100$",
+      "$110$"
+    ],
+    "correctIndex": 2,
+    "hint": "The sum of the first $n$ odd natural numbers is $n^2$.",
+    "explanation": "The sum of the first $n$ odd natural numbers equals $n^2$. For $n = 10$, the sum is $10^2 = 100$.",
+    "source": "CBSE Class 9 Ganita Manjari — Number Patterns"
+  },
+  {
+    "id": "cbse9_gm_ns_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the result of rationalizing the denominator of $\\frac{1}{\\sqrt{7} - \\sqrt{6}}$?",
+    "options": [
+      "$\\sqrt{7} - \\sqrt{6}$",
+      "$\\sqrt{7} + \\sqrt{6}$",
+      "$\\frac{\\sqrt{7} + \\sqrt{6}}{13}$",
+      "$7 - 6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiply numerator and denominator by $\\sqrt{7} + \\sqrt{6}$.",
+    "explanation": "$\\frac{1}{\\sqrt{7} - \\sqrt{6}} \\times \\frac{\\sqrt{7} + \\sqrt{6}}{\\sqrt{7} + \\sqrt{6}} = \\frac{\\sqrt{7} + \\sqrt{6}}{7 - 6} = \\sqrt{7} + \\sqrt{6}$.",
+    "source": "NCERT Class 9 Mathematics — Number Systems"
+  },
+  {
+    "id": "cbse9_gm_pgr_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the sum of all interior angles of a convex hexagon ($6$-sided polygon)?",
+    "options": [
+      "$360^\\circ$",
+      "$540^\\circ$",
+      "$720^\\circ$",
+      "$900^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the formula $(n - 2) \\times 180^\\circ$ for an $n$-sided polygon.",
+    "explanation": "For a hexagon, $n = 6$. The sum of interior angles is $(6 - 2) \\times 180^\\circ = 4 \\times 180^\\circ = 720^\\circ$.",
+    "source": "CBSE Class 9 Ganita Manjari — Polygons & Geometric Reasoning"
+  },
+  {
+    "id": "cbse9_gm_poly_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the remainder when $p(x) = x^3 + 3x^2 + 3x + 1$ is divided by $x + 1$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$8$"
+    ],
+    "correctIndex": 0,
+    "hint": "By the Remainder Theorem, the remainder is $p(-1)$.",
+    "explanation": "By the Remainder Theorem, remainder $= p(-1) = (-1)^3 + 3(-1)^2 + 3(-1) + 1 = -1 + 3 - 3 + 1 = 0$. (In fact, $p(x) = (x+1)^3$.)",
+    "source": "NCERT Class 9 Mathematics — Polynomials"
+  },
+  {
+    "id": "cbse9_gm_quad_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "The interior angles of a quadrilateral are in the ratio $3 : 5 : 9 : 13$. What is the measure of the largest angle?",
+    "options": [
+      "$108^\\circ$",
+      "$130^\\circ$",
+      "$156^\\circ$",
+      "$169^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "The sum of the interior angles of any quadrilateral is $360^\\circ$.",
+    "explanation": "Let the angles be $3x, 5x, 9x, 13x$. Their sum is $30x = 360^\\circ \\implies x = 12^\\circ$. The largest angle is $13 \\times 12^\\circ = 156^\\circ$.",
+    "source": "NCERT Class 9 Mathematics — Quadrilaterals"
+  },
+  {
+    "id": "cbse9_gm_stat_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the class mark of the class interval $20\\text{–}30$?",
+    "options": [
+      "$10$",
+      "$20$",
+      "$25$",
+      "$30$"
+    ],
+    "correctIndex": 2,
+    "hint": "Class mark $= \\frac{\\text{Upper limit} + \\text{Lower limit}}{2}$.",
+    "explanation": "Class mark $= \\frac{20 + 30}{2} = \\frac{50}{2} = 25$.",
+    "source": "NCERT Class 9 Mathematics — Statistics"
+  },
+  {
+    "id": "cbse9_gm_sav_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the total surface area of a solid hemisphere of radius $7\\text{ cm}$? (Use $\\pi = \\frac{22}{7}$)",
+    "options": [
+      "$154\\text{ cm}^2$",
+      "$308\\text{ cm}^2$",
+      "$462\\text{ cm}^2$",
+      "$616\\text{ cm}^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Total surface area of a solid hemisphere $= 2\\pi r^2 + \\pi r^2 = 3\\pi r^2$.",
+    "explanation": "Total surface area $= 3\\pi r^2 = 3 \\times \\frac{22}{7} \\times 7 \\times 7 = 3 \\times 154 = 462\\text{ cm}^2$.",
+    "source": "NCERT Class 9 Mathematics — Surface Areas and Volumes"
+  },
+  {
+    "id": "cbse9_gm_tri_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In $\\triangle ABC$, $AB = AC$ and $\\angle B = 50^\\circ$. What is the measure of $\\angle A$?",
+    "options": [
+      "$50^\\circ$",
+      "$65^\\circ$",
+      "$80^\\circ$",
+      "$100^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Angles opposite to equal sides of a triangle are equal.",
+    "explanation": "Since $AB = AC$, $\\angle C = \\angle B = 50^\\circ$. By the angle sum property of a triangle, $\\angle A = 180^\\circ - (50^\\circ + 50^\\circ) = 80^\\circ$.",
+    "source": "NCERT Class 9 Mathematics — Triangles"
+  },
+  {
+    "id": "cbse9_hin_agp_05",
+    "exam": "CBSE-9",
+    "classLevel": "9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "किसी अपठित गद्यांश का उपयुक्त शीर्षक चुनते समय किस बात का ध्यान रखना सर्वाधिक आवश्यक होता है?",
+    "options": [
+      "शीर्षक अत्यंत लंबा और कठिन शब्दों से युक्त हो",
+      "शीर्षक संक्षिप्त, सटीक तथा गद्यांश के केंद्रीय भाव को प्रकट करने वाला हो",
+      "शीर्षक में गद्यांश की अंतिम पंक्ति ज्यों की त्यों लिख दी जाए",
+      "शीर्षक का गद्यांश के विषय से कोई संबंध न हो"
+    ],
+    "correctIndex": 1,
+    "hint": "शीर्षक पूरे गद्यांश के मुख्य विचार का सार प्रस्तुत करता है।",
+    "explanation": "अपठित गद्यांश का शीर्षक संक्षिप्त, आकर्षक और पूरे अनुच्छेद के मूल या केंद्रीय भाव को स्पष्ट रूप से व्यक्त करने वाला होना चाहिए।",
+    "source": "CBSE Class 9 Hindi — अपठित बोध"
+  }
+]

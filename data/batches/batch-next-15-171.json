@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_phy_grav_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the orbital speed ($v_o$) of a satellite revolving very close to the surface of the Earth, in terms of its escape speed ($v_e$)?",
+    "options": [
+      "$\\frac{v_e}{2}$",
+      "$\\frac{v_e}{\\sqrt{2}}$",
+      "$\\sqrt{2}v_e$",
+      "$2v_e$"
+    ],
+    "correctIndex": 1,
+    "hint": "$v_o = \\sqrt{gR}$ and $v_e = \\sqrt{2gR}$.",
+    "explanation": "Since $v_o = \\sqrt{gR}$ and $v_e = \\sqrt{2gR} = \\sqrt{2}\\,v_o$, we have $v_o = \\frac{v_e}{\\sqrt{2}}$.",
+    "source": "NCERT Class 11 Physics — Gravitation"
+  },
+  {
+    "id": "neet_phy_kin_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "A body starts from rest and moves with a uniform acceleration of $4\\text{ m/s}^2$. What is its speed after $5\\text{ s}$?",
+    "options": [
+      "$10\\text{ m/s}$",
+      "$16\\text{ m/s}$",
+      "$20\\text{ m/s}$",
+      "$25\\text{ m/s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $v = u + at$ with $u = 0$.",
+    "explanation": "$v = u + at = 0 + 4 \\times 5 = 20\\text{ m/s}$.",
+    "source": "NCERT Class 11 Physics — Motion in a Straight Line"
+  },
+  {
+    "id": "neet_phy_lm_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "A cricket fielder pulls their hands backwards while catching a fast-moving ball primarily to:",
+    "options": [
+      "Increase the total impulse imparted to the ball",
+      "Increase the time of impact, thereby decreasing the average force on their hands",
+      "Decrease the time of impact",
+      "Reduce the mass of the ball"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $F_{\\text{avg}} = \\frac{\\Delta p}{\\Delta t}$.",
+    "explanation": "For a given change in momentum $\\Delta p$, pulling the hands back increases the time interval $\\Delta t$ over which the ball is brought to rest, thereby reducing the average force $F_{\\text{avg}} = \\frac{\\Delta p}{\\Delta t}$ on the hands.",
+    "source": "NCERT Class 11 Physics — Laws of Motion"
+  },
+  {
+    "id": "neet_phy_mecm_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of magnetic flux ($\\Phi_B$)?",
+    "options": [
+      "Tesla ($\\text{T}$)",
+      "Weber ($\\text{Wb}$)",
+      "Gauss ($\\text{G}$)",
+      "Henry ($\\text{H}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Tesla is the SI unit of magnetic field ($\\text{B}$), while $1\\text{ T} = 1\\text{ Wb/m}^2$.",
+    "explanation": "The SI unit of magnetic flux is the Weber ($\\text{Wb}$), where $1\\text{ Wb} = 1\\text{ T}\\cdot\\text{m}^2$.",
+    "source": "NCERT Class 12 Physics — Electromagnetic Induction"
+  },
+  {
+    "id": "neet_phy_msprb_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Where does the centre of mass of a uniform circular ring lie?",
+    "options": [
+      "On the circumference of the ring",
+      "At the geometric centre of the ring (where there is no mass)",
+      "Halfway between the centre and the circumference",
+      "Outside the plane of the ring"
+    ],
+    "correctIndex": 1,
+    "hint": "By symmetry, the centre of mass of a uniform ring coincides with its geometric centre.",
+    "explanation": "Due to radial symmetry, the centre of mass of a uniform circular ring lies at its geometric centre, even though no physical mass is present at that point.",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "neet_phy_ow_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In a stationary (standing) wave of wavelength $\\lambda$, what is the distance between two consecutive nodes?",
+    "options": [
+      "$\\frac{\\lambda}{4}$",
+      "$\\frac{\\lambda}{2}$",
+      "$\\lambda$",
+      "$2\\lambda$"
+    ],
+    "correctIndex": 1,
+    "hint": "The distance between a node and the adjacent antinode is $\\frac{\\lambda}{4}$.",
+    "explanation": "In a standing wave, the distance between any two consecutive nodes (or two consecutive antinodes) is $\\frac{\\lambda}{2}$.",
+    "source": "NCERT Class 11 Physics — Waves"
+  },
+  {
+    "id": "neet_phy_pbm_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of the coefficient of viscosity ($\\eta$)?",
+    "options": [
+      "$\\text{N}\\cdot\\text{s/m}^2$ (or $\\text{Pa}\\cdot\\text{s}$)",
+      "$\\text{N/m}$",
+      "$\\text{N/m}^2$",
+      "$\\text{J}\\cdot\\text{s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "From $F = \\eta A \\frac{dv}{dx}$, $\\eta = \\frac{\\text{Stress}}{\\text{Velocity gradient}}$.",
+    "explanation": "The SI unit of coefficient of viscosity $\\eta$ is $\\text{N}\\cdot\\text{s m}^{-2}$, which is equivalent to Pascal-second ($\\text{Pa}\\cdot\\text{s}$) or Poiseuille ($\\text{Pl}$).",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  },
+  {
+    "id": "neet_phy_tkt_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "For an ideal gas, what is Mayer's relation between molar specific heat at constant pressure ($C_p$) and molar specific heat at constant volume ($C_v$)?",
+    "options": [
+      "$C_p + C_v = R$",
+      "$C_p - C_v = R$",
+      "$C_v - C_p = R$",
+      "$\\frac{C_p}{C_v} = R$"
+    ],
+    "correctIndex": 1,
+    "hint": "$C_p$ is always greater than $C_v$ by the universal gas constant $R$.",
+    "explanation": "Mayer's relation for an ideal gas states that $C_p - C_v = R$, where $R$ is the universal gas constant.",
+    "source": "NCERT Class 11 Physics — Thermodynamics"
+  },
+  {
+    "id": "neet_phy_um_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which of the following is a dimensionless physical quantity?",
+    "options": [
+      "Force",
+      "Pressure",
+      "Strain",
+      "Momentum"
+    ],
+    "correctIndex": 2,
+    "hint": "It is defined as the ratio of change in dimension to the original dimension.",
+    "explanation": "Strain ($\\frac{\\Delta L}{L}$, $\\frac{\\Delta V}{V}$, etc.) is the ratio of two quantities of the same dimension and is therefore dimensionless.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "neet_phy_wep_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In a perfectly elastic collision between two bodies, which of the following quantities are conserved?",
+    "options": [
+      "Only linear momentum",
+      "Only kinetic energy",
+      "Both linear momentum and kinetic energy",
+      "Neither linear momentum nor kinetic energy"
+    ],
+    "correctIndex": 2,
+    "hint": "In an inelastic collision, linear momentum is conserved while kinetic energy is not.",
+    "explanation": "In a perfectly elastic collision (with no external forces), both total linear momentum and total kinetic energy of the system are conserved.",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "ssc_eng_apdi_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Select the option that expresses the given sentence in indirect speech:\nShe said to him, \"Please help me with this box.\"",
+    "options": [
+      "She requested him to help her with that box.",
+      "She ordered him to help her with this box.",
+      "She requested him that help me with that box.",
+      "She told him please help her with that box."
+    ],
+    "correctIndex": 0,
+    "hint": "Use 'requested' for 'Please', the infinitive 'to help', and change 'this' to 'that'.",
+    "explanation": "Imperative requests with 'Please' convert to 'requested + object + to + base verb', with pronouns ('me' $\\to$ 'her') and demonstratives ('this' $\\to$ 'that') adjusted.",
+    "source": "SSC-CGL English Comprehension — Direct and Indirect Speech"
+  },
+  {
+    "id": "ssc_eng_essi_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Identify the segment in the sentence that contains a grammatical error:\n\"He is senior than me by three years in this department.\"",
+    "options": [
+      "He is",
+      "senior than me",
+      "by three years",
+      "in this department"
+    ],
+    "correctIndex": 1,
+    "hint": "Latin comparative adjectives like 'senior', 'junior', 'superior', and 'inferior' take 'to' instead of 'than'.",
+    "explanation": "Adjectives ending in '-ior' such as 'senior', 'junior', 'superior', and 'inferior' are followed by the preposition 'to', not 'than'. Thus, it should be 'senior to me'.",
+    "source": "SSC-CGL English Comprehension — Error Spotting"
+  },
+  {
+    "id": "ssc_eng_iowc_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Select the one-word substitute for: **'A person who knows and speaks many languages'**.",
+    "options": [
+      "Philatelist",
+      "Polyglot",
+      "Misogynist",
+      "Optimist"
+    ],
+    "correctIndex": 1,
+    "hint": "'Poly-' means many and '-glot' refers to tongue/language.",
+    "explanation": "A polyglot is a person who knows and is able to use several languages.",
+    "source": "SSC-CGL English Comprehension — One-Word Substitution"
+  },
+  {
+    "id": "ssc_ga_gs_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which gas is the primary anthropogenic contributor to the enhanced greenhouse effect and global warming due to the burning of fossil fuels?",
+    "options": [
+      "Nitrogen ($\\text{N}_2$)",
+      "Oxygen ($\\text{O}_2$)",
+      "Carbon dioxide ($\\text{CO}_2$)",
+      "Argon ($\\text{Ar}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "It is released whenever coal, petroleum, or natural gas is combusted.",
+    "explanation": "Carbon dioxide ($\\text{CO}_2$) is the primary greenhouse gas emitted through human activities, especially the combustion of fossil fuels.",
+    "source": "SSC-CGL General Awareness — General Science"
+  },
+  {
+    "id": "ssc_ga_ge_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which strait separates India from Sri Lanka?",
+    "options": [
+      "Bering Strait",
+      "Malacca Strait",
+      "Palk Strait",
+      "Strait of Gibraltar"
+    ],
+    "correctIndex": 2,
+    "hint": "It connects the Bay of Bengal in the northeast with the Palk Bay and Gulf of Mannar in the southwest.",
+    "explanation": "The Palk Strait is a narrow channel of sea that separates Tamil Nadu in India from the Jaffna district of Sri Lanka.",
+    "source": "SSC-CGL General Awareness — Indian Geography"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-chem-pblock-424-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Down Group 15 hydrides ($\\text{NH}_3$ to $\\text{BiH}_3$), thermal stability decreases steadily because the $\\text{M--H}$ bond dissociation enthalpy decreases as the central atom's size increases.\n**Statement II:** In aqueous solution, $\\text{Cr}^{2+}$ acts as a strong oxidizing agent, whereas $\\text{Mn}^{3+}$ acts as a strong reducing agent.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the $d^3$ ($t_{2g}^3$) stability of $\\text{Cr}^{3+}$ and the half-filled $d^5$ stability of $\\text{Mn}^{2+}$.",
+    "explanation": "Larger central atoms down Group 15 form weaker $\\text{M--H}$ bonds, reducing thermal stability (Statement I is true). In water, $\\text{Cr}^{2+}$ ($d^4$) is a strong **reducing** agent (oxidizing to stable $t_{2g}^3$ $\\text{Cr}^{3+}$), whereas $\\text{Mn}^{3+}$ ($d^4$) is a strong **oxidizing** agent (reducing to half-filled $d^5$ $\\text{Mn}^{2+}$) (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-rre-424-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match Column I (Redox / Electrolysis Process) with Column II (Outcome / Value):\n**Column I**\nA. Disproportionation of $\\text{Cl}_2$ in hot conc. $\\text{NaOH}$\nB. Charge required to reduce $1\\text{ mol }\\text{MnO}_4^-$ to $\\text{Mn}^{2+}$\nC. Electrolysis of aqueous $\\text{NaCl}$ (inert electrodes)\nD. $E_{\\text{cell}}^\\circ$ for $\\text{Zn} \\mid \\text{Zn}^{2+} \\parallel \\text{Cu}^{2+} \\mid \\text{Cu}$ ($E_{\\text{Zn}}^\\circ = -0.76\\text{ V}$, $E_{\\text{Cu}}^\\circ = +0.34\\text{ V}$)\n\n**Column II**\n(i) $\\text{H}_2(g)$ at cathode and $\\text{Cl}_2(g)$ at anode\n(ii) Forms $\\text{Cl}^-$ and $\\text{ClO}_3^-$\n(iii) $+1.10\\text{ V}$\n(iv) $5\\text{ F}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $E_{\\text{cell}}^\\circ = E_{\\text{cathode}}^\\circ - E_{\\text{anode}}^\\circ$ and count the oxidation state change of $\\text{Mn}$ ($+7 \\to +2$).",
+    "explanation": "$3\\text{Cl}_2 + 6\\text{OH}^- \\to 5\\text{Cl}^- + \\text{ClO}_3^- + 3\\text{H}_2\\text{O}$ [A-(ii)]. $\\text{MnO}_4^- \\to \\text{Mn}^{2+}$ requires $5e^-$, i.e., $5\\text{ F}$ per mole [B-(iv)]. Aqueous $\\text{NaCl}$ electrolysis gives $\\text{H}_2$ at cathode and $\\text{Cl}_2$ at anode [C-(i)]. $E_{\\text{cell}}^\\circ = 0.34 - (-0.76) = +1.10\\text{ V}$ [D-(iii)].",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-se-424-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "**Case Study:** The solubility product constant of sparingly soluble silver chromate ($\\text{Ag}_2\\text{CrO}_4$) in pure water at $298\\text{ K}$ is $K_{sp} = 4.0 \\times 10^{-12}$. What is the molar solubility $s$ of $\\text{Ag}_2\\text{CrO}_4$ in pure water, and what is the equilibrium concentration of $\\text{Ag}^+$ ions?",
+    "options": [
+      "$s = 1.0 \\times 10^{-4}\\text{ M}$ and $[\\text{Ag}^+] = 2.0 \\times 10^{-4}\\text{ M}$",
+      "$s = 2.0 \\times 10^{-4}\\text{ M}$ and $[\\text{Ag}^+] = 4.0 \\times 10^{-4}\\text{ M}$",
+      "$s = 2.0 \\times 10^{-6}\\text{ M}$ and $[\\text{Ag}^+] = 4.0 \\times 10^{-6}\\text{ M}$",
+      "$s = 1.0 \\times 10^{-4}\\text{ M}$ and $[\\text{Ag}^+] = 1.0 \\times 10^{-4}\\text{ M}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $\\text{Ag}_2\\text{CrO}_4(s) \\rightleftharpoons 2\\text{Ag}^+(aq) + \\text{CrO}_4^{2-}(aq)$, so $K_{sp} = (2s)^2(s) = 4s^3$.",
+    "explanation": "Setting $K_{sp} = 4s^3 = 4.0 \\times 10^{-12}$ gives $s^3 = 1.0 \\times 10^{-12} \\implies s = 1.0 \\times 10^{-4}\\text{ M}$. Therefore, $[\\text{Ag}^+] = 2s = 2.0 \\times 10^{-4}\\text{ M}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sbcc-424-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "**Case Study:** An organic compound contains $40.0\\%$ carbon, $6.67\\%$ hydrogen, and $53.33\\%$ oxygen by mass, and its vapour density is $90$. Given atomic masses $\\text{C} = 12$, $\\text{H} = 1$, $\\text{O} = 16$, what are its empirical formula and molecular formula?",
+    "options": [
+      "$\\text{CH}_2\\text{O}$ and $\\text{C}_6\\text{H}_{12}\\text{O}_6$",
+      "$\\text{CH}_2\\text{O}$ and $\\text{C}_3\\text{H}_6\\text{O}_3$",
+      "$\\text{CH}_2\\text{O}$ and $\\text{C}_2\\text{H}_4\\text{O}_2$",
+      "$\\text{C}_2\\text{H}_4\\text{O}$ and $\\text{C}_6\\text{H}_{12}\\text{O}_3$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find mole ratios $\\text{C}:\\text{H}:\\text{O}$ and use Molar Mass $= 2 \\times \\text{Vapour Density}$.",
+    "explanation": "In $100\\text{ g}$, moles are $\\text{C} = \\frac{40.0}{12} = 3.33$, $\\text{H} = \\frac{6.67}{1} = 6.67$, $\\text{O} = \\frac{53.33}{16} = 3.33$, giving ratio $1:2:1$ (empirical formula $\\text{CH}_2\\text{O}$, empirical mass $= 30\\text{ g mol}^{-1}$). Molar mass $= 2 \\times 90 = 180\\text{ g mol}^{-1}$, so $n = \\frac{180}{30} = 6$, yielding molecular formula $\\text{C}_6\\text{H}_{12}\\text{O}_6$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sa-424-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (Quantum / Atomic Principle) with Column II (Expression):\n**Column I**\nA. de Broglie wavelength of a particle\nB. Heisenberg's uncertainty principle\nC. Number of orbitals in a subshell ($l$)\nD. Maximum electrons in a principal shell ($n$)\n\n**Column II**\n(i) $2l + 1$\n(ii) $\\lambda = \\dfrac{h}{p}$\n(iii) $2n^2$\n(iv) $\\Delta x \\cdot \\Delta p_x \\ge \\dfrac{h}{4\\pi}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish orbital count in a subshell ($2l+1$) from electron capacity of a shell ($2n^2$).",
+    "explanation": "de Broglie relation is $\\lambda = h/p$ [A-(ii)]; Heisenberg's principle is $\\Delta x \\cdot \\Delta p_x \\ge h/(4\\pi)$ [B-(iv)]; a subshell of azimuthal quantum number $l$ has $2l + 1$ orbitals [C-(i)]; and a shell $n$ holds up to $2n^2$ electrons [D-(iii)].",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ce-424-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In a meter-bridge setup ($100\\text{ cm}$ uniform wire), an unknown resistance $X$ is connected in the left gap and a standard resistor $R = 12\\;\\Omega$ in the right gap. The null point is found at $l = 40\\text{ cm}$ from the left end. What is the value of $X$, and where does the new null point shift if $X$ and $R$ are interchanged?",
+    "options": [
+      "$X = 8\\;\\Omega$ and $l' = 60\\text{ cm}$",
+      "$X = 18\\;\\Omega$ and $l' = 60\\text{ cm}$",
+      "$X = 8\\;\\Omega$ and $l' = 40\\text{ cm}$",
+      "$X = 6\\;\\Omega$ and $l' = 50\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{X}{R} = \\frac{l}{100 - l}$; interchanging the gaps replaces $l$ with $100 - l$.",
+    "explanation": "At balance, $\\frac{X}{12} = \\frac{40}{100 - 40} = \\frac{40}{60} = \\frac{2}{3} \\implies X = 8\\;\\Omega$. When $X$ and $R$ are interchanged, $\\frac{12}{8} = \\frac{l'}{100 - l'} \\implies l' = 60\\text{ cm}$ from the left end.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-dnan-424-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Nuclear forces are short-range, charge-independent, and strongly attractive around nucleon separations of $1\\text{--}2\\text{ fm}$, turning strongly repulsive below $\\sim 0.8\\text{ fm}$.\n**Statement II:** According to Bohr's model of the hydrogen atom, the radius of the $n$-th stationary orbit is inversely proportional to $n^2$ ($r_n \\propto \\frac{1}{n^2}$).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall $r_n = n^2 a_0$ vs $E_n = -13.6/n^2\\text{ eV}$ in Bohr's hydrogen atom.",
+    "explanation": "Nuclear forces are short-range, charge-independent, attractive around $1\\text{--}2\\text{ fm}$, and repulsive below $\\sim 0.8\\text{ fm}$ (Statement I is true). In Bohr's model, $r_n \\propto n^2$ (directly proportional to $n^2$, not inversely) (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emwo-424-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** When unpolarized light of intensity $I_0$ passes through an ideal polaroid, the transmitted light is linearly polarized with intensity $\\frac{I_0}{2}$; passing this beam through a second polaroid whose pass-axis is at angle $\\theta$ to the first gives intensity $\\frac{I_0}{2}\\cos^2\\theta$.\n**Statement II:** Both transverse light waves and longitudinal sound waves in air can be plane-polarized using a polaroid.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Polarization distinguishes transverse waves from longitudinal waves.",
+    "explanation": "An ideal polarizer halves unpolarized light intensity to $I_0/2$, and Malus's law gives $(I_0/2)\\cos^2\\theta$ after the analyzer (Statement I is true). Only transverse waves exhibit polarization; longitudinal waves such as sound in air cannot be polarized (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ed-424-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A silicon $p\\text{-}n$ junction diode with a forward knee voltage of $0.7\\text{ V}$ (and negligible dynamic resistance above $0.7\\text{ V}$) is connected in series with a $430\\;\\Omega$ resistor across a $5.0\\text{ V}$ DC supply in forward bias. What are the circuit current and the power dissipated in the $430\\;\\Omega$ resistor?",
+    "options": [
+      "$10\\text{ mA}$ and $43\\text{ mW}$",
+      "$10\\text{ mA}$ and $50\\text{ mW}$",
+      "$11.6\\text{ mA}$ and $58\\text{ mW}$",
+      "$10\\text{ mA}$ and $7\\text{ mW}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $V_R = 5.0 - 0.7 = 4.3\\text{ V}$, then $I = V_R / R$ and $P = V_R I$.",
+    "explanation": "The voltage drop across the resistor is $V_R = 5.0 - 0.7 = 4.3\\text{ V}$. Current $I = \\frac{4.3}{430} = 0.01\\text{ A} = 10\\text{ mA}$. Power dissipated in the resistor is $P = V_R I = 4.3 \\times 0.01 = 0.043\\text{ W} = 43\\text{ mW}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-es-424-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Inside a hollow charged conducting sphere, the electrostatic potential is constant everywhere and equals the potential on the surface, while the electric field inside is zero.\n**Statement II:** Two equipotential surfaces can intersect each other in regions where the electric field is very strong.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Can a single point in space simultaneously have two different electric potential values or two electric field directions?",
+    "explanation": "Since $E = 0$ inside a conductor, $V$ is uniform throughout the interior and equals the surface potential (Statement I is true). Equipotential surfaces can **never** intersect, because intersection would imply two distinct directions of $\\vec{E}$ (normal to each surface) at the same point (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emiac-424-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "An ideal step-down transformer has $2000$ turns in its primary coil and $100$ turns in its secondary coil. Its primary is connected to a $220\\text{ V}$ AC supply, and the secondary delivers power to a $2.2\\;\\Omega$ resistive load. What are the secondary voltage $V_s$ and the primary current $I_p$?",
+    "options": [
+      "$11\\text{ V}$ and $0.25\\text{ A}$",
+      "$11\\text{ V}$ and $5\\text{ A}$",
+      "$22\\text{ V}$ and $0.50\\text{ A}$",
+      "$11\\text{ V}$ and $100\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $V_s = V_p(N_s/N_p)$, $I_s = V_s/R$, and $I_p = I_s(N_s/N_p)$ for an ideal transformer.",
+    "explanation": "Secondary voltage $V_s = 220 \\times \\frac{100}{2000} = 11\\text{ V}$. Secondary current $I_s = \\frac{11}{2.2} = 5\\text{ A}$. For an ideal transformer ($V_p I_p = V_s I_s$), $I_p = 5 \\times \\frac{100}{2000} = 0.25\\text{ A}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-grav-424-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "**Case Study:** At the surface of the Earth (radius $R_E$), the acceleration due to gravity is $g = 9.8\\text{ m s}^{-2}$. At what height $h$ above the Earth's surface does the acceleration due to gravity decrease to $\\frac{g}{4}$ ($2.45\\text{ m s}^{-2}$)?",
+    "options": [
+      "$h = R_E$",
+      "$h = 2R_E$",
+      "$h = \\dfrac{R_E}{2}$",
+      "$h = 4R_E$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the exact formula $g(h) = g\\left(\\frac{R_E}{R_E + h}\\right)^2$.",
+    "explanation": "Setting $\\frac{gR_E^2}{(R_E + h)^2} = \\frac{g}{4}$ gives $\\frac{R_E}{R_E + h} = \\frac{1}{2} \\implies R_E + h = 2R_E \\implies h = R_E$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-kin-424-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** For a ground-to-ground projectile launched at speed $u$ and angle $\\theta$ (neglecting air resistance), the horizontal range is maximum at $\\theta = 45^\\circ$, and complementary launch angles $\\theta$ and $(90^\\circ - \\theta)$ produce equal ranges.\n**Statement II:** At the highest point of an oblique projectile's trajectory ($0^\\circ < \\theta < 90^\\circ$), both its velocity and its acceleration are zero.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the horizontal velocity component $v_x = u\\cos\\theta$ and gravitational acceleration $g$ at the apex.",
+    "explanation": "Since $R = \\frac{u^2\\sin 2\\theta}{g}$ and $\\sin 2(90^\\circ - \\theta) = \\sin 2\\theta$, range peaks at $45^\\circ$ and is equal for complementary angles (Statement I is true). At the apex, $v_y = 0$, but horizontal velocity $v_x = u\\cos\\theta \\neq 0$ and downward acceleration $g \\neq 0$ (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-lom-424-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Static friction is a self-adjusting force matching the applied tangential force up to a limiting value $f_{\\max} = \\mu_s N$, whereas kinetic friction $f_k = \\mu_k N$ is nearly independent of the relative sliding speed.\n**Statement II:** A standing passenger in a bus tends to fall forward when the bus suddenly accelerates forward from rest.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply inertia of rest to the upper body when the bus suddenly starts moving forward.",
+    "explanation": "Static friction adjusts up to $\\mu_s N$ while kinetic friction is approximately constant at $\\mu_k N$ (Statement I is true). When a stationary bus suddenly accelerates forward, the passenger's feet move with the bus while the upper body tends to remain at rest due to inertia of rest, causing the passenger to fall **backward**, not forward (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mecm-424-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Magnetic Field Source / Cyclotron Motion) with Column II (Formula):\n**Column I**\nA. Long straight wire carrying current $I$ at distance $r$\nB. Centre of an $N$-turn circular coil of radius $R$ carrying current $I$\nC. Inside a long solenoid with $n$ turns per unit length carrying current $I$\nD. Radius of circular orbit of charge $q$, mass $m$ with $v \\perp B$\n\n**Column II**\n(i) $\\mu_0 n I$\n(ii) $\\dfrac{\\mu_0 I}{2\\pi r}$\n(iii) $\\dfrac{mv}{qB}$\n(iv) $\\dfrac{\\mu_0 N I}{2R}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Remember the $\\pi$ factor in the straight-wire formula vs its absence at the centre of a circular loop.",
+    "explanation": "Long straight wire: $B = \\frac{\\mu_0 I}{2\\pi r}$ [A-(ii)]; circular coil centre: $B = \\frac{\\mu_0 NI}{2R}$ [B-(iv)]; long solenoid interior: $B = \\mu_0 n I$ [C-(i)]; cyclotron radius: $r = \\frac{mv}{qB}$ [D-(iii)].",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

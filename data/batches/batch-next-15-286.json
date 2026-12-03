@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_phy_dnan_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Photons of energy $6.0\\text{ eV}$ are incident on a metal plate of work function $\\phi_0 = 2.0\\text{ eV}$. Calculate the stopping potential $V_0$ and the minimum de Broglie wavelength $\\lambda_{\\min}$ of the emitted photoelectrons (use $\\lambda \\approx \\frac{1.227}{\\sqrt{V}}\\text{ nm}$ for an electron accelerated through $V$ volts).",
+    "options": [
+      "$V_0 = 4.0\\text{ V}$, $\\lambda_{\\min} \\approx 0.61\\text{ nm}$",
+      "$V_0 = 8.0\\text{ V}$, $\\lambda_{\\min} \\approx 0.43\\text{ nm}$",
+      "$V_0 = 4.0\\text{ V}$, $\\lambda_{\\min} \\approx 1.23\\text{ nm}$",
+      "$V_0 = 2.0\\text{ V}$, $\\lambda_{\\min} \\approx 0.87\\text{ nm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $eV_0 = K_{\\max} = h\\nu - \\phi_0$ and substitute $V_0$ into $\\lambda_{\\min} = \\frac{1.227}{\\sqrt{V_0}}\\text{ nm}$.",
+    "explanation": "By Einstein's photoelectric equation, $K_{\\max} = h\\nu - \\phi_0 = 6.0 - 2.0 = 4.0\\text{ eV}$, so the stopping potential is $V_0 = 4.0\\text{ V}$. The fastest electrons have kinetic energy $4.0\\text{ eV}$, giving minimum de Broglie wavelength $\\lambda_{\\min} = \\frac{1.227}{\\sqrt{4.0}} = 0.6135\\text{ nm} \\approx 0.61\\text{ nm}$.",
+    "source": "PYQ-Pattern (NEET-UG Physics — Dual Nature of Radiation and Matter)"
+  },
+  {
+    "id": "neet_phy_emwo_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In Young's double-slit experiment (YDSE), immersing the entire setup in water (refractive index $\\mu = 1.33$) decreases the fringe width by a factor of $\\mu$.\\nReason (R): In a medium of refractive index $\\mu$, the wavelength of light decreases to $\\lambda' = \\frac{\\lambda}{\\mu}$ while its frequency remains constant, so $\\beta' = \\frac{\\lambda' D}{d} = \\frac{\\beta}{\\mu}$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how refractive index $\\mu$ alters speed $v = c/\\mu$ and wavelength $\\lambda' = \\lambda/\\mu$.",
+    "explanation": "When light enters water, its wavelength shrinks by $\\mu$ while $D$ and $d$ remain fixed, directly shrinking the fringe width $\\beta = \\frac{\\lambda D}{d}$ to $\\frac{\\beta}{\\mu}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG Physics — Wave Optics)"
+  },
+  {
+    "id": "neet_phy_ed_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding a $p$-$n$ junction diode:\\nStatement I: Under forward bias, the width of the depletion layer decreases and the effective barrier potential is lowered, allowing majority carriers to diffuse across the junction.\\nStatement II: Under reverse bias, the depletion layer widens and the small reverse saturation current is governed primarily by thermally generated minority carriers.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast majority-carrier diffusion in forward bias with minority-carrier drift in reverse bias.",
+    "explanation": "Both statements are true. Forward bias opposes the built-in barrier ($V_0 - V$), narrowing the depletion zone and enabling large majority-carrier diffusion current. Reverse bias reinforces the barrier ($V_0 + V$), widening the depletion zone and leaving only temperature-dependent minority-carrier drift current.",
+    "source": "PYQ-Pattern (NEET-UG Physics — Semiconductor Electronics)"
+  },
+  {
+    "id": "neet_phy_elec_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Electrostatic Charge Distribution) with List II (Electric Field Magnitude $E$):\\nList I:\\n(A) Infinitely long uniformly charged wire (linear density $\\lambda$, distance $r$)\\n(B) Infinite plane sheet of charge (surface density $\\sigma$)\\n(C) Outside a uniformly charged thin spherical shell (charge $Q$, $r > R$)\\n(D) Inside a uniformly charged thin spherical shell ($r < R$)\\n\\nList II:\\n(I) $\\frac{\\sigma}{2\\varepsilon_0}$\\n(II) $0$\\n(III) $\\frac{\\lambda}{2\\pi\\varepsilon_0 r}$\\n(IV) $\\frac{Q}{4\\pi\\varepsilon_0 r^2}$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Gauss's law to cylindrical, pillbox, and spherical Gaussian surfaces.",
+    "explanation": "By Gauss's law: infinite line charge gives $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$ (A-III); infinite non-conducting sheet gives $E = \\frac{\\sigma}{2\\varepsilon_0}$ (B-I); outside a spherical shell $E = \\frac{Q}{4\\pi\\varepsilon_0 r^2}$ (C-IV); and inside a spherical shell $q_{\\text{enc}} = 0 \\implies E = 0$ (D-II).",
+    "source": "PYQ-Pattern (NEET-UG Physics — Electrostatics)"
+  },
+  {
+    "id": "neet_phy_emi_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: A step-down transformer with $90\\%$ efficiency operates from a $220\\text{ V}$ AC mains supply and delivers $11\\text{ V}$ at $4.0\\text{ A}$ to a secondary load. Calculate the primary current drawn from the mains.",
+    "options": [
+      "$0.22\\text{ A}$",
+      "$0.20\\text{ A}$",
+      "$0.18\\text{ A}$",
+      "$0.40\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $P_{\\text{out}} = V_s I_s$, divide by $\\eta = 0.90$ to get $P_{\\text{in}}$, then use $I_p = \\frac{P_{\\text{in}}}{V_p}$.",
+    "explanation": "Secondary output power is $P_{\\text{out}} = 11 \\times 4.0 = 44\\text{ W}$. With $\\eta = 0.90$, input power is $P_{\\text{in}} = \\frac{44}{0.90} = \\frac{440}{9}\\text{ W}$. Thus the primary current is $I_p = \\frac{P_{\\text{in}}}{220} = \\frac{440}{9 \\times 220} = \\frac{2}{9}\\text{ A} \\approx 0.22\\text{ A}$.",
+    "source": "PYQ-Pattern (NEET-UG Physics — Alternating Current)"
+  },
+  {
+    "id": "neet_phy_grav_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "On a graph of gravitational field intensity $g(r)$ versus radial distance $r$ from the centre of a uniform solid sphere of mass $M$ and radius $R$, how does $g(r)$ vary inside ($r < R$) and outside ($r > R$) the sphere?",
+    "options": [
+      "Increases linearly as $g \\propto r$ for $r < R$, peaks at $r = R$, and decreases as $g \\propto \\frac{1}{r^2}$ for $r > R$",
+      "Remains constant for $r < R$ and decreases as $g \\propto \\frac{1}{r}$ for $r > R$",
+      "Is zero for $r < R$ and decreases as $g \\propto \\frac{1}{r^2}$ for $r > R$",
+      "Decreases linearly as $g \\propto (R - r)$ for $r < R$ and becomes zero for $r > R$"
+    ],
+    "correctIndex": 0,
+    "hint": "Inside a uniform sphere, only the enclosed mass $M_{\\text{enc}} = M\\left(\\frac{r}{R}\\right)^3$ contributes to $g(r)$.",
+    "explanation": "For $r < R$, $g(r) = \\frac{GM_{\\text{enc}}}{r^2} = \\frac{GMr}{R^3} \\propto r$ (linear through the origin). At $r = R$, it reaches maximum $\\frac{GM}{R^2}$, and for $r > R$, $g(r) = \\frac{GM}{r^2} \\propto \\frac{1}{r^2}$.",
+    "source": "PYQ-Pattern (NEET-UG Physics — Gravitation)"
+  },
+  {
+    "id": "neet_phy_kin_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): A stone thrown vertically upwards has zero instantaneous velocity at its highest point, yet its acceleration at that instant is non-zero and equal to $g$ downwards.\\nReason (R): Throughout free fall (neglecting air resistance), gravity acts continuously downward on the stone, producing a constant downward acceleration $g$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Zero velocity at an instant does not imply zero rate of change of velocity ($a = \\frac{dv}{dt}$).",
+    "explanation": "At the peak, velocity reverses sign from upward to downward while passing instantaneously through $0$, so its rate of change ($a = -g$) remains non-zero because gravitational force acts continuously. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG Physics — Kinematics)"
+  },
+  {
+    "id": "neet_phy_lom_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): On a banked curved road of banking angle $\\theta$ and radius $r$, a vehicle can negotiate the turn safely at the optimum speed $v = \\sqrt{rg\\tan\\theta}$ without relying on friction.\\nReason (R): At $v = \\sqrt{rg\\tan\\theta}$, the horizontal component of the normal reaction ($N\\sin\\theta$) alone provides the required centripetal force $\\frac{mv^2}{r}$, while $N\\cos\\theta = mg$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $N\\sin\\theta = \\frac{mv^2}{r}$ by $N\\cos\\theta = mg$.",
+    "explanation": "With zero friction, vertical equilibrium gives $N\\cos\\theta = mg$ and centripetal force gives $N\\sin\\theta = \\frac{mv^2}{r}$. Dividing the two yields $\\tan\\theta = \\frac{v^2}{rg} \\implies v = \\sqrt{rg\\tan\\theta}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG Physics — Laws of Motion)"
+  },
+  {
+    "id": "neet_phy_mecm_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding magnetic materials:\\nStatement I: Diamagnetic materials are weakly repelled by a magnetic field and have a small negative magnetic susceptibility ($\\chi < 0$) that is independent of temperature.\\nStatement II: Paramagnetic materials are weakly attracted by a magnetic field and have a small positive susceptibility ($\\chi > 0$) that varies inversely with absolute temperature ($\\chi \\propto \\frac{1}{T}$, Curie's law).\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare induced orbital diamagnetism (temperature-independent) with permanent-dipole paramagnetism (Curie's law).",
+    "explanation": "Both statements are true. Diamagnetism arises from induced orbital currents opposing the external field ($\\chi < 0$, temperature-independent), whereas paramagnetism aligns permanent atomic dipoles against thermal agitation ($\\chi = \\frac{C}{T} > 0$).",
+    "source": "PYQ-Pattern (NEET-UG Physics — Magnetism and Matter)"
+  },
+  {
+    "id": "neet_phy_msprb_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Uniform Rigid Body of Mass $M$ and Radius $R$) with List II (Moment of Inertia $I$):\\nList I:\\n(A) Thin circular ring about its central axis $\\perp$ to its plane\\n(B) Uniform circular disc about its central axis $\\perp$ to its plane\\n(C) Solid sphere about a diameter\\n(D) Thin hollow spherical shell about a diameter\\n\\nList II:\\n(I) $\\frac{1}{2}MR^2$\\n(II) $\\frac{2}{3}MR^2$\\n(III) $MR^2$\\n(IV) $\\frac{2}{5}MR^2$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Rank them from largest mass concentration at radius $R$ (ring) to smallest (solid sphere).",
+    "explanation": "About their symmetry axes: thin ring $= MR^2$ (A-III), uniform disc $= \\frac{1}{2}MR^2$ (B-I), solid sphere $= \\frac{2}{5}MR^2$ (C-IV), and hollow spherical shell $= \\frac{2}{3}MR^2$ (D-II).",
+    "source": "PYQ-Pattern (NEET-UG Physics — Rotational Motion)"
+  },
+  {
+    "id": "neet_phy_ow_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case-Based Data: Two tuning forks $A$ and $B$ sounded together produce $4\\text{ beats s}^{-1}$. When the prongs of fork $B$ are slightly loaded with wax, the beat frequency increases to $6\\text{ beats s}^{-1}$. If the frequency of fork $A$ is $256\\text{ Hz}$, what was the original frequency of fork $B$?",
+    "options": [
+      "$252\\text{ Hz}$",
+      "$260\\text{ Hz}$",
+      "$250\\text{ Hz}$",
+      "$262\\text{ Hz}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Loading a tuning fork with wax decreases its frequency; check whether $260\\text{ Hz}$ or $252\\text{ Hz}$ increases $|f_A - f_B|$ when lowered.",
+    "explanation": "Initially $|256 - f_B| = 4 \\implies f_B = 260\\text{ Hz}$ or $252\\text{ Hz}$. Loading $B$ with wax lowers $f_B$. If $f_B$ had been $260\\text{ Hz}$, lowering it would bring it closer to $256\\text{ Hz}$ (reducing beats). Since beats increased to $6$, $f_B$ must have moved further below $256\\text{ Hz}$, so originally $f_B = 252\\text{ Hz}$.",
+    "source": "PYQ-Pattern (NEET-UG Physics — Waves)"
+  },
+  {
+    "id": "neet_phy_pbm_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "On the stress–strain curve of a ductile metallic wire under tension, what do the **elastic limit (yield point)** and the **slope** of the initial linear Hooke's law region represent, respectively?",
+    "options": [
+      "Maximum stress up to which the wire regains its original length upon unloading, and Young's modulus ($Y$)",
+      "Breaking stress of the wire, and bulk modulus ($B$)",
+      "Minimum stress for necking, and Poisson's ratio ($\\sigma$)",
+      "Permanent set strain, and shear modulus ($G$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Hooke's law $\\text{Stress} = Y \\times \\text{Strain}$ in the proportional region.",
+    "explanation": "In the initial linear region, $\\text{Slope} = \\frac{\\text{Tensile Stress}}{\\text{Longitudinal Strain}} = Y$ (Young's modulus). Beyond the elastic limit (yield point), permanent plastic deformation sets in.",
+    "source": "PYQ-Pattern (NEET-UG Physics — Mechanical Properties of Solids)"
+  },
+  {
+    "id": "neet_phy_tkt_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A Carnot heat engine operates between a hot reservoir at $T_1 = 500\\text{ K}$ and a cold sink at $T_2 = 300\\text{ K}$. If it absorbs $Q_1 = 1000\\text{ J}$ of heat from the hot reservoir per cycle, calculate its thermal efficiency $\\eta$ and the heat rejected $Q_2$ to the sink per cycle.",
+    "options": [
+      "$\\eta = 40\\%$, $Q_2 = 600\\text{ J}$",
+      "$\\eta = 60\\%$, $Q_2 = 400\\text{ J}$",
+      "$\\eta = 40\\%$, $Q_2 = 400\\text{ J}$",
+      "$\\eta = 66.7\\%$, $Q_2 = 333\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\eta = 1 - \\frac{T_2}{T_1}$ and $\\frac{Q_2}{Q_1} = \\frac{T_2}{T_1}$.",
+    "explanation": "Carnot efficiency is $\\eta = 1 - \\frac{300}{500} = 0.40 = 40\\%$. Heat rejected to the sink is $Q_2 = Q_1\\frac{T_2}{T_1} = 1000 \\times \\frac{300}{500} = 600\\text{ J}$ (with $W = 400\\text{ J}$).",
+    "source": "PYQ-Pattern (NEET-UG Physics — Thermodynamics)"
+  },
+  {
+    "id": "neet_phy_um_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Physical Constant / Quantity) with List II (Dimensional Formula):\\nList I:\\n(A) Planck's constant ($h$)\\n(B) Coefficient of viscosity ($\\eta$)\\n(C) Universal gravitational constant ($G$)\\n(D) Surface tension ($S$)\\n\\nList II:\\n(I) $[M^1 L^{-1} T^{-1}]$\\n(II) $[M^1 L^0 T^{-2}]$\\n(III) $[M^1 L^2 T^{-1}]$\\n(IV) $[M^{-1} L^3 T^{-2}]$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Derive dimensions from $h = E/\\nu$, $F = 6\\pi\\eta r v$, $G = Fr^2/m^2$, and $S = F/l$.",
+    "explanation": "$h = E/\\nu \\implies [M L^2 T^{-1}]$ (A-III); $\\eta = F/(6\\pi rv) \\implies [M L^{-1} T^{-1}]$ (B-I); $G = Fr^2/m^2 \\implies [M^{-1} L^3 T^{-2}]$ (C-IV); and $S = F/l \\implies [M L^0 T^{-2}]$ (D-II).",
+    "source": "PYQ-Pattern (NEET-UG Physics — Units & Measurements)"
+  },
+  {
+    "id": "neet_phy_wep_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\\nStatement I: If a light body and a heavy body have equal linear momentum, the lighter body possesses greater kinetic energy.\\nStatement II: Kinetic energy is given by $K = \\frac{p^2}{2m}$, so at constant momentum $p$, kinetic energy is inversely proportional to mass $m$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $v = \\frac{p}{m}$ into $K = \\frac{1}{2}mv^2$.",
+    "explanation": "Both statements are true. Since $K = \\frac{1}{2}mv^2 = \\frac{p^2}{2m}$, for identical $p$, smaller mass $m$ yields larger kinetic energy $K$.",
+    "source": "PYQ-Pattern (NEET-UG Physics — Work, Energy and Power)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_c_as_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "What are the number of radial nodes and angular nodes, respectively, in a $3p$ orbital?",
+    "options": [
+      "$1, 1$",
+      "$2, 1$",
+      "$1, 2$",
+      "$2, 0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{Radial nodes} = n - l - 1$ and $\\text{Angular nodes} = l$, where $n = 3$ and $l = 1$.",
+    "explanation": "For a $3p$ orbital, principal quantum number $n = 3$ and azimuthal quantum number $l = 1$. Radial nodes $= n - l - 1 = 3 - 1 - 1 = 1$. Angular nodes $= l = 1$.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_bpc_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "In Lassaigne's test for the detection of nitrogen in an organic compound, the Prussian blue colour obtained on treating the sodium fusion extract with $\\text{FeSO}_4$, dilute $\\text{H}_2\\text{SO}_4$, and $\\text{FeCl}_3$ is due to the formation of:",
+    "options": [
+      "$\\text{Fe}_4[\\text{Fe}(\\text{CN})_6]_3$",
+      "$\\text{Na}_4[\\text{Fe}(\\text{CN})_6]$",
+      "$\\text{Fe}(\\text{SCN})_3$",
+      "$\\text{Na}_2[\\text{Fe}(\\text{CN})_5\\text{NO}]$"
+    ],
+    "correctIndex": 0,
+    "hint": "Ferric ferrocyanide (iron(III) hexacyanoferrate(II)) gives the characteristic Prussian blue precipitate.",
+    "explanation": "Sodium cyanide from the Lassaigne extract reacts with $\\text{Fe}^{2+}$ to form sodium hexacyanoferrate(II), which upon oxidation and reaction with $\\text{Fe}^{3+}$ forms Prussian blue ferric ferrocyanide, $\\text{Fe}_4[\\text{Fe}(\\text{CN})_6]_3$.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_cep_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which of the following elements has the most negative electron gain enthalpy in the modern periodic table?",
+    "options": [
+      "Fluorine ($\\text{F}$)",
+      "Chlorine ($\\text{Cl}$)",
+      "Oxygen ($\\text{O}$)",
+      "Bromine ($\\text{Br}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare the $2p$ subshell of fluorine with the larger $3p$ subshell of chlorine regarding inter-electronic repulsion.",
+    "explanation": "Chlorine has a more negative electron gain enthalpy ($-349\\text{ kJ/mol}$) than fluorine ($-328\\text{ kJ/mol}$) because the incoming electron in fluorine experiences stronger inter-electronic repulsion in the compact $2p$ orbital.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_cc_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "According to Crystal Field Theory (CFT), what is the Crystal Field Stabilisation Energy (CFSE) for a $d^4$ high-spin octahedral complex (neglecting pairing energy)?",
+    "options": [
+      "$-1.6\\Delta_o$",
+      "$-0.6\\Delta_o$",
+      "$-0.4\\Delta_o$",
+      "$+0.6\\Delta_o$"
+    ],
+    "correctIndex": 1,
+    "hint": "In a high-spin octahedral $d^4$ complex, the electronic configuration is $t_{2g}^3 e_g^1$.",
+    "explanation": "For $t_{2g}^3 e_g^1$, $\\text{CFSE} = 3(-0.4\\Delta_o) + 1(+0.6\\Delta_o) = -1.2\\Delta_o + 0.6\\Delta_o = -0.6\\Delta_o$.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_dfb_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the spin-only magnetic moment of $\\text{Mn}^{2+}$ ($Z = 25$) in its ground state?",
+    "options": [
+      "$3.87\\text{ BM}$",
+      "$4.90\\text{ BM}$",
+      "$5.92\\text{ BM}$",
+      "$1.73\\text{ BM}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\text{Mn}^{2+}$ has $3d^5$ configuration ($n = 5$ unpaired electrons); use $\\mu = \\sqrt{n(n+2)}\\text{ BM}$.",
+    "explanation": "$\\text{Mn}$ ($Z=25$) is $[\\text{Ar}]3d^5 4s^2$, so $\\text{Mn}^{2+}$ is $[\\text{Ar}]3d^5$ with $n = 5$ unpaired electrons. $\\mu = \\sqrt{5(5+2)} = \\sqrt{35} \\approx 5.92\\text{ BM}$.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_eq_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "What is the approximate $\\text{pH}$ of a $10^{-8}\\text{ M}$ aqueous solution of $\\text{HCl}$ at $298\\text{ K}$?",
+    "options": [
+      "$8.00$",
+      "$7.00$",
+      "$6.98$",
+      "$6.00$"
+    ],
+    "correctIndex": 2,
+    "hint": "An acidic solution cannot have $\\text{pH} > 7$ at $298\\text{ K}$; include the $\\text{H}^+$ contribution from auto-ionisation of water.",
+    "explanation": "Since the $\\text{HCl}$ concentration ($10^{-8}\\text{ M}$) is comparable to water's auto-ionisation, $[\\text{H}^+]_{\\text{total}} = 10^{-8} + x$ where $x([\\text{H}^+]_{\\text{total}}) = K_w = 10^{-14}$. Solving gives $[\\text{H}^+]_{\\text{total}} \\approx 1.05 \\times 10^{-7}\\text{ M}$, so $\\text{pH} = -\\log(1.05 \\times 10^{-7}) \\approx 6.98$.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_hc_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Reductive ozonolysis ($\\text{O}_3$ followed by $\\text{Zn}/\\text{H}_2\\text{O}$) of $2$-methylpropene yields:",
+    "options": [
+      "Propanone (acetone) and methanal (formaldehyde)",
+      "Ethanal and methanal",
+      "Two molecules of ethanal",
+      "Propanoic acid and carbon dioxide"
+    ],
+    "correctIndex": 0,
+    "hint": "Cleave the $\\text{C=C}$ bond of $(\\text{CH}_3)_2\\text{C=CH}_2$ and attach $=\\text{O}$ to each doubly bonded carbon.",
+    "explanation": "Reductive ozonolysis of $(\\text{CH}_3)_2\\text{C=CH}_2$ cleaves the double bond to yield $(\\text{CH}_3)_2\\text{C=O}$ (propanone/acetone) and $\\text{HCHO}$ (methanal/formaldehyde).",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_hal_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which of the following alkyl bromides reacts fastest with aqueous $\\text{OH}^-$ via an $\\text{S}_\\text{N}2$ mechanism?",
+    "options": [
+      "$(\\text{CH}_3)_3\\text{C-Br}$",
+      "$(\\text{CH}_3)_2\\text{CH-Br}$",
+      "$\\text{CH}_3\\text{CH}_2\\text{-Br}$",
+      "$\\text{CH}_3\\text{-Br}$"
+    ],
+    "correctIndex": 3,
+    "hint": "$\\text{S}_\\text{N}2$ reactions proceed through backside attack and are fastest for substrates with the least steric hindrance.",
+    "explanation": "The rate of $\\text{S}_\\text{N}2$ reaction decreases with increasing steric hindrance around the $\\alpha$-carbon: $\\text{CH}_3\\text{-Br} > 1^\\circ > 2^\\circ > 3^\\circ$. Hence, $\\text{CH}_3\\text{-Br}$ reacts fastest.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_on_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "When aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) is treated with $\\text{NaNO}_2$ and dilute $\\text{HCl}$ at $273\\text{–}278\\text{ K}$, the major product formed is:",
+    "options": [
+      "Nitrobenzene",
+      "Benzenediazonium chloride",
+      "Phenol",
+      "Phenylhydrazine"
+    ],
+    "correctIndex": 1,
+    "hint": "This reaction is known as diazotisation.",
+    "explanation": "Primary aromatic amines react with nitrous acid ($\\text{NaNO}_2 + \\text{HCl}$) at ice-cold temperatures ($273\\text{–}278\\text{ K}$) to form stable diazonium salts—specifically benzenediazonium chloride ($\\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$).",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_pb_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Which of the following oxoacids of phosphorus is dibasic (diprotic) and contains one $\\text{P–H}$ bond?",
+    "options": [
+      "$\\text{H}_3\\text{PO}_2$",
+      "$\\text{H}_3\\text{PO}_3$",
+      "$\\text{H}_3\\text{PO}_4$",
+      "$\\text{H}_4\\text{P}_2\\text{O}_7$"
+    ],
+    "correctIndex": 1,
+    "hint": "Basicity equals the number of ionisable $-\\text{OH}$ groups attached to phosphorus.",
+    "explanation": "Orthophosphorous acid ($\\text{H}_3\\text{PO}_3$) has one $\\text{P=O}$ bond, two $\\text{P–OH}$ bonds (hence dibasic), and one $\\text{P–H}$ bond. ($\\text{H}_3\\text{PO}_2$ is monobasic with two $\\text{P–H}$ bonds; $\\text{H}_3\\text{PO}_4$ is tribasic with no $\\text{P–H}$ bond.)",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_pboc_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Which of the following cyclic species is aromatic according to Hückel's rule?",
+    "options": [
+      "Cyclobutadiene",
+      "Cyclopentadienyl anion",
+      "Cyclopentadienyl cation",
+      "Cyclooctatetraene"
+    ],
+    "correctIndex": 1,
+    "hint": "An aromatic species must be cyclic, planar, completely conjugated, and have $(4n + 2)\\pi$ electrons.",
+    "explanation": "The cyclopentadienyl anion ($\\text{C}_5\\text{H}_5^-$) is cyclic, planar, completely conjugated, and possesses $6\\pi$ electrons ($4n + 2$ for $n = 1$), making it aromatic. Cyclobutadiene and cyclopentadienyl cation have $4\\pi$ electrons (antiaromatic), and cyclooctatetraene is non-planar (non-aromatic).",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_re_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Using Kohlrausch's law of independent migration of ions, how is the limiting molar conductivity $\\Lambda_m^\\circ(\\text{CH}_3\\text{COOH})$ expressed in terms of strong electrolytes?",
+    "options": [
+      "$\\Lambda_m^\\circ(\\text{CH}_3\\text{COONa}) + \\Lambda_m^\\circ(\\text{HCl}) + \\Lambda_m^\\circ(\\text{NaCl})$",
+      "$\\Lambda_m^\\circ(\\text{CH}_3\\text{COONa}) + \\Lambda_m^\\circ(\\text{HCl}) - \\Lambda_m^\\circ(\\text{NaCl})$",
+      "$\\Lambda_m^\\circ(\\text{NaCl}) + \\Lambda_m^\\circ(\\text{HCl}) - \\Lambda_m^\\circ(\\text{CH}_3\\text{COONa})$",
+      "$\\Lambda_m^\\circ(\\text{CH}_3\\text{COONa}) - \\Lambda_m^\\circ(\\text{HCl}) - \\Lambda_m^\\circ(\\text{NaCl})$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add the conductivities containing $\\text{CH}_3\\text{COO}^-$ and $\\text{H}^+$, then subtract the spectator ions $\\text{Na}^+$ and $\\text{Cl}^-$.",
+    "explanation": "By Kohlrausch's law, $\\Lambda_m^\\circ(\\text{CH}_3\\text{COOH}) = \\lambda^\\circ_{\\text{CH}_3\\text{COO}^-} + \\lambda^\\circ_{\\text{H}^+} = \\Lambda_m^\\circ(\\text{CH}_3\\text{COONa}) + \\Lambda_m^\\circ(\\text{HCl}) - \\Lambda_m^\\circ(\\text{NaCl})$.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_sol_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the van't Hoff factor ($i$) for a dilute aqueous solution of potassium ferrocyanide, $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$, assuming $100\\%$ dissociation?",
+    "options": [
+      "$2$",
+      "$4$",
+      "$5$",
+      "$11$"
+    ],
+    "correctIndex": 2,
+    "hint": "The complex ion $[\\text{Fe}(\\text{CN})_6]^{4-}$ does not dissociate further into $\\text{Fe}^{2+}$ and $\\text{CN}^-$ in water.",
+    "explanation": "In aqueous solution, $\\text{K}_4[\\text{Fe}(\\text{CN})_6] \\to 4\\text{K}^+ + [\\text{Fe}(\\text{CN})_6]^{4-}$, producing $4 + 1 = 5$ ions per formula unit. Thus, $i = 5$.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_c_sbc_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the molarity of pure water (density $= 1.0\\text{ g/mL}$, molar mass $= 18\\text{ g/mol}$) at $298\\text{ K}$?",
+    "options": [
+      "$18.0\\text{ M}$",
+      "$55.55\\text{ M}$",
+      "$1.0\\text{ M}$",
+      "$22.4\\text{ M}$"
+    ],
+    "correctIndex": 1,
+    "hint": "In $1\\text{ L}$ ($1000\\text{ mL}$) of water, the mass is $1000\\text{ g}$. Divide by the molar mass $18\\text{ g/mol}$.",
+    "explanation": "Mass of $1\\text{ L}$ of pure water $= 1000\\text{ mL} \\times 1.0\\text{ g/mL} = 1000\\text{ g}$. Number of moles $= \\frac{1000}{18} \\approx 55.55\\text{ mol}$, so molarity $= 55.55\\text{ M}$.",
+    "source": "JEE Main Chemistry (pattern-based)"
+  },
+  {
+    "id": "jee_m_bt_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the coefficient of $x^3$ in the binomial expansion of $(1 + 2x)^5$?",
+    "options": [
+      "$40$",
+      "$80$",
+      "$10$",
+      "$160$"
+    ],
+    "correctIndex": 1,
+    "hint": "The general term is $T_{r+1} = {}^5C_r (2x)^r$; set $r = 3$.",
+    "explanation": "The term containing $x^3$ is $T_4 = {}^5C_3 (2x)^3 = 10 \\times 8x^3 = 80x^3$. Hence, the coefficient of $x^3$ is $80$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "nu-phy-um-333-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A vernier callipers has $1\\text{ MSD} = 1\\text{ mm}$, and $10$ vernier scale divisions coincide with $9$ main scale divisions. When the jaws are closed, the vernier zero lies to the right of the main scale zero and the $4^{\\text{th}}$ vernier division coincides with a main scale division. While measuring a sphere's diameter, the main scale reads $2.4\\text{ cm}$ and the $6^{\\text{th}}$ vernier division coincides with a main scale division. Find the corrected diameter of the sphere.",
+    "options": [
+      "$2.42\\text{ cm}$",
+      "$2.50\\text{ cm}$",
+      "$2.46\\text{ cm}$",
+      "$2.38\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $\\text{LC} = 0.01\\text{ cm}$, positive zero error $= +4 \\times \\text{LC}$, and subtract the zero error from the observed reading.",
+    "explanation": "Least count $\\text{LC} = 1\\text{ mm} - \\frac{9}{10}\\text{ mm} = 0.1\\text{ mm} = 0.01\\text{ cm}$.\\nPositive zero error $= +4 \\times 0.01 = +0.04\\text{ cm}$.\\nObserved reading $= 2.4\\text{ cm} + 6 \\times 0.01\\text{ cm} = 2.46\\text{ cm}$.\\nCorrected diameter $= 2.46 - 0.04 = 2.42\\text{ cm}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-phy-wep-333-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Physical quantity) with List-II (SI unit and dimensional formula):\\n\\n**List-I**\\n(P) Work / Energy\\n(Q) Power\\n(R) Spring constant ($k$)\\n(S) Linear momentum ($p$)\\n\\n**List-II**\\n(1) $\\text{N/m}$, $[MT^{-2}]$\\n(2) $\\text{kg}\\cdot\\text{m/s}$, $[MLT^{-1}]$\\n(3) $\\text{Joule}$, $[ML^2T^{-2}]$\\n(4) $\\text{Watt}$, $[ML^2T^{-3}]$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $k = \\frac{F}{x}$, $p = mv$, $W = Fs$, and $P = \\frac{W}{t}$.",
+    "explanation": "(P) Work/Energy $\\rightarrow$ Joule, $[ML^2T^{-2}]$ (3).\\n(Q) Power $\\rightarrow$ Watt, $[ML^2T^{-3}]$ (4).\\n(R) Spring constant $k = F/x$ $\\rightarrow$ $\\text{N/m}$, $[MT^{-2}]$ (1).\\n(S) Momentum $p = mv$ $\\rightarrow$ $\\text{kg}\\cdot\\text{m/s}$, $[MLT^{-1}]$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-apdi-333-03",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** When converting a direct proposal using *'Let us ...'* (e.g., *He said, \"Let us go for a walk.\"*) into indirect speech, the reporting verb changes to *'proposed'* or *'suggested'* followed by *'that they/we should...'*.\\n**Statement-II:** In English grammar, an intransitive verb without any object (e.g., *\"The baby slept soundly.\"*) can always be converted into a standard passive-voice sentence.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether a passive sentence requires an object that becomes the new subject.",
+    "explanation": "Statement-I is true (standard rule for 'Let us' proposals). Statement-II is false because intransitive verbs lack a direct object to promote to the passive subject and therefore cannot be passivised.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-essi-333-04",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Incorrect sentence) with List-II (Grammatically correct sentence):\\n\\n**List-I**\\n(P) One of my friend lives in Delhi.\\n(Q) She prefers coffee than tea.\\n(R) He is senior than me by two years.\\n(S) Unless you do not work hard, you will fail.\\n\\n**List-II**\\n(1) He is senior to me by two years.\\n(2) Unless you work hard, you will fail.\\n(3) One of my friends lives in Delhi.\\n(4) She prefers coffee to tea.",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall 'one of + plural noun', 'prefer/senior + to', and that 'unless' already carries a negative meaning.",
+    "explanation": "(P) 'One of' takes a plural noun (*friends*) $\\rightarrow$ (3).\\n(Q) 'Prefer' takes *to* $\\rightarrow$ (4).\\n(R) Latin comparatives like 'senior' take *to* $\\rightarrow$ (1).\\n(S) 'Unless' is negative and must not take 'do not' $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-iow-333-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** The one-word substitution for *'a person who can use both hands with equal skill and ease'* is **ambidextrous**.\\n**Statement-II:** The idiom *'to spill the beans'* means to keep a secret strictly confidential.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the meaning of 'spill the beans'.",
+    "explanation": "Statement-I is true (`ambidextrous`). Statement-II is false because 'to spill the beans' means to **reveal or disclose secret information** (often inadvertently), not to keep it confidential.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gs-333-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Acid / Chemical compound) with List-II (Natural source / Common name):\\n\\n**List-I**\\n(P) Formic acid (Methanoic acid)\\n(Q) Tartaric acid\\n(R) $\\text{CaSO}_4\\cdot\\frac{1}{2}\\text{H}_2\\text{O}$\\n(S) $\\text{NaHCO}_3$\\n\\n**List-II**\\n(1) Plaster of Paris\\n(2) Baking soda\\n(3) Ant sting and nettle sting\\n(4) Tamarind and unripe grapes",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Match each common acid and calcium/sodium salt with its NCERT everyday-chemistry identity.",
+    "explanation": "(P) Formic acid $\\rightarrow$ Ant/nettle sting (3).\\n(Q) Tartaric acid $\\rightarrow$ Tamarind (4).\\n(R) $\\text{CaSO}_4\\cdot\\frac{1}{2}\\text{H}_2\\text{O}$ $\\rightarrow$ Plaster of Paris (1).\\n(S) $\\text{NaHCO}_3$ $\\rightarrow$ Baking soda (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ge-333-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** Stratospheric ozone shields life on Earth by absorbing harmful ultraviolet-B (UV-B) solar radiation, and ozone column thickness is measured in **Dobson Units (DU)**.\\n**Statement-II:** Tropospheric (ground-level) ozone acts as a beneficial shield that protects crops and human lungs from air pollution.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between 'good' stratospheric ozone and 'bad' ground-level ozone.",
+    "explanation": "Statement-I is true (stratospheric ozone absorbs UV-B and is measured in Dobson Units). Statement-II is false because ground-level (tropospheric) ozone is a toxic secondary air pollutant and a key component of photochemical smog that damages lungs and crops.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-hc-333-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Founded in $1336\\text{ CE}$ on the banks of the Tungabhadra River by Harihara I and Bukka Raya I of the Sangama dynasty, this South Indian empire reached its zenith under Krishnadevaraya ($1509\\text{–}1529\\text{ CE}$) of the Tuluva dynasty, who authored the Telugu classic *Amuktamalyada*. Identify this empire.",
+    "options": [
+      "Vijayanagara Empire",
+      "Bahmani Sultanate",
+      "Rashtrakuta Empire",
+      "Chola Empire"
+    ],
+    "correctIndex": 0,
+    "hint": "Its capital Hampi is a UNESCO World Heritage Site in Karnataka.",
+    "explanation": "Harihara I and Bukka Raya I established the **Vijayanagara Empire** in 1336 CE on the Tungabhadra River, and Krishnadevaraya (Tuluva dynasty) was its greatest ruler.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ie-333-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "India introduced the Goods and Services Tax (GST) via the $101^{\\text{st}}$ Constitutional Amendment Act (effective 1 July 2017) as a destination-based indirect tax. Which constitutional body, chaired by the Union Finance Minister and comprising State Finance Ministers, recommends GST rates, exemptions, and threshold limits?",
+    "options": [
+      "GST Council (under Article 279A)",
+      "Finance Commission (under Article 280)",
+      "NITI Aayog",
+      "Monetary Policy Committee"
+    ],
+    "correctIndex": 0,
+    "hint": "Check Article 279A inserted by the 101st Amendment Act.",
+    "explanation": "The **GST Council**, constituted under **Article 279A** of the Constitution and chaired by the Union Finance Minister, is the federal decision-making body for GST rates, exemptions, and rules.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ip-333-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** Under Article 110 of the Constitution of India, the Speaker of the Lok Sabha certifies whether a Bill is a Money Bill, and the Speaker's decision is final.\\n**Statement-II:** A Joint Sitting of both Houses of Parliament (Article 108) can be summoned by the President to resolve a deadlock over a Constitutional Amendment Bill under Article 368.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall which types of Bills CANNOT be referred to a Joint Sitting under Article 108.",
+    "explanation": "Statement-I is true (Article 110(3)). Statement-II is false because a Joint Sitting under Article 108 applies only to Ordinary Bills and Financial Bills—**never** to Money Bills or Constitutional Amendment Bills (which must be passed by each House separately).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-sgk-333-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Indian classical dance form) with List-II (State of origin):\\n\\n**List-I**\\n(P) Bharatanatyam\\n(Q) Kathakali\\n(R) Kuchipudi\\n(S) Sattriya\\n\\n**List-II**\\n(1) Andhra Pradesh\\n(2) Assam\\n(3) Tamil Nadu\\n(4) Kerala",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the Sangeet Natak Akademi classical dances and their home states.",
+    "explanation": "(P) Bharatanatyam $\\rightarrow$ Tamil Nadu (3).\\n(Q) Kathakali $\\rightarrow$ Kerala (4).\\n(R) Kuchipudi $\\rightarrow$ Andhra Pradesh (1).\\n(S) Sattriya $\\rightarrow$ Assam (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-brds-333-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In a family of six members ($P, Q, R, S, T, U$), $P$ and $Q$ are a married couple where $P$ is male. $R$ is the only son of $P$, and $S$ is the sister of $R$. $T$ is the daughter-in-law of $Q$, and $U$ is the son of $T$. How is $Q$ related to $U$?",
+    "options": [
+      "Paternal Grandmother",
+      "Maternal Grandmother",
+      "Mother",
+      "Aunt"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify $T$'s husband first ($R$, the only son of $P$ and $Q$), then trace $U$'s relation to $Q$.",
+    "explanation": "$P$ (father) and $Q$ (mother) have only one son $R$ and one daughter $S$. Since $T$ is $Q$'s daughter-in-law, $T$ must be married to $R$. Their son $U$ is therefore the grandson of $Q$ through $R$, making $Q$ the **Paternal Grandmother** of $U$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-ca-333-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** In a letter-to-number code where `A = 1, B = 2, ..., Z = 26`, if `CAT = 24` and `DOG = 26`, then `BAT = 23`.\\n**Reason (R):** Each word is coded by summing the alphabetical positions of its constituent letters (`B = 2, A = 1, T = 20`, giving $2 + 1 + 20 = 23$).",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check `C(3) + A(1) + T(20)` and `D(4) + O(15) + G(7)`.",
+    "explanation": "`CAT` $= 3 + 1 + 20 = 24$ and `DOG` $= 4 + 15 + 7 = 26$. Applying the same alphabetical-position sum rule to `BAT` gives $2 + 1 + 20 = 23$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-nvsr-333-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A large cube painted red on all six outer faces is cut into $27$ identical smaller cubes ($3 \\times 3 \\times 3$). Match List-I with List-II:\\n\\n**List-I**\\n(P) Smaller cubes with $3$ faces painted\\n(Q) Smaller cubes with $2$ faces painted\\n(R) Smaller cubes with $1$ face painted\\n(S) Smaller cubes with $0$ faces painted\\n\\n**List-II**\\n(1) $6$\\n(2) $1$\\n(3) $8$\\n(4) $12$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "For an $n \\times n \\times n$ cube ($n = 3$): $3$-face $= 8$, $2$-face $= 12(n-2)$, $1$-face $= 6(n-2)^2$, $0$-face $= (n-2)^3$.",
+    "explanation": "With $n = 3$:\\n(P) Corner cubes ($3$ faces painted) $= 8$ $\\rightarrow$ (3).\\n(Q) Edge-centre cubes ($2$ faces) $= 12(3-2) = 12$ $\\rightarrow$ (4).\\n(R) Face-centre cubes ($1$ face) $= 6(3-2)^2 = 6$ $\\rightarrow$ (1).\\n(S) Inner core ($0$ faces) $= (3-2)^3 = 1$ $\\rightarrow$ (2).\\nCheck: $8 + 12 + 6 + 1 = 27$. Thus P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-sc-333-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In the number series $2, 5, 10, 17, 26, 37, ?$, the missing term is $50$ (following $n^2 + 1$ for $n = 1, 2, 3, \\dots, 7$).\\n**Statement-II:** Among $29, 37, 43, 51$, the odd number out is $51$ because $51 = 3 \\times 17$ is composite, whereas $29, 37,$ and $43$ are prime numbers.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $7^2 + 1$ and the primality of $29, 37, 43,$ and $51$.",
+    "explanation": "For $n=7$, $7^2 + 1 = 50$ (Statement-I is true). Also $29, 37, 43$ are prime while $51 = 3 \\times 17$ is composite (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

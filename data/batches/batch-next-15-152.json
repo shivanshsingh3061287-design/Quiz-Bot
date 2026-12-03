@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_qa_tw_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A can complete a piece of work in $12$ days and B can complete the same work in $24$ days. In how many days will they complete the work if they work together?",
+    "options": [
+      "$6$ days",
+      "$8$ days",
+      "$10$ days",
+      "$18$ days"
+    ],
+    "correctIndex": 1,
+    "hint": "Add their one-day work rates: $\\frac{1}{12} + \\frac{1}{24}$.",
+    "explanation": "Together, their 1-day work $= \\frac{1}{12} + \\frac{1}{24} = \\frac{2 + 1}{24} = \\frac{3}{24} = \\frac{1}{8}$. Hence, they will complete the work together in $8$ days.",
+    "source": "SSC-CGL Quantitative Aptitude — Time & Work"
+  },
+  {
+    "id": "ssc_qa_tsd_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A train $150\\text{ m}$ long is running at a speed of $54\\text{ km/h}$. How much time will it take to cross an electric pole?",
+    "options": [
+      "$8\\text{ s}$",
+      "$10\\text{ s}$",
+      "$12\\text{ s}$",
+      "$15\\text{ s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert speed from $\\text{km/h}$ to $\\text{m/s}$ by multiplying by $\\frac{5}{18}$.",
+    "explanation": "Speed $= 54 \\times \\frac{5}{18} = 15\\text{ m/s}$. To cross a pole, the train covers its own length ($150\\text{ m}$), so time $= \\frac{150}{15} = 10\\text{ s}$.",
+    "source": "SSC-CGL Quantitative Aptitude — Time, Speed & Distance"
+  },
+  {
+    "id": "ssc_qa_th_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $\\sec\\theta + \\tan\\theta = 2$, what is the value of $\\sec\\theta - \\tan\\theta$?",
+    "options": [
+      "$0.25$",
+      "$0.5$",
+      "$1$",
+      "$2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the identity $\\sec^2\\theta - \\tan^2\\theta = 1$.",
+    "explanation": "Since $(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta) = \\sec^2\\theta - \\tan^2\\theta = 1$, we have $\\sec\\theta - \\tan\\theta = \\frac{1}{2} = 0.5$.",
+    "source": "SSC-CGL Quantitative Aptitude — Trigonometry"
+  },
+  {
+    "id": "upsc_csat_bndi_07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "The average of $5$ consecutive odd numbers is $27$. What is the largest of these five numbers?",
+    "options": [
+      "$29$",
+      "$31$",
+      "$33$",
+      "$35$"
+    ],
+    "correctIndex": 1,
+    "hint": "For an odd number of consecutive evenly spaced numbers, the average equals the middle number.",
+    "explanation": "The middle (3rd) number is $27$. Therefore, the five consecutive odd numbers are $23, 25, 27, 29, 31$, and the largest is $31$.",
+    "source": "UPSC CSAT — Basic Numeracy (Averages)"
+  },
+  {
+    "id": "upsc_csat_clr_07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In a row of $40$ students facing North, Riya is $14\\text{th}$ from the left end. What is her position from the right end?",
+    "options": [
+      "$25\\text{th}$",
+      "$26\\text{th}$",
+      "$27\\text{th}$",
+      "$28\\text{th}$"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\text{Position from right} = \\text{Total} - \\text{Position from left} + 1$.",
+    "explanation": "Position from the right end $= 40 - 14 + 1 = 27\\text{th}$.",
+    "source": "UPSC CSAT — Logical Reasoning (Ranking & Order)"
+  },
+  {
+    "id": "upsc_gs1_amac_07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which Chola ruler built the famous Brihadisvara Temple (Rajarajesvara Temple) at Thanjavur?",
+    "options": [
+      "Vijayalaya Chola",
+      "Rajaraja I",
+      "Rajendra I",
+      "Kulottunga I"
+    ],
+    "correctIndex": 1,
+    "hint": "His son Rajendra I later built the Brihadisvara Temple at Gangaikondacholapuram.",
+    "explanation": "The Brihadisvara Temple at Thanjavur was built by the Chola emperor Rajaraja I in the early 11th century CE and is a masterpiece of Dravidian temple architecture.",
+    "source": "Indian Art & Culture — Chola Temple Architecture"
+  },
+  {
+    "id": "upsc_gs1_ce_07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which multilateral grouping of major emerging economies originally comprised Brazil, Russia, India, China, and South Africa before expanding its membership in 2024?",
+    "options": [
+      "BIMSTEC",
+      "BRICS",
+      "SCO",
+      "QUAD"
+    ],
+    "correctIndex": 1,
+    "hint": "Its name is an acronym formed from the first letters of those five founding member countries.",
+    "explanation": "BRICS originally stood for Brazil, Russia, India, China, and South Africa, before welcoming new full members (Egypt, Ethiopia, Iran, and the UAE) in 2024.",
+    "source": "UPSC General Studies — International Groupings"
+  },
+  {
+    "id": "upsc_gs1_ge_07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which is the only floating national park in the world, located on Loktak Lake in Manipur?",
+    "options": [
+      "Kaziranga National Park",
+      "Keibul Lamjao National Park",
+      "Namdapha National Park",
+      "Manas National Park"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the last natural habitat of the endangered brow-antlered deer (Sangai).",
+    "explanation": "Keibul Lamjao National Park in Manipur is the world's only floating national park, characterised by floating decomposed plant material locally called *phumdis*, and is home to the Sangai deer.",
+    "source": "UPSC Environment & Geography — Protected Areas of India"
+  },
+  {
+    "id": "upsc_gs1_iesd_07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What does the term 'Stagflation' refer to in macroeconomics?",
+    "options": [
+      "High economic growth combined with deflation",
+      "Persistent high inflation combined with high unemployment and stagnant economic growth",
+      "Rapidly falling prices during an economic boom",
+      "Zero inflation with full employment"
+    ],
+    "correctIndex": 1,
+    "hint": "It is a portmanteau of 'stagnation' and 'inflation'.",
+    "explanation": "Stagflation is an economic condition characterised by slow or stagnant economic growth, high unemployment, and simultaneously rising prices (high inflation).",
+    "source": "UPSC Indian Economy — Inflation & Business Cycles"
+  },
+  {
+    "id": "upsc_gs1_ip_07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which Constitutional Amendment Act lowered the voting age for Lok Sabha and State Legislative Assembly elections in India from $21$ years to $18$ years?",
+    "options": [
+      "42nd Amendment Act",
+      "44th Amendment Act",
+      "61st Amendment Act",
+      "73rd Amendment Act"
+    ],
+    "correctIndex": 2,
+    "hint": "It was enacted in 1988 (effective March 1989), amending Article 326.",
+    "explanation": "The 61st Constitutional Amendment Act, 1988 amended Article 326 of the Constitution to reduce the voting age from $21$ years to $18$ years.",
+    "source": "Indian Polity — Constitutional Amendments"
+  },
+  {
+    "id": "upsc_gs1_mih_07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In which year was the Partition of Bengal (originally implemented in 1905) annulled by the British government?",
+    "options": [
+      "$1905$",
+      "$1907$",
+      "$1911$",
+      "$1919$"
+    ],
+    "correctIndex": 2,
+    "hint": "It was announced at the Delhi Durbar held in honour of King George V, along with the shifting of the capital from Calcutta to Delhi.",
+    "explanation": "The Partition of Bengal was annulled in 1911 by King George V at the Delhi Durbar, largely in response to the Swadeshi movement and revolutionary protests.",
+    "source": "Modern Indian History — Partition of Bengal & Swadeshi Movement"
+  },
+  {
+    "id": "upsc_gs1_st_07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In CRISPR-Cas9 gene editing technology, what is the primary role of the Cas9 protein?",
+    "options": [
+      "It acts as molecular scissors (an endonuclease) to cut DNA at a specific target site.",
+      "It synthesises proteins directly from amino acids.",
+      "It replicates mitochondrial RNA.",
+      "It transports oxygen across cell membranes."
+    ],
+    "correctIndex": 0,
+    "hint": "Guide RNA directs Cas9 to a matching DNA sequence, where Cas9 makes a double-stranded cut.",
+    "explanation": "Cas9 (CRISPR-associated protein 9) is an RNA-guided DNA endonuclease that acts as molecular scissors to cleave DNA at a precise location specified by the guide RNA.",
+    "source": "UPSC Science & Technology — Biotechnology (Gene Editing)"
+  },
+  {
+    "id": "cbse10_eng_drs_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Convert the following sentence into Reported Speech:\nHe said to me, \"Where do you live?\"",
+    "options": [
+      "He asked me where I lived.",
+      "He asked me where did I live.",
+      "He asked me where do I live.",
+      "He told me where I live."
+    ],
+    "correctIndex": 0,
+    "hint": "In reported questions, use assertive word order (subject before verb) and shift simple present ('do live') to simple past ('lived').",
+    "explanation": "In indirect speech, 'said to' becomes 'asked', the interrogative structure changes to statement word order ('where I lived'), and simple present shifts to simple past.",
+    "source": "CBSE Class 10 English Grammar — Reported Speech"
+  },
+  {
+    "id": "cbse10_eng_ffpp_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In G.L. Fuentes's *A Letter to God*, how much money did Lencho actually receive in the envelope from the postmaster, compared to the $100$ pesos he had requested?",
+    "options": [
+      "$50$ pesos",
+      "$70$ pesos",
+      "$80$ pesos",
+      "$100$ pesos"
+    ],
+    "correctIndex": 1,
+    "hint": "He received only a little more than half of what he had asked for, leading him to call the post office employees 'a bunch of crooks'.",
+    "explanation": "The postmaster and his colleagues could only gather $70$ pesos, which they sent to Lencho in an envelope signed 'God'.",
+    "source": "NCERT Class 10 English (First Flight) — A Letter to God"
+  },
+  {
+    "id": "cbse10_eng_fwf_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In James Herriot's *A Triumph of Surgery*, what was the real cause of Tricki the dog's illness?",
+    "options": [
+      "A rare viral infection",
+      "Overfeeding of rich food and lack of exercise by Mrs. Pumphrey",
+      "A fracture in his hind leg",
+      "An allergy to dog biscuits"
+    ],
+    "correctIndex": 1,
+    "hint": "Mrs. Pumphrey fed him malt, cod-liver oil, Horlicks, cream cakes, and chocolates.",
+    "explanation": "Tricki became hugely fat and listless solely because his doting mistress, Mrs. Pumphrey, overfed him rich treats and did not give him enough exercise.",
+    "source": "NCERT Class 10 English (Footprints Without Feet) — A Triumph of Surgery"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-math-pc-410-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** The number of distinct $4$-digit even numbers that can be formed using the digits $1, 2, 3, 4, 5$ without repetition is $48$.\n**Statement II:** For all integers $n \\ge r \\ge 0$, ${}^nP_r = r! \\cdot {}^nC_r$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Fix the units digit first from $\\{2, 4\\}$, then fill the remaining $3$ places from the remaining $4$ digits.",
+    "explanation": "For a $4$-digit even number, the units digit must be $2$ or $4$ ($2$ choices). The remaining $3$ places can be filled from the remaining $4$ digits in ${}^4P_3 = 4 \\times 3 \\times 2 = 24$ ways, giving $2 \\times 24 = 48$ numbers (Statement I is true). Also, ${}^nP_r = \\frac{n!}{(n-r)!} = r! \\cdot \\frac{n!}{r!(n-r)!} = r! \\cdot {}^nC_r$ (Statement II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-prob-410-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** If $A$ and $B$ are mutually exclusive events of a random experiment with $P(A) = 0.3$ and $P(B) = 0.5$, then $P(A \\cup B) = 0.8$.\n**Reason (R):** For any two mutually exclusive events $A$ and $B$, $P(A \\cap B) = 0$, so $P(A \\cup B) = P(A) + P(B)$.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the addition rule $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$ with $A \\cap B = \\emptyset$.",
+    "explanation": "Since $A$ and $B$ are mutually exclusive, $A \\cap B = \\emptyset$, so $P(A \\cap B) = 0$. Therefore $P(A \\cup B) = P(A) + P(B) = 0.3 + 0.5 = 0.8$. Both A and R are true, and R correctly explains A.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-rf-410-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "The graph of $f(x) = |x - 2| + 1$ forms a V-shaped curve in the Cartesian plane with its vertex at $(2, 1)$ opening upward. Which of the following gives the exact domain and range of $f$?",
+    "options": [
+      "Domain: $\\mathbb{R}$, Range: $[1, \\infty)$",
+      "Domain: $\\mathbb{R}$, Range: $[0, \\infty)$",
+      "Domain: $[2, \\infty)$, Range: $[1, \\infty)$",
+      "Domain: $\\mathbb{R}$, Range: $(1, \\infty)$"
+    ],
+    "correctIndex": 0,
+    "hint": "$|x - 2|$ is defined for every real $x$ and attains its minimum value $0$ at $x = 2$.",
+    "explanation": "Since $|x - 2|$ is defined for all $x \\in \\mathbb{R}$, the domain is $\\mathbb{R}$. Because $|x - 2| \\ge 0$ with equality at $x = 2$, we have $f(x) = |x - 2| + 1 \\ge 1$, so the range is $[1, \\infty)$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ss-410-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A geometric pattern of nested squares $S_1, S_2, S_3, \\dots$ is constructed by starting with an outermost square $S_1$ of side length $8\\text{ cm}$, and forming each subsequent square $S_{k+1}$ by joining the midpoints of the four sides of $S_k$. What is the sum of the areas of all infinitely many squares?",
+    "options": [
+      "$128\\text{ cm}^2$",
+      "$96\\text{ cm}^2$",
+      "$112\\text{ cm}^2$",
+      "$256\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Joining the midpoints of a square of side $s$ yields a square of side $\\frac{s}{\\sqrt{2}}$, so each area is half the previous area.",
+    "explanation": "The area of $S_1$ is $a = 8^2 = 64\\text{ cm}^2$. Joining midpoints of $S_k$ (side $s_k$) gives $S_{k+1}$ of side $\\sqrt{(s_k/2)^2 + (s_k/2)^2} = \\frac{s_k}{\\sqrt{2}}$, so $\\text{Area}(S_{k+1}) = \\frac{1}{2}\\text{Area}(S_k)$. Thus the areas form an infinite G.P. with $a = 64$ and $r = \\frac{1}{2}$, giving $S_\\infty = \\frac{64}{1 - 1/2} = 128\\text{ cm}^2$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sets-410-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Let $A = \\{1, 2, 3, 4\\}$ and $B = \\{3, 4, 5, 6\\}$. Match Column I with Column II:\n**Column I**\nA. $A \\cup B$\nB. $A \\cap B$\nC. $A - B$\nD. Number of subsets of $A \\cap B$\n\n**Column II**\n(i) $\\{1, 2\\}$\n(ii) $\\{1, 2, 3, 4, 5, 6\\}$\n(iii) $4$\n(iv) $\\{3, 4\\}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall that a set with $k$ elements has $2^k$ subsets.",
+    "explanation": "$A \\cup B = \\{1, 2, 3, 4, 5, 6\\}$ [A-(ii)], $A \\cap B = \\{3, 4\\}$ [B-(iv)], $A - B = \\{1, 2\\}$ [C-(i)], and since $n(A \\cap B) = 2$, the number of subsets of $A \\cap B$ is $2^2 = 4$ [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-stat-410-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A data set of $5$ observations plotted on a dot diagram consists of the values $4, 6, 8, 10, 12$. What is the variance ($\\sigma^2$) of this data set?",
+    "options": [
+      "$8$",
+      "$4$",
+      "$\\sqrt{8}$",
+      "$10$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the mean $\\bar{x}$ first, then average the squared deviations $(x_i - \\bar{x})^2$.",
+    "explanation": "The mean is $\\bar{x} = \\frac{4 + 6 + 8 + 10 + 12}{5} = 8$. The squared deviations from $8$ are $(-4)^2 + (-2)^2 + 0^2 + 2^2 + 4^2 = 16 + 4 + 0 + 4 + 16 = 40$. Thus, variance $\\sigma^2 = \\frac{40}{5} = 8$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sl-410-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Find the perpendicular distance from the point $(3, -2)$ to the straight line passing through the points $(1, 1)$ and $(5, 4)$.",
+    "options": [
+      "$\\dfrac{18}{5}$",
+      "$\\dfrac{16}{5}$",
+      "$\\dfrac{14}{5}$",
+      "$4$"
+    ],
+    "correctIndex": 0,
+    "hint": "First write the line equation in $Ax + By + C = 0$ form, then apply $d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}$.",
+    "explanation": "The slope of the line through $(1, 1)$ and $(5, 4)$ is $m = \\frac{4-1}{5-1} = \\frac{3}{4}$. Its equation is $y - 1 = \\frac{3}{4}(x - 1) \\implies 3x - 4y + 1 = 0$. The perpendicular distance from $(3, -2)$ is $d = \\frac{|3(3) - 4(-2) + 1|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|9 + 8 + 1|}{5} = \\frac{18}{5}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-tf-410-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "**Case Study:** A flywheel of radius $0.5\\text{ m}$ rotates uniformly at $360$ revolutions per minute. How many radians does it turn in $1$ second, and what arc length does a point on its rim trace in $1$ second?",
+    "options": [
+      "$12\\pi\\text{ rad}$ and $6\\pi\\text{ m}$",
+      "$6\\pi\\text{ rad}$ and $3\\pi\\text{ m}$",
+      "$12\\pi\\text{ rad}$ and $12\\pi\\text{ m}$",
+      "$24\\pi\\text{ rad}$ and $12\\pi\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert revolutions per minute to revolutions per second, multiply by $2\\pi$ for radians, and use $l = r\\theta$.",
+    "explanation": "In $1$ second, the wheel makes $\\frac{360}{60} = 6$ revolutions. Since $1$ revolution equals $2\\pi$ radians, the angle turned in $1$ second is $\\theta = 6 \\times 2\\pi = 12\\pi\\text{ rad}$. The arc length traced is $l = r\\theta = 0.5 \\times 12\\pi = 6\\pi\\text{ m}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-grav-410-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A satellite of mass $m$ orbits the Earth (radius $R_E$, surface acceleration due to gravity $g$) in a circular orbit of radius $2R_E$. What minimum energy must be supplied to transfer the satellite to a higher circular orbit of radius $4R_E$?",
+    "options": [
+      "$\\dfrac{1}{8}mgR_E$",
+      "$\\dfrac{1}{4}mgR_E$",
+      "$\\dfrac{1}{2}mgR_E$",
+      "$\\dfrac{3}{8}mgR_E$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $E(r) = -\\frac{GMm}{2r}$ and substitute $GM = gR_E^2$.",
+    "explanation": "Total mechanical energy in a circular orbit of radius $r$ is $E = -\\frac{GMm}{2r}$. Thus $\\Delta E = E_f - E_i = -\\frac{GMm}{8R_E} - \\left(-\\frac{GMm}{4R_E}\\right) = \\frac{GMm}{8R_E}$. Using $GM = gR_E^2$, we obtain $\\Delta E = \\frac{1}{8}mgR_E$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-kt-410-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** According to the kinetic theory of ideal gases, the average translational kinetic energy per molecule depends only on the absolute temperature $T$ and equals $\\frac{3}{2}k_B T$.\n**Statement II:** At the same temperature, hydrogen ($\\text{H}_2$) molecules and oxygen ($\\text{O}_2$) molecules have the same root-mean-square (rms) speed.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare $E_{\\text{avg}} = \\frac{3}{2}k_BT$ with $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$.",
+    "explanation": "Average translational kinetic energy per molecule is $\\frac{3}{2}k_B T$, independent of molar mass (Statement I is true). However, $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$ depends inversely on $\\sqrt{M}$, so $\\text{H}_2$ ($M=2\\text{ g mol}^{-1}$) has $4$ times the rms speed of $\\text{O}_2$ ($M=32\\text{ g mol}^{-1}$) at the same temperature (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-lom-410-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** On a frictionless circular road of radius $R$ banked at an angle $\\theta$, the optimum speed for safe turning without relying on friction is $v = \\sqrt{Rg\\tan\\theta}$.\n**Statement II:** Action and reaction forces in Newton's third law always act on the same body and therefore cancel each other out.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether action and reaction act on the same object or on two interacting objects.",
+    "explanation": "Equating $N\\sin\\theta = \\frac{mv^2}{R}$ and $N\\cos\\theta = mg$ yields $v = \\sqrt{Rg\\tan\\theta}$ (Statement I is true). Action and reaction forces always act on two different interacting bodies, so they never cancel each other on a single body (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mpf-410-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "In a horizontal Venturimeter setup, water ($\\rho = 1000\\text{ kg m}^{-3}$) flows steadily at $2\\text{ m s}^{-1}$ in the wider pipe section where the gauge pressure is $1.5 \\times 10^4\\text{ Pa}$. If the cross-sectional area of the narrow throat is half that of the wider section, what is the gauge pressure at the throat?",
+    "options": [
+      "$9.0 \\times 10^3\\text{ Pa}$",
+      "$1.2 \\times 10^4\\text{ Pa}$",
+      "$6.0 \\times 10^3\\text{ Pa}$",
+      "$2.1 \\times 10^4\\text{ Pa}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $v_2$ using $A_1v_1 = A_2v_2$, then apply Bernoulli's equation $P_1 + \\frac{1}{2}\\rho v_1^2 = P_2 + \\frac{1}{2}\\rho v_2^2$.",
+    "explanation": "By the equation of continuity, $A_1 v_1 = (A_1/2) v_2 \\implies v_2 = 2v_1 = 4\\text{ m s}^{-1}$. Applying Bernoulli's principle for a horizontal pipe: $P_2 = P_1 - \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 1.5 \\times 10^4 - \\frac{1}{2}(1000)(16 - 4) = 15000 - 6000 = 9.0 \\times 10^3\\text{ Pa}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mps-410-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** Steel is more elastic than rubber because for the same tensile stress, steel undergoes much smaller longitudinal strain and thus has a higher Young's modulus.\n**Statement II:** Within the proportional limit, the Young's modulus of a uniform wire depends on its length and cross-sectional area.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall that Young's modulus $Y = \\text{stress}/\\text{strain}$ is an intensive material constant.",
+    "explanation": "Since $Y = \\frac{\\text{Stress}}{\\text{Strain}}$, a smaller strain for the same stress means a larger $Y$, making steel more elastic than rubber (Statement I is true). Young's modulus depends only on the material (and temperature), not on the wire's length or cross-sectional area (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mp-410-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "For a ground-to-ground projectile launched with initial speed $u$ at an angle $\\theta$ above the horizontal (neglecting air resistance), match Column I with Column II:\n**Column I**\nA. Time of flight ($T$)\nB. Maximum height ($H$)\nC. Horizontal range ($R$)\nD. Speed at the highest point\n\n**Column II**\n(i) $\\dfrac{u^2\\sin 2\\theta}{g}$\n(ii) $\\dfrac{2u\\sin\\theta}{g}$\n(iii) $u\\cos\\theta$\n(iv) $\\dfrac{u^2\\sin^2\\theta}{2g}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "At the highest point, the vertical velocity component $v_y = 0$, leaving only $v_x = u\\cos\\theta$.",
+    "explanation": "Standard projectile relations give $T = \\frac{2u\\sin\\theta}{g}$ [A-(ii)], $H = \\frac{u^2\\sin^2\\theta}{2g}$ [B-(iv)], $R = \\frac{u^2\\sin 2\\theta}{g}$ [C-(i)], and at the apex $v_y = 0$, so speed equals $u\\cos\\theta$ [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-msl-410-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match Column I (1D Kinematics Graph Feature) with Column II (Physical Quantity Represented):\n**Column I**\nA. Slope of position-time ($x\\text{-}t$) graph\nB. Slope of velocity-time ($v\\text{-}t$) graph\nC. Area under velocity-time ($v\\text{-}t$) graph\nD. Area under acceleration-time ($a\\text{-}t$) graph\n\n**Column II**\n(i) Instantaneous acceleration\n(ii) Change in velocity\n(iii) Instantaneous velocity\n(iv) Displacement",
+    "options": [
+      "A-(iii), B-(i), C-(iv), D-(ii)",
+      "A-(i), B-(iii), C-(iv), D-(ii)",
+      "A-(iii), B-(i), C-(ii), D-(iv)",
+      "A-(iv), B-(i), C-(iii), D-(ii)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $v = dx/dt$, $a = dv/dt$, $\\Delta x = \\int v\\,dt$, and $\\Delta v = \\int a\\,dt$.",
+    "explanation": "The slope of $x\\text{-}t$ is $dx/dt = v$ [A-(iii)], the slope of $v\\text{-}t$ is $dv/dt = a$ [B-(i)], the area under $v\\text{-}t$ is $\\int v\\,dt = \\Delta x$ (displacement) [C-(iv)], and the area under $a\\text{-}t$ is $\\int a\\,dt = \\Delta v$ (change in velocity) [D-(ii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

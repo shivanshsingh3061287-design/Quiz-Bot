@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-pe-micro-419-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A consumer has a fixed income of $M = ₹\\,120$ to spend on Good $X$ ($P_X = ₹\\,10$) and Good $Y$ ($P_Y = ₹\\,15$). At the current bundle $(X, Y) = (6, 4)$, the marginal utilities are $MU_X = 30\\text{ utils}$ and $MU_Y = 30\\text{ utils}$. Assuming diminishing marginal utility, what is the magnitude of the slope of the budget line, and how should the consumer adjust consumption to reach equilibrium?",
+    "options": [
+      "Slope magnitude $\\dfrac{2}{3}$; buy more of Good $X$ and less of Good $Y$",
+      "Slope magnitude $\\dfrac{3}{2}$; buy more of Good $X$ and less of Good $Y$",
+      "Slope magnitude $\\dfrac{2}{3}$; buy more of Good $Y$ and less of Good $X$",
+      "Slope magnitude $\\dfrac{2}{3}$; no adjustment needed (already in equilibrium)"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare $\\frac{MU_X}{P_X}$ with $\\frac{MU_Y}{P_Y}$ and compute $\\left|-\\frac{P_X}{P_Y}\\right|$.",
+    "explanation": "The budget line slope magnitude is $\\frac{P_X}{P_Y} = \\frac{10}{15} = \\frac{2}{3}$. Currently, $\\frac{MU_X}{P_X} = \\frac{30}{10} = 3\\text{ utils/₹}$ exceeds $\\frac{MU_Y}{P_Y} = \\frac{30}{15} = 2\\text{ utils/₹}$. To maximize utility, the consumer should buy more $X$ (lowering $MU_X$) and less $Y$ (raising $MU_Y$) until $\\frac{MU_X}{P_X} = \\frac{MU_Y}{P_Y}$.",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-pe-macro-419-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (Macroeconomic Concept) with Column II (Formula):\n**Column I**\nA. National Income ($\\text{NNP}_{\\text{FC}}$)\nB. Investment Multiplier ($k$)\nC. Primary Deficit\nD. Money Multiplier\n\n**Column II**\n(i) $\\text{Fiscal Deficit} - \\text{Interest Payments}$\n(ii) $\\text{GNP}_{\\text{MP}} - \\text{Depreciation} - \\text{Net Indirect Taxes}$\n(iii) $\\dfrac{1}{\\text{LRR}}$ (where $\\text{LRR}$ is Legal Reserve Ratio)\n(iv) $\\dfrac{1}{1 - \\text{MPC}} = \\dfrac{1}{\\text{MPS}}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Subtract depreciation (Gross to Net) and net indirect taxes (Market Price to Factor Cost) to get $\\text{NNP}_{\\text{FC}}$.",
+    "explanation": "$\\text{NNP}_{\\text{FC}} = \\text{GNP}_{\\text{MP}} - \\text{Depreciation} - \\text{NIT}$ [A-(ii)]. The Keynesian investment multiplier is $k = \\frac{1}{1 - \\text{MPC}} = \\frac{1}{\\text{MPS}}$ [B-(iv)]. Primary deficit excludes interest obligations: $\\text{Fiscal Deficit} - \\text{Interest Payments}$ [C-(i)]. Money multiplier equals $\\frac{1}{\\text{LRR}}$ [D-(iii)].",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-pe-pisi-419-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Based on the recommendations of the States Reorganisation Commission (1953), the States Reorganisation Act of 1956 created $14$ States and $6$ Union Territories broadly along linguistic lines.\n**Statement II:** The Tashkent Agreement (January 1966) was signed between India and China to resolve the 1962 border conflict.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall which two leaders signed the Tashkent Agreement in 1966.",
+    "explanation": "The States Reorganisation Act of 1956 reorganized India into $14$ States and $6$ Union Territories (Statement I is true). The Tashkent Agreement (10 January 1966) was signed between Indian Prime Minister Lal Bahadur Shastri and Pakistani President Ayub Khan following the 1965 Indo-Pak war, not with China (Statement II is false).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-eng-rci-419-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements regarding reading comprehension:\n**Statement I:** A passage's *central idea* is the overarching thesis unifying all paragraphs, whereas *supporting details* provide evidence, examples, or data to substantiate it.\n**Statement II:** An author who employs irony and understatement to critique a social custom is always adopting a strictly literal, uncritical tone.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Consider whether irony conveys literal meaning or an implied, often satirical contrast.",
+    "explanation": "The central idea unifies the passage while supporting details back it up (Statement I is true). Irony and understatement rely on non-literal, implied contrast—often producing a satirical, sceptical, or critical tone rather than a literal uncritical one (Statement II is false).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-eng-var-419-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Verbal Ability & Rearrangement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** In sentence-rearrangement (para-jumble) questions, a sentence starting with a demonstrative phrase such as \"This phenomenon\" or a contrast marker like \"However\" generally cannot serve as the opening sentence of a paragraph.\n**Reason (R):** Such cohesive markers presuppose an antecedent noun phrase or an earlier claim that must first be introduced in a preceding sentence.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about anaphoric reference and discourse coherence.",
+    "explanation": "Demonstrative references ('This phenomenon') and contrast linkers ('However') depend on prior context; placing them first leaves the reference unresolved. Both A and R are true, and R correctly explains A.",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-eng-vsa-419-06",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Vocabulary, Synonyms & Antonyms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements on English vocabulary:\n**Statement I:** *Ubiquitous* and *omnipresent* are synonyms meaning \"present everywhere,\" whereas *ephemeral* (short-lived) is an antonym of *perpetual* (lasting forever).\n**Statement II:** The adjective *laconic* means \"excessively talkative and wordy.\"\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish *laconic* (brief, terse) from *loquacious* / *garrulous* (talkative).",
+    "explanation": "*Ubiquitous* and *omnipresent* both mean present everywhere, and *ephemeral* contrasts with *perpetual* (Statement I is true). *Laconic* means using very few words (terse/concise), the opposite of verbose or talkative (Statement II is false).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-gt-gkca-419-07",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "General Knowledge & Current Affairs",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** The Finance Commission of India is a constitutional body constituted by the President every five years under Article 280 to recommend the vertical and horizontal distribution of tax revenues between the Union and the States.\n**Statement II:** The Comptroller and Auditor General (CAG) of India is appointed by the Prime Minister and holds office during the pleasure of the Lok Sabha Speaker.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall Article 148 regarding the appointment and security of tenure of the CAG of India.",
+    "explanation": "Article 280 provides for the Finance Commission constituted by the President every five years (Statement I is true). Under Article 148, the CAG is appointed by the President of India and enjoys security of tenure (removable only in the same manner as a Supreme Court judge, not at pleasure) (Statement II is false).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-gt-lr-419-08",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements regarding deductive syllogisms:\n**Statement I:** From the premises \"All $A$ are $B$\" and \"No $B$ is $C$\", the conclusion \"No $A$ is $C$\" necessarily follows.\n**Statement II:** From the premises \"Some $P$ are $Q$\" and \"Some $Q$ are $R$\", the conclusion \"All $P$ are $R$\" necessarily follows.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Use Venn diagrams: $A \\subseteq B$ and $B \\cap C = \\emptyset$ vs overlapping circles $P, Q, R$.",
+    "explanation": "If $A \\subseteq B$ and $B$ is disjoint from $C$, then $A$ cannot intersect $C$, so \"No $A$ is $C$\" is valid (Statement I is true). From two \"Some\" premises, $P$ and $R$ need not overlap at all, so \"All $P$ are $R$\" is invalid (Statement II is false).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-gt-nadi-419-09",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** If a trader marks an article $25\\%$ above its cost price and then offers a $20\\%$ discount on the marked price, the transaction results in no profit and no loss ($0\\%$).\n**Statement II:** The compound interest on ₹$10{,}000$ at $10\\%$ per annum for $2$ years, compounded annually, is ₹$2{,}000$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check $1.25 \\times 0.80$ and compute $10000\\left[(1.1)^2 - 1\\right]$.",
+    "explanation": "If $CP = 100$, $MP = 125$, and $SP = 125 \\times 0.80 = 100$, yielding $0\\%$ profit/loss (Statement I is true). Compound interest $= 10000(1.1^2 - 1) = 10000(0.21) = ₹\\,2{,}100$, whereas ₹$2{,}000$ is the simple interest (Statement II is false).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-gt-qr-419-10",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Two trains of lengths $120\\text{ m}$ and $180\\text{ m}$ moving in opposite directions at $54\\text{ km/h}$ and $36\\text{ km/h}$ respectively cross each other completely in $12\\text{ s}$.\n**Statement II:** The arithmetic mean of the first $5$ prime numbers is $5.6$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relative speed $= (54 + 36) \\times \\frac{5}{18}\\text{ m/s}$, and the first $5$ primes are $2, 3, 5, 7, 11$.",
+    "explanation": "Relative speed $= 90\\text{ km/h} = 25\\text{ m/s}$; total distance $= 120 + 180 = 300\\text{ m}$, so crossing time $= \\frac{300}{25} = 12\\text{ s}$ (Statement I is true). First $5$ primes are $2, 3, 5, 7, 11$, whose mean is $\\frac{2+3+5+7+11}{5} = \\frac{28}{5} = 5.6$ (Statement II is true).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-as-419-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Given below are two statements:\n**Statement I:** In a hydrogen atom, the $3s$, $3p$, and $3d$ orbitals are degenerate because orbital energy depends solely on $n$, whereas in multi-electron atoms orbital energy depends on both $n$ and $l$ due to shielding and penetration.\n**Statement II:** A $3d_{z^2}$ orbital has $2$ radial nodes and $1$ angular node.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute radial nodes $= n - l - 1$ and angular nodes $= l$ for $3d$ ($n=3, l=2$).",
+    "explanation": "Hydrogen's single electron experiences no shielding, so energy depends only on $n$; multi-electron atoms show $n+l$ splitting (Statement I is true). For $3d_{z^2}$ ($n=3, l=2$), radial nodes $= 3 - 2 - 1 = 0$ and angular nodes $= l = 2$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-bpc-419-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In a qualitative inorganic salt-analysis scheme, an aqueous salt solution yields a white precipitate upon addition of $\\text{BaCl}_2$ solution, and this white precipitate remains **insoluble** in concentrated $\\text{HCl}$. Which anion is confirmed?",
+    "options": [
+      "$\\text{SO}_4^{2-}$",
+      "$\\text{SO}_3^{2-}$",
+      "$\\text{CO}_3^{2-}$",
+      "$\\text{NO}_3^-$"
+    ],
+    "correctIndex": 0,
+    "hint": "$\\text{BaSO}_3$ and $\\text{BaCO}_3$ dissolve in mineral acids, whereas $\\text{BaSO}_4$ does not.",
+    "explanation": "$\\text{BaCl}_2$ reacts with $\\text{SO}_4^{2-}$ to form a white precipitate of $\\text{BaSO}_4$, which is insoluble in concentrated $\\text{HCl}$ (unlike $\\text{BaSO}_3$ and $\\text{BaCO}_3$, which dissolve in $\\text{HCl}$ with evolution of $\\text{SO}_2$ or $\\text{CO}_2$).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-cb-419-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Given below are two statements:\n**Statement I:** According to Molecular Orbital Theory, $\\text{O}_2$ is paramagnetic with bond order $2$ (two unpaired electrons in $\\pi^* 2p_x$ and $\\pi^* 2p_y$), whereas the peroxide ion $\\text{O}_2^{2-}$ is diamagnetic with bond order $1$.\n**Statement II:** In $\\text{SF}_4$, the central sulphur atom is $sp^3d$ hybridized with one lone pair at an axial position, giving a square-planar molecular geometry.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "In trigonal bipyramidal ($sp^3d$) electron geometry, where does a lone pair sit to minimize $90^\\circ$ repulsions?",
+    "explanation": "MOT gives $\\text{O}_2$ bond order $= \\frac{10-6}{2} = 2$ (paramagnetic) and $\\text{O}_2^{2-}$ bond order $= \\frac{10-8}{2} = 1$ (diamagnetic) (Statement I is true). In $\\text{SF}_4$ ($sp^3d$, $4$ BP + $1$ LP), the lone pair occupies an **equatorial** position to minimize $90^\\circ$ repulsions, giving a see-saw shape, not square-planar (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-ck-419-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (Reaction Order) with Column II (Rate Constant Unit / Half-Life Dependence on $[A]_0$):\n**Column I**\nA. Zero-order reaction\nB. First-order reaction\nC. Second-order reaction\nD. $n$-th order reaction ($n \\neq 1$)\n\n**Column II**\n(i) $\\text{L mol}^{-1}\\text{ s}^{-1}$; $t_{1/2} \\propto [A]_0^{-1}$\n(ii) $\\text{mol L}^{-1}\\text{ s}^{-1}$; $t_{1/2} \\propto [A]_0$\n(iii) $t_{1/2} \\propto [A]_0^{1-n}$\n(iv) $\\text{s}^{-1}$; $t_{1/2}$ is independent of $[A]_0$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Use unit of $k = (\\text{mol L}^{-1})^{1-n}\\text{ s}^{-1}$ and $t_{1/2} \\propto [A]_0^{1-n}$.",
+    "explanation": "For $n=0$: $k$ has unit $\\text{mol L}^{-1}\\text{ s}^{-1}$ and $t_{1/2} = [A]_0/(2k)$ [A-(ii)]. For $n=1$: $k$ has unit $\\text{s}^{-1}$ and $t_{1/2} = \\ln 2/k$ [B-(iv)]. For $n=2$: $k$ has unit $\\text{L mol}^{-1}\\text{ s}^{-1}$ and $t_{1/2} = 1/(k[A]_0)$ [C-(i)]. In general ($n \\neq 1$), $t_{1/2} \\propto [A]_0^{1-n}$ [D-(iii)].",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-cep-419-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Given below are two statements:\n**Statement I:** The first ionization enthalpy of nitrogen ($\\text{N}$) is higher than that of oxygen ($\\text{O}$) because $\\text{N}$ has a stable half-filled $2p^3$ configuration, whereas $\\text{O}$ ($2p^4$) experiences inter-electronic repulsion in a doubly occupied $2p$ orbital.\n**Statement II:** The magnitude of negative electron gain enthalpy of fluorine ($\\text{F}$) is greater than that of chlorine ($\\text{Cl}$).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare the $2p$ subshell size of $\\text{F}$ with the $3p$ subshell of $\\text{Cl}$ when an extra electron is added.",
+    "explanation": "Half-filled $2p^3$ stability gives $\\text{N}$ a higher $IE_1$ than $\\text{O}$ ($2p^4$) (Statement I is true). However, $\\text{Cl}$ ($-349\\text{ kJ mol}^{-1}$) has a more negative electron gain enthalpy than $\\text{F}$ ($-328\\text{ kJ mol}^{-1}$) because $\\text{F}$'s compact $2p$ orbitals cause strong inter-electronic repulsion (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

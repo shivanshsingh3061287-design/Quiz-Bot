@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_qa_tsd_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A boat travels $12\\text{ km}$ downstream in $2\\text{ hours}$ and returns the same distance upstream in $3\\text{ hours}$. What is the speed of the boat in still water?",
+    "options": [
+      "$4\\text{ km h}^{-1}$",
+      "$5\\text{ km h}^{-1}$",
+      "$6\\text{ km h}^{-1}$",
+      "$1\\text{ km h}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Speed in still water $= \\frac{\\text{Downstream speed} + \\text{Upstream speed}}{2}$.",
+    "explanation": "Downstream speed $= \\frac{12}{2} = 6\\text{ km h}^{-1}$ and upstream speed $= \\frac{12}{3} = 4\\text{ km h}^{-1}$. Thus, speed of boat in still water $= \\frac{6 + 4}{2} = 5\\text{ km h}^{-1}$.",
+    "source": "SSC CGL Quantitative Aptitude — Boats and Streams"
+  },
+  {
+    "id": "ssc_qa_th_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If $\\sin A + \\csc A = 2$ for $0^\\circ < A \\le 90^\\circ$, what is the value of $\\sin^2 A + \\csc^2 A$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$4$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Square both sides of $\\sin A + \\csc A = 2$ and use $\\sin A \\cdot \\csc A = 1$.",
+    "explanation": "Squaring gives $\\sin^2 A + \\csc^2 A + 2\\sin A\\csc A = 4 \\implies \\sin^2 A + \\csc^2 A + 2(1) = 4 \\implies \\sin^2 A + \\csc^2 A = 2$.",
+    "source": "SSC CGL Quantitative Aptitude — Trigonometry"
+  },
+  {
+    "id": "upsc_csat_bndi_06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In a class of $60$ students, $35$ play cricket, $25$ play football, and $10$ play both games. How many students play neither cricket nor football?",
+    "options": [
+      "$5$",
+      "$10$",
+      "$15$",
+      "$20$"
+    ],
+    "correctIndex": 1,
+    "hint": "First find $n(C \\cup F) = n(C) + n(F) - n(C \\cap F)$, then subtract from $60$.",
+    "explanation": "Students playing at least one game $= 35 + 25 - 10 = 50$. Therefore, students playing neither game $= 60 - 50 = 10$.",
+    "source": "UPSC CSE Prelims CSAT — Set Theory & Numeracy"
+  },
+  {
+    "id": "upsc_csat_clr_06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 40,
+    "question": "Read the passage and answer the question:\n\"Antibiotic resistance arises naturally over time, usually through genetic mutations, yet the overuse and misuse of antibiotics in human medicine and livestock farming accelerate this process dramatically.\"\nWhich of the following statements is most consistent with the passage?",
+    "options": [
+      "Antibiotic resistance only occurs because of livestock farming.",
+      "Human overuse and misuse of antibiotics speed up a process that also occurs naturally.",
+      "Genetic mutations prevent bacteria from becoming resistant to antibiotics.",
+      "Antibiotics should never be used in human medicine."
+    ],
+    "correctIndex": 1,
+    "hint": "Notice the two parts: 'arises naturally' and 'overuse and misuse... accelerate this process'.",
+    "explanation": "The passage explains that antibiotic resistance is a natural evolutionary process that is dramatically accelerated by human overuse and misuse in medicine and agriculture.",
+    "source": "UPSC CSE Prelims CSAT — Reading Comprehension"
+  },
+  {
+    "id": "upsc_gs1_amac_06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which Indus Valley Civilization (Harappan) site in Gujarat is famous for its brick-built tidal dockyard?",
+    "options": [
+      "Dholavira",
+      "Lothal",
+      "Kalibangan",
+      "Rakhigarhi"
+    ],
+    "correctIndex": 1,
+    "hint": "Located near the Gulf of Khambhat, it was an important maritime trade centre.",
+    "explanation": "Lothal in Gujarat is renowned for its baked-brick tidal dockyard, bead-making factories, and evidence of maritime trade.",
+    "source": "NCERT Class 12 Themes in Indian History — Bricks, Beads and Bones"
+  },
+  {
+    "id": "upsc_gs1_ce_06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which international organization publishes the annual *Global Gender Gap Report*?",
+    "options": [
+      "United Nations Development Programme (UNDP)",
+      "World Economic Forum (WEF)",
+      "World Bank",
+      "International Labour Organization (ILO)"
+    ],
+    "correctIndex": 1,
+    "hint": "It benchmarks gender parity across four dimensions: Economic Participation, Educational Attainment, Health and Survival, and Political Empowerment.",
+    "explanation": "The World Economic Forum (WEF) publishes the *Global Gender Gap Report* annually.",
+    "source": "UPSC GS Paper I — International Reports & Indices"
+  },
+  {
+    "id": "upsc_gs1_ge_06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which was the first Biosphere Reserve established in India (in 1986), spanning parts of Tamil Nadu, Kerala, and Karnataka?",
+    "options": [
+      "Sundarbans Biosphere Reserve",
+      "Nilgiri Biosphere Reserve",
+      "Nanda Devi Biosphere Reserve",
+      "Gulf of Mannar Biosphere Reserve"
+    ],
+    "correctIndex": 1,
+    "hint": "It encompasses protected areas such as Bandipur, Nagarhole, Mudumalai, and Silent Valley.",
+    "explanation": "The Nilgiri Biosphere Reserve in the Western Ghats was the first biosphere reserve established in India in 1986.",
+    "source": "NCERT Geography & Environment — Biosphere Reserves"
+  },
+  {
+    "id": "upsc_gs1_iesd_06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In the Union Budget of India, what does 'Fiscal Deficit' measure?",
+    "options": [
+      "Excess of revenue expenditure over revenue receipts",
+      "Excess of total expenditure over total non-debt receipts (total borrowing requirement of the government)",
+      "Total interest payments made by the government in a year",
+      "Difference between exports and imports of goods"
+    ],
+    "correctIndex": 1,
+    "hint": "Fiscal Deficit $=$ Total Expenditure $-$ (Revenue Receipts $+$ Non-debt Capital Receipts).",
+    "explanation": "Fiscal Deficit is the excess of the government's total expenditure over its total receipts excluding borrowings, indicating the total borrowing requirements of the government.",
+    "source": "NCERT Class 12 Macroeconomics — Government Budget and the Economy"
+  },
+  {
+    "id": "upsc_gs1_ip_06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which constitutional body established under Article 280 of the Constitution of India recommends the distribution of net tax proceeds between the Union and the States?",
+    "options": [
+      "NITI Aayog",
+      "Finance Commission",
+      "Election Commission",
+      "Comptroller and Auditor General (CAG)"
+    ],
+    "correctIndex": 1,
+    "hint": "It is constituted by the President of India every five years.",
+    "explanation": "The Finance Commission (Article 280) is a quasi-judicial constitutional body that recommends the vertical and horizontal devolution of taxes between the Centre and the States.",
+    "source": "Indian Polity — Constitutional Bodies"
+  },
+  {
+    "id": "upsc_gs1_mih_06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Who was the first woman President of the Indian National Congress, presiding over its Calcutta Session in 1917?",
+    "options": [
+      "Sarojini Naidu",
+      "Annie Besant",
+      "Nellie Sengupta",
+      "Aruna Asaf Ali"
+    ],
+    "correctIndex": 1,
+    "hint": "Sarojini Naidu was the first *Indian* woman President (1925), whereas this leader was the first woman President overall.",
+    "explanation": "Annie Besant became the first woman President of the Indian National Congress at the Calcutta Session in 1917 (Sarojini Naidu became the first Indian woman President at Kanpur in 1925).",
+    "source": "Modern Indian History — Indian National Congress Sessions"
+  },
+  {
+    "id": "upsc_gs1_st_06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which statement correctly distinguishes nuclear fission from nuclear fusion?",
+    "options": [
+      "Fission combines light nuclei into a heavier nucleus, whereas fusion splits a heavy nucleus.",
+      "Fission splits a heavy nucleus into lighter nuclei, whereas fusion combines light nuclei into a heavier nucleus.",
+      "Both fission and fusion occur only at room temperature.",
+      "Nuclear fusion is currently the primary source of electricity in commercial nuclear power plants."
+    ],
+    "correctIndex": 1,
+    "hint": "The Sun generates energy via fusion of hydrogen into helium, whereas nuclear reactors split uranium/plutonium.",
+    "explanation": "Nuclear fission splits a heavy nucleus (like $^{235}\\text{U}$) into lighter nuclei, while nuclear fusion combines light nuclei (like isotopes of hydrogen) under extreme temperature and pressure into a heavier nucleus.",
+    "source": "NCERT Class 12 Physics — Nuclei & UPSC Science and Technology"
+  },
+  {
+    "id": "cbse10_eng_drs_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Fill in the blank with the most appropriate determiner:\n\"______ knowledge is a dangerous thing.\"",
+    "options": [
+      "Few",
+      "A few",
+      "A little",
+      "Many"
+    ],
+    "correctIndex": 2,
+    "hint": "'Knowledge' is an uncountable noun, and this famous proverb refers to a small amount of it.",
+    "explanation": "'A little' is used before uncountable nouns like 'knowledge' to indicate a small quantity: \"A little knowledge is a dangerous thing.\"",
+    "source": "CBSE Class 10 English Grammar — Determiners"
+  },
+  {
+    "id": "cbse10_eng_ffpp_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In *Nelson Mandela: Long Walk to Freedom*, how does Nelson Mandela define courage?",
+    "options": [
+      "The complete absence of fear in any situation",
+      "Not the absence of fear, but the triumph over it",
+      "Physical strength to defeat an enemy",
+      "Never feeling doubt or hesitation"
+    ],
+    "correctIndex": 1,
+    "hint": "Mandela learned this meaning of courage from the comrades in the struggle.",
+    "explanation": "Nelson Mandela writes that courage is not the absence of fear, but the triumph over it—the brave man is not he who does not feel afraid, but he who conquers that fear.",
+    "source": "NCERT Class 10 First Flight — Nelson Mandela: Long Walk to Freedom"
+  },
+  {
+    "id": "cbse10_eng_fwf_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In H.G. Wells's *Footprints Without Feet*, how did the scientist Griffin make his body invisible?",
+    "options": [
+      "By wearing a magical cloak",
+      "By swallowing certain rare drugs that made his body transparent like glass",
+      "By using a laser machine in his laboratory",
+      "By painting himself with reflective chemicals"
+    ],
+    "correctIndex": 1,
+    "hint": "His body became as transparent as a sheet of glass, yet remained as solid as glass.",
+    "explanation": "Griffin carried out experiment after experiment and finally swallowed certain rare drugs that made his body as transparent as a sheet of glass, though it also remained as solid as glass.",
+    "source": "NCERT Class 10 Footprints Without Feet — Footprints Without Feet"
+  },
+  {
+    "id": "cbse10_eng_mc_07",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Modals & Clauses",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Fill in the blank with the correct modal auxiliary:\n\"Walk carefully lest you ______ fall.\"",
+    "options": [
+      "will",
+      "can",
+      "should",
+      "may"
+    ],
+    "correctIndex": 2,
+    "hint": "The conjunction 'lest' (meaning 'for fear that') is traditionally paired with a specific modal.",
+    "explanation": "In formal English grammar, 'lest' is followed by 'should' (or base subjunctive): \"Walk carefully lest you should fall.\"",
+    "source": "CBSE Class 10 English Grammar — Modals"
+  }
+]

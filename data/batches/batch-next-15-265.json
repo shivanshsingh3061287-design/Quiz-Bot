@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_qa_gm_12",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the perimeter of an equilateral triangle whose each side measures $8\\text{ cm}$?",
+    "options": [
+      "$16\\text{ cm}$",
+      "$24\\text{ cm}$",
+      "$32\\text{ cm}$",
+      "$64\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "An equilateral triangle has $3$ equal sides.",
+    "explanation": "Perimeter $= 3 \\times \\text{side} = 3 \\times 8\\text{ cm} = 24\\text{ cm}$.",
+    "source": "SSC-CGL Quantitative Aptitude — Geometry & Mensuration"
+  },
+  {
+    "id": "ssc_qa_nss_12",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following numbers is completely divisible by $9$?",
+    "options": [
+      "$4571$",
+      "$4572$",
+      "$4573$",
+      "$4574$"
+    ],
+    "correctIndex": 1,
+    "hint": "A number is divisible by $9$ if and only if the sum of its digits is divisible by $9$.",
+    "explanation": "For $4572$, the sum of digits is $4 + 5 + 7 + 2 = 18$, which is divisible by $9$; hence $4572$ is divisible by $9$.",
+    "source": "SSC-CGL Quantitative Aptitude — Number System"
+  },
+  {
+    "id": "ssc_qa_ppl_12",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "An article with a marked price of ₹$800$ is sold at a discount of $15\\%$. What is its selling price?",
+    "options": [
+      "₹$640$",
+      "₹$680$",
+      "₹$720$",
+      "₹$785$"
+    ],
+    "correctIndex": 1,
+    "hint": "Discount $= 15\\%$ of $800$; subtract the discount from ₹$800$.",
+    "explanation": "Discount $= \\frac{15}{100} \\times 800 = ₹120$. Selling price $= ₹800 - ₹120 = ₹680$.",
+    "source": "SSC-CGL Quantitative Aptitude — Profit, Loss & Discount"
+  },
+  {
+    "id": "ssc_qa_rmp_12",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If ₹$1{,}000$ is divided between $A$ and $B$ in the ratio $2 : 3$, what is $B$'s share?",
+    "options": [
+      "₹$400$",
+      "₹$500$",
+      "₹$600$",
+      "₹$750$"
+    ],
+    "correctIndex": 2,
+    "hint": "$B$ receives $\\frac{3}{2 + 3}$ of the total amount.",
+    "explanation": "Total parts $= 2 + 3 = 5$. $B$'s share $= \\frac{3}{5} \\times ₹1{,}000 = ₹600$.",
+    "source": "SSC-CGL Quantitative Aptitude — Ratio & Proportion"
+  },
+  {
+    "id": "ssc_qa_sci_12",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the compound interest on ₹$10{,}000$ at $10\\%$ per annum for $2$ years, compounded annually?",
+    "options": [
+      "₹$2{,}000$",
+      "₹$2{,}100$",
+      "₹$2{,}200$",
+      "₹$2{,}500$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $A = P\\left(1 + \\frac{r}{100}\\right)^n$ and then $\\text{CI} = A - P$.",
+    "explanation": "Amount $A = 10{,}000\\left(1 + \\frac{10}{100}\\right)^2 = 10{,}000 \\times 1.21 = ₹12{,}100$. Compound Interest $= ₹12{,}100 - ₹10{,}000 = ₹2{,}100$.",
+    "source": "SSC-CGL Quantitative Aptitude — Compound Interest"
+  },
+  {
+    "id": "ssc_qa_tw_12",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If $12$ workers can build a wall in $8$ days, how many days will $6$ workers take to build the same wall working at the same rate?",
+    "options": [
+      "$4$ days",
+      "$12$ days",
+      "$16$ days",
+      "$24$ days"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $M_1 D_1 = M_2 D_2$ (number of workers and days are inversely proportional).",
+    "explanation": "$12 \\times 8 = 6 \\times D_2 \\implies D_2 = \\frac{96}{6} = 16\\text{ days}$.",
+    "source": "SSC-CGL Quantitative Aptitude — Time & Work"
+  },
+  {
+    "id": "ssc_qa_tsd_12",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "A cyclist covers a distance of $36\\text{ km}$ in $1.5\\text{ hours}$. What is the cyclist's average speed?",
+    "options": [
+      "$18\\text{ km/h}$",
+      "$20\\text{ km/h}$",
+      "$24\\text{ km/h}$",
+      "$27\\text{ km/h}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\text{Average Speed} = \\frac{\\text{Total Distance}}{\\text{Total Time}}$.",
+    "explanation": "Average speed $= \\frac{36\\text{ km}}{1.5\\text{ h}} = 24\\text{ km/h}$.",
+    "source": "SSC-CGL Quantitative Aptitude — Time, Speed & Distance"
+  },
+  {
+    "id": "ssc_qa_th_12",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the value of $\\cos 60^\\circ + \\sin 30^\\circ$?",
+    "options": [
+      "$0$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\sqrt{3}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Both $\\cos 60^\\circ$ and $\\sin 30^\\circ$ equal $\\frac{1}{2}$.",
+    "explanation": "$\\cos 60^\\circ + \\sin 30^\\circ = \\frac{1}{2} + \\frac{1}{2} = 1$.",
+    "source": "SSC-CGL Quantitative Aptitude — Trigonometry"
+  },
+  {
+    "id": "upsc_csat_bndi_12",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "A positive integer $n$ leaves a remainder of $3$ when divided by $5$. What remainder does $n^2$ leave when divided by $5$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 3,
+    "hint": "Write $n = 5k + 3$ (or test $n = 3$) and find the remainder of $3^2$ divided by $5$.",
+    "explanation": "Since $n \\equiv 3 \\pmod 5$, we have $n^2 \\equiv 3^2 = 9 \\equiv 4 \\pmod 5$. Thus the remainder is $4$.",
+    "source": "UPSC CSAT (Paper II) — Basic Numeracy"
+  },
+  {
+    "id": "upsc_csat_clr_12",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In a class of $40$ students, Ananya ranks $12\\text{th}$ from the top. What is her rank from the bottom?",
+    "options": [
+      "$27\\text{th}$",
+      "$28\\text{th}$",
+      "$29\\text{th}$",
+      "$30\\text{th}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\text{Rank from bottom} = \\text{Total} - \\text{Rank from top} + 1$.",
+    "explanation": "Rank from bottom $= 40 - 12 + 1 = 29\\text{th}$.",
+    "source": "UPSC CSAT (Paper II) — Logical Reasoning (Ranking)"
+  },
+  {
+    "id": "upsc_gs1_amac_12",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which Chola ruler commissioned the famous Brihadisvara (Rajarajeshvara) Temple at Thanjavur in the early 11th century CE?",
+    "options": [
+      "Vijayalaya Chola",
+      "Rajaraja I",
+      "Rajendra I",
+      "Kulottunga I"
+    ],
+    "correctIndex": 1,
+    "hint": "The temple's alternative name, *Rajarajeshvara*, is derived from this ruler's name.",
+    "explanation": "The Brihadisvara Temple at Thanjavur, a pinnacle of Dravidian temple architecture, was built by Chola emperor **Rajaraja I** around 1010 CE.",
+    "source": "NCERT Class 11 Fine Arts & Medieval Indian History"
+  },
+  {
+    "id": "upsc_gs1_ce_12",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which international financial institution publishes the flagship **World Economic Outlook (WEO)** report?",
+    "options": [
+      "World Bank",
+      "International Monetary Fund (IMF)",
+      "World Trade Organization (WTO)",
+      "Asian Development Bank (ADB)"
+    ],
+    "correctIndex": 1,
+    "hint": "This Washington, D.C.-based Bretton Woods institution monitors global macroeconomic and financial stability.",
+    "explanation": "The **International Monetary Fund (IMF)** publishes the *World Economic Outlook* twice a year (with interim updates), projecting global and national GDP growth.",
+    "source": "UPSC GS Paper I — International Institutions & Reports"
+  },
+  {
+    "id": "upsc_gs1_ge_12",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which layer of Earth's atmosphere contains the ozone layer that absorbs harmful solar ultraviolet (UV) radiation?",
+    "options": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "correctIndex": 1,
+    "hint": "It lies directly above the troposphere, extending roughly from $12\\text{ km}$ to $50\\text{ km}$ altitude.",
+    "explanation": "The **stratosphere** houses the ozone layer (highest concentration around $20-30\\text{ km}$), which absorbs most of the Sun's harmful UV-B and UV-C radiation.",
+    "source": "NCERT Class 11 Geography (Fundamentals of Physical Geography), Ch. 7 (Composition and Structure of Atmosphere)"
+  },
+  {
+    "id": "upsc_gs1_iesd_12",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In Indian monetary policy, what is the **Repo Rate**?",
+    "options": [
+      "The rate at which commercial banks lend to corporate borrowers",
+      "The rate at which the Reserve Bank of India (RBI) lends short-term funds to commercial banks against government securities",
+      "The rate at which the RBI borrows funds from commercial banks without collateral",
+      "The minimum fraction of deposits commercial banks must hold in cash"
+    ],
+    "correctIndex": 1,
+    "hint": "It stands for 'repurchase option' rate and is the primary policy rate set by the Monetary Policy Committee.",
+    "explanation": "The **Repo Rate** is the interest rate at which the RBI provides short-term liquidity to commercial banks against eligible government securities with an agreement to repurchase them.",
+    "source": "UPSC GS Paper I — Indian Economy (Monetary Policy)"
+  },
+  {
+    "id": "upsc_gs1_ip_12",
+    "exam": "UPSC-Prelims",
+    "classLevel": 12,
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Under which Article of the Constitution of India is the President empowered to promulgate an Ordinance during the recess of Parliament?",
+    "options": [
+      "Article 110",
+      "Article 123",
+      "Article 213",
+      "Article 352"
+    ],
+    "correctIndex": 1,
+    "hint": "Article 213 grants a similar ordinance-making power to the Governor of a State.",
+    "explanation": "**Article 123** empowers the President of India to promulgate ordinances when either House of Parliament is not in session and immediate action is necessary.",
+    "source": "UPSC GS Paper I — Indian Polity (Union Executive & Parliament)"
+  }
+]

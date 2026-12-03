@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-math-tri-383-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In $\\triangle ABC$, a line $DE \\parallel BC$ intersects $AB$ at $D$ and $AC$ at $E$. If $AD = x$, $DB = x - 2$, $AE = x + 2$, and $EC = x - 1$, find the value of $x$ and hence the ratio $\\frac{AD}{AB}$.",
+    "options": [
+      "$x = 4$ and $\\frac{AD}{AB} = \\frac{2}{3}$",
+      "$x = 4$ and $\\frac{AD}{AB} = \\frac{1}{2}$",
+      "$x = 6$ and $\\frac{AD}{AB} = \\frac{3}{5}$",
+      "$x = 3$ and $\\frac{AD}{AB} = \\frac{3}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Basic Proportionality Theorem (Thales' Theorem): $\\frac{AD}{DB} = \\frac{AE}{EC}$.",
+    "explanation": "Since $DE \\parallel BC$, by the Basic Proportionality Theorem, $\\frac{x}{x - 2} = \\frac{x + 2}{x - 1}$. Cross-multiplying gives $x(x - 1) = (x + 2)(x - 2) \\implies x^2 - x = x^2 - 4 \\implies x = 4$. Then $AD = 4$, $DB = 2$, $AB = 6$, and $\\frac{AD}{AB} = \\frac{4}{6} = \\frac{2}{3}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-cre-383-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Chemical reaction) with List-II (Reaction type):\nList-I:\n(A) $2\\text{AgCl}(s) \\xrightarrow{\\text{sunlight}} 2\\text{Ag}(s) + \\text{Cl}_2(g)$\n(B) $\\text{Fe}(s) + \\text{CuSO}_4(aq) \\rightarrow \\text{FeSO}_4(aq) + \\text{Cu}(s)$\n(C) $\\text{Na}_2\\text{SO}_4(aq) + \\text{BaCl}_2(aq) \\rightarrow \\text{BaSO}_4(s) + 2\\text{NaCl}(aq)$\n(D) $\\text{CaO}(s) + \\text{H}_2\\text{O}(l) \\rightarrow \\text{Ca(OH)}_2(aq) + \\text{Heat}$\nList-II:\n(I) Single displacement reaction\n(II) Exothermic combination reaction\n(III) Photochemical decomposition reaction\n(IV) Double displacement (precipitation) reaction",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify sunlight-driven breakdown, metal displacement, white $\\text{BaSO}_4$ precipitate formation, and slaking of quicklime.",
+    "explanation": "Silver chloride breaks down under sunlight via photochemical decomposition (III); iron displaces copper in a single displacement reaction (I); $\\text{Na}_2\\text{SO}_4$ and $\\text{BaCl}_2$ exchange ions to precipitate $\\text{BaSO}_4$ via double displacement (IV); and quicklime reacts with water in an exothermic combination reaction (II).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-lrr-383-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Mirror / Object position) with List-II (Nature of image formed):\nList-I:\n(A) Convex mirror (any finite object distance)\n(B) Concave mirror with object between $F$ and $P$\n(C) Concave mirror with object at centre of curvature $C$\n(D) Plane mirror\nList-II:\n(I) Virtual, erect, and magnified\n(II) Virtual, erect, same size, and laterally inverted\n(III) Always virtual, erect, and diminished\n(IV) Real, inverted, and same size at $C$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-I, C-II, D-IV",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the standard ray-diagram image characteristics for convex, concave, and plane mirrors.",
+    "explanation": "A convex mirror always forms a virtual, erect, diminished image (III); a concave mirror with object between $F$ and $P$ forms a virtual, erect, magnified image (I); a concave mirror with object at $C$ forms a real, inverted, same-size image at $C$ (IV); and a plane mirror forms a virtual, erect, same-size, laterally inverted image (II).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ds-383-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): While per capita income is useful for comparing the economic level of countries, it hides disparities in how income is distributed among citizens.\nReason (R): Per capita income is calculated as total national income divided by total population, so high income concentrated in a small section can raise the average even when many citizens remain poor.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider why an arithmetic mean (average income) does not reveal inequality.",
+    "explanation": "Because per capita income is simply total income divided by population, it does not show how equitably that income is shared. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-fwr-383-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: Reserved Forests and Protected Forests are together referred to as permanent forest estates maintained for producing timber and other forest produce as well as for protective reasons.\nStatement-II: Project Tiger was launched in $1973$ by the Government of India to conserve the tiger population through dedicated reserves such as Corbett, Sundarbans, and Bandhavgarh.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall India's forest classification and the launch year of Project Tiger.",
+    "explanation": "Reserved and Protected Forests together constitute permanent forest estates (Statement-I is true), and Project Tiger was launched in $1973$ to protect tigers and their habitats (Statement-II is true).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-grc-383-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: India is a secular state with no official state religion, and the Constitution prohibits discrimination on grounds of religion while guaranteeing freedom to profess, practice, and propagate any religion.\nStatement-II: The Constitution of India mandates that at least one-third of all seats in Panchayats and Municipalities be reserved for women.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check India's constitutional secularism and the 73rd/74th Amendment reservation for women in local bodies.",
+    "explanation": "Indian secularism has no official state religion and guarantees religious freedom and non-discrimination (Statement-I is true). Local self-government bodies (Panchayats and Municipalities) reserve one-third of seats for women (Statement-II is true).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-gie-383-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): Rapid advancements in information and communication technology (ICT) and containerization in transport have been major drivers of globalisation.\nReason (R): Faster, lower-cost transport and instant global communication allow multinational corporations (MNCs) to coordinate production across multiple countries and integrate markets worldwide.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect transport/ICT improvements with MNCs' ability to split and coordinate global supply chains.",
+    "explanation": "Reduced shipping costs via containers and instant digital communication via ICT enable MNCs to spread design, manufacturing, and customer support across continents. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mi-383-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The Chhotanagpur plateau region has the highest concentration of iron and steel industries in India due to low-cost iron ore, high-grade raw materials in proximity, cheap labour, and vast growth potential in the home market.\nStatement-II: NTPC has ISO $14001$ certification for Environment Management System (EMS) and adopts measures like ash pond management and green belts to minimize environmental degradation.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the locational advantages of Chhotanagpur for steel plants and NTPC's proactive environmental practices.",
+    "explanation": "Chhotanagpur offers iron ore, coal, cheap labour, and market access for steel plants (Statement-I is true), and NTPC holds ISO $14001$ EMS certification with ash pond management and ecological monitoring (Statement-II is true).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mer-383-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A state power grid has a total installed capacity of $1{,}200\\text{ MW}$, comprising $35\\%$ solar, $25\\%$ wind, and the remainder coal-based thermal power. If solar and wind together operate at an average capacity factor of $25\\%$ while the thermal plant operates at $80\\%$, what is the total average power output (in $\\text{MW}$)?",
+    "options": [
+      "$564\\text{ MW}$",
+      "$600\\text{ MW}$",
+      "$528\\text{ MW}$",
+      "$480\\text{ MW}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find installed capacities for renewables ($60\\%$ of $1{,}200\\text{ MW}$) and thermal ($40\\%$ of $1{,}200\\text{ MW}$), then multiply by their capacity factors.",
+    "explanation": "Renewable capacity $= 60\\%$ of $1{,}200 = 720\\text{ MW}$, producing $25\\%$ of $720 = 180\\text{ MW}$. Thermal capacity $= 40\\%$ of $1{,}200 = 480\\text{ MW}$, producing $80\\%$ of $480 = 384\\text{ MW}$. Total average output $= 180 + 384 = 564\\text{ MW}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mc-383-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: Money eliminates the need for a double coincidence of wants by serving as a universally accepted medium of exchange.\nStatement-II: Self-Help Groups (SHGs) help rural poor borrowers overcome the lack of collateral by pooling savings and accessing formal bank loans at reasonable interest rates.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how money solves barter limitations and how SHGs expand formal credit access.",
+    "explanation": "Money removes the double coincidence of wants required in barter (Statement-I is true), and SHGs pool member savings to secure collateral-free formal bank credit at reasonable rates (Statement-II is true).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ne-383-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: In $1834$, a customs union called *Zollverein* was formed at Prussia's initiative and joined by most German states. It abolished internal tariff barriers and reduced the number of currencies from over thirty to two. What was the primary historical significance of *Zollverein*?",
+    "options": [
+      "It created a unified economic territory among German states, removed internal trade barriers, and strengthened economic nationalism",
+      "It restored feudal privileges of the Habsburg monarchy across Central Europe",
+      "It partitioned Poland among Prussia, Russia, and Austria",
+      "It introduced universal adult suffrage across all German principalities in 1834"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about how economic unification under Prussia paved the way for German national unity.",
+    "explanation": "By removing customs duties and standardizing currencies, *Zollverein* bound German states economically and fostered a wave of economic nationalism that strengthened wider national sentiments.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ni-383-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in India",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: On $31$ January $1930$, Mahatma Gandhi sent eleven demands to Viceroy Irwin, prominently demanding the abolition of the salt tax. When the colonial government refused to negotiate, Gandhi marched $240$ miles from Sabarmati Ashram to Dandi with $78$ volunteers and ceremonially broke the salt law on $6$ April $1930$. Which nationwide movement did this event launch?",
+    "options": [
+      "The Civil Disobedience Movement",
+      "The Non-Cooperation Movement",
+      "The Quit India Movement",
+      "The Swadeshi Movement"
+    ],
+    "correctIndex": 0,
+    "hint": "Breaking the colonial salt law at Dandi in April 1930 marked the beginning of this movement.",
+    "explanation": "The Dandi March ($12$ March – $6$ April $1930$) and the ceremonial violation of the salt law inaugurated the Civil Disobedience Movement across India.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-od-383-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Outcomes of Democracy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "In a municipal ward with $2{,}500$ registered voters, $80\\%$ cast their ballots in a local election. If $5\\%$ of the cast ballots were declared invalid and the winning candidate secured $55\\%$ of the valid votes, how many valid votes did the winning candidate receive?",
+    "options": [
+      "$1{,}045$",
+      "$1{,}100$",
+      "$950$",
+      "$1{,}000$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute votes cast ($80\\%$ of $2{,}500$), subtract $5\\%$ invalid votes, and then take $55\\%$ of the valid votes.",
+    "explanation": "Votes cast $= 0.80 \\times 2{,}500 = 2{,}000$. Valid votes $= 0.95 \\times 2{,}000 = 1{,}900$. Winning candidate's share $= 0.55 \\times 1{,}900 = 1{,}045$ votes.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-pp-383-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Political Parties",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: According to the Election Commission of India, a party that secures at least $6\\%$ of the total valid votes in a State Legislative Assembly election and wins at least $2$ seats is recognised as a State party.\nStatement-II: Although a multi-party system can appear messy and lead to political instability, it allows diverse social interests and opinions to gain political representation.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the ECI criteria for a State party and the merits/demerits of a multi-party system.",
+    "explanation": "Securing $\\ge 6\\%$ valid votes and $\\ge 2$ seats in a State Assembly election qualifies a party as a State party (Statement-I is true), and a multi-party system trades some stability for broader representation of diverse interests (Statement-II is true).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-psf-383-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Power Sharing & Federalism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Constitutional List / Category) with List-II (Subjects):\nList-I:\n(A) Union List\n(B) State List\n(C) Concurrent List\n(D) Residuary Subjects\nList-II:\n(I) Police, Trade, Commerce, Agriculture, Irrigation\n(II) Computer software and subjects not listed in any of the three lists\n(III) Defence, Foreign Affairs, Banking, Currency\n(IV) Education, Forest, Trade Unions, Marriage, Adoption",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three-fold distribution of legislative powers in the Seventh Schedule of the Indian Constitution.",
+    "explanation": "The Union List covers national subjects like Defence and Currency (III); the State List covers Police and Agriculture (I); the Concurrent List includes Education and Forests (IV); and Residuary Subjects like computer software fall under Union legislation (II).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  }
+]

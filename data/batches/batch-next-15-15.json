@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_p_emw_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In a plane electromagnetic wave propagating in vacuum along the $+z$-direction, if the electric field vector $\\vec{E}$ at an instant points along the $+x$-direction, what is the direction of the magnetic field vector $\\vec{B}$?",
+    "options": [
+      "$-y$-direction",
+      "$+y$-direction",
+      "$-x$-direction",
+      "$+z$-direction"
+    ],
+    "correctIndex": 1,
+    "hint": "The direction of wave propagation is along the cross product $\\vec{E} \\times \\vec{B}$.",
+    "explanation": "For an electromagnetic wave, the propagation vector is along $\\vec{E} \\times \\vec{B}$. Since $\\hat{i} \\times \\hat{j} = \\hat{k}$ (the $+z$-direction) and $\\vec{E}$ is along $+\\hat{i}$, $\\vec{B}$ must point along $+\\hat{j}$ (the $+y$-direction).",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_edes_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "When a Zener diode is used as a voltage regulator, in which region of its $I$–$V$ characteristics is it operated?",
+    "options": [
+      "Forward bias region",
+      "Reverse breakdown region",
+      "Zero bias region",
+      "Reverse saturation (pre-breakdown) region"
+    ],
+    "correctIndex": 1,
+    "hint": "In this region, the voltage across the Zener diode remains nearly constant even when the reverse current changes significantly.",
+    "explanation": "A Zener diode is heavily doped to have a sharp reverse breakdown voltage ($V_Z$). When operated in the reverse breakdown region, the voltage across it stays practically constant despite large changes in current, making it suitable as a voltage regulator.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_emi_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the average power dissipated over one complete cycle in a purely inductive AC circuit?",
+    "options": [
+      "$V_{\\text{rms}} I_{\\text{rms}}$",
+      "$\\frac{1}{2} V_0 I_0$",
+      "$0$",
+      "$\\frac{V_{\\text{rms}}^2}{X_L}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$, where the phase difference $\\phi$ between voltage and current is $\\frac{\\pi}{2}$.",
+    "explanation": "In a purely inductive AC circuit, the current lags the voltage by $\\phi = \\frac{\\pi}{2}$. Hence, the power factor $\\cos\\phi = \\cos\\frac{\\pi}{2} = 0$, and the average power dissipated over a complete cycle is $0$ (wattless current).",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_mem_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the magnitude of the magnetic field at the centre of a circular coil of single turn of radius $R$ carrying a steady current $I$?",
+    "options": [
+      "$\\frac{\\mu_0 I}{2\\pi R}$",
+      "$\\frac{\\mu_0 I}{2R}$",
+      "$\\frac{\\mu_0 I}{4\\pi R}$",
+      "$\\frac{\\mu_0 I}{R}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the Biot-Savart law around the full circle ($2\\pi R$) at distance $R$ from the centre.",
+    "explanation": "By the Biot-Savart law, each element $dl$ at radius $R$ is perpendicular to $\\vec{r}$, so $B = \\int \\frac{\\mu_0 I\\,dl}{4\\pi R^2} = \\frac{\\mu_0 I}{4\\pi R^2}(2\\pi R) = \\frac{\\mu_0 I}{2R}$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_opt_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In Young's double-slit experiment, if the wavelength $\\lambda$ of light is doubled and the slit separation $d$ is halved (keeping screen distance $D$ constant), the fringe width $\\beta$ becomes:",
+    "options": [
+      "Unchanged",
+      "Doubled",
+      "Four times",
+      "Halved"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the fringe width formula $\\beta = \\frac{\\lambda D}{d}$.",
+    "explanation": "Fringe width $\\beta = \\frac{\\lambda D}{d}$. With $\\lambda' = 2\\lambda$ and $d' = \\frac{d}{2}$, the new fringe width is $\\beta' = \\frac{(2\\lambda)D}{d/2} = 4\\frac{\\lambda D}{d} = 4\\beta$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_ow_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "A particle executes Simple Harmonic Motion (SHM) with amplitude $A$ and angular frequency $\\omega$. What is the magnitude of its maximum acceleration?",
+    "options": [
+      "$\\omega A$",
+      "$\\omega^2 A$",
+      "$\\frac{A}{\\omega^2}$",
+      "$2\\omega^2 A$"
+    ],
+    "correctIndex": 1,
+    "hint": "In SHM, acceleration is $a = -\\omega^2 x$, and maximum displacement is $|x| = A$.",
+    "explanation": "In SHM, acceleration $a(x) = -\\omega^2 x$. Its magnitude is maximum at the extreme positions ($x = \\pm A$), giving $a_{\\max} = \\omega^2 A$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_psl_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "According to Stokes' law, what is the viscous drag force $F$ acting on a small sphere of radius $r$ moving with velocity $v$ through a viscous fluid of coefficient of viscosity $\\eta$?",
+    "options": [
+      "$4\\pi\\eta r v$",
+      "$6\\pi\\eta r v$",
+      "$2\\pi\\eta r^2 v$",
+      "$6\\pi\\eta r^2 v$"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the dimensions: $[\\eta][r][v] = [ML^{-1}T^{-1}][L][LT^{-1}] = [MLT^{-2}]$ (Force).",
+    "explanation": "Stokes' law states that the viscous drag force on a small spherical body of radius $r$ moving at speed $v$ in a fluid of viscosity $\\eta$ is $F = 6\\pi\\eta r v$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_wep_01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "A body of mass $2\\text{ kg}$ has a linear momentum of $10\\text{ kg}\\cdot\\text{m/s}$. What is its kinetic energy?",
+    "options": [
+      "$10\\text{ J}$",
+      "$25\\text{ J}$",
+      "$50\\text{ J}$",
+      "$100\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the relation $K = \\frac{p^2}{2m}$.",
+    "explanation": "Kinetic energy $K = \\frac{p^2}{2m} = \\frac{10^2}{2 \\times 2} = \\frac{100}{4} = 25\\text{ J}$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "neet_b_bhw_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which diagnostic test is used to confirm typhoid fever, caused by the bacterium Salmonella typhi?",
+    "options": [
+      "ELISA test",
+      "Widal test",
+      "Mantoux test",
+      "Biopsy"
+    ],
+    "correctIndex": 1,
+    "hint": "ELISA is commonly used for AIDS; this serological agglutination test confirms typhoid.",
+    "explanation": "Typhoid fever, caused by the pathogenic bacterium Salmonella typhi, can be confirmed by the Widal test.",
+    "source": "NCERT Biology Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_ba_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "The thermostable DNA polymerase (Taq polymerase) used in Polymerase Chain Reaction (PCR) is isolated from which bacterium?",
+    "options": [
+      "Escherichia coli",
+      "Thermus aquaticus",
+      "Bacillus thuringiensis",
+      "Agrobacterium tumefaciens"
+    ],
+    "correctIndex": 1,
+    "hint": "The prefix 'Taq' comes from the genus and species initials of this hot-spring bacterium.",
+    "explanation": "Taq polymerase is a thermostable DNA polymerase isolated from the bacterium Thermus aquaticus, which remains active during the high-temperature denaturation step ($\\sim 94^\\circ\\text{C}$) of PCR.",
+    "source": "NCERT Biology Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_csf_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which of the following organelles is non-membrane-bound and is found in both prokaryotic and eukaryotic cells?",
+    "options": [
+      "Mitochondrion",
+      "Ribosome",
+      "Lysosome",
+      "Peroxisome"
+    ],
+    "correctIndex": 1,
+    "hint": "Prokaryotes ($70\\text{S}$) and eukaryotes ($80\\text{S}$ cytoplasmic) both possess these protein-synthesis organelles.",
+    "explanation": "Ribosomes are non-membrane-bound organelles found in all cells—both eukaryotic and prokaryotic—where they serve as the site of protein synthesis.",
+    "source": "NCERT Biology Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_dlw_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which group of protists (such as Gonyaulax) undergoes rapid multiplication in marine waters, making the sea appear red ('red tides')?",
+    "options": [
+      "Chrysophytes",
+      "Dinoflagellates",
+      "Euglenoids",
+      "Slime moulds"
+    ],
+    "correctIndex": 1,
+    "hint": "These organisms are mostly marine, photosynthetic, and have two flagella (one longitudinal and one transverse).",
+    "explanation": "Red dinoflagellates (example: Gonyaulax) undergo rapid multiplication that makes the sea appear red (red tides), and toxins released by such large numbers may even kill marine animals such as fishes.",
+    "source": "NCERT Biology Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_ee_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In an ecosystem, which ecological pyramid is ALWAYS upright and can never be inverted?",
+    "options": [
+      "Pyramid of numbers",
+      "Pyramid of biomass",
+      "Pyramid of energy",
+      "Both pyramid of numbers and pyramid of biomass"
+    ],
+    "correctIndex": 2,
+    "hint": "Energy flows unidirectionally from a lower trophic level to a higher trophic level, with heat loss at every step.",
+    "explanation": "The pyramid of energy is always upright and can never be inverted, because when energy flows from a particular trophic level to the next trophic level, some energy is always lost as heat at each step.",
+    "source": "NCERT Biology Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_ge_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which enzyme joins the discontinuously synthesised DNA fragments (Okazaki fragments) on the lagging strand during DNA replication?",
+    "options": [
+      "DNA helicase",
+      "RNA primase",
+      "DNA ligase",
+      "DNA-dependent RNA polymerase"
+    ],
+    "correctIndex": 2,
+    "hint": "Its name comes from 'to ligate' (bind or join together).",
+    "explanation": "During DNA replication, the discontinuously synthesised fragments (Okazaki fragments) on the template strand with $5' \\to 3'$ polarity are joined together by the enzyme DNA ligase.",
+    "source": "NCERT Biology Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_b_hp_01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which specialised nodal tissue in the human heart is called the 'pacemaker' because it generates the maximum number of action potentials ($70\\text{–}75\\text{ min}^{-1}$) and initiates the heartbeat?",
+    "options": [
+      "Atrio-ventricular node (AVN)",
+      "Sino-atrial node (SAN)",
+      "Bundle of His",
+      "Purkinje fibres"
+    ],
+    "correctIndex": 1,
+    "hint": "It is located in the right upper corner of the right atrium.",
+    "explanation": "The Sino-atrial node (SAN) can generate the maximum number of action potentials ($70\\text{–}75\\text{ min}^{-1}$) and is responsible for initiating and maintaining the rhythmic contractile activity of the heart. Therefore, it is called the pacemaker.",
+    "source": "NCERT Biology Class 11 / NEET-UG (pattern-based)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-math-seq-341-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "In a geometric progression (G.P.) of positive real terms, the 3rd term is $12$ and the 6th term is $96$. Find the sum of the first $5$ terms of this G.P.",
+    "options": [
+      "$90$",
+      "$93$",
+      "$96$",
+      "$124$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $a_n = ar^{n-1}$ to find the common ratio $r$ and first term $a$, then apply $S_n = \\frac{a(r^n - 1)}{r - 1}$.",
+    "explanation": "Let $a$ be the first term and $r > 0$ be the common ratio.\n- $a_3 = ar^2 = 12$ and $a_6 = ar^5 = 96$.\n- Dividing: $\\frac{ar^5}{ar^2} = r^3 = \\frac{96}{12} = 8 \\implies r = 2$.\n- Substituting $r = 2$: $a(2)^2 = 12 \\implies a = 3$.\n- Sum of first $5$ terms: $S_5 = \\frac{3(2^5 - 1)}{2 - 1} = 3(32 - 1) = 93$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sets-341-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Assertion (A): For any three sets $A$, $B$, and $C$, $A - (B \\cup C) = (A - B) \\cap (A - C)$.\nReason (R): By De Morgan's laws, $(B \\cup C)' = B' \\cap C'$ with respect to a universal set $U$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $X - Y$ as $X \\cap Y'$ and apply De Morgan's law together with distributivity of intersection.",
+    "explanation": "Using set complement notation:\n$A - (B \\cup C) = A \\cap (B \\cup C)'$.\nBy De Morgan's law (Reason R), $(B \\cup C)' = B' \\cap C'$.\nThus, $A \\cap (B \\cup C)' = A \\cap (B' \\cap C') = (A \\cap B') \\cap (A \\cap C') = (A - B) \\cap (A - C)$.\nHence both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-stat-341-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "For a dataset $x_1, x_2, \\dots, x_n$ with mean $\\bar{x}$, variance $\\sigma^2$, and standard deviation $\\sigma > 0$, match List I with List II:\n\nList I:\n(P) Variance of $x_i + 5$\n(Q) Standard deviation of $3x_i - 2$\n(R) Variance of $-2x_i + 7$\n(S) Mean of $2x_i + 3$\n\nList II:\n(1) $4\\sigma^2$\n(2) $2\\bar{x} + 3$\n(3) $\\sigma^2$\n(4) $3\\sigma$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-1, Q-4, R-3, S-2",
+      "P-4, Q-3, R-1, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "For a linear transformation $y_i = a x_i + b$: $\\bar{y} = a\\bar{x} + b$, $\\text{SD}(y) = |a|\\sigma$, and $\\text{Var}(y) = a^2\\sigma^2$.",
+    "explanation": "- (P) Adding a constant does not affect variance: $\\text{Var}(x_i + 5) = \\sigma^2$ $\\rightarrow$ (3).\n- (Q) $\\text{SD}(3x_i - 2) = |3|\\sigma = 3\\sigma$ $\\rightarrow$ (4).\n- (R) $\\text{Var}(-2x_i + 7) = (-2)^2\\sigma^2 = 4\\sigma^2$ $\\rightarrow$ (1).\n- (S) $\\text{Mean}(2x_i + 3) = 2\\bar{x} + 3$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sl-341-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 105,
+    "question": "A ray of light passing through the point $P(1, 2)$ reflects on the $x$-axis at a point $A$, and the reflected ray passes through the point $Q(5, 3)$. What are the coordinates of the point of incidence $A$?",
+    "options": [
+      "$\\left(\\frac{13}{5}, 0\\right)$",
+      "$\\left(\\frac{11}{5}, 0\\right)$",
+      "$(3, 0)$",
+      "$\\left(\\frac{7}{5}, 0\\right)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Reflect $P(1, 2)$ across the $x$-axis to get $P'(1, -2)$. The points $P'$, $A$, and $Q$ are collinear.",
+    "explanation": "By the law of reflection, the image of $P(1, 2)$ in the $x$-axis is $P'(1, -2)$, and $P'AQ$ forms a straight line.\n- Slope of $P'Q$: $m = \\frac{3 - (-2)}{5 - 1} = \\frac{5}{4}$.\n- Equation of line $P'Q$: $y + 2 = \\frac{5}{4}(x - 1)$.\n- Since $A(x, 0)$ lies on the $x$-axis, set $y = 0$: $2 = \\frac{5}{4}(x - 1) \\implies x - 1 = \\frac{8}{5} \\implies x = \\frac{13}{5}$.\nThus $A = \\left(\\frac{13}{5}, 0\\right)$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-trig-341-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 105,
+    "question": "Assertion (A): $\\tan 70^\\circ - \\tan 20^\\circ - 2\\tan 40^\\circ = 4\\tan 10^\\circ$.\nReason (R): For any angle $\\theta$ where the functions are defined, $\\cot\\theta - \\tan\\theta = 2\\cot 2\\theta$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $\\tan 70^\\circ = \\cot 20^\\circ$ and apply $\\cot\\theta - \\tan\\theta = 2\\cot 2\\theta$ twice.",
+    "explanation": "First verify Reason (R): $\\cot\\theta - \\tan\\theta = \\frac{\\cos\\theta}{\\sin\\theta} - \\frac{\\sin\\theta}{\\cos\\theta} = \\frac{\\cos^2\\theta - \\sin^2\\theta}{\\sin\\theta\\cos\\theta} = \\frac{2\\cos 2\\theta}{\\sin 2\\theta} = 2\\cot 2\\theta$.\nApplying (R) to (A):\n$\\tan 70^\\circ - \\tan 20^\\circ - 2\\tan 40^\\circ = (\\cot 20^\\circ - \\tan 20^\\circ) - 2\\tan 40^\\circ$\n$= 2\\cot 40^\\circ - 2\\tan 40^\\circ = 2(\\cot 40^\\circ - \\tan 40^\\circ) = 2(2\\cot 80^\\circ) = 4\\cot 80^\\circ = 4\\tan 10^\\circ$.\nBoth (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-grav-341-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "An artificial satellite revolves around a planet of mass $M$ and radius $R$ in a circular orbit of radius $4R$. If the acceleration due to gravity on the surface of the planet is $g$, what is the orbital speed of the satellite?",
+    "options": [
+      "$\\frac{1}{2}\\sqrt{gR}$",
+      "$\\sqrt{gR}$",
+      "$\\frac{1}{4}\\sqrt{gR}$",
+      "$2\\sqrt{gR}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $v_o = \\sqrt{\\frac{GM}{r}}$ and substitute $GM = gR^2$.",
+    "explanation": "The orbital speed at radius $r = 4R$ is:\n$v_o = \\sqrt{\\frac{GM}{r}} = \\sqrt{\\frac{GM}{4R}}$.\nSince $g = \\frac{GM}{R^2} \\implies GM = gR^2$, substituting gives:\n$v_o = \\sqrt{\\frac{gR^2}{4R}} = \\frac{1}{2}\\sqrt{gR}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-ktg-341-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): At the same temperature, the root mean square (rms) speed of hydrogen ($\\text{H}_2$) molecules is four times that of oxygen ($\\text{O}_2$) molecules.\nReason (R): At a given temperature $T$, the rms speed of an ideal gas is given by $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$, so it is inversely proportional to the square root of molar mass $M$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the molar masses $M_{\\text{H}_2} = 2\\text{ g/mol}$ and $M_{\\text{O}_2} = 32\\text{ g/mol}$.",
+    "explanation": "From kinetic theory, $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$. At constant temperature $T$:\n$\\frac{v_{\\text{H}_2}}{v_{\\text{O}_2}} = \\sqrt{\\frac{M_{\\text{O}_2}}{M_{\\text{H}_2}}} = \\sqrt{\\frac{32}{2}} = \\sqrt{16} = 4$.\nThus both (A) and (R) are true, and (R) correctly explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-lom-341-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: In a laboratory Atwood machine setup, two blocks of masses $m_1 = 4\\text{ kg}$ and $m_2 = 6\\text{ kg}$ are connected by a light, inextensible string passing over a smooth, frictionless pulley and released from rest. Taking $g = 10\\text{ m/s}^2$, what are the magnitude of the acceleration $a$ of the blocks and the tension $T$ in the string?",
+    "options": [
+      "$a = 2\\text{ m/s}^2,\\ T = 48\\text{ N}$",
+      "$a = 4\\text{ m/s}^2,\\ T = 36\\text{ N}$",
+      "$a = 2\\text{ m/s}^2,\\ T = 50\\text{ N}$",
+      "$a = 1\\text{ m/s}^2,\\ T = 44\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write Newton's second law for each block: $m_2 g - T = m_2 a$ and $T - m_1 g = m_1 a$.",
+    "explanation": "Adding the two equations of motion ($m_2 g - T = m_2 a$ and $T - m_1 g = m_1 a$):\n$a = \\frac{m_2 - m_1}{m_2 + m_1} g = \\frac{6 - 4}{6 + 4} \\times 10 = 2\\text{ m/s}^2$.\nSubstituting $a$ into $T = m_1(g + a)$:\n$T = 4(10 + 2) = 48\\text{ N}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-mpf-341-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): A small spherical raindrop falling through still air eventually attains a constant terminal velocity.\nReason (R): At terminal velocity, the downward weight of the drop is balanced by the sum of the upward buoyant force and the viscous drag force given by Stokes' law ($F_v = 6\\pi\\eta r v$).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how viscous drag depends on speed $v$ until net force becomes zero.",
+    "explanation": "As the spherical drop accelerates downward, its speed $v$ increases, causing the upward viscous drag $F_v = 6\\pi\\eta r v$ to increase until $F_v + F_{\\text{buoyant}} = mg$. At this point, the net force and acceleration become zero, and the drop moves with a constant terminal velocity. Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-mps-341-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match the physical quantities in List I with their SI units/dimensions in List II:\n\nList I:\n(P) Young's modulus ($Y$)\n(Q) Longitudinal strain\n(R) Elastic potential energy per unit volume\n(S) Effective spring constant of a wire ($k = YA/L$)\n\nList II:\n(1) $\\text{J m}^{-3}$\n(2) $\\text{N m}^{-1}$\n(3) $\\text{N m}^{-2}$\n(4) Dimensionless",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-2, Q-4, R-1, S-3",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Strain is $\\Delta L / L$; elastic energy density is $\\frac{1}{2} \\times \\text{stress} \\times \\text{strain}$.",
+    "explanation": "- (P) Young's modulus $Y = \\text{stress}/\\text{strain}$ has units of pressure: $\\text{N m}^{-2}$ $\\rightarrow$ (3).\n- (Q) Longitudinal strain $= \\Delta L / L$ is dimensionless $\\rightarrow$ (4).\n- (R) Elastic potential energy per unit volume has units $\\text{J m}^{-3}$ $\\rightarrow$ (1).\n- (S) Spring constant $k = F / \\Delta L = YA/L$ has units $\\text{N m}^{-1}$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-mip-341-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A projectile is launched from level ground with an initial speed of $40\\text{ m/s}$ at an angle of $30^\\circ$ above the horizontal. Taking $g = 10\\text{ m/s}^2$, what is the ratio of its maximum height $H$ to its horizontal range $R$?",
+    "options": [
+      "$1 : 4\\sqrt{3}$",
+      "$1 : 2\\sqrt{3}$",
+      "$\\sqrt{3} : 4$",
+      "$1 : 4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $H = \\frac{u^2 \\sin^2\\theta}{2g}$ and $R = \\frac{u^2 \\sin 2\\theta}{g}$, or use $\\frac{H}{R} = \\frac{\\tan\\theta}{4}$.",
+    "explanation": "- $H = \\frac{u^2 \\sin^2 30^\\circ}{2g} = \\frac{40^2 \\times (1/2)^2}{2 \\times 10} = \\frac{400}{20} = 20\\text{ m}$.\n- $R = \\frac{u^2 \\sin 60^\\circ}{g} = \\frac{1600 \\times (\\sqrt{3}/2)}{10} = 80\\sqrt{3}\\text{ m}$.\n- Ratio: $\\frac{H}{R} = \\frac{20}{80\\sqrt{3}} = \\frac{1}{4\\sqrt{3}}$, i.e., $1 : 4\\sqrt{3}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-misl-341-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "For a particle moving in a straight line, match the graphical features in List I with the physical quantities in List II:\n\nList I:\n(P) Slope of position-time ($x$-$t$) graph\n(Q) Area under velocity-time ($v$-$t$) graph\n(R) Slope of velocity-time ($v$-$t$) graph\n(S) Area under acceleration-time ($a$-$t$) graph\n\nList II:\n(1) Change in velocity\n(2) Instantaneous acceleration\n(3) Instantaneous velocity\n(4) Displacement",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-1, R-2, S-4",
+      "P-2, Q-4, R-3, S-1",
+      "P-4, Q-3, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $v = dx/dt$, $a = dv/dt$, $\\Delta x = \\int v\\,dt$, and $\\Delta v = \\int a\\,dt$.",
+    "explanation": "- (P) Slope of $x$-$t$ graph is $dx/dt =$ instantaneous velocity $\\rightarrow$ (3).\n- (Q) Area under $v$-$t$ graph is $\\int v\\,dt =$ displacement $\\rightarrow$ (4).\n- (R) Slope of $v$-$t$ graph is $dv/dt =$ instantaneous acceleration $\\rightarrow$ (2).\n- (S) Area under $a$-$t$ graph is $\\int a\\,dt =$ change in velocity $\\rightarrow$ (1).\nHence P-3, Q-4, R-2, S-1.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-osc-341-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A particle executes Simple Harmonic Motion (SHM) with amplitude $A = 10\\text{ cm}$ and angular frequency $\\omega = 4\\text{ rad/s}$. At what magnitude of displacement $x$ from the mean position is its kinetic energy equal to three times its potential energy?",
+    "options": [
+      "$2.5\\text{ cm}$",
+      "$5\\text{ cm}$",
+      "$5\\sqrt{2}\\text{ cm}$",
+      "$5\\sqrt{3}\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $K = \\frac{1}{2}m\\omega^2(A^2 - x^2)$ and $U = \\frac{1}{2}m\\omega^2 x^2$, then set $K = 3U$.",
+    "explanation": "In SHM, $K = \\frac{1}{2}m\\omega^2(A^2 - x^2)$ and $U = \\frac{1}{2}m\\omega^2 x^2$.\nGiven $K = 3U$:\n$A^2 - x^2 = 3x^2 \\implies 4x^2 = A^2 \\implies |x| = \\frac{A}{2} = \\frac{10}{2} = 5\\text{ cm}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-rot-341-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match each uniform rigid body of mass $M$ (radius $R$ or length $L$) in List I with its moment of inertia about the specified axis in List II:\n\nList I:\n(P) Solid sphere about a diameter\n(Q) Thin spherical shell about a diameter\n(R) Circular disc about an axis perpendicular to its plane through its centre\n(S) Thin rod of length $L$ about an axis perpendicular to it through its centre\n\nList II:\n(1) $\\frac{1}{2}MR^2$\n(2) $\\frac{1}{12}ML^2$\n(3) $\\frac{2}{5}MR^2$\n(4) $\\frac{2}{3}MR^2$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-4, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that a solid sphere has a smaller coefficient ($2/5$) than a hollow spherical shell ($2/3$).",
+    "explanation": "- (P) Solid sphere about a diameter: $\\frac{2}{5}MR^2$ $\\rightarrow$ (3).\n- (Q) Thin spherical shell about a diameter: $\\frac{2}{3}MR^2$ $\\rightarrow$ (4).\n- (R) Circular disc about central perpendicular axis: $\\frac{1}{2}MR^2$ $\\rightarrow$ (1).\n- (S) Thin rod about central perpendicular axis: $\\frac{1}{12}ML^2$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phys-tpm-341-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A bimetallic strip made of Brass ($\\alpha_B = 1.9 \\times 10^{-5}\\text{ K}^{-1}$) and Steel ($\\alpha_S = 1.1 \\times 10^{-5}\\text{ K}^{-1}$) riveted together is straight at $25^\\circ\\text{C}$. If the strip is heated to $150^\\circ\\text{C}$, and in a separate trial cooled to $-10^\\circ\\text{C}$, how does it bend?",
+    "options": [
+      "With Steel on the inner (concave) side on heating, and Brass on the inner (concave) side on cooling",
+      "With Brass on the inner (concave) side on heating, and Steel on the inner (concave) side on cooling",
+      "With Steel on the inner (concave) side on both heating and cooling",
+      "It remains straight in both cases because both metals change length together"
+    ],
+    "correctIndex": 0,
+    "hint": "The metal with the larger coefficient of linear expansion ($\\alpha_B > \\alpha_S$) expands more on heating and contracts more on cooling.",
+    "explanation": "Since $\\alpha_B > \\alpha_S$:\n- On heating to $150^\\circ\\text{C}$, Brass expands more than Steel, so Brass forms the longer outer (convex) arc and Steel lies on the inner (concave) side.\n- On cooling to $-10^\\circ\\text{C}$, Brass contracts more than Steel, so Brass becomes shorter and lies on the inner (concave) side.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

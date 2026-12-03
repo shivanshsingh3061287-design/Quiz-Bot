@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_chem_df_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Why do $d$-block transition elements exhibit variable oxidation states?",
+    "options": [
+      "Due to completely filled $(n-1)d$ orbitals",
+      "Due to the small energy difference between $(n-1)d$ and $ns$ orbitals, allowing both to participate in bonding",
+      "Due to very low ionization enthalpies of $np$ electrons",
+      "Due to inert pair effect in $4s$ electrons"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare the energies of the valence $ns$ and penultimate $(n-1)d$ subshells.",
+    "explanation": "In transition elements, the $(n-1)d$ and $ns$ orbitals have very similar energies, so electrons from both subshells can participate in bond formation, leading to multiple oxidation states.",
+    "source": "NCERT Class 12 Chemistry — The d- and f-Block Elements"
+  },
+  {
+    "id": "cbse12_cs_dsn_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which ordering principle does a Stack data structure follow for insertion (`PUSH`) and deletion (`POP`) of elements?",
+    "options": [
+      "FIFO (First-In, First-Out)",
+      "LIFO (Last-In, First-Out)",
+      "Random Access",
+      "Priority-Based"
+    ],
+    "correctIndex": 1,
+    "hint": "The element inserted most recently at the top is removed first.",
+    "explanation": "A Stack operates on the LIFO (Last-In, First-Out) principle, where both `PUSH` and `POP` operations occur at the same end called the top.",
+    "source": "NCERT Class 12 Computer Science — Stack"
+  },
+  {
+    "id": "cbse12_cs_dms_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which SQL clause is used to specify a condition on groups created by the `GROUP BY` clause?",
+    "options": [
+      "`WHERE`",
+      "`ORDER BY`",
+      "`HAVING`",
+      "`DISTINCT`"
+    ],
+    "correctIndex": 2,
+    "hint": "`WHERE` filters individual rows before grouping, whereas this clause filters aggregated groups.",
+    "explanation": "The `HAVING` clause is used with `GROUP BY` to filter grouped rows based on aggregate conditions (e.g., `HAVING COUNT(*) > 2`).",
+    "source": "NCERT Class 12 Computer Science — Structured Query Language (SQL)"
+  },
+  {
+    "id": "cbse12_cs_efh_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which built-in Python module is used to serialize (`dump`) and deserialize (`load`) Python objects such as lists and dictionaries into and from binary files?",
+    "options": [
+      "`csv`",
+      "`pickle`",
+      "`math`",
+      "`random`"
+    ],
+    "correctIndex": 1,
+    "hint": "It converts Python object hierarchies into a byte stream.",
+    "explanation": "The `pickle` module provides `pickle.dump()` and `pickle.load()` to serialize and deserialize Python objects to and from binary (`.dat`) files.",
+    "source": "NCERT Class 12 Computer Science — File Handling in Python"
+  },
+  {
+    "id": "cbse12_eng_fpp_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In Alphonse Daudet's *The Last Lesson*, why was M. Hamel dressed in his fine green coat, frilled shirt, and embroidered black silk cap?",
+    "options": [
+      "He was attending a wedding in the village.",
+      "It was in honour of his last French lesson in Alsace.",
+      "The Prussian officers had ordered him to wear a uniform.",
+      "It was Prize Distribution Day at the school."
+    ],
+    "correctIndex": 1,
+    "hint": "He usually wore those clothes only on inspection and prize days.",
+    "explanation": "M. Hamel wore his special Sunday clothes out of respect and devotion for the last French lesson he was ever to teach before German replaced French in the schools of Alsace and Lorraine.",
+    "source": "NCERT Class 12 Flamingo — The Last Lesson"
+  },
+  {
+    "id": "cbse12_eng_rccw_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In the standard CBSE format of a formal Notice, which item appears at the very top inside the box?",
+    "options": [
+      "Date of issue",
+      "Name of the issuing institution or authority",
+      "Signature and designation of the writer",
+      "Subject heading"
+    ],
+    "correctIndex": 1,
+    "hint": "It is centered at the top just above the word 'NOTICE'.",
+    "explanation": "In a standard CBSE notice format, the name of the issuing organization/institution appears at the top center, followed by the word `NOTICE`, date, heading, body, and signatory.",
+    "source": "CBSE Class 12 English Core — Creative Writing Skills (Notice)"
+  },
+  {
+    "id": "cbse12_eng_vis_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In Jack Finney's *The Third Level*, what does the 'third level' at Grand Central Station symbolize for Charley?",
+    "options": [
+      "A secret underground railway line built during World War II",
+      "A psychological escape from the insecurity, fear, and stress of the modern world",
+      "A new subway terminal under construction in New York",
+      "A real estate investment opportunity in Galesburg"
+    ],
+    "correctIndex": 1,
+    "hint": "Psychiatrist Sam calls it a 'waking-dream wish fulfillment'.",
+    "explanation": "The third level represents Charley's longing to escape the anxiety, war, and insecurity of modern twentieth-century life into the peaceful, unhurried world of 1894 Galesburg.",
+    "source": "NCERT Class 12 Vistas — The Third Level"
+  },
+  {
+    "id": "cbse12_math_ad_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "On which interval is the function $f(x) = x^2 - 4x + 7$ strictly increasing?",
+    "options": [
+      "$(-\\infty, 2)$",
+      "$(2, \\infty)$",
+      "$(-\\infty, 4)$",
+      "$(4, \\infty)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find $f'(x)$ and solve $f'(x) > 0$.",
+    "explanation": "Differentiating gives $f'(x) = 2x - 4$. For $f$ to be strictly increasing, $f'(x) > 0 \\implies 2x - 4 > 0 \\implies x > 2$, i.e., $(2, \\infty)$.",
+    "source": "NCERT Class 12 Mathematics — Application of Derivatives"
+  },
+  {
+    "id": "cbse12_math_ai_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "What is the area of the region bounded by the curve $y = x^2$, the $x$-axis, and the lines $x = 0$ and $x = 3$?",
+    "options": [
+      "$3$ sq. units",
+      "$6$ sq. units",
+      "$9$ sq. units",
+      "$27$ sq. units"
+    ],
+    "correctIndex": 2,
+    "hint": "Evaluate $\\int_0^3 x^2\\,dx$.",
+    "explanation": "Area $= \\int_0^3 x^2\\,dx = \\left[\\frac{x^3}{3}\\right]_0^3 = \\frac{27}{3} - 0 = 9$ sq. units.",
+    "source": "NCERT Class 12 Mathematics — Application of Integrals"
+  },
+  {
+    "id": "cbse12_math_cd_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is $\\frac{d}{dx}\\big(\\log_e(\\sin x)\\big)$ for $0 < x < \\pi$?",
+    "options": [
+      "$\\tan x$",
+      "$\\cot x$",
+      "$-\\cot x$",
+      "$\\sec x$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the chain rule: $\\frac{1}{\\sin x} \\cdot \\frac{d}{dx}(\\sin x)$.",
+    "explanation": "By the chain rule, $\\frac{d}{dx}\\big(\\log_e(\\sin x)\\big) = \\frac{1}{\\sin x} \\cdot \\cos x = \\cot x$.",
+    "source": "NCERT Class 12 Mathematics — Continuity and Differentiability"
+  },
+  {
+    "id": "cbse12_math_det_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If $A$ is a square matrix of order $3$ and $|A| = 5$, what is the value of $|2A|$?",
+    "options": [
+      "$10$",
+      "$20$",
+      "$40$",
+      "$80$"
+    ],
+    "correctIndex": 2,
+    "hint": "For a square matrix $A$ of order $n$, $|kA| = k^n |A|$.",
+    "explanation": "Since $A$ has order $3$, $|2A| = 2^3 |A| = 8 \\times 5 = 40$.",
+    "source": "NCERT Class 12 Mathematics — Determinants"
+  },
+  {
+    "id": "cbse12_math_de_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What are the order and degree, respectively, of the differential equation $\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + y = 0$?",
+    "options": [
+      "$2$ and $4$",
+      "$2$ and $3$",
+      "$3$ and $2$",
+      "$4$ and $2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Order is the highest derivative present; degree is the power of that highest-order derivative.",
+    "explanation": "The highest-order derivative is $\\frac{d^2y}{dx^2}$, so the order is $2$. Since the equation is a polynomial in derivatives and the power of $\\frac{d^2y}{dx^2}$ is $3$, the degree is $3$.",
+    "source": "NCERT Class 12 Mathematics — Differential Equations"
+  },
+  {
+    "id": "cbse12_math_int_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Evaluate $\\int e^x(\\sin x + \\cos x)\\,dx$.",
+    "options": [
+      "$e^x \\cos x + C$",
+      "$e^x \\sin x + C$",
+      "$-e^x \\sin x + C$",
+      "$e^x(\\sin x - \\cos x) + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the standard identity $\\int e^x [f(x) + f'(x)]\\,dx = e^x f(x) + C$.",
+    "explanation": "Taking $f(x) = \\sin x$, we have $f'(x) = \\cos x$. Therefore, $\\int e^x(\\sin x + \\cos x)\\,dx = e^x \\sin x + C$.",
+    "source": "NCERT Class 12 Mathematics — Integrals"
+  },
+  {
+    "id": "cbse12_math_itf_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the principal value of $\\tan^{-1}(-\\sqrt{3})$?",
+    "options": [
+      "$-\\frac{\\pi}{6}$",
+      "$-\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The principal value branch of $\\tan^{-1} x$ is $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$.",
+    "explanation": "Since $\\tan\\left(-\\frac{\\pi}{3}\\right) = -\\sqrt{3}$ and $-\\frac{\\pi}{3} \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, the principal value is $-\\frac{\\pi}{3}$.",
+    "source": "NCERT Class 12 Mathematics — Inverse Trigonometric Functions"
+  },
+  {
+    "id": "cbse12_math_lp_05",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In a Linear Programming Problem (LPP), if the feasible region is bounded, where do the maximum and minimum values of the linear objective function $Z = ax + by$ always occur?",
+    "options": [
+      "At the centroid of the feasible region",
+      "At a corner point (vertex) of the feasible region",
+      "Strictly inside the interior of the feasible region",
+      "Only at the origin $(0, 0)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the Corner Point Theorem in Linear Programming.",
+    "explanation": "By the Corner Point Theorem, for a bounded feasible region, the optimal (maximum and minimum) values of a linear objective function $Z = ax + by$ always occur at one or more corner points (vertices) of the feasible region.",
+    "source": "NCERT Class 12 Mathematics — Linear Programming"
+  }
+]

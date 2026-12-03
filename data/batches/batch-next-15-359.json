@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-hin-vpp-359-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Hindi (Course A / B)",
+    "chapter": "वाच्य एवं पद परिचय",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "कथन (A): \"रमेश द्वारा पुस्तक पढ़ी जा रही है\" वाक्य कर्मवाच्य का उदाहरण है, जिसमें 'पढ़ी जा रही है' सकर्मक क्रिया (स्त्रीलिंग, एकवचन, अपूर्ण वर्तमान काल) है।\nकारण (R): कर्मवाच्य में क्रिया का लिंग और वचन कर्ता के अनुसार नहीं बल्कि कर्म ('पुस्तक' — स्त्रीलिंग, एकवचन) के अनुसार निर्धारित होता है।\nसही विकल्प चुनिए:",
+    "options": [
+      "कथन (A) और कारण (R) दोनों सही हैं, तथा (R), (A) की सही व्याख्या करता है",
+      "कथन (A) और कारण (R) दोनों सही हैं, किंतु (R), (A) की सही व्याख्या नहीं करता है",
+      "कथन (A) सही है, किंतु कारण (R) गलत है",
+      "कथन (A) गलत है, किंतु कारण (R) सही है"
+    ],
+    "correctIndex": 0,
+    "hint": "वाक्य में 'द्वारा' का प्रयोग और क्रिया ('पढ़ी जा रही है') का 'पुस्तक' से लिंग-वचन मेल देखिए।",
+    "explanation": "इस वाक्य में कर्म ('पुस्तक', स्त्रीलिंग एकवचन) की प्रधानता है, इसलिए क्रिया भी स्त्रीलिंग एकवचन ('पढ़ी जा रही है') में प्रयुक्त हुई है। अतः यह कर्मवाच्य है। कथन (A) और कारण (R) दोनों सही हैं तथा (R), (A) की सही व्याख्या करता है।",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-arc-359-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Areas Related to Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements for a circle of radius $r = 21\\text{ cm}$ in which an arc subtends an angle of $60^\\circ$ at the centre (take $\\pi = \\frac{22}{7}$):\nStatement-I: The area of the corresponding minor segment is $\\left(231 - \\frac{441\\sqrt{3}}{4}\\right)\\text{ cm}^2$.\nStatement-II: The area of the sector is $\\frac{60^\\circ}{360^\\circ} \\times \\frac{22}{7} \\times 21^2 = 231\\text{ cm}^2$, and since the central triangle is equilateral of side $21\\text{ cm}$, its area is $\\frac{\\sqrt{3}}{4}(21)^2 = \\frac{441\\sqrt{3}}{4}\\text{ cm}^2$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Area of minor segment $= \\text{Area of minor sector} - \\text{Area of } \\triangle OAB$.",
+    "explanation": "- Area of sector $= \\frac{1}{6} \\times \\frac{22}{7} \\times 21 \\times 21 = 11 \\times 21 = 231\\text{ cm}^2$.\n- Because $OA = OB = 21\\text{ cm}$ and $\\angle AOB = 60^\\circ$, $\\triangle OAB$ is equilateral, so its area is $\\frac{\\sqrt{3}}{4}(21)^2 = \\frac{441\\sqrt{3}}{4}\\text{ cm}^2$.\n- Subtracting gives the minor segment area $\\left(231 - \\frac{441\\sqrt{3}}{4}\\right)\\text{ cm}^2$. Both statements are true.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-ap-359-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Arithmetic Progressions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A student saves ₹$50$ in the first week of a year and then increases her weekly savings by ₹$15$ every subsequent week. In which week will her weekly savings reach ₹$200$, and what will be her total savings up to that week?",
+    "options": [
+      "11th week; total savings = ₹1375",
+      "10th week; total savings = ₹1250",
+      "11th week; total savings = ₹1275",
+      "12th week; total savings = ₹1500"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $a_n = a + (n - 1)d$ with $a = 50, d = 15, a_n = 200$, then compute $S_n = \\frac{n}{2}(a + a_n)$.",
+    "explanation": "- Here $a = 50$, $d = 15$, and $a_n = 200$.\n- $50 + (n - 1)(15) = 200 \\implies (n - 1)(15) = 150 \\implies n - 1 = 10 \\implies n = 11$ (11th week).\n- Total savings: $S_{11} = \\frac{11}{2}(50 + 200) = \\frac{11 \\times 250}{2} = 11 \\times 125 = ₹1375$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-circ-359-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Two concentric circles are of radii $10\\text{ cm}$ and $6\\text{ cm}$. Find the length of a chord of the larger circle which touches (is tangent to) the smaller circle.",
+    "options": [
+      "$16\\text{ cm}$",
+      "$8\\text{ cm}$",
+      "$12\\text{ cm}$",
+      "$14\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The radius of the smaller circle to the point of contact is perpendicular to the chord and bisects it.",
+    "explanation": "Let $O$ be the common centre, $AB$ be the chord of the larger circle ($R = 10\\text{ cm}$) touching the smaller circle ($r = 6\\text{ cm}$) at $P$. Since $OP \\perp AB$ and $P$ bisects $AB$:\n$AP = \\sqrt{OA^2 - OP^2} = \\sqrt{10^2 - 6^2} = \\sqrt{64} = 8\\text{ cm}$.\nTherefore, $AB = 2 \\times AP = 16\\text{ cm}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-cg-359-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Find the ratio in which the $y$-axis divides the line segment joining the points $A(5, -6)$ and $B(-1, -4)$, and determine the coordinates of the point of intersection.",
+    "options": [
+      "Ratio $5 : 1$; point $\\left(0, -\\frac{13}{3}\\right)$",
+      "Ratio $1 : 5$; point $\\left(0, -\\frac{17}{3}\\right)$",
+      "Ratio $5 : 1$; point $(0, -5)$",
+      "Ratio $3 : 2$; point $\\left(0, -\\frac{13}{3}\\right)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let the ratio be $k : 1$ and set the $x$-coordinate of the division point to $0$ using the section formula.",
+    "explanation": "Let the $y$-axis intersect $AB$ at $(0, y)$ in the ratio $k : 1$.\nBy the section formula for the $x$-coordinate:\n$0 = \\frac{k(-1) + 1(5)}{k + 1} \\implies k = 5$, so the ratio is $5 : 1$.\nFor the $y$-coordinate:\n$y = \\frac{5(-4) + 1(-6)}{5 + 1} = \\frac{-26}{6} = -\\frac{13}{3}$.\nThus the intersection point is $\\left(0, -\\frac{13}{3}\\right)$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-trig-359-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Introduction to Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In $\\triangle PQR$, right-angled at $Q$, if $PR + QR = 25\\text{ cm}$ and $PQ = 5\\text{ cm}$, determine the values of $\\sin P$ and $\\cos P$.",
+    "options": [
+      "$\\sin P = \\frac{12}{13},\\ \\cos P = \\frac{5}{13}$",
+      "$\\sin P = \\frac{5}{13},\\ \\cos P = \\frac{12}{13}$",
+      "$\\sin P = \\frac{12}{5},\\ \\cos P = \\frac{5}{13}$",
+      "$\\sin P = \\frac{13}{12},\\ \\cos P = \\frac{13}{5}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let $QR = x$ and $PR = 25 - x$, then apply Pythagoras' theorem $PR^2 = PQ^2 + QR^2$.",
+    "explanation": "Let $QR = x\\text{ cm}$, so $PR = (25 - x)\\text{ cm}$.\nBy Pythagoras' theorem:\n$(25 - x)^2 = 5^2 + x^2 \\implies 625 - 50x + x^2 = 25 + x^2 \\implies 50x = 600 \\implies x = 12\\text{ cm}$.\nHence $QR = 12\\text{ cm}$ and $PR = 13\\text{ cm}$, giving $\\sin P = \\frac{QR}{PR} = \\frac{12}{13}$ and $\\cos P = \\frac{PQ}{PR} = \\frac{5}{13}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-le2v-359-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The pair of linear equations $3x + 2y = 5$ and $6x + 4y = 11$ is inconsistent (has no solution).\nReason (R): Comparing coefficients gives $\\frac{a_1}{a_2} = \\frac{3}{6} = \\frac{1}{2}$ and $\\frac{b_1}{b_2} = \\frac{2}{4} = \\frac{1}{2}$, whereas $\\frac{c_1}{c_2} = \\frac{5}{11}$, so $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\ne \\frac{c_1}{c_2}$, representing two parallel lines.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the ratio condition $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} \\ne \\frac{c_1}{c_2}$ for parallel lines.",
+    "explanation": "Since $\\frac{3}{6} = \\frac{2}{4} \\ne \\frac{5}{11}$, the two equations represent distinct parallel lines that never intersect, meaning the system has no solution (inconsistent). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-poly-359-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for the quadratic polynomial $p(x) = x^2 - 7x + 10$ with zeroes $\\alpha$ and $\\beta$:\nStatement-I: The value of $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$ is $\\frac{7}{10}$.\nStatement-II: By Vieta's relations, $\\alpha + \\beta = 7$ and $\\alpha\\beta = 10$, so $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta} = \\frac{7}{10}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\alpha + \\beta = -b/a$ and $\\alpha\\beta = c/a$.",
+    "explanation": "For $x^2 - 7x + 10$, $\\alpha + \\beta = 7$ and $\\alpha\\beta = 10$ (the zeroes are $2$ and $5$). Therefore, $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta} = \\frac{7}{10}$. Both statements are true.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-prob-359-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two fair six-sided dice are thrown simultaneously. What is the probability that the sum of the numbers appearing on the two dice is a prime number greater than $5$?",
+    "options": [
+      "$\\frac{2}{9}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{7}{36}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The only prime sums greater than $5$ between $2$ and $12$ are $7$ and $11$.",
+    "explanation": "- Total outcomes $= 6 \\times 6 = 36$.\n- Prime numbers greater than $5$ up to $12$ are $7$ and $11$.\n- Outcomes with sum $7$: $(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)$ ($6$ outcomes).\n- Outcomes with sum $11$: $(5,6), (6,5)$ ($2$ outcomes).\n- Probability $= \\frac{6 + 2}{36} = \\frac{8}{36} = \\frac{2}{9}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-qe-359-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the quadratic equation $2x^2 - 4x + 3 = 0$:\nStatement-I: The equation has no real roots.\nStatement-II: Its discriminant is $D = b^2 - 4ac = (-4)^2 - 4(2)(3) = 16 - 24 = -8 < 0$, and a quadratic equation with $D < 0$ has no real roots.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $D = b^2 - 4ac$ with $a = 2, b = -4, c = 3$.",
+    "explanation": "Since $D = (-4)^2 - 4(2)(3) = 16 - 24 = -8 < 0$, the equation $2x^2 - 4x + 3 = 0$ has no real roots. Both statements are true.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-rn-359-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Three alarm bells ring at regular intervals of $12\\text{ minutes}$, $15\\text{ minutes}$, and $18\\text{ minutes}$, respectively. If they all ring together at $8:00\\text{ AM}$, at what time will they next ring together?",
+    "options": [
+      "11:00 AM",
+      "10:00 AM",
+      "12:00 PM",
+      "9:30 AM"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $\\text{LCM}(12, 15, 18)$ in minutes, convert to hours, and add to $8:00\\text{ AM}$.",
+    "explanation": "Prime factorisations: $12 = 2^2 \\times 3$, $15 = 3 \\times 5$, $18 = 2 \\times 3^2$.\n$\\text{LCM}(12, 15, 18) = 2^2 \\times 3^2 \\times 5 = 180\\text{ minutes} = 3\\text{ hours}$.\nAdding $3\\text{ hours}$ to $8:00\\text{ AM}$ gives $11:00\\text{ AM}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sat-359-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): If a vertical pole of height $6\\text{ m}$ casts a shadow of length $2\\sqrt{3}\\text{ m}$ on the ground, then the Sun's angle of elevation is $60^\\circ$.\nReason (R): In the right triangle formed by the pole and its shadow, $\\tan\\theta = \\frac{\\text{Height}}{\\text{Shadow}} = \\frac{6}{2\\sqrt{3}} = \\sqrt{3} = \\tan 60^\\circ$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Rationalise $\\frac{6}{2\\sqrt{3}} = \\frac{3}{\\sqrt{3}} = \\sqrt{3}$.",
+    "explanation": "$\\tan\\theta = \\frac{6}{2\\sqrt{3}} = \\frac{3}{\\sqrt{3}} = \\sqrt{3}$, which gives $\\theta = 60^\\circ$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-stat-359-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): For a moderately skewed distribution with $\\text{Median} = 25$ and $\\text{Mean} = 22$, the empirical $\\text{Mode}$ is $31$.\nReason (R): According to the empirical relation $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$, we obtain $\\text{Mode} = 3(25) - 2(22) = 75 - 44 = 31$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $\\text{Median} = 25$ and $\\text{Mean} = 22$ into $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$.",
+    "explanation": "Using the empirical relationship $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$:\n$\\text{Mode} = 3(25) - 2(22) = 75 - 44 = 31$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sav-359-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement-I: When a solid metallic sphere of radius $6\\text{ cm}$ is melted and recast into a solid right circular cone of base radius $6\\text{ cm}$, the height of the cone is $24\\text{ cm}$.\nStatement-II: Equating the volumes $\\frac{4}{3}\\pi R^3 = \\frac{1}{3}\\pi r^2 h$ with $R = r = 6\\text{ cm}$ yields $h = 4R = 24\\text{ cm}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Volume is conserved during melting and recasting.",
+    "explanation": "Equating sphere and cone volumes: $\\frac{4}{3}\\pi (6)^3 = \\frac{1}{3}\\pi (6)^2 h \\implies h = 4 \\times 6 = 24\\text{ cm}$. Both statements are true.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-tri-359-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for $\\triangle ABC$, where $DE \\parallel BC$ with $D$ on $AB$ and $E$ on $AC$:\nStatement-I: If $AD = 3\\text{ cm}$, $DB = 6\\text{ cm}$, and $AE = 4\\text{ cm}$, then $EC = 8\\text{ cm}$.\nStatement-II: By the Basic Proportionality Theorem (Thales' theorem), a line parallel to one side of a triangle divides the other two sides in the same ratio ($\\frac{AD}{DB} = \\frac{AE}{EC}$).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $\\frac{3}{6} = \\frac{4}{EC}$ using Thales' theorem.",
+    "explanation": "By the Basic Proportionality Theorem, $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies \\frac{3}{6} = \\frac{4}{EC} \\implies EC = 8\\text{ cm}$. Both statements are true.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  }
+]

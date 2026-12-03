@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-chem-eq-374-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): An aqueous solution of ammonium acetate ($\\text{CH}_3\\text{COONH}_4$) is nearly neutral ($\\text{pH} \\approx 7.00$) at $298\\text{ K}$.\nReason (R): $\\text{CH}_3\\text{COONH}_4$ is a salt of a weak acid ($\\text{CH}_3\\text{COOH}$, $pK_a \\approx 4.76$) and a weak base ($\\text{NH}_4\\text{OH}$, $pK_b \\approx 4.75$) with nearly equal $pK_a$ and $pK_b$, so $\\text{pH} = 7 + \\frac{1}{2}(pK_a - pK_b) \\approx 7$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the salt hydrolysis pH formula for a weak acid–weak base salt: $\\text{pH} = 7 + \\frac{1}{2}(pK_a - pK_b)$.",
+    "explanation": "Because both $\\text{CH}_3\\text{COO}^-$ and $\\text{NH}_4^+$ hydrolyse to almost the same extent ($pK_a \\approx pK_b$), the resulting $\\text{pH} = 7 + \\frac{1}{2}(4.76 - 4.75) \\approx 7.00$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-hc-374-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the conformational analysis of ethane ($\\text{CH}_3-\\text{CH}_3$) using Newman projections, which conformation has the **lowest potential energy** (maximum stability), and what is the approximate rotational energy barrier between the staggered and eclipsed forms?",
+    "options": [
+      "Staggered conformation; energy barrier $\\approx 12.5\\text{ kJ mol}^{-1}$",
+      "Eclipsed conformation; energy barrier $\\approx 12.5\\text{ kJ mol}^{-1}$",
+      "Staggered conformation; energy barrier $\\approx 125\\text{ kJ mol}^{-1}$",
+      "Skew conformation; energy barrier $= 0\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Torsional strain is minimised when the $\\text{C}-\\text{H}$ bonds on the two carbons are at a $60^\\circ$ dihedral angle.",
+    "explanation": "In ethane, the **staggered** conformation (dihedral angle $60^\\circ$) minimises electron-cloud repulsion (torsional strain) and is the lowest-energy conformer. The **eclipsed** conformation lies higher by an energy barrier of $\\approx 12.5\\text{ kJ mol}^{-1}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-och-374-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: Among the four structural isomers of $\\text{C}_4\\text{H}_9\\text{Br}$—1-bromobutane, 2-bromobutane, 1-bromo-2-methylpropane, and 2-bromo-2-methylpropane—which isomer undergoes $\\text{S}_\\text{N}1$ solvolysis in aqueous ethanol the **fastest**, and why?",
+    "options": [
+      "2-Bromo-2-methylpropane, because it forms the most stable tertiary ($3^\\circ$) carbocation intermediate",
+      "1-Bromobutane, because it has the least steric hindrance",
+      "2-Bromobutane, because it forms a chiral primary carbocation",
+      "1-Bromo-2-methylpropane, because it forms a primary carbocation"
+    ],
+    "correctIndex": 0,
+    "hint": "The rate-determining step of $\\text{S}_\\text{N}1$ is carbocation formation ($3^\\circ > 2^\\circ > 1^\\circ$).",
+    "explanation": "In $\\text{S}_\\text{N}1$ reactions, reactivity is governed by the stability of the carbocation intermediate formed in the slow step. 2-Bromo-2-methylpropane yields a tertiary ($3^\\circ$) carbocation $(\\text{CH}_3)_3\\text{C}^+$, which is far more stable than $2^\\circ$ or $1^\\circ$ carbocations.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-onoc-374-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Carboxylic acids have higher boiling points than aldehydes, ketones, and even alcohols of comparable molecular masses.\nReason (R): Carboxylic acid molecules form stronger, more extensive intermolecular hydrogen bonds and exist largely as hydrogen-bonded cyclic **dimers** even in the vapour phase.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall cyclic dimerisation of carboxylic acids via two $\\text{O}-\\text{H}\\cdots\\text{O}$ hydrogen bonds.",
+    "explanation": "Carboxylic acids form particularly strong intermolecular hydrogen bonds—often associating into cyclic dimers that are not completely broken even in the vapour phase—giving them higher boiling points than alcohols or carbonyls of similar molar mass. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-pblock-374-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): $\\text{H}_2\\text{O}$ is a liquid at room temperature, whereas $\\text{H}_2\\text{S}$ is a gas at room temperature.\nReason (R): Due to the high electronegativity and small atomic size of oxygen, $\\text{H}_2\\text{O}$ molecules associate via strong intermolecular hydrogen bonding, whereas $\\text{H}_2\\text{S}$ lacks significant hydrogen bonding and experiences only weak van der Waals forces.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare intermolecular forces in $\\text{H}_2\\text{O}$ versus $\\text{H}_2\\text{S}$.",
+    "explanation": "Extensive intermolecular hydrogen bonding in $\\text{H}_2\\text{O}$ raises its boiling point to $373\\text{ K}$ (liquid at $298\\text{ K}$), whereas larger, less electronegative sulphur in $\\text{H}_2\\text{S}$ cannot form strong H-bonds (gas at $298\\text{ K}$). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-pboc-374-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In Lassaigne's test (sodium fusion extract), when an organic compound contains **both nitrogen and sulphur**, adding neutral $\\text{FeCl}_3$ solution to the acidified sodium fusion extract produces a blood-red colouration. Which complex species is responsible for this blood-red colour?",
+    "options": [
+      "$[\\text{Fe(SCN)}]^{2+}$",
+      "$\\text{Fe}_4[\\text{Fe(CN)}_6]_3$",
+      "$\\text{Na}_4[\\text{Fe(CN)}_5\\text{NOS}]$",
+      "$\\text{Cu}_2[\\text{Fe(CN)}_6]$"
+    ],
+    "correctIndex": 0,
+    "hint": "Sodium fusion with both N and S forms sodium thiocyanate ($\\text{NaSCN}$).",
+    "explanation": "When both N and S are present in the organic compound, sodium fusion forms $\\text{NaSCN}$. Reaction of $\\text{SCN}^-$ with $\\text{Fe}^{3+}$ forms the blood-red complex $[\\text{Fe(SCN)}]^{2+}$. (Prussian blue $\\text{Fe}_4[\\text{Fe(CN)}_6]_3$ forms when only N is present.)",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-re-374-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In a standard Daniell cell ($E^\\circ_{\\text{cell}} = 1.10\\text{ V}$), applying an external opposing potential $E_{\\text{ext}} > 1.10\\text{ V}$ reverses the cell reaction and converts the galvanic cell into an electrolytic cell.\nReason (R): When $E_{\\text{ext}} > E_{\\text{cell}}$, electrons are driven from the copper electrode to the zinc electrode, oxidising $\\text{Cu}(s)$ to $\\text{Cu}^{2+}$ at the anode and reducing $\\text{Zn}^{2+}$ to $\\text{Zn}(s)$ at the cathode.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three regimes of $E_{\\text{ext}}$ relative to $1.10\\text{ V}$ in a Daniell cell.",
+    "explanation": "When $E_{\\text{ext}} > 1.10\\text{ V}$, the external source overpowers the spontaneous cell EMF, reversing electron flow and driving the non-spontaneous reverse reaction ($\\text{Cu} + \\text{Zn}^{2+} \\rightarrow \\text{Cu}^{2+} + \\text{Zn}$). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-sol-374-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Two miscible liquids $A$ and $B$ form an ideal solution at $300\\text{ K}$ with pure vapour pressures $p_A^\\circ = 400\\text{ mmHg}$ and $p_B^\\circ = 600\\text{ mmHg}$. For an equimolar liquid mixture ($x_A = 0.50,\\ x_B = 0.50$), calculate the total vapour pressure $p_{\\text{total}}$ and the mole fraction $y_A$ of $A$ in the vapour phase.",
+    "options": [
+      "$p_{\\text{total}} = 500\\text{ mmHg};\\ y_A = 0.40$",
+      "$p_{\\text{total}} = 500\\text{ mmHg};\\ y_A = 0.50$",
+      "$p_{\\text{total}} = 500\\text{ mmHg};\\ y_A = 0.60$",
+      "$p_{\\text{total}} = 1000\\text{ mmHg};\\ y_A = 0.40$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Raoult's law ($p_A = x_A p_A^\\circ$, $p_B = x_B p_B^\\circ$) and Dalton's law ($y_A = p_A / p_{\\text{total}}$).",
+    "explanation": "- $p_A = 0.50 \\times 400 = 200\\text{ mmHg}$ and $p_B = 0.50 \\times 600 = 300\\text{ mmHg}$.\n- $p_{\\text{total}} = 200 + 300 = 500\\text{ mmHg}$.\n- Mole fraction in vapour: $y_A = \\frac{p_A}{p_{\\text{total}}} = \\frac{200}{500} = 0.40$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-sbcc-374-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "An organic compound contains $40.0\\%$ carbon, $6.67\\%$ hydrogen, and $53.33\\%$ oxygen by mass. If its molar mass is $180\\text{ g mol}^{-1}$, what are its **empirical formula** and **molecular formula**?",
+    "options": [
+      "Empirical: $\\text{CH}_2\\text{O}$; Molecular: $\\text{C}_6\\text{H}_{12}\\text{O}_6$",
+      "Empirical: $\\text{CH}_2\\text{O}$; Molecular: $\\text{C}_3\\text{H}_6\\text{O}_3$",
+      "Empirical: $\\text{C}_2\\text{H}_4\\text{O}_2$; Molecular: $\\text{C}_6\\text{H}_{12}\\text{O}_6$",
+      "Empirical: $\\text{CHO}$; Molecular: $\\text{C}_6\\text{H}_6\\text{O}_6$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide mass percentages by atomic masses ($12, 1, 16$) to get the empirical formula, then divide $180$ by the empirical formula mass.",
+    "explanation": "- Mole ratio $\\text{C} : \\text{H} : \\text{O} = \\frac{40.0}{12} : \\frac{6.67}{1} : \\frac{53.33}{16} \\approx 3.33 : 6.67 : 3.33 = 1 : 2 : 1$, giving empirical formula $\\text{CH}_2\\text{O}$ (mass $= 30\\text{ g mol}^{-1}$).\n- $n = \\frac{180}{30} = 6$, so the molecular formula is $\\text{C}_6\\text{H}_{12}\\text{O}_6$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-thermo-374-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Hess's law:\nStatement-I: According to Hess's law of constant heat summation, the total enthalpy change ($\\Delta H$) of a chemical reaction is the same whether the reaction takes place in one step or in several steps.\nStatement-II: Enthalpy $H$ is a state function, so $\\Delta H = H_{\\text{products}} - H_{\\text{reactants}}$ depends only on the initial and final states and is independent of the reaction path.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate Hess's law directly to the state-function property of enthalpy.",
+    "explanation": "Because enthalpy $H$ is a state function, the net enthalpy change $\\Delta H$ between given reactants and products is path-independent—which is the essence of Hess's law. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-bt-374-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Find the term independent of $x$ (constant term) in the binomial expansion of $\\left(x^2 - \\frac{1}{x}\\right)^9$.",
+    "options": [
+      "$84$",
+      "$-84$",
+      "$126$",
+      "$36$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $T_{r+1} = \\binom{9}{r}(x^2)^{9-r}(-x^{-1})^r$ and set the exponent of $x$ equal to $0$.",
+    "explanation": "The general term is $T_{r+1} = \\binom{9}{r}(-1)^r x^{18 - 3r}$.\nSetting $18 - 3r = 0 \\implies r = 6$.\nThus the constant term is $T_7 = \\binom{9}{6}(-1)^6 = \\binom{9}{3} = \\frac{9 \\times 8 \\times 7}{6} = 84$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-cnqe-374-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the Argand plane, what geometric figure is represented by the locus $|z - 2 - 3i| = 4$?",
+    "options": [
+      "A circle with centre $(2, 3)$ and radius $4$",
+      "A circle with centre $(-2, -3)$ and radius $4$",
+      "A circle with centre $(2, 3)$ and radius $16$",
+      "The perpendicular bisector of $(0, 0)$ and $(2, 3)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $|z - (2 + 3i)| = 4$ as the distance from $z(x, y)$ to the fixed point $(2, 3)$.",
+    "explanation": "Writing $z = x + iy$, $|(x - 2) + i(y - 3)| = 4 \\implies (x - 2)^2 + (y - 3)^2 = 4^2$, which is a circle centred at $(2, 3)$ with radius $4$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-cg-374-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Find the length of the **latus rectum** and the **eccentricity** $e$ of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$.",
+    "options": [
+      "Latus rectum $= \\frac{9}{2}$; $e = \\frac{5}{4}$",
+      "Latus rectum $= \\frac{9}{2}$; $e = \\frac{\\sqrt{7}}{4}$",
+      "Latus rectum $= 9$; $e = \\frac{5}{4}$",
+      "Latus rectum $= \\frac{32}{3}$; $e = \\frac{5}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "With $a^2 = 16$ and $b^2 = 9$, use $e = \\sqrt{1 + \\frac{b^2}{a^2}}$ and latus rectum $= \\frac{2b^2}{a}$.",
+    "explanation": "Here $a = 4$ and $b = 3$:\n- Eccentricity: $e = \\sqrt{1 + \\frac{9}{16}} = \\sqrt{\\frac{25}{16}} = \\frac{5}{4}$.\n- Latus rectum $= \\frac{2b^2}{a} = \\frac{2(9)}{4} = \\frac{9}{2}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-di-374-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements:\nStatement-I: $\\int_0^\\pi \\frac{x\\sin x}{1 + \\cos^2 x}\\,dx = \\frac{\\pi^2}{4}$.\nStatement-II: Applying $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ yields $2I = \\pi\\int_0^\\pi \\frac{\\sin x}{1 + \\cos^2 x}\\,dx$; substituting $t = \\cos x$ gives $I = \\frac{\\pi}{2}\\int_{-1}^1 \\frac{dt}{1 + t^2} = \\frac{\\pi^2}{4}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Eliminate $x$ in the numerator using King's property $x \\rightarrow \\pi - x$.",
+    "explanation": "Using $I = \\int_0^\\pi \\frac{(\\pi - x)\\sin x}{1 + \\cos^2 x}\\,dx$ and adding to the original integral gives $2I = \\pi\\int_0^\\pi \\frac{\\sin x}{1 + \\cos^2 x}\\,dx$. With $t = \\cos x$, $I = \\frac{\\pi}{2}\\left[\\tan^{-1} t\\right]_{-1}^1 = \\frac{\\pi}{2}\\left(\\frac{\\pi}{4} - \\left(-\\frac{\\pi}{4}\\right)\\right) = \\frac{\\pi^2}{4}$. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-de-374-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match each first-order differential equation in List I with its general solution in List II ($C$ is an arbitrary constant):\n\nList I:\n(P) $\\frac{dy}{dx} = \\frac{y}{x}$ ($x, y > 0$)\n(Q) $\\frac{dy}{dx} = -\\frac{x}{y}$\n(R) $\\frac{dy}{dx} = 2y$\n(S) $\\frac{dy}{dx} + y = 0$\n\nList II:\n(1) $y = Ce^{2x}$\n(2) $y = Ce^{-x}$\n(3) $y = Cx$\n(4) $x^2 + y^2 = C$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-4, R-2, S-1",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Separate variables in each equation and integrate.",
+    "explanation": "- (P) $\\frac{dy}{y} = \\frac{dx}{x} \\implies y = Cx$ $\\rightarrow$ (3).\n- (Q) $y\\,dy + x\\,dx = 0 \\implies x^2 + y^2 = C$ $\\rightarrow$ (4).\n- (R) $\\frac{dy}{y} = 2\\,dx \\implies y = Ce^{2x}$ $\\rightarrow$ (1).\n- (S) $\\frac{dy}{y} = -dx \\implies y = Ce^{-x}$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

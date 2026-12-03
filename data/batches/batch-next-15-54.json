@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c9_m_cg_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What are the coordinates of the origin $O$ where the $x$-axis and $y$-axis intersect in the Cartesian plane?",
+    "options": [
+      "$(1, 1)$",
+      "$(0, 1)$",
+      "$(1, 0)$",
+      "$(0, 0)$"
+    ],
+    "correctIndex": 3,
+    "hint": "At the origin, both the abscissa and the ordinate are zero.",
+    "explanation": "The point of intersection of the $x$-axis and $y$-axis is called the origin, and its coordinates are $(0, 0)$.",
+    "source": "NCERT Class 9 Mathematics, Chapter 3 (pattern-based)"
+  },
+  {
+    "id": "c9_m_hf_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Using Heron's formula, what is the area of a triangle with sides $3\\text{ cm}$, $4\\text{ cm}$, and $5\\text{ cm}$?",
+    "options": [
+      "$6\\text{ cm}^2$",
+      "$10\\text{ cm}^2$",
+      "$12\\text{ cm}^2$",
+      "$15\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "First find the semi-perimeter $s = \\frac{3 + 4 + 5}{2} = 6\\text{ cm}$.",
+    "explanation": "Semi-perimeter $s = \\frac{3 + 4 + 5}{2} = 6\\text{ cm}$. By Heron's formula, $\\text{Area} = \\sqrt{s(s-a)(s-b)(s-c)} = \\sqrt{6(6-3)(6-4)(6-5)} = \\sqrt{6 \\times 3 \\times 2 \\times 1} = \\sqrt{36} = 6\\text{ cm}^2$.",
+    "source": "NCERT Class 9 Mathematics, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c9_m_le_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the equation of the $x$-axis in the Cartesian plane?",
+    "options": [
+      "$x = 0$",
+      "$y = 0$",
+      "$x + y = 0$",
+      "$x = y$"
+    ],
+    "correctIndex": 1,
+    "hint": "Every point on the $x$-axis has its $y$-coordinate equal to zero.",
+    "explanation": "Every point on the $x$-axis is of the form $(x, 0)$, so the equation of the $x$-axis is $y = 0$.",
+    "source": "NCERT Class 9 Mathematics, Chapter 4 (pattern-based)"
+  },
+  {
+    "id": "c9_m_la_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the complement of an angle measuring $35^\\circ$?",
+    "options": [
+      "$45^\\circ$",
+      "$55^\\circ$",
+      "$145^\\circ$",
+      "$325^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Two angles are complementary if their sum is $90^\\circ$.",
+    "explanation": "The complement of $35^\\circ$ is $90^\\circ - 35^\\circ = 55^\\circ$.",
+    "source": "NCERT Class 9 Mathematics, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c9_m_nps_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the next term in the Fibonacci sequence $1, 1, 2, 3, 5, 8, 13, \\dots$?",
+    "options": [
+      "$18$",
+      "$20$",
+      "$21$",
+      "$26$"
+    ],
+    "correctIndex": 2,
+    "hint": "Each term after the first two is the sum of the two preceding terms.",
+    "explanation": "In the Fibonacci sequence, the next term is the sum of the previous two terms: $8 + 13 = 21$.",
+    "source": "NCERT Class 9 Mathematics / Number Patterns (pattern-based)"
+  },
+  {
+    "id": "c9_m_ns_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the value of $(64)^{1/2}$?",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$32$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $a^{1/2} = \\sqrt{a}$ for $a > 0$.",
+    "explanation": "$(64)^{1/2} = (8^2)^{1/2} = 8^{2 \\times \\frac{1}{2}} = 8$.",
+    "source": "NCERT Class 9 Mathematics, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c9_m_pgr_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the sum of all interior angles of a pentagon ($5$-sided polygon)?",
+    "options": [
+      "$360^\\circ$",
+      "$540^\\circ$",
+      "$720^\\circ$",
+      "$900^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $(n - 2) \\times 180^\\circ$ with $n = 5$.",
+    "explanation": "The sum of the interior angles of an $n$-sided polygon is $(n - 2) \\times 180^\\circ$. For a pentagon ($n = 5$), it is $(5 - 2) \\times 180^\\circ = 540^\\circ$.",
+    "source": "NCERT Class 9 Mathematics / Polygons (pattern-based)"
+  },
+  {
+    "id": "c9_m_poly_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the zero of the linear polynomial $p(x) = 2x + 5$?",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$-\\frac{5}{2}$",
+      "$\\frac{2}{5}$",
+      "$-\\frac{2}{5}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set $p(x) = 0$ and solve for $x$.",
+    "explanation": "Setting $2x + 5 = 0$ gives $2x = -5$, so $x = -\\frac{5}{2}$.",
+    "source": "NCERT Class 9 Mathematics, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c9_m_quad_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Which property is always true for the diagonals of a rhombus?",
+    "options": [
+      "They are always equal in length",
+      "They are perpendicular to each other and bisect each other",
+      "They never intersect each other",
+      "They are parallel to the sides of the rhombus"
+    ],
+    "correctIndex": 1,
+    "hint": "A rhombus is a parallelogram with all four sides equal.",
+    "explanation": "The diagonals of a rhombus bisect each other at right angles ($90^\\circ$); they are equal in length only when the rhombus is a square.",
+    "source": "NCERT Class 9 Mathematics, Chapter 8 (pattern-based)"
+  },
+  {
+    "id": "c9_m_stat_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "In a bar graph constructed with bars of uniform width, what does the height (or length) of each bar represent?",
+    "options": [
+      "The class width",
+      "The frequency or value of the variable",
+      "The cumulative total of all classes",
+      "The median of the data"
+    ],
+    "correctIndex": 1,
+    "hint": "All bars have equal width and equal spacing between them.",
+    "explanation": "In a bar graph, bars of uniform width are drawn with equal spacing between them, and the height of each bar represents the value or frequency of the corresponding category.",
+    "source": "NCERT Class 9 Mathematics, Chapter 12 (pattern-based)"
+  },
+  {
+    "id": "c9_m_sav_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the volume of a sphere of radius $r$?",
+    "options": [
+      "$\\frac{2}{3}\\pi r^3$",
+      "$\\frac{4}{3}\\pi r^3$",
+      "$4\\pi r^2$",
+      "$\\frac{4}{3}\\pi r^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is twice the volume of a hemisphere of the same radius.",
+    "explanation": "The volume of a sphere of radius $r$ is given by $V = \\frac{4}{3}\\pi r^3$.",
+    "source": "NCERT Class 9 Mathematics, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c9_m_tri_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "In any triangle, the side opposite to the largest angle is:",
+    "options": [
+      "The shortest side",
+      "The longest side",
+      "Equal to the median",
+      "Perpendicular to the base"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the triangle inequality / angle–side relation theorem.",
+    "explanation": "In any triangle, the side opposite to the larger (greater) angle is longer; therefore, the side opposite to the largest angle is the longest side.",
+    "source": "NCERT Class 9 Mathematics, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c9_hi_ap_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "अपठित पद्यांश पर आधारित प्रश्नों को हल करते समय सबसे महत्वपूर्ण बात क्या है?",
+    "options": [
+      "केवल तुकबंदी वाले शब्दों को गिनना",
+      "पद्यांश के मूल भाव और संदर्भ को समझकर उत्तर चुनना",
+      "अपनी ओर से नई कविता की पंक्तियाँ जोड़ना",
+      "कवि की अन्य पुस्तकों के नाम याद करना"
+    ],
+    "correctIndex": 1,
+    "hint": "काव्यांश के केंद्रीय भाव और अर्थ-ग्रहण पर ध्यान देना आवश्यक है।",
+    "explanation": "अपठित पद्यांश को ध्यानपूर्वक पढ़कर उसके मूल भाव, संदेश और संदर्भ को समझना ही सही उत्तर चुनने की सबसे प्रमुख कुंजी है।",
+    "source": "CBSE कक्षा 9 हिंदी अपठित बोध (pattern-based)"
+  },
+  {
+    "id": "c9_hi_vak_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "\"ईश्वर तुम्हें दीर्घायु प्रदान करे!\" — अर्थ के आधार पर यह किस प्रकार का वाक्य है?",
+    "options": [
+      "विधानवाचक वाक्य",
+      "इच्छावाचक वाक्य",
+      "संदेहवाचक वाक्य",
+      "निषेधवाचक वाक्य"
+    ],
+    "correctIndex": 1,
+    "hint": "इस वाक्य में शुभकामना या आशीर्वाद व्यक्त किया गया है।",
+    "explanation": "जिन वाक्यों से वक्ता की इच्छा, आशा, शुभकामना या आशीर्वाद का बोध हो, वे इच्छावाचक वाक्य कहलाते हैं।",
+    "source": "NCERT कक्षा 9 हिंदी व्याकरण (pattern-based)"
+  },
+  {
+    "id": "c9_hi_gk_03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "गद्य एवं काव्य खंड",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "'एवरेस्ट: मेरी शिखर यात्रा' (स्पर्श भाग-1) पाठ की लेखिका कौन हैं, जो एवरेस्ट शिखर पर पहुँचने वाली प्रथम भारतीय महिला बनीं?",
+    "options": [
+      "महादेवी वर्मा",
+      "बछेंद्री पाल",
+      "संतोष यादव",
+      "अरुणिमा सिन्हा"
+    ],
+    "correctIndex": 1,
+    "hint": "उन्होंने 23 मई 1984 को एवरेस्ट पर विजय प्राप्त की थी।",
+    "explanation": "'एवरेस्ट: मेरी शिखर यात्रा' पाठ की लेखिका बछेंद्री पाल हैं, जिन्होंने 1984 में एवरेस्ट शिखर पर पहुँचकर प्रथम भारतीय महिला पर्वतारोही होने का गौरव प्राप्त किया।",
+    "source": "NCERT स्पर्श भाग-1, कक्षा 9 (pattern-based)"
+  }
+]

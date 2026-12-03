@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_math_ss_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the sum of the first $n$ natural numbers $1 + 2 + 3 + \\dots + n$?",
+    "options": [
+      "$\\frac{n(n - 1)}{2}$",
+      "$\\frac{n(n + 1)}{2}$",
+      "$n^2$",
+      "$\\frac{n(n + 1)(2n + 1)}{6}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the arithmetic progression sum formula $S_n = \\frac{n}{2}(a + l)$ with $a = 1$ and $l = n$.",
+    "explanation": "The first $n$ natural numbers form an AP with $a = 1$ and $l = n$, so their sum is $S_n = \\frac{n(n + 1)}{2}$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 8 (Sequences and Series)"
+  },
+  {
+    "id": "jeem_math_srf_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If $A$ and $B$ are two finite sets such that $n(A) = 20$, $n(B) = 15$, and $n(A \\cap B) = 5$, what is $n(A \\cup B)$?",
+    "options": [
+      "$25$",
+      "$30$",
+      "$35$",
+      "$40$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the inclusion-exclusion formula $n(A \\cup B) = n(A) + n(B) - n(A \\cap B)$.",
+    "explanation": "$n(A \\cup B) = n(A) + n(B) - n(A \\cap B) = 20 + 15 - 5 = 30$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 1 (Sets)"
+  },
+  {
+    "id": "jeem_math_sp_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "If two events $A$ and $B$ are mutually exclusive, what is $P(A \\cap B)$?",
+    "options": [
+      "$0$",
+      "$P(A)P(B)$",
+      "$1$",
+      "$P(A) + P(B)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Mutually exclusive events cannot occur simultaneously ($A \\cap B = \\emptyset$).",
+    "explanation": "Since mutually exclusive events cannot happen together, $A \\cap B = \\emptyset$, and hence $P(A \\cap B) = P(\\emptyset) = 0$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 14 (Probability)"
+  },
+  {
+    "id": "jeem_math_3dg_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What are a set of direction ratios of the line passing through the points $(1, 2, 3)$ and $(4, 6, 8)$?",
+    "options": [
+      "$5, 8, 11$",
+      "$3, 4, 5$",
+      "$1, 2, 3$",
+      "$4, 6, 8$"
+    ],
+    "correctIndex": 1,
+    "hint": "Direction ratios of the line joining $(x_1, y_1, z_1)$ and $(x_2, y_2, z_2)$ are $(x_2 - x_1, y_2 - y_1, z_2 - z_1)$.",
+    "explanation": "Subtracting the coordinates gives $(4 - 1, 6 - 2, 8 - 3) = (3, 4, 5)$ as a set of direction ratios.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 11 (Three Dimensional Geometry)"
+  },
+  {
+    "id": "jeem_math_trig_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which of the following is the double-angle identity for $\\sin(2\\theta)$?",
+    "options": [
+      "$\\cos^2\\theta - \\sin^2\\theta$",
+      "$2\\sin\\theta\\cos\\theta$",
+      "$\\sin^2\\theta + \\cos^2\\theta$",
+      "$\\frac{2\\tan\\theta}{1 - \\tan^2\\theta}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set $A = B = \\theta$ in $\\sin(A + B) = \\sin A\\cos B + \\cos A\\sin B$.",
+    "explanation": "Setting $A = B = \\theta$ in the addition formula gives $\\sin(2\\theta) = 2\\sin\\theta\\cos\\theta$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 3 (Trigonometric Functions)"
+  },
+  {
+    "id": "jeem_math_vec_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "If two non-zero vectors $\\vec{a}$ and $\\vec{b}$ are perpendicular to each other, what is their dot product $\\vec{a}\\cdot\\vec{b}$?",
+    "options": [
+      "$|\\vec{a}||\\vec{b}|$",
+      "$0$",
+      "$1$",
+      "$-1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\vec{a}\\cdot\\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta$ with $\\theta = 90^\\circ$.",
+    "explanation": "Since $\\cos 90^\\circ = 0$, the dot product of two perpendicular vectors is $\\vec{a}\\cdot\\vec{b} = |\\vec{a}||\\vec{b}|\\cos 90^\\circ = 0$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 10 (Vector Algebra)"
+  },
+  {
+    "id": "jeem_phy_ce_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "How is electric current $I$ in a metallic conductor of cross-sectional area $A$ related to the drift speed $v_d$ and free-electron number density $n$?",
+    "options": [
+      "$I = \\frac{neA}{v_d}$",
+      "$I = neAv_d$",
+      "$I = \\frac{v_d}{neA}$",
+      "$I = n^2 e A v_d$"
+    ],
+    "correctIndex": 1,
+    "hint": "Charge crossing area $A$ in time $\\Delta t$ is contained in a cylinder of volume $A v_d \\Delta t$.",
+    "explanation": "The number of free electrons crossing area $A$ in time $\\Delta t$ is $n A v_d \\Delta t$, carrying total charge $\\Delta Q = neAv_d\\Delta t$, so $I = neAv_d$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 3 (Current Electricity)"
+  },
+  {
+    "id": "jeem_phy_dnan_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of radioactivity (activity of a radioactive sample)?",
+    "options": [
+      "Curie ($\\text{Ci}$)",
+      "Rutherford ($\\text{Rd}$)",
+      "Becquerel ($\\text{Bq}$)",
+      "Roentgen ($\\text{R}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "$1\\text{ unit} = 1\\text{ decay per second}$.",
+    "explanation": "The SI unit of radioactivity is the **becquerel** ($\\text{Bq}$), defined as $1$ disintegration (decay) per second.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 13 (Nuclei)"
+  },
+  {
+    "id": "jeem_phy_emw_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which region of the electromagnetic spectrum has the shortest wavelength and highest frequency?",
+    "options": [
+      "X-rays",
+      "Ultraviolet rays",
+      "Gamma rays",
+      "Radio waves"
+    ],
+    "correctIndex": 2,
+    "hint": "These high-energy electromagnetic waves are emitted during nuclear transitions and radioactive decay.",
+    "explanation": "**Gamma rays** lie at the upper frequency end of the electromagnetic spectrum, possessing the shortest wavelengths (typically $< 10^{-3}\\text{ nm}$) and highest photon energies.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 8 (Electromagnetic Waves)"
+  },
+  {
+    "id": "jeem_phy_edes_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which semiconductor diode is specially designed to operate in the reverse-bias breakdown region as a voltage regulator?",
+    "options": [
+      "Light Emitting Diode (LED)",
+      "Photodiode",
+      "Zener diode",
+      "Solar cell"
+    ],
+    "correctIndex": 2,
+    "hint": "In its breakdown region, a large change in reverse current produces almost no change in voltage across it.",
+    "explanation": "A **Zener diode** is heavily doped to have a sharp breakdown voltage and is operated under reverse bias in the breakdown region to act as a voltage regulator.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 14 (Semiconductor Electronics)"
+  },
+  {
+    "id": "jeem_phy_elec_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of electrical capacitance?",
+    "options": [
+      "Volt ($\\text{V}$)",
+      "Coulomb ($\\text{C}$)",
+      "Farad ($\\text{F}$)",
+      "Ohm ($\\Omega$)"
+    ],
+    "correctIndex": 2,
+    "hint": "$1\\text{ unit} = 1\\text{ C/V}$, named after Michael Faraday.",
+    "explanation": "The SI unit of capacitance $C = \\frac{Q}{V}$ is the **farad** ($\\text{F}$), where $1\\text{ F} = 1\\text{ C/V}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 2 (Electrostatic Potential and Capacitance)"
+  },
+  {
+    "id": "jeem_phy_emiac_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of self-inductance ($L$) and mutual inductance ($M$)?",
+    "options": [
+      "Weber ($\\text{Wb}$)",
+      "Tesla ($\\text{T}$)",
+      "Henry ($\\text{H}$)",
+      "Farad ($\\text{F}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Named after American physicist Joseph Henry.",
+    "explanation": "Both self-inductance $L$ and mutual inductance $M$ have the SI unit **henry** ($\\text{H}$), where $1\\text{ H} = 1\\text{ Wb/A}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 6 (Electromagnetic Induction)"
+  },
+  {
+    "id": "jeem_phy_kin_12",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "A car starts from rest and accelerates uniformly at $4\\text{ m/s}^2$ for $5\\text{ s}$. What distance does it cover in this time?",
+    "options": [
+      "$20\\text{ m}$",
+      "$40\\text{ m}$",
+      "$50\\text{ m}$",
+      "$100\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $s = ut + \\frac{1}{2}at^2$ with $u = 0$.",
+    "explanation": "With $u = 0$, $a = 4\\text{ m/s}^2$, and $t = 5\\text{ s}$, the distance covered is $s = \\frac{1}{2}(4)(5^2) = 2 \\times 25 = 50\\text{ m}$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 2 (Motion in a Straight Line)"
+  },
+  {
+    "id": "jeem_phy_mem_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of magnetic field (magnetic flux density) $\\vec{B}$?",
+    "options": [
+      "Weber ($\\text{Wb}$)",
+      "Tesla ($\\text{T}$)",
+      "Henry ($\\text{H}$)",
+      "Ampere-turn ($\\text{A}\\cdot\\text{t}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "$1\\text{ unit} = 1\\text{ Wb/m}^2 = 1\\text{ N}\\cdot\\text{A}^{-1}\\cdot\\text{m}^{-1}$.",
+    "explanation": "The SI unit of magnetic field $\\vec{B}$ is the **tesla** ($\\text{T}$), named after Nikola Tesla.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 4 (Moving Charges and Magnetism)"
+  },
+  {
+    "id": "jeem_phy_opt_12",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the relation between the critical angle $i_c$ and the refractive index $\\mu$ of a denser medium with respect to air ($\\mu_{\\text{air}} = 1$)?",
+    "options": [
+      "$\\sin i_c = \\mu$",
+      "$\\sin i_c = \\frac{1}{\\mu}$",
+      "$\\cos i_c = \\frac{1}{\\mu}$",
+      "$\\tan i_c = \\mu$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Snell's law $\\mu \\sin i_c = 1 \\cdot \\sin 90^\\circ$.",
+    "explanation": "At the critical angle $i = i_c$, the angle of refraction in air is $r = 90^\\circ$. By Snell's law, $\\mu \\sin i_c = 1 \\cdot \\sin 90^\\circ \\implies \\sin i_c = \\frac{1}{\\mu}$.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 9 (Ray Optics and Optical Instruments)"
+  }
+]

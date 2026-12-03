@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc-gi-brds-426-01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** A person walks $8\\text{ km}$ North, turns right and walks $6\\text{ km}$ East, and then turns right and walks $8\\text{ km}$ South; her shortest distance from the starting point is $6\\text{ km}$ due East.\n**Reason (R):** The $8\\text{ km}$ North and $8\\text{ km}$ South displacements cancel along the North-South axis, leaving a net displacement of $6\\text{ km}$ East.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Track the net $(x, y)$ coordinates: $(0, 0) \\to (0, 8) \\to (6, 8) \\to (6, 0)$.",
+    "explanation": "Net North-South displacement $= +8 - 8 = 0\\text{ km}$, and net East-West displacement $= +6\\text{ km}$ East. Hence the final position is $6\\text{ km}$ East of the start. Both A and R are true, and R explains A.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-ca-426-02",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** If `CAT` is coded as `3120` using standard alphabetical positions ($A=1, B=2, \\dots, Z=26$), then `DOG` is coded as `4157`.\n**Statement II:** In opposite-letter coding (where opposite letter positions sum to $27$), the opposite letter of `M` ($13$) is `O` ($15$).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $27 - 13$ to find the opposite letter of `M`.",
+    "explanation": "In `DOG`, $D=4$, $O=15$, $G=7$, forming `4157` (Statement I is true). For opposite-letter coding, $27 - 13 = 14$, which corresponds to `N`, not `O` ($13 + 15 = 28 \\neq 27$) (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-nvsr-426-03",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** When a $3 \\times 3 \\times 3$ solid cube painted on all six outer faces is cut into $27$ identical $1 \\times 1 \\times 1$ smaller cubes, exactly $8$ cubes have $3$ faces painted and $12$ cubes have $2$ faces painted.\n**Statement II:** In a standard dice (where opposite faces sum to $7$), the face opposite to $2$ is $4$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "In a standard dice, opposite faces satisfy $\\text{front} + \\text{back} = 7$.",
+    "explanation": "A $3 \\times 3 \\times 3$ cube has $8$ corner cubes ($3$ painted faces) and $12$ edge-centre cubes ($2$ painted faces) (Statement I is true). In a standard dice, the face opposite to $2$ is $7 - 2 = 5$, not $4$ (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-sc-426-04",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In the number series $2, 6, 12, 20, 30, ?$, the missing next term is $42$.\n**Statement II:** In the letter-pair series `AZ, CX, FU, JQ, ?`, the next pair is `OL`.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check differences $+4, +6, +8, +10, +12$ in the first series, and $+2, +3, +4, +5$ with opposite letters in the second.",
+    "explanation": "In $2, 6, 12, 20, 30$, consecutive differences are $4, 6, 8, 10$, so the next term is $30 + 12 = 42$ (Statement I is true). First letters $A(1), C(3), F(6), J(10)$ increase by $+2, +3, +4, +5$ to $O(15)$, and each second letter is its opposite ($27 - 15 = 12 \\to L$), giving `OL` (Statement II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-svd-426-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Given the premises \"All Pens are Books\" and \"All Books are Papers\", both \"All Pens are Papers\" and \"Some Papers are Pens\" follow logically.\n**Statement II:** Given the premises \"No Car is a Bus\" and \"No Bus is a Train\", the conclusion \"No Car is a Train\" necessarily follows.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Test if `Cars` and `Trains` can overlap while both remain disjoint from `Buses`.",
+    "explanation": "From $\\text{Pens} \\subseteq \\text{Books} \\subseteq \\text{Papers}$, all Pens are Papers and some Papers are Pens (Statement I is true). However, \"No Car is a Bus\" and \"No Bus is a Train\" allow Cars and Trains to overlap completely or partially, so \"No Car is a Train\" does not necessarily follow (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-as-426-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "If $x + \\dfrac{1}{x} = 4$, match Column I with Column II:\n**Column I**\nA. $x^2 + \\dfrac{1}{x^2}$\nB. $x^3 + \\dfrac{1}{x^3}$\nC. $\\left(x - \\dfrac{1}{x}\\right)^2$\nD. $x^4 + \\dfrac{1}{x^4}$\n\n**Column II**\n(i) $12$\n(ii) $14$\n(iii) $194$\n(iv) $52$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $k^2 - 2$, $k^3 - 3k$, and $k^2 - 4$ for $k = 4$.",
+    "explanation": "$x^2 + \\frac{1}{x^2} = 4^2 - 2 = 14$ [A-(ii)]; $x^3 + \\frac{1}{x^3} = 4^3 - 3(4) = 52$ [B-(iv)]; $(x - \\frac{1}{x})^2 = (x + \\frac{1}{x})^2 - 4 = 16 - 4 = 12$ [C-(i)]; and $x^4 + \\frac{1}{x^4} = 14^2 - 2 = 194$ [D-(iii)].",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-di-426-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In a pie chart representing a total annual expenditure of ₹$720\\text{ crore}$, a sector with a central angle of $75^\\circ$ corresponds to an expenditure of ₹$150\\text{ crore}$.\n**Statement II:** If a monthly production figure increases from $80$ units to $100$ units, the percentage increase is $20\\%$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Divide the absolute increase ($20$) by the original base value ($80$).",
+    "explanation": "Sector value $= \\frac{75^\\circ}{360^\\circ} \\times 720 = ₹\\,150\\text{ crore}$ (Statement I is true). Percentage increase from $80$ to $100$ is $\\frac{100 - 80}{80} \\times 100\\% = 25\\%$, not $20\\%$ (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-gm-426-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** If two chords $AB$ and $CD$ of a circle intersect internally at point $P$ such that $AP = 6\\text{ cm}$, $PB = 4\\text{ cm}$, and $CP = 3\\text{ cm}$, then $PD = 8\\text{ cm}$.\n**Statement II:** If the radius of a right circular cylinder is doubled and its height is halved, the volume of the cylinder remains unchanged.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $V' = \\pi(2r)^2(h/2)$ and compare with $V = \\pi r^2 h$.",
+    "explanation": "By the intersecting chords theorem, $AP \\cdot PB = CP \\cdot PD \\implies 6 \\times 4 = 3 \\times PD \\implies PD = 8\\text{ cm}$ (Statement I is true). For the cylinder, $V' = \\pi(2r)^2(h/2) = 2\\pi r^2 h = 2V$, so the volume doubles rather than staying unchanged (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-nss-426-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Number-System Expression / Rule) with Column II (Result / Criterion):\n**Column I**\nA. Remainder when $7^{100}$ is divided by $6$\nB. Unit digit of $3^{43}$\nC. Divisibility test for $11$\nD. $\\operatorname{LCM}(12, 18, 24)$\n\n**Column II**\n(i) Difference of sums of digits at odd and even places is divisible by $11$\n(ii) $1$\n(iii) $72$\n(iv) $7$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $7 \\equiv 1 \\pmod 6$ and cyclicity $4$ for powers of $3$.",
+    "explanation": "$7^{100} \\equiv 1^{100} = 1 \\pmod 6$ [A-(ii)]. Since $43 \\equiv 3 \\pmod 4$, unit digit of $3^{43}$ matches $3^3 = 27$, i.e., $7$ [B-(iv)]. Divisibility by $11$ checks the alternating digit sum [C-(i)]. $\\operatorname{LCM}(12, 18, 24) = 72$ [D-(iii)].",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-ppl-426-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Two successive discounts of $20\\%$ and $10\\%$ are equivalent to a single net discount of $28\\%$.\n**Statement II:** If the cost price of $15$ articles equals the selling price of $12$ articles, the seller incurs a loss of $20\\%$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "From $15\\,CP = 12\\,SP$, compute $SP/CP = 15/12$.",
+    "explanation": "Net discount $= 20 + 10 - \\frac{20 \\times 10}{100} = 28\\%$ (Statement I is true). From $15\\,CP = 12\\,SP$, we get $\\frac{SP}{CP} = \\frac{15}{12} = 1.25$, which is a **profit of $25\\%$**, not a loss of $20\\%$ (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-rmp-426-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A $60$-litre mixture of milk and water contains milk and water in the ratio $7 : 3$. How many litres of pure water must be added to this mixture so that the resulting ratio of milk to water becomes $3 : 2$?",
+    "options": [
+      "$10\\text{ L}$",
+      "$8\\text{ L}$",
+      "$12\\text{ L}$",
+      "$15\\text{ L}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Keep milk constant at $42\\text{ L}$ and solve $\\frac{42}{18 + x} = \\frac{3}{2}$.",
+    "explanation": "Initially, milk $= \\frac{7}{10} \\times 60 = 42\\text{ L}$ and water $= 60 - 42 = 18\\text{ L}$. Adding $x\\text{ L}$ of water gives $\\frac{42}{18 + x} = \\frac{3}{2} \\implies 84 = 54 + 3x \\implies 3x = 30 \\implies x = 10\\text{ L}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-sci-426-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** The difference between Compound Interest (compounded annually) and Simple Interest on a principal $P$ at $R\\%$ per annum for $2$ years is $P\\left(\\dfrac{R}{100}\\right)^2$.\n**Statement II:** At $10\\%$ per annum simple interest, a sum of money doubles itself in $5$ years.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "For a sum to double at SI, interest earned must equal $P$, so $\\frac{P \\times 10 \\times T}{100} = P$.",
+    "explanation": "For $2$ years, $\\text{CI} - \\text{SI} = P\\left[(1 + R/100)^2 - 1 - 2R/100\\right] = P(R/100)^2$ (Statement I is true). At $10\\%$ p.a. simple interest, doubling requires $100\\%$ interest, taking $\\frac{100}{10} = 10$ years, not $5$ years (Statement II is false).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tw-426-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "$A$ can complete a piece of work in $12$ days and $B$ can complete the same work in $18$ days. Both work together for $4$ days, after which $A$ leaves. How many more days will $B$ take alone to finish the remaining work?",
+    "options": [
+      "$8$ days",
+      "$6$ days",
+      "$9$ days",
+      "$10$ days"
+    ],
+    "correctIndex": 0,
+    "hint": "Take total work $= \\operatorname{LCM}(12, 18) = 36$ units.",
+    "explanation": "With total work $= 36$ units, $A$'s rate is $3\\text{ units/day}$ and $B$'s rate is $2\\text{ units/day}$. In $4$ days together, they finish $4(3 + 2) = 20$ units, leaving $36 - 20 = 16$ units. $B$ finishes the remaining work in $\\frac{16}{2} = 8$ days.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tsd-426-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Speed / Distance Scenario) with Column II (Result / Formula):\n**Column I**\nA. Average speed for two equal distances at $x$ and $y$\nB. Downstream speed (boat $u$, stream $v$)\nC. Conversion of $72\\text{ km/h}$ into $\\text{m/s}$\nD. Time for a $150\\text{ m}$ train at $54\\text{ km/h}$ to cross a pole\n\n**Column II**\n(i) $20\\text{ m/s}$\n(ii) $\\dfrac{2xy}{x + y}$\n(iii) $10\\text{ s}$\n(iv) $u + v$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiply $\\text{km/h}$ by $\\frac{5}{18}$ to convert to $\\text{m/s}$.",
+    "explanation": "Harmonic mean gives average speed $\\frac{2xy}{x+y}$ [A-(ii)]; downstream speed is $u + v$ [B-(iv)]; $72 \\times \\frac{5}{18} = 20\\text{ m/s}$ [C-(i)]; $54\\text{ km/h} = 15\\text{ m/s}$, so time $= \\frac{150}{15} = 10\\text{ s}$ [D-(iii)].",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-th-426-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "If $\\sin\\theta + \\cos\\theta = \\sqrt{2}$ for $0^\\circ < \\theta < 90^\\circ$, what is the exact value of $\\tan\\theta + \\cot\\theta + \\sec^2\\theta$?",
+    "options": [
+      "$4$",
+      "$2$",
+      "$3$",
+      "$5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Square $\\sin\\theta + \\cos\\theta = \\sqrt{2}$ to find $\\theta = 45^\\circ$.",
+    "explanation": "Squaring gives $1 + 2\\sin\\theta\\cos\\theta = 2 \\implies \\sin 2\\theta = 1 \\implies \\theta = 45^\\circ$. Substituting $\\theta = 45^\\circ$ yields $\\tan 45^\\circ + \\cot 45^\\circ + \\sec^2 45^\\circ = 1 + 1 + (\\sqrt{2})^2 = 4$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-phy-ac-322-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "A series $LCR$ circuit with $R = 30\\ \\Omega$, $X_L = 80\\ \\Omega$, and $X_C = 40\\ \\Omega$ is connected to a $200\\text{ V}$ (rms), $50\\text{ Hz}$ AC supply. Calculate the impedance $Z$ of the circuit and the average power $P$ dissipated.",
+    "options": [
+      "$50\\ \\Omega$ and $480\\text{ W}$",
+      "$50\\ \\Omega$ and $800\\text{ W}$",
+      "$70\\ \\Omega$ and $480\\text{ W}$",
+      "$50\\ \\Omega$ and $320\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, then $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{Z}$ and $P = I_{\\text{rms}}^2 R$.",
+    "explanation": "Impedance: $Z = \\sqrt{30^2 + (80 - 40)^2} = \\sqrt{900 + 1600} = 50\\ \\Omega$.\\nRMS current: $I_{\\text{rms}} = \\frac{200}{50} = 4\\text{ A}$.\\nAverage power: $P = I_{\\text{rms}}^2 R = 4^2 \\times 30 = 480\\text{ W}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ato-322-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Hydrogen spectral series) with List-II (Lower energy level $n_1$ and spectral region):\\n\\n**List-I**\\n(P) Lyman series\\n(Q) Balmer series\\n(R) Paschen series\\n(S) Brackett series\\n\\n**List-II**\\n(1) $n_1 = 3$, Infrared\\n(2) $n_1 = 4$, Infrared\\n(3) $n_1 = 1$, Ultraviolet\\n(4) $n_1 = 2$, Visible",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the Rydberg series transitions ending at $n_1 = 1, 2, 3, 4$.",
+    "explanation": "(P) Lyman ($n_1 = 1$, UV) $\\rightarrow$ (3).\\n(Q) Balmer ($n_1 = 2$, Visible) $\\rightarrow$ (4).\\n(R) Paschen ($n_1 = 3$, IR) $\\rightarrow$ (1).\\n(S) Brackett ($n_1 = 4$, IR) $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ce-322-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "Two cells of EMFs $E_1 = 2.0\\text{ V}$ (internal resistance $r_1 = 1.0\\ \\Omega$) and $E_2 = 4.0\\text{ V}$ (internal resistance $r_2 = 2.0\\ \\Omega$) are connected in parallel (positive to positive, negative to negative), and the combination is connected across an external resistor $R = 4.0\\ \\Omega$. Find the equivalent EMF $E_{\\text{eq}}$ of the combination and the current $I$ through $R$.",
+    "options": [
+      "$\\frac{8}{3}\\text{ V}$ and $\\frac{4}{7}\\text{ A}$",
+      "$3\\text{ V}$ and $\\frac{4}{7}\\text{ A}$",
+      "$\\frac{8}{3}\\text{ V}$ and $\\frac{2}{3}\\text{ A}$",
+      "$2\\text{ V}$ and $\\frac{1}{2}\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $E_{\\text{eq}} = \\frac{E_1 r_2 + E_2 r_1}{r_1 + r_2}$ and $r_{\\text{eq}} = \\frac{r_1 r_2}{r_1 + r_2}$.",
+    "explanation": "Equivalent EMF: $E_{\\text{eq}} = \\frac{2(2) + 4(1)}{1 + 2} = \\frac{8}{3}\\text{ V}$.\\nEquivalent internal resistance: $r_{\\text{eq}} = \\frac{1 \\times 2}{1 + 2} = \\frac{2}{3}\\ \\Omega$.\\nCurrent through $R$: $I = \\frac{E_{\\text{eq}}}{R + r_{\\text{eq}}} = \\frac{8/3}{4 + 2/3} = \\frac{8}{14} = \\frac{4}{7}\\text{ A}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-dnrm-322-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In a photoelectric effect experiment, a straight-line graph is plotted between stopping potential $V_0$ ($y$-axis) and frequency of incident radiation $\\nu$ ($x$-axis). What do the **slope** and **$y$-intercept** of this line represent?",
+    "options": [
+      "Slope $= \\frac{h}{e}$, $y$-intercept $= -\\frac{\\phi_0}{e}$",
+      "Slope $= h$, $y$-intercept $= -\\phi_0$",
+      "Slope $= \\frac{e}{h}$, $y$-intercept $= \\frac{\\phi_0}{e}$",
+      "Slope $= \\frac{h}{e}$, $y$-intercept $= \\nu_0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite Einstein's photoelectric equation $eV_0 = h\\nu - \\phi_0$ in the form $V_0 = m\\nu + c$.",
+    "explanation": "Dividing $eV_0 = h\\nu - \\phi_0$ by $e$ gives $V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}$. Comparing with $y = mx + c$, the slope is $\\frac{h}{e}$ and the $y$-intercept is $-\\frac{\\phi_0}{e}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ecf-322-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "An electric dipole consists of two charges $\\pm 2.0\\ \\mu\\text{C}$ separated by $2.0\\text{ cm}$. It is placed in a uniform electric field $E = 5.0 \\times 10^5\\text{ N/C}$ at an angle of $30^\\circ$ with the field. Calculate the magnitude of the torque acting on the dipole.",
+    "options": [
+      "$1.0 \\times 10^{-2}\\text{ N}\\cdot\\text{m}$",
+      "$2.0 \\times 10^{-2}\\text{ N}\\cdot\\text{m}$",
+      "$1.73 \\times 10^{-2}\\text{ N}\\cdot\\text{m}$",
+      "$5.0 \\times 10^{-3}\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute dipole moment $p = q \\cdot 2a$, then $\\tau = pE\\sin\\theta$.",
+    "explanation": "Dipole moment $p = (2.0 \\times 10^{-6}\\text{ C})(2.0 \\times 10^{-2}\\text{ m}) = 4.0 \\times 10^{-8}\\text{ C}\\cdot\\text{m}$.\\nTorque $\\tau = pE\\sin 30^\\circ = (4.0 \\times 10^{-8})(5.0 \\times 10^5)(0.5) = 1.0 \\times 10^{-2}\\text{ N}\\cdot\\text{m}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emi-322-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A metallic rod of length $L = 1.0\\text{ m}$ rotates with a uniform angular velocity $\\omega = 40\\text{ rad/s}$ in a plane perpendicular to a uniform magnetic field $B = 0.5\\text{ T}$ about an axis passing through one of its ends. Calculate the motional EMF induced between the centre of rotation and the free tip of the rod.",
+    "options": [
+      "$5\\text{ V}$",
+      "$10\\text{ V}$",
+      "$20\\text{ V}$",
+      "$40\\text{ V}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $e = \\frac{1}{2}B\\omega L^2$.",
+    "explanation": "Integrating $de = B(\\omega r)\\,dr$ from $0$ to $L$ gives:\\n$$e = \\frac{1}{2}B\\omega L^2 = \\frac{1}{2} \\times 0.5 \\times 40 \\times (1.0)^2 = 10\\text{ V}.$$",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emw-322-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Electromagnetic wave quantity) with List-II (Expression):\\n\\n**List-I**\\n(P) Displacement current ($I_d$)\\n(Q) Speed of EM wave in vacuum ($c$)\\n(R) Electric field energy density ($u_E$)\\n(S) Momentum delivered by EM wave of energy $U$ on complete absorption\\n\\n**List-II**\\n(1) $\\frac{1}{2}\\varepsilon_0 E^2$\\n(2) $\\frac{U}{c}$\\n(3) $\\varepsilon_0\\frac{d\\Phi_E}{dt}$\\n(4) $\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall Maxwell's displacement current, wave speed in free space, energy density, and radiation momentum.",
+    "explanation": "(P) $I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt}$ $\\rightarrow$ (3).\\n(Q) $c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}$ $\\rightarrow$ (4).\\n(R) $u_E = \\frac{1}{2}\\varepsilon_0 E^2$ $\\rightarrow$ (1).\\n(S) Momentum $p = \\frac{U}{c}$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-epc-322-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A parallel-plate air capacitor of capacitance $C_0 = 8\\ \\mu\\text{F}$ is charged to a potential difference of $100\\text{ V}$ and then disconnected from the battery. A dielectric slab of dielectric constant $K = 4$ is then inserted to completely fill the space between the plates. Find the new capacitance $C$ and the new potential difference $V$ across the plates.",
+    "options": [
+      "$32\\ \\mu\\text{F}$ and $25\\text{ V}$",
+      "$32\\ \\mu\\text{F}$ and $100\\text{ V}$",
+      "$2\\ \\mu\\text{F}$ and $400\\text{ V}$",
+      "$32\\ \\mu\\text{F}$ and $400\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "With the battery disconnected, charge $Q$ remains constant while $C = K C_0$.",
+    "explanation": "New capacitance $C = K C_0 = 4 \\times 8 = 32\\ \\mu\\text{F}$.\\nSince the battery is disconnected, $Q$ is conserved, so $V = \\frac{Q}{C} = \\frac{V_0}{K} = \\frac{100}{4} = 25\\text{ V}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mm-322-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Diamagnetic substances are weakly repelled by a magnet and tend to move from stronger to weaker parts of a non-uniform magnetic field.\\n**Reason (R):** Diamagnetic materials have a small negative magnetic susceptibility ($\\chi < 0$) and relative permeability $\\mu_r < 1$, because an external magnetic field induces opposing orbital magnetic dipoles.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the sign of $\\chi$ and behaviour in a non-uniform magnetic field for diamagnets.",
+    "explanation": "Because the induced magnetisation opposes the applied magnetic field ($\\chi < 0$, $\\mu_r < 1$), diamagnetic specimens experience a net force towards regions of weaker magnetic field. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mcm-322-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** A moving coil galvanometer is converted into an ammeter by connecting a very low resistance (shunt) in parallel with the galvanometer coil.\\n**Statement-II:** A moving coil galvanometer is converted into a voltmeter by connecting a very high resistance in parallel with the galvanometer coil.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether the high resistance for a voltmeter is connected in series or in parallel.",
+    "explanation": "Statement-I is true (an ammeter needs low total resistance and diverts excess current through a parallel shunt). Statement-II is false because a voltmeter requires a high resistance connected in **series** with the galvanometer coil.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-nuc-322-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** The strong nuclear force between two nucleons is charge-independent (nearly identical for $p\\text{–}p$, $n\\text{–}n$, and $p\\text{–}n$ pairs) and becomes strongly repulsive at separations below about $0.8\\text{ fm}$.\\n**Statement-II:** Nuclear matter density is approximately constant for all nuclei and is independent of the mass number $A$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the properties of the nuclear force and $R = R_0 A^{1/3}$.",
+    "explanation": "Nuclear force is short-range, charge-independent, and repulsive below $\\approx 0.8\\text{ fm}$ (Statement-I is true). Since nuclear radius $R = R_0 A^{1/3}$, nuclear volume $\\propto A$ and mass $\\propto A$, making nuclear density independent of $A$ (Statement-II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-rooi-322-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Optical phenomenon / Instrument) with List-II (Condition / Formula):\\n\\n**List-I**\\n(P) Total internal reflection\\n(Q) Power of a lens (in dioptres)\\n(R) Astronomical telescope (normal adjustment)\\n(S) Prism at minimum deviation ($\\delta_m$)\\n\\n**List-II**\\n(1) $m = \\frac{f_o}{f_e}$, tube length $= f_o + f_e$\\n(2) $i = e$ and $r_1 = r_2 = \\frac{A}{2}$\\n(3) Light travels from denser to rarer medium with $i > i_c$\\n(4) $P = \\frac{1}{f\\text{ (in m)}}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the conditions for TIR and minimum deviation in a prism, and telescope formulas.",
+    "explanation": "(P) TIR requires denser-to-rarer incidence with $i > i_c$ $\\rightarrow$ (3).\\n(Q) Power $P = \\frac{1}{f\\text{ (m)}}$ $\\rightarrow$ (4).\\n(R) Telescope in normal adjustment: $m = f_o/f_e$, $L = f_o + f_e$ $\\rightarrow$ (1).\\n(S) At minimum deviation, $i = e$ and $r_1 = r_2 = A/2$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-se-322-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Pure silicon at $300\\text{ K}$ has an intrinsic carrier concentration $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$. It is doped with phosphorus to a donor concentration of $N_d = 4.5 \\times 10^{22}\\text{ m}^{-3}$. Calculate the equilibrium hole concentration $n_h$ in the doped silicon.",
+    "options": [
+      "$5.0 \\times 10^9\\text{ m}^{-3}$",
+      "$3.0 \\times 10^6\\text{ m}^{-3}$",
+      "$5.0 \\times 10^{10}\\text{ m}^{-3}$",
+      "$1.5 \\times 10^9\\text{ m}^{-3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the mass-action law $n_e n_h = n_i^2$ with $n_e \\approx N_d$.",
+    "explanation": "Since $N_d \\gg n_i$, $n_e \\approx N_d = 4.5 \\times 10^{22}\\text{ m}^{-3}$.\\nFrom $n_e n_h = n_i^2$:\\n$$n_h = \\frac{(1.5 \\times 10^{16})^2}{4.5 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{4.5 \\times 10^{22}} = 5.0 \\times 10^9\\text{ m}^{-3}.$$",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-wo-322-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Two independent sodium lamps cannot produce a sustained interference pattern on a screen.\\n**Reason (R):** Independent light sources emit wave trains whose relative phase difference varies randomly and rapidly with time, making them incoherent.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the coherence condition for sustained interference.",
+    "explanation": "Sustained interference requires a constant (or fixed) phase difference between the two interfering waves. Independent sources are incoherent because atomic emissions occur randomly, causing rapid phase fluctuations. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-am-322-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** According to the Law of Constant Proportions, in a pure chemical compound, elements are always present in definite proportions by mass (e.g., $1 : 8$ by mass for hydrogen and oxygen in water).\\n**Statement-II:** One mole of any substance contains $6.022 \\times 10^{23}$ particles, and the molar mass of carbon dioxide ($\\text{CO}_2$) is $44\\text{ g/mol}$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check Proust's Law of Constant Proportions and the molar mass $12 + 2(16)$ of $\\text{CO}_2$.",
+    "explanation": "In $\\text{H}_2\\text{O}$, mass ratio $\\text{H} : \\text{O} = 2 : 16 = 1 : 8$ regardless of source (Statement-I is true). One mole equals Avogadro's number ($6.022 \\times 10^{23}$) of entities, and $\\text{CO}_2$ has molar mass $12 + 2(16) = 44\\text{ g/mol}$ (Statement-II is true).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

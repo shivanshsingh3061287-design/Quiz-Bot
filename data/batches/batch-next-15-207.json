@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_phy_emi_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of mutual inductance?",
+    "options": [
+      "Weber ($\\text{Wb}$)",
+      "Tesla ($\\text{T}$)",
+      "Henry ($\\text{H}$)",
+      "Farad ($\\text{F}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "It has the same SI unit as self-inductance.",
+    "explanation": "Both self-inductance and mutual inductance have the SI unit Henry ($\\text{H}$), where $1\\text{ H} = 1\\text{ Wb/A}$.",
+    "source": "NCERT Class 12 Physics, Ch. 6 (Electromagnetic Induction)"
+  },
+  {
+    "id": "cbse12_phy_emw_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which electromagnetic waves are commonly used in water purifiers to kill germs and sterilise surgical instruments?",
+    "options": [
+      "Radio waves",
+      "Infrared waves",
+      "Ultraviolet (UV) rays",
+      "Microwaves"
+    ],
+    "correctIndex": 2,
+    "hint": "These high-energy waves lie just beyond the violet end of the visible spectrum.",
+    "explanation": "Ultraviolet (UV) lamps are used in water purifiers and medical sterilisation because UV radiation destroys microorganisms.",
+    "source": "NCERT Class 12 Physics, Ch. 8 (Electromagnetic Waves)"
+  },
+  {
+    "id": "cbse12_phy_epc_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the angle between electric field lines and an equipotential surface at any point on the surface?",
+    "options": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "No work is done in moving a test charge along an equipotential surface ($\\vec{E} \\cdot d\\vec{l} = 0$).",
+    "explanation": "Since the potential difference between any two points on an equipotential surface is zero, $\\vec{E} \\cdot d\\vec{l} = 0$, which means the electric field is always perpendicular ($90^\\circ$) to the equipotential surface.",
+    "source": "NCERT Class 12 Physics, Ch. 2 (Electrostatic Potential and Capacitance)"
+  },
+  {
+    "id": "cbse12_phy_mm_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "According to Gauss's law for magnetism, the net magnetic flux $\\Phi_B$ through any closed surface is:",
+    "options": [
+      "$\\mu_0 I$",
+      "$\\frac{q_m}{\\mu_0}$",
+      "Always zero",
+      "Infinite"
+    ],
+    "correctIndex": 2,
+    "hint": "Magnetic field lines always form closed loops because isolated magnetic monopoles do not exist.",
+    "explanation": "Gauss's law for magnetism states that $\\oint \\vec{B} \\cdot d\\vec{S} = 0$; the number of magnetic field lines entering any closed surface equals the number leaving it.",
+    "source": "NCERT Class 12 Physics, Ch. 5 (Magnetism and Matter)"
+  },
+  {
+    "id": "cbse12_phy_mcm_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "How is a moving-coil galvanometer converted into an ammeter of a desired range?",
+    "options": [
+      "By connecting a high resistance in series",
+      "By connecting a low resistance (shunt) in parallel",
+      "By connecting a high resistance in parallel",
+      "By connecting a low resistance in series"
+    ],
+    "correctIndex": 1,
+    "hint": "An ammeter must have very low overall resistance so it does not alter the circuit current.",
+    "explanation": "A galvanometer is converted into an ammeter by connecting a very small resistance, called a shunt, in parallel with the galvanometer coil.",
+    "source": "NCERT Class 12 Physics, Ch. 4 (Moving Charges and Magnetism)"
+  },
+  {
+    "id": "cbse12_phy_nuc_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In a nuclear fission reactor, what is the primary function of a moderator (such as heavy water or graphite)?",
+    "options": [
+      "To absorb all neutrons to stop the reaction",
+      "To slow down fast-moving neutrons to thermal energies",
+      "To accelerate electrons to high speeds",
+      "To cool the turbine blades directly"
+    ],
+    "correctIndex": 1,
+    "hint": "U-235 undergoes fission much more readily with slow (thermal) neutrons than with fast neutrons.",
+    "explanation": "A moderator slows down the fast neutrons released during fission (via elastic collisions with light nuclei) to thermal energies so they can sustain the chain reaction.",
+    "source": "NCERT Class 12 Physics, Ch. 13 (Nuclei)"
+  },
+  {
+    "id": "cbse12_phy_ro_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Why does a clear daytime sky appear blue?",
+    "options": [
+      "Total internal reflection of sunlight in clouds",
+      "Rayleigh scattering of shorter (blue) wavelengths more strongly than longer (red) wavelengths",
+      "Dispersion of sunlight by raindrops",
+      "Absorption of red light by nitrogen gas"
+    ],
+    "correctIndex": 1,
+    "hint": "According to Rayleigh's law, scattered intensity $I_s \\propto \\frac{1}{\\lambda^4}$.",
+    "explanation": "Atmospheric molecules scatter shorter-wavelength blue light much more strongly than longer-wavelength red light ($I_s \\propto \\lambda^{-4}$), making the clear sky appear blue.",
+    "source": "NCERT Class 12 Physics, Ch. 9 (Ray Optics and Optical Instruments)"
+  },
+  {
+    "id": "cbse12_phy_semi_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which impurity element is added to pure silicon to obtain a $p$-type semiconductor?",
+    "options": [
+      "Phosphorus ($\\text{P}$)",
+      "Arsenic ($\\text{As}$)",
+      "Boron ($\\text{B}$)",
+      "Antimony ($\\text{Sb}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "A $p$-type semiconductor requires a trivalent (Group 13) acceptor impurity.",
+    "explanation": "Doping pure silicon with a trivalent Group 13 element such as Boron ($\\text{B}$), Aluminium ($\\text{Al}$), or Indium ($\\text{In}$) creates holes as majority carriers, forming a $p$-type semiconductor.",
+    "source": "NCERT Class 12 Physics, Ch. 14 (Semiconductor Electronics)"
+  },
+  {
+    "id": "cbse12_phy_wo_10",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the shape of the wavefront originating from a point source of light in a homogeneous, isotropic medium?",
+    "options": [
+      "Planar",
+      "Cylindrical",
+      "Spherical",
+      "Elliptical"
+    ],
+    "correctIndex": 2,
+    "hint": "All points at the same radial distance $r$ from a point source vibrate in the same phase.",
+    "explanation": "Since light travels at the same speed in all directions in an isotropic medium, the locus of points in the same phase around a point source forms concentric spheres (spherical wavefronts).",
+    "source": "NCERT Class 12 Physics, Ch. 10 (Wave Optics)"
+  },
+  {
+    "id": "cbse9_exp_am_10",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the chemical formula of calcium hydroxide?",
+    "options": [
+      "$\\text{CaOH}$",
+      "$\\text{Ca(OH)}_2$",
+      "$\\text{Ca}_2\\text{OH}$",
+      "$\\text{CaO}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Calcium has valency $2$ ($\\text{Ca}^{2+}$) and the hydroxide ion has valency $1$ ($\\text{OH}^-$).",
+    "explanation": "Criss-crossing the valencies of $\\text{Ca}^{2+}$ and $\\text{OH}^-$ gives the chemical formula $\\text{Ca(OH)}_2$.",
+    "source": "NCERT Class 9 Science, Ch. 3 (Atoms and Molecules)"
+  },
+  {
+    "id": "cbse9_exp_flm_10",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of linear momentum?",
+    "options": [
+      "$\\text{kg}\\cdot\\text{m/s}^2$",
+      "$\\text{kg}\\cdot\\text{m/s}$",
+      "$\\text{N}\\cdot\\text{m}$",
+      "$\\text{kg/m}^3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Momentum is the product of mass ($\\text{kg}$) and velocity ($\\text{m/s}$).",
+    "explanation": "Since $p = m v$, the SI unit of momentum is $\\text{kg}\\cdot\\text{m/s}$ (or $\\text{kg m s}^{-1}$).",
+    "source": "NCERT Class 9 Science, Ch. 8 (Force and Laws of Motion)"
+  },
+  {
+    "id": "cbse9_exp_fwsm_10",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the commercial unit of electrical energy, commonly referred to as $1\\text{ unit}$ on household electricity bills?",
+    "options": [
+      "$1\\text{ Watt}$",
+      "$1\\text{ Joule}$",
+      "$1\\text{ kilowatt-hour (kWh)}$",
+      "$1\\text{ Newton-metre}$"
+    ],
+    "correctIndex": 2,
+    "hint": "It equals $3.6 \\times 10^6\\text{ J}$.",
+    "explanation": "The commercial unit of energy is the kilowatt-hour ($\\text{kWh}$), where $1\\text{ kWh} = 1000\\text{ W} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J}$.",
+    "source": "NCERT Class 9 Science, Ch. 10 (Work and Energy)"
+  },
+  {
+    "id": "cbse9_exp_grav_10",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the accepted value of the universal gravitational constant $G$?",
+    "options": [
+      "$9.8\\text{ m/s}^2$",
+      "$6.67 \\times 10^{-11}\\text{ N}\\cdot\\text{m}^2/\\text{kg}^2$",
+      "$6.022 \\times 10^{23}\\text{ mol}^{-1}$",
+      "$1.6 \\times 10^{-19}\\text{ C}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It was first measured accurately by Henry Cavendish using a torsion balance.",
+    "explanation": "The universal gravitational constant $G$ has the value $6.67 \\times 10^{-11}\\text{ N}\\cdot\\text{m}^2/\\text{kg}^2$.",
+    "source": "NCERT Class 9 Science, Ch. 9 (Gravitation)"
+  },
+  {
+    "id": "cbse9_exp_ifr_10",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the cropping practice of growing two or more crops simultaneously on the same field in a definite row pattern called?",
+    "options": [
+      "Mixed cropping",
+      "Inter-cropping",
+      "Crop rotation",
+      "Vermicomposting"
+    ],
+    "correctIndex": 1,
+    "hint": "Unlike mixed cropping, this method arranges the crops in specific alternating rows.",
+    "explanation": "Inter-cropping is growing two or more crops simultaneously on the same field in a definite pattern (e.g., a few rows of one crop alternating with a few rows of a second crop).",
+    "source": "NCERT Class 9 Science, Ch. 12 (Improvement in Food Resources)"
+  },
+  {
+    "id": "cbse9_exp_mpn_10",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which of the following factors does NOT increase the rate of evaporation of a liquid?",
+    "options": [
+      "Increase in surface area",
+      "Increase in temperature",
+      "Increase in wind speed",
+      "Increase in humidity"
+    ],
+    "correctIndex": 3,
+    "hint": "When the air already holds a high amount of water vapour, evaporation slows down.",
+    "explanation": "An increase in surface area, temperature, or wind speed increases the rate of evaporation, whereas an increase in humidity decreases it.",
+    "source": "NCERT Class 9 Science, Ch. 1 (Matter in Our Surroundings)"
+  }
+]

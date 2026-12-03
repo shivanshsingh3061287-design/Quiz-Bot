@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9_gm_nps_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The sum of the first $n$ odd natural numbers $1 + 3 + 5 + \\dots + (2n - 1)$ is always a perfect square equal to $n^2$.\\nReason (R): This sequence is an arithmetic progression with first term $a = 1$, common difference $d = 2$, and $n$ terms, so $S_n = \\frac{n}{2}[2(1) + (n - 1)(2)] = n^2$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Simplify $\\frac{n}{2}[2 + 2n - 2]$.",
+    "explanation": "Summing $n$ terms of the AP $1, 3, 5, \\dots$ gives $S_n = \\frac{n}{2}[2 + 2n - 2] = \\frac{n}{2}(2n) = n^2$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Number Patterns & Sequences)"
+  },
+  {
+    "id": "cbse9_gm_ns_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Real Number Expression) with List II (Simplified Value):\\nList I:\\n(A) $(3 + \\sqrt{3})(3 - \\sqrt{3})$\\n(B) $(\\sqrt{5} + \\sqrt{2})^2$\\n(C) $64^{1/2}$\\n(D) $125^{-1/3}$\\n\\nList II:\\n(I) $7 + 2\\sqrt{10}$\\n(II) $\\frac{1}{5}$\\n(III) $6$\\n(IV) $8$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $(a + b)(a - b) = a^2 - b^2$, $(a + b)^2 = a^2 + 2ab + b^2$, and laws of exponents.",
+    "explanation": "$(3 + \\sqrt{3})(3 - \\sqrt{3}) = 9 - 3 = 6$ (A-III); $(\\sqrt{5} + \\sqrt{2})^2 = 5 + 2 + 2\\sqrt{10} = 7 + 2\\sqrt{10}$ (B-I); $64^{1/2} = 8$ (C-IV); and $125^{-1/3} = (5^3)^{-1/3} = \\frac{1}{5}$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Number Systems)"
+  },
+  {
+    "id": "cbse9_gm_pgr_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case-Based Data: Each interior angle of a regular convex polygon measures $150^\\circ$. Find the number of sides $n$ of this polygon and the sum of all its interior angles.",
+    "options": [
+      "$n = 12$ and sum $= 1800^\\circ$",
+      "$n = 10$ and sum $= 1440^\\circ$",
+      "$n = 12$ and sum $= 2160^\\circ$",
+      "$n = 8$ and sum $= 1080^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Each exterior angle is $180^\\circ - 150^\\circ = 30^\\circ$, and exterior angles of a regular $n$-gon satisfy $n = \\frac{360^\\circ}{\\text{ext. angle}}$.",
+    "explanation": "Each exterior angle $= 180^\\circ - 150^\\circ = 30^\\circ$, so $n = \\frac{360^\\circ}{30^\\circ} = 12$. The sum of interior angles is $(12 - 2) \\times 180^\\circ = 1800^\\circ$.",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Polygons & Geometric Reasoning)"
+  },
+  {
+    "id": "cbse9_gm_poly_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): $(x - 1)$ is a factor of the cubic polynomial $p(x) = x^3 - 6x^2 + 11x - 6$.\\nReason (R): By the Factor Theorem, $(x - a)$ is a factor of $p(x)$ if and only if $p(a) = 0$; here $p(1) = 1 - 6 + 11 - 6 = 0$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $p(1)$ directly.",
+    "explanation": "Since $p(1) = 1^3 - 6(1)^2 + 11(1) - 6 = 0$, the Factor Theorem guarantees $(x - 1)$ divides $p(x)$ exactly. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Polynomials)"
+  },
+  {
+    "id": "cbse9_gm_quad_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding diagonals of special parallelograms:\\nStatement I: The diagonals of a rhombus bisect each other at right angles ($90^\\circ$), whereas the diagonals of a rectangle are equal in length and bisect each other (not necessarily at $90^\\circ$).\\nStatement II: A square is both a rectangle and a rhombus, so its diagonals are equal in length AND bisect each other at $90^\\circ$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall diagonal properties of rhombus, rectangle, and square in NCERT Class 9 Quadrilaterals.",
+    "explanation": "Both statements are true. A rhombus has perpendicular bisecting diagonals, a rectangle has equal bisecting diagonals, and a square combines both properties.",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Quadrilaterals)"
+  },
+  {
+    "id": "cbse9_gm_stat_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Case-Based Data: In a grouped frequency table, a class interval is $20\\text{–}30$ with frequency $12$. What are the **class mark** and **class size** of this interval, respectively?",
+    "options": [
+      "$25$ and $10$",
+      "$10$ and $25$",
+      "$25$ and $12$",
+      "$12$ and $10$"
+    ],
+    "correctIndex": 0,
+    "hint": "Class mark $= \\frac{\\text{Upper limit} + \\text{Lower limit}}{2}$; class size $= \\text{Upper limit} - \\text{Lower limit}$.",
+    "explanation": "For $20\\text{–}30$, class mark $= \\frac{20 + 30}{2} = 25$ and class size $= 30 - 20 = 10$.",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Statistics)"
+  },
+  {
+    "id": "cbse9_gm_sav_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): A right circular cone of base radius $r = 6\\text{ cm}$ and vertical height $h = 8\\text{ cm}$ has a curved surface area of $60\\pi\\text{ cm}^2$.\\nReason (R): Its slant height is $l = \\sqrt{r^2 + h^2} = \\sqrt{6^2 + 8^2} = 10\\text{ cm}$, and curved surface area $= \\pi r l = \\pi(6)(10) = 60\\pi\\text{ cm}^2$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Use the $6\\text{–}8\\text{–}10$ right triangle for slant height $l$.",
+    "explanation": "With $r = 6\\text{ cm}$ and $h = 8\\text{ cm}$, $l = \\sqrt{36 + 64} = 10\\text{ cm}$, giving $\\text{CSA} = \\pi r l = 60\\pi\\text{ cm}^2$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Surface Areas and Volumes)"
+  },
+  {
+    "id": "cbse9_gm_tri_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Given below are two statements regarding inequalities in a triangle:\\nStatement I: The sum of the lengths of any two sides of a triangle is strictly greater than the length of the third side.\\nStatement II: In any triangle, the side opposite to the larger angle is longer than the side opposite to the smaller angle.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Triangle Inequality Theorem and angle–side order in NCERT Class 9 Triangles.",
+    "explanation": "Both statements are true: $a + b > c$ for any triangle, and larger angles always face longer sides.",
+    "source": "PYQ-Pattern (CBSE Class 9 Mathematics — Triangles)"
+  },
+  {
+    "id": "cbse9_hi_ap_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "कथन (A): अपठित गद्यांश का शीर्षक चुनते समय वह संक्षिप्त, सटीक और पूरे गद्यांश के केंद्रीय भाव को व्यक्त करने वाला होना चाहिए।\\nकारण (R): यदि शीर्षक गद्यांश के किसी एक गौण उदाहरण मात्र पर आधारित हो, तो वह संपूर्ण गद्यांश के मूल संदेश का प्रतिनिधित्व नहीं कर पाता।",
+    "options": [
+      "कथन (A) और कारण (R) दोनों सत्य हैं, तथा कारण (R), कथन (A) की सही व्याख्या करता है।",
+      "कथन (A) और कारण (R) दोनों सत्य हैं, परंतु कारण (R), कथन (A) की सही व्याख्या नहीं करता है।",
+      "कथन (A) सत्य है, परंतु कारण (R) असत्य है।",
+      "कथन (A) असत्य है, परंतु कारण (R) सत्य है।"
+    ],
+    "correctIndex": 0,
+    "hint": "शीर्षक सदैव पूरे गद्यांश की मुख्य विषयवस्तु (थीम) से जुड़ा होता है।",
+    "explanation": "एक उपयुक्त शीर्षक पूरे अनुच्छेद के मूल भाव को समेटता है, न कि किसी एकांगी उदाहरण को। अतः (A) और (R) दोनों सत्य हैं तथा (R), (A) की सही व्याख्या करता है।",
+    "source": "PYQ-Pattern (CBSE Class 9 Hindi — अपठित गद्यांश)"
+  },
+  {
+    "id": "cbse9_hi_va_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "नीचे दो कथन दिए गए हैं:\\nकथन I: \"शायद आज वर्षा हो\" अर्थ के आधार पर **संदेहवाचक वाक्य** है, क्योंकि इसमें कार्य के होने में अनिश्चितता या संभावना व्यक्त हुई है।\\nकथन II: \"ईश्वर तुम्हें दीर्घायु प्रदान करे!\" अर्थ के आधार पर **इच्छावाचक वाक्य** है, क्योंकि इसमें आशीर्वाद एवं शुभकामना प्रकट हुई है।\\nउपर्युक्त कथनों के आलोक में सही विकल्प चुनिए:",
+    "options": [
+      "कथन I और कथन II दोनों सत्य हैं।",
+      "कथन I सत्य है, परंतु कथन II असत्य है।",
+      "कथन I असत्य है, परंतु कथन II सत्य है।",
+      "कथन I और कथन II दोनों असत्य हैं।"
+    ],
+    "correctIndex": 0,
+    "hint": "अर्थ के आधार पर आठ वाक्य-भेदों में संदेहवाचक ('शायद') और इच्छावाचक (शुभकामना/आशीर्वाद) की पहचान करें।",
+    "explanation": "दोनों कथन सत्य हैं। 'शायद' द्वारा संदेह/संभावना व्यक्त होने से पहला वाक्य संदेहवाचक है, और आशीर्वाद/शुभकामना होने से दूसरा वाक्य इच्छावाचक है।",
+    "source": "PYQ-Pattern (CBSE Class 9 Hindi — अर्थ के आधार पर वाक्य भेद)"
+  },
+  {
+    "id": "cbse9_hi_gk_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "गद्य एवं काव्य खंड",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "सूची I (रचना / पाठ) का सूची II (रचनाकार) से मिलान कीजिए:\\nसूची I:\\n(A) `दो बैलों की कथा`\\n(B) `ल्हासा की ओर`\\n(C) `साँवले सपनों की याद`\\n(D) `वाख`\\n\\nसूची II:\\n(I) राहुल सांकृत्यायन\\n(II) ललद्यद\\n(III) प्रेमचंद\\n(IV) जाबिर हुसैन",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "कक्षा 9 हिंदी के प्रसिद्ध गद्य और काव्य पाठों के लेखकों/कवयित्रियों का स्मरण करें।",
+    "explanation": "'दो बैलों की कथा' प्रेमचंद की कहानी है (A-III); 'ल्हासा की ओर' राहुल सांकृत्यायन का यात्रा-वृत्तांत है (B-I); 'साँवले सपनों की याद' जाबिर हुसैन का संस्मरण है (C-IV); और 'वाख' कश्मीरी कवयित्री ललद्यद की रचना है (D-II)।",
+    "source": "PYQ-Pattern (CBSE Class 9 Hindi — गद्य एवं काव्य खंड)"
+  },
+  {
+    "id": "cbse9_hi_ups_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "व्याकरण — उपसर्ग, प्रत्यय एवं समास",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "शब्द-विश्लेषण: \"अत्याचार\" शब्द में प्रयुक्त उपसर्ग और \"आनंदित\" शब्द में प्रयुक्त प्रत्यय का सही युग्म चुनिए:",
+    "options": [
+      "उपसर्ग = `अति`, प्रत्यय = `इत`",
+      "उपसर्ग = `अ`, प्रत्यय = `त`",
+      "उपसर्ग = `अत्य`, प्रत्यय = `दित`",
+      "उपसर्ग = `अति`, प्रत्यय = `आनंद`"
+    ],
+    "correctIndex": 0,
+    "hint": "\"अति + आचार\" (यण संधि) और \"आनंद + इत\" का विच्छेद करें।",
+    "explanation": "\"अत्याचार\" का विच्छेद \"अति + आचार\" है (उपसर्ग = `अति`), तथा \"आनंदित\" का विच्छेद \"आनंद + इत\" है (प्रत्यय = `इत`)।",
+    "source": "PYQ-Pattern (CBSE Class 9 Hindi — उपसर्ग एवं प्रत्यय)"
+  },
+  {
+    "id": "cbse9_kav_gvt_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Kaveri",
+    "chapter": "Grammar & Voice Transformation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Intransitive verbs (such as *sleep*, *arrive*, or *happen*) cannot be transformed into the passive voice in standard English.\\nReason (R): Passive voice promotes the direct object of an active verb to the subject position, and intransitive verbs do not take a direct object.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Ask what becomes the subject when converting Active -> Passive.",
+    "explanation": "Only transitive verbs (verbs taking an object) can undergo standard passivisation because the active object becomes the passive subject. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 English — Voice Transformation)"
+  },
+  {
+    "id": "cbse9_kav_ppa_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Kaveri",
+    "chapter": "Prose & Poetry Analysis",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List I (Poetic / Literary Device) with List II (Definition & Example):\\nList I:\\n(A) `Alliteration`\\n(B) `Personification`\\n(C) `Hyperbole`\\n(D) `Oxymoron`\\n\\nList II:\\n(I) Attributing human qualities to non-human things (*\"The wind whispered secrets\"*)\\n(II) Placing two contradictory terms side by side (*\"deafening silence\"*)\\n(III) Repetition of initial consonant sounds (*\"Peter Piper picked...\"*)\\n(IV) Deliberate exaggeration for emphasis (*\"I have told you a million times\"*)",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Match sound repetition, humanisation, exaggeration, and paired opposites.",
+    "explanation": "`Alliteration` repeats initial consonant sounds (A-III); `Personification` gives human traits to nature/objects (B-I); `Hyperbole` exaggerates for effect (C-IV); and `Oxymoron` pairs contradictory words (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 9 English — Prose & Poetry Analysis)"
+  },
+  {
+    "id": "cbse9_kav_rci_14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Kaveri",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Skimming and scanning serve distinct purposes in reading comprehension: skimming captures the main idea quickly, whereas scanning locates specific facts, dates, or numbers.\\nReason (R): Skimming focuses on headings, topic sentences, and summaries for global gist, whereas scanning moves rapidly over the text looking for targeted keywords or figures.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast global gist reading (skimming) with pinpoint keyword lookup (scanning).",
+    "explanation": "Skimming builds a rapid overview of the passage's central theme, while scanning pinpoints exact details like dates or names. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 9 English — Reading Comprehension)"
+  }
+]

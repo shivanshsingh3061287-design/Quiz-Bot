@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-phy-sprm-388-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A uniform circular disc of mass $M = 2\\text{ kg}$ and radius $R = 0.5\\text{ m}$ rotates freely about its central perpendicular axis at $\\omega_1 = 10\\text{ rad/s}$. A small lump of putty of mass $m = 0.5\\text{ kg}$ is gently dropped onto the rim of the disc and sticks to it. What is the new angular speed $\\omega_2$ of the system?",
+    "options": [
+      "$\\frac{20}{3}\\text{ rad/s}$",
+      "$5\\text{ rad/s}$",
+      "$8\\text{ rad/s}$",
+      "$\\frac{10}{3}\\text{ rad/s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply conservation of angular momentum: $I_1\\omega_1 = (I_1 + mR^2)\\omega_2$, with $I_1 = \\frac{1}{2}MR^2$.",
+    "explanation": "Initial moment of inertia $I_1 = \\frac{1}{2}(2)(0.5)^2 = 0.25\\text{ kg}\\cdot\\text{m}^2$. After the putty sticks at the rim, $I_2 = 0.25 + 0.5(0.5)^2 = 0.375\\text{ kg}\\cdot\\text{m}^2$. By conservation of angular momentum, $\\omega_2 = \\frac{0.25 \\times 10}{0.375} = \\frac{20}{3}\\text{ rad/s}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-tpm-388-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Thermal law / Relation) with List-II (Expression):\nList-I:\n(A) Wien's displacement law\n(B) Stefan–Boltzmann law\n(C) Newton's law of cooling\n(D) Linear ($\\alpha$) vs. volume ($\\gamma$) thermal expansion\nList-II:\n(I) $E = \\sigma T^4$ (blackbody emissive power)\n(II) $\\gamma = 3\\alpha$\n(III) $\\lambda_m T = \\text{constant}$\n(IV) $-\\frac{dQ}{dt} \\propto (T - T_0)$ for small excess temperature",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match radiation laws, cooling law, and thermal expansion coefficients.",
+    "explanation": "Wien's law gives $\\lambda_m T = b$ (III); Stefan–Boltzmann law gives $E = \\sigma T^4$ (I); Newton's law of cooling relates heat-loss rate to $(T - T_0)$ (IV); and for isotropic solids $\\gamma = 3\\alpha$ (II).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-td-388-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case Study: A Carnot heat engine operates between a source at $T_1 = 600\\text{ K}$ and a sink at $T_2 = 300\\text{ K}$. If it absorbs $Q_1 = 1{,}200\\text{ J}$ of heat from the source in each cycle, what are the mechanical work output $W$ and the heat rejected $Q_2$ to the sink per cycle?",
+    "options": [
+      "$W = 600\\text{ J}$ and $Q_2 = 600\\text{ J}$",
+      "$W = 400\\text{ J}$ and $Q_2 = 800\\text{ J}$",
+      "$W = 800\\text{ J}$ and $Q_2 = 400\\text{ J}$",
+      "$W = 900\\text{ J}$ and $Q_2 = 300\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute Carnot efficiency $\\eta = 1 - \\frac{T_2}{T_1}$, then $W = \\eta Q_1$ and $Q_2 = Q_1 - W$.",
+    "explanation": "Carnot efficiency is $\\eta = 1 - \\frac{300}{600} = 0.5$. Thus $W = 0.5 \\times 1{,}200 = 600\\text{ J}$ and $Q_2 = 1{,}200 - 600 = 600\\text{ J}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-um-388-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): A physical equation that is dimensionally consistent is not necessarily physically correct.\nReason (R): Dimensional analysis cannot determine dimensionless constants (such as $\\frac{1}{2}$ or $2\\pi$) and cannot distinguish between different physical quantities that share the same dimensions (such as work and torque).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the limitations of dimensional analysis in verifying physical formulas.",
+    "explanation": "Because dimensional analysis is insensitive to dimensionless numerical factors and cannot tell apart distinct quantities with identical dimensions, dimensional consistency is necessary but not sufficient for physical correctness. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wav-388-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): In a standing (stationary) wave on a stretched string, there is no net transfer of energy across any node.\nReason (R): Particles at nodes remain permanently at rest, so vibrational energy stays confined within each segment between consecutive nodes, alternating between kinetic and potential forms.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast energy propagation in progressive waves with energy confinement in standing waves.",
+    "explanation": "Because nodes have zero displacement and zero velocity at all times, no mechanical work is transmitted across a node; energy remains trapped in each loop between adjacent nodes. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wep-388-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A block of mass $m = 2\\text{ kg}$ compresses a horizontal spring of spring constant $k = 800\\text{ N/m}$ by $x = 0.1\\text{ m}$ on a frictionless surface. When released, the block slides up a smooth inclined plane (take $g = 10\\text{ m/s}^2$). What maximum vertical height $h$ does the block reach?",
+    "options": [
+      "$0.2\\text{ m}$",
+      "$0.4\\text{ m}$",
+      "$0.1\\text{ m}$",
+      "$0.8\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate initial spring potential energy $\\frac{1}{2}kx^2$ to final gravitational potential energy $mgh$.",
+    "explanation": "By conservation of mechanical energy, $\\frac{1}{2}kx^2 = mgh \\implies \\frac{1}{2}(800)(0.1)^2 = (2)(10)h \\implies 4 = 20h \\implies h = 0.2\\text{ m}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bc-388-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Using Alexander von Humboldt's species–area relationship $\\log_{10} S = \\log_{10} C + Z\\log_{10} A$, if $C = 5$, $Z = 0.2$, and area $A = 10^5\\text{ km}^2$, what is the predicted species richness $S$?",
+    "options": [
+      "$50$ species",
+      "$25$ species",
+      "$100$ species",
+      "$500$ species"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $\\log_{10}(10^5) = 5$ into $\\log_{10} S = \\log_{10} 5 + 0.2(5)$.",
+    "explanation": "$\\log_{10} S = \\log_{10} 5 + 0.2 \\times 5 = \\log_{10} 5 + 1 = \\log_{10}(5 \\times 10) = \\log_{10} 50$, so $S = 50$ species.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bta-388-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "During the maturation of proinsulin into functional human insulin, which structural change takes place, and how did Eli Lilly (1983) produce functional insulin using *E. coli*?",
+    "options": [
+      "The C-peptide is removed leaving chains A and B linked by disulphide bridges; Eli Lilly expressed chains A and B separately in *E. coli* and joined them by disulphide bonds",
+      "Chains A, B, and C all remain in mature insulin; Eli Lilly expressed proinsulin as one active chain in yeast",
+      "Chain B is removed during maturation, leaving chains A and C linked by hydrogen bonds",
+      "Mature insulin lacks disulphide bonds and was synthesized using RNAi vectors"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three polypeptide chains of proinsulin (A, B, C) and Eli Lilly's recombinant DNA strategy.",
+    "explanation": "Proinsulin contains an extra C-peptide that is excised during maturation, leaving chains A and B joined by disulphide bridges. Eli Lilly synthesized separate DNA sequences for chains A and B, expressed them in *E. coli*, and combined them via disulphide bonds.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bpp-388-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Starting with $1$ double-stranded DNA template molecule in a Polymerase Chain Reaction (PCR), how many double-stranded DNA molecules are produced after $6$ complete cycles (assuming $100\\%$ amplification efficiency)?",
+    "options": [
+      "$64$",
+      "$32$",
+      "$128$",
+      "$12$"
+    ],
+    "correctIndex": 0,
+    "hint": "Each PCR cycle doubles the DNA copy number ($2^n$).",
+    "explanation": "After $n$ PCR cycles starting from $1$ template molecule, the number of copies is $2^n$. For $n = 6$, $2^6 = 64$ DNA molecules.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-eco-388-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a forest ecosystem, Gross Primary Productivity (GPP) is $4{,}800\\text{ kcal m}^{-2}\\text{ yr}^{-1}$, and plant respiration losses ($R$) equal $35\\%$ of GPP. What is the Net Primary Productivity (NPP) available to herbivores?",
+    "options": [
+      "$3{,}120\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$1{,}680\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$3{,}600\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$2{,}400\\text{ kcal m}^{-2}\\text{ yr}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{NPP} = \\text{GPP} - R$.",
+    "explanation": "Respiration loss $R = 0.35 \\times 4{,}800 = 1{,}680\\text{ kcal m}^{-2}\\text{ yr}^{-1}$. Thus $\\text{NPP} = 4{,}800 - 1{,}680 = 3{,}120\\text{ kcal m}^{-2}\\text{ yr}^{-1}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-evo-388-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: The forelimbs of whales, bats, cheetahs, and humans share a similar basic bone plan (humerus, radius, ulna, carpals, metacarpals, phalanges) adapted to different functions, representing homologous organs arising from divergent evolution.\nStatement-II: The wings of a butterfly and the wings of a bird perform the same function of flight despite having different anatomical origins, representing analogous organs arising from convergent evolution.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish homology (common origin, divergent evolution) from analogy (common function, convergent evolution).",
+    "explanation": "Vertebrate forelimbs share common ancestry and divergent evolution (homology, Statement-I is true), whereas insect and bird wings evolved independently for flight (analogy, convergent evolution, Statement-II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hhd-388-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: Active immunity is slow and takes time to produce a full effective response, whereas passive immunity (such as colostrum containing $\\text{IgA}$ or anti-tetanus serum) provides immediate protection through ready-made antibodies.\nStatement-II: HIV selectively enters macrophages and helper T-lymphocytes ($\\text{T}_{\\text{H}}$ cells), causing a progressive depletion of $\\text{T}_{\\text{H}}$ cells and severe immunodeficiency.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare active vs. passive immunity and recall the target cells of HIV.",
+    "explanation": "Active immunity requires host antibody synthesis (slow), while passive immunity supplies preformed antibodies immediately (Statement-I is true). HIV replicates in macrophages and destroys helper T-cells (Statement-II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hr-388-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "In human gametogenesis, how many spermatozoa are formed from $25$ primary spermatocytes, and how many ova are formed from $25$ primary oocytes?",
+    "options": [
+      "$100$ spermatozoa and $25$ ova",
+      "$25$ spermatozoa and $25$ ova",
+      "$100$ spermatozoa and $100$ ova",
+      "$50$ spermatozoa and $25$ ova"
+    ],
+    "correctIndex": 0,
+    "hint": "Each primary spermatocyte yields $4$ haploid spermatozoa, whereas each primary oocyte yields $1$ functional ovum.",
+    "explanation": "One primary spermatocyte completes meiosis to form $4$ spermatozoa ($25 \\times 4 = 100$), while one primary oocyte undergoes unequal meiotic divisions to form $1$ functional ovum and polar bodies ($25 \\times 1 = 25$).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mhw-388-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Three hospital patients receive microbial bioactive molecules: Patient 1 receives an immunosuppressive drug after organ transplantation, Patient 2 receives a 'clot buster' after a myocardial infarction, and Patient 3 receives a blood-cholesterol-lowering agent. Which sequence correctly identifies the three agents?",
+    "options": [
+      "Cyclosporin A, Streptokinase, and Statins",
+      "Statins, Cyclosporin A, and Streptokinase",
+      "Streptokinase, Statins, and Cyclosporin A",
+      "Penicillin, Lipase, and Pectinase"
+    ],
+    "correctIndex": 0,
+    "hint": "Match *Trichoderma polysporum*, *Streptococcus*, and *Monascus purpureus* products to their clinical uses.",
+    "explanation": "Cyclosporin A (*Trichoderma polysporum*) is an immunosuppressant for transplant patients; Streptokinase (*Streptococcus*) acts as a clot buster; and Statins (*Monascus purpureus*) lower blood cholesterol.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mbi-388-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "At a DNA replication fork, why is one new strand synthesized continuously (leading strand) while the other is synthesized discontinuously as Okazaki fragments (lagging strand)?",
+    "options": [
+      "DNA-dependent DNA polymerase catalyses polymerization only in the $5' \\rightarrow 3'$ direction along antiparallel template strands",
+      "DNA polymerase synthesizes the leading strand in the $3' \\rightarrow 5'$ direction and the lagging strand in the $5' \\rightarrow 3'$ direction",
+      "DNA helicase unwinds only one of the two parental strands at the replication fork",
+      "RNA primase cannot synthesize primers on the $3' \\rightarrow 5'$ template strand"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider the unidirectional $5' \\rightarrow 3'$ enzymatic activity of DNA polymerase on antiparallel templates.",
+    "explanation": "Because DNA polymerase only adds nucleotides in the $5' \\rightarrow 3'$ direction, synthesis on the $3' \\rightarrow 5'$ template proceeds continuously toward the fork, whereas synthesis on the $5' \\rightarrow 3'$ template must occur discontinuously in short $5' \\rightarrow 3'$ Okazaki fragments.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

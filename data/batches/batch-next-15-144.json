@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_math_itf_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the principal value of $\\cos^{-1}\\left(-\\frac{1}{2}\\right)$.",
+    "options": [
+      "$-\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{5\\pi}{6}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The principal value branch of $\\cos^{-1} x$ is $[0, \\pi]$.",
+    "explanation": "Let $\\cos^{-1}\\left(-\\frac{1}{2}\\right) = y$, where $y \\in [0, \\pi]$. Then $\\cos y = -\\frac{1}{2} = -\\cos\\frac{\\pi}{3} = \\cos\\left(\\pi - \\frac{\\pi}{3}\\right) = \\cos\\frac{2\\pi}{3}$. Thus, $y = \\frac{2\\pi}{3}$.",
+    "source": "NCERT Class 12 Mathematics — Inverse Trigonometric Functions"
+  },
+  {
+    "id": "cbse12_math_lp_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In a Linear Programming Problem (LPP), where does the optimal (maximum or minimum) value of the objective function $Z = ax + by$ occur on a bounded feasible region?",
+    "options": [
+      "At the origin $(0, 0)$ only",
+      "At a corner point (vertex) of the feasible region",
+      "At the centroid of the feasible region",
+      "Only at an interior point of the feasible region"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the Corner Point Theorem of Linear Programming.",
+    "explanation": "By the Fundamental Theorem of Linear Programming (Corner Point Theorem), if the feasible region for an LPP is bounded, then the objective function $Z = ax + by$ has both a maximum and a minimum value on the region and each of these occurs at a corner point (vertex) of the feasible region.",
+    "source": "NCERT Class 12 Mathematics — Linear Programming"
+  },
+  {
+    "id": "cbse12_math_mat_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "If a square matrix $A$ is both symmetric and skew-symmetric, then $A$ is necessarily a:",
+    "options": [
+      "Diagonal matrix with non-zero entries",
+      "Identity matrix",
+      "Zero (null) matrix",
+      "Scalar matrix with non-zero entries"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $A^T = A$ and $A^T = -A$ simultaneously.",
+    "explanation": "If $A$ is symmetric, $A^T = A$. If $A$ is skew-symmetric, $A^T = -A$. Therefore, $A = -A \\implies 2A = O \\implies A = O$ (the zero matrix).",
+    "source": "NCERT Class 12 Mathematics — Matrices"
+  },
+  {
+    "id": "cbse12_math_prob_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $P(A) = \\frac{7}{13}$, $P(B) = \\frac{9}{13}$, and $P(A \\cap B) = \\frac{4}{13}$, find $P(A|B)$.",
+    "options": [
+      "$\\frac{4}{7}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{7}{9}$",
+      "$\\frac{4}{13}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the conditional probability formula $P(A|B) = \\frac{P(A \\cap B)}{P(B)}$.",
+    "explanation": "$P(A|B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{4/13}{9/13} = \\frac{4}{9}$.",
+    "source": "NCERT Class 12 Mathematics — Probability"
+  },
+  {
+    "id": "cbse12_math_rf_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Let $A = \\{1, 2, 3\\}$. A relation $R$ on $A$ is defined as $R = \\{(1, 1), (2, 2), (3, 3)\\}$. Which of the following is true about $R$?",
+    "options": [
+      "Reflexive, symmetric, and transitive (an equivalence relation)",
+      "Reflexive and symmetric, but not transitive",
+      "Symmetric and transitive, but not reflexive",
+      "Neither reflexive nor symmetric"
+    ],
+    "correctIndex": 0,
+    "hint": "The identity relation on any non-empty set satisfies all three properties.",
+    "explanation": "Since $(1,1), (2,2), (3,3) \\in R$, $R$ is reflexive. Since $(a, b) \\in R \\implies a = b \\implies (b, a) \\in R$, $R$ is symmetric and vacuously/trivially transitive. Hence $R$ is an equivalence relation.",
+    "source": "NCERT Class 12 Mathematics — Relations and Functions"
+  },
+  {
+    "id": "cbse12_math_tdg_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If a line makes angles $90^\\circ$, $135^\\circ$, and $45^\\circ$ with the positive $x$, $y$, and $z$-axes respectively, find its direction cosines.",
+    "options": [
+      "$0, -\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}$",
+      "$0, \\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}$",
+      "$1, -\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}$",
+      "$0, -\\frac{1}{2}, \\frac{1}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Direction cosines are $l = \\cos\\alpha$, $m = \\cos\\beta$, $n = \\cos\\gamma$.",
+    "explanation": "$l = \\cos 90^\\circ = 0$, $m = \\cos 135^\\circ = -\\frac{1}{\\sqrt{2}}$, and $n = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$.",
+    "source": "NCERT Class 12 Mathematics — Three Dimensional Geometry"
+  },
+  {
+    "id": "cbse12_math_va_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Find the angle $\\theta$ between two vectors $\\vec{a}$ and $\\vec{b}$ with magnitudes $\\sqrt{3}$ and $2$ respectively, having $\\vec{a} \\cdot \\vec{b} = \\sqrt{6}$.",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\cos\\theta = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| |\\vec{b}|}$.",
+    "explanation": "$\\cos\\theta = \\frac{\\sqrt{6}}{\\sqrt{3} \\times 2} = \\frac{\\sqrt{3}\\sqrt{2}}{2\\sqrt{3}} = \\frac{\\sqrt{2}}{2} = \\frac{1}{\\sqrt{2}}$, so $\\theta = \\frac{\\pi}{4}$.",
+    "source": "NCERT Class 12 Mathematics — Vector Algebra"
+  },
+  {
+    "id": "cbse12_phy_ac_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In a series LCR circuit at resonance, what is the phase difference between the applied alternating voltage and the current?",
+    "options": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "At resonance, $X_L = X_C$, so the circuit behaves purely resistively.",
+    "explanation": "At resonance in a series LCR circuit, $X_L = X_C$, making impedance $Z = R$. The circuit is purely resistive, so the voltage and current are in phase (phase difference $= 0^\\circ$).",
+    "source": "NCERT Class 12 Physics — Alternating Current"
+  },
+  {
+    "id": "cbse12_phy_ato_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to Bohr's model of the hydrogen atom, what is the quantisation condition for the angular momentum $L$ of an electron in the $n\\text{th}$ stationary orbit?",
+    "options": [
+      "$L = \\frac{nh}{2\\pi}$",
+      "$L = \\frac{nh}{\\pi}$",
+      "$L = \\frac{2\\pi n}{h}$",
+      "$L = n^2 h$"
+    ],
+    "correctIndex": 0,
+    "hint": "Bohr postulated that angular momentum is an integral multiple of $\\frac{h}{2\\pi}$.",
+    "explanation": "Bohr's second postulate states that an electron revolves only in those orbits for which its angular momentum is an integral multiple of $\\frac{h}{2\\pi}$, i.e., $L = \\frac{nh}{2\\pi}$ ($n = 1, 2, 3, \\dots$).",
+    "source": "NCERT Class 12 Physics — Atoms"
+  },
+  {
+    "id": "cbse12_phy_ce_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the equivalent resistance when three resistors of $6\\,\\Omega$ each are connected in parallel?",
+    "options": [
+      "$2\\,\\Omega$",
+      "$3\\,\\Omega$",
+      "$6\\,\\Omega$",
+      "$18\\,\\Omega$"
+    ],
+    "correctIndex": 0,
+    "hint": "For $n$ identical resistors of resistance $R$ in parallel, $R_{\\text{eq}} = \\frac{R}{n}$.",
+    "explanation": "$\\frac{1}{R_{\\text{eq}}} = \\frac{1}{6} + \\frac{1}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2} \\implies R_{\\text{eq}} = 2\\,\\Omega$.",
+    "source": "NCERT Class 12 Physics — Current Electricity"
+  },
+  {
+    "id": "cbse12_phy_dnrm_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the de Broglie wavelength $\\lambda$ of a particle of mass $m$ moving with velocity $v$?",
+    "options": [
+      "$\\lambda = \\frac{h}{mv}$",
+      "$\\lambda = \\frac{mv}{h}$",
+      "$\\lambda = hmv$",
+      "$\\lambda = \\frac{h}{m^2 v}$"
+    ],
+    "correctIndex": 0,
+    "hint": "de Broglie wavelength is Planck's constant $h$ divided by linear momentum $p = mv$.",
+    "explanation": "According to de Broglie's hypothesis, the wavelength associated with a moving particle of momentum $p = mv$ is $\\lambda = \\frac{h}{p} = \\frac{h}{mv}$.",
+    "source": "NCERT Class 12 Physics — Dual Nature of Radiation and Matter"
+  },
+  {
+    "id": "cbse12_phy_ecf_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "According to Gauss's law, what is the total electric flux $\\Phi_E$ through a closed surface enclosing a net charge $q$ in vacuum?",
+    "options": [
+      "$\\frac{q}{\\varepsilon_0}$",
+      "$q\\varepsilon_0$",
+      "$\\frac{\\varepsilon_0}{q}$",
+      "$0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Electric flux equals $\\frac{1}{\\varepsilon_0}$ times the total charge enclosed by the surface.",
+    "explanation": "Gauss's law states that the electric flux through any closed surface is $\\Phi_E = \\frac{q}{\\varepsilon_0}$, where $q$ is the total charge enclosed by the surface.",
+    "source": "NCERT Class 12 Physics — Electric Charges and Fields"
+  },
+  {
+    "id": "cbse12_phy_emi_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Lenz's law of electromagnetic induction is a direct consequence of the law of conservation of:",
+    "options": [
+      "Charge",
+      "Linear momentum",
+      "Energy",
+      "Angular momentum"
+    ],
+    "correctIndex": 2,
+    "hint": "Mechanical work done against the opposing magnetic force is converted into electrical energy.",
+    "explanation": "Lenz's law states that the polarity of induced emf tends to produce a current that opposes the change in magnetic flux that produced it; this is a direct consequence of the law of conservation of energy.",
+    "source": "NCERT Class 12 Physics — Electromagnetic Induction"
+  },
+  {
+    "id": "cbse12_phy_emw_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which electromagnetic waves are used in radar systems for aircraft navigation due to their short wavelengths?",
+    "options": [
+      "Radio waves",
+      "Microwaves",
+      "Infrared waves",
+      "X-rays"
+    ],
+    "correctIndex": 1,
+    "hint": "They have frequencies in the gigahertz ($\\text{GHz}$) range and are also used in microwave ovens.",
+    "explanation": "Due to their short wavelengths, microwaves are suitable for the radar systems used in aircraft navigation.",
+    "source": "NCERT Class 12 Physics — Electromagnetic Waves"
+  },
+  {
+    "id": "cbse12_phy_epc_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Two capacitors of capacitance $4\\,\\mu\\text{F}$ and $6\\,\\mu\\text{F}$ are connected in parallel. What is their equivalent capacitance?",
+    "options": [
+      "$2.4\\,\\mu\\text{F}$",
+      "$5\\,\\mu\\text{F}$",
+      "$10\\,\\mu\\text{F}$",
+      "$24\\,\\mu\\text{F}$"
+    ],
+    "correctIndex": 2,
+    "hint": "In parallel combination, equivalent capacitance is $C_p = C_1 + C_2$.",
+    "explanation": "For capacitors in parallel, $C_p = C_1 + C_2 = 4\\,\\mu\\text{F} + 6\\,\\mu\\text{F} = 10\\,\\mu\\text{F}$.",
+    "source": "NCERT Class 12 Physics — Electrostatic Potential and Capacitance"
+  }
+]

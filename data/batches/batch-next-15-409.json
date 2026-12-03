@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-chem-sbc-409-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** One mole of $\\text{CO}_2$ and one mole of $\\text{N}_2\\text{O}$ contain the same number of molecules ($6.022 \\times 10^{23}$) and have the same molar mass ($44\\text{ g mol}^{-1}$).\n**Statement II:** According to Avogadro's law, equal volumes of all gases under identical conditions of temperature and pressure contain equal numbers of molecules.\nIn the light of the above statements, choose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate the molar masses of $\\text{CO}_2$ ($12 + 2 \\times 16$) and $\\text{N}_2\\text{O}$ ($2 \\times 14 + 16$), and recall Avogadro's law.",
+    "explanation": "Molar mass of $\\text{CO}_2 = 12 + 32 = 44\\text{ g mol}^{-1}$ and $\\text{N}_2\\text{O} = 28 + 16 = 44\\text{ g mol}^{-1}$; $1\\text{ mol}$ of any molecular substance contains $N_A = 6.022 \\times 10^{23}$ molecules, so Statement I is true. Avogadro's law states that $V \\propto n$ at constant $T$ and $P$, so equal volumes contain equal numbers of molecules; thus Statement II is also true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sa-409-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** It is impossible to determine simultaneously the exact position and exact momentum of an electron with arbitrary precision.\n**Reason (R):** The path of an electron in an atom is well-defined and deterministic, just like a macroscopic planetary orbit.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall Heisenberg's uncertainty principle and whether Bohr-style fixed trajectories exist in quantum mechanics.",
+    "explanation": "Heisenberg's uncertainty principle states $\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$, making simultaneous exact measurement of position and momentum impossible (A is true). Because of this, fixed deterministic paths do not exist for electrons; instead, electrons are described by probability density distributions (orbitals), so R is false.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-td-409-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Thermodynamic Process / Condition) with Column II (Characteristic Relation for an ideal gas / $P\\text{-}V$ work):\n**Column I**\nA. Isothermal process\nB. Adiabatic process\nC. Isochoric process\nD. Spontaneous process at constant $T, P$\n\n**Column II**\n(i) $q = 0$\n(ii) $\\Delta U = 0$\n(iii) $\\Delta G < 0$\n(iv) $w = 0$",
+    "options": [
+      "A-(ii), B-(i), C-(iv), D-(iii)",
+      "A-(i), B-(ii), C-(iv), D-(iii)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iii), B-(i), C-(iv), D-(ii)"
+    ],
+    "correctIndex": 0,
+    "hint": "For an ideal gas, $U$ depends only on $T$; adiabatic means no heat exchange ($q=0$); isochoric means $\\Delta V = 0$.",
+    "explanation": "In an isothermal process for an ideal gas, $\\Delta T = 0 \\implies \\Delta U = 0$ [A-(ii)]. An adiabatic process has no heat transfer across the boundary, so $q = 0$ [B-(i)]. An isochoric process has $\\Delta V = 0$, so $P\\text{-}V$ work $w = 0$ [C-(iv)]. At constant $T$ and $P$, spontaneity requires $\\Delta G < 0$ [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-ctp-409-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements regarding Python data types:\n**Statement I:** In Python, a `tuple` is immutable, so attempting to reassign an element directly (e.g., `t[0] = 10`) raises a `TypeError`.\n**Statement II:** If a tuple contains a mutable object such as a `list` (e.g., `t = ([1, 2], 3)`), modifying that inner list in-place via `t[0].append(4)` executes without error.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Tuple immutability prevents rebinding its object references, not mutating a mutable object referenced inside it.",
+    "explanation": "Tuples cannot have their element references reassigned, so `t[0] = 10` raises `TypeError` (Statement I is true). However, `t[0]` holds a reference to a mutable `list`, and `t[0].append(4)` mutates that list in-place without changing the tuple's reference (Statement II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-cso-409-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (Two-input Logic Gate) with Column II (Truth-Table Output Rule for inputs $A, B$):\n**Column I**\nA. NAND gate\nB. NOR gate\nC. XOR gate\nD. AND gate\n\n**Column II**\n(i) Output is $1$ only when $A = 0$ and $B = 0$\n(ii) Output is $1$ only when $A = 1$ and $B = 1$\n(iii) Output is $0$ only when $A = 1$ and $B = 1$\n(iv) Output is $1$ when $A \\neq B$",
+    "options": [
+      "A-(i), B-(iii), C-(iv), D-(ii)",
+      "A-(iii), B-(i), C-(iv), D-(ii)",
+      "A-(iii), B-(iv), C-(i), D-(ii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "NAND is the complement of AND, NOR is the complement of OR, and XOR detects differing inputs.",
+    "explanation": "AND outputs $1$ only when $A=B=1$ [D-(ii)], so NAND outputs $0$ only when $A=B=1$ [A-(iii)]. OR outputs $0$ only when $A=B=0$, so NOR outputs $1$ only when $A=B=0$ [B-(i)]. XOR outputs $1$ when the two inputs differ ($A \\neq B$) [C-(iv)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-sle-409-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements on cyber safety:\n**Statement I:** Phishing is a social-engineering attack in which attackers impersonate trusted entities via deceptive emails or look-alike websites to steal sensitive credentials.\n**Statement II:** Enabling two-factor authentication (2FA) and verifying the authentic domain name and HTTPS connection help mitigate unauthorized access from stolen passwords.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider what phishing targets and how 2FA plus domain verification protect user accounts.",
+    "explanation": "Phishing relies on deceptive impersonation to harvest passwords, OTPs, or financial details (Statement I is true). Two-factor authentication adds a second verification factor beyond a password, and checking domain authenticity/HTTPS helps spot spoofed sites (Statement II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-gct-409-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match Column I (Sentence with an underlined/italicized subordinate clause) with Column II (Grammatical Clause Type):\n**Column I**\nA. *What she said* surprised everyone in the hall.\nB. The book *that you lent me* is out of print.\nC. *Although it rained heavily*, the match continued.\nD. She studied diligently *so that she might win the scholarship*.\n\n**Column II**\n(i) Adverbial clause of concession\n(ii) Noun clause functioning as subject\n(iii) Adverbial clause of purpose\n(iv) Relative (Adjective) clause",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(i), B-(iv), C-(ii), D-(iii)"
+    ],
+    "correctIndex": 2,
+    "hint": "'What she said' acts as the subject of 'surprised'; 'that you lent me' modifies 'book'; 'Although' signals concession; 'so that' signals purpose.",
+    "explanation": "'What she said' serves as the noun-clause subject of the verb 'surprised' [A-(ii)]. 'That you lent me' modifies the noun 'book' [B-(iv)]. 'Although it rained heavily' expresses contrast/concession [C-(i)]. 'So that she might win...' expresses purpose [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-hs-409-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements based on Khushwant Singh's *The Portrait of a Lady* (Hornbill):\n**Statement I:** In the city, the grandmother spent her afternoons sitting by her spinning wheel, reciting prayers, and feeding hundreds of sparrows in the courtyard.\n**Statement II:** After the grandmother's death, the sparrows sat quietly around her body and took no notice of the bread crumbs thrown to them by the narrator's mother.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the grandmother's happiest half-hour of the day in the city and how the sparrows behaved when she died.",
+    "explanation": "In the city, the grandmother spun the wheel from sunrise to sunset and fed sparrows in the afternoon—her happiest half-hour of the day (Statement I is true). When she passed away, thousands of sparrows sat silently around her corpse and ignored the bread crumbs, flying away quietly after her body was carried off (Statement II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-rcnm-409-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding standard CBSE Note-Making conventions:\n**Statement I:** Notes should be written in short, crisp phrases using recognizable abbreviations and a clear indentation hierarchy rather than full grammatical sentences.\n**Statement II:** A key to abbreviations (mapping each abbreviation used to its full word/phrase) and an appropriate title reflecting the central theme are essential parts of note-making.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about the CBSE marking scheme components for Note-Making: Title, Numbering/Indenting, Abbreviations/Key, and Summary.",
+    "explanation": "Standard note-making avoids complete sentences in favour of concise phrases organized under numbered headings and subheadings with proper indentation (Statement I is true). Providing a relevant title and a boxed/listed key to the abbreviations used is mandatory for clarity and evaluation (Statement II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-bt-409-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** For any positive integer $n$, the sum of all binomial coefficients $\\binom{n}{0} + \\binom{n}{1} + \\binom{n}{2} + \\dots + \\binom{n}{n}$ equals $2^n$.\n**Statement II:** The total number of terms in the expansion of $(x + y)^{10}$ is $10$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Substitute $a = b = 1$ in $(a + b)^n$, and remember that $(x + y)^n$ has $n + 1$ terms.",
+    "explanation": "Setting $a = 1, b = 1$ in $(a + b)^n = \\sum_{r=0}^n \\binom{n}{r} a^{n-r}b^r$ gives $2^n = \\sum_{r=0}^n \\binom{n}{r}$ (Statement I is true). The expansion of $(x + y)^n$ contains $n + 1$ terms, so $(x + y)^{10}$ has $10 + 1 = 11$ terms, not $10$ (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cnq-409-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "For the complex number $z = -1 + \\sqrt{3}\\,i$, match Column I with Column II:\n**Column I**\nA. $|z|$\nB. $\\overline{z}$\nC. $z^{-1}$\nD. Principal argument $\\operatorname{Arg}(z) \\in (-\\pi, \\pi]$\n\n**Column II**\n(i) $\\dfrac{-1 - \\sqrt{3}\\,i}{4}$\n(ii) $2$\n(iii) $\\dfrac{2\\pi}{3}$\n(iv) $-1 - \\sqrt{3}\\,i$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $|z| = \\sqrt{x^2 + y^2}$, $z^{-1} = \\overline{z}/|z|^2$, and note that $z$ lies in the second quadrant.",
+    "explanation": "$|z| = \\sqrt{(-1)^2 + (\\sqrt{3})^2} = \\sqrt{4} = 2$ [A-(ii)]. The conjugate is $\\overline{z} = -1 - \\sqrt{3}\\,i$ [B-(iv)]. Thus $z^{-1} = \\frac{\\overline{z}}{|z|^2} = \\frac{-1 - \\sqrt{3}\\,i}{4}$ [C-(i)]. Since $z$ is in Quadrant II with $\\tan\\alpha = \\sqrt{3} \\implies \\alpha = \\frac{\\pi}{3}$, $\\operatorname{Arg}(z) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$ [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cs-409-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A parabolic reflector dish is modelled in cross-section with its vertex at the origin $(0, 0)$ opening upward along the positive $y$-axis. At a depth of $4\\text{ cm}$ from the vertex, the dish has a diameter of $16\\text{ cm}$. At what distance from the vertex along the axis of symmetry should the light source be placed so that all reflected rays travel parallel to the axis?",
+    "options": [
+      "$4\\text{ cm}$",
+      "$2\\text{ cm}$",
+      "$8\\text{ cm}$",
+      "$16\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $x^2 = 4ay$ with $(x, y) = (8, 4)$ (half the diameter is the $x$-coordinate) and find the focal distance $a$.",
+    "explanation": "The parabola has equation $x^2 = 4ay$. Since the diameter is $16\\text{ cm}$ at $y = 4\\text{ cm}$, the point $(8, 4)$ lies on the parabola. Substituting gives $8^2 = 4a(4) \\implies 64 = 16a \\implies a = 4\\text{ cm}$. Placing the light source at the focus $(0, 4)$ ($4\\text{ cm}$ from the vertex) reflects all rays parallel to the axis.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-3dg-409-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match Column I (3D Coordinate Geometry Quantity) with Column II (Value / Location):\n**Column I**\nA. Centroid of $\\triangle ABC$ with $A(1, 2, 3)$, $B(2, 4, 0)$, $C(3, 0, 6)$\nB. Octant in which the point $(-2, 5, -4)$ lies\nC. Distance of $(3, -4, 12)$ from the origin\nD. Foot of the perpendicular from $(5, -2, 7)$ on the $xz$-plane\n\n**Column II**\n(i) Octant VI\n(ii) $(5, 0, 7)$\n(iii) $(2, 2, 3)$\n(iv) $13$",
+    "options": [
+      "A-(iii), B-(i), C-(iv), D-(ii)",
+      "A-(iii), B-(iv), C-(i), D-(ii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)",
+      "A-(iii), B-(i), C-(ii), D-(iv)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $(\\bar{x}, \\bar{y}, \\bar{z})$ for centroid, check sign pattern $(-, +, -)$ for octants, and set $y=0$ for the $xz$-plane.",
+    "explanation": "Centroid $= \\left(\\frac{1+2+3}{3}, \\frac{2+4+0}{3}, \\frac{3+0+6}{3}\\right) = (2, 2, 3)$ [A-(iii)]. Sign pattern $(-, +, -)$ corresponds to Octant VI [B-(i)]. Distance from origin $= \\sqrt{3^2 + (-4)^2 + 12^2} = \\sqrt{9 + 16 + 144} = 13$ [C-(iv)]. On the $xz$-plane, $y = 0$, giving $(5, 0, 7)$ [D-(ii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ld-409-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "The graph of $y = f(x)$ is defined by $f(x) = \\frac{x^2 - 9}{x - 3}$ for $x \\neq 3$ and $f(3) = 4$, appearing as a straight line with a removable discontinuity (open hole) at $(3, 6)$ and an isolated point at $(3, 4)$. What are the exact values of $\\lim_{x \\to 3} f(x)$ and $f'(2)$?",
+    "options": [
+      "$\\lim_{x \\to 3} f(x) = 6$ and $f'(2) = 1$",
+      "$\\lim_{x \\to 3} f(x) = 4$ and $f'(2) = 1$",
+      "$\\lim_{x \\to 3} f(x) = 6$ and $f'(2) = 2$",
+      "$\\lim_{x \\to 3} f(x)$ does not exist and $f'(2) = 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "For $x \\neq 3$, factor $x^2 - 9 = (x - 3)(x + 3)$ to simplify $f(x)$ near $x = 3$ and at $x = 2$.",
+    "explanation": "For $x \\neq 3$, $f(x) = \\frac{(x-3)(x+3)}{x-3} = x + 3$. Therefore, $\\lim_{x \\to 3} f(x) = \\lim_{x \\to 3} (x + 3) = 6$ (independent of $f(3) = 4$). In a neighbourhood of $x = 2$, $f(x) = x + 3$, so $f'(2) = 1$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-li-409-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "**Case Study:** To qualify for a merit scholarship, a student must achieve an average score of at least $60$ marks across $5$ tests (each out of $100$). In the first $4$ tests, the student scored $52, 64, 58,$ and $62$ marks. If $x$ denotes the marks scored in the $5$th test ($0 \\le x \\le 100$), which condition on $x$ guarantees qualification?",
+    "options": [
+      "$64 \\le x \\le 100$",
+      "$64 < x \\le 100$",
+      "$60 \\le x \\le 100$",
+      "$68 \\le x \\le 100$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set up $\\frac{52 + 64 + 58 + 62 + x}{5} \\ge 60$ and solve for $x$.",
+    "explanation": "The average condition is $\\frac{52 + 64 + 58 + 62 + x}{5} \\ge 60 \\implies \\frac{236 + x}{5} \\ge 60 \\implies 236 + x \\ge 300 \\implies x \\ge 64$. Combining with the maximum test score $x \\le 100$ gives $64 \\le x \\le 100$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

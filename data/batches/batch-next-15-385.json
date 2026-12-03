@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-bio-mfp-385-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A bisexual, actinomorphic flower of family Solanaceae has the floral formula $\\oplus\\ K_{(5)}\\ \\widehat{C_{(5)}\\ A_5}\\ \\underline{G_{(2)}}$. Across $12$ such flowers, what is the total combined count of fused petals, stamens, and fused carpels?",
+    "options": [
+      "$144$",
+      "$120$",
+      "$168$",
+      "$108$"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum the numbers for $C_{(5)}$, $A_5$, and $G_{(2)}$ per flower, then multiply by $12$.",
+    "explanation": "Each flower has $5$ fused petals ($C_{(5)}$), $5$ epipetalous stamens ($A_5$), and $2$ fused carpels ($\\underline{G_{(2)}}$), giving $5 + 5 + 2 = 12$ parts per flower. Across $12$ flowers, the total is $12 \\times 12 = 144$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-ncc-385-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Neural Control and Coordination",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Brain structure) with List-II (Primary function):\nList-I:\n(A) Hypothalamus\n(B) Cerebellum\n(C) Medulla oblongata\n(D) Corpus callosum\nList-II:\n(I) Maintains posture, balance, and coordination of voluntary movements\n(II) Tract of nerve fibres connecting the left and right cerebral hemispheres\n(III) Regulates body temperature, hunger, and thirst\n(IV) Controls respiration, cardiovascular reflexes, and gastric secretions",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish forebrain centres (hypothalamus, corpus callosum) from hindbrain centres (cerebellum, medulla).",
+    "explanation": "The hypothalamus regulates thermoregulation, hunger, and thirst (III); the cerebellum coordinates posture and balance (I); the medulla oblongata controls respiration and cardiovascular reflexes (IV); and the corpus callosum connects the two cerebral hemispheres (II).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-php-385-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "During the chemiosmotic synthesis of ATP in chloroplasts, which statement accurately describes the proton gradient across the thylakoid membrane?",
+    "options": [
+      "Protons accumulate inside the thylakoid lumen, lowering lumen pH, and flow out through $\\text{CF}_0$–$\\text{CF}_1$ ATP synthase into the stroma to drive ATP synthesis",
+      "Protons accumulate in the stroma, lowering stromal pH, and flow inward into the lumen through $\\text{CF}_1$ to synthesize ATP",
+      "ATP is synthesized directly in the lumen without any transmembrane proton gradient",
+      "Water splitting occurs on the stromal side of the thylakoid membrane, raising lumen pH"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall where photolysis of water, plastoquinone proton translocation, and $\\text{NADP}^+$ reduction occur relative to the thylakoid lumen.",
+    "explanation": "Water splitting on the inner thylakoid surface, proton pumping by plastoquinone, and proton consumption in the stroma during $\\text{NADP}^+$ reduction create a high $\\text{H}^+$ concentration (low pH) in the lumen. Protons diffuse down this gradient through $\\text{CF}_0$–$\\text{CF}_1$ ATP synthase into the stroma to generate ATP.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-pgd-385-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Growth and Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Leaf A has an initial surface area of $20\\text{ cm}^2$, while Leaf B has an initial surface area of $50\\text{ cm}^2$. Over one week, both leaves grow by $5\\text{ cm}^2$. What are the absolute growth rate (AGR) and relative growth rate (RGR) of Leaf A over that week?",
+    "options": [
+      "AGR $= 5\\text{ cm}^2\\text{/week}$ and RGR $= 25\\%$ per week",
+      "AGR $= 5\\text{ cm}^2\\text{/week}$ and RGR $= 10\\%$ per week",
+      "AGR $= 25\\text{ cm}^2\\text{/week}$ and RGR $= 5\\%$ per week",
+      "AGR $= 2.5\\text{ cm}^2\\text{/week}$ and RGR $= 20\\%$ per week"
+    ],
+    "correctIndex": 0,
+    "hint": "AGR is total growth per unit time ($5\\text{ cm}^2\\text{/week}$), while RGR is $\\frac{\\text{growth}}{\\text{initial size}} \\times 100\\%$.",
+    "explanation": "Leaf A's absolute growth rate is $5\\text{ cm}^2\\text{/week}$. Its relative growth rate is $\\frac{5}{20} \\times 100\\% = 25\\%$ per week (compared to $10\\%$ for Leaf B).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-pk-385-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): Bryophytes are commonly referred to as the \"amphibians of the plant kingdom.\"\nReason (R): Although bryophytes grow in soil, they depend on external water for sexual reproduction because their flagellated antherozoids must swim through water to reach the archegonium.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect terrestrial habitat with water-dependent fertilization in bryophytes.",
+    "explanation": "Bryophytes live on damp land yet require water for the flagellated male gametes (antherozoids) to swim to the egg in the archegonium, earning them the title 'amphibians of the plant kingdom'. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-rp-385-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Respiration in Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In the mitochondrial electron transport system (ETS), why does oxidation of $1$ molecule of $\\text{NADH} + \\text{H}^+$ yield $3$ ATP molecules whereas oxidation of $1$ molecule of $\\text{FADH}_2$ yields only $2$ ATP molecules?",
+    "options": [
+      "$\\text{FADH}_2$ donates electrons at Complex II, bypassing proton pumping at Complex I, whereas $\\text{NADH} + \\text{H}^+$ enters at Complex I",
+      "$\\text{FADH}_2$ transfers electrons directly to Complex IV without passing through ubiquinone or Complex III",
+      "$\\text{NADH} + \\text{H}^+$ is oxidized in the matrix without using the inner mitochondrial membrane",
+      "Complex II pumps more protons into the intermembrane space than Complex I"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the entry points of $\\text{NADH} + \\text{H}^+$ (Complex I) and $\\text{FADH}_2$ (Complex II) in the ETS.",
+    "explanation": "$\\text{NADH} + \\text{H}^+$ feeds electrons into Complex I, driving proton translocation across Complexes I, III, and IV ($3$ ATP). $\\text{FADH}_2$ feeds electrons into Complex II, which does not pump protons, so only Complexes III and IV contribute to the proton gradient ($2$ ATP).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-soa-385-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): In frogs (*Rana tigrina*), cutaneous respiration occurs both in water and on land, especially during hibernation and aestivation.\nReason (R): Frog skin is kept moist by mucus glands and is richly supplied with blood capillaries, enabling dissolved oxygen to diffuse directly into the blood.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three modes of respiration in frogs and the structure of frog skin.",
+    "explanation": "Frogs respire through their moist, vascularized skin both in water and during dormancy (hibernation/aestivation) on land, as dissolved $\\text{O}_2$ diffuses across the skin into blood capillaries. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-lw-385-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In the ascending taxonomic hierarchy (Species $\\rightarrow$ Genus $\\rightarrow$ Family $\\rightarrow$ Order $\\rightarrow$ Class $\\rightarrow$ Phylum/Division $\\rightarrow$ Kingdom), how do the number of shared characteristics and the difficulty of determining relationships to other taxa at the same level change?",
+    "options": [
+      "Shared characteristics decrease and difficulty of determining relationships increases",
+      "Shared characteristics increase and difficulty of determining relationships decreases",
+      "Both shared characteristics and difficulty of determining relationships increase",
+      "Both shared characteristics and difficulty of determining relationships decrease"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the specificity of a Species with the breadth of a Kingdom.",
+    "explanation": "As we ascend from Species to Kingdom, taxa become broader and more inclusive, so the number of common characteristics decreases while the difficulty of establishing relationships with other taxa at the same rank increases.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-cb-385-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Using VSEPR theory, what are the hybridization of chlorine and the molecular geometry of $\\text{ClF}_3$?",
+    "options": [
+      "$sp^3d$ hybridization, T-shaped geometry with both lone pairs at equatorial positions",
+      "$sp^3d$ hybridization, trigonal planar geometry with lone pairs at axial positions",
+      "$sp^3$ hybridization, trigonal pyramidal geometry",
+      "$sp^3d^2$ hybridization, square planar geometry"
+    ],
+    "correctIndex": 0,
+    "hint": "Chlorine in $\\text{ClF}_3$ has $3$ bond pairs and $2$ lone pairs ($5$ steric pairs); place lone pairs where $90^\\circ$ repulsions are minimized.",
+    "explanation": "In $\\text{ClF}_3$, central $\\text{Cl}$ has $3$ bond pairs and $2$ lone pairs ($sp^3d$ hybridization, trigonal bipyramidal electron-pair geometry). To minimize $90^\\circ$ lone-pair–bond-pair repulsions, both lone pairs occupy equatorial sites, yielding a T-shaped molecular geometry.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-cep-385-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The first ionization enthalpy of nitrogen ($\\text{N}$) is higher than that of oxygen ($\\text{O}$) because nitrogen has a stable half-filled $2p^3$ configuration whereas oxygen ($2p^4$) experiences inter-electronic repulsion in a paired $2p$ orbital.\nStatement-II: The electron gain enthalpy of chlorine ($\\text{Cl}$) is more negative than that of fluorine ($\\text{F}$) because fluorine's compact $2p$ subshell causes stronger inter-electronic repulsion toward an incoming electron.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the classic Period 2 / Group 17 periodic anomalies in NCERT Class 11.",
+    "explanation": "Half-filled $2p^3$ stability gives $\\text{N}$ a higher $\\Delta_i H_1$ than $\\text{O}$ (Statement-I is true), and greater electron–electron repulsion in the small $2p$ orbital of $\\text{F}$ makes $\\text{Cl}$ have a more negative electron gain enthalpy than $\\text{F}$ (Statement-II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-eq-385-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Consider the Haber process equilibrium $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, with $\\Delta H = -92.4\\text{ kJ mol}^{-1}$. According to Le Chatelier's principle, how does simultaneously increasing total pressure and decreasing temperature affect the equilibrium yield of $\\text{NH}_3$?",
+    "options": [
+      "Both increasing pressure and decreasing temperature shift the equilibrium forward, increasing the yield of $\\text{NH}_3$",
+      "Increasing pressure shifts equilibrium backward, while decreasing temperature shifts it forward",
+      "Both changes shift the equilibrium backward, decreasing the yield of $\\text{NH}_3$",
+      "Pressure has no effect because the total number of gas moles is unchanged"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare gas moles ($4 \\rightarrow 2$) and the sign of $\\Delta H$ ($< 0$, exothermic).",
+    "explanation": "Because the forward reaction reduces gas moles ($4 \\rightarrow 2$) and is exothermic ($\\Delta H < 0$), both higher pressure and lower temperature drive the equilibrium toward the product side, increasing $\\text{NH}_3$ yield.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-hc-385-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: Reductive ozonolysis of propene ($\\text{CH}_3\\text{CH}=\\text{CH}_2$ with $\\text{O}_3$ followed by $\\text{Zn}/\\text{H}_2\\text{O}$) produces ethanal ($\\text{CH}_3\\text{CHO}$) and methanal ($\\text{HCHO}$).\nStatement-II: Benzene preferentially undergoes electrophilic substitution reactions rather than addition reactions under mild conditions because substitution preserves its aromatic $\\pi$-electron sextet.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Cleave the $\\text{C}=\\text{C}$ bond of propene into carbonyls and recall aromatic resonance stabilization in benzene.",
+    "explanation": "Reductive ozonolysis cleaves $\\text{CH}_3\\text{CH}=\\text{CH}_2$ into $\\text{CH}_3\\text{CHO}$ and $\\text{HCHO}$ (Statement-I is true). Benzene favours electrophilic substitution over addition so that its delocalized $6\\pi$-electron aromatic ring remains intact (Statement-II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-ocbp-385-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): The tertiary carbocation $(\\text{CH}_3)_3\\text{C}^+$ is more stable than the primary carbocation $\\text{CH}_3\\text{CH}_2^+$.\nReason (R): $(\\text{CH}_3)_3\\text{C}^+$ is stabilized by the $+I$ inductive effect of three methyl groups and $9$ hyperconjugable $\\alpha$-hydrogen atoms, compared to one methyl group and $3$ $\\alpha$-hydrogens in $\\text{CH}_3\\text{CH}_2^+$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the $\\alpha$-hydrogens adjacent to the positively charged carbon in each carbocation.",
+    "explanation": "Greater hyperconjugation ($9$ vs. $3$ $\\alpha$-H atoms) and stronger $+I$ electron release from three methyl groups delocalize the positive charge far more effectively in $(\\text{CH}_3)_3\\text{C}^+$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-rr-385-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: In the disproportionation reaction $\\text{Cl}_2(g) + 2\\text{OH}^-(aq) \\rightarrow \\text{ClO}^-(aq) + \\text{Cl}^-(aq) + \\text{H}_2\\text{O}(l)$, chlorine is simultaneously oxidized from $0$ to $+1$ and reduced from $0$ to $-1$.\nStatement-II: In chromium pentoxide ($\\text{CrO}_5$), the oxidation number of chromium is $+6$ because the molecule contains two peroxo ($-\\text{O}-\\text{O}-$) linkages and one oxo ($=\\text{O}$) oxygen atom.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the oxidation states of $\\text{Cl}$ in $\\text{ClO}^-$ and $\\text{Cl}^-$, and draw the butterfly structure of $\\text{CrO}_5$.",
+    "explanation": "In cold dilute alkali, $\\text{Cl}_2$ ($0$) disproportionates to $\\text{ClO}^-$ ($+1$) and $\\text{Cl}^-$ ($-1$) (Statement-I is true). In $\\text{CrO}_5$, four oxygens are in two peroxo linkages ($-1$ each) and one is oxo ($-2$), giving $\\text{Cr}$ an oxidation state of $+6$ (Statement-II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sbcc-385-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In the combustion reaction $\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$, $32\\text{ g}$ of methane ($\\text{CH}_4$) is reacted with $96\\text{ g}$ of oxygen ($\\text{O}_2$). Identify the limiting reagent and the mass of $\\text{CO}_2$ produced. (Molar masses: $\\text{C} = 12$, $\\text{H} = 1$, $\\text{O} = 16\\text{ g mol}^{-1}$)",
+    "options": [
+      "$\\text{O}_2$ is the limiting reagent and $66\\text{ g}$ of $\\text{CO}_2$ is formed",
+      "$\\text{CH}_4$ is the limiting reagent and $88\\text{ g}$ of $\\text{CO}_2$ is formed",
+      "$\\text{O}_2$ is the limiting reagent and $44\\text{ g}$ of $\\text{CO}_2$ is formed",
+      "Both reactants are consumed completely, forming $88\\text{ g}$ of $\\text{CO}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $32\\text{ g}$ $\\text{CH}_4$ and $96\\text{ g}$ $\\text{O}_2$ to moles and compare with the $1 : 2$ stoichiometric ratio.",
+    "explanation": "Moles of $\\text{CH}_4 = \\frac{32}{16} = 2\\text{ mol}$ and moles of $\\text{O}_2 = \\frac{96}{32} = 3\\text{ mol}$. Since $2\\text{ mol}$ $\\text{CH}_4$ requires $4\\text{ mol}$ $\\text{O}_2$, $\\text{O}_2$ is the limiting reagent. Thus $3\\text{ mol}$ $\\text{O}_2$ produces $\\frac{3}{2} = 1.5\\text{ mol}$ $\\text{CO}_2$, which has mass $1.5 \\times 44 = 66\\text{ g}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

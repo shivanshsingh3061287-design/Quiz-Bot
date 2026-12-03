@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_qa_di_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A firm's quarterly revenues are $Q_1 = ₹120\\text{ crore}$, $Q_2 = ₹150\\text{ crore}$, $Q_3 = ₹180\\text{ crore}$, and $Q_4 = ₹150\\text{ crore}$. Calculate the percentage increase in revenue from $Q_1$ to $Q_3$, and the central angle representing $Q_3$ in a pie chart of total annual revenue.",
+    "options": [
+      "$50\\%$ and $108^\\circ$",
+      "$33.3\\%$ and $108^\\circ$",
+      "$50\\%$ and $90^\\circ$",
+      "$60\\%$ and $120^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Total annual revenue $= ₹600\\text{ crore}$; central angle $= \\frac{Q_3}{\\text{Total}} \\times 360^\\circ$.",
+    "explanation": "Total revenue $= 120 + 150 + 180 + 150 = ₹600\\text{ crore}$. Percentage increase from $Q_1$ to $Q_3 = \\frac{180 - 120}{120} \\times 100\\% = 50\\%$. The pie-chart central angle for $Q_3$ is $\\frac{180}{600} \\times 360^\\circ = 108^\\circ$.",
+    "source": "PYQ-Pattern (SSC-CGL Quantitative Aptitude — Data Interpretation)"
+  },
+  {
+    "id": "ssc_qa_gm_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In any triangle $ABC$, the centroid $G$ divides each median in the ratio $2 : 1$ from the vertex, and the three medians together divide $\\triangle ABC$ into $6$ smaller triangles of equal area.\\nReason (R): Any median of a triangle divides it into two triangles of equal area because they share the same altitude from the vertex and have equal bases.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the equal-base, equal-altitude area property to each sub-triangle formed by the medians.",
+    "explanation": "Because every median bisects the opposite side while sharing the altitude from the vertex, it splits the area equally. Applying this to all three medians around centroid $G$ yields $6$ triangles each of area $\\frac{1}{6}\\text{Area}(\\triangle ABC)$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (SSC-CGL Quantitative Aptitude — Geometry)"
+  },
+  {
+    "id": "ssc_qa_ns_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements on unit digits:\\nStatement I: The unit digit of $(247)^{153} \\times (341)^{72}$ is $7$.\\nStatement II: Powers of $7$ repeat their unit digits in a cycle of $4$ ($7, 9, 3, 1$), and $153 \\equiv 1 \\pmod{4}$, while every positive integer power of $1$ ends in $1$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the exponent $153$ by $4$ to find the remainder.",
+    "explanation": "Both statements are true. Since $153 = 4 \\times 38 + 1$, $(247)^{153}$ has the same unit digit as $7^1 = 7$. Multiplying by $(341)^{72}$ (unit digit $1$) gives unit digit $7 \\times 1 = 7$.",
+    "source": "PYQ-Pattern (SSC-CGL Quantitative Aptitude — Number System)"
+  },
+  {
+    "id": "ssc_qa_ppl_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List I (Business Transaction) with List II (Net Profit / Loss Percentage):\\nList I:\\n(A) $\\text{CP} = ₹400$, $\\text{SP} = ₹460$\\n(B) Cost price of $12$ articles equals selling price of $10$ articles\\n(C) Marked Price $= ₹500$, sold at $10\\%$ discount when $\\text{CP} = ₹360$\\n(D) Two items sold at ₹$990$ each: one at $10\\%$ profit and the other at $10\\%$ loss\\n\\nList II:\\n(I) $20\\%$ profit\\n(II) $1\\%$ loss\\n(III) $15\\%$ profit\\n(IV) $25\\%$ profit",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{12-10}{10}\\times 100\\%$ for (B), $\\text{SP}=450$ vs $\\text{CP}=360$ for (C), and $\\left(\\frac{10}{10}\\right)^2\\%$ loss for (D).",
+    "explanation": "(A) $\\frac{60}{400}\\times 100 = 15\\%$ profit (III); (B) $\\frac{12-10}{10}\\times 100 = 20\\%$ profit (I); (C) $\\text{SP} = 450$, profit $= \\frac{90}{360}\\times 100 = 25\\%$ (IV); and (D) equal SP with $\\pm x\\%$ always gives $\\frac{x^2}{100}\\% = 1\\%$ loss (II).",
+    "source": "PYQ-Pattern (SSC-CGL Quantitative Aptitude — Profit & Loss)"
+  },
+  {
+    "id": "ssc_qa_rmp_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: Partners $A$, $B$, and $C$ invest ₹$20{,}000$, ₹$30{,}000$, and ₹$40{,}000$, respectively, in a venture. $A$ remains invested for $12$ months, $B$ withdraws after $8$ months, and $C$ withdraws after $6$ months. If the total annual profit is ₹$54{,}000$, what is $B$'s share of the profit?",
+    "options": [
+      "₹$18{,}000$",
+      "₹$24{,}000$",
+      "₹$12{,}000$",
+      "₹$20{,}000$"
+    ],
+    "correctIndex": 0,
+    "hint": "Profit is shared in the ratio of $(\\text{Capital} \\times \\text{Time})$.",
+    "explanation": "The profit-sharing ratio is $A : B : C = (20000 \\times 12) : (30000 \\times 8) : (40000 \\times 6) = 24 : 24 : 24 = 1 : 1 : 1$. Thus $B$'s share is $\\frac{1}{3} \\times ₹54{,}000 = ₹18{,}000$.",
+    "source": "PYQ-Pattern (SSC-CGL Quantitative Aptitude — Partnership)"
+  },
+  {
+    "id": "ssc_qa_sci_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "The difference between Compound Interest (compounded annually) and Simple Interest on a certain principal for $2\\text{ years}$ at $8\\%$ per annum is ₹$96$. Calculate the principal sum.",
+    "options": [
+      "₹$15{,}000$",
+      "₹$12{,}000$",
+      "₹$18{,}000$",
+      "₹$20{,}000$"
+    ],
+    "correctIndex": 0,
+    "hint": "For $2$ years, $\\text{CI} - \\text{SI} = P\\left(\\frac{R}{100}\\right)^2$.",
+    "explanation": "Using $\\text{CI} - \\text{SI} = P\\left(\\frac{R}{100}\\right)^2$, we get $96 = P\\left(\\frac{8}{100}\\right)^2 = P \\times \\frac{64}{10000} \\implies P = \\frac{96 \\times 10000}{64} = ₹15{,}000$.",
+    "source": "PYQ-Pattern (SSC-CGL Quantitative Aptitude — Simple & Compound Interest)"
+  },
+  {
+    "id": "ssc_qa_tw_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): If $A$ alone can complete a task in $12\\text{ days}$ and $B$ alone can complete it in $24\\text{ days}$, then working together they will finish the task in $8\\text{ days}$.\\nReason (R): Their combined one-day work is $\\frac{1}{12} + \\frac{1}{24} = \\frac{3}{24} = \\frac{1}{8}$ of the total task.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Total days together is the reciprocal of combined 1-day work.",
+    "explanation": "Adding individual work rates gives $\\frac{1}{12} + \\frac{1}{24} = \\frac{1}{8}$ per day, so the task takes $8\\text{ days}$ together. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (SSC-CGL Quantitative Aptitude — Time & Work)"
+  },
+  {
+    "id": "ssc_qa_tsd_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\\nStatement I: When a person travels two equal distances at speeds $v_1$ and $v_2$, the average speed for the total journey is the harmonic mean $\\frac{2v_1 v_2}{v_1 + v_2}$.\\nStatement II: A train $150\\text{ m}$ long running at $54\\text{ km h}^{-1}$ ($15\\text{ m s}^{-1}$) crosses a $300\\text{ m}$ long platform in $30\\text{ s}$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "For crossing a platform, total distance $= L_{\\text{train}} + L_{\\text{platform}}$.",
+    "explanation": "Both statements are true. Equal-distance average speed is $\\frac{2d}{d/v_1 + d/v_2} = \\frac{2v_1 v_2}{v_1 + v_2}$, and crossing a $300\\text{ m}$ platform covers $150 + 300 = 450\\text{ m}$ at $15\\text{ m s}^{-1}$ in $\\frac{450}{15} = 30\\text{ s}$.",
+    "source": "PYQ-Pattern (SSC-CGL Quantitative Aptitude — Time, Speed & Distance)"
+  },
+  {
+    "id": "ssc_qa_th_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match List I (Trigonometric Expression) with List II (Exact Value):\\nList I:\\n(A) $\\sin^2 25^\\circ + \\sin^2 65^\\circ$\\n(B) $2\\sin 30^\\circ \\cos 30^\\circ$\\n(C) $\\frac{1 - \\tan^2 30^\\circ}{1 + \\tan^2 30^\\circ}$\\n(D) $\\sec 45^\\circ \\cdot \\csc 45^\\circ$\\n\\nList II:\\n(I) $\\frac{\\sqrt{3}}{2}$\\n(II) $2$\\n(III) $1$\\n(IV) $\\frac{1}{2}$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use complementary angles ($\\sin 65^\\circ = \\cos 25^\\circ$) and double-angle identities.",
+    "explanation": "$\\sin^2 25^\\circ + \\cos^2 25^\\circ = 1$ (A-III); $2\\sin 30^\\circ\\cos 30^\\circ = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$ (B-I); $\\frac{1 - \\tan^2 30^\\circ}{1 + \\tan^2 30^\\circ} = \\cos 60^\\circ = \\frac{1}{2}$ (C-IV); and $\\sqrt{2} \\times \\sqrt{2} = 2$ (D-II).",
+    "source": "PYQ-Pattern (SSC-CGL Quantitative Aptitude — Trigonometry)"
+  },
+  {
+    "id": "upsc_csat_bn_13",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Question: What is the unique two-digit positive integer $N$?\\nStatement I: The sum of the two digits of $N$ is $11$.\\nStatement II: Reversing the digits of $N$ increases the number by $27$.\\nWhich one of the following is correct in respect of the above Question and Statements?",
+    "options": [
+      "Both Statement I and Statement II together are sufficient to answer the Question, but neither Statement alone is sufficient.",
+      "Statement I alone is sufficient to answer the Question.",
+      "Statement II alone is sufficient to answer the Question.",
+      "Both Statement I and Statement II together are not sufficient to answer the Question."
+    ],
+    "correctIndex": 0,
+    "hint": "Let $N = 10a + b$. Solve $a + b = 11$ and $(10b + a) - (10a + b) = 27$.",
+    "explanation": "From Statement I alone, $a + b = 11$ gives multiple pairs ($29, 38, 47, \\dots$). From Statement II alone, $9(b - a) = 27 \\implies b - a = 3$ gives multiple pairs ($14, 25, 36, 47, \\dots$). Combining both gives $a = 4, b = 7$, uniquely determining $N = 47$.",
+    "source": "PYQ-Pattern (UPSC-Prelims CSAT — Data Sufficiency)"
+  },
+  {
+    "id": "upsc_csat_clr_13",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements on analytical reasoning:\\nStatement I: In UPSC CSAT comprehension, a valid *corollary* or *implication* must be strictly derivable from the passage's stated premises without importing outside assumptions or extreme absolutes.\\nStatement II: In conditional logic, the implication \"If $P$, then $Q$\" ($P \\Rightarrow Q$) is logically equivalent to its contrapositive \"If not $Q$, then not $P$\" ($\\neg Q \\Rightarrow \\neg P$), and NOT to its converse ($Q \\Rightarrow P$).\\nWhich of the statements given above is/are correct?",
+    "options": [
+      "Both Statement I and Statement II",
+      "Statement I only",
+      "Statement II only",
+      "Neither Statement I nor Statement II"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify logical equivalence via truth tables for $P \\Rightarrow Q$ vs $\\neg Q \\Rightarrow \\neg P$.",
+    "explanation": "Both statements are correct. Valid reading inferences stay bounded by textual evidence, and in propositional logic $P \\Rightarrow Q$ is always equivalent to its contrapositive $\\neg Q \\Rightarrow \\neg P$.",
+    "source": "PYQ-Pattern (UPSC-Prelims CSAT — Logical Reasoning)"
+  },
+  {
+    "id": "upsc_gs1_amac_13",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case-Based Data: Consider three Indian temple architectural traditions: (1) curvilinear *Shikhara* tower topped by *Amalaka* and *Kalasha* over the *Garbhagriha* typically without elaborate boundary walls; (2) stepped pyramidal *Vimana*, towering *Gopuram* gateways, and an enclosed water tank; and (3) stellate (star-shaped) plan on a raised *jagati* platform carved in soapstone. Identify these three styles, respectively.",
+    "options": [
+      "Nagara, Dravida, and Hoysala (Vesara)",
+      "Dravida, Nagara, and Pala",
+      "Nagara, Gandhara, and Dravida",
+      "Vesara, Nagara, and Chola"
+    ],
+    "correctIndex": 0,
+    "hint": "Associate *Amalaka* with North India, *Gopuram* with South India, and stellate soapstone plans with Karnataka.",
+    "explanation": "North Indian **Nagara** temples feature a curvilinear *Shikhara* with *Amalaka*; South Indian **Dravida** temples feature a pyramidal *Vimana*, *Gopurams*, and enclosure walls; and **Hoysala** (a Deccan/Vesara variant) temples at Belur and Halebidu feature star-shaped *jagati* platforms in chloritic schist (soapstone).",
+    "source": "PYQ-Pattern (UPSC-Prelims GS-I — Art & Culture)"
+  },
+  {
+    "id": "upsc_gs1_ce_13",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): India's Digital Public Infrastructure (DPI)—anchored by Aadhaar, UPI, and DigiLocker—is increasingly adopted as a global template for inclusive digital governance.\\nReason (R): DPI relies on open, interoperable, population-scale protocols rather than closed proprietary silos, enabling Direct Benefit Transfers (DBT), rapid financial inclusion, and low-cost private-sector innovation.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the core design principles of India Stack (open APIs, interoperability, public rails + private innovation).",
+    "explanation": "Open-protocol DPI lowers transaction costs and prevents vendor lock-in while allowing both public welfare delivery and private fintech innovation to scale rapidly. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (UPSC-Prelims GS-I — Current Affairs & Governance)"
+  },
+  {
+    "id": "upsc_gs1_ge_13",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\\nStatement I: The Coriolis force deflects moving air to the right in the Northern Hemisphere and to the left in the Southern Hemisphere, with magnitude zero at the Equator and maximum at the Poles.\\nStatement II: Tropical cyclones rarely originate within $5^\\circ$ latitude of the Equator primarily because the Coriolis force there is too weak to initiate cyclonic spin.\\nWhich of the statements given above is/are correct?",
+    "options": [
+      "Both Statement I and Statement II",
+      "Statement I only",
+      "Statement II only",
+      "Neither Statement I nor Statement II"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $F_c = 2m\\omega v \\sin\\phi$, where $\\phi$ is latitude.",
+    "explanation": "Both statements are correct. Because $F_c \\propto \\sin\\phi$, Coriolis deflection vanishes at the Equator ($\\phi = 0^\\circ$) and peaks at the Poles ($\\phi = 90^\\circ$). Without sufficient Coriolis force, low-pressure systems near the Equator fill up directly rather than spinning into tropical cyclones.",
+    "source": "PYQ-Pattern (UPSC-Prelims GS-I — Physical Geography)"
+  },
+  {
+    "id": "upsc_gs1_iesd_13",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Fiscal / Macroeconomic Concept) with List II (Exact Definition):\\nList I:\\n(A) `Primary Deficit`\\n(B) `Revenue Deficit`\\n(C) `Fiscal Deficit`\\n(D) `Crowding-Out Effect`\\n\\nList II:\\n(I) Excess of Revenue Expenditure over Revenue Receipts\\n(II) Heavy government borrowing driving up interest rates and dampening private investment\\n(III) Fiscal Deficit minus Interest Payments\\n(IV) Total Expenditure minus Total Receipts excluding borrowings",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish Fiscal Deficit (total borrowing requirement) from Primary Deficit (excluding past debt-servicing interest).",
+    "explanation": "Primary Deficit $=$ Fiscal Deficit $-$ Interest Payments (A-III); Revenue Deficit $=$ Revenue Expenditure $-$ Revenue Receipts (B-I); Fiscal Deficit $=$ Total Expenditure $-$ Non-debt Receipts (C-IV); and Crowding-Out occurs when public borrowing raises rates and displaces private investment (D-II).",
+    "source": "PYQ-Pattern (UPSC-Prelims GS-I — Indian Economy)"
+  }
+]

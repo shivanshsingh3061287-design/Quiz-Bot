@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c9_m_cir_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "The angle subtended by an arc of a circle at the centre is ______ the angle subtended by it at any point on the remaining part of the circle.",
+    "options": [
+      "Equal to",
+      "Half of",
+      "Double",
+      "Three times"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the central angle theorem for circles.",
+    "explanation": "By the Circle Angle Theorem, the angle subtended by an arc at the centre is double (twice) the angle subtended by it at any point on the remaining part of the circle.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_cg_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In which quadrant of the Cartesian plane does the point $(-3, 5)$ lie?",
+    "options": [
+      "First Quadrant (I)",
+      "Second Quadrant (II)",
+      "Third Quadrant (III)",
+      "Fourth Quadrant (IV)"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the signs of the abscissa ($x < 0$) and ordinate ($y > 0$).",
+    "explanation": "In the Cartesian plane, points with negative $x$-coordinate and positive $y$-coordinate $(-, +)$ lie in the Second Quadrant (II).",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_hf_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Using Heron's formula, what is the area of an equilateral triangle whose each side measures $4\\text{ cm}$?",
+    "options": [
+      "$2\\sqrt{3}\\text{ cm}^2$",
+      "$4\\sqrt{3}\\text{ cm}^2$",
+      "$8\\sqrt{3}\\text{ cm}^2$",
+      "$16\\text{ cm}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Semi-perimeter $s = \\frac{4+4+4}{2} = 6\\text{ cm}$, and $\\text{Area} = \\sqrt{s(s-a)(s-b)(s-c)}$.",
+    "explanation": "Here $a = b = c = 4\\text{ cm}$, so $s = 6\\text{ cm}$. $\\text{Area} = \\sqrt{6(6-4)(6-4)(6-4)} = \\sqrt{6 \\times 2 \\times 2 \\times 2} = \\sqrt{48} = 4\\sqrt{3}\\text{ cm}^2$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_le_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "How many solutions does a linear equation in two variables, $ax + by + c = 0$ (where $a \\neq 0, b \\neq 0$), have?",
+    "options": [
+      "A unique (one) solution",
+      "Exactly two solutions",
+      "Infinitely many solutions",
+      "No solution"
+    ],
+    "correctIndex": 2,
+    "hint": "Every point $(x, y)$ lying on the straight line represented by the equation is a solution.",
+    "explanation": "A linear equation in two variables represents a straight line in the Cartesian plane, and since a line contains infinitely many points, it has infinitely many solutions.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_la_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "If two straight lines intersect each other at a point, then the vertically opposite angles formed are always:",
+    "options": [
+      "Complementary",
+      "Supplementary",
+      "Equal",
+      "Acute"
+    ],
+    "correctIndex": 2,
+    "hint": "Think about the linear pair axiom applied twice at the point of intersection.",
+    "explanation": "Theorem: If two lines intersect each other, then the vertically opposite angles are equal.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_ns_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which of the following numbers is an irrational number?",
+    "options": [
+      "$\\sqrt{4}$",
+      "$\\frac{22}{7}$",
+      "$\\sqrt{2}$",
+      "$0.25$"
+    ],
+    "correctIndex": 2,
+    "hint": "An irrational number cannot be expressed in the form $\\frac{p}{q}$ ($p, q \\in \\mathbb{Z}, q \\neq 0$), and its decimal expansion is non-terminating non-recurring.",
+    "explanation": "$\\sqrt{4} = 2$, $\\frac{22}{7}$, and $0.25 = \\frac{1}{4}$ are all rational numbers. $\\sqrt{2}$ has a non-terminating, non-recurring decimal expansion and cannot be written as $\\frac{p}{q}$, so it is irrational.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_poly_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the degree of the polynomial $p(x) = 5x^3 + 4x^2 + 7x$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "hint": "The degree of a polynomial in one variable is the highest power of the variable.",
+    "explanation": "In $p(x) = 5x^3 + 4x^2 + 7x$, the highest power of $x$ with a non-zero coefficient is $3$, so the degree is $3$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_quad_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "According to the Mid-point Theorem, the line segment joining the mid-points of two sides of a triangle is ______ to the third side and equal to ______ of it.",
+    "options": [
+      "Perpendicular; half",
+      "Parallel; half",
+      "Parallel; twice",
+      "Equal; half"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the standard statement of the Mid-point Theorem in Class 9 Geometry.",
+    "explanation": "The Mid-point Theorem states that the line segment joining the mid-points of two sides of a triangle is parallel to the third side and is half as long as the third side.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_stat_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the class mark of the class interval $20\\text{–}30$?",
+    "options": [
+      "$10$",
+      "$20$",
+      "$25$",
+      "$30$"
+    ],
+    "correctIndex": 2,
+    "hint": "Class mark $= \\frac{\\text{Upper class limit} + \\text{Lower class limit}}{2}$.",
+    "explanation": "Class mark of $20\\text{–}30 = \\frac{20 + 30}{2} = \\frac{50}{2} = 25$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_sav_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the surface area of a sphere of radius $r$?",
+    "options": [
+      "$2\\pi r^2$",
+      "$3\\pi r^2$",
+      "$4\\pi r^2$",
+      "$\\frac{4}{3}\\pi r^3$"
+    ],
+    "correctIndex": 2,
+    "hint": "Notice the units: surface area must have $r^2$, not $r^3$.",
+    "explanation": "The surface area of a sphere of radius $r$ is $4\\pi r^2$. ($\\frac{4}{3}\\pi r^3$ is the volume of the sphere, and $3\\pi r^2$ is the total surface area of a solid hemisphere.)",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_m_tri_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In $\\triangle ABC$, if $AB = AC$ and $\\angle B = 50^\\circ$, what is the measure of $\\angle C$?",
+    "options": [
+      "$40^\\circ$",
+      "$50^\\circ$",
+      "$80^\\circ$",
+      "$100^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Angles opposite to equal sides of an isosceles triangle are equal.",
+    "explanation": "Since $AB = AC$, $\\triangle ABC$ is isosceles, and angles opposite to equal sides are equal. Therefore, $\\angle C = \\angle B = 50^\\circ$.",
+    "source": "NCERT Mathematics Class 9 (pattern-based)"
+  },
+  {
+    "id": "c9_hi_ap_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "'अपठित गद्यांश' पर आधारित प्रश्नों का उत्तर देते समय सबसे महत्वपूर्ण नियम क्या है?",
+    "options": [
+      "अपने मन से कोई बाहरी कहानी जोड़कर उत्तर लिखना",
+      "गद्यांश में दिए गए तथ्यों और भावों के आधार पर सटीक व संक्षिप्त उत्तर देना",
+      "गद्यांश को पढ़े बिना केवल प्रश्न देखकर अनुमान लगाना",
+      "पूरे गद्यांश को ज्यों-का-त्यों उतार देना"
+    ],
+    "correctIndex": 1,
+    "hint": "अपठित गद्यांश का उद्देश्य आपकी पठन-बोध (comprehension) क्षमता की जाँच करना है।",
+    "explanation": "अपठित गद्यांश के प्रश्नों का उत्तर सदैव गद्यांश में निहित तथ्यों, विचारों और भावों के आधार पर अपनी सरल भाषा में सटीक तथा संक्षिप्त रूप से देना चाहिए।",
+    "source": "CBSE कक्षा 9 हिंदी पाठ्यक्रम 2026-27 (pattern-based)"
+  },
+  {
+    "id": "c9_hi_vak_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अर्थ के आधार पर वाक्य भेद व अलंकार",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "\"शायद आज वर्षा हो\" — अर्थ के आधार पर यह किस प्रकार का वाक्य है?",
+    "options": [
+      "विधानवाचक वाक्य",
+      "निषेधवाचक वाक्य",
+      "संदेहवाचक वाक्य",
+      "आज्ञावाचक वाक्य"
+    ],
+    "correctIndex": 2,
+    "hint": "'शायद' शब्द किसी कार्य के होने में अनिश्चितता या संभावना को प्रकट करता है।",
+    "explanation": "जिस वाक्य से किसी कार्य के होने में संदेह या संभावना का बोध हो, उसे संदेहवाचक वाक्य कहते हैं। यहाँ 'शायद' शब्द संदेह/संभावना को दर्शाता है।",
+    "source": "NCERT हिंदी व्याकरण, कक्षा 9 (pattern-based)"
+  },
+  {
+    "id": "c9_hi_gk_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "गद्य एवं काव्य खंड",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "कबीर की 'साखियाँ' (कक्षा 9 हिंदी) में कबीर ने मुख्य रूप से किस बात पर बल दिया है?",
+    "options": [
+      "बाहरी आडंबरों से दूर रहकर सच्चे प्रेम, सद्भाव और आंतरिक शुद्धता पर",
+      "केवल धन-संपत्ति के संग्रह पर",
+      "कठोर कर्मकांडों और जाति-भेद के पालन पर",
+      "राजनीतिक सत्ता प्राप्त करने पर"
+    ],
+    "correctIndex": 0,
+    "hint": "कबीर निर्गुण भक्ति धारा के संत कवि थे जो मानवता और आडंबर-विरोध के समर्थक थे।",
+    "explanation": "कबीर ने अपनी साखियों में बाह्याडंबर, जाति-पाँति के भेदभाव और धार्मिक कट्टरता का विरोध कर सच्चे ज्ञान, प्रेम, सद्भाव और मन की पवित्रता पर बल दिया है।",
+    "source": "NCERT क्षितिज / स्पर्श, कक्षा 9 (pattern-based)"
+  },
+  {
+    "id": "c9_eng_ppa_01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Kaveri",
+    "chapter": "Prose & Poetry Analysis",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In Robert Frost's poem 'The Road Not Taken' (Class 9 English), what do the \"two roads diverged in a yellow wood\" symbolise?",
+    "options": [
+      "Two rival kingdoms at war",
+      "Life's choices and decisions where one path must be chosen over another",
+      "A geographical map of railway tracks",
+      "The transition from summer to winter"
+    ],
+    "correctIndex": 1,
+    "hint": "Think about the extended metaphor of a traveller standing at a fork in the woods.",
+    "explanation": "In 'The Road Not Taken', the diverging roads in a yellow wood symbolise the choices and crossroads we encounter in life, where selecting one option shapes our future journey.",
+    "source": "NCERT Beehive / Class 9 English (pattern-based)"
+  }
+]

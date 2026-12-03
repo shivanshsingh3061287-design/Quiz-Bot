@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_c_ocp_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following alkenes exhibits geometrical (*cis-trans*) isomerism?",
+    "options": [
+      "Ethene ($\\text{CH}_2=\\text{CH}_2$)",
+      "Propene ($\\text{CH}_3-\\text{CH}=\\text{CH}_2$)",
+      "But-2-ene ($\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_3$)",
+      "2-Methylpropene ($(\\text{CH}_3)_2\\text{C}=\\text{CH}_2$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Each doubly bonded carbon must be attached to two different groups.",
+    "explanation": "In but-2-ene ($\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_3$), each $sp^2$ carbon carries two different groups ($-\\text{H}$ and $-\\text{CH}_3$), allowing *cis* and *trans* geometrical isomers.",
+    "source": "NCERT Class 11 Chemistry — Hydrocarbons"
+  },
+  {
+    "id": "neet_c_ppdf_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "How many unpaired electrons are present in a $\\text{Mn}^{2+}$ ion ($Z = 25$), which accounts for its high spin-only magnetic moment of $5.92\\text{ BM}$?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "correctIndex": 2,
+    "hint": "Write the ground-state electronic configuration of $\\text{Mn}$ ($[\\text{Ar}]\\,3d^5 4s^2$) and remove two $4s$ electrons.",
+    "explanation": "$\\text{Mn}^{2+}$ has the configuration $[\\text{Ar}]\\,3d^5$, with $5$ unpaired electrons in the five $3d$ orbitals, giving $\\mu = \\sqrt{5(5+2)} = \\sqrt{35} \\approx 5.92\\text{ BM}$.",
+    "source": "NCERT Class 12 Chemistry — The d- and f-Block Elements"
+  },
+  {
+    "id": "neet_c_rre_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In the disproportionation reaction $\\text{Cl}_2(g) + 2\\text{OH}^-(aq) \\rightarrow \\text{ClO}^-(aq) + \\text{Cl}^-(aq) + \\text{H}_2\\text{O}(l)$, the oxidation number of chlorine changes from $0$ to:",
+    "options": [
+      "$+1$ and $-1$",
+      "$+3$ and $-1$",
+      "$+5$ and $-1$",
+      "$+2$ and $-2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the oxidation state of $\\text{Cl}$ in $\\text{ClO}^-$ and $\\text{Cl}^-$.",
+    "explanation": "In $\\text{ClO}^-$, $x + (-2) = -1 \\implies x = +1$. In $\\text{Cl}^-$, the oxidation number is $-1$. Thus, $\\text{Cl}_2$ ($0$) is simultaneously oxidized to $+1$ and reduced to $-1$.",
+    "source": "NCERT Class 11 Chemistry — Redox Reactions"
+  },
+  {
+    "id": "neet_c_se_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "According to the Brønsted–Lowry concept, what is the conjugate base of $\\text{H}_2\\text{PO}_4^-$?",
+    "options": [
+      "$\\text{H}_3\\text{PO}_4$",
+      "$\\text{HPO}_4^{2-}$",
+      "$\\text{PO}_4^{3-}$",
+      "$\\text{H}_3\\text{O}^+$"
+    ],
+    "correctIndex": 1,
+    "hint": "A conjugate base is formed when an acid donates one proton ($\\text{H}^+$).",
+    "explanation": "Removing one $\\text{H}^+$ from $\\text{H}_2\\text{PO}_4^-$ yields its conjugate base $\\text{HPO}_4^{2-}$ ($\\text{H}_2\\text{PO}_4^- \\rightleftharpoons \\text{H}^+ + \\text{HPO}_4^{2-}$).",
+    "source": "NCERT Class 11 Chemistry — Equilibrium"
+  },
+  {
+    "id": "neet_c_sbcc_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the empirical formula of glucose, whose molecular formula is $\\text{C}_6\\text{H}_{12}\\text{O}_6$?",
+    "options": [
+      "$\\text{C}_2\\text{H}_4\\text{O}_2$",
+      "$\\text{CH}_2\\text{O}$",
+      "$\\text{C}_3\\text{H}_6\\text{O}_3$",
+      "$\\text{CHO}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide the subscripts $6, 12, 6$ by their greatest common divisor ($6$).",
+    "explanation": "The empirical formula represents the simplest whole-number ratio of atoms in a compound. Dividing $\\text{C}_6\\text{H}_{12}\\text{O}_6$ by $6$ gives $\\text{CH}_2\\text{O}$.",
+    "source": "NCERT Class 11 Chemistry — Some Basic Concepts of Chemistry"
+  },
+  {
+    "id": "neet_c_sa_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which quantum number determines the spatial orientation of an atomic orbital with respect to standard coordinate axes?",
+    "options": [
+      "Principal quantum number ($n$)",
+      "Azimuthal quantum number ($l$)",
+      "Magnetic orbital quantum number ($m_l$)",
+      "Electron spin quantum number ($m_s$)"
+    ],
+    "correctIndex": 2,
+    "hint": "For a given $l$, this quantum number takes $2l + 1$ values from $-l$ to $+l$.",
+    "explanation": "The magnetic orbital quantum number ($m_l$) gives the spatial orientation of an orbital for a given subshell ($l$).",
+    "source": "NCERT Class 11 Chemistry — Structure of Atom"
+  },
+  {
+    "id": "neet_p_ce_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Three resistors of resistances $2\\ \\Omega$, $3\\ \\Omega$, and $6\\ \\Omega$ are connected in parallel. What is their equivalent resistance?",
+    "options": [
+      "$1\\ \\Omega$",
+      "$2\\ \\Omega$",
+      "$3\\ \\Omega$",
+      "$11\\ \\Omega$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\frac{1}{R_3}$.",
+    "explanation": "$\\frac{1}{R_{\\text{eq}}} = \\frac{1}{2} + \\frac{1}{3} + \\frac{1}{6} = \\frac{3 + 2 + 1}{6} = \\frac{6}{6} = 1\\ \\Omega^{-1}$, so $R_{\\text{eq}} = 1\\ \\Omega$.",
+    "source": "NCERT Class 12 Physics — Current Electricity"
+  },
+  {
+    "id": "neet_p_dnan_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the approximate de Broglie wavelength of an electron accelerated from rest through a potential difference of $100\\text{ V}$?",
+    "options": [
+      "$0.123\\text{ nm}$",
+      "$1.227\\text{ nm}$",
+      "$12.27\\text{ nm}$",
+      "$0.012\\text{ nm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lambda \\approx \\frac{1.227}{\\sqrt{V}}\\text{ nm}$.",
+    "explanation": "For an electron accelerated through $V = 100\\text{ V}$, $\\lambda \\approx \\frac{1.227}{\\sqrt{100}}\\text{ nm} = \\frac{1.227}{10}\\text{ nm} \\approx 0.123\\text{ nm}$.",
+    "source": "NCERT Class 12 Physics — Dual Nature of Radiation and Matter"
+  },
+  {
+    "id": "neet_p_ewo_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "When unpolarized light is incident on the interface of a transparent medium at the Brewster (polarizing) angle, what is the angle between the reflected ray and the refracted ray?",
+    "options": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "At Brewster's angle $i_B$, $\\tan i_B = \\mu = \\frac{\\sin i_B}{\\sin r}$, which gives $\\cos i_B = \\sin r$.",
+    "explanation": "At Brewster's angle, $i_B + r = 90^\\circ$, which means the reflected and refracted rays are perpendicular ($90^\\circ$) to each other.",
+    "source": "NCERT Class 12 Physics — Wave Optics"
+  },
+  {
+    "id": "neet_p_ed_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "When a $p\\text{-}n$ junction diode is forward biased, what happens to the width of its depletion layer and the effective barrier height?",
+    "options": [
+      "Both width and barrier height increase",
+      "Both width and barrier height decrease",
+      "Width increases and barrier height decreases",
+      "Width remains unchanged"
+    ],
+    "correctIndex": 1,
+    "hint": "The applied forward voltage opposes the built-in potential barrier.",
+    "explanation": "Under forward bias, the applied voltage opposes the built-in potential $V_0$, reducing the effective barrier height to $(V_0 - V)$ and narrowing the depletion layer width.",
+    "source": "NCERT Class 12 Physics — Semiconductor Electronics"
+  },
+  {
+    "id": "neet_p_es_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the magnitude of the electric field at any point inside a uniformly charged thin spherical shell of radius $R$ carrying total charge $Q$?",
+    "options": [
+      "$\\frac{Q}{4\\pi\\varepsilon_0 R^2}$",
+      "Zero",
+      "$\\frac{Q}{4\\pi\\varepsilon_0 r^2}$",
+      "$\\frac{Qr}{4\\pi\\varepsilon_0 R^3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Gauss's law to a concentric spherical Gaussian surface of radius $r < R$.",
+    "explanation": "Since all charge resides on the outer surface of the thin shell, a Gaussian sphere of radius $r < R$ encloses zero charge ($q_{\\text{enc}} = 0$). By Gauss's law, the electric field inside is zero.",
+    "source": "NCERT Class 12 Physics — Electric Charges and Fields"
+  },
+  {
+    "id": "neet_p_emiac_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "An ideal transformer has $100$ turns in its primary coil and $500$ turns in its secondary coil. If an AC input voltage of $220\\text{ V}$ is applied to the primary, what is the output voltage across the secondary?",
+    "options": [
+      "$44\\text{ V}$",
+      "$220\\text{ V}$",
+      "$1100\\text{ V}$",
+      "$550\\text{ V}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the transformer turns-ratio relation $\\frac{V_s}{V_p} = \\frac{N_s}{N_p}$.",
+    "explanation": "For an ideal transformer, $V_s = V_p \\left(\\frac{N_s}{N_p}\\right) = 220 \\times \\frac{500}{100} = 1100\\text{ V}$.",
+    "source": "NCERT Class 12 Physics — Alternating Current"
+  },
+  {
+    "id": "neet_p_grav_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "According to Kepler's third law of planetary motion (law of periods), the square of the orbital time period $T$ of a planet around the Sun is directly proportional to:",
+    "options": [
+      "The semi-major axis $a$",
+      "The square of the semi-major axis $a^2$",
+      "The cube of the semi-major axis $a^3$",
+      "The square root of the semi-major axis $\\sqrt{a}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall $T^2 \\propto a^n$.",
+    "explanation": "Kepler's third law states that the square of the time period of revolution of a planet is proportional to the cube of the semi-major axis of its elliptical orbit: $T^2 \\propto a^3$.",
+    "source": "NCERT Class 11 Physics — Gravitation"
+  },
+  {
+    "id": "neet_p_kin_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A particle starts from rest and moves with constant acceleration $a$. What is the ratio of the distances travelled by it during the $1\\text{st}$, $2\\text{nd}$, and $3\\text{rd}$ seconds of its motion?",
+    "options": [
+      "$1 : 2 : 3$",
+      "$1 : 4 : 9$",
+      "$1 : 3 : 5$",
+      "$1 : 8 : 27$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $s_n = u + \\frac{a}{2}(2n - 1)$ with $u = 0$.",
+    "explanation": "Starting from rest ($u = 0$), the distance covered in the $n\\text{th}$ second is $s_n = \\frac{a}{2}(2n - 1) \\propto (2n - 1)$. For $n = 1, 2, 3$, the ratio is $1 : 3 : 5$ (Galileo's law of odd numbers).",
+    "source": "NCERT Class 11 Physics — Motion in a Straight Line"
+  },
+  {
+    "id": "neet_p_lom_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "A cricket fielder pulls his hands backward while catching a fast-moving ball primarily to:",
+    "options": [
+      "Increase the change in momentum of the ball",
+      "Increase the time of impact and reduce the average force on his hands",
+      "Decrease the time of impact",
+      "Eliminate the gravitational force on the ball"
+    ],
+    "correctIndex": 1,
+    "hint": "Impulse $\\Delta p = F_{\\text{avg}} \\Delta t$.",
+    "explanation": "For a given change in momentum $\\Delta p$, increasing the duration of impact $\\Delta t$ by drawing the hands back reduces the average force $F_{\\text{avg}} = \\frac{\\Delta p}{\\Delta t}$ acting on the hands.",
+    "source": "NCERT Class 11 Physics — Laws of Motion"
+  }
+]

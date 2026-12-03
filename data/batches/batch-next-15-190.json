@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_chem_sbcc_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 50,
+    "question": "What is the empirical formula of an organic compound containing $40\\%$ carbon, $6.67\\%$ hydrogen, and $53.33\\%$ oxygen by mass?",
+    "options": [
+      "$\\text{CHO}$",
+      "$\\text{CH}_2\\text{O}$",
+      "$\\text{C}_2\\text{H}_4\\text{O}$",
+      "$\\text{CH}_3\\text{O}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide each mass percentage by the atomic mass of the element to get the simplest whole-number mole ratio.",
+    "explanation": "Moles per $100\\text{ g}$: $\\text{C} = \\frac{40}{12} = 3.33$, $\\text{H} = \\frac{6.67}{1} = 6.67$, $\\text{O} = \\frac{53.33}{16} = 3.33$. Dividing by $3.33$ gives the ratio $1 : 2 : 1$, so the empirical formula is $\\text{CH}_2\\text{O}$.",
+    "source": "JEE Main Chemistry Syllabus (Some Basic Concepts in Chemistry)"
+  },
+  {
+    "id": "jeem_chem_th_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Under which set of conditions is a chemical process spontaneous at all temperatures?",
+    "options": [
+      "$\\Delta H > 0$ and $\\Delta S < 0$",
+      "$\\Delta H < 0$ and $\\Delta S > 0$",
+      "$\\Delta H < 0$ and $\\Delta S < 0$",
+      "$\\Delta H > 0$ and $\\Delta S > 0$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the Gibbs-Helmholtz equation $\\Delta G = \\Delta H - T\\Delta S$ and the spontaneity criterion $\\Delta G < 0$.",
+    "explanation": "Since $T > 0$ in Kelvin, $\\Delta G = \\Delta H - T\\Delta S$ is guaranteed to be negative at all temperatures when $\\Delta H < 0$ (exothermic) and $\\Delta S > 0$ (entropy increases).",
+    "source": "JEE Main Chemistry Syllabus (Thermodynamics)"
+  },
+  {
+    "id": "jeem_math_bt_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "What is the coefficient of $x^3$ in the binomial expansion of $(1 + 2x)^5$?",
+    "options": [
+      "$40$",
+      "$80$",
+      "$10$",
+      "$160$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the general term $T_{r+1} = \\binom{n}{r} a^{n-r} b^r$ with $r = 3$.",
+    "explanation": "The $(r+1)^{\\text{th}}$ term is $\\binom{5}{r}(2x)^r$. For $x^3$, set $r = 3$: coefficient $= \\binom{5}{3} 2^3 = 10 \\times 8 = 80$.",
+    "source": "JEE Main Mathematics Syllabus (Binomial Theorem)"
+  },
+  {
+    "id": "jeem_math_cn_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the modulus of the complex number $z = \\frac{1 + i}{1 - i}$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\sqrt{2}$",
+      "$2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\left|\\frac{z_1}{z_2}\\right| = \\frac{|z_1|}{|z_2|}$.",
+    "explanation": "$|z| = \\frac{|1 + i|}{|1 - i|} = \\frac{\\sqrt{1^2 + 1^2}}{\\sqrt{1^2 + (-1)^2}} = \\frac{\\sqrt{2}}{\\sqrt{2}} = 1$.",
+    "source": "JEE Main Mathematics Syllabus (Complex Numbers)"
+  },
+  {
+    "id": "jeem_math_cg_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "What is the perpendicular distance from the point $(3, -4)$ to the straight line $3x - 4y + 5 = 0$?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$6$",
+      "$7$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the point-to-line distance formula $d = \\frac{|ax_1 + by_1 + c|}{\\sqrt{a^2 + b^2}}$.",
+    "explanation": "$d = \\frac{|3(3) - 4(-4) + 5|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|9 + 16 + 5|}{5} = \\frac{30}{5} = 6$.",
+    "source": "JEE Main Mathematics Syllabus (Coordinate Geometry)"
+  },
+  {
+    "id": "jeem_math_di_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "Evaluate $\\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{8}$",
+      "$1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the property $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ and add the two expressions.",
+    "explanation": "Let $I = \\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$. Replacing $x$ by $\\frac{\\pi}{2} - x$ gives $I = \\int_0^{\\pi/2} \\frac{\\cos x}{\\cos x + \\sin x}\\,dx$. Adding both yields $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\implies I = \\frac{\\pi}{4}$.",
+    "source": "JEE Main Mathematics Syllabus (Definite Integration)"
+  },
+  {
+    "id": "jeem_math_de_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "What is the integrating factor of the linear differential equation $\\frac{dy}{dx} + \\frac{2}{x}y = x^2$ ($x > 0$)?",
+    "options": [
+      "$x$",
+      "$x^2$",
+      "$e^{2x}$",
+      "$\\frac{1}{x^2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $\\frac{dy}{dx} + P(x)y = Q(x)$, the integrating factor is $e^{\\int P(x)\\,dx}$.",
+    "explanation": "Here $P(x) = \\frac{2}{x}$. Thus, $\\text{IF} = e^{\\int \\frac{2}{x}\\,dx} = e^{2\\ln x} = e^{\\ln(x^2)} = x^2$.",
+    "source": "JEE Main Mathematics Syllabus (Differential Equations)"
+  },
+  {
+    "id": "jeem_math_ic_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Evaluate $\\int e^x (\\sin x + \\cos x)\\,dx$.",
+    "options": [
+      "$e^x \\cos x + C$",
+      "$e^x \\sin x + C$",
+      "$-e^x \\sin x + C$",
+      "$e^x (\\sin x - \\cos x) + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the standard form $\\int e^x [f(x) + f'(x)]\\,dx = e^x f(x) + C$.",
+    "explanation": "Let $f(x) = \\sin x$, so $f'(x) = \\cos x$. Using $\\int e^x [f(x) + f'(x)]\\,dx = e^x f(x) + C$, we get $e^x \\sin x + C$.",
+    "source": "JEE Main Mathematics Syllabus (Integral Calculus)"
+  },
+  {
+    "id": "jeem_math_lcd_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{1 - \\cos 2x}{x^2}$.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the trigonometric identity $1 - \\cos 2x = 2\\sin^2 x$.",
+    "explanation": "$\\lim_{x \\to 0} \\frac{1 - \\cos 2x}{x^2} = \\lim_{x \\to 0} \\frac{2\\sin^2 x}{x^2} = 2 \\left(\\lim_{x \\to 0} \\frac{\\sin x}{x}\\right)^2 = 2(1)^2 = 2$.",
+    "source": "JEE Main Mathematics Syllabus (Limits & Continuity)"
+  },
+  {
+    "id": "jeem_math_md_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "If $A$ is a non-singular square matrix of order $3$ and $|A| = 5$, what is the value of $|\\text{adj}(A)|$?",
+    "options": [
+      "$5$",
+      "$15$",
+      "$25$",
+      "$125$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the identity $|\\text{adj}(A)| = |A|^{n-1}$ for a matrix of order $n$.",
+    "explanation": "For a square matrix $A$ of order $n$, $|\\text{adj}(A)| = |A|^{n-1}$. Here $n = 3$ and $|A| = 5$, so $|\\text{adj}(A)| = 5^{3-1} = 5^2 = 25$.",
+    "source": "JEE Main Mathematics Syllabus (Matrices & Determinants)"
+  },
+  {
+    "id": "jeem_math_pc_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "How many distinct $4$-letter words (with or without meaning) can be formed using all the letters of the word 'MATH' without repetition?",
+    "options": [
+      "$12$",
+      "$16$",
+      "$24$",
+      "$256$"
+    ],
+    "correctIndex": 2,
+    "hint": "All 4 letters are distinct, so count the permutations of 4 distinct objects.",
+    "explanation": "Since all 4 letters M, A, T, H are distinct, the number of arrangements without repetition is $4! = 4 \\times 3 \\times 2 \\times 1 = 24$.",
+    "source": "JEE Main Mathematics Syllabus (Permutations & Combinations)"
+  },
+  {
+    "id": "jeem_math_qeb_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2 - 5x + 6 = 0$, what is the value of $\\alpha^2 + \\beta^2$?",
+    "options": [
+      "$11$",
+      "$13$",
+      "$19$",
+      "$25$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use Vieta's formulas for $\\alpha + \\beta$ and $\\alpha\\beta$, and the identity $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$.",
+    "explanation": "From $x^2 - 5x + 6 = 0$, $\\alpha + \\beta = 5$ and $\\alpha\\beta = 6$. Thus $\\alpha^2 + \\beta^2 = 5^2 - 2(6) = 25 - 12 = 13$.",
+    "source": "JEE Main Mathematics Syllabus (Quadratic Equations)"
+  },
+  {
+    "id": "jeem_math_ss_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the sum of the infinite geometric series $1 + \\frac{1}{3} + \\frac{1}{9} + \\frac{1}{27} + \\dots$?",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $|r| < 1$, $S_\\infty = \\frac{a}{1 - r}$.",
+    "explanation": "Here first term $a = 1$ and common ratio $r = \\frac{1}{3}$. Thus $S_\\infty = \\frac{1}{1 - 1/3} = \\frac{1}{2/3} = \\frac{3}{2}$.",
+    "source": "JEE Main Mathematics Syllabus (Sequences & Series)"
+  },
+  {
+    "id": "jeem_math_srf_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "If set $A$ has $3$ elements and set $B$ has $2$ elements, how many total relations can be defined from $A$ to $B$?",
+    "options": [
+      "$6$",
+      "$32$",
+      "$64$",
+      "$512$"
+    ],
+    "correctIndex": 2,
+    "hint": "A relation from $A$ to $B$ is any subset of the Cartesian product $A \\times B$.",
+    "explanation": "Since $n(A \\times B) = 3 \\times 2 = 6$, the number of subsets of $A \\times B$ (and hence total relations from $A$ to $B$) is $2^6 = 64$.",
+    "source": "JEE Main Mathematics Syllabus (Sets, Relations & Functions)"
+  },
+  {
+    "id": "jeem_math_sp_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If the variance of a set of observations is $16$, what is its standard deviation?",
+    "options": [
+      "$2$",
+      "$4$",
+      "$8$",
+      "$256$"
+    ],
+    "correctIndex": 1,
+    "hint": "Standard deviation is the non-negative square root of variance.",
+    "explanation": "Standard deviation $\\sigma = \\sqrt{\\text{Variance}} = \\sqrt{16} = 4$.",
+    "source": "JEE Main Mathematics Syllabus (Statistics & Probability)"
+  }
+]

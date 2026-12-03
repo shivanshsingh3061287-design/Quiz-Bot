@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-chem-se-378-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "$18\\text{ g}$ of glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$, molar mass $= 180\\text{ g mol}^{-1}$) is dissolved in $500\\text{ g}$ of water. If $K_b$ for water is $0.52\\text{ K kg mol}^{-1}$ and the normal boiling point of pure water is $373.15\\text{ K}$, at what temperature will this solution boil at $1.013\\text{ bar}$?",
+    "options": [
+      "$373.254\\text{ K}$",
+      "$373.202\\text{ K}$",
+      "$373.046\\text{ K}$",
+      "$373.670\\text{ K}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate molality $m = \\frac{n_{\\text{solute}}}{w_{\\text{solvent (kg)}}}$ and apply $\\Delta T_b = K_b m$.",
+    "explanation": "Moles of glucose $= \\frac{18}{180} = 0.1\\text{ mol}$ in $0.5\\text{ kg}$ water, so molality $m = \\frac{0.1}{0.5} = 0.2\\text{ mol kg}^{-1}$. Thus $\\Delta T_b = 0.52 \\times 0.2 = 0.104\\text{ K}$, and the boiling point of the solution is $373.15 + 0.104 = 373.254\\text{ K}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sbc-378-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Match List-I (Sample) with List-II (Equivalent quantity, $N_A = 6.022 \\times 10^{23}$):\nList-I:\n(A) $44\\text{ g}$ of $\\text{CO}_2$\n(B) $11.2\\text{ L}$ of $\\text{O}_2$ at STP ($22.4\\text{ L/mol}$)\n(C) $3.011 \\times 10^{23}$ atoms of $\\text{He}$\n(D) $90\\text{ g}$ of $\\text{H}_2\\text{O}$\nList-II:\n(I) $0.5\\text{ mol}$ of $\\text{O}_2$ ($1\\text{ mol}$ of $\\text{O}$ atoms)\n(II) $5\\text{ mol}$ of $\\text{H}_2\\text{O}$ ($10\\text{ mol}$ of $\\text{H}$ atoms)\n(III) $1\\text{ mol}$ of molecules ($6.022 \\times 10^{23}$ molecules)\n(IV) $2\\text{ g}$ of $\\text{He}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert each sample's mass, STP volume, or particle count to moles using molar mass ($\\text{CO}_2 = 44$, $\\text{He} = 4$, $\\text{H}_2\\text{O} = 18$).",
+    "explanation": "(A) $44\\text{ g}$ $\\text{CO}_2 = 1\\text{ mol} = 6.022 \\times 10^{23}$ molecules (III). (B) $11.2\\text{ L}$ $\\text{O}_2$ at STP $= 0.5\\text{ mol}$ $\\text{O}_2 = 1\\text{ mol}$ $\\text{O}$ atoms (I). (C) $3.011 \\times 10^{23}$ $\\text{He}$ atoms $= 0.5\\text{ mol} = 2\\text{ g}$ (IV). (D) $90\\text{ g}$ $\\text{H}_2\\text{O} = 5\\text{ mol}$ $\\text{H}_2\\text{O} = 10\\text{ mol}$ $\\text{H}$ atoms (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-soa-378-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: In a hydrogen atom, an electron jumps from the $n = 4$ state to the $n = 2$ state, and the emitted photon strikes a metal plate with work function $\\phi_0 = 2.00\\text{ eV}$. Given the ground-state energy of hydrogen is $-13.6\\text{ eV}$, what is the maximum kinetic energy of the ejected photoelectron?",
+    "options": [
+      "$0.55\\text{ eV}$",
+      "$1.40\\text{ eV}$",
+      "$2.55\\text{ eV}$",
+      "$0.85\\text{ eV}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $h\\nu = E_4 - E_2$ using $E_n = -\\frac{13.6}{n^2}\\text{ eV}$, then apply $K_{\\max} = h\\nu - \\phi_0$.",
+    "explanation": "Using $E_n = -\\frac{13.6}{n^2}\\text{ eV}$, $E_4 = -0.85\\text{ eV}$ and $E_2 = -3.40\\text{ eV}$. Thus the emitted photon has energy $h\\nu = -0.85 - (-3.40) = 2.55\\text{ eV}$. By Einstein's photoelectric equation, $K_{\\max} = 2.55 - 2.00 = 0.55\\text{ eV}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ce-378-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A uniform wire of resistance $20\\,\\Omega$ is stretched uniformly to double its original length at constant volume. It is then cut into two equal halves, and the two halves are connected in parallel across a $10\\text{ V}$ ideal battery. What is the current drawn from the battery?",
+    "options": [
+      "$0.5\\text{ A}$",
+      "$1.0\\text{ A}$",
+      "$2.0\\text{ A}$",
+      "$0.25\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Stretching a wire to $n$ times its length increases its resistance by $n^2$. Then find the resistance of each half and their parallel combination.",
+    "explanation": "Stretching to $2L$ at constant volume halves the cross-sectional area, making total resistance $R' = 2^2 \\times 20 = 80\\,\\Omega$. Cutting it into two equal halves gives two $40\\,\\Omega$ resistors. Connected in parallel, $R_{\\text{eq}} = \\frac{40}{2} = 20\\,\\Omega$, so current $I = \\frac{10}{20} = 0.5\\text{ A}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-dnan-378-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): In the photoelectric effect, increasing the intensity of incident monochromatic light (with frequency above threshold) increases the saturation photocurrent, while the stopping potential remains unchanged.\nReason (R): Higher intensity increases the number of incident photons per second without altering the energy $h\\nu$ of each photon, so the maximum kinetic energy $K_{\\max} = h\\nu - \\phi_0$ of emitted photoelectrons remains constant.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate photon flux to photocurrent and photon energy $h\\nu$ to stopping potential $eV_0$.",
+    "explanation": "More photons per second eject more photoelectrons per second (higher saturation current), whereas stopping potential $V_0 = \\frac{h\\nu - \\phi_0}{e}$ depends only on frequency and work function, not intensity. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emwo-378-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "Case Study: A thin equiconvex lens of glass ($\\mu = 1.5$) has radii of curvature $R_1 = +20\\text{ cm}$ and $R_2 = -20\\text{ cm}$. When this lens is completely immersed in a transparent liquid of refractive index $\\mu_L = 1.25$, what is its new focal length in the liquid?",
+    "options": [
+      "$+50\\text{ cm}$",
+      "$+20\\text{ cm}$",
+      "$+40\\text{ cm}$",
+      "$-50\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the lens maker's formula $\\frac{1}{f_L} = \\left(\\frac{\\mu}{\\mu_L} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$.",
+    "explanation": "Here $\\frac{1}{R_1} - \\frac{1}{R_2} = \\frac{1}{20} - \\left(-\\frac{1}{20}\\right) = \\frac{1}{10}\\text{ cm}^{-1}$. In the liquid, $\\frac{1}{f_L} = \\left(\\frac{1.5}{1.25} - 1\\right)\\left(\\frac{1}{10}\\right) = (1.2 - 1)\\left(\\frac{1}{10}\\right) = \\frac{1}{50}\\text{ cm}^{-1}$, giving $f_L = +50\\text{ cm}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ed-378-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "In a Zener diode voltage regulator, a Zener diode of breakdown voltage $V_Z = 6\\text{ V}$ is connected across a load resistor $R_L = 1.2\\text{ k}\\Omega$, and a series resistor $R_S = 200\\,\\Omega$ is connected to an unregulated $12\\text{ V}$ DC supply. What is the current through the Zener diode?",
+    "options": [
+      "$25\\text{ mA}$",
+      "$30\\text{ mA}$",
+      "$5\\text{ mA}$",
+      "$35\\text{ mA}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the series current $I_S = \\frac{V_{\\text{in}} - V_Z}{R_S}$ and subtract the load current $I_L = \\frac{V_Z}{R_L}$.",
+    "explanation": "The voltage drop across $R_S$ is $12 - 6 = 6\\text{ V}$, so $I_S = \\frac{6}{200} = 30\\text{ mA}$. The load current is $I_L = \\frac{6}{1200} = 5\\text{ mA}$. By Kirchhoff's current law, the Zener current is $I_Z = I_S - I_L = 30 - 5 = 25\\text{ mA}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-es-378-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "An electric dipole of dipole moment $p = 4 \\times 10^{-9}\\text{ C}\\cdot\\text{m}$ is placed in a uniform electric field $E = 5 \\times 10^4\\text{ N/C}$ initially aligned parallel to the field ($\\theta_1 = 0^\\circ$). What is the work done by an external agent in rotating the dipole to $\\theta_2 = 60^\\circ$?",
+    "options": [
+      "$1.0 \\times 10^{-4}\\text{ J}$",
+      "$2.0 \\times 10^{-4}\\text{ J}$",
+      "$-1.0 \\times 10^{-4}\\text{ J}$",
+      "$0.5 \\times 10^{-4}\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $W_{\\text{ext}} = U_2 - U_1 = pE(\\cos\\theta_1 - \\cos\\theta_2)$.",
+    "explanation": "The work done in rotating a dipole from $\\theta_1 = 0^\\circ$ to $\\theta_2 = 60^\\circ$ is $W = pE(\\cos 0^\\circ - \\cos 60^\\circ) = (4 \\times 10^{-9})(5 \\times 10^4)(1 - 0.5) = 2 \\times 10^{-4} \\times 0.5 = 1.0 \\times 10^{-4}\\text{ J}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emi-378-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (AC circuit element) with List-II (Phase relationship & power factor):\nList-I:\n(A) Pure resistor ($R$)\n(B) Pure inductor ($L$)\n(C) Pure capacitor ($C$)\n(D) Series $LCR$ circuit at resonance\nList-II:\n(I) Current lags voltage by $\\frac{\\pi}{2}$; power factor $= 0$\n(II) Impedance $Z = R$; power factor $= 1$\n(III) Current in phase with voltage; power factor $= 1$\n(IV) Current leads voltage by $\\frac{\\pi}{2}$; power factor $= 0$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the phase difference $\\phi$ between current and voltage and $\\cos\\phi$ for $R$, $L$, $C$, and resonant $LCR$.",
+    "explanation": "In a pure resistor, current and voltage are in phase ($\\cos\\phi = 1$, III). In a pure inductor, current lags voltage by $\\pi/2$ ($\\cos\\phi = 0$, I). In a pure capacitor, current leads voltage by $\\pi/2$ ($\\cos\\phi = 0$, IV). At resonance in a series $LCR$ circuit, $X_L = X_C$, so $Z = R$ and $\\cos\\phi = 1$ (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-grav-378-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The escape velocity from the surface of the Earth is $\\sqrt{2}$ times the orbital velocity of a satellite revolving very close to the Earth's surface.\nStatement-II: Inside a uniform hollow spherical shell, the gravitational field is zero everywhere, whereas the gravitational potential is constant and non-zero.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare $v_e = \\sqrt{2GM/R}$ with $v_o = \\sqrt{GM/R}$, and check $E$ and $V = -GM/R$ inside a spherical shell.",
+    "explanation": "Since $v_e = \\sqrt{\\frac{2GM}{R}}$ and $v_o = \\sqrt{\\frac{GM}{R}}$, we have $v_e = \\sqrt{2}\\,v_o$ (Statement-I is true). Inside a uniform spherical shell, the gravitational field vanishes ($E = 0$) while the potential remains constant at $V = -\\frac{GM}{R} \\neq 0$ (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-kin-378-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Projectile quantity for launch speed $u$ at angle $\\theta$ above horizontal) with List-II (Expression):\nList-I:\n(A) Time of flight ($T$)\n(B) Maximum height ($H$)\n(C) Horizontal range ($R$)\n(D) Speed at the highest point\nList-II:\n(I) $\\frac{u^2 \\sin^2\\theta}{2g}$\n(II) $u\\cos\\theta$\n(III) $\\frac{2u\\sin\\theta}{g}$\n(IV) $\\frac{u^2 \\sin 2\\theta}{g}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Resolve $u$ into $u_x = u\\cos\\theta$ and $u_y = u\\sin\\theta$ and apply standard projectile formulas.",
+    "explanation": "For ground-to-ground projectile motion: $T = \\frac{2u\\sin\\theta}{g}$ (III), $H = \\frac{u^2\\sin^2\\theta}{2g}$ (I), $R = \\frac{u^2\\sin 2\\theta}{g}$ (IV), and at the highest point $v_y = 0$, leaving speed $v = u\\cos\\theta$ (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-lom-378-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The maximum safe speed for a vehicle taking a level circular turn of radius $r$ without skidding is $\\sqrt{\\mu_s r g}$, where $\\mu_s$ is the coefficient of static friction.\nStatement-II: On a road banked at angle $\\theta$, a vehicle can negotiate a circular turn of radius $r$ at speed $v = \\sqrt{rg\\tan\\theta}$ without needing friction.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate centripetal force $\\frac{mv^2}{r}$ to $\\mu_s mg$ on a flat road and to $N\\sin\\theta$ on a banked road.",
+    "explanation": "On a level road, $\\frac{mv^2}{r} \\le \\mu_s mg \\implies v_{\\max} = \\sqrt{\\mu_s rg}$ (Statement-I is true). On a frictionless banked road, $N\\sin\\theta = \\frac{mv^2}{r}$ and $N\\cos\\theta = mg$ yield $v = \\sqrt{rg\\tan\\theta}$ (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mecm-378-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): Diamagnetic substances are weakly repelled by a magnet and move from stronger to weaker regions of a non-uniform magnetic field.\nReason (R): Diamagnetic materials possess small negative magnetic susceptibility ($\\chi < 0$) and relative permeability $\\mu_r < 1$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the signs of $\\chi$ and $\\mu_r$ for diamagnetic, paramagnetic, and ferromagnetic materials.",
+    "explanation": "Because diamagnetic substances have a small negative susceptibility ($\\chi < 0$, so $\\mu_r = 1 + \\chi < 1$), their induced magnetization opposes the applied field, causing them to be weakly repelled toward weaker field regions. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mspr-378-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "Case Study: A uniform solid sphere of mass $M = 5\\text{ kg}$ and radius $R = 0.2\\text{ m}$ starts from rest and rolls without slipping down an inclined plane of vertical height $h = 7\\text{ m}$ (take $g = 10\\text{ m/s}^2$). What is the translational speed of its centre of mass at the bottom of the incline?",
+    "options": [
+      "$10\\text{ m/s}$",
+      "$14\\text{ m/s}$",
+      "$7\\text{ m/s}$",
+      "$5\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply conservation of mechanical energy: $Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2$ with $I = \\frac{2}{5}MR^2$ and $\\omega = \\frac{v}{R}$.",
+    "explanation": "Using energy conservation for pure rolling, $Mgh = \\frac{1}{2}Mv^2\\left(1 + \\frac{I}{MR^2}\\right) = \\frac{1}{2}Mv^2\\left(1 + \\frac{2}{5}\\right) = \\frac{7}{10}Mv^2$. Solving for $v$ gives $v = \\sqrt{\\frac{10gh}{7}} = \\sqrt{\\frac{10 \\times 10 \\times 7}{7}} = 10\\text{ m/s}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ow-378-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Acoustic/Vibrating system) with List-II (Fundamental / Beat frequency):\nList-I:\n(A) Organ pipe closed at one end (length $L$, speed of sound $v$)\n(B) Organ pipe open at both ends (length $L$, speed of sound $v$)\n(C) Stretched string fixed at both ends (length $L$, tension $T$, linear density $\\mu$)\n(D) Superposition of two waves of frequencies $\\nu_1$ and $\\nu_2$\nList-II:\n(I) $\\frac{v}{2L}$\n(II) $|\\nu_1 - \\nu_2|$\n(III) $\\frac{v}{4L}$\n(IV) $\\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember $\\lambda_1 = 4L$ for a closed pipe and $\\lambda_1 = 2L$ for an open pipe or fixed string.",
+    "explanation": "Fundamental frequencies are $\\frac{v}{4L}$ for a closed organ pipe (III), $\\frac{v}{2L}$ for an open organ pipe (I), and $\\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}$ for a stretched string (IV). Beat frequency is $|\\nu_1 - \\nu_2|$ (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

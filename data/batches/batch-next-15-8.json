@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c12_m_de_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What are the order and degree of the differential equation $\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + y = 0$?",
+    "options": [
+      "Order $3$, Degree $2$",
+      "Order $2$, Degree $3$",
+      "Order $2$, Degree $4$",
+      "Order $1$, Degree $4$"
+    ],
+    "correctIndex": 1,
+    "hint": "Order is the highest derivative present; degree is the power of that highest-order derivative.",
+    "explanation": "The highest-order derivative appearing in the equation is $\\frac{d^2y}{dx^2}$, so the order is $2$. Since the equation is a polynomial in derivatives and the highest-order derivative $\\frac{d^2y}{dx^2}$ is raised to the power $3$, the degree is $3$.",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_m_int_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "What is the value of the indefinite integral $\\int e^x (\\sin x + \\cos x)\\,dx$?",
+    "options": [
+      "$e^x \\cos x + C$",
+      "$e^x \\sin x + C$",
+      "$-e^x \\sin x + C$",
+      "$e^x(\\sin x - \\cos x) + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the standard identity $\\int e^x [f(x) + f'(x)]\\,dx = e^x f(x) + C$ with $f(x) = \\sin x$.",
+    "explanation": "Here $f(x) = \\sin x$ and $f'(x) = \\cos x$. Using $\\int e^x [f(x) + f'(x)]\\,dx = e^x f(x) + C$, the integral evaluates to $e^x \\sin x + C$.",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_m_itf_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the principal value of $\\sin^{-1}\\left(-\\frac{1}{2}\\right)$?",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$-\\frac{\\pi}{6}$",
+      "$\\frac{5\\pi}{6}$",
+      "$-\\frac{\\pi}{3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The principal value branch of $\\sin^{-1} x$ is $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$.",
+    "explanation": "Since $\\sin\\left(-\\frac{\\pi}{6}\\right) = -\\frac{1}{2}$ and $-\\frac{\\pi}{6} \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, the principal value of $\\sin^{-1}\\left(-\\frac{1}{2}\\right)$ is $-\\frac{\\pi}{6}$.",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_m_lp_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In a Linear Programming Problem (LPP), the optimal value (maximum or minimum) of the objective function $Z = ax + by$ over a bounded feasible region always occurs at:",
+    "options": [
+      "An interior point of the feasible region",
+      "A corner point (vertex) of the feasible region",
+      "The origin $(0, 0)$ only",
+      "The centroid of the feasible region"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the Corner Point Theorem for linear programming.",
+    "explanation": "By the Fundamental Theorem of Linear Programming (Corner Point Theorem), if the feasible region is bounded, the objective function $Z = ax + by$ attains both its maximum and minimum values at corner points (vertices) of the feasible region.",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_m_prob_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "If $A$ and $B$ are two independent events with $P(A) = 0.3$ and $P(B) = 0.4$, what is $P(A \\cap B)$?",
+    "options": [
+      "$0.70$",
+      "$0.12$",
+      "$0.58$",
+      "$0.10$"
+    ],
+    "correctIndex": 1,
+    "hint": "For independent events, $P(A \\cap B) = P(A) \\cdot P(B)$.",
+    "explanation": "Since $A$ and $B$ are independent events, $P(A \\cap B) = P(A) \\times P(B) = 0.3 \\times 0.4 = 0.12$.",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_m_rf_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "A function $f: A \\to B$ is called bijective if and only if it is:",
+    "options": [
+      "One-one (injective) only",
+      "Onto (surjective) only",
+      "Both one-one (injective) and onto (surjective)",
+      "Neither one-one nor onto"
+    ],
+    "correctIndex": 2,
+    "hint": "A bijective function is invertible because every element of $B$ has a unique pre-image in $A$.",
+    "explanation": "A function $f: A \\to B$ is said to be bijective if it is both one-one (injective) and onto (surjective).",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_m_3d_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "If a line makes angles $90^\\circ, 60^\\circ,$ and $30^\\circ$ with the positive directions of the $x$-, $y$-, and $z$-axes respectively, what are its direction cosines?",
+    "options": [
+      "$\\left(1, \\frac{1}{2}, \\frac{\\sqrt{3}}{2}\\right)$",
+      "$\\left(0, \\frac{1}{2}, \\frac{\\sqrt{3}}{2}\\right)$",
+      "$\\left(0, \\frac{\\sqrt{3}}{2}, \\frac{1}{2}\\right)$",
+      "$\\left(\\frac{1}{2}, 0, \\frac{\\sqrt{3}}{2}\\right)$"
+    ],
+    "correctIndex": 1,
+    "hint": "The direction cosines are $(l, m, n) = (\\cos \\alpha, \\cos \\beta, \\cos \\gamma)$.",
+    "explanation": "Direction cosines are $l = \\cos 90^\\circ = 0$, $m = \\cos 60^\\circ = \\frac{1}{2}$, and $n = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$. Note that $l^2 + m^2 + n^2 = 0 + \\frac{1}{4} + \\frac{3}{4} = 1$.",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_m_vec_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "If $\\vec{a}$ and $\\vec{b}$ are two non-zero vectors that are perpendicular to each other, what is the value of $\\vec{a} \\cdot \\vec{b}$?",
+    "options": [
+      "$|\\vec{a}||\\vec{b}|$",
+      "$0$",
+      "$1$",
+      "$-|\\vec{a}||\\vec{b}|$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos \\theta$ with $\\theta = 90^\\circ$.",
+    "explanation": "Since $\\vec{a} \\perp \\vec{b}$, the angle $\\theta = 90^\\circ$, and $\\cos 90^\\circ = 0$. Therefore, $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos 90^\\circ = 0$.",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ac_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In a series LCR alternating current circuit at resonance, the total impedance $Z$ of the circuit is minimum and equals:",
+    "options": [
+      "$X_L$",
+      "$X_C$",
+      "$R$",
+      "$\\sqrt{R^2 + X_L^2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "At resonance, inductive reactance equals capacitive reactance ($X_L = X_C$).",
+    "explanation": "Impedance of a series LCR circuit is $Z = \\sqrt{R^2 + (X_L - X_C)^2}$. At resonance, $X_L = X_C$, so $Z = \\sqrt{R^2 + 0} = R$ (purely resistive).",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_at_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "According to Bohr's model of the hydrogen atom, the angular momentum $L$ of an electron in the $n$-th stationary orbit is quantised as:",
+    "options": [
+      "$L = \\frac{nh}{2\\pi}$",
+      "$L = \\frac{h}{2\\pi n}$",
+      "$L = \\frac{n^2 h}{2\\pi}$",
+      "$L = nh$"
+    ],
+    "correctIndex": 0,
+    "hint": "Bohr's second postulate states that angular momentum is an integral multiple of $\\frac{h}{2\\pi}$.",
+    "explanation": "Bohr's quantisation condition states that an electron revolves only in those orbits for which its angular momentum is an integral multiple of $\\frac{h}{2\\pi}$: $L = mvr = \\frac{nh}{2\\pi}$, where $n = 1, 2, 3, \\dots$",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_dn_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In the photoelectric effect, the maximum kinetic energy $K_{\\max}$ of emitted photoelectrons depends on:",
+    "options": [
+      "The intensity of incident light only",
+      "The frequency of incident light and the work function of the metal",
+      "The duration for which light is incident on the plate",
+      "The surface area of the photosensitive emitter"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall Einstein's photoelectric equation: $K_{\\max} = h\\nu - \\phi_0$.",
+    "explanation": "According to Einstein's photoelectric equation $K_{\\max} = h\\nu - \\phi_0$, the maximum kinetic energy depends linearly on the frequency $\\nu$ of the incident radiation and the work function $\\phi_0$ of the metal, and is independent of intensity.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_emi_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Lenz's law, which gives the polarity of induced EMF in a circuit, is a direct consequence of the law of conservation of:",
+    "options": [
+      "Charge",
+      "Linear momentum",
+      "Energy",
+      "Angular momentum"
+    ],
+    "correctIndex": 2,
+    "hint": "Mechanical work must be done against the opposing magnetic force to produce electrical energy.",
+    "explanation": "Lenz's law states that the polarity of induced EMF tends to oppose the change in magnetic flux that produces it. Thus, external mechanical work is required to overcome this opposition, which converts into electrical energy—expressing conservation of energy.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_emw_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In vacuum, the speed $c$ of electromagnetic waves is related to the permeability of free space ($\\mu_0$) and permittivity of free space ($\\varepsilon_0$) by:",
+    "options": [
+      "$c = \\sqrt{\\mu_0 \\varepsilon_0}$",
+      "$c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$",
+      "$c = \\frac{1}{\\mu_0 \\varepsilon_0}$",
+      "$c = \\sqrt{\\frac{\\mu_0}{\\varepsilon_0}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Maxwell showed that $c \\approx 3 \\times 10^8\\text{ m/s}$ equals the reciprocal of the square root of $\\mu_0 \\varepsilon_0$.",
+    "explanation": "From Maxwell's equations, electromagnetic waves propagate in free space with speed $c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}} \\approx 3 \\times 10^8\\text{ m/s}$.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_epc_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Three capacitors, each of capacitance $C$, are connected in series. What is the equivalent capacitance of the combination?",
+    "options": [
+      "$3C$",
+      "$\\frac{C}{3}$",
+      "$\\frac{2C}{3}$",
+      "$C$"
+    ],
+    "correctIndex": 1,
+    "hint": "For capacitors in series, $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C_1} + \\frac{1}{C_2} + \\frac{1}{C_3}$.",
+    "explanation": "In series combination, $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C} + \\frac{1}{C} + \\frac{1}{C} = \\frac{3}{C}$, which gives $C_{\\text{eq}} = \\frac{C}{3}$.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_mm_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which type of magnetic material is weakly repelled by a magnet and has a small, negative magnetic susceptibility ($\\chi < 0$)?",
+    "options": [
+      "Paramagnetic material",
+      "Ferromagnetic material",
+      "Diamagnetic material",
+      "Ferrimagnetic material"
+    ],
+    "correctIndex": 2,
+    "hint": "Examples include bismuth, copper, water, and superconductors (perfect diamagnetism).",
+    "explanation": "Diamagnetic substances have a tendency to move from stronger to weaker parts of a non-uniform magnetic field (weakly repelled by magnets) and have a small negative magnetic susceptibility ($-1 \\le \\chi < 0$).",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  }
+]

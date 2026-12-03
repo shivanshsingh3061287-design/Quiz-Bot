@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_m_di_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the value of the definite integral $\\int_0^1 \\frac{1}{1 + x^2}\\,dx$?",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "An antiderivative of $\\frac{1}{1 + x^2}$ is $\\tan^{-1} x$.",
+    "explanation": "$\\int_0^1 \\frac{1}{1 + x^2}\\,dx = [\\tan^{-1} x]_0^1 = \\tan^{-1}(1) - \\tan^{-1}(0) = \\frac{\\pi}{4} - 0 = \\frac{\\pi}{4}$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 7 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_de_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the general solution of the differential equation $\\frac{dy}{dx} = \\frac{y}{x}$ ($x, y > 0$)?",
+    "options": [
+      "$y = Cx$",
+      "$xy = C$",
+      "$y = C e^x$",
+      "$x^2 + y^2 = C$"
+    ],
+    "correctIndex": 0,
+    "hint": "Separate variables as $\\frac{dy}{y} = \\frac{dx}{x}$ and integrate.",
+    "explanation": "Integrating $\\frac{dy}{y} = \\frac{dx}{x}$ gives $\\ln y = \\ln x + \\ln C \\implies y = Cx$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 9 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_ic_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the indefinite integral $\\int e^x(\\sin x + \\cos x)\\,dx$?",
+    "options": [
+      "$e^x\\cos x + C$",
+      "$e^x\\sin x + C$",
+      "$-e^x\\sin x + C$",
+      "$e^x(\\sin x - \\cos x) + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the standard form $\\int e^x[f(x) + f'(x)]\\,dx = e^x f(x) + C$ with $f(x) = \\sin x$.",
+    "explanation": "Taking $f(x) = \\sin x$, we have $f'(x) = \\cos x$. By $\\int e^x[f(x) + f'(x)]\\,dx = e^x f(x) + C$, the integral equals $e^x\\sin x + C$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 7 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_lcd_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "If the function $f(x) = \\begin{cases} kx^2, & x \\le 2 \\\\ 3, & x > 2 \\end{cases}$ is continuous at $x = 2$, what is the value of $k$?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{3}$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equate the left-hand limit $f(2^-)$ and the right-hand limit $f(2^+)$.",
+    "explanation": "For continuity at $x = 2$, $\\lim_{x \\to 2^-} f(x) = f(2) = \\lim_{x \\to 2^+} f(x)$, which gives $k(2)^2 = 3 \\implies 4k = 3 \\implies k = \\frac{3}{4}$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 5 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_md_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "If $A = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}$, what is the matrix product $A A^T$?",
+    "options": [
+      "$O$ (zero matrix)",
+      "$I_2$ ($2 \\times 2$ identity matrix)",
+      "$2I_2$",
+      "$-I_2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute the product using $\\cos^2\\theta + \\sin^2\\theta = 1$.",
+    "explanation": "$A A^T = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix} \\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix} = \\begin{bmatrix} \\cos^2\\theta + \\sin^2\\theta & 0 \\\\ 0 & \\sin^2\\theta + \\cos^2\\theta \\end{bmatrix} = I_2$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 3 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_pc_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "How many diagonals does a convex octagon ($8$-sided polygon) have?",
+    "options": [
+      "$16$",
+      "$20$",
+      "$28$",
+      "$40$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use ${}^nC_2 - n = \\frac{n(n - 3)}{2}$ with $n = 8$.",
+    "explanation": "The number of diagonals in an $n$-sided convex polygon is $\\frac{n(n - 3)}{2}$. For $n = 8$, it is $\\frac{8(8 - 3)}{2} = \\frac{40}{2} = 20$.",
+    "source": "JEE-Main Mathematics syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_qesb_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "[Section B — Numerical Integer Type] If one root of the quadratic equation $x^2 - 7x + k = 0$ is $3$, find the value of $k$.",
+    "options": [
+      "$4$",
+      "$10$",
+      "$12$",
+      "$21$"
+    ],
+    "correctIndex": 2,
+    "hint": "Substitute $x = 3$ into the quadratic equation.",
+    "explanation": "Since $x = 3$ is a root, $3^2 - 7(3) + k = 0 \\implies 9 - 21 + k = 0 \\implies k = 12$.",
+    "source": "JEE-Main Mathematics syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_ss_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the sum of the first $20$ natural numbers, $1 + 2 + 3 + \\dots + 20$?",
+    "options": [
+      "$190$",
+      "$200$",
+      "$210$",
+      "$420$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\sum_{k=1}^n k = \\frac{n(n + 1)}{2}$.",
+    "explanation": "Sum $= \\frac{20 \\times (20 + 1)}{2} = 10 \\times 21 = 210$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 8 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_srf_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "How many elements are in the power set $\\mathcal{P}(A)$ of the finite set $A = \\{a, b, c, d\\}$?",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$32$"
+    ],
+    "correctIndex": 2,
+    "hint": "If $n(A) = m$, then $n(\\mathcal{P}(A)) = 2^m$.",
+    "explanation": "Since $A$ has $4$ elements, the power set $\\mathcal{P}(A)$ contains $2^4 = 16$ subsets.",
+    "source": "NCERT Class 11 Mathematics, Chapter 1 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_sp_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "A bag contains $4$ red balls and $6$ black balls. One ball is drawn at random. What is the probability that the drawn ball is red?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{2}{3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide the number of red balls by the total number of balls.",
+    "explanation": "Total balls $= 4 + 6 = 10$. Probability of drawing a red ball $= \\frac{4}{10} = \\frac{2}{5}$.",
+    "source": "JEE-Main Mathematics syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_3d_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "What is the perpendicular distance of the point $P(2, 3, -4)$ from the $xy$-plane?",
+    "options": [
+      "$2\\text{ units}$",
+      "$3\\text{ units}$",
+      "$4\\text{ units}$",
+      "$\\sqrt{29}\\text{ units}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The distance from the $xy$-plane ($z = 0$) is $|z|$.",
+    "explanation": "The perpendicular distance of any point $(x, y, z)$ from the $xy$-plane is $|z| = |-4| = 4\\text{ units}$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 11 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_tr_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the general solution of the trigonometric equation $\\sin x = 0$?",
+    "options": [
+      "$x = 2n\\pi,\\ n \\in \\mathbb{Z}$",
+      "$x = n\\pi,\\ n \\in \\mathbb{Z}$",
+      "$x = (2n + 1)\\frac{\\pi}{2},\\ n \\in \\mathbb{Z}$",
+      "$x = n\\pi + \\frac{\\pi}{2},\\ n \\in \\mathbb{Z}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Sine vanishes at $0, \\pm\\pi, \\pm 2\\pi, \\dots$",
+    "explanation": "$\\sin x = 0$ whenever $x$ is an integral multiple of $\\pi$, i.e., $x = n\\pi$ for $n \\in \\mathbb{Z}$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 3 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_m_va_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the value of $\\hat{i} \\cdot (\\hat{j} \\times \\hat{k}) + \\hat{j} \\cdot (\\hat{k} \\times \\hat{i}) + \\hat{k} \\cdot (\\hat{i} \\times \\hat{j})$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall $\\hat{j} \\times \\hat{k} = \\hat{i}$, $\\hat{k} \\times \\hat{i} = \\hat{j}$, and $\\hat{i} \\times \\hat{j} = \\hat{k}$.",
+    "explanation": "Evaluating each scalar triple product: $\\hat{i} \\cdot \\hat{i} + \\hat{j} \\cdot \\hat{j} + \\hat{k} \\cdot \\hat{k} = 1 + 1 + 1 = 3$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 10 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_ce_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "An electric bulb is rated $100\\text{ W}$ at $220\\text{ V}$. What is the resistance of its filament at operating temperature?",
+    "options": [
+      "$220\\text{ }\\Omega$",
+      "$484\\text{ }\\Omega$",
+      "$242\\text{ }\\Omega$",
+      "$48.4\\text{ }\\Omega$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $P = \\frac{V^2}{R}$.",
+    "explanation": "Using $P = \\frac{V^2}{R}$, the resistance is $R = \\frac{V^2}{P} = \\frac{220^2}{100} = \\frac{48400}{100} = 484\\text{ }\\Omega$.",
+    "source": "NCERT Class 12 Physics, Chapter 3 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_dnan_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the ratio of the nuclear radii of ${}^{27}_{13}\\text{Al}$ and ${}^{125}_{52}\\text{Te}$?",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{9}{25}$",
+      "$\\frac{27}{125}$",
+      "$\\frac{13}{52}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Nuclear radius varies with mass number $A$ as $R = R_0 A^{1/3}$.",
+    "explanation": "Since $R \\propto A^{1/3}$, the ratio is $\\frac{R_{\\text{Al}}}{R_{\\text{Te}}} = \\left(\\frac{27}{125}\\right)^{1/3} = \\frac{3}{5}$.",
+    "source": "NCERT Class 12 Physics, Chapter 13 / JEE-Main syllabus (pattern-based)"
+  }
+]

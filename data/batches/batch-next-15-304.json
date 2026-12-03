@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_eng_vsa_14",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Vocabulary, Synonyms & Antonyms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): The words `mitigate` and `exacerbate` are direct antonyms in formal English.\\nReason (R): `Mitigate` means to make something less severe, painful, or harmful, whereas `exacerbate` means to make a problem, bad situation, or negative feeling worse.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare Latin roots: *mitis* (mild/soft) vs *acerbus* (harsh/bitter).",
+    "explanation": "Since `mitigate` reduces severity and `exacerbate` intensifies severity, their meanings are directly opposite. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CUET-UG English — Synonyms & Antonyms)"
+  },
+  {
+    "id": "cuet_gt_gk_14",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "General Knowledge & Current Affairs",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List I (International Organisation) with List II (Headquarters):\\nList I:\\n(A) `International Court of Justice (ICJ)`\\n(B) `UNESCO`\\n(C) `World Health Organization (WHO)`\\n(D) `International Monetary Fund (IMF)`\\n\\nList II:\\n(I) Paris, France\\n(II) Washington, D.C., USA\\n(III) The Hague, Netherlands\\n(IV) Geneva, Switzerland",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "ICJ is the only principal UN organ located outside New York (Peace Palace, The Hague).",
+    "explanation": "ICJ is headquartered at The Hague (A-III); UNESCO is in Paris (B-I); WHO is in Geneva (C-IV); and IMF is in Washington, D.C. (D-II).",
+    "source": "PYQ-Pattern (CUET-UG General Test — International Organisations)"
+  },
+  {
+    "id": "cuet_gt_lr_14",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: Six friends $A, B, C, D, E,$ and $F$ sit around a circular table facing the centre. $A$ sits second to the left of $D$. $C$ sits to the immediate right of $D$. $B$ sits directly between $A$ and $E$. Who sits directly opposite $D$, and who sits to the immediate left of $D$?",
+    "options": [
+      "$B$ is opposite $D$, and $F$ is to the immediate left of $D$",
+      "$E$ is opposite $D$, and $F$ is to the immediate left of $D$",
+      "$B$ is opposite $D$, and $E$ is to the immediate left of $D$",
+      "$F$ is opposite $D$, and $C$ is to the immediate left of $D$"
+    ],
+    "correctIndex": 0,
+    "hint": "Place $D$ at seat 1, move 2 steps clockwise for $A$ (seat 3), 1 step counter-clockwise for $C$ (seat 6), and fit $B$ between $A$ and $E$.",
+    "explanation": "Numbering seats $1$ to $6$ clockwise (facing centre): place $D$ at $1$. Second left of $D$ is $3$ ($A$); immediate right of $D$ is $6$ ($C$). For $B$ to sit between $A(3)$ and $E$, we must have $B = 4$ and $E = 5$, leaving $F = 2$. Thus $B(4)$ is opposite $D(1)$, and $F(2)$ is to the immediate left of $D$.",
+    "source": "PYQ-Pattern (CUET-UG General Test — Circular Seating Arrangement)"
+  },
+  {
+    "id": "cuet_gt_na_14",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): If the radius of a circle is increased by $20\\%$, its area increases by $44\\%$.\\nReason (R): The area of a circle is $A = \\pi r^2$, so multiplying $r$ by $1.20$ multiplies $A$ by $(1.20)^2 = 1.44$, corresponding to a $44\\%$ increase.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Check $(1.2)^2 - 1 = 0.44 = 44\\%$.",
+    "explanation": "Because area scales as the square of radius ($A \\propto r^2$), a $20\\%$ increase in $r$ increases $A$ by $20 + 20 + \\frac{20 \\times 20}{100} = 44\\%$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CUET-UG General Test — Mensuration & Percentages)"
+  },
+  {
+    "id": "cuet_gt_qr_14",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements on ratios and proportion:\\nStatement I: If $A : B = 3 : 4$ and $B : C = 6 : 5$, then $A : B : C = 9 : 12 : 10$.\\nStatement II: If $12$ workers can build a wall in $15\\text{ days}$, then $18$ workers working at the same rate will build the same wall in $10\\text{ days}$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Match $B$ to $\\text{LCM}(4, 6) = 12$ in Statement I, and apply inverse proportion $M_1 D_1 = M_2 D_2$ in Statement II.",
+    "explanation": "Both statements are true. Scaling $3:4$ by $3$ gives $9:12$ and $6:5$ by $2$ gives $12:10$, so $A:B:C = 9:12:10$. Likewise, $12 \\times 15 = 180$ worker-days divided by $18$ workers gives $10\\text{ days}$.",
+    "source": "PYQ-Pattern (CUET-UG General Test — Quantitative Reasoning)"
+  },
+  {
+    "id": "jee_chem_as_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Taking the mass of an $\\alpha$-particle as $m_\\alpha = 4m_p$ and its charge as $q_\\alpha = 2q_p$, calculate the ratio of the de Broglie wavelength of a proton to that of an $\\alpha$-particle ($\\lambda_p / \\lambda_\\alpha$) when (i) both are accelerated from rest through the same potential difference $V$, and (ii) both possess the same kinetic energy $K$, respectively.",
+    "options": [
+      "$2\\sqrt{2}$ and $2$",
+      "$2$ and $2\\sqrt{2}$",
+      "$\\sqrt{2}$ and $2$",
+      "$4$ and $2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lambda = \\frac{h}{\\sqrt{2mqV}}$ for (i) and $\\lambda = \\frac{h}{\\sqrt{2mK}}$ for (ii).",
+    "explanation": "At equal accelerating potential $V$, $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$. At equal kinetic energy $K$, $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha}{m_p}} = \\sqrt{4} = 2$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Atomic Structure)"
+  },
+  {
+    "id": "jee_chem_bpc_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In Dumas' method for estimation of nitrogen, $0.30\\text{ g}$ of an organic compound gave $50\\text{ mL}$ of nitrogen gas collected over water at $300\\text{ K}$ and $715\\text{ mm Hg}$ total pressure. If the aqueous tension at $300\\text{ K}$ is $15\\text{ mm Hg}$, calculate the percentage of nitrogen in the compound.",
+    "options": [
+      "$17.46\\%$",
+      "$14.20\\%$",
+      "$21.80\\%$",
+      "$11.64\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract aqueous tension ($P_1 = 715 - 15 = 700\\text{ mm Hg}$), convert $V_1$ to STP ($V_2 = \\frac{700 \\times 50 \\times 273}{300 \\times 760}$), and compute $\\%\\text{N} = \\frac{28}{22400} \\times \\frac{V_2}{0.30} \\times 100$.",
+    "explanation": "Dry $\\text{N}_2$ pressure $P_1 = 715 - 15 = 700\\text{ mm Hg}$. Volume at STP: $V_2 = \\frac{700 \\times 50 \\times 273}{300 \\times 760} = 41.91\\text{ mL}$. Thus $\\%\\text{N} = \\frac{28 \\times 41.91 \\times 100}{22400 \\times 0.30} \\approx 17.46\\%$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Quantitative Organic Analysis)"
+  },
+  {
+    "id": "jee_chem_cb_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Diatomic Molecule) with List II (MOT Bond Order & Magnetic Behaviour):\\nList I:\\n(A) $\\text{B}_2$ ($10\\text{ e}^-$)\\n(B) $\\text{C}_2$ ($12\\text{ e}^-$)\\n(C) $\\text{O}_2$ ($16\\text{ e}^-$)\\n(D) $\\text{N}_2$ ($14\\text{ e}^-$)\\n\\nList II:\\n(I) Bond order $= 2$, diamagnetic\\n(II) Bond order $= 3$, diamagnetic\\n(III) Bond order $= 1$, paramagnetic\\n(IV) Bond order $= 2$, paramagnetic",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember $s\\text{–}p$ mixing puts $\\pi 2p_x, \\pi 2p_y$ below $\\sigma 2p_z$ for $\\text{B}_2, \\text{C}_2, \\text{N}_2$.",
+    "explanation": "$\\text{B}_2$ has $\\pi 2p_x^1 \\pi 2p_y^1$ (BO $= 1$, paramagnetic, A-III); $\\text{C}_2$ has $\\pi 2p_x^2 \\pi 2p_y^2$ (BO $= 2$, diamagnetic, B-I); $\\text{O}_2$ has $\\pi^* 2p_x^1 \\pi^* 2p_y^1$ (BO $= 2$, paramagnetic, C-IV); and $\\text{N}_2$ has BO $= 3$, diamagnetic (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Chemical Bonding)"
+  },
+  {
+    "id": "jee_chem_ck_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "The rate constant of a first-order reaction doubles when the temperature increases from $300\\text{ K}$ to $310\\text{ K}$. Calculate the activation energy $E_a$ of the reaction. (Take $R = 8.314\\text{ J K}^{-1}\\text{ mol}^{-1}$, $\\log_{10} 2 = 0.3010$)",
+    "options": [
+      "$53.6\\text{ kJ mol}^{-1}$",
+      "$26.8\\text{ kJ mol}^{-1}$",
+      "$107.2\\text{ kJ mol}^{-1}$",
+      "$41.5\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\log_{10}\\left(\\frac{k_2}{k_1}\\right) = \\frac{E_a}{2.303 R}\\left(\\frac{T_2 - T_1}{T_1 T_2}\\right)$.",
+    "explanation": "Substituting $\\frac{k_2}{k_1} = 2$, $T_1 = 300\\text{ K}$, $T_2 = 310\\text{ K}$: $0.3010 = \\frac{E_a}{2.303 \\times 8.314}\\left(\\frac{10}{300 \\times 310}\\right) \\implies E_a = 0.3010 \\times 19.147 \\times 9300 \\approx 53{,}600\\text{ J mol}^{-1} = 53.6\\text{ kJ mol}^{-1}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Chemical Kinetics)"
+  },
+  {
+    "id": "jee_chem_cep_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "On a plot of first ionisation enthalpy ($\\Delta_i H_1$) versus atomic number across Period 2 ($\\text{Li}$ to $\\text{Ne}$), two characteristic downward dips occur relative to the preceding element. Which two pairs exhibit these dips, and why?",
+    "options": [
+      "$\\text{B} < \\text{Be}$ (less penetrating $2p$ electron vs filled $2s^2$) and $\\text{O} < \\text{N}$ (inter-electronic repulsion in paired $2p^4$ vs half-filled $2p^3$)",
+      "$\\text{C} < \\text{B}$ and $\\text{F} < \\text{O}$ due to inert pair effect",
+      "$\\text{Be} < \\text{Li}$ and $\\text{N} < \\text{C}$ due to $d$-orbital contraction",
+      "$\\text{Ne} < \\text{F}$ and $\\text{B} < \\text{Be}$ due to metallic bonding"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the valence subshell configurations of $\\text{Be}(2s^2)/\\text{B}(2s^2 2p^1)$ and $\\text{N}(2p^3)/\\text{O}(2p^4)$.",
+    "explanation": "Ionising $\\text{B}$ removes a higher-energy, less-penetrating $2p^1$ electron compared to $\\text{Be}$'s paired $2s^2$ ($\\text{B} < \\text{Be}$). Ionising $\\text{O}$ ($2p^4$) relieves electron-pair repulsion in one $2p$ orbital compared to $\\text{N}$'s stable half-filled $2p^3$ ($\\text{O} < \\text{N}$).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Periodicity)"
+  },
+  {
+    "id": "jee_chem_cc_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A $0.01\\text{ m}$ aqueous solution of the coordination compound $[\\text{Pt}(\\text{NH}_3)_5\\text{Cl}]\\text{Cl}_3$ exhibits a freezing point depression of $\\Delta T_f = 0.0744\\text{ K}$ ($K_f = 1.86\\text{ K kg mol}^{-1}$). Calculate the experimental van 't Hoff factor $i$ and state how many ions are produced per formula unit.",
+    "options": [
+      "$i = 4$; $4$ ions ($[\\text{Pt}(\\text{NH}_3)_5\\text{Cl}]^{3+} + 3\\text{Cl}^-$)",
+      "$i = 3$; $3$ ions ($[\\text{Pt}(\\text{NH}_3)_5\\text{Cl}]^{2+} + 2\\text{Cl}^-$)",
+      "$i = 6$; $6$ ions",
+      "$i = 2$; $2$ ions"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $i = \\frac{\\Delta T_f}{K_f m} = \\frac{0.0744}{1.86 \\times 0.01}$.",
+    "explanation": "From $\\Delta T_f = i\\,K_f\\,m$, $i = \\frac{0.0744}{1.86 \\times 0.01} = 4$. This matches complete dissociation of $[\\text{Pt}(\\text{NH}_3)_5\\text{Cl}]\\text{Cl}_3$ into $1$ complex cation $[\\text{Pt}(\\text{NH}_3)_5\\text{Cl}]^{3+}$ and $3$ chloride ions ($4$ ions total).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Coordination Compounds)"
+  },
+  {
+    "id": "jee_chem_df_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In aqueous solution, $\\text{Ce}^{4+}$ acts as a strong oxidising agent whereas $\\text{Eu}^{2+}$ acts as a strong reducing agent.\\nReason (R): Across the lanthanoids, $+3$ is the most stable oxidation state in water, so $\\text{Ce}^{4+}$ ($4f^0$) readily gains an electron to form $\\text{Ce}^{3+}$, while $\\text{Eu}^{2+}$ ($4f^7$) readily loses an electron to form $\\text{Eu}^{3+}$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $E^\\circ(\\text{Ce}^{4+}/\\text{Ce}^{3+}) = +1.74\\text{ V}$ and the universal stability of $+3$ lanthanoid ions.",
+    "explanation": "Despite the noble-gas $4f^0$ configuration of $\\text{Ce}^{4+}$ and half-filled $4f^7$ of $\\text{Eu}^{2+}$, the $+3$ state is overwhelmingly favoured in aqueous lanthanoid chemistry, making $\\text{Ce}^{4+}$ strongly oxidising and $\\text{Eu}^{2+}$ strongly reducing. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — d- and f-Block Elements)"
+  },
+  {
+    "id": "jee_chem_eq_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given $K_{sp}(\\text{AgCl}) = 1.8 \\times 10^{-10}$ at $298\\text{ K}$, calculate the molar solubility $s$ of $\\text{AgCl}$ in a $0.10\\text{ M}$ aqueous $\\text{NaCl}$ solution.",
+    "options": [
+      "$1.8 \\times 10^{-9}\\text{ mol L}^{-1}$",
+      "$1.34 \\times 10^{-5}\\text{ mol L}^{-1}$",
+      "$1.8 \\times 10^{-11}\\text{ mol L}^{-1}$",
+      "$1.8 \\times 10^{-10}\\text{ mol L}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "By the common ion effect, $[\\text{Cl}^-] = 0.10 + s \\approx 0.10\\text{ M}$.",
+    "explanation": "In $0.10\\text{ M}$ $\\text{NaCl}$, $K_{sp} = [\\text{Ag}^+][\\text{Cl}^-] = s(0.10 + s) \\approx 0.10s$. Hence $s = \\frac{1.8 \\times 10^{-10}}{0.10} = 1.8 \\times 10^{-9}\\text{ mol L}^{-1}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Ionic Equilibrium)"
+  },
+  {
+    "id": "jee_chem_hc_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: An alkene $X$ on reductive ozonolysis ($\\text{O}_3$, followed by $\\text{Zn}/\\text{H}_2\\text{O}$) gives an equimolar mixture of ethanal ($\\text{CH}_3\\text{CHO}$) and propanone ($\\text{CH}_3\\text{COCH}_3$). Identify $X$ and the major product obtained when $X$ reacts with $\\text{HBr}$ in the absence of peroxides.",
+    "options": [
+      "$X$ = $2$-methylbut-$2$-ene; major product = $2$-bromo-$2$-methylbutane",
+      "$X$ = $2$-methylbut-$1$-ene; major product = $1$-bromo-$2$-methylbutane",
+      "$X$ = pent-$2$-ene; major product = $2$-bromopentane",
+      "$X$ = $2$-methylbut-$2$-ene; major product = $2$-bromo-$3$-methylbutane"
+    ],
+    "correctIndex": 0,
+    "hint": "Join the two carbonyl carbons back into a $\\text{C}=\\text{C}$ double bond, then apply Markovnikov's rule.",
+    "explanation": "Removing the oxygen atoms from $\\text{CH}_3\\text{CH}=\\text{O}$ and $\\text{O}=\\text{C}(\\text{CH}_3)_2$ and joining the carbons gives $\\text{CH}_3\\text{CH}=\\text{C}(\\text{CH}_3)_2$ ($2$-methylbut-$2$-ene). Markovnikov addition of $\\text{HBr}$ forms the more stable $3^\\circ$ carbocation at C-2, yielding $2$-bromo-$2$-methylbutane.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Hydrocarbons)"
+  },
+  {
+    "id": "jee_chem_och_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "On the potential-energy reaction coordinate diagram for the $S_N2$ reaction $\\text{CH}_3\\text{Br} + \\text{OH}^- \\rightarrow \\text{CH}_3\\text{OH} + \\text{Br}^-$, how many transition states and intermediates appear, and what is the stereochemical outcome for an optically active secondary alkyl halide?",
+    "options": [
+      "$1$ transition state, $0$ intermediates, and $100\\%$ inversion of configuration (Walden inversion)",
+      "$2$ transition states, $1$ carbocation intermediate, and racemisation",
+      "$1$ transition state, $1$ carbanion intermediate, and retention of configuration",
+      "$2$ transition states, $0$ intermediates, and $100\\%$ retention"
+    ],
+    "correctIndex": 0,
+    "hint": "$S_N2$ is a single-step concerted bimolecular mechanism with backside nucleophilic attack.",
+    "explanation": "An $S_N2$ reaction proceeds through a single concerted pentacoordinate transition state with no intermediate. Backside attack by the nucleophile produces $100\\%$ inversion of configuration.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Haloalkanes)"
+  }
+]

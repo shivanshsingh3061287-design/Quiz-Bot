@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-bio-hp-377-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): During ventricular systole, the atrioventricular (AV) valves close sharply, producing the first heart sound ('lub') and preventing backflow of blood into the atria.\nReason (R): Contraction of the ventricles raises ventricular pressure above atrial pressure, forcing the tricuspid and bicuspid valves shut before ventricular pressure exceeds aortic and pulmonary arterial pressures to open the semilunar valves.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate pressure changes during ventricular systole to the opening and closing of AV and semilunar valves.",
+    "explanation": "As ventricular systole begins, ventricular pressure rises above atrial pressure, snapping the tricuspid and bicuspid (AV) valves shut to prevent regurgitation and generating the first heart sound ('lub'). Further pressure rise opens the semilunar valves. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-mbi-377-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Match List-I (Lac operon component) with List-II (Function):\nList-I:\n(A) $lacZ$ gene\n(B) $lacY$ gene\n(C) $lacA$ gene\n(D) $i$ gene\nList-II:\n(I) Encodes permease, increasing cell permeability to $\\beta$-galactosides\n(II) Synthesizes the repressor protein that binds the operator in the absence of inducer\n(III) Encodes $\\beta$-galactosidase, hydrolysing lactose into galactose and glucose\n(IV) Encodes transacetylase",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three structural genes ($z, y, a$) and the regulator gene ($i$) of the lac operon.",
+    "explanation": "In the lac operon: $lacZ$ codes for $\\beta$-galactosidase (III), $lacY$ codes for permease (I), $lacA$ codes for transacetylase (IV), and the regulator $i$ gene codes for the repressor protein (II). Thus A-III, B-I, C-IV, D-II.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-php-377-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Photosynthetic process/enzyme) with List-II (Site/Characteristic):\nList-I:\n(A) Photolysis of water\n(B) RuBisCO carboxylation in $\\text{C}_4$ plants\n(C) PEPcase carboxylation in $\\text{C}_4$ plants\n(D) Cyclic photophosphorylation\nList-II:\n(I) Mesophyll cells\n(II) Inner side (lumen) of thylakoid membrane\n(III) Involves PSI only; synthesizes ATP without NADPH\n(IV) Bundle sheath cells",
+    "options": [
+      "A-II, B-IV, C-I, D-III",
+      "A-II, B-I, C-IV, D-III",
+      "A-I, B-IV, C-II, D-III",
+      "A-III, B-IV, C-I, D-II"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the spatial separation of PEPcase and RuBisCO in Kranz anatomy and the location of the oxygen-evolving complex.",
+    "explanation": "Water splitting occurs on the inner side of the thylakoid membrane (II). In $\\text{C}_4$ plants, PEPcase acts in mesophyll cells (I) and RuBisCO acts in bundle sheath cells (IV). Cyclic photophosphorylation involves only PSI and produces ATP without NADPH (III).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ppg-377-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "How many $\\text{ATP}$ molecules, $\\text{NADPH} + \\text{H}^+$ molecules, and $\\text{CO}_2$ molecules are respectively required in the Calvin ($\\text{C}_3$) cycle to synthesize $3$ molecules of glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$)?",
+    "options": [
+      "$54\\text{ ATP},\\ 36\\text{ NADPH} + \\text{H}^+,\\ 18\\text{ CO}_2$",
+      "$18\\text{ ATP},\\ 12\\text{ NADPH} + \\text{H}^+,\\ 6\\text{ CO}_2$",
+      "$36\\text{ ATP},\\ 54\\text{ NADPH} + \\text{H}^+,\\ 18\\text{ CO}_2$",
+      "$54\\text{ ATP},\\ 24\\text{ NADPH} + \\text{H}^+,\\ 12\\text{ CO}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "One glucose molecule requires $6\\text{ CO}_2$, $18\\text{ ATP}$, and $12\\text{ NADPH} + \\text{H}^+$. Multiply by $3$.",
+    "explanation": "In the Calvin cycle, fixing $1\\text{ CO}_2$ consumes $3\\text{ ATP}$ and $2\\text{ NADPH} + \\text{H}^+$. Synthesizing $1$ glucose ($6$ carbons) requires $6\\text{ CO}_2$, $18\\text{ ATP}$, and $12\\text{ NADPH} + \\text{H}^+$. Therefore, $3$ glucose molecules require $18\\text{ CO}_2$, $54\\text{ ATP}$, and $36\\text{ NADPH} + \\text{H}^+$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-rep-377-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): In angiosperms, the endosperm is typically triploid ($3n$) and its development precedes embryo development.\nReason (R): The primary endosperm nucleus (PEN) is formed by triple fusion of one haploid male gamete with two haploid polar nuclei, and prior endosperm formation provides assured nutrition to the developing embryo.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect triple fusion ($n + 2n = 3n$) with the nutritive role of endosperm for the zygote.",
+    "explanation": "Triple fusion combines one haploid male gamete ($n$) with two haploid polar nuclei ($n + n$) to form the triploid PEN ($3n$). Endosperm develops before the zygote divides so that assured nutrition is available for the growing embryo. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-soap-377-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: In a dicot stem, vascular bundles are conjoint, open, and arranged in a ring with endarch protoxylem, whereas in a monocot stem they are conjoint, closed, and scattered.\nStatement-II: In frog (*Rana tigrina*), the heart is three-chambered (two atria and one ventricle), covered by a pericardium, and receives venous blood through a triangular structure called the sinus venosus.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify stem vascular bundle arrangement (open vs closed) and frog heart anatomy.",
+    "explanation": "Dicot stems have cambium (open) vascular bundles arranged in a ring with endarch protoxylem, while monocot stems lack cambium (closed) and have scattered bundles (Statement-I is true). The frog heart has two atria, one ventricle, a pericardium, and a sinus venosus joining the right atrium (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-bpc-377-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): Sucrose is a non-reducing sugar and gives a negative test with Fehling's solution and Tollens' reagent.\nReason (R): In sucrose, the glycosidic linkage is formed between $\\text{C}1$ of $\\alpha$-D-glucose and $\\text{C}2$ of $\\beta$-D-fructose, leaving no free hemiacetal or hemiketal reducing group.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check which anomeric carbons participate in the glycosidic bond of sucrose.",
+    "explanation": "Because both anomeric carbons ($\\text{C}1$ of $\\alpha$-D-glucose and $\\text{C}2$ of $\\beta$-D-fructose) are locked in the glycosidic linkage, sucrose cannot open to a free aldehyde or $\\alpha$-hydroxy ketone group and is therefore non-reducing. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cb-377-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: $\\text{SF}_4$ has a see-saw shape with $sp^3d$ hybridization and one lone pair on sulfur occupying an equatorial position.\nStatement-II: According to Molecular Orbital Theory, $\\text{O}_2$ is paramagnetic with two unpaired electrons in $\\pi^*_{2p}$ antibonding orbitals and a bond order of $2$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply VSEPR theory to $\\text{SF}_4$ ($4$ bond pairs + $1$ lone pair) and MOT configuration to $\\text{O}_2$ ($16$ electrons).",
+    "explanation": "In $\\text{SF}_4$, sulfur has $5$ electron pairs ($4$ bp + $1$ lp), giving $sp^3d$ hybridization with the lone pair at an equatorial position to minimize repulsion, resulting in a see-saw geometry (Statement-I is true). In MOT, $\\text{O}_2$ has $(\\pi^*_{2p_x})^1(\\pi^*_{2p_y})^1$, making it paramagnetic with bond order $\\frac{10 - 6}{2} = 2$ (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ck-377-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Reaction type/order) with List-II (Characteristic):\nList-I:\n(A) Zero-order reaction\n(B) First-order reaction\n(C) Second-order reaction\n(D) Pseudo-first-order reaction\nList-II:\n(I) Unit of $k$ is $\\text{s}^{-1}$; $t_{1/2}$ is independent of initial concentration\n(II) Acid-catalysed hydrolysis of ethyl acetate in excess water\n(III) Unit of $k$ is $\\text{mol L}^{-1}\\text{ s}^{-1}$; $t_{1/2} \\propto [R]_0$\n(IV) Unit of $k$ is $\\text{L mol}^{-1}\\text{ s}^{-1}$; $t_{1/2} \\propto \\frac{1}{[R]_0}$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the general unit formula $(\\text{mol L}^{-1})^{1 - n}\\text{ s}^{-1}$ for order $n$ and $t_{1/2} \\propto [R]_0^{1 - n}$.",
+    "explanation": "For $n = 0$, $k$ has units $\\text{mol L}^{-1}\\text{ s}^{-1}$ and $t_{1/2} \\propto [R]_0$ (III). For $n = 1$, $k$ has units $\\text{s}^{-1}$ and $t_{1/2}$ is independent of $[R]_0$ (I). For $n = 2$, $k$ has units $\\text{L mol}^{-1}\\text{ s}^{-1}$ and $t_{1/2} \\propto [R]_0^{-1}$ (IV). Ester hydrolysis in excess water is pseudo-first order (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ct-377-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: For an isothermal reversible expansion of $n$ moles of an ideal gas from volume $V_1$ to $V_2$ at temperature $T$, $\\Delta U = 0$ and $q = -w = nRT \\ln\\left(\\frac{V_2}{V_1}\\right)$.\nStatement-II: A process with $\\Delta H < 0$ and $\\Delta S > 0$ is spontaneous at all temperatures.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\Delta U = q + w$ for an isothermal ideal gas and $\\Delta G = \\Delta H - T\\Delta S$ for spontaneity.",
+    "explanation": "For an ideal gas in an isothermal process, $\\Delta U = 0$, so $q = -w = nRT\\ln(V_2/V_1)$ (Statement-I is true). When $\\Delta H < 0$ and $\\Delta S > 0$, $\\Delta G = \\Delta H - T\\Delta S$ is always negative for all $T > 0$, so the process is spontaneous at every temperature (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cc-377-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Case Study: Consider the complex ion $[\\text{Co}(\\text{NH}_3)_6]^{3+}$ (atomic number of $\\text{Co} = 27$), in which $\\text{NH}_3$ acts as a strong-field ligand. What are the hybridization of $\\text{Co}^{3+}$, the geometry, and the spin-only magnetic moment of this complex?",
+    "options": [
+      "$d^2sp^3$, octahedral, $0\\text{ BM}$ (diamagnetic)",
+      "$sp^3d^2$, octahedral, $4.90\\text{ BM}$ (paramagnetic)",
+      "$d^2sp^3$, tetrahedral, $0\\text{ BM}$ (diamagnetic)",
+      "$sp^3d^2$, octahedral, $0\\text{ BM}$ (diamagnetic)"
+    ],
+    "correctIndex": 0,
+    "hint": "$\\text{Co}^{3+}$ has a $3d^6$ configuration; strong-field $\\text{NH}_3$ pairs all six electrons in the $t_{2g}$ orbitals.",
+    "explanation": "$\\text{Co}^{3+}$ has electronic configuration $[\\text{Ar}]3d^6$. Under the strong ligand field of $\\text{NH}_3$, all six $3d$ electrons pair up ($t_{2g}^6 e_g^0$), freeing two inner $3d$ orbitals for $d^2sp^3$ hybridization. The complex is octahedral with zero unpaired electrons ($\\mu = 0\\text{ BM}$, diamagnetic).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-hon-377-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement-I: In aqueous solution, the basicity order of methyl-substituted amines is $(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$.\nStatement-II: Gabriel phthalimide synthesis is used to prepare pure primary aliphatic amines, but cannot be used to prepare aniline because aryl halides do not undergo nucleophilic substitution with potassium phthalimide under ordinary conditions.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the combined inductive, solvation, and steric effects for methylamines in water and the scope of Gabriel synthesis.",
+    "explanation": "In aqueous medium, the interplay of $+I$, solvation, and steric effects gives the basicity order $(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$ (Statement-I is true). Gabriel phthalimide synthesis fails for arylamines like aniline because $\\text{C}-\\text{X}$ in aryl halides resists nucleophilic substitution (Statement-II is true).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ocph-377-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): Addition of $\\text{HBr}$ to propene in the presence of benzoyl peroxide gives $1$-bromopropane as the major product.\nReason (R): In the presence of peroxide, the reaction follows a free-radical mechanism in which the $\\text{Br}^\\bullet$ radical adds to the terminal carbon of propene to generate the more stable secondary carbon free radical intermediate.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Kharasch (peroxide) effect for $\\text{HBr}$ addition to unsymmetrical alkenes.",
+    "explanation": "Under peroxide conditions, $\\text{Br}^\\bullet$ adds to the less substituted $\\text{C}1$ of propene so that the unpaired electron resides on $\\text{C}2$, forming the more stable $2^\\circ$ free radical, which abstracts $\\text{H}^\\bullet$ from $\\text{HBr}$ to give $1$-bromopropane. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-pdf-377-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Lanthanoid contraction is the steady decrease in atomic and ionic radii from $\\text{La}^{3+}$ to $\\text{Lu}^{3+}$ due to poor shielding by $4f$ electrons. Which pair of transition elements exhibits nearly identical atomic radii as a direct consequence of lanthanoid contraction?",
+    "options": [
+      "$\\text{Zr}$ and $\\text{Hf}$",
+      "$\\text{Ti}$ and $\\text{Zr}$",
+      "$\\text{Fe}$ and $\\text{Co}$",
+      "$\\text{Sc}$ and $\\text{Y}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Look for a $4d$–$5d$ pair in the same group occurring immediately after the lanthanoids.",
+    "explanation": "Because the $4f$ subshell is filled before the $5d$ elements ($\\text{Hf}$ onwards), lanthanoid contraction causes $4d$ and $5d$ elements of the same group—most famously $\\text{Zr}$ ($160\\text{ pm}$) and $\\text{Hf}$ ($159\\text{ pm}$)—to have almost identical atomic radii.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-rre-377-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "Case Study: A Daniell cell is represented as $\\text{Zn}(s) \\mid \\text{Zn}^{2+}(0.1\\text{ M}) \\parallel \\text{Cu}^{2+}(0.1\\text{ M}) \\mid \\text{Cu}(s)$ at $298\\text{ K}$. Given $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$, $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0.34\\text{ V}$, and $F = 96500\\text{ C mol}^{-1}$, what are the cell EMF ($E_{\\text{cell}}$) and the standard Gibbs free energy change ($\\Delta G^\\circ$)?",
+    "options": [
+      "$1.10\\text{ V}$ and $-212.3\\text{ kJ mol}^{-1}$",
+      "$1.04\\text{ V}$ and $-212.3\\text{ kJ mol}^{-1}$",
+      "$1.10\\text{ V}$ and $-106.15\\text{ kJ mol}^{-1}$",
+      "$0.42\\text{ V}$ and $-81.06\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}}$, check $Q = \\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}$, and use $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}$.",
+    "explanation": "Here $E^\\circ_{\\text{cell}} = 0.34 - (-0.76) = 1.10\\text{ V}$. Since $[\\text{Zn}^{2+}] = [\\text{Cu}^{2+}] = 0.1\\text{ M}$, $Q = 1$ and $\\log Q = 0$, so $E_{\\text{cell}} = E^\\circ_{\\text{cell}} = 1.10\\text{ V}$. With $n = 2$, $\\Delta G^\\circ = -2 \\times 96500 \\times 1.10 = -212{,}300\\text{ J mol}^{-1} = -212.3\\text{ kJ mol}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

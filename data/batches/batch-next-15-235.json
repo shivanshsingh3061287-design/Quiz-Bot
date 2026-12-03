@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_gt_nadi_11",
+    "exam": "CUET-UG",
+    "classLevel": 12,
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "A student scores $72, 84, 90, 78$, and $86$ marks in five subjects. What is the average (arithmetic mean) score?",
+    "options": [
+      "$80$",
+      "$82$",
+      "$84$",
+      "$85$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add all five scores and divide by $5$.",
+    "explanation": "Total marks $= 72 + 84 + 90 + 78 + 86 = 410$. Average $= \\frac{410}{5} = 82$.",
+    "source": "CUET-UG General Test — Numerical Ability & Data Interpretation"
+  },
+  {
+    "id": "cuet_gt_qr_11",
+    "exam": "CUET-UG",
+    "classLevel": 12,
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If a train travels $180\\text{ km}$ in $3\\text{ hours}$ at a uniform speed, how much time will it take to cover $300\\text{ km}$ at the same speed?",
+    "options": [
+      "$4\\text{ hours}$",
+      "$4.5\\text{ hours}$",
+      "$5\\text{ hours}$",
+      "$6\\text{ hours}$"
+    ],
+    "correctIndex": 2,
+    "hint": "First calculate the speed $= \\frac{\\text{Distance}}{\\text{Time}}$, then find time $= \\frac{300}{\\text{Speed}}$.",
+    "explanation": "Speed $= \\frac{180\\text{ km}}{3\\text{ h}} = 60\\text{ km/h}$. Time to cover $300\\text{ km} = \\frac{300}{60} = 5\\text{ hours}$.",
+    "source": "CUET-UG General Test — Quantitative Reasoning"
+  },
+  {
+    "id": "jeem_chem_as_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the total number of orbitals associated with the principal quantum number $n = 3$?",
+    "options": [
+      "$3$",
+      "$6$",
+      "$9$",
+      "$18$"
+    ],
+    "correctIndex": 2,
+    "hint": "The total number of orbitals in the $n$-th shell is $n^2$.",
+    "explanation": "For $n = 3$, there is one $3s$ orbital, three $3p$ orbitals, and five $3d$ orbitals, giving $1 + 3 + 5 = 9$ orbitals ($n^2 = 3^2 = 9$).",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 2 (Structure of Atom)"
+  },
+  {
+    "id": "jeem_chem_bpc_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which reagent gives a brick-red precipitate of cuprous oxide ($\\text{Cu}_2\\text{O}$) when heated with a reducing sugar such as glucose?",
+    "options": [
+      "Fehling's solution",
+      "Nessler's reagent",
+      "Lucas reagent",
+      "Hinsberg's reagent"
+    ],
+    "correctIndex": 0,
+    "hint": "This alkaline $\\text{Cu}^{2+}$ complex solution is reduced to $\\text{Cu}_2\\text{O}$ by aldehydes and reducing sugars.",
+    "explanation": "Glucose reduces $\\text{Cu}^{2+}$ ions in Fehling's solution to $\\text{Cu}_2\\text{O}$, forming a characteristic brick-red precipitate.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 10 (Biomolecules) & Practical Chemistry"
+  },
+  {
+    "id": "jeem_chem_cb_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "According to VSEPR theory, what is the molecular geometry of $\\text{SF}_6$?",
+    "options": [
+      "Trigonal bipyramidal",
+      "Square planar",
+      "Octahedral",
+      "Tetrahedral"
+    ],
+    "correctIndex": 2,
+    "hint": "Sulfur has $6$ bond pairs and $0$ lone pairs around it ($sp^3d^2$ hybridisation).",
+    "explanation": "In $\\text{SF}_6$, the central sulfur atom has $6$ bond pairs and no lone pairs, resulting in a symmetrical octahedral geometry.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 4 (Chemical Bonding and Molecular Structure)"
+  },
+  {
+    "id": "jeem_chem_ck_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "For a first-order reaction, how does the half-life ($t_{1/2}$) depend on the initial concentration $[R]_0$ of the reactant?",
+    "options": [
+      "Directly proportional to $[R]_0$",
+      "Inversely proportional to $[R]_0$",
+      "Independent of $[R]_0$",
+      "Directly proportional to $[R]_0^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the formula $t_{1/2} = \\frac{0.693}{k}$ for a first-order reaction.",
+    "explanation": "For a first-order reaction, $t_{1/2} = \\frac{\\ln 2}{k} \\approx \\frac{0.693}{k}$, which is a constant independent of the initial reactant concentration $[R]_0$.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 3 (Chemical Kinetics)"
+  },
+  {
+    "id": "jeem_chem_cep_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which element in the modern periodic table has the highest electronegativity on the Pauling scale?",
+    "options": [
+      "Oxygen ($\\text{O}$)",
+      "Chlorine ($\\text{Cl}$)",
+      "Fluorine ($\\text{F}$)",
+      "Nitrogen ($\\text{N}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Electronegativity increases across a period and decreases down a group.",
+    "explanation": "Fluorine ($\\text{F}$) is the most electronegative element in the periodic table, with a Pauling electronegativity value of $4.0$.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 3 (Classification of Elements and Periodicity in Properties)"
+  },
+  {
+    "id": "jeem_chem_cc_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the oxidation state of nickel ($\\text{Ni}$) in the complex $\\text{Ni(CO)}_4$?",
+    "options": [
+      "$0$",
+      "$+2$",
+      "$+4$",
+      "$-2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Carbon monoxide ($\\text{CO}$) is a neutral ligand with zero charge.",
+    "explanation": "Since $\\text{CO}$ is a neutral ligand and the complex $\\text{Ni(CO)}_4$ is electrically neutral, $x + 4(0) = 0 \\implies x = 0$.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 5 (Coordination Compounds)"
+  },
+  {
+    "id": "jeem_chem_df_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "What is the spin-only magnetic moment ($\\mu$) of a $\\text{Fe}^{2+}$ ($Z = 26$) ion in aqueous solution?",
+    "options": [
+      "$1.73\\text{ BM}$",
+      "$2.83\\text{ BM}$",
+      "$4.90\\text{ BM}$",
+      "$5.92\\text{ BM}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the number of unpaired electrons $n$ in $\\text{Fe}^{2+}$ ($[\\text{Ar}]\\,3d^6$) and use $\\mu = \\sqrt{n(n+2)}\\text{ BM}$.",
+    "explanation": "$\\text{Fe}^{2+}$ has configuration $[\\text{Ar}]\\,3d^6$, which contains $n = 4$ unpaired electrons. Thus $\\mu = \\sqrt{4(4+2)} = \\sqrt{24} \\approx 4.90\\text{ BM}$.",
+    "source": "NCERT Class 12 Chemistry, Part I, Ch. 4 (The d- and f-Block Elements)"
+  },
+  {
+    "id": "jeem_chem_eq_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the $\\text{pH}$ of a $0.001\\text{ M}$ aqueous solution of $\\text{HCl}$ at $298\\text{ K}$ (assuming complete dissociation)?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$11$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\text{pH} = -\\log_{10}[\\text{H}^+]$ with $[\\text{H}^+] = 10^{-3}\\text{ M}$.",
+    "explanation": "Since $\\text{HCl}$ is a strong acid, $[\\text{H}^+] = 0.001\\text{ M} = 10^{-3}\\text{ M}$, so $\\text{pH} = -\\log_{10}(10^{-3}) = 3$.",
+    "source": "NCERT Class 11 Chemistry, Part I, Ch. 6 (Equilibrium)"
+  },
+  {
+    "id": "jeem_chem_hc_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the major product formed when propene ($\\text{CH}_3-\\text{CH}=\\text{CH}_2$) reacts with $\\text{HBr}$ in the absence of peroxides?",
+    "options": [
+      "1-Bromopropane",
+      "2-Bromopropane",
+      "1,2-Dibromopropane",
+      "Propyne"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Markovnikov's rule: the negative part ($\\text{Br}^-$) adds to the carbon of the double bond having fewer hydrogen atoms.",
+    "explanation": "In the absence of peroxides, addition of $\\text{HBr}$ to propene follows Markovnikov's rule via the more stable secondary carbocation, yielding 2-bromopropane as the major product.",
+    "source": "NCERT Class 11 Chemistry, Part II, Ch. 9 (Hydrocarbons)"
+  },
+  {
+    "id": "jeem_chem_hal_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which substitution mechanism is predominantly followed in the reaction of methyl bromide ($\\text{CH}_3\\text{Br}$) with aqueous $\\text{KOH}$?",
+    "options": [
+      "$S_N1$",
+      "$S_N2$",
+      "$E1$",
+      "Free radical substitution"
+    ],
+    "correctIndex": 1,
+    "hint": "Methyl halides have minimal steric hindrance and form an unstable methyl carbocation.",
+    "explanation": "Methyl bromide ($\\text{CH}_3\\text{Br}$) reacts with $\\text{OH}^-$ via a single-step bimolecular nucleophilic substitution ($S_N2$) mechanism with inversion of configuration.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 6 (Haloalkanes and Haloarenes)"
+  },
+  {
+    "id": "jeem_chem_on_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which reagent is used in Hinsberg's test to distinguish among primary, secondary, and tertiary amines?",
+    "options": [
+      "Tollens' reagent",
+      "Benzenesulphonyl chloride ($\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$)",
+      "Lucas reagent",
+      "Fehling's reagent"
+    ],
+    "correctIndex": 1,
+    "hint": "Primary amines form an alkali-soluble sulphonamide, secondary amines form an alkali-insoluble sulphonamide, and tertiary amines do not react.",
+    "explanation": "Benzenesulphonyl chloride ($\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$), known as Hinsberg's reagent, distinguishes $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines based on the reactivity and solubility of the resulting sulphonamides in aqueous $\\text{KOH}$.",
+    "source": "NCERT Class 12 Chemistry, Part II, Ch. 9 (Amines)"
+  },
+  {
+    "id": "jeem_chem_pblock_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 40,
+    "question": "What is the hybridisation of the central xenon atom in $\\text{XeF}_4$?",
+    "options": [
+      "$sp^3$",
+      "$sp^3d$",
+      "$sp^3d^2$",
+      "$dsp^2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Xenon in $\\text{XeF}_4$ has $4$ bond pairs and $2$ lone pairs (steric number $6$).",
+    "explanation": "In $\\text{XeF}_4$, xenon has $4$ bonding electron pairs and $2$ lone pairs (total $6$ electron pairs), corresponding to $sp^3d^2$ hybridisation and a square planar molecular shape.",
+    "source": "NCERT Class 12 Chemistry (p-Block Elements — Group 18)"
+  },
+  {
+    "id": "jeem_chem_pboc_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 40,
+    "question": "In Lassaigne's test for nitrogen in an organic compound, the Prussian blue colour formed on boiling the sodium fusion extract with $\\text{FeSO}_4$ and acidifying with concentrated $\\text{H}_2\\text{SO}_4$ is due to:",
+    "options": [
+      "$\\text{Fe}_4[\\text{Fe(CN)}_6]_3$",
+      "$\\text{Na}_4[\\text{Fe(CN)}_6]$",
+      "$\\text{Fe(SCN)}_3$",
+      "$\\text{Fe(OH)}_3$"
+    ],
+    "correctIndex": 0,
+    "hint": "It is iron(III) hexacyanoferrate(II), also called ferric ferrocyanide.",
+    "explanation": "Sodium cyanide from the fusion extract reacts with $\\text{FeSO}_4$ to form sodium hexacyanoferrate(II), which upon oxidation and reaction with $\\text{Fe}^{3+}$ forms Prussian blue, $\\text{Fe}_4[\\text{Fe(CN)}_6]_3$.",
+    "source": "NCERT Class 11 Chemistry, Part II, Ch. 8 (Organic Chemistry — Some Basic Principles and Techniques)"
+  }
+]

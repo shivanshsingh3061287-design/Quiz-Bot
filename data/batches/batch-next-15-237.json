@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_math_srf_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If a finite set $A$ has $4$ elements, how many subsets does $A$ have?",
+    "options": [
+      "$4$",
+      "$8$",
+      "$15$",
+      "$16$"
+    ],
+    "correctIndex": 3,
+    "hint": "A set with $n$ elements has $2^n$ subsets (including the empty set and the set itself).",
+    "explanation": "The number of elements in the power set of $A$ is $2^n = 2^4 = 16$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 1 (Sets)"
+  },
+  {
+    "id": "jeem_math_sp_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the variance of the first five natural numbers $1, 2, 3, 4, 5$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$2.5$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the mean $\\bar{x} = 3$, then compute $\\sigma^2 = \\frac{1}{5}\\sum_{i=1}^5 (x_i - \\bar{x})^2$.",
+    "explanation": "The mean is $\\bar{x} = \\frac{1+2+3+4+5}{5} = 3$. The variance is $\\sigma^2 = \\frac{(1-3)^2 + (2-3)^2 + (3-3)^2 + (4-3)^2 + (5-3)^2}{5} = \\frac{4 + 1 + 0 + 1 + 4}{5} = 2$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 13 (Statistics)"
+  },
+  {
+    "id": "jeem_math_3dg_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the perpendicular distance of the point $P(3, 4, 5)$ from the $z$-axis?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$\\sqrt{34}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The foot of the perpendicular from $(x, y, z)$ on the $z$-axis is $(0, 0, z)$.",
+    "explanation": "The foot of the perpendicular from $P(3, 4, 5)$ to the $z$-axis is $(0, 0, 5)$. Thus the distance is $\\sqrt{(3-0)^2 + (4-0)^2 + (5-5)^2} = \\sqrt{9 + 16} = 5$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 11 (Introduction to Three Dimensional Geometry)"
+  },
+  {
+    "id": "jeem_math_trig_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the maximum value of $3\\sin\\theta + 4\\cos\\theta$ for $\\theta \\in \\mathbb{R}$?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$7$",
+      "$25$"
+    ],
+    "correctIndex": 1,
+    "hint": "The maximum value of $a\\sin\\theta + b\\cos\\theta$ is $\\sqrt{a^2 + b^2}$.",
+    "explanation": "For any real $\\theta$, $a\\sin\\theta + b\\cos\\theta$ lies in $[-\\sqrt{a^2+b^2}, \\sqrt{a^2+b^2}]$. With $a = 3$ and $b = 4$, the maximum value is $\\sqrt{3^2 + 4^2} = 5$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 3 (Trigonometric Functions)"
+  },
+  {
+    "id": "jeem_math_vec_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If $\\vec{a} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$ and $\\vec{b} = \\hat{i} + 2\\hat{j} - \\hat{k}$, what is the scalar (dot) product $\\vec{a}\\cdot\\vec{b}$?",
+    "options": [
+      "$-2$",
+      "$0$",
+      "$2$",
+      "$4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply corresponding components and add: $a_x b_x + a_y b_y + a_z b_z$.",
+    "explanation": "$\\vec{a}\\cdot\\vec{b} = (2)(1) + (-1)(2) + (2)(-1) = 2 - 2 - 2 = -2$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 10 (Vector Algebra)"
+  },
+  {
+    "id": "jeem_phy_ce_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Three resistors, each of resistance $6\\text{ }\\Omega$, are connected in parallel. What is their equivalent resistance?",
+    "options": [
+      "$2\\text{ }\\Omega$",
+      "$3\\text{ }\\Omega$",
+      "$6\\text{ }\\Omega$",
+      "$18\\text{ }\\Omega$"
+    ],
+    "correctIndex": 0,
+    "hint": "For $n$ identical resistors of resistance $R$ in parallel, $R_{\\text{eq}} = \\frac{R}{n}$.",
+    "explanation": "$\\frac{1}{R_{\\text{eq}}} = \\frac{1}{6} + \\frac{1}{6} + \\frac{1}{6} = \\frac{3}{6} = \\frac{1}{2}$, so $R_{\\text{eq}} = 2\\text{ }\\Omega$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 3 (Current Electricity)"
+  },
+  {
+    "id": "jeem_phy_dnan_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In Einstein's photoelectric equation $K_{\\max} = h\\nu - \\phi_0$, what does $\\phi_0$ represent?",
+    "options": [
+      "Planck's constant",
+      "Threshold frequency",
+      "Work function of the metal",
+      "Stopping potential"
+    ],
+    "correctIndex": 2,
+    "hint": "It is the minimum energy required by an electron to just escape from the metal surface.",
+    "explanation": "In $K_{\\max} = h\\nu - \\phi_0$, $\\phi_0 = h\\nu_0$ is the work function of the photosensitive metal.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 11 (Dual Nature of Radiation and Matter)"
+  },
+  {
+    "id": "jeem_phy_emw_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the speed $c$ of electromagnetic waves in vacuum in terms of free-space permeability $\\mu_0$ and permittivity $\\varepsilon_0$?",
+    "options": [
+      "$c = \\sqrt{\\mu_0 \\varepsilon_0}$",
+      "$c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$",
+      "$c = \\frac{1}{\\mu_0 \\varepsilon_0}$",
+      "$c = \\sqrt{\\frac{\\mu_0}{\\varepsilon_0}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Maxwell showed that $c \\approx 3 \\times 10^8\\text{ m/s}$ is determined by $\\mu_0$ and $\\varepsilon_0$.",
+    "explanation": "From Maxwell's equations, the speed of electromagnetic waves in vacuum is $c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 8 (Electromagnetic Waves)"
+  },
+  {
+    "id": "jeem_phy_edes_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the Boolean expression for the output $Y$ of a two-input NAND gate with inputs $A$ and $B$?",
+    "options": [
+      "$Y = A + B$",
+      "$Y = A \\cdot B$",
+      "$Y = \\overline{A \\cdot B}$",
+      "$Y = \\overline{A + B}$"
+    ],
+    "correctIndex": 2,
+    "hint": "A NAND gate is an AND gate followed by a NOT gate.",
+    "explanation": "A NAND gate outputs the complement of the AND operation, represented by the Boolean expression $Y = \\overline{A \\cdot B}$.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 14 (Semiconductor Electronics)"
+  },
+  {
+    "id": "jeem_phy_elec_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the magnitude of the electric field inside a uniformly charged thin spherical shell of radius $R$ at a distance $r < R$ from its centre?",
+    "options": [
+      "$0$",
+      "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R^2}$",
+      "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}$",
+      "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Gauss's law to a concentric spherical Gaussian surface of radius $r < R$.",
+    "explanation": "A Gaussian sphere of radius $r < R$ encloses zero charge ($q_{\\text{enc}} = 0$). By Gauss's law and spherical symmetry, the electric field everywhere inside the shell is $0$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 1 (Electric Charges and Fields)"
+  },
+  {
+    "id": "jeem_phy_emiac_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the root-mean-square (rms) value of a sinusoidal alternating current $I = I_0\\sin(\\omega t)$?",
+    "options": [
+      "$\\frac{I_0}{2}$",
+      "$\\frac{I_0}{\\sqrt{2}}$",
+      "$\\sqrt{2}I_0$",
+      "$\\frac{2I_0}{\\pi}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The average of $\\sin^2(\\omega t)$ over one complete cycle is $\\frac{1}{2}$.",
+    "explanation": "Since $\\langle \\sin^2(\\omega t)\\rangle = \\frac{1}{2}$, we have $I_{\\text{rms}} = \\sqrt{\\langle I^2\\rangle} = \\frac{I_0}{\\sqrt{2}}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 7 (Alternating Current)"
+  },
+  {
+    "id": "jeem_phy_kin_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "A ball is projected vertically upwards with an initial speed of $20\\text{ m/s}$ (take $g = 10\\text{ m/s}^2$). What is the maximum height reached by the ball?",
+    "options": [
+      "$10\\text{ m}$",
+      "$20\\text{ m}$",
+      "$40\\text{ m}$",
+      "$200\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v^2 = u^2 - 2gH$ with final velocity $v = 0$ at the highest point.",
+    "explanation": "At maximum height $H$, $v = 0$, so $0 = u^2 - 2gH \\implies H = \\frac{u^2}{2g} = \\frac{20^2}{2 \\times 10} = \\frac{400}{20} = 20\\text{ m}$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 2 (Motion in a Straight Line)"
+  },
+  {
+    "id": "jeem_phy_mem_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the magnitude of the magnetic field at the centre of a circular coil of $1$ turn and radius $R$ carrying a steady current $I$?",
+    "options": [
+      "$\\frac{\\mu_0 I}{2\\pi R}$",
+      "$\\frac{\\mu_0 I}{2R}$",
+      "$\\frac{\\mu_0 I}{4\\pi R}$",
+      "$\\frac{\\mu_0 I}{R}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the Biot-Savart law around the entire circular loop of circumference $2\\pi R$.",
+    "explanation": "By the Biot-Savart law, the magnetic field at the centre of a circular current loop of radius $R$ is $B = \\frac{\\mu_0 I}{2R}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 4 (Moving Charges and Magnetism)"
+  },
+  {
+    "id": "jeem_phy_opt_11",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which wave phenomenon of light is primarily responsible for the bright colours observed in a thin soap bubble?",
+    "options": [
+      "Polarisation",
+      "Interference",
+      "Photoelectric effect",
+      "Total internal reflection"
+    ],
+    "correctIndex": 1,
+    "hint": "Light waves reflected from the outer and inner surfaces of the thin film superpose.",
+    "explanation": "Light reflected from the front and back surfaces of a thin soap film undergoes constructive and destructive interference depending on wavelength and thickness, producing vivid colours.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 10 (Wave Optics)"
+  },
+  {
+    "id": "jeem_phy_ow_11",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the time period $T$ of a simple pendulum of length $L$ executing small oscillations in a gravitational field $g$?",
+    "options": [
+      "$T = 2\\pi\\sqrt{\\frac{g}{L}}$",
+      "$T = 2\\pi\\sqrt{\\frac{L}{g}}$",
+      "$T = \\frac{1}{2\\pi}\\sqrt{\\frac{g}{L}}$",
+      "$T = 2\\pi\\frac{L}{g}$"
+    ],
+    "correctIndex": 1,
+    "hint": "A longer pendulum takes more time to complete one oscillation, so $T \\propto \\sqrt{L}$.",
+    "explanation": "For small angular displacements, a simple pendulum executes SHM with time period $T = 2\\pi\\sqrt{\\frac{L}{g}}$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 13 (Oscillations)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_math_sl_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the equation of a straight line passing through the origin $(0, 0)$ with slope $m$?",
+    "options": [
+      "$y = mx + 1$",
+      "$y = mx$",
+      "$x = m$",
+      "$y = m$"
+    ],
+    "correctIndex": 1,
+    "hint": "Substitute $(x_1, y_1) = (0, 0)$ into the point-slope form $y - y_1 = m(x - x_1)$.",
+    "explanation": "Using the point-slope form $y - 0 = m(x - 0)$ gives $y = mx$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 9 (Straight Lines)"
+  },
+  {
+    "id": "cbse11_math_tf_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the range of the real-valued function $f(x) = \\sin x$ for $x \\in \\mathbb{R}$?",
+    "options": [
+      "$(-1, 1)$",
+      "$[-1, 1]$",
+      "$[0, 1]$",
+      "$(-\\infty, \\infty)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall that $-1 \\le \\sin x \\le 1$ for all real $x$, and both $-1$ and $1$ are attained.",
+    "explanation": "The sine function takes all values from $-1$ to $1$ inclusive, so its range is the closed interval $[-1, 1]$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 3 (Trigonometric Functions)"
+  },
+  {
+    "id": "cbse11_phy_grav_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of the universal gravitational constant $G$?",
+    "options": [
+      "$\\text{N}\\cdot\\text{m}\\cdot\\text{kg}^{-1}$",
+      "$\\text{N}\\cdot\\text{m}^2\\cdot\\text{kg}^{-2}$",
+      "$\\text{N}\\cdot\\text{m}^{-2}\\cdot\\text{kg}^{2}$",
+      "$\\text{m}\\cdot\\text{s}^{-2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Rearrange $F = G\\frac{m_1 m_2}{r^2}$ to get $G = \\frac{F r^2}{m_1 m_2}$.",
+    "explanation": "From $G = \\frac{F r^2}{m_1 m_2}$, the SI unit of $G$ is $\\frac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2} = \\text{N}\\cdot\\text{m}^2\\cdot\\text{kg}^{-2}$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 7 (Gravitation)"
+  },
+  {
+    "id": "cbse11_phy_kt_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "For a given ideal gas, how does the root-mean-square speed ($v_{\\text{rms}}$) of its molecules depend on the absolute temperature $T$?",
+    "options": [
+      "$v_{\\text{rms}} \\propto T$",
+      "$v_{\\text{rms}} \\propto \\sqrt{T}$",
+      "$v_{\\text{rms}} \\propto T^2$",
+      "$v_{\\text{rms}} \\propto \\frac{1}{\\sqrt{T}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$.",
+    "explanation": "From $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$, for a gas of fixed molar mass $M$, $v_{\\text{rms}}$ is directly proportional to $\\sqrt{T}$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 12 (Kinetic Theory)"
+  },
+  {
+    "id": "cbse11_phy_lom_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the limiting (maximum) value of static friction $f_s^{\\max}$ between two dry surfaces in contact with coefficient of static friction $\\mu_s$ and normal reaction $N$?",
+    "options": [
+      "$f_s^{\\max} = \\frac{\\mu_s}{N}$",
+      "$f_s^{\\max} = \\mu_s N$",
+      "$f_s^{\\max} = \\mu_s N^2$",
+      "$f_s^{\\max} = \\frac{N}{\\mu_s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Limiting static friction is directly proportional to the normal force $N$.",
+    "explanation": "The maximum (limiting) value of static friction is given by $f_s^{\\max} = \\mu_s N$, where $\\mu_s$ is the coefficient of static friction.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 4 (Laws of Motion)"
+  },
+  {
+    "id": "cbse11_phy_mpf_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of pressure?",
+    "options": [
+      "Newton ($\\text{N}$)",
+      "Joule ($\\text{J}$)",
+      "Pascal ($\\text{Pa}$)",
+      "Watt ($\\text{W}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "$1\\text{ unit} = 1\\text{ N/m}^2$, named after Blaise Pascal.",
+    "explanation": "The SI unit of pressure ($P = \\frac{F}{A}$) is the **pascal** ($\\text{Pa}$), where $1\\text{ Pa} = 1\\text{ N/m}^2$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 9 (Mechanical Properties of Fluids)"
+  },
+  {
+    "id": "cbse11_phy_mps_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Within the elastic limit, what is the ratio of lateral strain to longitudinal strain in a stretched wire called?",
+    "options": [
+      "Young's modulus",
+      "Bulk modulus",
+      "Shear modulus",
+      "Poisson's ratio"
+    ],
+    "correctIndex": 3,
+    "hint": "It is a dimensionless number denoted by $\\sigma$ (or $\\nu$), named after Siméon Denis Poisson.",
+    "explanation": "**Poisson's ratio** is defined as the ratio of lateral strain to longitudinal strain within the elastic limit.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 8 (Mechanical Properties of Solids)"
+  },
+  {
+    "id": "cbse11_phy_mp_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Two vectors $\\vec{A}$ and $\\vec{B}$ of magnitudes $A$ and $B$ act at right angles ($90^\\circ$) to each other. What is the magnitude of their resultant vector $\\vec{R} = \\vec{A} + \\vec{B}$?",
+    "options": [
+      "$A + B$",
+      "$|A - B|$",
+      "$\\sqrt{A^2 + B^2}$",
+      "$\\sqrt{A^2 + B^2 + AB}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$ with $\\theta = 90^\\circ$.",
+    "explanation": "Since $\\cos 90^\\circ = 0$, the magnitude of the resultant of two perpendicular vectors is $R = \\sqrt{A^2 + B^2}$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 3 (Motion in a Plane)"
+  },
+  {
+    "id": "cbse11_phy_msl_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 15,
+    "question": "If an object moves along a straight line with constant (uniform) velocity, what is its acceleration?",
+    "options": [
+      "Constant and positive",
+      "Constant and negative",
+      "Zero",
+      "Increasing linearly with time"
+    ],
+    "correctIndex": 2,
+    "hint": "Acceleration is the rate of change of velocity ($a = \\frac{dv}{dt}$).",
+    "explanation": "When velocity is constant, $\\Delta v = 0$, so acceleration $a = \\frac{\\Delta v}{\\Delta t} = 0$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 2 (Motion in a Straight Line)"
+  },
+  {
+    "id": "cbse11_phy_osc_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 15,
+    "question": "How is the frequency $\\nu$ of a periodic oscillation related to its time period $T$?",
+    "options": [
+      "$\\nu = T$",
+      "$\\nu = \\frac{1}{T}$",
+      "$\\nu = 2\\pi T$",
+      "$\\nu = T^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Frequency is the number of oscillations completed per second.",
+    "explanation": "Frequency $\\nu$ is the reciprocal of the time period $T$: $\\nu = \\frac{1}{T}$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 13 (Oscillations)"
+  },
+  {
+    "id": "cbse11_phy_sprm_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the SI unit of moment of inertia ($I$)?",
+    "options": [
+      "$\\text{kg}\\cdot\\text{m}$",
+      "$\\text{kg}\\cdot\\text{m}^2$",
+      "$\\text{kg}\\cdot\\text{m}^{-2}$",
+      "$\\text{N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Moment of inertia is defined as $I = \\sum m_i r_i^2$.",
+    "explanation": "From $I = \\sum m_i r_i^2$, the SI unit of moment of inertia is $\\text{kg}\\cdot\\text{m}^2$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 6 (System of Particles and Rotational Motion)"
+  },
+  {
+    "id": "cbse11_phy_tpm_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 15,
+    "question": "Which mode of heat transfer does **not** require any material medium and can travel through a vacuum?",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Advection"
+    ],
+    "correctIndex": 2,
+    "hint": "Energy from the Sun reaches Earth through the vacuum of space via this mechanism.",
+    "explanation": "**Radiation** transfers heat in the form of electromagnetic waves and requires no intervening material medium.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 10 (Thermal Properties of Matter)"
+  },
+  {
+    "id": "cbse11_phy_thermo_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 15,
+    "question": "In an **isochoric** thermodynamic process, which macroscopic variable of the system remains constant?",
+    "options": [
+      "Pressure ($P$)",
+      "Volume ($V$)",
+      "Temperature ($T$)",
+      "Entropy ($S$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Because $\\Delta V = 0$, no $P\\Delta V$ work is done in an isochoric process.",
+    "explanation": "An **isochoric** process is one in which the volume ($V$) of the system remains constant ($\\Delta V = 0$).",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 11 (Thermodynamics)"
+  },
+  {
+    "id": "cbse11_phy_um_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 15,
+    "question": "Which SI base unit is used to measure the 'amount of substance'?",
+    "options": [
+      "Kilogram ($\\text{kg}$)",
+      "Candela ($\\text{cd}$)",
+      "Mole ($\\text{mol}$)",
+      "Kelvin ($\\text{K}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "One unit contains $6.022 \\times 10^{23}$ elementary entities.",
+    "explanation": "The SI base unit for the amount of substance is the **mole** ($\\text{mol}$).",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 1 (Units and Measurements)"
+  },
+  {
+    "id": "cbse11_phy_waves_13",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of wave frequency?",
+    "options": [
+      "Metre ($\\text{m}$)",
+      "Second ($\\text{s}$)",
+      "Hertz ($\\text{Hz}$)",
+      "Radian ($\\text{rad}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "$1\\text{ unit} = 1\\text{ cycle per second} = 1\\text{ s}^{-1}$, named after Heinrich Hertz.",
+    "explanation": "The SI unit of frequency is the **hertz** ($\\text{Hz}$), equal to $1\\text{ s}^{-1}$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 14 (Waves)"
+  }
+]

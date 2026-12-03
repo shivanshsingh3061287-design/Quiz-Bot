@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc-gi-sc-357-01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the number series $3, 7, 15, 31, 63, ?$:\nStatement-I: The missing next term in the series is $127$.\nStatement-II: Each term after the first follows the rule $a_{n+1} = 2a_n + 1$ (equivalently, adding consecutive powers of $2$: $+4, +8, +16, +32, +64$).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the differences between consecutive terms: $7-3=4$, $15-7=8$, $31-15=16$, $63-31=32$.",
+    "explanation": "Following $a_{n+1} = 2a_n + 1$: $2(3)+1 = 7$, $2(7)+1 = 15$, $2(15)+1 = 31$, $2(31)+1 = 63$, and $2(63)+1 = 127$. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-svd-357-02",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: In a class of $60$ students, $35$ play Cricket, $28$ play Football, and $10$ play neither Cricket nor Football. How many students play **both** Cricket and Football, and how many play **only** Cricket?",
+    "options": [
+      "13 play both; 22 play only Cricket",
+      "10 play both; 25 play only Cricket",
+      "15 play both; 20 play only Cricket",
+      "13 play both; 15 play only Cricket"
+    ],
+    "correctIndex": 0,
+    "hint": "First find $|C \\cup F| = 60 - 10 = 50$, then use $|C \\cap F| = |C| + |F| - |C \\cup F|$.",
+    "explanation": "- Students playing at least one sport $= 60 - 10 = 50$.\n- Students playing both $= 35 + 28 - 50 = 13$.\n- Students playing only Cricket $= 35 - 13 = 22$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-as-357-03",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Given $x + \\frac{1}{x} = 4$, match the algebraic expressions in List I with their exact values in List II:\n\nList I:\n(P) $x^2 + \\frac{1}{x^2}$\n(Q) $x^3 + \\frac{1}{x^3}$\n(R) $\\left(x - \\frac{1}{x}\\right)^2$\n(S) $x^4 + \\frac{1}{x^4}$\n\nList II:\n(1) $12$\n(2) $194$\n(3) $14$\n(4) $52$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-4, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $x^2 + \\frac{1}{x^2} = k^2 - 2$, $x^3 + \\frac{1}{x^3} = k^3 - 3k$, and $\\left(x - \\frac{1}{x}\\right)^2 = k^2 - 4$ with $k = 4$.",
+    "explanation": "- (P) $x^2 + \\frac{1}{x^2} = 4^2 - 2 = 14$ $\\rightarrow$ (3).\n- (Q) $x^3 + \\frac{1}{x^3} = 4^3 - 3(4) = 64 - 12 = 52$ $\\rightarrow$ (4).\n- (R) $\\left(x - \\frac{1}{x}\\right)^2 = 4^2 - 4 = 12$ $\\rightarrow$ (1).\n- (S) $x^4 + \\frac{1}{x^4} = 14^2 - 2 = 194$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-di-357-04",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In a pie chart representing a total annual expenditure of ₹$72{,}00{,}000$, a sector with a central angle of $75^\\circ$ corresponds to an expenditure of ₹$15{,}00{,}000$.\nReason (R): A sector of central angle $\\theta^\\circ$ represents $\\frac{\\theta}{360^\\circ}$ of the total value, so $\\frac{75}{360} \\times 72{,}00{,}000 = ₹15{,}00{,}000$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Note that $\\frac{72{,}00{,}000}{360} = 20{,}000$ per degree.",
+    "explanation": "Each degree of the pie chart represents $\\frac{72{,}00{,}000}{360} = ₹20{,}000$. Thus $75^\\circ$ corresponds to $75 \\times 20{,}000 = ₹15{,}00{,}000$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-gm-357-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a circle of radius $13\\text{ cm}$:\nStatement-I: A chord of length $24\\text{ cm}$ is at a perpendicular distance of $5\\text{ cm}$ from the centre of the circle.\nStatement-II: The perpendicular from the centre bisects the chord into two $12\\text{ cm}$ segments, forming a right triangle with hypotenuse $13\\text{ cm}$ and distance $\\sqrt{13^2 - 12^2} = 5\\text{ cm}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the $(5, 12, 13)$ Pythagorean triple.",
+    "explanation": "Half of the $24\\text{ cm}$ chord is $12\\text{ cm}$. By Pythagoras' theorem on the right triangle formed by the radius ($13\\text{ cm}$), half-chord ($12\\text{ cm}$), and perpendicular distance $d$: $d = \\sqrt{13^2 - 12^2} = \\sqrt{169 - 144} = 5\\text{ cm}$. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-nss-357-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: What is the unit digit of the product $(247)^{43} \\times (562)^{38}$?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the cyclicity of $4$ for the unit digits $7$ and $2$: find $43 \\bmod 4$ and $38 \\bmod 4$.",
+    "explanation": "- Unit digit of $247^{43}$ equals the unit digit of $7^{43}$. Since $43 = 4(10) + 3$, $7^3 = 343$ ends in $3$.\n- Unit digit of $562^{38}$ equals the unit digit of $2^{38}$. Since $38 = 4(9) + 2$, $2^2 = 4$ ends in $4$.\n- Product unit digit $= 3 \\times 4 = 12$, so the unit digit is $2$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-ppl-357-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A trader sells two watches for ₹$1980$ each. On one watch he gains $10\\%$ and on the other he loses $10\\%$. What is his overall profit or loss percentage in the whole transaction?",
+    "options": [
+      "$1\\%$ loss",
+      "$1\\%$ profit",
+      "No profit, no loss",
+      "$2\\%$ loss"
+    ],
+    "correctIndex": 0,
+    "hint": "When two items have the same selling price with $x\\%$ gain and $x\\%$ loss, the net result is always a loss of $\\left(\\frac{x}{10}\\right)^2\\%$.",
+    "explanation": "- $\\text{CP}_1 = \\frac{1980}{1.1} = ₹1800$ and $\\text{CP}_2 = \\frac{1980}{0.9} = ₹2200$.\n- Total $\\text{CP} = 1800 + 2200 = ₹4000$, while Total $\\text{SP} = 1980 + 1980 = ₹3960$.\n- Overall loss $= \\frac{40}{4000} \\times 100\\% = 1\\%$ loss.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-rmp-357-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding ratios:\nStatement-I: If $A : B = 2 : 3$ and $B : C = 4 : 5$, then $A : B : C = 8 : 12 : 15$.\nStatement-II: To merge the two ratios, scaling them so that the common term $B$ equals $\\text{LCM}(3, 4) = 12$ gives $A : B = 8 : 12$ and $B : C = 12 : 15$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply the first ratio by $4$ and the second ratio by $3$.",
+    "explanation": "Multiplying $2 : 3$ by $4$ gives $8 : 12$, and multiplying $4 : 5$ by $3$ gives $12 : 15$. Since $B$ is now $12$ in both, $A : B : C = 8 : 12 : 15$. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-sci-357-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: A principal sum of ₹$10{,}000$ is invested at $10\\%$ per annum for $2$ years. What is the difference between the Compound Interest (compounded annually) and the Simple Interest over this $2$-year period?",
+    "options": [
+      "₹100",
+      "₹200",
+      "₹110",
+      "₹50"
+    ],
+    "correctIndex": 0,
+    "hint": "For $2$ years, use $\\text{CI} - \\text{SI} = P\\left(\\frac{R}{100}\\right)^2$.",
+    "explanation": "$\\text{CI} - \\text{SI} = 10{,}000 \\times \\left(\\frac{10}{100}\\right)^2 = 10{,}000 \\times 0.01 = ₹100$.\n(Directly: $\\text{CI} = ₹2100$ and $\\text{SI} = ₹2000$, difference $= ₹100$.)",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tw-357-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: If $A$ alone can finish a job in $12$ days and $B$ alone in $18$ days, and they work together for $4$ days before $A$ leaves, then $B$ alone finishes the remaining work in $8$ days.\nStatement-II: Together $A$ and $B$ complete $\\frac{1}{12} + \\frac{1}{18} = \\frac{5}{36}$ of the job per day, finishing $\\frac{5}{9}$ in $4$ days and leaving $\\frac{4}{9}$ for $B$, which takes $\\frac{4/9}{1/18} = 8$ days.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Take total work as $\\text{LCM}(12, 18) = 36$ units ($A = 3$ units/day, $B = 2$ units/day).",
+    "explanation": "Taking total work $= 36$ units: $A$ does $3$ units/day and $B$ does $2$ units/day ($5$ units/day together). In $4$ days they complete $4 \\times 5 = 20$ units, leaving $16$ units. $B$ finishes $16$ units in $16 / 2 = 8$ days. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tsd-357-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the motion problems in List I with their exact numerical answers in List II:\n\nList I:\n(P) Speed of $72\\text{ km/h}$ converted to $\\text{m/s}$\n(Q) Time taken by a $150\\text{ m}$ train at $54\\text{ km/h}$ to cross a pole\n(R) Average speed for equal distances travelled at $40\\text{ km/h}$ and $60\\text{ km/h}$\n(S) Relative speed of two trains moving in opposite directions at $45\\text{ km/h}$ and $35\\text{ km/h}$\n\nList II:\n(1) $48\\text{ km/h}$\n(2) $80\\text{ km/h}$\n(3) $20\\text{ m/s}$\n(4) $10\\text{ s}$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-4, R-2, S-1",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $\\text{km/h}$ by $\\frac{5}{18}$ to get $\\text{m/s}$; use $\\frac{2ab}{a+b}$ for harmonic mean speed.",
+    "explanation": "- (P) $72 \\times \\frac{5}{18} = 20\\text{ m/s}$ $\\rightarrow$ (3).\n- (Q) $54\\text{ km/h} = 15\\text{ m/s}$; time $= 150 / 15 = 10\\text{ s}$ $\\rightarrow$ (4).\n- (R) Average speed $= \\frac{2 \\times 40 \\times 60}{40 + 60} = 48\\text{ km/h}$ $\\rightarrow$ (1).\n- (S) Opposite directions: $45 + 35 = 80\\text{ km/h}$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-th-357-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: From a point on level ground, the angle of elevation of the top of a vertical tower is $30^\\circ$. After walking $20\\text{ m}$ directly towards the base of the tower, the angle of elevation becomes $60^\\circ$. What is the height of the tower?",
+    "options": [
+      "$10\\sqrt{3}\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$10\\text{ m}$",
+      "$15\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $d = h(\\cot 30^\\circ - \\cot 60^\\circ)$ where $d = 20\\text{ m}$.",
+    "explanation": "Let $h$ be the height of the tower. The horizontal distance walked is:\n$20 = h(\\cot 30^\\circ - \\cot 60^\\circ) = h\\left(\\sqrt{3} - \\frac{1}{\\sqrt{3}}\\right) = h\\left(\\frac{2}{\\sqrt{3}}\\right) \\implies h = 10\\sqrt{3}\\text{ m}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-bndi-357-13",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The product of any three consecutive positive integers is always divisible by $6$.\nReason (R): Among any three consecutive integers, at least one is divisible by $2$ and exactly one is divisible by $3$; since $\\gcd(2, 3) = 1$, their product is divisible by $2 \\times 3 = 6$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check divisibility by $2$ and $3$ separately for $n(n+1)(n+2)$.",
+    "explanation": "In any triple of consecutive integers $n, n+1, n+2$, at least one number is even (divisible by $2$) and exactly one is a multiple of $3$. Because $2$ and $3$ are coprime, the product is always divisible by $6$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-clr-357-14",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding UPSC CSAT reading comprehension:\nStatement-I: A valid inference or corollary must follow logically from the facts and reasoning stated in the passage without introducing unsupported external assumptions.\nStatement-II: An underlying \"assumption\" of a passage is an unstated premise that must hold true for the author's conclusion to remain logically valid.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish what follows *from* the passage (inference) from what is *required by* the passage (assumption).",
+    "explanation": "In critical reasoning, an inference is a conclusion logically supported by the given text, whereas an assumption is an implicit, unstated premise necessary for the argument to hold. Both statements are true.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-amac-357-15",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding India's National Emblem:\nStatement-I: The Sarnath Lion Capital of Ashoka—featuring four Asiatic lions standing back-to-back above an abacus carved with a Dharma Chakra, elephant, bull, horse, and lion—forms the basis of India's National Emblem.\nStatement-II: The motto *Satyameva Jayate* inscribed below the abacus in Devanagari script is taken from the *Mundaka Upanishad*.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Mauryan Ashokan pillar at Sarnath and the Upanishadic source of India's national motto.",
+    "explanation": "India's State Emblem is adapted from the Ashokan Lion Capital at Sarnath (adopted on 26 January 1950), and the motto *Satyameva Jayate* (\"Truth alone triumphs\") is a mantra from the *Mundaka Upanishad*. Both statements are true.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  }
+]

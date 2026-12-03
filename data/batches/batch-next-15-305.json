@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_chem_onoc_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "$12.2\\text{ g}$ of benzoic acid ($\\text{C}_6\\text{H}_5\\text{COOH}$, molar mass $122\\text{ g mol}^{-1}$) is esterified with excess ethanol in the presence of concentrated $\\text{H}_2\\text{SO}_4$ to form ethyl benzoate ($\\text{C}_6\\text{H}_5\\text{COOC}_2\\text{H}_5$, molar mass $150\\text{ g mol}^{-1}$) in $80\\%$ yield. Calculate the mass of ethyl benzoate obtained.",
+    "options": [
+      "$12.0\\text{ g}$",
+      "$15.0\\text{ g}$",
+      "$9.6\\text{ g}$",
+      "$10.0\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Moles of benzoic acid $= \\frac{12.2}{122} = 0.10\\text{ mol}$; multiply by $0.80$ yield and molar mass $150\\text{ g mol}^{-1}$.",
+    "explanation": "Moles of benzoic acid $= \\frac{12.2}{122} = 0.10\\text{ mol}$. With $1:1$ stoichiometry and $80\\%$ yield, actual moles of ethyl benzoate $= 0.10 \\times 0.80 = 0.080\\text{ mol}$, giving mass $= 0.080 \\times 150 = 12.0\\text{ g}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Carboxylic Acids)"
+  },
+  {
+    "id": "jee_chem_pb_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding oxidation-state trends in Groups 13 and 14:\\nStatement I: Down Group 13 ($\\text{B}$ to $\\text{Tl}$) and Group 14 ($\\text{C}$ to $\\text{Pb}$), the stability of the lower oxidation state ($+1$ in Group 13 and $+2$ in Group 14) increases due to the inert pair effect.\\nStatement II: Poor shielding of the outer $ns^2$ electrons by intervening $d$ and $f$ electrons increases the effective nuclear charge on the $6s^2$ pair in $\\text{Tl}$ and $\\text{Pb}$, making $\\text{Tl}^+$ more stable than $\\text{Tl}^{3+}$ and $\\text{Pb}^{2+}$ more stable than $\\text{Pb}^{4+}$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why $\\text{TlCl}_3$ and $\\text{PbO}_2$ act as oxidising agents while $\\text{Tl}^+$ and $\\text{Pb}^{2+}$ are stable.",
+    "explanation": "Both statements are true. Poor shielding by $4f^{14} 5d^{10}$ electrons contracts and stabilises the $6s^2$ pair (inert pair effect), favouring $+1$ in $\\text{Tl}$ and $+2$ in $\\text{Pb}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — p-Block Elements)"
+  },
+  {
+    "id": "jee_chem_pboc_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Purification Method) with List II (Example / Application):\\nList I:\\n(A) `Distillation under reduced pressure`\\n(B) `Steam distillation`\\n(C) `Fractional distillation`\\n(D) `Sublimation`\\n\\nList II:\\n(I) Separating $o$-nitrophenol from $p$-nitrophenol\\n(II) Purifying camphor or naphthalene from non-volatile impurities\\n(III) Recovering glycerol from spent-lye in the soap industry\\n(IV) Separating acetone and methanol (close boiling points)",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Glycerol decomposes at its normal boiling point; $o$-nitrophenol is steam-volatile due to intramolecular H-bonding.",
+    "explanation": "Glycerol is purified under reduced pressure (A-III); steam-volatile $o$-nitrophenol separates from $p$-nitrophenol by steam distillation (B-I); close-boiling miscible liquids use fractional distillation (C-IV); and camphor/naphthalene sublime directly (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Purification of Organic Compounds)"
+  },
+  {
+    "id": "jee_chem_re_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case-Based Data: At $298\\text{ K}$, the limiting molar conductivities $\\Lambda_m^\\circ$ (in $\\text{S cm}^2\\text{ mol}^{-1}$) of $\\text{HCl}$, $\\text{NaCl}$, and $\\text{CH}_3\\text{COONa}$ are $426.1$, $126.5$, and $91.0$, respectively. Using Kohlrausch's law, calculate $\\Lambda_m^\\circ$ for acetic acid ($\\text{CH}_3\\text{COOH}$).",
+    "options": [
+      "$390.6\\text{ S cm}^2\\text{ mol}^{-1}$",
+      "$643.6\\text{ S cm}^2\\text{ mol}^{-1}$",
+      "$208.6\\text{ S cm}^2\\text{ mol}^{-1}$",
+      "$461.6\\text{ S cm}^2\\text{ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$\\Lambda_m^\\circ(\\text{CH}_3\\text{COOH}) = \\Lambda_m^\\circ(\\text{CH}_3\\text{COONa}) + \\Lambda_m^\\circ(\\text{HCl}) - \\Lambda_m^\\circ(\\text{NaCl})$.",
+    "explanation": "By Kohlrausch's law of independent migration of ions, $\\Lambda_m^\\circ(\\text{CH}_3\\text{COOH}) = 91.0 + 426.1 - 126.5 = 390.6\\text{ S cm}^2\\text{ mol}^{-1}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Electrochemistry)"
+  },
+  {
+    "id": "jee_chem_sol_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "On a vapour pressure–temperature ($P\\text{–}T$) phase diagram comparing a pure solvent and a dilute solution of a non-volatile solute, why does the solution exhibit both boiling-point elevation ($T_b > T_b^\\circ$) and freezing-point depression ($T_f < T_f^\\circ$)?",
+    "options": [
+      "The non-volatile solute lowers the solvent's vapour pressure curve at every temperature, shifting the $1\\text{ atm}$ boiling intersection right and the frozen-solvent intersection left",
+      "The non-volatile solute raises the solvent's vapour pressure curve above the pure solvent",
+      "The solute increases the vapour pressure of the solid solvent phase",
+      "The solute reacts chemically with the solvent to double its atmospheric pressure"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace where the lowered solution vapour-pressure curve crosses $P = 1\\text{ atm}$ and the solid-solvent curve.",
+    "explanation": "Lowering the vapour pressure curve across all temperatures means a higher temperature is needed to reach $1\\text{ atm}$ (elevating $T_b$), while the solution curve intersects the solid-solvent sublimation curve at a lower temperature (depressing $T_f$).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Solutions)"
+  },
+  {
+    "id": "jee_chem_sbcc_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Calculate the molarity ($M$) of a $20\\%$ (by mass) aqueous $\\text{KI}$ solution having density $1.202\\text{ g mL}^{-1}$. (Molar mass of $\\text{KI} = 166\\text{ g mol}^{-1}$)",
+    "options": [
+      "$1.45\\text{ mol L}^{-1}$",
+      "$1.20\\text{ mol L}^{-1}$",
+      "$1.51\\text{ mol L}^{-1}$",
+      "$2.40\\text{ mol L}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Take $100\\text{ g}$ of solution: $n_{\\text{KI}} = \\frac{20}{166}\\text{ mol}$ and $V = \\frac{100}{1.202}\\text{ mL}$.",
+    "explanation": "In $100\\text{ g}$ of solution, moles of $\\text{KI} = \\frac{20}{166} = 0.1205\\text{ mol}$ and volume $= \\frac{100}{1.202} = 83.195\\text{ mL} = 0.0832\\text{ L}$. Thus molarity $= \\frac{0.1205}{0.0832} \\approx 1.45\\text{ mol L}^{-1}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Some Basic Concepts in Chemistry)"
+  },
+  {
+    "id": "jee_chem_th_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Thermodynamic Process / Criterion) with List II (Governing Equation):\\nList I:\\n(A) `Isothermal reversible expansion of ideal gas`\\n(B) `Free expansion of ideal gas into vacuum`\\n(C) `Spontaneous process at constant T and P`\\n(D) `Adiabatic process`\\n\\nList II:\\n(I) $w = 0$, $q = 0$, $\\Delta U = 0$\\n(II) $q = 0$, $\\Delta U = w$\\n(III) $\\Delta U = 0$, $q = -w = nRT\\ln\\left(\\frac{V_2}{V_1}\\right)$\\n(IV) $\\Delta G < 0$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $\\Delta U = q + w$ for isothermal, free-expansion, and adiabatic conditions.",
+    "explanation": "Isothermal ideal-gas expansion has $\\Delta U = 0, q = -w = nRT\\ln(V_2/V_1)$ (A-III); free expansion against $P_{\\text{ext}} = 0$ has $w = q = \\Delta U = 0$ (B-I); spontaneity at constant $T, P$ requires $\\Delta G < 0$ (C-IV); and adiabatic means $q = 0, \\Delta U = w$ (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Thermodynamics)"
+  },
+  {
+    "id": "jee_math_bt_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Binomial Property for $n \\in \\mathbb{N}$) with List II (Exact Value):\\nList I:\\n(A) $\\binom{n}{0} + \\binom{n}{1} + \\dots + \\binom{n}{n}$\\n(B) $\\binom{n}{0} + \\binom{n}{2} + \\binom{n}{4} + \\dots$\\n(C) Total number of distinct terms in $(a + b + c)^{10}$\\n(D) Position of the middle term in $(x + y)^{12}$\\n\\nList II:\\n(I) $2^{n-1}$\\n(II) $7^{\\text{th}}\\text{ term}$\\n(III) $2^n$\\n(IV) $66$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Number of terms in $(a + b + c)^n$ is $\\binom{n + 2}{2} = \\frac{(n + 1)(n + 2)}{2}$.",
+    "explanation": "Sum of all binomial coefficients is $2^n$ (A-III); sum of even-indexed coefficients is $2^{n-1}$ (B-I); trinomial $(a+b+c)^{10}$ has $\\binom{12}{2} = 66$ terms (C-IV); and $(x+y)^{12}$ has $13$ terms with middle term $\\frac{12}{2} + 1 = 7^{\\text{th}}$ (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Binomial Theorem)"
+  },
+  {
+    "id": "jee_math_cnq_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case-Based Data: If $\\omega$ is a non-real cube root of unity ($\\omega^3 = 1$, $1 + \\omega + \\omega^2 = 0$), evaluate $(1 - \\omega + \\omega^2)^5 + (1 + \\omega - \\omega^2)^5$.",
+    "options": [
+      "$32$",
+      "$-32$",
+      "$64$",
+      "$0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $1 + \\omega^2 = -\\omega$ and $1 + \\omega = -\\omega^2$.",
+    "explanation": "Using $1 + \\omega + \\omega^2 = 0$, we have $(1 - \\omega + \\omega^2)^5 = (-2\\omega)^5 = -32\\omega^2$ and $(1 + \\omega - \\omega^2)^5 = (-2\\omega^2)^5 = -32\\omega$. Their sum is $-32(\\omega^2 + \\omega) = -32(-1) = 32$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Complex Numbers)"
+  },
+  {
+    "id": "jee_math_cg_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the $xy$-plane, a circle is represented by the equation $x^2 + y^2 - 6x + 8y - 11 = 0$. Find its centre and radius.",
+    "options": [
+      "Centre $(3, -4)$, radius $6\\text{ units}$",
+      "Centre $(-3, 4)$, radius $6\\text{ units}$",
+      "Centre $(3, -4)$, radius $\\sqrt{14}\\text{ units}$",
+      "Centre $(6, -8)$, radius $6\\text{ units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare with $x^2 + y^2 + 2gx + 2fy + c = 0$: centre $(-g, -f)$ and $r = \\sqrt{g^2 + f^2 - c}$.",
+    "explanation": "Here $g = -3$, $f = 4$, and $c = -11$. Thus the centre is $(-g, -f) = (3, -4)$ and the radius is $r = \\sqrt{(-3)^2 + 4^2 - (-11)} = \\sqrt{9 + 16 + 11} = \\sqrt{36} = 6\\text{ units}$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Circles)"
+  },
+  {
+    "id": "jee_math_di_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Evaluate the definite integral $I = \\int_0^4 |x - 2|\\,dx$.",
+    "options": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split the integral at $x = 2$: $\\int_0^2 (2 - x)\\,dx + \\int_2^4 (x - 2)\\,dx$.",
+    "explanation": "Since $|x - 2| = 2 - x$ on $[0, 2]$ and $x - 2$ on $[2, 4]$, $I = \\int_0^2 (2 - x)\\,dx + \\int_2^4 (x - 2)\\,dx = 2 + 2 = 4$ (also equal to the area of two right triangles of base $2$ and height $2$).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Definite Integration)"
+  },
+  {
+    "id": "jee_math_de_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): The differential equation $\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + \\sin\\left(\\frac{dy}{dx}\\right) = 0$ has order $2$, while its degree is not defined.\\nReason (R): The order of a differential equation is the order of the highest derivative present ($\\frac{d^2y}{dx^2}$), whereas degree is defined only when the equation is a polynomial in its derivatives; $\\sin\\left(\\frac{dy}{dx}\\right)$ is non-polynomial.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Check whether the equation can be written as a polynomial in all derivatives $y', y''$.",
+    "explanation": "The highest-order derivative is $y''$ (order $2$), but the transcendental term $\\sin(y')$ prevents expressing the equation as a polynomial in derivatives, so degree is undefined. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Differential Equations)"
+  },
+  {
+    "id": "jee_math_ic_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Calculate the area of the bounded region enclosed between the parabola $y = x^2$ and the line $y = x + 2$.",
+    "options": [
+      "$\\frac{9}{2}\\text{ sq. units}$",
+      "$\\frac{7}{2}\\text{ sq. units}$",
+      "$\\frac{9}{4}\\text{ sq. units}$",
+      "$6\\text{ sq. units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find intersection points from $x^2 = x + 2$ ($x = -1, 2$) and integrate $\\int_{-1}^2 (x + 2 - x^2)\\,dx$.",
+    "explanation": "Solving $x^2 - x - 2 = 0$ gives $x = -1$ and $x = 2$. On $[-1, 2]$, $x + 2 \\ge x^2$, so Area $= \\int_{-1}^2 (x + 2 - x^2)\\,dx = \\left[\\frac{x^2}{2} + 2x - \\frac{x^3}{3}\\right]_{-1}^2 = \\frac{10}{3} - \\left(-\\frac{7}{6}\\right) = \\frac{27}{6} = \\frac{9}{2}\\text{ sq. units}$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Area Under Curves)"
+  },
+  {
+    "id": "jee_math_lcd_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): The function $f(x) = \\frac{\\sin 5x}{\\tan 3x}$ ($x \\neq 0$) becomes continuous at $x = 0$ if we define $f(0) = \\frac{5}{3}$.\\nReason (R): Evaluating the limit gives $\\lim_{x \\to 0} \\frac{\\sin 5x}{\\tan 3x} = \\lim_{x \\to 0} \\frac{5\\left(\\frac{\\sin 5x}{5x}\\right)}{3\\left(\\frac{\\tan 3x}{3x}\\right)} = \\frac{5}{3}$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Use the standard limits $\\lim_{\\theta \\to 0}\\frac{\\sin\\theta}{\\theta} = 1$ and $\\lim_{\\theta \\to 0}\\frac{\\tan\\theta}{\\theta} = 1$.",
+    "explanation": "Since $\\lim_{x \\to 0} f(x) = \\frac{5}{3}$, setting $f(0) = \\frac{5}{3}$ satisfies $\\lim_{x \\to 0} f(x) = f(0)$ for continuity. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Limits & Continuity)"
+  },
+  {
+    "id": "jee_math_md_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "For the $2 \\times 2$ matrix $A = \\begin{bmatrix} 2 & 3 \\\\ 1 & 4 \\end{bmatrix}$, find its adjugate $\\text{adj}(A)$ and inverse $A^{-1}$.",
+    "options": [
+      "$\\text{adj}(A) = \\begin{bmatrix} 4 & -3 \\\\ -1 & 2 \\end{bmatrix}$ and $A^{-1} = \\frac{1}{5}\\begin{bmatrix} 4 & -3 \\\\ -1 & 2 \\end{bmatrix}$",
+      "$\\text{adj}(A) = \\begin{bmatrix} 4 & 3 \\\\ 1 & 2 \\end{bmatrix}$ and $A^{-1} = \\frac{1}{5}\\begin{bmatrix} 4 & 3 \\\\ 1 & 2 \\end{bmatrix}$",
+      "$\\text{adj}(A) = \\begin{bmatrix} 2 & -3 \\\\ -1 & 4 \\end{bmatrix}$ and $A^{-1} = \\frac{1}{5}\\begin{bmatrix} 2 & -3 \\\\ -1 & 4 \\end{bmatrix}$",
+      "$\\text{adj}(A) = \\begin{bmatrix} 4 & -1 \\\\ -3 & 2 \\end{bmatrix}$ and $A^{-1} = \\frac{1}{11}\\begin{bmatrix} 4 & -1 \\\\ -3 & 2 \\end{bmatrix}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For $\\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$, swap $a, d$ and negate $b, c$ to get $\\text{adj}(A)$, then divide by $ad - bc$.",
+    "explanation": "Here $|A| = 2(4) - 3(1) = 5 \\neq 0$, and $\\text{adj}(A) = \\begin{bmatrix} 4 & -3 \\\\ -1 & 2 \\end{bmatrix}$, so $A^{-1} = \\frac{1}{5}\\begin{bmatrix} 4 & -3 \\\\ -1 & 2 \\end{bmatrix}$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Matrices & Determinants)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_chem_akc_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "An aromatic compound $A$ ($\\text{C}_8\\text{H}_8\\text{O}$) gives an orange-red precipitate with $2,4$-DNP reagent and a yellow precipitate on warming with $\\text{I}_2$ and $\\text{NaOH}$, forming the sodium salt of an acid $B$ which on acidification yields benzoic acid. If $12.0\\text{ g}$ of $A$ undergoes complete iodoform reaction with $100\\%$ yield, calculate the masses of iodoform ($\\text{CHI}_3$) and benzoic acid ($\\text{C}_6\\text{H}_5\\text{COOH}$) obtained. (Atomic masses: $\\text{C} = 12$, $\\text{H} = 1$, $\\text{O} = 16$, $\\text{I} = 127$)",
+    "options": [
+      "$19.7\\text{ g}$ of $\\text{CHI}_3$ and $12.2\\text{ g}$ of benzoic acid",
+      "$39.4\\text{ g}$ of $\\text{CHI}_3$ and $12.2\\text{ g}$ of benzoic acid",
+      "$39.4\\text{ g}$ of $\\text{CHI}_3$ and $6.1\\text{ g}$ of benzoic acid",
+      "$78.8\\text{ g}$ of $\\text{CHI}_3$ and $24.4\\text{ g}$ of benzoic acid"
+    ],
+    "correctIndex": 1,
+    "hint": "Identify $A$ as acetophenone ($\\text{C}_6\\text{H}_5\\text{COCH}_3$, molar mass $120\\text{ g mol}^{-1}$) and use $1:1$ stoichiometry for both $\\text{CHI}_3$ and $\\text{C}_6\\text{H}_5\\text{COOH}$.",
+    "explanation": "Compound $A$ ($\\text{C}_8\\text{H}_8\\text{O}$) is acetophenone ($\\text{C}_6\\text{H}_5\\text{COCH}_3$), molar mass $= 120\\text{ g mol}^{-1}$. Moles of $A = \\frac{12.0}{120} = 0.10\\text{ mol}$. In the iodoform reaction, $1\\text{ mol}$ of acetophenone produces $1\\text{ mol}$ of $\\text{CHI}_3$ (molar mass $= 12 + 1 + 3 \\times 127 = 394\\text{ g mol}^{-1}$) and $1\\text{ mol}$ of sodium benzoate, which on acidification gives $1\\text{ mol}$ of benzoic acid (molar mass $= 122\\text{ g mol}^{-1}$). Thus, mass of $\\text{CHI}_3 = 0.10 \\times 394 = 39.4\\text{ g}$ and mass of benzoic acid $= 0.10 \\times 122 = 12.2\\text{ g}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Chemistry — Aldehydes, Ketones and Carboxylic Acids)"
+  },
+  {
+    "id": "cbse12_chem_ami_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Aniline cannot be prepared by the Gabriel phthalimide synthesis.\\nReason (R): Aryl halides do not undergo nucleophilic substitution with the potassium salt of phthalimide under mild conditions.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why the $\\text{C}-\\text{X}$ bond in haloarenes resists $S_N2$ attack by the phthalimide anion.",
+    "explanation": "Gabriel phthalimide synthesis is used to prepare primary aliphatic amines via $S_N2$ attack of the phthalimide anion on an alkyl halide. Aryl halides do not undergo nucleophilic substitution with potassium phthalimide because the $\\text{C}-\\text{X}$ bond has partial double-bond character due to resonance and the $sp^2$ carbon resists backside attack. Hence both (A) and (R) are true, and (R) correctly explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Chemistry — Amines)"
+  },
+  {
+    "id": "cbse12_chem_bio_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\\nStatement I: Sucrose is a non-reducing sugar because it does not reduce Tollens' or Fehling's reagent.\\nStatement II: In sucrose, the glycosidic linkage is formed between $\\text{C}1$ of $\\alpha$-D-glucose and $\\text{C}2$ of $\\beta$-D-fructose, leaving no free hemiacetal or hemiketal group.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Check which anomeric carbons are involved in the glycosidic bond of sucrose.",
+    "explanation": "Both statements are true. In sucrose, the reducing groups of both glucose ($\\text{C}1$ aldehyde/hemiacetal) and fructose ($\\text{C}2$ ketone/hemiketal) are involved in forming the glycosidic linkage ($\\alpha$-D-glucose-$\\text{C}1$ to $\\beta$-D-fructose-$\\text{C}2$). Because neither ring can open to expose a free carbonyl group, sucrose is a non-reducing sugar.",
+    "source": "PYQ-Pattern (CBSE Class 12 Chemistry — Biomolecules)"
+  },
+  {
+    "id": "cbse12_chem_ck_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List I (Kinetic Parameter) with List II (Expression/Unit):\\nList I:\\n(A) Half-life ($t_{1/2}$) of a zero-order reaction\\n(B) Slope of $\\ln[R]$ vs $t$ for a first-order reaction\\n(C) Unit of rate constant for a second-order reaction\\n(D) Slope of $\\ln k$ vs $\\frac{1}{T}$ in the Arrhenius plot\\n\\nList II:\\n(I) $-k$\\n(II) $-\\frac{E_a}{R}$\\n(III) $\\frac{[R]_0}{2k}$\\n(IV) $\\text{L mol}^{-1}\\text{ s}^{-1}$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(IV), (B)-(I), (C)-(III), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $[R] = [R]_0 - kt$ for zero order and $\\ln k = \\ln A - \\frac{E_a}{RT}$ for Arrhenius.",
+    "explanation": "For a zero-order reaction, $t_{1/2} = \\frac{[R]_0}{2k}$ (A-III). For a first-order reaction, $\\ln[R] = \\ln[R]_0 - kt$, so the slope of $\\ln[R]$ vs $t$ is $-k$ (B-I). For a second-order reaction, $k = \\frac{\\text{rate}}{[R]^2}$ has units $\\text{L mol}^{-1}\\text{ s}^{-1}$ (C-IV). From $\\ln k = \\ln A - \\frac{E_a}{R}\\left(\\frac{1}{T}\\right)$, the slope of $\\ln k$ vs $\\frac{1}{T}$ is $-\\frac{E_a}{R}$ (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 12 Chemistry — Chemical Kinetics)"
+  },
+  {
+    "id": "cbse12_chem_cc_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case-Based Data: A student compares two octahedral complexes of $\\text{Co}^{3+}$ ($3d^6$): Complex $X$ ($[\\text{CoF}_6]^{3-}$) with crystal field splitting energy $\\Delta_o < P$, and Complex $Y$ ($[\\text{Co}(\\text{NH}_3)_6]^{3+}$) with $\\Delta_o > P$ (where $P$ is the pairing energy). Based on this data, what are the hybridisation and spin-only magnetic moment ($\\mu$) of $X$ and $Y$, respectively?",
+    "options": [
+      "$sp^3d^2$, $4.90\\text{ BM}$ and $d^2sp^3$, $0\\text{ BM}$",
+      "$d^2sp^3$, $0\\text{ BM}$ and $sp^3d^2$, $4.90\\text{ BM}$",
+      "$sp^3d^2$, $5.92\\text{ BM}$ and $d^2sp^3$, $1.73\\text{ BM}$",
+      "$d^2sp^3$, $2.83\\text{ BM}$ and $sp^3d^2$, $0\\text{ BM}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\mu = \\sqrt{n(n+2)}\\text{ BM}$ after finding the number of unpaired electrons $n$ in $t_{2g}$ and $e_g$ orbitals.",
+    "explanation": "$\\text{Co}^{3+}$ has a $3d^6$ configuration. In $[\\text{CoF}_6]^{3-}$ ($\\Delta_o < P$, weak-field ligand), the configuration is $t_{2g}^4 e_g^2$ with $n = 4$ unpaired electrons, outer-orbital $sp^3d^2$ hybridisation, and $\\mu = \\sqrt{4(4+2)} = \\sqrt{24} \\approx 4.90\\text{ BM}$. In $[\\text{Co}(\\text{NH}_3)_6]^{3+}$ ($\\Delta_o > P$, strong-field ligand), all six electrons pair up in $t_{2g}^6 e_g^0$ ($n = 0$), giving inner-orbital $d^2sp^3$ hybridisation and $\\mu = 0\\text{ BM}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Chemistry — Coordination Compounds)"
+  },
+  {
+    "id": "cbse12_chem_elec_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "In a graph of molar conductivity ($\\Lambda_m$) plotted against $\\sqrt{c}$ at $298\\text{ K}$, curve $A$ is a straight line with a small negative slope that extrapolates cleanly to $\\Lambda_m^\\circ$ at $\\sqrt{c} \\to 0$, whereas curve $B$ rises steeply at very low concentrations and cannot be linearly extrapolated to $\\sqrt{c} = 0$. Which pair of electrolytes and principle best explains this graph?",
+    "options": [
+      "$A = \\text{KCl}$ (strong electrolyte, Debye-Hückel-Onsager equation); $B = \\text{CH}_3\\text{COOH}$ (weak electrolyte, $\\Lambda_m^\\circ$ found via Kohlrausch's law)",
+      "$A = \\text{CH}_3\\text{COOH}$ (weak electrolyte); $B = \\text{KCl}$ (strong electrolyte, $\\Lambda_m^\\circ$ found via Faraday's law)",
+      "$A = \\text{NH}_4\\text{OH}$ (strong electrolyte); $B = \\text{NaCl}$ (weak electrolyte, $\\Lambda_m^\\circ$ found via Nernst equation)",
+      "$A = \\text{KCl}$ (strong electrolyte); $B = \\text{NaCl}$ (weak electrolyte, $\\Lambda_m^\\circ$ found via Raoult's law)"
+    ],
+    "correctIndex": 0,
+    "hint": "Strong electrolytes are completely ionised at all concentrations, whereas weak electrolytes show a sharp increase in degree of dissociation $\\alpha$ upon dilution.",
+    "explanation": "Strong electrolytes like $\\text{KCl}$ obey $\\Lambda_m = \\Lambda_m^\\circ - A\\sqrt{c}$, yielding a linear plot against $\\sqrt{c}$ whose $y$-intercept is $\\Lambda_m^\\circ$. Weak electrolytes like $\\text{CH}_3\\text{COOH}$ undergo a sharp increase in degree of dissociation ($\\alpha$) at high dilution, causing a steep non-linear rise in $\\Lambda_m$; hence their $\\Lambda_m^\\circ$ is determined indirectly using Kohlrausch's law of independent migration of ions.",
+    "source": "PYQ-Pattern (CBSE Class 12 Chemistry — Electrochemistry)"
+  },
+  {
+    "id": "cbse12_chem_hh_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "$2$-Bromobutane ($27.4\\text{ g}$) is heated with alcoholic $\\text{KOH}$ to undergo $\\beta$-elimination, yielding a mixture of but-2-ene (major product $P$) and but-1-ene (minor product $Q$). If the overall conversion of $2$-bromobutane is $80\\%$ and $P$ accounts for $80\\%$ of the alkene mixture formed, calculate the mass of $P$ obtained. (Atomic masses: $\\text{C} = 12$, $\\text{H} = 1$, $\\text{Br} = 80$)",
+    "options": [
+      "$7.17\\text{ g}$",
+      "$8.96\\text{ g}$",
+      "$1.79\\text{ g}$",
+      "$11.20\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First find moles of $2$-bromobutane (molar mass $137\\text{ g mol}^{-1}$), apply $80\\%$ conversion, then $80\\%$ selectivity for but-2-ene ($56\\text{ g mol}^{-1}$).",
+    "explanation": "Molar mass of $2$-bromobutane ($\\text{C}_4\\text{H}_9\\text{Br}$) $= 4(12) + 9(1) + 80 = 137\\text{ g mol}^{-1}$. Initial moles $= \\frac{27.4}{137} = 0.20\\text{ mol}$. At $80\\%$ conversion, total moles of alkenes formed $= 0.20 \\times 0.80 = 0.16\\text{ mol}$. Since but-2-ene ($P$, molar mass $56\\text{ g mol}^{-1}$) is $80\\%$ of the alkene mixture, moles of $P = 0.16 \\times 0.80 = 0.128\\text{ mol}$. Mass of $P = 0.128 \\times 56 = 7.168\\text{ g} \\approx 7.17\\text{ g}$.",
+    "source": "PYQ-Pattern (CBSE Class 12 Chemistry — Haloalkanes and Haloarenes)"
+  },
+  {
+    "id": "cbse12_chem_sol_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): A mixture of chloroform ($\\text{CHCl}_3$) and acetone ($\\text{CH}_3\\text{COCH}_3$) forms a maximum-boiling azeotrope at a specific composition.\\nReason (R): Mixing chloroform and acetone leads to intermolecular hydrogen bonding between them, resulting in a negative deviation from Raoult's law.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Solutions showing large negative deviation from Raoult's law have lower vapour pressure and therefore boil at a higher temperature.",
+    "explanation": "Chloroform forms an intermolecular hydrogen bond with the carbonyl oxygen of acetone. This strengthens A–B interactions relative to A–A and B–B interactions, lowering the total vapour pressure (negative deviation from Raoult's law) and producing a maximum-boiling azeotrope. Thus both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Chemistry — Solutions)"
+  },
+  {
+    "id": "cbse12_chem_df_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\\nStatement I: In aqueous solution, $\\text{Cr}^{2+}$ acts as a strong reducing agent whereas $\\text{Mn}^{3+}$ acts as a strong oxidising agent, even though both ions have a $3d^4$ configuration.\\nStatement II: $\\text{Cr}^{2+}$ oxidises to $\\text{Cr}^{3+}$ to attain a stable half-filled $t_{2g}^3$ level, whereas $\\text{Mn}^{3+}$ reduces to $\\text{Mn}^{2+}$ to attain a stable half-filled $3d^5$ configuration.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $d$-orbital stability of $\\text{Cr}^{3+}$ ($t_{2g}^3$) and $\\text{Mn}^{2+}$ ($d^5$).",
+    "explanation": "Both statements are true. Although $\\text{Cr}^{2+}$ and $\\text{Mn}^{3+}$ are both $3d^4$, $\\text{Cr}^{2+}$ readily loses an electron to form $\\text{Cr}^{3+}$ which has a stable half-filled $t_{2g}^3$ configuration in aqueous octahedral coordination, making $\\text{Cr}^{2+}$ reducing. Conversely, $\\text{Mn}^{3+}$ readily gains an electron to form $\\text{Mn}^{2+}$ which has an extra-stable half-filled $3d^5$ configuration, making $\\text{Mn}^{3+}$ strongly oxidising.",
+    "source": "PYQ-Pattern (CBSE Class 12 Chemistry — The d- and f-Block Elements)"
+  },
+  {
+    "id": "cbse12_cs_dsn_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Network Protocol) with List II (Primary Function):\\nList I:\\n(A) `SMTP`\\n(B) `VoIP`\\n(C) `PPP`\\n(D) `HTTPS`\\n\\nList II:\\n(I) Transmits real-time voice communication over IP networks\\n(II) Encrypts web traffic using SSL/TLS over HTTP\\n(III) Transfers outgoing email messages between mail servers\\n(IV) Data link protocol used for direct serial point-to-point connections",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the full forms: Simple Mail Transfer Protocol, Voice over Internet Protocol, Point-to-Point Protocol, and Hypertext Transfer Protocol Secure.",
+    "explanation": "`SMTP` (Simple Mail Transfer Protocol) handles outgoing email transmission (A-III); `VoIP` (Voice over IP) carries real-time voice over IP networks (B-I); `PPP` (Point-to-Point Protocol) operates on direct serial links (C-IV); and `HTTPS` secures HTTP web traffic with SSL/TLS encryption (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 12 Computer Science — Computer Networks)"
+  },
+  {
+    "id": "cbse12_cs_dbms_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: Consider the table `ORDERS(OrderID, Customer, Amount)` containing 5 rows: `(101, 'Asha', 500)`, `(102, 'Bala', NULL)`, `(103, 'Asha', 700)`, `(104, 'Bala', 300)`, `(105, 'Asha', NULL)`. What will be the output of the following SQL query?\\n`SELECT Customer, COUNT(*), COUNT(Amount), SUM(Amount) FROM ORDERS GROUP BY Customer HAVING COUNT(Amount) >= 2;`",
+    "options": [
+      "`Asha, 3, 2, 1200`",
+      "`Asha, 2, 2, 1200`",
+      "`Asha, 3, 3, 1200` and `Bala, 2, 1, 300`",
+      "`Asha, 3, 2, 1200` and `Bala, 2, 2, 300`"
+    ],
+    "correctIndex": 0,
+    "hint": "`COUNT(*)` counts all rows including `NULL`s, whereas `COUNT(Amount)` and `SUM(Amount)` ignore `NULL` values.",
+    "explanation": "Grouping by `Customer` gives `'Asha'` with 3 rows and `'Bala'` with 2 rows. For `'Asha'`, `COUNT(*) = 3`, `COUNT(Amount) = 2` (since row 105 has `NULL`), and `SUM(Amount) = 500 + 700 = 1200`. For `'Bala'`, `COUNT(Amount) = 1` (row 102 is `NULL`), which fails `HAVING COUNT(Amount) >= 2`. Hence only `Asha, 3, 2, 1200` is returned.",
+    "source": "PYQ-Pattern (CBSE Class 12 Computer Science — Database Management & SQL)"
+  },
+  {
+    "id": "cbse12_cs_efh_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Trace the execution flow of the following Python file-handling and exception-handling code. What exact output is printed to the console?\\n```python\\nf = open(\"notes.txt\", \"w+\")\\nf.write(\"CBSE2026\")\\nf.seek(4)\\ntry:\\n    data = f.read(2)\\n    val = int(data)\\nexcept ValueError:\\n    print(\"E\", end=\"\")\\nelse:\\n    print(\"S\", end=\"\")\\nfinally:\\n    f.close()\\n    print(\"F\")\\n```",
+    "options": [
+      "`SF`",
+      "`EF`",
+      "`S`",
+      "`SEF`"
+    ],
+    "correctIndex": 0,
+    "hint": "`f.seek(4)` moves the file pointer to index 4 (`'2'`), and `else` executes only when `try` raises no exception.",
+    "explanation": "Writing `\"CBSE2026\"` places indices `0:'C', 1:'B', 2:'S', 3:'E', 4:'2', 5:'0', 6:'2', 7:'6'`. Calling `f.seek(4)` positions the pointer at `'2'`, so `f.read(2)` reads `\"20\"`. `int(\"20\")` succeeds without raising `ValueError`, skipping `except` and executing `else` (prints `S`). Finally, the `finally` block executes unconditionally (prints `F`), giving `SF`.",
+    "source": "PYQ-Pattern (CBSE Class 12 Computer Science — Exception & File Handling)"
+  },
+  {
+    "id": "cbse12_eng_flam_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In Pablo Neruda's poem *Keeping Quiet*, the poet explicitly clarifies that his appeal for \"total inactivity\" must not be confused with death.\\nReason (R): Neruda envisions a brief, reflective pause from frantic human activity and destructive pursuits so that humanity can introspect and renew life.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the lines: \"What I want should not be confused with total inactivity. Life is what it is about; I want no truck with death.\"",
+    "explanation": "Neruda explicitly states he wants \"no truck with death\" and clarifies that stillness is not morbid inactivity. Rather, he calls for a temporary pause from mindless rush, wars, and environmental harm to foster self-understanding and renewal of life. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 English Core — Flamingo: Keeping Quiet)"
+  },
+  {
+    "id": "cbse12_eng_rcw_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding CBSE formal letter writing conventions:\\nStatement I: In a Letter to the Editor, the sender's address is placed at the top left, followed by the date, the receiver's designation and address, and the subject line before the salutation.\\nStatement II: A Letter to the Editor should conclude with a courteous request to publish the views in the newspaper's columns, using \"Yours truly\" or \"Yours sincerely\" as the complimentary close.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Check the standard CBSE block format for a formal Letter to the Editor.",
+    "explanation": "Both statements accurately reflect standard CBSE Class 12 formal letter conventions: top-left block alignment (Sender's Address -> Date -> Receiver's Address -> Subject -> Salutation) and a polite concluding appeal to the editor with a formal subscription such as \"Yours truly\" or \"Yours sincerely\".",
+    "source": "PYQ-Pattern (CBSE Class 12 English Core — Creative Writing Skills)"
+  },
+  {
+    "id": "cbse12_eng_vis_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Vistas Character) with List II (Central Thematic Conflict):\\nList I:\\n(A) Charley (*The Third Level*)\\n(B) Dr. Sadao Hoki (*The Enemy*)\\n(C) Mr. Lamb (*On the Face of It*)\\n(D) Bama (*Memories of Childhood*)\\n\\nList II:\\n(I) Moral conflict between medical duty and wartime national loyalty\\n(II) Resistance against caste-based discrimination through education\\n(III) Escapism from modern insecurity, fear, and war-time anxiety\\n(IV) Overcoming physical alienation through openness and empathy",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair each protagonist with the core theme of their chapter in *Vistas*.",
+    "explanation": "Charley imagines the third level at Grand Central as a refuge from modern anxiety (A-III); Dr. Sadao faces an ethical dilemma between saving a wounded American POW and wartime patriotism (B-I); Mr. Lamb helps Derry overcome isolation and bitterness (C-IV); and Bama channels anger against untouchability into academic excellence (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 12 English Core — Vistas)"
+  }
+]

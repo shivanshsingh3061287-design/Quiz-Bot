@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-bio-pgd-316-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Growth and Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A meristematic tissue grows arithmetically ($L_t = L_0 + rt$) at a constant rate of $r = 4\\text{ cells/hour}$ starting from $L_0 = 10\\text{ cells}$ at $t = 0$. Simultaneously, another plant organ grows exponentially ($W_1 = W_0 e^{rt}$) from $W_0 = 2\\text{ cm}$ with $e^{rt} = 8$ after $3\\text{ hours}$. Find the cell count of the first tissue after $5\\text{ hours}$ and the final length $W_1$ of the second organ after $3\\text{ hours}$.",
+    "options": [
+      "$30\\text{ cells}$ and $16\\text{ cm}$",
+      "$20\\text{ cells}$ and $16\\text{ cm}$",
+      "$30\\text{ cells}$ and $10\\text{ cm}$",
+      "$40\\text{ cells}$ and $16\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute directly into $L_t = L_0 + rt$ and $W_1 = W_0 e^{rt}$.",
+    "explanation": "Arithmetic growth: $L_t = 10 + 4 \\times 5 = 30\\text{ cells}$.\\nExponential growth: $W_1 = 2 \\times 8 = 16\\text{ cm}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-pk-316-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In gymnosperms, the ovules are not enclosed by any ovary wall and remain exposed both before and after fertilisation.\\n**Statement-II:** In pteridophytes, the main plant body is a gametophyte, whereas in bryophytes, the main plant body is a sporophyte.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check which generation (gametophyte vs sporophyte) is dominant in bryophytes and pteridophytes.",
+    "explanation": "Statement-I is true (gymnosperm means 'naked seed'). Statement-II is false because it reverses the two groups: in bryophytes the dominant plant body is a **gametophyte**, whereas in pteridophytes it is a **sporophyte**.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-rp-316-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Respiration in Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I with List-II:\\n\\n**List-I**\\n(P) Complete oxidation of carbohydrates\\n(Q) Complete oxidation of tripalmitin (fat)\\n(R) Glycolysis (EMP pathway)\\n(S) Krebs cycle (TCA cycle)\\n\\n**List-II**\\n(1) Occurs in the cytoplasm of the cell\\n(2) Occurs in the mitochondrial matrix\\n(3) Respiratory Quotient $(\\text{RQ}) = 1.0$\\n(4) Respiratory Quotient $(\\text{RQ}) = 0.7$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the NCERT RQ values for glucose and tripalmitin, and the cellular sites of glycolysis and TCA cycle.",
+    "explanation": "(P) Carbohydrates have $\\text{RQ} = 1.0$ $\\rightarrow$ (3).\\n(Q) Tripalmitin has $\\text{RQ} = \\frac{102}{145} \\approx 0.7$ $\\rightarrow$ (4).\\n(R) Glycolysis takes place in the cytoplasm $\\rightarrow$ (1).\\n(S) Krebs cycle takes place in the mitochondrial matrix $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-soa-316-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "During a biology study of *Rana tigrina* (Indian bullfrog), a student notes that the heart has three chambers (two atria and one ventricle), a triangular sinus venosus joins the right atrium, and the ventricle opens into a sac-like conus arteriosus on the ventral side. Which circulatory pattern and RBC feature are characteristic of *Rana tigrina*?",
+    "options": [
+      "Incomplete double circulation; nucleated, oval, biconvex RBCs containing haemoglobin",
+      "Single circulation; enucleated, biconcave RBCs",
+      "Complete double circulation; nucleated, circular RBCs",
+      "Open circulatory system; haemolymph without haemoglobin"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the amphibian heart and blood characteristics from NCERT.",
+    "explanation": "Frogs exhibit incomplete double circulation (oxygenated and deoxygenated blood mix in the single ventricle) and possess nucleated, oval RBCs containing haemoglobin.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-lw-316-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the taxonomic hierarchy of plants arranged in **ascending order** (from the lowest/most specific category to the highest/most inclusive category), which sequence is correct?",
+    "options": [
+      "Species $\\rightarrow$ Genus $\\rightarrow$ Family $\\rightarrow$ Order $\\rightarrow$ Class $\\rightarrow$ Division $\\rightarrow$ Kingdom",
+      "Species $\\rightarrow$ Family $\\rightarrow$ Genus $\\rightarrow$ Order $\\rightarrow$ Class $\\rightarrow$ Division $\\rightarrow$ Kingdom",
+      "Kingdom $\\rightarrow$ Division $\\rightarrow$ Class $\\rightarrow$ Order $\\rightarrow$ Family $\\rightarrow$ Genus $\\rightarrow$ Species",
+      "Genus $\\rightarrow$ Species $\\rightarrow$ Family $\\rightarrow$ Class $\\rightarrow$ Order $\\rightarrow$ Division $\\rightarrow$ Kingdom"
+    ],
+    "correctIndex": 0,
+    "hint": "Start with Species at the base and move upward to Kingdom (note: Division is used for plants instead of Phylum).",
+    "explanation": "The seven obligate taxonomic categories in ascending order for plants are: Species $\\rightarrow$ Genus $\\rightarrow$ Family $\\rightarrow$ Order $\\rightarrow$ Class $\\rightarrow$ Division $\\rightarrow$ Kingdom.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-cbms-316-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Consider the Lewis structure of ozone ($\\text{O}_3$): $\\text{O}_a=\\text{O}_b-\\text{O}_c$, where $\\text{O}_b$ has $1$ lone pair, $\\text{O}_a$ has $2$ lone pairs, and $\\text{O}_c$ has $3$ lone pairs. Calculate the formal charge on $\\text{O}_b$, $\\text{O}_a$, and $\\text{O}_c$ respectively.",
+    "options": [
+      "$\\text{O}_b: +1,\\ \\text{O}_a: 0,\\ \\text{O}_c: -1$",
+      "$\\text{O}_b: 0,\\ \\text{O}_a: +1,\\ \\text{O}_c: -1$",
+      "$\\text{O}_b: +1,\\ \\text{O}_a: -1,\\ \\text{O}_c: 0$",
+      "$\\text{O}_b: -1,\\ \\text{O}_a: 0,\\ \\text{O}_c: +1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{FC} = V - L - \\frac{1}{2}B$, where $V = 6$ for oxygen, $L$ = lone-pair electrons, and $B$ = bonding electrons.",
+    "explanation": "- Central $\\text{O}_b$: $V=6, L=2, B=6 \\Rightarrow \\text{FC} = 6 - 2 - \\frac{1}{2}(6) = +1$.\\n- Double-bonded $\\text{O}_a$: $V=6, L=4, B=4 \\Rightarrow \\text{FC} = 6 - 4 - \\frac{1}{2}(4) = 0$.\\n- Single-bonded $\\text{O}_c$: $V=6, L=6, B=2 \\Rightarrow \\text{FC} = 6 - 6 - \\frac{1}{2}(2) = -1$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-cep-316-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** The first ionisation enthalpy ($\\Delta_i H_1$) of nitrogen ($Z = 7$) is greater than that of oxygen ($Z = 8$).\\n**Reason (R):** Nitrogen has an extra-stable half-filled $2p^3$ electronic configuration, whereas oxygen ($2p^4$) experiences inter-electronic repulsion in a doubly occupied $2p$ orbital and attains a half-filled $2p^3$ configuration upon losing one electron.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $2p$ subshell stability of $\\text{N}$ ($1s^2 2s^2 2p^3$) and $\\text{O}$ ($1s^2 2s^2 2p^4$).",
+    "explanation": "Half-filled $2p^3$ orbitals in nitrogen possess extra exchange-energy stability and symmetry. In oxygen ($2p^4$), one $2p$ orbital has paired electrons causing repulsion, making removal of the $4^{\\text{th}}$ $2p$ electron easier. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-eq-316-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Aqueous salt solution at $298\\text{ K}$) with List-II (Nature / pH):\\n\\n**List-I**\\n(P) $\\text{NaCl}$\\n(Q) $\\text{NH}_4\\text{Cl}$\\n(R) $\\text{CH}_3\\text{COONa}$\\n(S) $\\text{CH}_3\\text{COONH}_4$ ($K_a \\approx K_b$)\\n\\n**List-II**\\n(1) Basic ($\\text{pH} > 7$)\\n(2) Nearly neutral ($\\text{pH} \\approx 7$)\\n(3) Neutral ($\\text{pH} = 7$)\\n(4) Acidic ($\\text{pH} < 7$)",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Identify the parent acid and base (strong vs weak) for each salt.",
+    "explanation": "(P) $\\text{NaCl}$ (strong acid + strong base) $\\rightarrow$ Neutral, $\\text{pH} = 7$ (3).\\n(Q) $\\text{NH}_4\\text{Cl}$ (strong acid + weak base) $\\rightarrow$ Acidic, $\\text{pH} < 7$ (4).\\n(R) $\\text{CH}_3\\text{COONa}$ (weak acid + strong base) $\\rightarrow$ Basic, $\\text{pH} > 7$ (1).\\n(S) $\\text{CH}_3\\text{COONH}_4$ (weak acid + weak base, $K_a \\approx K_b$) $\\rightarrow$ Nearly neutral, $\\text{pH} \\approx 7$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-hc-316-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "An alkene $X$ with molecular formula $\\text{C}_4\\text{H}_8$ undergoes reductive ozonolysis ($\\text{O}_3$ followed by $\\text{Zn}/\\text{H}_2\\text{O}$) to yield $2$ moles of ethanal ($\\text{CH}_3\\text{CHO}$) as the sole organic product per mole of $X$. Identify the IUPAC name of $X$.",
+    "options": [
+      "But-1-ene",
+      "But-2-ene",
+      "2-Methylpropene",
+      "Cyclobutane"
+    ],
+    "correctIndex": 1,
+    "hint": "Join the two $\\text{CH}_3\\text{CH=O}$ fragments by removing the oxygen atoms and forming a $\\text{C=C}$ double bond.",
+    "explanation": "Reversing reductive ozonolysis of $2\\text{CH}_3\\text{CH=O}$ joins the two $=\\text{CHCH}_3$ halves to give $\\text{CH}_3\\text{–CH=CH–CH}_3$, which is **but-2-ene**.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-ocbp-316-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Arrange the following carbocations in **decreasing** order of stability:\\n(I) $(\\text{CH}_3)_3\\text{C}^+$\\n(II) $(\\text{CH}_3)_2\\text{CH}^+$\\n(III) $\\text{CH}_3\\text{CH}_2^+$\\n(IV) $\\text{CH}_3^+$",
+    "options": [
+      "(I) $>$ (II) $>$ (III) $>$ (IV)",
+      "(IV) $>$ (III) $>$ (II) $>$ (I)",
+      "(II) $>$ (I) $>$ (III) $>$ (IV)",
+      "(I) $>$ (III) $>$ (II) $>$ (IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the number of $\\alpha$-hydrogens available for hyperconjugation and consider the $+I$ effect of alkyl groups.",
+    "explanation": "Carbocation stability increases with the number of $\\alpha$-H atoms (hyperconjugation) and electron-donating $+I$ alkyl groups: $(\\text{CH}_3)_3\\text{C}^+$ ($9\\ \\alpha$-H) $>$ $(\\text{CH}_3)_2\\text{CH}^+$ ($6\\ \\alpha$-H) $>$ $\\text{CH}_3\\text{CH}_2^+$ ($3\\ \\alpha$-H) $>$ $\\text{CH}_3^+$ ($0\\ \\alpha$-H).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-rr-316-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "In acidic medium, permanganate ions oxidise ferrous ions according to the ionic equation:\\n$$\\text{MnO}_4^- + x\\text{Fe}^{2+} + y\\text{H}^+ \\longrightarrow \\text{Mn}^{2+} + x\\text{Fe}^{3+} + z\\text{H}_2\\text{O}$$\\nFind the values of $(x, y, z)$ in the balanced equation.",
+    "options": [
+      "$(5, 8, 4)$",
+      "$(5, 4, 2)$",
+      "$(3, 8, 4)$",
+      "$(5, 8, 8)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance the half-reactions $\\text{MnO}_4^- \\rightarrow \\text{Mn}^{2+}$ and $\\text{Fe}^{2+} \\rightarrow \\text{Fe}^{3+}$ by equalising electrons transferred.",
+    "explanation": "Reduction half: $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\rightarrow \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$.\\nOxidation half: $5\\text{Fe}^{2+} \\rightarrow 5\\text{Fe}^{3+} + 5e^-$.\\nAdding both gives $\\text{MnO}_4^- + 5\\text{Fe}^{2+} + 8\\text{H}^+ \\rightarrow \\text{Mn}^{2+} + 5\\text{Fe}^{3+} + 4\\text{H}_2\\text{O}$, so $(x, y, z) = (5, 8, 4)$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-sbcc-316-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** In the reaction $2\\text{H}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{H}_2\\text{O}(g)$, when $4\\text{ g}$ of $\\text{H}_2$ is reacted with $16\\text{ g}$ of $\\text{O}_2$, $\\text{O}_2$ acts as the limiting reagent.\\n**Reason (R):** $4\\text{ g}$ of $\\text{H}_2$ equals $2\\text{ mol}$ and $16\\text{ g}$ of $\\text{O}_2$ equals $0.5\\text{ mol}$, whereas complete reaction of $2\\text{ mol}$ of $\\text{H}_2$ requires $1\\text{ mol}$ of $\\text{O}_2$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert masses to moles using molar masses $2\\text{ g/mol}$ for $\\text{H}_2$ and $32\\text{ g/mol}$ for $\\text{O}_2$.",
+    "explanation": "$n(\\text{H}_2) = \\frac{4}{2} = 2\\text{ mol}$ and $n(\\text{O}_2) = \\frac{16}{32} = 0.5\\text{ mol}$. Since $2\\text{ mol}$ $\\text{H}_2$ needs $1\\text{ mol}$ $\\text{O}_2$, $\\text{O}_2$ is consumed first and is the limiting reagent. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-sa-316-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** According to Heisenberg's uncertainty principle, it is impossible to determine simultaneously the exact position and exact momentum of a microscopic particle ($\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$).\\n**Statement-II:** According to Pauli's exclusion principle, no two electrons in an atom can have the same set of all four quantum numbers $(n, l, m_l, m_s)$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the standard statements of Heisenberg's uncertainty principle and Pauli's exclusion principle.",
+    "explanation": "Both Statement-I (Heisenberg's uncertainty relation $\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$) and Statement-II (Pauli's exclusion principle limiting each orbital to at most two electrons with opposite spins) are fundamental true principles of quantum mechanics.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-che-td-316-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Enthalpy ($H$) and internal energy ($U$) are state functions, whereas heat ($q$) and work ($w$) are path functions.\\n**Reason (R):** The changes $\\Delta H$ and $\\Delta U$ depend only on the initial and final states of the system, whereas $q$ and $w$ depend on the path followed during the process.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the definition of state functions vs path functions in thermodynamics.",
+    "explanation": "A state function depends solely on the current state (initial and final states for a change), while path functions ($q, w$) depend on how the change is carried out (e.g., reversible vs irreversible). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-ctp-316-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "What will be the output of the following Python code snippet?\\n```python\\nnums = [2, 4, 6, 8]\\nres = [x * 2 for x in nums if x > 4]\\nprint(res)\\n```",
+    "options": [
+      "`[4, 8, 12, 16]`",
+      "`[12, 16]`",
+      "`[8, 12, 16]`",
+      "`[6, 8]`"
+    ],
+    "correctIndex": 1,
+    "hint": "Filter `nums` for elements strictly greater than `4`, then multiply each selected element by `2`.",
+    "explanation": "In `nums = [2, 4, 6, 8]`, only `6` and `8` satisfy `x > 4`. Multiplying each by `2` produces `[12, 16]`.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "nu-bio-php-331-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "To synthesise $2$ molecules of glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) via the Calvin ($\\text{C}_3$) cycle, how many total $\\text{ATP}$ and $\\text{NADPH}$ molecules are required?",
+    "options": [
+      "$18\\text{ ATP}$ and $12\\text{ NADPH}$",
+      "$36\\text{ ATP}$ and $24\\text{ NADPH}$",
+      "$24\\text{ ATP}$ and $12\\text{ NADPH}$",
+      "$30\\text{ ATP}$ and $18\\text{ NADPH}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Fixing $1$ $\\text{CO}_2$ in the Calvin cycle consumes $3\\text{ ATP}$ and $2\\text{ NADPH}$, and $1$ glucose requires $6$ turns ($6\\text{ CO}_2$).",
+    "explanation": "Synthesising $1$ molecule of glucose requires $6$ turns of the Calvin cycle, consuming $6 \\times 3 = 18\\text{ ATP}$ and $6 \\times 2 = 12\\text{ NADPH}$.\\nTherefore, $2$ molecules of glucose require $36\\text{ ATP}$ and $24\\text{ NADPH}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-ppg-331-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** Auxins promote apical dominance in most higher plants, which is why decapitation (removal of shoot tips) is widely practised in tea plantations and hedge-making.\\n**Reason (R):** The growing apical bud synthesises auxin that inhibits the growth of lateral (axillary) buds; removing the shoot tip removes this inhibitory source and promotes dense lateral branching.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the physiological role of apical auxin on axillary buds.",
+    "explanation": "Auxin produced at the shoot apex suppresses axillary bud outgrowth (apical dominance). Pruning/decapitation removes the apical auxin source, allowing lateral buds to grow into bushy branches—ideal for tea plucking and hedges. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-rep-331-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Human reproductive structure / hormone) with List-II (Primary function):\\n\\n**List-I**\\n(P) Corpus luteum\\n(Q) Leydig (interstitial) cells\\n(R) Sertoli cells\\n(S) Human Chorionic Gonadotropin (hCG)\\n\\n**List-II**\\n(1) Provide nutrition to developing male germ cells\\n(2) Secreted by the placenta; maintains corpus luteum in early pregnancy\\n(3) Secretes large amounts of progesterone to maintain the endometrium\\n(4) Secrete testicular hormones called androgens (testosterone)",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Match each cell/hormone with its NCERT Human Reproduction role.",
+    "explanation": "(P) Corpus luteum secretes progesterone $\\rightarrow$ (3).\\n(Q) Leydig cells secrete androgens $\\rightarrow$ (4).\\n(R) Sertoli cells nourish germ cells $\\rightarrow$ (1).\\n(S) Placental hCG maintains the corpus luteum $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-bio-soap-331-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a transverse section of a typical **dicot root** (e.g., sunflower root), which sequence correctly traces the concentric tissue layers from the outermost layer inward to the centre?",
+    "options": [
+      "Epiblema $\\rightarrow$ Cortex $\\rightarrow$ Endodermis $\\rightarrow$ Pericycle $\\rightarrow$ Vascular bundles $\\rightarrow$ Pith",
+      "Epiblema $\\rightarrow$ Endodermis $\\rightarrow$ Cortex $\\rightarrow$ Pericycle $\\rightarrow$ Pith $\\rightarrow$ Vascular bundles",
+      "Pericycle $\\rightarrow$ Cortex $\\rightarrow$ Epiblema $\\rightarrow$ Endodermis $\\rightarrow$ Vascular bundles $\\rightarrow$ Pith",
+      "Epiblema $\\rightarrow$ Hypodermis $\\rightarrow$ Endodermis $\\rightarrow$ Pericycle $\\rightarrow$ Vascular bundles $\\rightarrow$ Pith"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that roots have an epiblema (no hypodermis), followed by cortex, endodermis with Casparian strips, and pericycle enclosing the stele.",
+    "explanation": "From outside to inside in a dicot root: Epiblema (with root hairs) $\\rightarrow$ multi-layered parenchymatous Cortex $\\rightarrow$ Endodermis (Casparian strips) $\\rightarrow$ Pericycle $\\rightarrow$ radial Vascular bundles (xylem & phloem) $\\rightarrow$ small/inconspicuous Pith.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-bpc-331-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "At the **isoelectric point** ($pI$) of a neutral $\\alpha$-amino acid such as glycine in aqueous solution, in which predominant form does it exist, and how does it behave in an applied electric field?",
+    "options": [
+      "Predominantly as a dipolar zwitterion ($^+\\text{H}_3\\text{N–CH}_2\\text{–COO}^-$) with zero net charge; shows no net migration towards either electrode",
+      "Predominantly as a cation ($^+\\text{H}_3\\text{N–CH}_2\\text{–COOH}$); migrates rapidly towards the cathode",
+      "Predominantly as an anion ($\\text{H}_2\\text{N–CH}_2\\text{–COO}^-$); migrates rapidly towards the anode",
+      "Completely unionised molecular form ($\\text{H}_2\\text{N–CH}_2\\text{–COOH}$); precipitates immediately"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how proton transfer between $-\\text{COOH}$ and $-\\text{NH}_2$ forms an internal salt.",
+    "explanation": "At its isoelectric point, an $\\alpha$-amino acid exists predominantly as a **zwitterion** ($^+\\text{H}_3\\text{N–CH}_2\\text{–COO}^-$) carrying equal positive and negative charges (net charge $= 0$), so it does not migrate towards either the cathode or the anode.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-cb-331-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Calculate the total number of $\\sigma$ (sigma) and $\\pi$ (pi) bonds in a molecule of **tetracyanoethylene**, $(\\text{NC})_2\\text{C=C}(\\text{CN})_2$.",
+    "options": [
+      "$9\\ \\sigma$ and $9\\ \\pi$ bonds",
+      "$5\\ \\sigma$ and $9\\ \\pi$ bonds",
+      "$9\\ \\sigma$ and $8\\ \\pi$ bonds",
+      "$8\\ \\sigma$ and $9\\ \\pi$ bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Each single bond is $1\\sigma$, a double bond is $1\\sigma + 1\\pi$, and each $-\\text{C}\\equiv\\text{N}$ triple bond is $1\\sigma + 2\\pi$.",
+    "explanation": "- Central $\\text{C=C}$ double bond: $1\\sigma + 1\\pi$.\\n- Four $\\text{C–C}$ single bonds to $-\\text{CN}$ groups: $4\\sigma$.\\n- Four $-\\text{C}\\equiv\\text{N}$ triple bonds: $4 \\times (1\\sigma + 2\\pi) = 4\\sigma + 8\\pi$.\\nTotal $= (1 + 4 + 4)\\sigma = 9\\sigma$ and $(1 + 8)\\pi = 9\\pi$ bonds.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-ck-331-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A first-order reaction is $75\\%$ completed in $60\\text{ minutes}$. Find its half-life ($t_{1/2}$) and the total time required for $87.5\\%$ completion.",
+    "options": [
+      "$t_{1/2} = 30\\text{ min}$; $t_{87.5\\%} = 90\\text{ min}$",
+      "$t_{1/2} = 20\\text{ min}$; $t_{87.5\\%} = 70\\text{ min}$",
+      "$t_{1/2} = 30\\text{ min}$; $t_{87.5\\%} = 120\\text{ min}$",
+      "$t_{1/2} = 45\\text{ min}$; $t_{87.5\\%} = 90\\text{ min}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$75\\%$ completion leaves $\\frac{1}{4} = (\\frac{1}{2})^2$ of the reactant ($2$ half-lives), and $87.5\\%$ leaves $\\frac{1}{8} = (\\frac{1}{2})^3$ ($3$ half-lives).",
+    "explanation": "For a first-order reaction, $t_{75\\%} = 2\\,t_{1/2} = 60\\text{ min} \\Rightarrow t_{1/2} = 30\\text{ min}$.\\nFor $87.5\\%$ completion, $12.5\\% = \\frac{1}{8}$ remains, which takes $3\\,t_{1/2} = 3 \\times 30 = 90\\text{ min}$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-ct-331-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Given the standard enthalpies of combustion at $298\\text{ K}$:\\n(i) $\\text{C(graphite)} + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$, $\\Delta H^\\circ = -393.5\\text{ kJ/mol}$\\n(ii) $\\text{H}_2(g) + \\frac{1}{2}\\text{O}_2(g) \\rightarrow \\text{H}_2\\text{O}(l)$, $\\Delta H^\\circ = -285.8\\text{ kJ/mol}$\\n(iii) $\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$, $\\Delta H^\\circ = -890.3\\text{ kJ/mol}$\\n\\nUsing Hess's law, calculate the standard enthalpy of formation ($\\Delta_f H^\\circ$) of $\\text{CH}_4(g)$.",
+    "options": [
+      "$-74.8\\text{ kJ/mol}$",
+      "$+74.8\\text{ kJ/mol}$",
+      "$-211.0\\text{ kJ/mol}$",
+      "$-149.6\\text{ kJ/mol}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Combine (i) $+ 2\\times$(ii) $-$ (iii) to obtain $\\text{C(graphite)} + 2\\text{H}_2(g) \\rightarrow \\text{CH}_4(g)$.",
+    "explanation": "$$\\Delta_f H^\\circ(\\text{CH}_4) = \\Delta H^\\circ_{\\text{(i)}} + 2\\Delta H^\\circ_{\\text{(ii)}} - \\Delta H^\\circ_{\\text{(iii)}}$$\\n$$= (-393.5) + 2(-285.8) - (-890.3) = -965.1 + 890.3 = -74.8\\text{ kJ/mol}.$$",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-cc-331-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "**Assertion (A):** $[\\text{Co(NH}_3)_6]^{3+}$ is an inner-orbital ($d^2sp^3$), diamagnetic octahedral complex, whereas $[\\text{CoF}_6]^{3-}$ is an outer-orbital ($sp^3d^2$), paramagnetic octahedral complex.\\n**Reason (R):** $\\text{NH}_3$ acts as a strong-field ligand ($\\Delta_o > P$) pairing the six $3d$ electrons of $\\text{Co}^{3+}$ into $t_{2g}^6 e_g^0$ (leaving two $3d$ orbitals vacant), whereas $\\text{F}^-$ is a weak-field ligand ($\\Delta_o < P$) giving $t_{2g}^4 e_g^2$ with $4$ unpaired electrons.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $d^6$ electron configuration of $\\text{Co}^{3+}$ with $\\text{NH}_3$ vs $\\text{F}^-$.",
+    "explanation": "$\text{Co}^{3+}$ is $3d^6$. With strong-field $\\text{NH}_3$, all $6$ electrons pair in $t_{2g}$ ($0$ unpaired $e^-$, $d^2sp^3$). With weak-field $\\text{F}^-$, electrons remain unpaired ($t_{2g}^4 e_g^2$, $4$ unpaired $e^-$, $sp^3d^2$). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-hon-331-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Arrange the following substituted phenols in **decreasing** order of acidic strength:\\n(I) $p$-Nitrophenol\\n(II) $m$-Nitrophenol\\n(III) Phenol\\n(IV) $p$-Cresol ($p$-methylphenol)",
+    "options": [
+      "(I) $>$ (II) $>$ (III) $>$ (IV)",
+      "(II) $>$ (I) $>$ (III) $>$ (IV)",
+      "(I) $>$ (III) $>$ (II) $>$ (IV)",
+      "(IV) $>$ (III) $>$ (II) $>$ (I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Electron-withdrawing $-\\text{NO}_2$ stabilises the phenoxide ion (stronger at *para* via $-R$ and $-I$ than at *meta* via $-I$ alone), while $-\\text{CH}_3$ destabilises it.",
+    "explanation": "$p$-Nitrophenol is the strongest acid due to both $-R$ and $-I$ stabilisation of the phenoxide ion. $m$-Nitrophenol experiences only $-I$ stabilisation, making it weaker than $p$-nitrophenol but stronger than phenol. $p$-Cresol has an electron-donating $-\\text{CH}_3$ group ($+I$ and hyperconjugation), making it weakest. Order: (I) $>$ (II) $>$ (III) $>$ (IV).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-ocph-331-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "In Carius method for estimation of bromine, $0.25\\text{ g}$ of an organic compound yielded $0.376\\text{ g}$ of silver bromide ($\\text{AgBr}$, molar mass $= 188\\text{ g/mol}$, atomic mass of $\\text{Br} = 80\\text{ g/mol}$). Calculate the percentage of bromine in the compound.",
+    "options": [
+      "32%",
+      "48%",
+      "64%",
+      "80%"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\%\\text{Br} = \\frac{80}{188} \\times \\frac{\\text{mass of AgBr}}{\\text{mass of compound}} \\times 100$.",
+    "explanation": "Mass of $\\text{Br} = \\frac{80}{188} \\times 0.376 = 80 \\times 0.002 = 0.16\\text{ g}$.\\n$$\\%\\text{Br} = \\frac{0.16}{0.25} \\times 100\\% = 64\\%.$$",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-pdf-331-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Why do Zirconium ($\\text{Zr}$, $Z=40$) and Hafnium ($\\text{Hf}$, $Z=72$) exhibit nearly identical atomic radii ($160\\text{ pm}$ and $159\\text{ pm}$ respectively) and closely similar chemical properties?",
+    "options": [
+      "Due to lanthanoid contraction caused by poor shielding of nuclear charge by the intervening $4f$ electrons",
+      "Because $\\text{Hf}$ has fewer electron shells than $\\text{Zr}$",
+      "Due to complete absence of $d$-electrons in both $\\text{Zr}$ and $\\text{Hf}$",
+      "Because $\\text{Zr}$ and $\\text{Hf}$ are isotopes of the same element"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the effect of filling $4f$ orbitals prior to the $5d$ transition series.",
+    "explanation": "Between $\\text{La}$ ($57$) and $\\text{Hf}$ ($72$), $14$ electrons enter the inner $4f$ subshell, which shields nuclear charge very poorly. The resulting **lanthanoid contraction** offsets the normal size increase from Period 5 ($4d$) to Period 6 ($5d$), making $\\text{Zr}$ and $\\text{Hf}$ nearly identical in size.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-rre-331-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** On dilution of an aqueous solution of either a weak electrolyte ($\\text{CH}_3\\text{COOH}$) or a strong electrolyte ($\\text{KCl}$), molar conductivity ($\\Lambda_m$) increases, whereas specific conductivity ($\\kappa$) decreases.\\n**Reason (R):** Specific conductivity ($\\kappa$) is proportional to the number of ions per unit volume (which falls on dilution), whereas $\\Lambda_m = \\kappa \\times V$ increases because the increase in volume $V$ containing $1\\text{ mol}$ of electrolyte (and increased dissociation for weak electrolytes) outweighs the decrease in $\\kappa$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare ions per $\\text{cm}^3$ ($\\kappa$) versus total conductance of $1\\text{ mol}$ of electrolyte ($\\Lambda_m = \\kappa V$).",
+    "explanation": "Dilution lowers ion concentration per unit volume, so $\\kappa$ always decreases. However, $\\Lambda_m = \\kappa V$ rises because $V$ increases faster than $\\kappa$ decreases (and for weak electrolytes, $\\alpha$ also increases). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-se-331-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Equilibrium concept) with List-II (Expression / Species):\\n\\n**List-I**\\n(P) Henderson–Hasselbalch equation for an acidic buffer\\n(Q) Relation between $K_p$ and $K_c$\\n(R) Conjugate base of $\\text{H}_2\\text{PO}_4^-$\\n(S) Ostwald's dilution law for a weak acid ($\\alpha \\ll 1$)\\n\\n**List-II**\\n(1) $\\text{HPO}_4^{2-}$\\n(2) $K_a \\approx c\\alpha^2$\\n(3) $\\text{pH} = pK_a + \\log_{10}\\frac{[\\text{Salt}]}{[\\text{Acid}]}$\\n(4) $K_p = K_c(RT)^{\\Delta n_g}$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall Brønsted–Lowry conjugate acid-base pairs (differ by one $\\text{H}^+$) and standard ionic/chemical equilibrium formulas.",
+    "explanation": "(P) Acidic buffer pH $\\rightarrow$ Henderson–Hasselbalch equation (3).\\n(Q) $K_p = K_c(RT)^{\\Delta n_g}$ $\\rightarrow$ (4).\\n(R) Removing $\\text{H}^+$ from $\\text{H}_2\\text{PO}_4^-$ gives $\\text{HPO}_4^{2-}$ $\\rightarrow$ (1).\\n(S) Ostwald's dilution law $\\rightarrow$ $K_a \\approx c\\alpha^2$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "nu-che-sbcc-331-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "An organic compound contains $40.0\\%$ Carbon, $6.67\\%$ Hydrogen, and $53.33\\%$ Oxygen by mass (atomic masses: $\\text{C}=12,\\ \\text{H}=1,\\ \\text{O}=16$), and its molar mass is $180\\text{ g/mol}$. Determine its empirical formula and molecular formula respectively.",
+    "options": [
+      "$\\text{CH}_2\\text{O}$ and $\\text{C}_6\\text{H}_{12}\\text{O}_6$",
+      "$\\text{CH}_2\\text{O}$ and $\\text{C}_2\\text{H}_4\\text{O}_2$",
+      "$\\text{CHO}$ and $\\text{C}_6\\text{H}_6\\text{O}_6$",
+      "$\\text{CH}_2\\text{O}$ and $\\text{C}_3\\text{H}_6\\text{O}_3$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide each mass percentage by atomic mass to find the simplest whole-number mole ratio, then compute $n = \\frac{\\text{Molar mass}}{\\text{Empirical formula mass}}$.",
+    "explanation": "Mole ratio $\\text{C} : \\text{H} : \\text{O} = \\frac{40.0}{12} : \\frac{6.67}{1} : \\frac{53.33}{16} = 3.33 : 6.67 : 3.33 = 1 : 2 : 1$.\\nThus empirical formula is $\\text{CH}_2\\text{O}$ (empirical mass $= 12 + 2 + 16 = 30\\text{ g/mol}$).\\n$n = \\frac{180}{30} = 6$, so the molecular formula is $(\\text{CH}_2\\text{O})_6 = \\text{C}_6\\text{H}_{12}\\text{O}_6$.",
+    "source": "NTA NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

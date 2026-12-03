@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-phy-pbm-379-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): A small liquid drop assumes a spherical shape in the absence of external forces such as gravity.\nReason (R): Due to surface tension, a liquid tends to minimize its surface area for a given volume, and for a fixed volume, a sphere has the minimum possible surface area.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate surface energy $U = S \\cdot A$ to the geometric shape that minimizes surface area $A$ for a fixed volume.",
+    "explanation": "Surface tension minimizes surface free energy $U = S \\cdot A$ by minimizing surface area $A$. Since a sphere has the smallest surface area for any given volume, a free liquid drop naturally adopts a spherical shape. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-tkt-379-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Thermodynamic process for an ideal gas) with List-II (First-law relation):\nList-I:\n(A) Isothermal process\n(B) Adiabatic process\n(C) Isochoric process\n(D) Isobaric process\nList-II:\n(I) $Q = 0$; $\\Delta U = -W$\n(II) $W = P\\Delta V$; $Q = n C_P \\Delta T$\n(III) $\\Delta U = 0$; $Q = W$\n(IV) $W = 0$; $Q = \\Delta U = n C_V \\Delta T$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the First Law of Thermodynamics ($Q = \\Delta U + W$) to each constant-variable process.",
+    "explanation": "In an isothermal process ($\\Delta T = 0$), $\\Delta U = 0$ so $Q = W$ (III). In an adiabatic process, $Q = 0$ so $\\Delta U = -W$ (I). In an isochoric process ($\\Delta V = 0$), $W = 0$ so $Q = \\Delta U = nC_V\\Delta T$ (IV). In an isobaric process ($\\Delta P = 0$), $W = P\\Delta V$ and $Q = nC_P\\Delta T$ (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-um-379-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case Study: In an experiment to determine acceleration due to gravity $g$ using a simple pendulum, the time period is given by $T = 2\\pi\\sqrt{\\frac{L}{g}}$. If the percentage error in measuring length $L$ is $2\\%$ and the percentage error in measuring time period $T$ is $1\\%$, what is the maximum percentage error in the calculated value of $g$?",
+    "options": [
+      "$4\\%$",
+      "$3\\%$",
+      "$2\\%$",
+      "$5\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rearrange for $g = \\frac{4\\pi^2 L}{T^2}$ and sum the fractional errors weighted by the magnitude of their exponents.",
+    "explanation": "From $g = \\frac{4\\pi^2 L}{T^2}$, the maximum percentage error is $\\frac{\\Delta g}{g} \\times 100\\% = \\frac{\\Delta L}{L} \\times 100\\% + 2\\left(\\frac{\\Delta T}{T} \\times 100\\%\\right) = 2\\% + 2(1\\%) = 4\\%$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-wep-379-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): The work done by the centripetal force on a particle moving in a uniform circular path is always zero.\nReason (R): At every instant during circular motion, the centripetal force acts radially inward perpendicular to the instantaneous tangential displacement $d\\vec{r}$, so $dW = \\vec{F} \\cdot d\\vec{r} = F\\,dr\\cos 90^\\circ = 0$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the angle between centripetal force and instantaneous velocity/displacement in circular motion.",
+    "explanation": "Centripetal force is always directed toward the centre of the circle, making a $90^\\circ$ angle with the tangential displacement $d\\vec{r}$. Hence $\\vec{F} \\cdot d\\vec{r} = 0$ at every point. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-apdi-379-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The passive voice of the imperative sentence \"Open the window at once.\" is \"Let the window be opened at once.\"\nStatement-II: The indirect speech of \"He said to me, 'Do you know where she lives?'\" is \"He asked me if I knew where she lived.\"\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check imperative passive structure (Let + object + be + V3) and tense/pronoun backshift in reported yes/no questions.",
+    "explanation": "Imperative commands take the passive form 'Let + object + be + past participle' ('Let the window be opened at once'), so Statement-I is true. In indirect speech, 'said to' becomes 'asked', 'if' introduces the yes/no question, and present simple ('know', 'lives') shifts to past simple ('knew', 'lived'), so Statement-II is also true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-essi-379-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: In the sentence \"Neither the captain nor the players was willing to accept defeat\", the verb \"was\" should be replaced by \"were\" because with \"neither...nor\", the verb agrees with the nearer subject (\"players\").\nStatement-II: In the sentence \"Scarcely had he reached the station than the train departed\", \"than\" should be replaced by \"when\".\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the rule of proximity for 'neither...nor' and the correlative conjunction pair for 'scarcely/hardly'.",
+    "explanation": "With 'neither...nor', the verb agrees with the subject closest to it ('players' is plural, requiring 'were'), so Statement-I is true. 'Scarcely' and 'hardly' pair with 'when' (whereas 'no sooner' pairs with 'than'), so Statement-II is also true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-ioc-379-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement-I: The idiom \"to bury the hatchet\" means to make peace and end a longstanding quarrel or hostility.\nStatement-II: The one-word substitution for \"a person who can use both hands equally well\" is \"ambidextrous\".\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the standard meaning of 'bury the hatchet' and the root 'ambi-' (both) + 'dexter' (right/skillful).",
+    "explanation": "'To bury the hatchet' means to end a conflict and reconcile (Statement-I is true), and 'ambidextrous' denotes someone equally skilled with both left and right hands (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gs-379-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: Vitamin $\\text{B}_{12}$ (cobalamin) contains a cobalt atom, and its deficiency leads to pernicious anaemia.\nStatement-II: Heavy water ($\\text{D}_2\\text{O}$) is used in nuclear reactors as a moderator to slow down fast-moving neutrons.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the metal cofactor in Vitamin B12 and the role of deuterium oxide in pressurized heavy water reactors.",
+    "explanation": "Vitamin $\\text{B}_{12}$ (cyanocobalamin/cobalamin) contains cobalt and prevents pernicious anaemia (Statement-I is true). Heavy water ($\\text{D}_2\\text{O}$) effectively slows down fast neutrons without high neutron absorption, serving as a moderator in nuclear reactors (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ge-379-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Most major Peninsular rivers in India flow eastward into the Bay of Bengal and form deltas. However, two major Peninsular rivers flow westward through rift valleys into the Arabian Sea and form estuaries instead of deltas. Which pair represents these two major west-flowing rift-valley rivers?",
+    "options": [
+      "Narmada and Tapi",
+      "Godavari and Krishna",
+      "Mahanadi and Kaveri",
+      "Chambal and Betwa"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the two major rivers flowing between the Vindhya, Satpura, and Ajanta ranges toward the Gulf of Khambhat.",
+    "explanation": "Narmada and Tapi (Tapti) are the two major west-flowing Peninsular rivers that flow through rift valleys into the Arabian Sea, forming estuaries rather than deltas.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-hc-379-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Following the boycott of the all-white Simon Commission (appointed in 1927), an All-Parties Conference in 1928 set up a committee to draft a constitutional framework for India, proposing Dominion Status and joint electorates. Who chaired this 1928 constitutional drafting committee?",
+    "options": [
+      "Motilal Nehru",
+      "Jawaharlal Nehru",
+      "C. R. Das",
+      "Tej Bahadur Sapru"
+    ],
+    "correctIndex": 0,
+    "hint": "The resulting 1928 document is famously known as the Nehru Report.",
+    "explanation": "The 1928 committee appointed by the All-Parties Conference was chaired by Motilal Nehru (with Jawaharlal Nehru serving as secretary), and its recommendations are known as the Nehru Report (1928).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ie-379-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The Repo Rate is the interest rate at which the Reserve Bank of India (RBI) lends short-term funds to commercial banks against government securities, and raising it helps curb inflation.\nStatement-II: Gross Domestic Product (GDP) at market prices equals GDP at factor cost plus net indirect taxes (indirect taxes minus subsidies).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall RBI monetary policy tools and the national income accounting bridge between factor cost and market prices.",
+    "explanation": "Increasing the Repo Rate makes commercial borrowing costlier, tightening money supply to control inflation (Statement-I is true). Market price includes indirect taxes and excludes subsidies, so $\\text{GDP}_{\\text{MP}} = \\text{GDP}_{\\text{FC}} + (\\text{Indirect Taxes} - \\text{Subsidies})$ (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ip-379-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: Under Article 32 of the Indian Constitution, the Supreme Court can issue five writs—Habeas Corpus, Mandamus, Prohibition, Quo Warranto, and Certiorari—for the enforcement of Fundamental Rights.\nStatement-II: A Money Bill under Article 110 can be introduced only in the Lok Sabha with the prior recommendation of the President, and the Rajya Sabha can detain it for at most $14$ days without amending or rejecting it.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check Constitutional Remedies (Article 32) and the Money Bill procedure (Articles 109–110).",
+    "explanation": "Article 32 empowers the Supreme Court to issue the five prerogative writs to enforce Fundamental Rights (Statement-I is true). Under Articles 109 and 110, a Money Bill originates only in the Lok Sabha with the President's prior recommendation, and the Rajya Sabha must return it within $14$ days (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-sgk-379-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: The 73rd Constitutional Amendment Act, 1992 added Part IX and the Eleventh Schedule to the Constitution of India, granting constitutional status to Panchayati Raj Institutions.\nStatement-II: The headquarters of the International Court of Justice (ICJ) is located in The Hague, Netherlands.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the constitutional amendment for Panchayati Raj and the seat of the UN's principal judicial organ.",
+    "explanation": "The 73rd Amendment Act (1992) introduced Part IX and the 11th Schedule for Panchayati Raj (Statement-I is true), and the ICJ sits at the Peace Palace in The Hague, Netherlands (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-brds-379-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: Starting from point $P$, Ananya walks $12\\text{ m}$ due North to reach $Q$, turns right and walks $15\\text{ m}$ to reach $R$, turns right and walks $20\\text{ m}$ to reach $S$, and finally turns right and walks $9\\text{ m}$ to reach $T$. What is the shortest straight-line distance between $P$ and $T$?",
+    "options": [
+      "$10\\text{ m}$",
+      "$14\\text{ m}$",
+      "$8\\text{ m}$",
+      "$12\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Track East-West and North-South coordinates from $P(0,0)$ and apply Pythagoras' theorem.",
+    "explanation": "Taking $P$ as $(0, 0)$: North $12\\text{ m}$ gives $Q(0, 12)$; right (East) $15\\text{ m}$ gives $R(15, 12)$; right (South) $20\\text{ m}$ gives $S(15, -8)$; right (West) $9\\text{ m}$ gives $T(6, -8)$. The straight-line distance is $PT = \\sqrt{6^2 + (-8)^2} = \\sqrt{36 + 64} = 10\\text{ m}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-ca-379-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Consider the following two statements:\nStatement-I: In a certain code, if `WATER` is written as `XCWIW` (by shifting consecutive letters by $+1, +2, +3, +4, +5$), then `STONE` is written as `TVRRJ`.\nStatement-II: In the number analogy `7 : 350 :: 9 : ?`, following the pattern $n : n^3 + n$, the missing number is $738$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the alphabetical shifts ($+1, +2, +3, +4, +5$) on `STONE` and compute $9^3 + 9$.",
+    "explanation": "Shifting `S(19), T(20), O(15), N(14), E(5)` by $+1, +2, +3, +4, +5$ gives `T(20), V(22), R(18), R(18), J(10)` (`TVRRJ`), so Statement-I is true. For Statement-II, $7^3 + 7 = 343 + 7 = 350$ and $9^3 + 9 = 729 + 9 = 738$, so Statement-II is true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

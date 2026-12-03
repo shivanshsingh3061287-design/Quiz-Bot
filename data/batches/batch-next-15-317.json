@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-cs-cso-317-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Convert the hexadecimal number $(\\text{2F})_{16}$ into its decimal and binary equivalents, and find the binary sum $(10110)_2 + (01101)_2$.",
+    "options": [
+      "$47_{10}$, $(101111)_2$, and $(100011)_2$",
+      "$45_{10}$, $(101101)_2$, and $(100011)_2$",
+      "$47_{10}$, $(101111)_2$, and $(100101)_2$",
+      "$31_{10}$, $(011111)_2$, and $(100011)_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\text{F}_{16} = 15_{10} = (1111)_2$ and $2_{16} = (0010)_2$.",
+    "explanation": "Decimal: $(\\text{2F})_{16} = 2 \\times 16^1 + 15 \\times 16^0 = 32 + 15 = 47_{10}$.\\nBinary: $2 \\rightarrow 0010$, $\\text{F} \\rightarrow 1111$, giving $(101111)_2$.\\nBinary addition: $(10110)_2 + (01101)_2 = 22 + 13 = 35_{10} = (100011)_2$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-sle-317-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** Phishing is a cyber-attack in which attackers send deceptive emails or create spoofed websites resembling trusted institutions to steal sensitive credentials such as passwords or banking details.\\n**Reason (R):** Attackers rely on social engineering and visual mimicry of legitimate brands to trick victims into voluntarily submitting confidential information on fraudulent pages.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about the mechanism behind phishing attacks.",
+    "explanation": "Phishing works by impersonating a trustworthy entity (via fake emails, SMS, or look-alike URLs) to manipulate users into revealing confidential credentials. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-gtct-317-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the sentence: *\"No sooner did the bell ring than the students rushed out of the classroom.\"*\\n\\nWhich transformation using **\"As soon as\"** preserves the exact meaning and tense of the original sentence?",
+    "options": [
+      "As soon as the bell rang, the students rushed out of the classroom.",
+      "As soon as the bell rings, the students rushed out of the classroom.",
+      "As soon as the bell rang than the students rushed out of the classroom.",
+      "As soon as did the bell ring, the students rushed out of the classroom."
+    ],
+    "correctIndex": 0,
+    "hint": "Remove inversion ('did ... ring' becomes simple past 'rang') and replace 'than' with a comma.",
+    "explanation": "'No sooner did the bell ring' is in the simple past tense with inversion. Transforming it to 'As soon as' restores normal subject-verb order ('the bell rang') and drops 'than' in favour of a comma.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-hs-317-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** In Khushwant Singh's *The Portrait of a Lady*, hundreds of sparrows sat silently around the grandmother's corpse and refused to eat the breadcrumbs offered by the author's mother.\\n**Reason (R):** During her years in the city house, the grandmother had spent her happiest half-hour every afternoon feeding those sparrows, forming a deep bond of affection with them.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the closing scene of *The Portrait of a Lady*.",
+    "explanation": "The sparrows' quiet refusal to touch the breadcrumbs and their silent departure after the corpse was carried away symbolised their mourning for the grandmother, who had lovingly fed them every afternoon. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-rcnm-317-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In CBSE note-making, complete grammatical sentences should be avoided; instead, short phrases, standard abbreviations, and an indented numbering system ($1, 1.1, 1.2$) should be used.\\n**Statement-II:** The summary accompanying note-making should be written in continuous paragraph form using the main points from the notes, within the prescribed word limit (about $50$ words).",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the CBSE marking scheme guidelines for Note-Making and Summarising.",
+    "explanation": "CBSE note-making requires concise phrases, recognisable abbreviations (listed in a key), and logical indentation (Statement-I), followed by a brief paragraph summary of around 50 words based on those notes (Statement-II). Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-bt-317-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Using the Binomial Theorem, evaluate $(101)^3$, and find the sum of all binomial coefficients in the expansion of $(1 + x)^6$.",
+    "options": [
+      "$1{,}030{,}301$ and $64$",
+      "$1{,}030{,}001$ and $64$",
+      "$1{,}030{,}301$ and $32$",
+      "$1{,}000{,}301$ and $64$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $101 = 100 + 1$ and substitute $x = 1$ in $(1 + x)^6$.",
+    "explanation": "$(100 + 1)^3 = 100^3 + 3(100)^2(1) + 3(100)(1)^2 + 1^3 = 1{,}000{,}000 + 30{,}000 + 300 + 1 = 1{,}030{,}301$.\\nSetting $x = 1$ in $(1 + x)^6$ gives $\\sum_{r=0}^6 \\binom{6}{r} = 2^6 = 64$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cnqe-317-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Find the modulus $|z|$ and multiplicative inverse $z^{-1}$ of the complex number $z = \\frac{1 + 2i}{1 - 3i}$.",
+    "options": [
+      "$|z| = \\frac{1}{\\sqrt{2}}$ and $z^{-1} = -1 - i$",
+      "$|z| = \\sqrt{2}$ and $z^{-1} = -1 + i$",
+      "$|z| = \\frac{1}{\\sqrt{2}}$ and $z^{-1} = 1 - i$",
+      "$|z| = \\frac{1}{2}$ and $z^{-1} = -1 - i$"
+    ],
+    "correctIndex": 0,
+    "hint": "Simplify $z$ into $a + ib$ form first, or use $z^{-1} = \\frac{1 - 3i}{1 + 2i}$.",
+    "explanation": "$$z = \\frac{(1 + 2i)(1 + 3i)}{1^2 + 3^2} = \\frac{1 + 5i - 6}{10} = -\\frac{1}{2} + \\frac{1}{2}i.$$\\nModulus: $|z| = \\sqrt{\\left(-\\frac{1}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2} = \\sqrt{\\frac{1}{2}} = \\frac{1}{\\sqrt{2}}$.\\nMultiplicative inverse: $z^{-1} = \\frac{1 - 3i}{1 + 2i} = \\frac{(1 - 3i)(1 - 2i)}{1^2 + 2^2} = \\frac{1 - 5i - 6}{5} = -1 - i$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cs-317-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Conic equation) with List-II (Centre/Radius or Foci):\\n\\n**List-I**\\n(P) $x^2 + y^2 - 4x + 6y - 12 = 0$\\n(Q) $y^2 = 12x$\\n(R) $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$\\n(S) $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$\\n\\n**List-II**\\n(1) Foci $(\\pm 4, 0)$\\n(2) Foci $(\\pm 5, 0)$\\n(3) Centre $(2, -3)$, radius $= 5$\\n(4) Focus $(3, 0)$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $c = \\sqrt{a^2 - b^2}$ for an ellipse and $c = \\sqrt{a^2 + b^2}$ for a hyperbola.",
+    "explanation": "(P) $(x-2)^2 + (y+3)^2 = 25 \\Rightarrow$ Centre $(2, -3)$, radius $5$ $\\rightarrow$ (3).\\n(Q) $4a = 12 \\Rightarrow a = 3 \\Rightarrow$ Focus $(3, 0)$ $\\rightarrow$ (4).\\n(R) Ellipse: $c = \\sqrt{25 - 9} = 4 \\Rightarrow$ Foci $(\\pm 4, 0)$ $\\rightarrow$ (1).\\n(S) Hyperbola: $c = \\sqrt{9 + 16} = 5 \\Rightarrow$ Foci $(\\pm 5, 0)$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-3d-317-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "Two vertices of $\\triangle ABC$ are $A(2, -1, 3)$ and $B(-4, 5, 1)$, and its centroid is $G(1, 2, -2)$. Find the coordinates of the third vertex $C$ and its distance from the origin.",
+    "options": [
+      "$(5, 2, -10)$ and $\\sqrt{129}$",
+      "$(5, 2, -10)$ and $\\sqrt{109}$",
+      "$(3, 2, -10)$ and $\\sqrt{113}$",
+      "$(5, 4, -8)$ and $\\sqrt{105}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $G = \\left(\\frac{x_1+x_2+x_3}{3}, \\frac{y_1+y_2+y_3}{3}, \\frac{z_1+z_2+z_3}{3}\\right)$.",
+    "explanation": "Let $C = (x, y, z)$. Then:\\n$\\frac{2 - 4 + x}{3} = 1 \\Rightarrow x = 5$,\\n$\\frac{-1 + 5 + y}{3} = 2 \\Rightarrow y = 2$,\\n$\\frac{3 + 1 + z}{3} = -2 \\Rightarrow z = -10$.\\nSo $C = (5, 2, -10)$, and its distance from the origin is $\\sqrt{5^2 + 2^2 + (-10)^2} = \\sqrt{25 + 4 + 100} = \\sqrt{129}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ld-317-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "**Statement-I:** $\\lim_{x \\to 0} \\frac{\\sin ax}{\\sin bx} = \\frac{a}{b}$ for any non-zero real constants $a$ and $b$.\\n**Statement-II:** The derivative of $f(x) = \\frac{x}{x + 1}$ at $x = 1$ is $\\frac{1}{4}$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$ for Statement-I and the quotient rule for Statement-II.",
+    "explanation": "For Statement-I: $\\lim_{x \\to 0} \\frac{\\sin ax}{ax} \\cdot \\frac{bx}{\\sin bx} \\cdot \\frac{a}{b} = 1 \\cdot 1 \\cdot \\frac{a}{b} = \\frac{a}{b}$ (true).\\nFor Statement-II: $f'(x) = \\frac{(x+1)(1) - x(1)}{(x+1)^2} = \\frac{1}{(x+1)^2}$, so $f'(1) = \\frac{1}{4}$ (true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-li-317-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Solve the system of linear inequalities $3x - 7 > 2(x - 6)$ and $6 - x > 11 - 2x$, and identify the smallest integer $x$ satisfying both inequalities.",
+    "options": [
+      "$x \\in (5, \\infty)$; smallest integer $= 6$",
+      "$x \\in (-5, \\infty)$; smallest integer $= -4$",
+      "$x \\in (5, \\infty)$; smallest integer $= 5$",
+      "$x \\in (-5, 5)$; smallest integer $= -4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve each inequality separately and take the intersection of both solution sets.",
+    "explanation": "From $3x - 7 > 2x - 12$, we get $x > -5$.\\nFrom $6 - x > 11 - 2x$, we get $x > 5$.\\nThe common solution is $x \\in (5, \\infty)$, and the smallest integer strictly greater than $5$ is $6$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-pc-317-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "How many $4$-letter words (with or without meaning) can be formed using the letters of the word `ROSE` without repetition, and how many of them begin with a vowel?",
+    "options": [
+      "$24$ total words; $12$ start with a vowel",
+      "$24$ total words; $6$ start with a vowel",
+      "$256$ total words; $128$ start with a vowel",
+      "$12$ total words; $6$ start with a vowel"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $4!$ for the total permutations, and fix the first position with either `O` or `E` ($2$ choices).",
+    "explanation": "Total $4$-letter words without repetition $= 4! = 24$.\\nFor words starting with a vowel (`O` or `E`), the first position has $2$ choices and the remaining $3$ positions can be arranged in $3! = 6$ ways, giving $2 \\times 6 = 12$ words.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-prob-317-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Statement-I:** For any two events $A$ and $B$ associated with a random experiment, $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.\\n**Statement-II:** If $A$ and $B$ are mutually exclusive events, then $P(A \\cap B) = 0$ and $P(A \\cup B) = P(A) + P(B)$.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the addition theorem of probability and the definition of mutually exclusive events.",
+    "explanation": "Both statements are standard axiomatic probability results: Statement-I is the general addition rule, and Statement-II follows when $A \\cap B = \\emptyset$ (mutually exclusive).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-rf-317-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Find the domain and range of the real-valued function $f(x) = \\sqrt{9 - x^2}$.",
+    "options": [
+      "Domain: $[-3, 3]$, Range: $[0, 3]$",
+      "Domain: $[-3, 3]$, Range: $[-3, 3]$",
+      "Domain: $(0, 3)$, Range: $[0, 3]$",
+      "Domain: $\\mathbb{R}$, Range: $[0, 9]$"
+    ],
+    "correctIndex": 0,
+    "hint": "Require $9 - x^2 \\ge 0$ for the domain, and note that the principal square root is non-negative.",
+    "explanation": "For $f(x)$ to be real, $9 - x^2 \\ge 0 \\Rightarrow x^2 \\le 9 \\Rightarrow x \\in [-3, 3]$ (Domain).\\nAs $x$ varies over $[-3, 3]$, $9 - x^2$ varies over $[0, 9]$, so $\\sqrt{9 - x^2}$ varies over $[0, 3]$ (Range).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ss-317-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "The $3^{\\text{rd}}$ term of a Geometric Progression (GP) is $24$ and its $6^{\\text{th}}$ term is $192$. Find the $10^{\\text{th}}$ term of the GP.",
+    "options": [
+      "1536",
+      "3072",
+      "6144",
+      "2048"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide $a_6 = ar^5$ by $a_3 = ar^2$ to find the common ratio $r$.",
+    "explanation": "$a_3 = ar^2 = 24$ and $a_6 = ar^5 = 192$.\\nDividing gives $r^3 = \\frac{192}{24} = 8 \\Rightarrow r = 2$.\\nThen $a(2)^2 = 24 \\Rightarrow a = 6$.\\nTherefore, $a_{10} = ar^9 = 6 \\times 2^9 = 6 \\times 512 = 3072$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

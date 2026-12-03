@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10_math_qe_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Find the roots of the quadratic equation $x^2 - 3x - 10 = 0$.",
+    "options": [
+      "$5, -2$",
+      "$-5, 2$",
+      "$5, 2$",
+      "$-5, -2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split the middle term $-3x$ into $-5x + 2x$.",
+    "explanation": "$x^2 - 3x - 10 = x^2 - 5x + 2x - 10 = x(x - 5) + 2(x - 5) = (x - 5)(x + 2) = 0$, giving roots $x = 5$ and $x = -2$.",
+    "source": "NCERT Class 10 Mathematics — Quadratic Equations"
+  },
+  {
+    "id": "cbse10_math_rn_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Given that $\\text{HCF}(306, 657) = 9$, find $\\text{LCM}(306, 657)$.",
+    "options": [
+      "$22338$",
+      "$22383$",
+      "$21338$",
+      "$20338$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{HCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$.",
+    "explanation": "$\\text{LCM}(306, 657) = \\frac{306 \\times 657}{9} = 34 \\times 657 = 22338$.",
+    "source": "NCERT Class 10 Mathematics — Real Numbers"
+  },
+  {
+    "id": "cbse10_math_sat_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "The length of the shadow of a vertical pole on level ground is $\\sqrt{3}$ times the height of the pole. What is the angle of elevation of the Sun?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\tan\\theta = \\frac{\\text{Height of pole}}{\\text{Length of shadow}}$.",
+    "explanation": "Let the height of the pole be $h$, so the shadow length is $\\sqrt{3}h$. Then $\\tan\\theta = \\frac{h}{\\sqrt{3}h} = \\frac{1}{\\sqrt{3}} \\implies \\theta = 30^\\circ$.",
+    "source": "NCERT Class 10 Mathematics — Some Applications of Trigonometry"
+  },
+  {
+    "id": "cbse10_math_stat_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "For the following frequency distribution of marks obtained by students, identify the modal class:\n$0-10$: $4$, $10-20$: $7$, $20-30$: $15$, $30-40$: $9$, $40-50$: $5$.",
+    "options": [
+      "$10-20$",
+      "$20-30$",
+      "$30-40$",
+      "$40-50$"
+    ],
+    "correctIndex": 1,
+    "hint": "The modal class is the class interval having the highest frequency.",
+    "explanation": "Here the maximum frequency is $15$, which corresponds to the class interval $20-30$. Therefore, $20-30$ is the modal class.",
+    "source": "NCERT Class 10 Mathematics — Statistics"
+  },
+  {
+    "id": "cbse10_math_sav_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 30,
+    "question": "A solid sphere of radius $r$ is melted and recast into the shape of a solid cone of height $r$. What is the radius of the base of the cone?",
+    "options": [
+      "$r$",
+      "$2r$",
+      "$3r$",
+      "$4r$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equate the volume of the sphere ($\\frac{4}{3}\\pi r^3$) to the volume of the cone ($\\frac{1}{3}\\pi R^2 h$).",
+    "explanation": "Equating volumes: $\\frac{4}{3}\\pi r^3 = \\frac{1}{3}\\pi R^2 (r) \\implies R^2 = 4r^2 \\implies R = 2r$.",
+    "source": "NCERT Class 10 Mathematics — Surface Areas and Volumes"
+  },
+  {
+    "id": "cbse10_math_tri_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $\\triangle ABC \\sim \\triangle DEF$ such that $AB = 3\\text{ cm}$, $DE = 6\\text{ cm}$, and $BC = 4\\text{ cm}$, find $EF$.",
+    "options": [
+      "$4\\text{ cm}$",
+      "$6\\text{ cm}$",
+      "$8\\text{ cm}$",
+      "$12\\text{ cm}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Corresponding sides of similar triangles are proportional: $\\frac{AB}{DE} = \\frac{BC}{EF}$.",
+    "explanation": "Since $\\triangle ABC \\sim \\triangle DEF$, $\\frac{AB}{DE} = \\frac{BC}{EF} \\implies \\frac{3}{6} = \\frac{4}{EF} \\implies EF = \\frac{4 \\times 6}{3} = 8\\text{ cm}$.",
+    "source": "NCERT Class 10 Mathematics — Triangles"
+  },
+  {
+    "id": "cbse10_sci_cre_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "When lead nitrate $\\text{Pb}(\\text{NO}_3)_2$ is heated strongly in a dry test tube, brown fumes are evolved. Which gas is responsible for these brown fumes?",
+    "options": [
+      "Oxygen ($\\text{O}_2$)",
+      "Nitrogen dioxide ($\\text{NO}_2$)",
+      "Nitrous oxide ($\\text{N}_2\\text{O}$)",
+      "Nitric oxide ($\\text{NO}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Thermal decomposition of lead nitrate produces lead oxide, oxygen, and a reddish-brown gas.",
+    "explanation": "On heating, $2\\text{Pb}(\\text{NO}_3)_2(s) \\to 2\\text{PbO}(s) + 4\\text{NO}_2(g) + \\text{O}_2(g)$. The brown fumes are due to the evolution of nitrogen dioxide ($\\text{NO}_2$) gas.",
+    "source": "NCERT Class 10 Science — Chemical Reactions and Equations"
+  },
+  {
+    "id": "cbse10_sci_lrr_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of the power of a lens?",
+    "options": [
+      "Metre ($\\text{m}$)",
+      "Dioptre ($\\text{D}$)",
+      "Watt ($\\text{W}$)",
+      "Candela ($\\text{cd}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "$1$ unit equals $1\\text{ m}^{-1}$ (the power of a lens whose focal length is $1\\text{ m}$).",
+    "explanation": "The SI unit of power of a lens is 'dioptre', denoted by the letter $\\text{D}$, where $1\\text{ D} = 1\\text{ m}^{-1}$.",
+    "source": "NCERT Class 10 Science — Light: Reflection and Refraction"
+  },
+  {
+    "id": "cbse10_sst_ds_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which sector of the Indian economy is also known as the 'Service Sector'?",
+    "options": [
+      "Primary Sector",
+      "Secondary Sector",
+      "Tertiary Sector",
+      "Unorganised Sector"
+    ],
+    "correctIndex": 2,
+    "hint": "It includes transport, storage, communication, banking, and trade.",
+    "explanation": "Since activities in the Tertiary Sector generate services rather than goods, it is also called the Service Sector.",
+    "source": "NCERT Class 10 Economics — Sectors of the Indian Economy"
+  },
+  {
+    "id": "cbse10_sst_fwr_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In which year was 'Project Tiger' launched in India to conserve the tiger population?",
+    "options": [
+      "$1968$",
+      "$1973$",
+      "$1980$",
+      "$1986$"
+    ],
+    "correctIndex": 1,
+    "hint": "It was launched one year after the Wildlife Protection Act of 1972.",
+    "explanation": "'Project Tiger', one of the well-publicised wildlife campaigns in the world, was launched in $1973$.",
+    "source": "NCERT Class 10 Geography — Forest and Wildlife Resources"
+  },
+  {
+    "id": "cbse10_sst_grc_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What does a 'Secular State' mean under the Constitution of India?",
+    "options": [
+      "The state promotes one official national religion.",
+      "There is no official religion for the Indian state, and all citizens have freedom to profess, practise, and propagate any religion.",
+      "Citizens are prohibited from practising religion even in private.",
+      "Only religious leaders are allowed to contest elections."
+    ],
+    "correctIndex": 1,
+    "hint": "Unlike Sri Lanka (Buddhism) or Pakistan (Islam), the Indian Constitution does not give special status to any religion.",
+    "explanation": "In a secular state like India, there is no official religion for the state, and the Constitution provides all individuals and communities freedom to profess, practice, and propagate any religion, or not to follow any.",
+    "source": "NCERT Class 10 Political Science — Gender, Religion and Caste"
+  },
+  {
+    "id": "cbse10_sst_gie_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which international organisation sets rules regarding international trade and aims to liberalise international trade?",
+    "options": [
+      "World Bank",
+      "International Monetary Fund (IMF)",
+      "World Trade Organisation (WTO)",
+      "UNESCO"
+    ],
+    "correctIndex": 2,
+    "hint": "Started at the initiative of developed countries, its headquarters is in Geneva.",
+    "explanation": "The World Trade Organisation (WTO) is an international organisation whose aim is to liberalise international trade and establish rules regarding international trade.",
+    "source": "NCERT Class 10 Economics — Globalisation and the Indian Economy"
+  },
+  {
+    "id": "cbse10_sst_mi_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which industry is considered the 'basic industry' because all other industries — heavy, medium, and light — depend on it for their machinery?",
+    "options": [
+      "Cotton textile industry",
+      "Iron and steel industry",
+      "Sugar industry",
+      "Automobile industry"
+    ],
+    "correctIndex": 1,
+    "hint": "Steel is needed to manufacture engineering goods, construction material, defence, medical, and scientific equipment.",
+    "explanation": "The iron and steel industry is the basic industry since all the other industries — heavy, medium, and light — depend on it for their machinery.",
+    "source": "NCERT Class 10 Geography — Manufacturing Industries"
+  },
+  {
+    "id": "cbse10_sst_mer_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which ore is used in the manufacture of aluminium and is formed by the decomposition of a wide variety of rocks rich in aluminium silicates?",
+    "options": [
+      "Mica",
+      "Bauxite",
+      "Limestone",
+      "Copper"
+    ],
+    "correctIndex": 1,
+    "hint": "Odisha was the largest producing state of this ore in India.",
+    "explanation": "Though several ores contain aluminium, it is from bauxite (a clay-like substance) that alumina and later aluminium are obtained.",
+    "source": "NCERT Class 10 Geography — Minerals and Energy Resources"
+  },
+  {
+    "id": "cbse10_sst_mc_08",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is an asset that a borrower owns (such as land, building, vehicle, or deposits with banks) and uses as a guarantee to a lender until the loan is repaid called?",
+    "options": [
+      "Demand deposit",
+      "Collateral",
+      "Cheque",
+      "Currency"
+    ],
+    "correctIndex": 1,
+    "hint": "If the borrower fails to repay the loan, the lender has the right to sell this asset to obtain payment.",
+    "explanation": "Collateral is an asset that the borrower owns (such as land, building, vehicle, livestocks, deposits with banks) and uses as a guarantee to a lender until the loan is repaid.",
+    "source": "NCERT Class 10 Economics — Money and Credit"
+  }
+]

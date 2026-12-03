@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_bio_rep_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a flowering plant, each anther contains $4$ microsporangia, and each microsporangium has $100$ functional microspore mother cells (MMCs). If every MMC undergoes meiosis and all resulting microspores develop into pollen grains, calculate the total number of meiotic divisions required and total pollen grains produced by $5$ such anthers.",
+    "options": [
+      "$2000$ meiotic divisions and $8000$ pollen grains",
+      "$500$ meiotic divisions and $2000$ pollen grains",
+      "$2000$ meiotic divisions and $4000$ pollen grains",
+      "$8000$ meiotic divisions and $2000$ pollen grains"
+    ],
+    "correctIndex": 0,
+    "hint": "Each MMC undergoes $1$ meiotic division to yield $4$ microspores (pollen grains).",
+    "explanation": "Number of MMCs per anther $= 4 \\times 100 = 400$. Across $5$ anthers, total MMCs $= 5 \\times 400 = 2000$. Since $1$ MMC undergoes $1$ meiotic division to form $4$ pollen grains, $2000$ meiotic divisions produce $2000 \\times 4 = 8000$ pollen grains.",
+    "source": "PYQ-Pattern (NEET-UG Biology — Sexual Reproduction in Flowering Plants)"
+  },
+  {
+    "id": "neet_bio_soap_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In dicotyledonous stems, vascular bundles are arranged in a ring and are conjoint, collateral, and open, whereas in monocotyledonous stems they are scattered and closed.\\nReason (R): Dicot stem vascular bundles possess intrafascicular cambium between xylem and phloem enabling secondary growth, whereas monocot stem vascular bundles lack cambium.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "In plant anatomy, 'open' vs 'closed' vascular bundles refers to the presence or absence of cambium.",
+    "explanation": "Dicot stems have cambium between primary xylem and phloem (open bundles) allowing secondary tissues to form, while monocot stems lack cambium (closed bundles) and show no secondary growth. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG Biology — Anatomy of Flowering Plants)"
+  },
+  {
+    "id": "neet_chem_bpc_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding protein structure:\\nStatement I: Denaturation of a protein disrupts its secondary and tertiary structures (causing loss of biological activity) while leaving its primary structure intact.\\nStatement II: The $\\alpha$-helix and $\\beta$-pleated sheet secondary structures of proteins are stabilised primarily by hydrogen bonds between $-\\text{CO}-$ and $-\\text{NH}-$ groups of the peptide backbone.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Covalent peptide bonds (primary structure) are not broken by mild heat or pH-induced denaturation.",
+    "explanation": "Both statements are true. Denaturation unfolds $2^\\circ$ and $3^\\circ$ structures without cleaving covalent peptide bonds ($1^\\circ$ structure), and $2^\\circ$ structures ($\\alpha$-helix, $\\beta$-sheet) are held together by backbone hydrogen bonds.",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Biomolecules)"
+  },
+  {
+    "id": "neet_chem_cb_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Molecule) with List II (VSEPR Geometry & Central Atom Hybridisation):\\nList I:\\n(A) $\\text{SF}_4$\\n(B) $\\text{ClF}_3$\\n(C) $\\text{XeF}_4$\\n(D) $\\text{IF}_7$\\n\\nList II:\\n(I) T-shaped, $sp^3d$\\n(II) Pentagonal bipyramidal, $sp^3d^3$\\n(III) See-saw, $sp^3d$\\n(IV) Square planar, $sp^3d^2$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Count bond pairs and lone pairs: $\\text{SF}_4$ ($4+1$), $\\text{ClF}_3$ ($3+2$), $\\text{XeF}_4$ ($4+2$), $\\text{IF}_7$ ($7+0$).",
+    "explanation": "$\\text{SF}_4$ ($4$ bp $+ 1$ lp) is see-saw, $sp^3d$ (A-III); $\\text{ClF}_3$ ($3$ bp $+ 2$ lp) is T-shaped, $sp^3d$ (B-I); $\\text{XeF}_4$ ($4$ bp $+ 2$ lp) is square planar, $sp^3d^2$ (C-IV); and $\\text{IF}_7$ ($7$ bp $+ 0$ lp) is pentagonal bipyramidal, $sp^3d^3$ (D-II).",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Chemical Bonding)"
+  },
+  {
+    "id": "neet_chem_ck_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case-Based Data: For the reaction $A + 2B \\rightarrow C$ at $298\\text{ K}$, initial rate measurements give: (1) $[A] = 0.10\\text{ M}, [B] = 0.10\\text{ M}, \\text{rate} = 2.0 \\times 10^{-3}\\text{ M s}^{-1}$; (2) $[A] = 0.20\\text{ M}, [B] = 0.10\\text{ M}, \\text{rate} = 4.0 \\times 10^{-3}\\text{ M s}^{-1}$; (3) $[A] = 0.20\\text{ M}, [B] = 0.20\\text{ M}, \\text{rate} = 1.6 \\times 10^{-2}\\text{ M s}^{-1}$. What are the rate law and overall order?",
+    "options": [
+      "$\\text{Rate} = k[A][B]^2$, overall order $= 3$",
+      "$\\text{Rate} = k[A]^2[B]$, overall order $= 3$",
+      "$\\text{Rate} = k[A][B]$, overall order $= 2$",
+      "$\\text{Rate} = k[A]^2[B]^2$, overall order $= 4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare (1) & (2) to find order in $A$, and (2) & (3) to find order in $B$.",
+    "explanation": "From experiments (1) and (2), doubling $[A]$ at constant $[B]$ doubles the rate, so order in $A$ is $1$. From (2) and (3), doubling $[B]$ at constant $[A]$ quadruples the rate ($4.0 \\times 10^{-3} \\to 16.0 \\times 10^{-3}$), so order in $B$ is $2$. Thus $\\text{Rate} = k[A][B]^2$ and overall order $= 1 + 2 = 3$.",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Chemical Kinetics)"
+  },
+  {
+    "id": "neet_chem_ct_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "On a $P\\text{–}V$ indicator diagram, an ideal gas expands from the same initial state $(P_1, V_1)$ to the same final volume $V_2 > V_1$ via two reversible paths: (i) isothermal expansion, and (ii) adiabatic expansion. Which curve lies higher on the $P\\text{–}V$ diagram and produces greater expansion work?",
+    "options": [
+      "The isothermal curve lies higher and yields greater expansion work ($W_{\\text{iso}} > W_{\\text{adia}}$)",
+      "The adiabatic curve lies higher and yields greater expansion work ($W_{\\text{adia}} > W_{\\text{iso}}$)",
+      "Both curves coincide at all volumes and yield identical work",
+      "The adiabatic curve lies higher, but the isothermal curve yields greater work"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare slopes: $PV = \\text{const}$ vs $PV^\\gamma = \\text{const}$ (with $\\gamma > 1$), and remember work equals the area under the $P\\text{–}V$ curve.",
+    "explanation": "Because $\\gamma = C_p/C_v > 1$, the adiabatic curve $P \\propto V^{-\\gamma}$ drops more steeply than the isothermal curve $P \\propto V^{-1}$. Hence the isothermal curve stays higher throughout $V_1 \\to V_2$, enclosing a larger area and giving $W_{\\text{iso}} > W_{\\text{adia}}$.",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Thermodynamics)"
+  },
+  {
+    "id": "neet_chem_cc_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Calculate the spin-only magnetic moments ($\\mu$) of $\\text{K}_3[\\text{Fe(CN)}_6]$ and $\\text{K}_4[\\text{Fe(CN)}_6]$, and find their sum. (Atomic number of $\\text{Fe} = 26$)",
+    "options": [
+      "$1.73\\text{ BM}$ ($\\mu_1 = 1.73\\text{ BM}$, $\\mu_2 = 0\\text{ BM}$)",
+      "$5.92\\text{ BM}$ ($\\mu_1 = 5.92\\text{ BM}$, $\\mu_2 = 0\\text{ BM}$)",
+      "$6.63\\text{ BM}$ ($\\mu_1 = 1.73\\text{ BM}$, $\\mu_2 = 4.90\\text{ BM}$)",
+      "$4.90\\text{ BM}$ ($\\mu_1 = 0\\text{ BM}$, $\\mu_2 = 4.90\\text{ BM}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "$\\text{CN}^-$ is a strong-field ligand; find unpaired electrons $n$ in low-spin $3d^5$ ($\\text{Fe}^{3+}$) and low-spin $3d^6$ ($\\text{Fe}^{2+}$).",
+    "explanation": "In $\\text{K}_3[\\text{Fe(CN)}_6]$, $\\text{Fe}^{3+}$ ($3d^5$) is low-spin ($t_{2g}^5 e_g^0$) with $n = 1$ unpaired electron, giving $\\mu_1 = \\sqrt{1(3)} = 1.73\\text{ BM}$. In $\\text{K}_4[\\text{Fe(CN)}_6]$, $\\text{Fe}^{2+}$ ($3d^6$) is low-spin ($t_{2g}^6 e_g^0$) with $n = 0$, giving $\\mu_2 = 0\\text{ BM}$. Their sum is $1.73\\text{ BM}$.",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Coordination Compounds)"
+  },
+  {
+    "id": "neet_chem_honc_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Carboxylic acids are significantly stronger acids than phenols, even though both form resonance-stabilised conjugate bases.\\nReason (R): In a carboxylate ion ($\\text{RCOO}^-$), the negative charge is delocalised equally over two equivalent electronegative oxygen atoms, whereas in a phenoxide ion ($\\text{C}_6\\text{H}_5\\text{O}^-$), the negative charge is delocalised over one oxygen and less electronegative ring carbons via non-equivalent structures.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare equivalent resonance in $\\text{RCOO}^-$ with non-equivalent resonance in phenoxide.",
+    "explanation": "Equivalent resonance structures in $\\text{RCOO}^-$ place the negative charge solely on two electronegative oxygen atoms, giving much greater stabilisation than phenoxide's resonance into carbon atoms. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Aldehydes, Ketones & Carboxylic Acids)"
+  },
+  {
+    "id": "neet_chem_ocph_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding carbocation stability:\\nStatement I: Hyperconjugation explains the carbocation stability order $(\\text{CH}_3)_3\\text{C}^+ > (\\text{CH}_3)_2\\text{CH}^+ > \\text{CH}_3\\text{CH}_2^+ > \\text{CH}_3^+$.\\nStatement II: Greater the number of $\\alpha$-hydrogen atoms attached to the carbons adjacent to the positively charged $sp^2$ carbon, greater is the number of hyperconjugative structures and stability.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Count $\\alpha$-hydrogens: $9$ in $(\\text{CH}_3)_3\\text{C}^+$, $6$ in $(\\text{CH}_3)_2\\text{CH}^+$, $3$ in $\\text{CH}_3\\text{CH}_2^+$, and $0$ in $\\text{CH}_3^+$.",
+    "explanation": "Both statements are true. Overlap of adjacent $\\text{C}-\\text{H}$ $\\sigma$-bonds with the vacant $2p$ orbital of the carbocation delocalises positive charge; more $\\alpha$-hydrogens ($9 > 6 > 3 > 0$) yield higher stability.",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — General Organic Chemistry)"
+  },
+  {
+    "id": "neet_chem_ppdf_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Oxide) with List II (Acid–Base Nature):\\nList I:\\n(A) $\\text{Cl}_2\\text{O}_7$\\n(B) $\\text{Na}_2\\text{O}$\\n(C) $\\text{Al}_2\\text{O}_3$\\n(D) $\\text{N}_2\\text{O}$\\n\\nList II:\\n(I) Strongly basic oxide\\n(II) Neutral oxide\\n(III) Strongly acidic oxide\\n(IV) Amphoteric oxide",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall NCERT Periodicity: $\\text{CO}, \\text{NO}, \\text{N}_2\\text{O}$ are neutral, $\\text{Al}_2\\text{O}_3$ is amphoteric.",
+    "explanation": "$\\text{Cl}_2\\text{O}_7$ (anhydride of $\\text{HClO}_4$) is strongly acidic (A-III); $\\text{Na}_2\\text{O}$ is strongly basic (B-I); $\\text{Al}_2\\text{O}_3$ reacts with both acids and bases (amphoteric, C-IV); and $\\text{N}_2\\text{O}$ is a neutral oxide (D-II).",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Periodicity & p-Block)"
+  },
+  {
+    "id": "neet_chem_rre_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Calculate the quantity of electricity (in coulombs) required to reduce $1\\text{ mol}$ of $\\text{Cr}_2\\text{O}_7^{2-}$ completely to $\\text{Cr}^{3+}$ in acidic medium. (Take $1\\text{ F} = 96500\\text{ C mol}^{-1}$)",
+    "options": [
+      "$5.79 \\times 10^5\\text{ C}$",
+      "$2.895 \\times 10^5\\text{ C}$",
+      "$9.65 \\times 10^4\\text{ C}$",
+      "$3.86 \\times 10^5\\text{ C}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance the half-reaction $\\text{Cr}_2\\text{O}_7^{2-} + 14\\text{H}^+ + ne^- \\rightarrow 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O}$ to find $n$.",
+    "explanation": "In $\\text{Cr}_2\\text{O}_7^{2-} + 14\\text{H}^+ + 6e^- \\rightarrow 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O}$, reducing $1\\text{ mol}$ of $\\text{Cr}_2\\text{O}_7^{2-}$ requires $6\\text{ mol}$ of electrons ($6\\text{ F}$). Hence $Q = 6 \\times 96500 = 579{,}000\\text{ C} = 5.79 \\times 10^5\\text{ C}$.",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Electrochemistry)"
+  },
+  {
+    "id": "neet_chem_se_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "On a vapour pressure–mole fraction diagram for a binary mixture of ethanol and acetone, the total vapour pressure curve lies **above** the ideal Raoult's law straight line. Which molecular interaction and thermodynamic signs correspond to this positive deviation?",
+    "options": [
+      "A–B interactions are weaker than A–A and B–B interactions; $\\Delta H_{\\text{mix}} > 0$ and $\\Delta V_{\\text{mix}} > 0$",
+      "A–B interactions are stronger than A–A and B–B interactions; $\\Delta H_{\\text{mix}} < 0$ and $\\Delta V_{\\text{mix}} < 0$",
+      "A–B interactions equal A–A and B–B interactions; $\\Delta H_{\\text{mix}} = 0$ and $\\Delta V_{\\text{mix}} = 0$",
+      "A–B interactions are weaker than A–A and B–B interactions; $\\Delta H_{\\text{mix}} < 0$ and $\\Delta V_{\\text{mix}} > 0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Adding acetone breaks hydrogen bonds between ethanol molecules, absorbing heat and increasing volume.",
+    "explanation": "In ethanol + acetone, acetone molecules disrupt hydrogen bonding among ethanol molecules, making A–B attractions weaker than A–A and B–B. Escaping tendency increases (higher vapour pressure), heat is absorbed ($\\Delta H_{\\text{mix}} > 0$), and volume expands ($\\Delta V_{\\text{mix}} > 0$).",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Solutions)"
+  },
+  {
+    "id": "neet_chem_sbc_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding concentration terms:\\nStatement I: Molality ($m$) and mole fraction ($\\chi$) are independent of temperature, whereas molarity ($M$) changes with temperature.\\nStatement II: Molarity depends on the volume of the solution (which varies with temperature), whereas molality and mole fraction depend solely on masses/moles of components.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Mass is temperature-invariant, whereas liquid volume expands on heating.",
+    "explanation": "Both statements are true. Since molarity equals moles of solute per litre of solution and solution volume changes with temperature, molarity is temperature-dependent, whereas mass-based molality and mole fraction are invariant with temperature.",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Some Basic Concepts of Chemistry)"
+  },
+  {
+    "id": "neet_chem_sa_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In a multi-electron atom, the $4s$ orbital is filled before the $3d$ orbital according to the Aufbau principle.\\nReason (R): By the $(n + l)$ rule, the $4s$ orbital has $n + l = 4 + 0 = 4$, which is lower than that of the $3d$ orbital ($n + l = 3 + 2 = 5$), giving $4s$ lower energy when unoccupied.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare $(n + l)$ values for $4s$ ($l = 0$) and $3d$ ($l = 2$).",
+    "explanation": "According to the Bohr-Bury $(n + l)$ rule, lower $(n + l)$ corresponds to lower orbital energy. Because $4s$ has $n + l = 4$ and $3d$ has $n + l = 5$, $4s$ is filled first. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG Chemistry — Structure of Atom)"
+  },
+  {
+    "id": "neet_phy_ce_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding metallic conductors:\\nStatement I: Raising the temperature of a metallic conductor increases its electrical resistivity $\\rho$ because more frequent lattice-ion collisions reduce the average relaxation time $\\tau$.\\nStatement II: The electrical resistivity of a metal is given by $\\rho = \\frac{m}{n e^2 \\tau}$, where $n$ is the free-electron number density (nearly constant in metals) and $\\tau$ decreases as temperature rises.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Drude's formula $\\rho = \\frac{m}{n e^2 \\tau}$ and how thermal agitation affects $\\tau$ in metals.",
+    "explanation": "Both statements are true. In metals, $n$ is practically independent of temperature, while increased thermal vibration of lattice ions shortens the mean free time $\\tau$ between collisions, raising $\\rho = \\frac{m}{n e^2 \\tau}$.",
+    "source": "PYQ-Pattern (NEET-UG Physics — Current Electricity)"
+  }
+]

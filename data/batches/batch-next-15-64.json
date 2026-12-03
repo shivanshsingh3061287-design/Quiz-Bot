@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_gi_ca_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "Select the option that is related to the third number in the same way as the second number is related to the first number: $12 : 144 :: 15 : ?$",
+    "options": [
+      "$196$",
+      "$225$",
+      "$256$",
+      "$300$"
+    ],
+    "correctIndex": 1,
+    "hint": "The second number is the square of the first number.",
+    "explanation": "Since $12^2 = 144$, applying the same relation gives $15^2 = 225$.",
+    "source": "SSC-CGL General Intelligence syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_gi_nv_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "How many triangles are formed in a square when both of its diagonals are drawn?",
+    "options": [
+      "$4$",
+      "$6$",
+      "$8$",
+      "$10$"
+    ],
+    "correctIndex": 2,
+    "hint": "Count the $4$ small triangles first, then count the larger triangles formed by combining two adjacent small triangles.",
+    "explanation": "Drawing both diagonals divides the square into $4$ small triangles, and each pair of adjacent small triangles forms $4$ larger right-angled triangles (two on each diagonal), giving $4 + 4 = 8$ triangles in total.",
+    "source": "SSC-CGL General Intelligence syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_gi_sc_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "Find the next number in the series: $3, 9, 27, 81, ?$",
+    "options": [
+      "$162$",
+      "$216$",
+      "$243$",
+      "$324$"
+    ],
+    "correctIndex": 2,
+    "hint": "Each term is multiplied by $3$ to get the next term.",
+    "explanation": "This is a geometric progression with common ratio $3$: $3 \\times 3 = 9$, $9 \\times 3 = 27$, $27 \\times 3 = 81$, and $81 \\times 3 = 243$.",
+    "source": "SSC-CGL General Intelligence syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_gi_sv_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Statements:\n1. All cats are mammals.\n2. All mammals are animals.\n\nWhich of the following conclusions logically follows?",
+    "options": [
+      "All animals are cats",
+      "All cats are animals",
+      "Some animals are not mammals",
+      "No cat is an animal"
+    ],
+    "correctIndex": 1,
+    "hint": "If set $A \\subseteq B$ and $B \\subseteq C$, then $A \\subseteq C$.",
+    "explanation": "Since all cats belong to the set of mammals, and all mammals belong to the set of animals, it necessarily follows that all cats are animals.",
+    "source": "SSC-CGL General Intelligence syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_as_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "If $x - \\frac{1}{x} = 4$, what is the value of $x^2 + \\frac{1}{x^2}$?",
+    "options": [
+      "$14$",
+      "$16$",
+      "$18$",
+      "$20$"
+    ],
+    "correctIndex": 2,
+    "hint": "Square both sides of $x - \\frac{1}{x} = 4$.",
+    "explanation": "Squaring both sides: $\\left(x - \\frac{1}{x}\\right)^2 = 4^2 \\implies x^2 + \\frac{1}{x^2} - 2 = 16 \\implies x^2 + \\frac{1}{x^2} = 18$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_di_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "In a company of $500$ employees, $30\\%$ work in Operations, $25\\%$ in Sales, $20\\%$ in Engineering, and the remaining work in Administration. How many employees work in Administration?",
+    "options": [
+      "$100$",
+      "$125$",
+      "$150$",
+      "$175$"
+    ],
+    "correctIndex": 1,
+    "hint": "Subtract the sum of the given percentages from $100\\%$.",
+    "explanation": "Percentage in Administration $= 100\\% - (30\\% + 25\\% + 20\\%) = 25\\%$. Number of employees $= 25\\%$ of $500 = \\frac{25}{100} \\times 500 = 125$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_gm_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the curved surface area of a right circular cylinder of radius $7\\text{ cm}$ and height $10\\text{ cm}$ (take $\\pi = \\frac{22}{7}$)?",
+    "options": [
+      "$220\\text{ cm}^2$",
+      "$440\\text{ cm}^2$",
+      "$748\\text{ cm}^2$",
+      "$1540\\text{ cm}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\text{CSA} = 2\\pi r h$.",
+    "explanation": "Curved surface area $= 2\\pi rh = 2 \\times \\frac{22}{7} \\times 7 \\times 10 = 440\\text{ cm}^2$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_ns_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the remainder when $17^{20}$ is divided by $16$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$4$",
+      "$15$"
+    ],
+    "correctIndex": 1,
+    "hint": "Note that $17 = 16 + 1$, so $17 \\equiv 1 \\pmod{16}$.",
+    "explanation": "Since $17 \\equiv 1 \\pmod{16}$, we have $17^{20} \\equiv 1^{20} = 1 \\pmod{16}$. Therefore, the remainder is $1$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_ppl_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A trader sells an item for ₹$540$ and incurs a loss of $10\\%$. What was the cost price of the item?",
+    "options": [
+      "₹$580$",
+      "₹$594$",
+      "₹$600$",
+      "₹$620$"
+    ],
+    "correctIndex": 2,
+    "hint": "A $10\\%$ loss means the selling price is $90\\%$ of the cost price.",
+    "explanation": "Let the cost price be $\\text{CP}$. Then $0.90 \\times \\text{CP} = 540 \\implies \\text{CP} = \\frac{540}{0.90} = \\text{₹}600$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_rmp_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "$A$ and $B$ invest ₹$20,000$ and ₹$30,000$ respectively in a business for $1\\text{ year}$. If the total profit at the end of the year is ₹$15,000$, what is $B$'s share of the profit?",
+    "options": [
+      "₹$6,000$",
+      "₹$7,500$",
+      "₹$9,000$",
+      "₹$10,000$"
+    ],
+    "correctIndex": 2,
+    "hint": "Profits are shared in the ratio of their investments ($2 : 3$).",
+    "explanation": "The investment ratio $A : B = 20,000 : 30,000 = 2 : 3$. Therefore, $B$'s share $= \\frac{3}{2 + 3} \\times 15,000 = \\frac{3}{5} \\times 15,000 = \\text{₹}9,000$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_sci_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the difference between Compound Interest (compounded annually) and Simple Interest on ₹$5,000$ for $2\\text{ years}$ at $10\\%$ per annum?",
+    "options": [
+      "₹$25$",
+      "₹$50$",
+      "₹$100$",
+      "₹$150$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $2\\text{ years}$, $\\text{CI} - \\text{SI} = P\\left(\\frac{R}{100}\\right)^2$.",
+    "explanation": "For $2\\text{ years}$, $\\text{CI} - \\text{SI} = P\\left(\\frac{R}{100}\\right)^2 = 5000 \\times \\left(\\frac{10}{100}\\right)^2 = 5000 \\times 0.01 = \\text{₹}50$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_tw_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Pipe $A$ can fill a tank in $10\\text{ hours}$ and Pipe $B$ can fill the same tank in $15\\text{ hours}$. If both pipes are opened together, in how many hours will the tank be completely filled?",
+    "options": [
+      "$5\\text{ hours}$",
+      "$6\\text{ hours}$",
+      "$7.5\\text{ hours}$",
+      "$12.5\\text{ hours}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add their $1$-hour filling rates: $\\frac{1}{10} + \\frac{1}{15}$.",
+    "explanation": "Combined $1$-hour work $= \\frac{1}{10} + \\frac{1}{15} = \\frac{3 + 2}{30} = \\frac{5}{30} = \\frac{1}{6}$ of the tank. Hence both pipes together fill the tank in $6\\text{ hours}$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_tsd_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A train $180\\text{ m}$ long is running at a speed of $54\\text{ km/h}$. How many seconds will it take to pass a stationary pole?",
+    "options": [
+      "$10\\text{ s}$",
+      "$12\\text{ s}$",
+      "$15\\text{ s}$",
+      "$18\\text{ s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert $54\\text{ km/h}$ to $\\text{m/s}$ by multiplying by $\\frac{5}{18}$.",
+    "explanation": "Speed $= 54 \\times \\frac{5}{18} = 15\\text{ m/s}$. Time to cross the pole $= \\frac{\\text{Length}}{\\text{Speed}} = \\frac{180}{15} = 12\\text{ s}$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_th_03",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduate / SSC-CGL",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "If the angle of elevation of the top of a tower from a point $30\\text{ m}$ away from its foot on level ground is $30^\\circ$, what is the height of the tower?",
+    "options": [
+      "$10\\sqrt{3}\\text{ m}$",
+      "$15\\text{ m}$",
+      "$15\\sqrt{3}\\text{ m}$",
+      "$30\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\tan 30^\\circ = \\frac{h}{30}$.",
+    "explanation": "In the right-angled triangle, $\\tan 30^\\circ = \\frac{h}{30} \\implies \\frac{1}{\\sqrt{3}} = \\frac{h}{30} \\implies h = \\frac{30}{\\sqrt{3}} = 10\\sqrt{3}\\text{ m}$.",
+    "source": "SSC-CGL Quantitative Aptitude syllabus (pattern-based)"
+  },
+  {
+    "id": "upsc_csat_bn_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduate / UPSC",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "How many two-digit positive integers are divisible by $7$?",
+    "options": [
+      "$12$",
+      "$13$",
+      "$14$",
+      "$15$"
+    ],
+    "correctIndex": 1,
+    "hint": "The smallest is $14 = 7 \\times 2$ and the largest is $98 = 7 \\times 14$.",
+    "explanation": "Two-digit multiples of $7$ range from $14$ ($7 \\times 2$) to $98$ ($7 \\times 14$). The count is $14 - 2 + 1 = 13$.",
+    "source": "UPSC CSE Prelims CSAT syllabus (pattern-based)"
+  }
+]

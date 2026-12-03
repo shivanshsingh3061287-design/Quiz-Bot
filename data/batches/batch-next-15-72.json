@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_p_osc_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the total mechanical energy $E$ of a particle of mass $m$ executing Simple Harmonic Motion (SHM) with angular frequency $\\omega$ and amplitude $A$?",
+    "options": [
+      "$E = m\\omega^2 A^2$",
+      "$E = \\frac{1}{2}m\\omega^2 A^2$",
+      "$E = \\frac{1}{2}m\\omega A$",
+      "$E = \\frac{1}{2}m\\omega^2 A$"
+    ],
+    "correctIndex": 1,
+    "hint": "At the extreme position, all energy is potential: $E = \\frac{1}{2}kA^2$ where $k = m\\omega^2$.",
+    "explanation": "In SHM, the total mechanical energy is conserved and equals the maximum potential (or kinetic) energy: $E = \\frac{1}{2}kA^2 = \\frac{1}{2}m\\omega^2 A^2$.",
+    "source": "NCERT Class 11 Physics, Chapter 13 (pattern-based)"
+  },
+  {
+    "id": "c11_p_rot_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the relation between the linear speed $v$ and angular speed $\\omega$ of a particle moving in a circular path of radius $r$?",
+    "options": [
+      "$v = \\frac{\\omega}{r}$",
+      "$v = \\omega r$",
+      "$v = \\frac{r}{\\omega}$",
+      "$v = \\omega r^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$.",
+    "explanation": "For a particle moving in a circle of radius $r$ with angular speed $\\omega$, the linear speed is $v = \\omega r$.",
+    "source": "NCERT Class 11 Physics, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c11_p_tpm_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which mode of heat transfer does NOT require any intervening material medium and occurs via electromagnetic waves?",
+    "options": [
+      "Conduction",
+      "Convection",
+      "Radiation",
+      "Advection"
+    ],
+    "correctIndex": 2,
+    "hint": "Heat from the Sun reaches Earth through the vacuum of space by this mechanism.",
+    "explanation": "Radiation is the transfer of heat by electromagnetic waves and requires no material medium, unlike conduction and convection.",
+    "source": "NCERT Class 11 Physics, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c11_p_td_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "In an isochoric thermodynamic process, which state variable of the system remains constant?",
+    "options": [
+      "Temperature",
+      "Pressure",
+      "Volume",
+      "Entropy"
+    ],
+    "correctIndex": 2,
+    "hint": "No mechanical work ($\\Delta W = P\\Delta V = 0$) is done in an isochoric process.",
+    "explanation": "An isochoric process is a thermodynamic process in which the volume ($V$) of the system remains constant ($\\Delta V = 0$).",
+    "source": "NCERT Class 11 Physics, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_um_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "What is the SI base unit of luminous intensity?",
+    "options": [
+      "Mole ($\\text{mol}$)",
+      "Kelvin ($\\text{K}$)",
+      "Candela ($\\text{cd}$)",
+      "Ampere ($\\text{A}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Its symbol is $\\text{cd}$.",
+    "explanation": "Among the seven SI base units, the candela ($\\text{cd}$) is the unit of luminous intensity.",
+    "source": "NCERT Class 11 Physics, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c11_p_wv_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the speed $v$ of a transverse wave on a stretched string of linear mass density $\\mu$ under tension $T$?",
+    "options": [
+      "$v = \\sqrt{\\frac{\\mu}{T}}$",
+      "$v = \\sqrt{\\frac{T}{\\mu}}$",
+      "$v = \\frac{T}{\\mu}$",
+      "$v = T\\mu$"
+    ],
+    "correctIndex": 1,
+    "hint": "Higher tension increases wave speed, while greater mass per unit length decreases it.",
+    "explanation": "The speed of a transverse wave on a stretched string is $v = \\sqrt{\\frac{T}{\\mu}}$, where $T$ is the tension and $\\mu$ is the mass per unit length.",
+    "source": "NCERT Class 11 Physics, Chapter 14 (pattern-based)"
+  },
+  {
+    "id": "c11_p_wep_04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the elastic potential energy $U$ stored in an ideal spring of spring constant $k$ stretched by a distance $x$ from its equilibrium position?",
+    "options": [
+      "$U = kx$",
+      "$U = \\frac{1}{2}kx^2$",
+      "$U = kx^2$",
+      "$U = \\frac{1}{2}\\frac{k}{x^2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Integrate the restoring force magnitude $kx$ from $0$ to $x$.",
+    "explanation": "The elastic potential energy stored in a spring of force constant $k$ displaced by $x$ is $U = \\frac{1}{2}kx^2$.",
+    "source": "NCERT Class 11 Physics, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c12_b_bc_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which of the following is an example of *ex-situ* (off-site) conservation of biodiversity?",
+    "options": [
+      "National parks",
+      "Biosphere reserves",
+      "Zoological parks",
+      "Sacred groves"
+    ],
+    "correctIndex": 2,
+    "hint": "In *ex-situ* conservation, threatened animals or plants are taken out from their natural habitat and placed in special settings.",
+    "explanation": "Zoological parks, botanical gardens, wildlife safari parks, and cryopreservation are examples of *ex-situ* conservation, whereas national parks, biosphere reserves, and sacred groves are *in-situ* conservation.",
+    "source": "NCERT Class 12 Biology, Chapter 13 (pattern-based)"
+  },
+  {
+    "id": "c12_b_ba_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which first transgenic cow, produced in 1997, yielded human protein-enriched milk ($2.4\\text{ g/L}$) containing human alpha-lactalbumin?",
+    "options": [
+      "Dolly",
+      "Rosie",
+      "Tracy",
+      "Molly"
+    ],
+    "correctIndex": 1,
+    "hint": "Dolly was the cloned sheep; this transgenic cow was named Rosie.",
+    "explanation": "In 1997, the first transgenic cow, Rosie, produced human protein-enriched milk ($2.4\\text{ grams per litre}$) containing human alpha-lactalbumin, nutritionally more balanced for human babies than natural cow milk.",
+    "source": "NCERT Class 12 Biology, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c12_b_bpp_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which enzyme acts as 'molecular glue' to join cut DNA fragments together by forming phosphodiester bonds in recombinant DNA technology?",
+    "options": [
+      "Restriction endonuclease",
+      "DNA ligase",
+      "Chitinase",
+      "Lysozyme"
+    ],
+    "correctIndex": 1,
+    "hint": "Restriction enzymes cut DNA; this enzyme seals the sugar-phosphate backbone.",
+    "explanation": "DNA ligase catalyses the formation of phosphodiester bonds between adjacent nucleotides, joining the vector DNA and foreign DNA fragments to create recombinant DNA.",
+    "source": "NCERT Class 12 Biology, Chapter 9 (pattern-based)"
+  },
+  {
+    "id": "c12_b_eco_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the biological process by which decomposers break down complex organic matter into inorganic substances like carbon dioxide, water, and nutrients called?",
+    "options": [
+      "Primary productivity",
+      "Decomposition",
+      "Bioaccumulation",
+      "Eutrophication"
+    ],
+    "correctIndex": 1,
+    "hint": "Its key steps include fragmentation, leaching, catabolism, humification, and mineralisation.",
+    "explanation": "Decomposition is the process in which decomposers break down complex organic matter (detritus) into inorganic substances such as carbon dioxide, water, and mineral nutrients.",
+    "source": "NCERT Class 12 Biology, Chapter 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_ev_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the process of evolution of different species in a given geographical area starting from a point and radiating to other habitats—exemplified by Darwin's finches—called?",
+    "options": [
+      "Convergent evolution",
+      "Adaptive radiation",
+      "Genetic drift",
+      "Saltation"
+    ],
+    "correctIndex": 1,
+    "hint": "Australian marsupials are another classic example of this phenomenon.",
+    "explanation": "Adaptive radiation is the evolution of different species in a given geographical area starting from a common point and radiating to other habitats, as seen in Darwin's finches on the Galápagos Islands.",
+    "source": "NCERT Class 12 Biology, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c12_b_hhd_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which cells of the human immune system are progressively destroyed by the Human Immunodeficiency Virus (HIV) in AIDS patients?",
+    "options": [
+      "Red blood cells (erythrocytes)",
+      "Helper T-lymphocytes ($\\text{T}_\\text{H}$)",
+      "Platelets (thrombocytes)",
+      "Neutrophils"
+    ],
+    "correctIndex": 1,
+    "hint": "Their progressive decrease weakens cell-mediated immunity.",
+    "explanation": "After entering the body, HIV enters macrophages and also infects helper T-lymphocytes ($\\text{T}_\\text{H}$), replicates, and destroys them, leading to a progressive decrease in $\\text{T}_\\text{H}$ cell count.",
+    "source": "NCERT Class 12 Biology, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c12_b_hr_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "After ovulation in human females, the remaining parts of the ruptured Graafian follicle transform into which structure that secretes large amounts of progesterone?",
+    "options": [
+      "Corpus callosum",
+      "Corpus luteum",
+      "Zona pellucida",
+      "Antrum"
+    ],
+    "correctIndex": 1,
+    "hint": "Progesterone secreted by this yellow body is essential for maintaining the endometrium.",
+    "explanation": "During the luteal phase, the remaining parts of the Graafian follicle transform into the corpus luteum, which secretes large amounts of progesterone essential for maintenance of the endometrium.",
+    "source": "NCERT Class 12 Biology, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c12_b_mhw_04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which mould (fungus) was the source of the first antibiotic, penicillin, discovered by Alexander Fleming?",
+    "options": [
+      "*Aspergillus niger*",
+      "*Penicillium notatum*",
+      "*Saccharomyces cerevisiae*",
+      "*Trichoderma polysporum*"
+    ],
+    "correctIndex": 1,
+    "hint": "Fleming observed that *Staphylococci* bacteria could not grow around this mould.",
+    "explanation": "Alexander Fleming discovered penicillin while working on *Staphylococci* bacteria; he found that the chemical inhibiting bacterial growth was produced by the mould *Penicillium notatum*.",
+    "source": "NCERT Class 12 Biology, Chapter 8 (pattern-based)"
+  }
+]

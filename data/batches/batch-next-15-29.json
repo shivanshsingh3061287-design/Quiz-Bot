@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c12_m_3d_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "If $l, m,$ and $n$ are the direction cosines of a line in three-dimensional space, what is the value of $l^2 + m^2 + n^2$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $l = \\cos\\alpha, m = \\cos\\beta, n = \\cos\\gamma$ for a unit vector along the line.",
+    "explanation": "The direction cosines $l, m, n$ of any line satisfy the fundamental identity $l^2 + m^2 + n^2 = 1$ (since $(l, m, n)$ forms a unit vector along the line).",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_m_vec_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the magnitude of the vector $\\vec{a} = 2\\hat{i} - 3\\hat{j} + 6\\hat{k}$?",
+    "options": [
+      "$5$",
+      "$7$",
+      "$11$",
+      "$49$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $|\\vec{a}| = \\sqrt{a_x^2 + a_y^2 + a_z^2}$.",
+    "explanation": "$|\\vec{a}| = \\sqrt{2^2 + (-3)^2 + 6^2} = \\sqrt{4 + 9 + 36} = \\sqrt{49} = 7$.",
+    "source": "NCERT Mathematics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ac_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Domestic AC mains supply in India has an RMS voltage of $220\\text{ V}$. What is the approximate peak value ($V_0$) of this alternating voltage?",
+    "options": [
+      "$155.6\\text{ V}$",
+      "$220\\text{ V}$",
+      "$311\\text{ V}$",
+      "$440\\text{ V}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $V_0 = \\sqrt{2}\\,V_{\\text{rms}}$ with $\\sqrt{2} \\approx 1.414$.",
+    "explanation": "Peak voltage $V_0 = \\sqrt{2}\\,V_{\\text{rms}} = 1.414 \\times 220 \\approx 311\\text{ V}$.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_at_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the total energy of an electron in the ground state ($n = 1$) of a hydrogen atom?",
+    "options": [
+      "$-3.4\\text{ eV}$",
+      "$-13.6\\text{ eV}$",
+      "$+13.6\\text{ eV}$",
+      "$-1.51\\text{ eV}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ with $n = 1$.",
+    "explanation": "In Bohr's model of the hydrogen atom, the energy of the $n$-th orbit is $E_n = -\\frac{13.6}{n^2}\\text{ eV}$. For the ground state ($n = 1$), $E_1 = -13.6\\text{ eV}$.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ce_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "How does the electrical resistivity ($\\rho$) of a typical metallic conductor (such as copper) change with an increase in temperature?",
+    "options": [
+      "It decreases exponentially",
+      "It increases because the average relaxation time $\\tau$ between collisions decreases",
+      "It remains strictly constant at all temperatures",
+      "It drops abruptly to zero at room temperature"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $\\rho = \\frac{m}{n e^2 \\tau}$: higher temperature increases thermal speed and collision frequency of free electrons.",
+    "explanation": "In metals, the free electron density $n$ is practically independent of temperature, while increased thermal agitation reduces the relaxation time $\\tau$. Since $\\rho = \\frac{m}{n e^2 \\tau}$, resistivity increases with temperature.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_dn_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the rest mass of a photon?",
+    "options": [
+      "$9.1 \\times 10^{-31}\\text{ kg}$",
+      "$1.67 \\times 10^{-27}\\text{ kg}$",
+      "Zero",
+      "Infinite"
+    ],
+    "correctIndex": 2,
+    "hint": "A photon always travels at speed $c$ in vacuum and has zero rest mass.",
+    "explanation": "Photons are quanta of electromagnetic radiation that always move at speed $c$ in vacuum; their rest mass is zero.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ecf_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of electric dipole moment ($\\vec{p} = q \\cdot 2\\vec{a}$)?",
+    "options": [
+      "$\\text{C/m}$",
+      "$\\text{C}\\cdot\\text{m}$",
+      "$\\text{N/C}$",
+      "$\\text{V}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the product of charge (in Coulombs) and separation distance (in metres).",
+    "explanation": "Electric dipole moment is the product of charge $q$ (Coulomb, $\\text{C}$) and dipole length $2a$ (metre, $\\text{m}$), so its SI unit is Coulomb-metre ($\\text{C}\\cdot\\text{m}$).",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_emi_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of magnetic flux ($\\Phi_B$)?",
+    "options": [
+      "Tesla ($\\text{T}$)",
+      "Weber ($\\text{Wb}$)",
+      "Henry ($\\text{H}$)",
+      "Gauss ($\\text{G}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "$1$ unit equals $1\\text{ T}\\cdot\\text{m}^2$.",
+    "explanation": "The SI unit of magnetic flux is the Weber ($\\text{Wb}$), where $1\\text{ Wb} = 1\\text{ T}\\cdot\\text{m}^2$. (Tesla is for magnetic field $B$, and Henry is for inductance.)",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_emw_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Which waves have the shortest wavelength and highest frequency in the electromagnetic spectrum?",
+    "options": [
+      "Radio waves",
+      "Microwaves",
+      "X-rays",
+      "Gamma rays"
+    ],
+    "correctIndex": 3,
+    "hint": "These high-energy electromagnetic waves are emitted in nuclear transitions.",
+    "explanation": "Gamma rays lie at the high-frequency, short-wavelength end of the electromagnetic spectrum (wavelengths $< 10^{-12}\\text{ m}$).",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_epc_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the work done by the electrostatic force in moving a test charge $q_0$ between any two points on an equipotential surface?",
+    "options": [
+      "Positive and proportional to distance",
+      "Negative",
+      "Zero",
+      "Depends on the path followed"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $W = q_0 (V_B - V_A)$, where $V_A = V_B$ on an equipotential surface.",
+    "explanation": "Every point on an equipotential surface has the same electric potential ($\\Delta V = 0$), so no work is done in moving a charge along an equipotential surface ($W = q_0\\Delta V = 0$).",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_mm_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is a fundamental property of magnetic field lines?",
+    "options": [
+      "They originate at the North pole and terminate at the South pole",
+      "They always form continuous closed loops without beginning or end",
+      "They can intersect each other at the poles of a magnet",
+      "They are absent inside a bar magnet"
+    ],
+    "correctIndex": 1,
+    "hint": "Unlike isolated electric charges, magnetic monopoles do not exist.",
+    "explanation": "Magnetic field lines always form continuous closed loops—running from North to South outside a magnet and from South to North inside it—because isolated magnetic monopoles do not exist.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_mcm_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "How is a moving-coil galvanometer converted into an ammeter?",
+    "options": [
+      "By connecting a high resistance in series with it",
+      "By connecting a low resistance (shunt) in parallel with it",
+      "By connecting a high resistance in parallel with it",
+      "By connecting a capacitor in series with it"
+    ],
+    "correctIndex": 1,
+    "hint": "An ammeter must have very low overall resistance so it does not alter the circuit current.",
+    "explanation": "To convert a galvanometer into an ammeter, a small resistance called a shunt ($S$) is connected in parallel with the galvanometer coil, allowing most of the circuit current to bypass the coil.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_nuc_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which nuclear process involves two light nuclei combining to form a single heavier nucleus with a large release of energy (powering the Sun and stars)?",
+    "options": [
+      "Nuclear fission",
+      "Nuclear fusion",
+      "Alpha decay",
+      "Gamma emission"
+    ],
+    "correctIndex": 1,
+    "hint": "In the Sun, hydrogen nuclei fuse to form helium nuclei.",
+    "explanation": "Nuclear fusion is the process in which two light nuclei combine to form a heavier nucleus, releasing enormous energy—it is the energy source of the Sun and other stars.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ro_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the focal length of a flat plane mirror?",
+    "options": [
+      "Zero",
+      "Infinity",
+      "Equal to its thickness",
+      "$1\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "A plane mirror can be regarded as a spherical mirror with an infinitely large radius of curvature ($R \\to \\infty$).",
+    "explanation": "Since a plane mirror has an infinite radius of curvature ($R = \\infty$), its focal length $f = \\frac{R}{2} = \\infty$ (infinity).",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_semi_02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In an unbiased $p$-$n$ junction diode at equilibrium, what is present in the depletion region?",
+    "options": [
+      "Only mobile electrons",
+      "Only mobile holes",
+      "Immobile ionised donor and acceptor cores (depleted of free charge carriers)",
+      "Equal concentrations of free electrons and holes"
+    ],
+    "correctIndex": 2,
+    "hint": "This space-charge region is depleted of mobile charge carriers due to diffusion and recombination.",
+    "explanation": "The depletion region around the $p$-$n$ junction is depleted of mobile charge carriers (free electrons and holes) and contains fixed, immobile ionised donor ($+$) ions on the $n$-side and acceptor ($-$) ions on the $p$-side.",
+    "source": "NCERT Physics Class 12 (pattern-based)"
+  }
+]

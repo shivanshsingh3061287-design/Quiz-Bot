@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_c_ck_08",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "For a first-order reaction, how much time is required for $75\\%$ completion of the reaction in terms of its half-life ($t_{1/2}$)?",
+    "options": [
+      "$1.5\\,t_{1/2}$",
+      "$2\\,t_{1/2}$",
+      "$3\\,t_{1/2}$",
+      "$4\\,t_{1/2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "After $75\\%$ completion, $25\\% = \\frac{1}{4} = \\left(\\frac{1}{2}\\right)^2$ of the initial reactant remains.",
+    "explanation": "In a first-order reaction, $t_{1/2}$ is constant. Going from $100\\%$ to $50\\%$ takes $1\\,t_{1/2}$, and from $50\\%$ to $25\\%$ ($75\\%$ completed) takes another $1\\,t_{1/2}$, giving $t_{75\\%} = 2\\,t_{1/2}$.",
+    "source": "NCERT Class 12 Chemistry — Chemical Kinetics"
+  },
+  {
+    "id": "jee_c_cep_08",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is the correct increasing order of first ionization enthalpy ($\\Delta_i H_1$) for the second-period elements $\\text{Be}, \\text{B}, \\text{C}, \\text{N}, \\text{O}$?",
+    "options": [
+      "$\\text{B} < \\text{Be} < \\text{C} < \\text{O} < \\text{N}$",
+      "$\\text{Be} < \\text{B} < \\text{C} < \\text{N} < \\text{O}$",
+      "$\\text{B} < \\text{Be} < \\text{C} < \\text{N} < \\text{O}$",
+      "$\\text{Be} < \\text{B} < \\text{O} < \\text{C} < \\text{N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Account for the extra stability of the completely filled $2s^2$ subshell in $\\text{Be}$ and half-filled $2p^3$ subshell in $\\text{N}$.",
+    "explanation": "$\text{Be}$ ($2s^2$) has higher $\\Delta_i H_1$ than $\\text{B}$ ($2s^2 2p^1$), and $\\text{N}$ ($2p^3$, half-filled) has higher $\\Delta_i H_1$ than $\\text{O}$ ($2p^4$). Thus, the increasing order is $\\text{B} < \\text{Be} < \\text{C} < \\text{O} < \\text{N}$.",
+    "source": "NCERT Class 11 Chemistry — Classification of Elements and Periodicity in Properties"
+  },
+  {
+    "id": "jee_c_cc_08",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following coordination complexes exhibits geometrical (*cis–trans*) isomerism?",
+    "options": [
+      "$[\\text{Pt}(\\text{NH}_3)_4]^{2+}$",
+      "$[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$",
+      "$[\\text{Ni}(\\text{CO})_4]$",
+      "$[\\text{Co}(\\text{NH}_3)_6]^{3+}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Square planar complexes of the $\\text{MA}_2\\text{B}_2$ type show *cis* and *trans* isomers.",
+    "explanation": "$[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$ is a square planar $\\text{MA}_2\\text{B}_2$ complex and exists as *cis* (cisplatin) and *trans* geometrical isomers.",
+    "source": "NCERT Class 12 Chemistry — Coordination Compounds"
+  },
+  {
+    "id": "jee_c_df_08",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the most common and stable oxidation state exhibited by all lanthanoids?",
+    "options": [
+      "$+2$",
+      "$+3$",
+      "$+4$",
+      "$+5$"
+    ],
+    "correctIndex": 1,
+    "hint": "It corresponds to the formation of $\\text{Ln}^{3+}$ ions.",
+    "explanation": "All lanthanoids predominantly exhibit the $+3$ oxidation state ($\\text{Ln}^{3+}$), although $+2$ and $+4$ states also occur in a few elements like $\\text{Eu}^{2+}$, $\\text{Yb}^{2+}$, and $\\text{Ce}^{4+}$.",
+    "source": "NCERT Class 12 Chemistry — The d- and f-Block Elements"
+  },
+  {
+    "id": "jee_c_eq_08",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If the equilibrium constant for the reaction $\\text{A} + \\text{B} \\rightleftharpoons \\text{C} + \\text{D}$ is $K$, what is the equilibrium constant for the reaction $2\\text{C} + 2\\text{D} \\rightleftharpoons 2\\text{A} + 2\\text{B}$ at the same temperature?",
+    "options": [
+      "$\\frac{1}{2K}$",
+      "$\\frac{1}{K^2}$",
+      "$2K$",
+      "$K^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Reversing a reaction inverts $K$, and multiplying stoichiometric coefficients by $2$ raises $K$ to the power $2$.",
+    "explanation": "Reversing $\\text{A} + \\text{B} \\rightleftharpoons \\text{C} + \\text{D}$ gives equilibrium constant $\\frac{1}{K}$. Multiplying the reversed equation by $2$ squares the equilibrium constant, yielding $\\left(\\frac{1}{K}\\right)^2 = \\frac{1}{K^2}$.",
+    "source": "NCERT Class 11 Chemistry — Equilibrium"
+  },
+  {
+    "id": "jee_c_hc_08",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Under which reaction condition does ethyne ($\\text{HC}\\equiv\\text{CH}$) undergo cyclic polymerization to form benzene ($\\text{C}_6\\text{H}_6$)?",
+    "options": [
+      "Passing through a red-hot iron tube at $873\\text{ K}$",
+      "Treating with $\\text{NaNH}_2$ in liquid $\\text{NH}_3$",
+      "Warming with $\\text{HgSO}_4$ and dilute $\\text{H}_2\\text{SO}_4$",
+      "Passing over Lindlar's catalyst with $\\text{H}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Three molecules of ethyne trimerize at high temperature in a metal tube.",
+    "explanation": "When ethyne gas is passed through a red-hot iron tube at $873\\text{ K}$, three molecules undergo cyclic polymerization to yield benzene.",
+    "source": "NCERT Class 11 Chemistry — Hydrocarbons"
+  },
+  {
+    "id": "jee_c_och_08",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which of the following alkyl bromides undergoes $\\text{S}_\\text{N}1$ hydrolysis most rapidly in aqueous ethanol?",
+    "options": [
+      "$\\text{CH}_3\\text{Br}$",
+      "$\\text{CH}_3\\text{CH}_2\\text{Br}$",
+      "$(\\text{CH}_3)_2\\text{CHBr}$",
+      "$(\\text{CH}_3)_3\\text{CBr}$"
+    ],
+    "correctIndex": 3,
+    "hint": "The rate of an $\\text{S}_\\text{N}1$ reaction depends on the stability of the carbocation intermediate.",
+    "explanation": "$\\text{S}_\\text{N}1$ reactivity follows the stability order of carbocations: $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$. Thus, tertiary butyl bromide $(\\text{CH}_3)_3\\text{CBr}$ reacts fastest.",
+    "source": "NCERT Class 12 Chemistry — Haloalkanes and Haloarenes"
+  },
+  {
+    "id": "jee_c_onoc_08",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What are the products formed when benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$) is heated with concentrated aqueous $\\text{NaOH}$ (Cannizzaro reaction)?",
+    "options": [
+      "Benzyl alcohol and sodium benzoate",
+      "Phenol and sodium formate",
+      "Benzoic acid and toluene",
+      "Benzophenone and methanol"
+    ],
+    "correctIndex": 0,
+    "hint": "Aldehydes lacking $\\alpha$-hydrogen undergo disproportionation (self-oxidation and reduction).",
+    "explanation": "In the Cannizzaro reaction, one molecule of benzaldehyde is reduced to benzyl alcohol ($\\text{C}_6\\text{H}_5\\text{CH}_2\\text{OH}$) and another is oxidized to sodium benzoate ($\\text{C}_6\\text{H}_5\\text{COONa}$).",
+    "source": "NCERT Class 12 Chemistry — Aldehydes, Ketones and Carboxylic Acids"
+  },
+  {
+    "id": "jee_c_pb_08",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "Which crystalline allotrope of carbon has a layered hexagonal sheet structure with $sp^2$-hybridized carbon atoms and conducts electricity along the sheets?",
+    "options": [
+      "Diamond",
+      "Graphite",
+      "Fullerene ($\\text{C}_{60}$)",
+      "Coke"
+    ],
+    "correctIndex": 1,
+    "hint": "Each carbon has one delocalized $\\pi$-electron free to move between layers.",
+    "explanation": "Graphite has planar hexagonal layers of $sp^2$-hybridized carbons; the fourth valence electron is delocalized across each sheet, making graphite a good electrical conductor.",
+    "source": "NCERT Class 11 Chemistry — The p-Block Elements"
+  },
+  {
+    "id": "jee_c_pboc_08",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "How many $\\sigma$ and $\\pi$ bonds, respectively, are present in a single molecule of benzene ($\\text{C}_6\\text{H}_6$)?",
+    "options": [
+      "$6$ $\\sigma$ and $3$ $\\pi$",
+      "$12$ $\\sigma$ and $3$ $\\pi$",
+      "$12$ $\\sigma$ and $6$ $\\pi$",
+      "$9$ $\\sigma$ and $3$ $\\pi$"
+    ],
+    "correctIndex": 1,
+    "hint": "Count $6$ $\\text{C}-\\text{C}$ $\\sigma$-bonds, $6$ $\\text{C}-\\text{H}$ $\\sigma$-bonds, and $3$ $\\text{C}=\\text{C}$ $\\pi$-bonds.",
+    "explanation": "Benzene has $6$ $\\text{C}-\\text{C}$ $\\sigma$ bonds and $6$ $\\text{C}-\\text{H}$ $\\sigma$ bonds ($12$ $\\sigma$ bonds total), plus $3$ alternating $\\pi$ bonds.",
+    "source": "NCERT Class 11 Chemistry — Organic Chemistry: Basic Principles"
+  },
+  {
+    "id": "jee_c_re_08",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "According to Faraday's first law of electrolysis, the mass ($m$) of a substance deposited or liberated at an electrode is directly proportional to:",
+    "options": [
+      "The resistance of the electrolyte",
+      "The quantity of electric charge ($Q$) passed through the electrolyte",
+      "The temperature of the solution",
+      "The molar mass of the solvent"
+    ],
+    "correctIndex": 1,
+    "hint": "$m = Z Q = Z I t$.",
+    "explanation": "Faraday's first law of electrolysis states that the amount of chemical reaction (mass deposited/liberated) at any electrode is directly proportional to the quantity of electricity ($Q = It$) passed through the electrolyte.",
+    "source": "NCERT Class 12 Chemistry — Electrochemistry"
+  },
+  {
+    "id": "jee_c_sol_08",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Assuming complete dissociation, which of the following $0.1\\text{ M}$ aqueous solutions will exhibit the highest boiling point?",
+    "options": [
+      "$0.1\\text{ M}$ Glucose",
+      "$0.1\\text{ M}$ $\\text{NaCl}$",
+      "$0.1\\text{ M}$ $\\text{BaCl}_2$",
+      "$0.1\\text{ M}$ $\\text{Al}_2(\\text{SO}_4)_3$"
+    ],
+    "correctIndex": 3,
+    "hint": "Boiling point elevation $\\Delta T_b = i K_b m$ increases with the van 't Hoff factor $i$.",
+    "explanation": "For $0.1\\text{ M}$ solutions, $\\text{Al}_2(\\text{SO}_4)_3 \\rightarrow 2\\text{Al}^{3+} + 3\\text{SO}_4^{2-}$ gives the largest van 't Hoff factor ($i = 5$), compared to $\\text{BaCl}_2$ ($i = 3$), $\\text{NaCl}$ ($i = 2$), and glucose ($i = 1$).",
+    "source": "NCERT Class 12 Chemistry — Solutions"
+  },
+  {
+    "id": "jee_c_sbcc_08",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the molarity of a solution prepared by dissolving $4\\text{ g}$ of $\\text{NaOH}$ (molar mass $= 40\\text{ g mol}^{-1}$) in water to make $250\\text{ mL}$ of solution?",
+    "options": [
+      "$0.1\\text{ M}$",
+      "$0.2\\text{ M}$",
+      "$0.4\\text{ M}$",
+      "$0.8\\text{ M}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Molarity $M = \\frac{\\text{moles of solute}}{\\text{volume of solution in litres}}$.",
+    "explanation": "Moles of $\\text{NaOH} = \\frac{4}{40} = 0.1\\text{ mol}$, and volume $= 250\\text{ mL} = 0.25\\text{ L}$. Thus, $M = \\frac{0.1}{0.25} = 0.4\\text{ M}$.",
+    "source": "NCERT Class 11 Chemistry — Some Basic Concepts of Chemistry"
+  },
+  {
+    "id": "jee_c_td_08",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "For $1\\text{ mole}$ of an ideal gas, what is the relation between molar heat capacity at constant pressure ($C_P$) and molar heat capacity at constant volume ($C_V$)?",
+    "options": [
+      "$C_P + C_V = R$",
+      "$C_P - C_V = R$",
+      "$C_V - C_P = R$",
+      "$\\frac{C_P}{C_V} = R$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall Mayer's relation.",
+    "explanation": "For $1\\text{ mol}$ of an ideal gas, $H = U + RT$, which upon differentiation with respect to $T$ yields Mayer's relation: $C_P - C_V = R$.",
+    "source": "NCERT Class 11 Chemistry — Thermodynamics"
+  },
+  {
+    "id": "jee_m_bt_08",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the value of the sum $\\binom{6}{0} + \\binom{6}{1} + \\binom{6}{2} + \\binom{6}{3} + \\binom{6}{4} + \\binom{6}{5} + \\binom{6}{6}$?",
+    "options": [
+      "$32$",
+      "$63$",
+      "$64$",
+      "$128$"
+    ],
+    "correctIndex": 2,
+    "hint": "Set $x = 1$ in the binomial expansion of $(1 + x)^6$.",
+    "explanation": "Setting $x = 1$ in $(1 + x)^n = \\sum_{r=0}^n \\binom{n}{r}x^r$ gives $\\sum_{r=0}^6 \\binom{6}{r} = 2^6 = 64$.",
+    "source": "NCERT Class 11 Mathematics — Binomial Theorem"
+  }
+]

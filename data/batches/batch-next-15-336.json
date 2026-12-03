@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-math-arc-336-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Areas Related to Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "The length of the minute hand of a clock is $14\\text{ cm}$. Find the area swept by the minute hand in $15\\text{ minutes}$ and the distance travelled by its tip during this interval (use $\\pi = \\frac{22}{7}$).",
+    "options": [
+      "$154\\text{ cm}^2$ and $22\\text{ cm}$",
+      "$77\\text{ cm}^2$ and $22\\text{ cm}$",
+      "$154\\text{ cm}^2$ and $44\\text{ cm}$",
+      "$308\\text{ cm}^2$ and $22\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In $15\\text{ minutes}$, the minute hand sweeps an angle of $\\frac{15}{60} \\times 360^\\circ = 90^\\circ$.",
+    "explanation": "Angle swept in $15\\text{ minutes}$: $\\theta = 90^\\circ$.\\nArea of sector $= \\frac{90^\\circ}{360^\\circ} \\times \\frac{22}{7} \\times 14 \\times 14 = \\frac{1}{4} \\times 616 = 154\\text{ cm}^2$.\\nDistance travelled by tip (arc length) $= \\frac{90^\\circ}{360^\\circ} \\times 2 \\times \\frac{22}{7} \\times 14 = \\frac{1}{4} \\times 88 = 22\\text{ cm}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-ap-336-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Arithmetic Progressions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** If the $n^{\\text{th}}$ term of a sequence is $a_n = 3n + 2$, then the sequence is an Arithmetic Progression with common difference $d = 3$.\\n**Reason (R):** For all positive integers $n$, $a_{n+1} - a_n = [3(n + 1) + 2] - (3n + 2) = 3$, which is a constant independent of $n$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check if $a_{n+1} - a_n$ is constant.",
+    "explanation": "Since $a_{n+1} - a_n = 3$ is independent of $n$, consecutive terms always differ by $3$, proving the sequence is an AP with $d = 3$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-cir-336-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Circle & Tangent property) with List-II (Value):\\n\\n**List-I**\\n(P) Length of tangent from a point $13\\text{ cm}$ away from the centre of a circle of radius $5\\text{ cm}$\\n(Q) Angle between two tangents when the angle between the radii at the points of contact is $110^\\circ$\\n(R) Maximum number of parallel tangents a circle can have\\n(S) Angle between a tangent and the radius through the point of contact\\n\\n**List-II**\\n(1) $2$\\n(2) $90^\\circ$\\n(3) $12\\text{ cm}$\\n(4) $70^\\circ$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use Pythagoras' theorem for (P) and supplementary angles for (Q).",
+    "explanation": "(P) $\\sqrt{13^2 - 5^2} = 12\\text{ cm}$ $\\rightarrow$ (3).\\n(Q) $180^\\circ - 110^\\circ = 70^\\circ$ $\\rightarrow$ (4).\\n(R) A circle can have at most $2$ parallel tangents (at endpoints of a diameter) $\\rightarrow$ (1).\\n(S) Tangent is perpendicular to radius at contact point: $90^\\circ$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-cg-336-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Find the coordinates of the point $P$ that divides the line segment joining $A(-1, 7)$ and $B(4, -3)$ internally in the ratio $2 : 3$.",
+    "options": [
+      "$(1, 3)$",
+      "$(2, 1)$",
+      "$(-1, 3)$",
+      "$(1, -3)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the section formula $\\left(\\frac{m x_2 + n x_1}{m + n},\\ \\frac{m y_2 + n y_1}{m + n}\\right)$ with $m=2, n=3$.",
+    "explanation": "$$x = \\frac{2(4) + 3(-1)}{2 + 3} = \\frac{8 - 3}{5} = 1, \\qquad y = \\frac{2(-3) + 3(7)}{2 + 3} = \\frac{-6 + 21}{5} = 3.$$\\nHence $P = (1, 3)$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-it-336-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Introduction to Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** For any acute angle $\\theta$, $\\sec^2\\theta - \\tan^2\\theta = 1$.\\n**Reason (R):** In a right-angled triangle with hypotenuse $h$, adjacent side $b$, and opposite side $p$, Pythagoras' theorem gives $h^2 - p^2 = b^2$, so $\\left(\\frac{h}{b}\\right)^2 - \\left(\\frac{p}{b}\\right)^2 = 1$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\sec\\theta = \\frac{h}{b}$ and $\\tan\\theta = \\frac{p}{b}$.",
+    "explanation": "Dividing $b^2 + p^2 = h^2$ by $b^2$ gives $1 + \\tan^2\\theta = \\sec^2\\theta \\Rightarrow \\sec^2\\theta - \\tan^2\\theta = 1$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-ple-336-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "The sum of a two-digit number and the number obtained by reversing the order of its digits is $99$. If the two digits differ by $3$, find the **larger** of the two possible two-digit numbers.",
+    "options": [
+      "36",
+      "54",
+      "63",
+      "72"
+    ],
+    "correctIndex": 2,
+    "hint": "Set $(10x + y) + (10y + x) = 99$ and $|x - y| = 3$.",
+    "explanation": "$(10x + y) + (10y + x) = 11(x + y) = 99 \\Rightarrow x + y = 9$.\\nWith $x - y = 3$, adding gives $2x = 12 \\Rightarrow x = 6, y = 3$, yielding $63$ (or $36$ if $y - x = 3$). The larger number is $63$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-poly-336-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Polynomial property) with List-II (Value):\\n\\n**List-I**\\n(P) Sum of zeroes of $3x^2 - 12x + 7$\\n(Q) Product of zeroes of $2x^2 + 5x - 10$\\n(R) Value of $k$ if $x = 2$ is a zero of $x^2 - 5x + k$\\n(S) Number of real zeroes of $y = p(x)$ whose graph intersects the $x$-axis at $3$ distinct points\\n\\n**List-II**\\n(1) $6$\\n(2) $3$\\n(3) $4$\\n(4) $-5$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $-\\frac{b}{a}$ for sum of zeroes, $\\frac{c}{a}$ for product of zeroes, and $p(2) = 0$ for (R).",
+    "explanation": "(P) Sum $= -\\frac{-12}{3} = 4$ $\\rightarrow$ (3).\\n(Q) Product $= \\frac{-10}{2} = -5$ $\\rightarrow$ (4).\\n(R) $2^2 - 5(2) + k = 0 \\Rightarrow k = 6$ $\\rightarrow$ (1).\\n(S) $3$ distinct $x$-intercepts $\\rightarrow$ $3$ real zeroes (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-prob-336-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A box contains $5$ red marbles, $8$ white marbles, and $4$ green marbles. One marble is drawn out of the box at random. What is the probability that the marble taken out will **not be green**?",
+    "options": [
+      "$\\frac{4}{17}$",
+      "$\\frac{5}{17}$",
+      "$\\frac{13}{17}$",
+      "$\\frac{12}{17}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Total marbles $= 5 + 8 + 4 = 17$; count the marbles that are red or white.",
+    "explanation": "Total marbles $= 5 + 8 + 4 = 17$.\\nNumber of non-green marbles $= 5 + 8 = 13$.\\nTherefore, $P(\\text{not green}) = \\frac{13}{17}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-qe-336-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** The quadratic equation $x^2 + 4x + 5 = 0$ has no real roots.\\n**Reason (R):** Its discriminant is $D = b^2 - 4ac = 4^2 - 4(1)(5) = -4 < 0$, and a quadratic equation with real coefficients has no real roots whenever $D < 0$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the sign of $D = b^2 - 4ac$.",
+    "explanation": "Since $D = 16 - 20 = -4 < 0$, $\\sqrt{D}$ is not real, so $x^2 + 4x + 5 = 0$ has no real roots. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-rn-336-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Express $140$ as a product of its prime factors, and find $\\text{LCM}(26, 91)$ given that $\\text{HCF}(26, 91) = 13$.",
+    "options": [
+      "$2^2 \\times 5 \\times 7$ and $182$",
+      "$2 \\times 5^2 \\times 7$ and $182$",
+      "$2^2 \\times 5 \\times 7$ and $91$",
+      "$2^3 \\times 5 \\times 7$ and $364$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{HCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$.",
+    "explanation": "$140 = 4 \\times 35 = 2^2 \\times 5 \\times 7$.\\n$\\text{LCM}(26, 91) = \\frac{26 \\times 91}{13} = 2 \\times 91 = 182$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sat-336-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "As observed from the top of a $75\\text{ m}$ high lighthouse from sea level, the angles of depression of two ships are $30^\\circ$ and $45^\\circ$. If one ship is directly behind the other on the same side of the lighthouse, find the distance between the two ships.",
+    "options": [
+      "$75(\\sqrt{3} - 1)\\text{ m}$",
+      "$75(\\sqrt{3} + 1)\\text{ m}$",
+      "$\\frac{75}{\\sqrt{3}}\\text{ m}$",
+      "$150(\\sqrt{3} - 1)\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the distances $x_1 = 75\\cot 45^\\circ$ and $x_2 = 75\\cot 30^\\circ$ from the base of the lighthouse, then subtract.",
+    "explanation": "Distance of closer ship: $x_1 = \\frac{75}{\\tan 45^\\circ} = 75\\text{ m}$.\\nDistance of farther ship: $x_2 = \\frac{75}{\\tan 30^\\circ} = 75\\sqrt{3}\\text{ m}$.\\nDistance between the two ships $= x_2 - x_1 = 75(\\sqrt{3} - 1)\\text{ m}$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-stat-336-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Consider the grouped frequency distribution of marks obtained by $40$ students: `0–10: 5`, `10–20: 8`, `20–30: 15`, `30–40: 7`, `40–50: 5`. Identify the **modal class** and the **median class** respectively.",
+    "options": [
+      "Modal class: `20–30`, Median class: `20–30`",
+      "Modal class: `20–30`, Median class: `10–20`",
+      "Modal class: `30–40`, Median class: `20–30`",
+      "Modal class: `10–20`, Median class: `20–30`"
+    ],
+    "correctIndex": 0,
+    "hint": "Modal class has the highest frequency; median class has cumulative frequency just greater than or equal to $\\frac{N}{2} = 20$.",
+    "explanation": "The highest frequency is $15$ in `20–30`, so the modal class is `20–30`.\\nCumulative frequencies are $5, 13, 28, 35, 40$. Since $\\frac{N}{2} = 20$ lies in the cumulative frequency $28$, the median class is also `20–30`.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sav-336-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "A solid toy is in the form of a hemisphere surmounted by a right circular cone of the same base radius $r = 3.5\\text{ cm}$. If the total height of the toy is $15.5\\text{ cm}$, find the total surface area of the toy (use $\\pi = \\frac{22}{7}$).",
+    "options": [
+      "$214.5\\text{ cm}^2$",
+      "$196.0\\text{ cm}^2$",
+      "$231.0\\text{ cm}^2$",
+      "$154.0\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Height of cone $h = 15.5 - 3.5 = 12\\text{ cm}$, slant height $l = \\sqrt{r^2 + h^2}$, and $\\text{TSA} = \\pi r l + 2\\pi r^2$.",
+    "explanation": "Height of the conical part: $h = 15.5 - 3.5 = 12\\text{ cm}$.\\nSlant height: $l = \\sqrt{3.5^2 + 12^2} = \\sqrt{12.25 + 144} = \\sqrt{156.25} = 12.5\\text{ cm}$.\\nTotal surface area $= \\pi r l + 2\\pi r^2 = \\pi r(l + 2r) = \\frac{22}{7} \\times 3.5 \\times (12.5 + 7) = 11 \\times 19.5 = 214.5\\text{ cm}^2$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-tri-336-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Triangle similarity criterion / theorem) with List-II (Statement):\\n\\n**List-I**\\n(P) AAA (or AA) similarity criterion\\n(Q) SAS similarity criterion\\n(R) SSS similarity criterion\\n(S) Basic Proportionality Theorem (Thales)\\n\\n**List-II**\\n(1) All three pairs of corresponding sides are in the same ratio\\n(2) A line parallel to one side divides the other two sides in the same ratio\\n(3) Corresponding angles are equal, making the triangles similar\\n(4) One angle is equal and the sides including it are proportional",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Match each NCERT triangle theorem with its geometric condition.",
+    "explanation": "(P) AAA/AA $\\rightarrow$ Equal corresponding angles (3).\\n(Q) SAS $\\rightarrow$ Equal included angle and proportional adjacent sides (4).\\n(R) SSS $\\rightarrow$ Proportional corresponding sides (1).\\n(S) BPT $\\rightarrow$ Line parallel to one side divides other two sides in equal ratio (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-cre-336-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "During the electrolysis of acidified water in a voltameter, gas $X$ is collected at the cathode in double the volume of gas $Y$ collected at the anode. Identify $X$ and $Y$, and state the confirmatory test for gas $X$.",
+    "options": [
+      "$X = \\text{H}_2$ (burns with a 'pop' sound), $Y = \\text{O}_2$",
+      "$X = \\text{O}_2$ (burns with a 'pop' sound), $Y = \\text{H}_2$",
+      "$X = \\text{H}_2$ (turns limewater milky), $Y = \\text{O}_2$",
+      "$X = \\text{O}_2$ (rekindles a glowing splinter), $Y = \\text{H}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $2\\text{H}_2\\text{O}(l) \\xrightarrow{\\text{electricity}} 2\\text{H}_2(g) + \\text{O}_2(g)$ and recall which ion is reduced at the cathode.",
+    "explanation": "Electrolysis of water gives $2$ volumes of $\\text{H}_2$ at the cathode ($X$) and $1$ volume of $\\text{O}_2$ at the anode ($Y$). Hydrogen gas ($X$) burns with a characteristic 'pop' sound when tested with a burning splinter.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  }
+]

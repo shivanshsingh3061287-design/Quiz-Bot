@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_c_sa_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "How many radial (spherical) nodes are present in a $3p$ orbital?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the formula for radial nodes: $n - l - 1$.",
+    "explanation": "For a $3p$ orbital, the principal quantum number $n = 3$ and azimuthal quantum number $l = 1$. The number of radial nodes is $n - l - 1 = 3 - 1 - 1 = 1$.",
+    "source": "NCERT Class 11 Chemistry, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c11_c_td_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to Hess's Law of Constant Heat Summation, the total enthalpy change for a chemical reaction depends on:",
+    "options": [
+      "The number of intermediate steps in the reaction",
+      "Only the initial and final states, independent of the path",
+      "The catalyst used to speed up the reaction",
+      "The rate constant of the slowest step"
+    ],
+    "correctIndex": 1,
+    "hint": "Enthalpy ($H$) is a state function.",
+    "explanation": "Hess's law states that if a reaction takes place in several steps, its standard reaction enthalpy is the sum of the standard enthalpies of the intermediate reactions; thus $\\Delta H$ depends only on the initial and final states, not the path.",
+    "source": "NCERT Class 11 Chemistry, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c11_cs_ctp_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In Python, what is the output of `print(\"Python\"[1:4])`?",
+    "options": [
+      "`Pyth`",
+      "`yth`",
+      "`ytho`",
+      "`tho`"
+    ],
+    "correctIndex": 1,
+    "hint": "String slicing `[start:stop]` includes index `start` and excludes index `stop`.",
+    "explanation": "In `\"Python\"`, indices are `P`(0), `y`(1), `t`(2), `h`(3), `o`(4), `n`(5). The slice `[1:4]` extracts characters at indices 1, 2, and 3, producing `yth`.",
+    "source": "NCERT Class 11 Computer Science, Chapter 8 (pattern-based)"
+  },
+  {
+    "id": "c11_cs_cso_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the decimal equivalent of the binary number $(10110)_2$?",
+    "options": [
+      "$20$",
+      "$22$",
+      "$24$",
+      "$26$"
+    ],
+    "correctIndex": 1,
+    "hint": "Multiply each bit by its corresponding power of $2$ from right ($2^0$) to left ($2^4$).",
+    "explanation": "$(10110)_2 = 1\\times 2^4 + 0\\times 2^3 + 1\\times 2^2 + 1\\times 2^1 + 0\\times 2^0 = 16 + 0 + 4 + 2 + 0 = 22$.",
+    "source": "NCERT Class 11 Computer Science, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c11_cs_sle_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which type of software allows users to freely use, study, modify, and distribute the software along with its source code?",
+    "options": [
+      "Proprietary software",
+      "Free and Open Source Software (FOSS)",
+      "Shareware",
+      "Adware"
+    ],
+    "correctIndex": 1,
+    "hint": "Its source code is openly available to the public for inspection and modification.",
+    "explanation": "Free and Open Source Software (FOSS) provides users the freedom to run, study, modify, and redistribute the software with access to its source code.",
+    "source": "NCERT Class 11 Computer Science, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c11_eng_gr_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Choose the correct indirect speech form of: She said, \"I am reading a novel now.\"",
+    "options": [
+      "She said that she is reading a novel now.",
+      "She said that she was reading a novel then.",
+      "She said that she had read a novel then.",
+      "She says that she was reading a novel now."
+    ],
+    "correctIndex": 1,
+    "hint": "Present continuous changes to past continuous, and 'now' changes to 'then' when the reporting verb is in the past.",
+    "explanation": "With the past reporting verb 'said', the present continuous 'am reading' shifts to past continuous 'was reading', the pronoun 'I' shifts to 'she', and 'now' changes to 'then'.",
+    "source": "CBSE Class 11 English Core Grammar (pattern-based)"
+  },
+  {
+    "id": "c11_eng_hs_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In Shirley Toulson's poem *A Photograph* (*Hornbill*), what contrast is drawn between the sea and the people in the photograph?",
+    "options": [
+      "The sea had completely dried up over the years",
+      "The sea appeared to have changed less compared to the transient human lives",
+      "The sea looked much stormier than in her childhood",
+      "The sea reminded her of a recent voyage to Africa"
+    ],
+    "correctIndex": 1,
+    "hint": "Look at the line: 'And the sea, which appears to have changed less, / Washed their terribly transient feet.'",
+    "explanation": "The poet contrasts the permanence of nature (the sea, which appears to have changed very little) with the fleeting, mortal nature of human life ('terribly transient feet').",
+    "source": "NCERT Class 11 Hornbill, Poem 1 (pattern-based)"
+  },
+  {
+    "id": "c11_eng_rc_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In CBSE Class 11 English Core Note-Making, which of the following should be avoided when preparing notes?",
+    "options": [
+      "Using standard abbreviations and symbols",
+      "Using indentation to show main points and sub-points",
+      "Writing full, lengthy grammatical sentences copied verbatim",
+      "Giving a concise, relevant title to the notes"
+    ],
+    "correctIndex": 2,
+    "hint": "Notes are meant to be brief phrases rather than complete sentences.",
+    "explanation": "Good note-making uses short phrases, headings, sub-headings, indentation, and abbreviations rather than full, lengthy sentences copied directly from the passage.",
+    "source": "CBSE Class 11 English Core Writing Skills (pattern-based)"
+  },
+  {
+    "id": "c11_m_bt_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the value of the sum of binomial coefficients ${}^nC_0 + {}^nC_1 + {}^nC_2 + \\dots + {}^nC_n$ for a positive integer $n$?",
+    "options": [
+      "$n^2$",
+      "$2^n$",
+      "$2^{n-1}$",
+      "$n!$"
+    ],
+    "correctIndex": 1,
+    "hint": "Substitute $a = 1$ and $b = 1$ in the binomial expansion of $(a + b)^n$.",
+    "explanation": "Setting $a = 1$ and $b = 1$ in $(a + b)^n = \\sum_{r=0}^n {}^nC_r a^{n-r} b^r$ yields $(1 + 1)^n = 2^n = {}^nC_0 + {}^nC_1 + \\dots + {}^nC_n$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c11_m_cn_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the multiplicative inverse of the complex number $z = 3 + 4i$?",
+    "options": [
+      "$\\frac{3}{25} + \\frac{4}{25}i$",
+      "$\\frac{3}{25} - \\frac{4}{25}i$",
+      "$\\frac{3}{5} - \\frac{4}{5}i$",
+      "$3 - 4i$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $z^{-1} = \\frac{\\bar{z}}{|z|^2}$.",
+    "explanation": "For $z = 3 + 4i$, $\\bar{z} = 3 - 4i$ and $|z|^2 = 3^2 + 4^2 = 25$. Thus $z^{-1} = \\frac{3 - 4i}{25} = \\frac{3}{25} - \\frac{4}{25}i$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 4 (pattern-based)"
+  },
+  {
+    "id": "c11_m_cs_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "For the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, what is the length of its major axis?",
+    "options": [
+      "$5$",
+      "$6$",
+      "$10$",
+      "$25$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare with $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$); the major axis has length $2a$.",
+    "explanation": "Here $a^2 = 25 \\implies a = 5$ and $b^2 = 9 \\implies b = 3$. Since $a > b$, the length of the major axis is $2a = 2 \\times 5 = 10$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c11_m_3d_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In three-dimensional coordinate geometry, in which octant does the point $(-2, 3, -5)$ lie?",
+    "options": [
+      "Octant II",
+      "Octant IV",
+      "Octant VI",
+      "Octant VIII"
+    ],
+    "correctIndex": 2,
+    "hint": "The signs of $(x, y, z)$ are $(-, +, -)$.",
+    "explanation": "For $(-2, 3, -5)$, $x < 0$, $y > 0$, and $z < 0$. By standard convention, $(-, +, -)$ corresponds to Octant VI.",
+    "source": "NCERT Class 11 Mathematics, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_ld_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the value of $\\lim_{x \\to 2} \\frac{x^2 - 4}{x - 2}$?",
+    "options": [
+      "$0$",
+      "$2$",
+      "$4$",
+      "Does not exist"
+    ],
+    "correctIndex": 2,
+    "hint": "Factorise $x^2 - 4 = (x - 2)(x + 2)$ before taking the limit.",
+    "explanation": "For $x \\neq 2$, $\\frac{x^2 - 4}{x - 2} = \\frac{(x - 2)(x + 2)}{x - 2} = x + 2$. Therefore, $\\lim_{x \\to 2} (x + 2) = 2 + 2 = 4$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 12 (pattern-based)"
+  },
+  {
+    "id": "c11_m_li_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the solution set of the linear inequality $3x + 5 < 2x + 9$ for real $x$?",
+    "options": [
+      "$(-\\infty, 4)$",
+      "$(-\\infty, 4]$",
+      "$(4, \\infty)$",
+      "$[4, \\infty)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract $2x$ and $5$ from both sides.",
+    "explanation": "Subtracting $2x + 5$ from both sides gives $x < 4$, which in interval notation for real numbers is $(-\\infty, 4)$.",
+    "source": "NCERT Class 11 Mathematics, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c11_m_pc_03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "How many $3$-digit numbers can be formed using the digits $1, 2, 3, 4, 5$ if repetition of digits is not allowed?",
+    "options": [
+      "$15$",
+      "$60$",
+      "$120$",
+      "$125$"
+    ],
+    "correctIndex": 1,
+    "hint": "The number of permutations of $5$ distinct digits taken $3$ at a time is ${}^5P_3$.",
+    "explanation": "The hundreds place can be filled in $5$ ways, the tens place in $4$ ways, and the units place in $3$ ways, giving $5 \\times 4 \\times 3 = 60$ numbers.",
+    "source": "NCERT Class 11 Mathematics, Chapter 6 (pattern-based)"
+  }
+]

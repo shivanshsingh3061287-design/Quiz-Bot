@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_phy_wav_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "A stretched wire of length $L = 1.0\\text{ m}$ and total mass $m = 10\\text{ g}$ is kept under a tension $T = 100\\text{ N}$. Calculate the fundamental frequency $f_1$ of transverse standing waves on this wire.",
+    "options": [
+      "$50\\text{ Hz}$",
+      "$100\\text{ Hz}$",
+      "$25\\text{ Hz}$",
+      "$200\\text{ Hz}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute linear mass density $\\mu = \\frac{m}{L}$ (in $\\text{kg m}^{-1}$), wave speed $v = \\sqrt{\\frac{T}{\\mu}}$, and $f_1 = \\frac{v}{2L}$.",
+    "explanation": "Linear mass density is $\\mu = \\frac{0.010\\text{ kg}}{1.0\\text{ m}} = 0.010\\text{ kg m}^{-1}$. Wave speed is $v = \\sqrt{\\frac{100}{0.010}} = \\sqrt{10000} = 100\\text{ m s}^{-1}$. Thus the fundamental frequency is $f_1 = \\frac{v}{2L} = \\frac{100}{2(1.0)} = 50\\text{ Hz}$.",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Waves)"
+  },
+  {
+    "id": "cbse11_phy_wep_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): An ideal spring stores positive elastic potential energy $\\frac{1}{2}kx^2$ whether it is compressed ($x < 0$) or stretched ($x > 0$) from its natural length.\\nReason (R): The spring restoring force $F = -kx$ always opposes displacement from equilibrium, so external work done against it ($W = \\int_0^x kx'\\,dx' = \\frac{1}{2}kx^2$) depends only on $x^2$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $\\Delta U = -\\int_0^x (-kx')\\,dx'$.",
+    "explanation": "Because the spring force is conservative and restoring ($F = -kx$), external work must be positive to either stretch or compress the spring from equilibrium, storing $U = \\frac{1}{2}kx^2 \\ge 0$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 11 Physics — Work, Energy and Power)"
+  },
+  {
+    "id": "cbse12_bio_bc_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding biodiversity patterns:\\nStatement I: In Alexander von Humboldt's species–area relationship $\\log S = \\log C + Z\\log A$, the regression slope $Z$ typically lies between $0.1$ and $0.2$ for small regions, but steepens to $0.6\\text{–}1.2$ across entire continents.\\nStatement II: David Tilman's long-term ecosystem experiments demonstrated that plots with higher species richness exhibit lower year-to-year variation in total biomass and higher productivity.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Humboldt's $Z$-values and Tilman's biodiversity–stability relationship in NCERT Class 12.",
+    "explanation": "Both statements are true. For small areas $Z \\in [0.1, 0.2]$ across diverse taxa, rising to $0.6\\text{–}1.2$ at continental scales (e.g., $1.15$ for frugivorous birds/mammals in tropical forests), and Tilman's plots confirmed that greater diversity enhances stability and productivity.",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Biodiversity and Conservation)"
+  },
+  {
+    "id": "cbse12_bio_ba_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Biotechnology Application) with List II (Mechanism / Strategy):\\nList I:\\n(A) `Bt toxin` (*Bacillus thuringiensis*)\\n(B) `RNA interference (RNAi)`\\n(C) `Human Insulin (Humulin)`\\n(D) `ADA Deficiency Gene Therapy`\\n\\nList II:\\n(I) Silencing specific nematode mRNA using complementary dsRNA via *Agrobacterium* vectors\\n(II) Retroviral introduction of functional adenosine deaminase cDNA into patient lymphocytes\\n(III) Inactive protoxin solubilised and activated by alkaline gut pH of target insects\\n(IV) Separate synthesis of A and B polypeptide chains in *E. coli* linked by disulphide bonds",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Cry protoxin activation, nematode mRNA silencing, Eli Lilly's A/B chains, and the 1990 gene therapy trial.",
+    "explanation": "Bt protoxin activates in alkaline insect midgut (A-III); RNAi silences *Meloidogyne incognita* mRNA (B-I); Humulin combines *E. coli*-expressed A and B chains via disulphide bridges (C-IV); and ADA gene therapy uses retroviral cDNA transfer (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Biotechnology and its Applications)"
+  },
+  {
+    "id": "cbse12_bio_bpp_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case-Based Data: A $500\\text{ bp}$ target DNA fragment is amplified by Polymerase Chain Reaction (PCR) starting from $1$ double-stranded DNA template molecule through $10$ complete thermal cycles using *Taq* DNA polymerase. How many double-stranded DNA copies are present after $10$ cycles, and why is *Taq* polymerase essential?",
+    "options": [
+      "$1024$ copies; *Taq* polymerase is thermostable and survives the high-temperature ($\\approx 94^\\circ\\text{C}$) denaturation step",
+      "$20$ copies; *Taq* polymerase is active only at $37^\\circ\\text{C}$ and prevents primer annealing",
+      "$1024$ copies; *Taq* polymerase acts as a restriction endonuclease to cut the template",
+      "$512$ copies; *Taq* polymerase synthesises RNA primers during extension"
+    ],
+    "correctIndex": 0,
+    "hint": "Each PCR cycle doubles the DNA copy number ($2^n$ after $n$ cycles).",
+    "explanation": "Starting from $1$ dsDNA molecule, $10$ PCR cycles yield $2^{10} = 1024$ copies. *Taq* DNA polymerase (isolated from the thermophilic bacterium *Thermus aquaticus*) remains active during repeated $94^\\circ\\text{C}$ denaturation steps.",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Biotechnology: Principles & Processes)"
+  },
+  {
+    "id": "cbse12_bio_eco_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "On an ecological pyramid diagram for a marine (sea) ecosystem, why is the **pyramid of biomass** generally **inverted** compared to a terrestrial forest ecosystem?",
+    "options": [
+      "The standing crop biomass of phytoplankton at any instant is smaller than that of fishes/zooplankton because phytoplankton have a rapid turnover rate and short lifespan",
+      "Energy transfer efficiency in oceans exceeds $100\\%$ at higher trophic levels",
+      "Phytoplankton are heterotrophic consumers that feed on larger fishes",
+      "Marine fishes have zero metabolic energy loss during respiration"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish instantaneous standing crop biomass from total energy flow (pyramid of energy is always upright).",
+    "explanation": "In aquatic ecosystems, microscopic phytoplankton reproduce and turn over very rapidly, so their instantaneous standing crop biomass is smaller than that of long-lived consumers (zooplankton and fishes), producing an inverted pyramid of biomass (even though the pyramid of energy remains upright).",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Ecosystem)"
+  },
+  {
+    "id": "cbse12_bio_evo_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Thorns of *Bougainvillea* and tendrils of *Cucurbita* represent homologous structures (divergent evolution), whereas wings of a butterfly and wings of a bird represent analogous structures (convergent evolution).\\nReason (R): Homologous structures share a common anatomical origin (here, modified axillary buds) despite different functions, whereas analogous structures have different anatomical origins but evolve similar functions under similar selective pressures.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast divergent evolution from a common ancestor with convergent evolution of unrelated structures.",
+    "explanation": "Both *Bougainvillea* thorns (protection) and *Cucurbita* tendrils (climbing) arise from axillary buds (homology/divergent evolution), whereas insect and bird wings differ anatomically yet both serve flight (analogy/convergent evolution). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Evolution)"
+  },
+  {
+    "id": "cbse12_bio_hhd_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Active immunity is slow to develop its full response, whereas passive immunity (such as anti-tetanus serum or snake-venom antivenom) provides immediate protection.\\nReason (R): In active immunity, the host's immune system must first recognise the antigen and synthesise its own antibodies and memory cells, whereas passive immunity directly delivers pre-formed antibodies.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare host-mediated antibody synthesis with direct injection of ready-made antibodies.",
+    "explanation": "Active immunity takes days/weeks for clonal selection and antibody production (leaving memory), whereas emergency cases like tetanus or snakebite require immediate neutralisation via pre-formed antibodies (passive immunity). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Human Health and Disease)"
+  },
+  {
+    "id": "cbse12_bio_hr_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding human gametogenesis:\\nStatement I: During spermatogenesis, each diploid primary spermatocyte ($2n$) undergoes Meiosis I to form two haploid secondary spermatocytes ($n$), which complete Meiosis II to yield four haploid spermatids ($n$).\\nStatement II: During oogenesis, unequal cytokinesis in Meiosis I and Meiosis II concentrates almost all cytoplasm into a single functional ovum while forming tiny polar bodies, conserving nutrient reserves for the early embryo.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare equal meiotic cytokinesis in males ($4$ spermatids per primary spermatocyte) with unequal cytokinesis in females ($1$ ovum + polar bodies).",
+    "explanation": "Both statements are true. Spermatogenesis maximises gamete numbers ($4$ equal spermatids per primary spermatocyte), whereas oogenesis sacrifices three polar bodies via unequal cytokinesis to retain maximum yolk/cytoplasm in the single ovum.",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Human Reproduction)"
+  },
+  {
+    "id": "cbse12_bio_mhw_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Bioactive Molecule / Enzyme) with List II (Microbial Source & Application):\\nList I:\\n(A) `Cyclosporin A`\\n(B) `Statins`\\n(C) `Streptokinase`\\n(D) `Citric acid`\\n\\nList II:\\n(I) *Monascus purpureus*; blood-cholesterol lowering agent\\n(II) *Aspergillus niger*; organic acid production\\n(III) *Trichoderma polysporum*; immunosuppressive agent in organ transplants\\n(IV) *Streptococcus*; 'clot buster' for myocardial infarction patients",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall NCERT Class 12 Microbes in Human Welfare bioactive molecules.",
+    "explanation": "Cyclosporin A is from *Trichoderma polysporum* (A-III); statins are from *Monascus purpureus* (B-I); streptokinase is from *Streptococcus* (C-IV); and citric acid is produced commercially by *Aspergillus niger* (D-II).",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Microbes in Human Welfare)"
+  },
+  {
+    "id": "cbse12_bio_mbi_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case-Based Data: In the *lac* operon of *E. coli*, a mutation alters the **operator** (`o`) region so that the active repressor protein can no longer bind to it. How will the structural genes (`lacZ`, `lacY`, `lacA`) behave when lactose is **absent** from the medium?",
+    "options": [
+      "They will be transcribed continuously (constitutive expression) even in the absence of lactose",
+      "They will remain permanently switched off even when lactose is added",
+      "Only `lacZ` will be transcribed while `lacY` and `lacA` remain repressed",
+      "The repressor will bind directly to the `lacA` gene to halt transcription"
+    ],
+    "correctIndex": 0,
+    "hint": "Without repressor binding at the operator, RNA polymerase is never blocked at the promoter.",
+    "explanation": "Normally, in the absence of lactose (inducer), the *lac* repressor binds the operator (`o`) and blocks RNA polymerase. If `o` is mutated so the repressor cannot bind, RNA polymerase transcribes `lacZ`, `lacY`, and `lacA` constitutively even without lactose.",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Molecular Basis of Inheritance)"
+  },
+  {
+    "id": "cbse12_bio_op_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "On a population growth curve ($N$ vs $t$) governed by the Verhulst–Pearl logistic equation $\\frac{dN}{dt} = rN\\left(\\frac{K - N}{K}\\right)$, at what population size $N$ (in terms of carrying capacity $K$) does the growth rate $\\frac{dN}{dt}$ reach its maximum (the inflection point of the sigmoid curve)?",
+    "options": [
+      "$N = \\frac{K}{2}$",
+      "$N = K$",
+      "$N = \\frac{K}{4}$",
+      "$N = 0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Maximise the quadratic function $f(N) = N(K - N)$ with respect to $N$.",
+    "explanation": "Setting $\\frac{d}{dN}\\left[rN\\left(1 - \\frac{N}{K}\\right)\\right] = r\\left(1 - \\frac{2N}{K}\\right) = 0$ gives $N = \\frac{K}{2}$, where the sigmoid curve has its inflection point and steepest slope.",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Organisms and Populations)"
+  },
+  {
+    "id": "cbse12_bio_piv_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A garden pea plant heterozygous for both seed shape and seed colour ($RrYy$) is self-pollinated, producing $1600$ seeds in the $F_2$ generation (assuming independent assortment). How many $F_2$ seeds are expected to show the **round-green** phenotype, and how many show **recombinant phenotypes** (round-green or wrinkled-yellow) in total?",
+    "options": [
+      "$300$ round-green and $600$ recombinant seeds",
+      "$900$ round-green and $600$ recombinant seeds",
+      "$300$ round-green and $100$ recombinant seeds",
+      "$100$ round-green and $300$ recombinant seeds"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the $9 : 3 : 3 : 1$ dihybrid phenotypic ratio out of $16$ parts.",
+    "explanation": "In a Mendelian dihybrid cross ($9:3:3:1$), round-green ($R\\_yy$) accounts for $\\frac{3}{16} \\times 1600 = 300$ seeds, and wrinkled-yellow ($rrY\\_$ ) also accounts for $\\frac{3}{16} \\times 1600 = 300$ seeds. Thus total recombinant phenotypes $= 300 + 300 = 600$ seeds.",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Principles of Inheritance and Variation)"
+  },
+  {
+    "id": "cbse12_bio_rh_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): Copper-releasing Intra-Uterine Devices (IUDs) such as CuT, Cu7, and Multiload 375 are effective non-hormonal contraceptives.\\nReason (R): The $\\text{Cu}^{2+}$ ions released inside the uterus suppress sperm motility and their fertilising capacity, while the IUD also increases phagocytosis of sperms within the uterus.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the dual mechanism of copper IUDs in NCERT Class 12 Reproductive Health.",
+    "explanation": "Copper IUDs increase phagocytosis of sperms in the uterine cavity and release $\\text{Cu}^{2+}$ ions that suppress sperm motility and fertilising capacity without altering ovulation. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Reproductive Health)"
+  },
+  {
+    "id": "cbse12_bio_srfp_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding angiosperm reproduction:\\nStatement I: A mature *Polygonum*-type angiosperm embryo sac is $7$-celled and $8$-nucleate, consisting of a $3$-celled egg apparatus at the micropylar end, $3$ antipodals at the chalazal end, and $1$ central cell with $2$ polar nuclei.\\nStatement II: Double fertilisation is characteristic of angiosperms and comprises syngamy (forming the diploid zygote) and triple fusion (forming the triploid Primary Endosperm Nucleus).\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Count cells ($3 + 3 + 1 = 7$) and nuclei ($3 + 3 + 2 = 8$) in the mature embryo sac.",
+    "explanation": "Both statements are true. The mature monosporic embryo sac has $7$ cells and $8$ nuclei, and double fertilisation uniquely pairs syngamy ($2n$ zygote) with triple fusion ($3n$ PEN).",
+    "source": "PYQ-Pattern (CBSE Class 12 Biology — Sexual Reproduction in Flowering Plants)"
+  }
+]

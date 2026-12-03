@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-cs-efh-367-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Python exception and file handling:\nStatement-I: In a `try...except...finally` block, the `finally` clause always executes regardless of whether an exception occurred, making it ideal for cleanup operations.\nStatement-II: Opening a file using `with open(\"data.txt\", \"r\") as f:` automatically closes the file when the `with` block exits, even if an exception is raised inside the block.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the purpose of `finally` and Python's context-manager protocol (`with` statement).",
+    "explanation": "The `finally` block is guaranteed to run after `try`/`except`, and the `with` statement acts as a context manager that invokes `f.close()` automatically upon exiting the block. Both statements are true.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-flam-367-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: In Selma Lagerlöf's *The Rattrap* (*Flamingo*), why does the peddler return the stolen thirty kronor and sign his farewell note to Edla Willmansson as \"Captain von Stahle\"?",
+    "options": [
+      "Edla's unconditional kindness and treating him with the dignity of a real captain awakened his innate goodness and inspired him to redeem himself",
+      "He wanted to mock the ironmaster for mistaking him for a regimental comrade",
+      "He planned to return later and claim ownership of the Ramsjö Ironworks",
+      "The old crofter arrived at the manor house and forced him to return the money"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how Edla's compassion transformed the peddler's cynical view of the world as a rattrap.",
+    "explanation": "Even after learning he was not Captain von Stahle, Edla insisted on treating the peddler with respect and Christmas cheer. Touched by her faith and empathy, the peddler returned the thirty kronor and signed himself \"Captain von Stahle\" to honour the dignity she had bestowed upon him.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-rccw-367-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the CBSE Class 12 Creative Writing formats in List I with their key conventions in List II:\n\nList I:\n(P) Newspaper / Magazine Report\n(Q) Formal Reply (to an invitation)\n(R) Article Writing\n(S) Informal Invitation\n\nList II:\n(1) Written in first person (`I`/`we`), warm personal tone, in letter format\n(2) Written in third person, acknowledging host, date/venue, and stating acceptance or polite regret\n(3) Factual past-tense account with a headline, by-line, place, and date\n(4) Catchy title and by-line followed by structured paragraphs on causes, effects, and suggestions",
+    "options": [
+      "P-3, Q-2, R-4, S-1",
+      "P-4, Q-2, R-3, S-1",
+      "P-3, Q-1, R-4, S-2",
+      "P-2, Q-3, R-4, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Reports record past events factually (`by-line`, place, date), whereas articles present analytical viewpoints.",
+    "explanation": "- (P) Report: factual past-tense account with headline, by-line, place, date $\\rightarrow$ (3).\n- (Q) Formal Reply: third person, confirming acceptance or regret $\\rightarrow$ (2).\n- (R) Article: title, by-line, and analytical paragraphs $\\rightarrow$ (4).\n- (S) Informal Invitation: warm first-person letter $\\rightarrow$ (1).\nHence P-3, Q-2, R-4, S-1.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-vis-367-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: In Pearl S. Buck's *The Enemy* (*Vistas*), why does Dr. Sadao Hoki operate on the wounded American prisoner of war and later arrange his escape, despite being a patriotic Japanese surgeon during World War II?",
+    "options": [
+      "His medical ethics and universal humanity compel him to save a dying person's life before resolving his patriotic duty by aiding the prisoner's quiet escape",
+      "He was secretly an American citizen hiding in Japan",
+      "General Takima ordered him to release the prisoner publicly as a goodwill gesture",
+      "Hana insisted on keeping the prisoner permanently as a household servant"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider the conflict between Sadao's duty as a physician and his duty as a citizen in wartime.",
+    "explanation": "Dr. Sadao's professional oath to preserve human life transcends wartime enmity. After healing Tom and waiting in vain for the General's promised assassins, Sadao resolves his moral dilemma by helping Tom escape safely on a boat.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aod-367-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The function $f(x) = x^3 - 3x^2 + 3x - 100$ is strictly increasing on $\\mathbb{R}$.\nReason (R): Its derivative is $f'(x) = 3x^2 - 6x + 3 = 3(x - 1)^2 \\ge 0$ for all $x \\in \\mathbb{R}$, vanishing only at the isolated point $x = 1$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Factor $3x^2 - 6x + 3 = 3(x - 1)^2$ and check its sign on $\\mathbb{R}$.",
+    "explanation": "$f'(x) = 3(x - 1)^2 > 0$ for all $x \\ne 1$ and $f'(1) = 0$ at a single isolated point. Hence $f(x)$ is strictly increasing on all of $\\mathbb{R}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aoi-367-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements for the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a, b > 0$):\nStatement-I: The total area enclosed by the ellipse is $\\pi ab$.\nStatement-II: By symmetry across both coordinate axes, the total area equals $4\\int_0^a \\frac{b}{a}\\sqrt{a^2 - x^2}\\,dx = \\frac{4b}{a}\\left(\\frac{\\pi a^2}{4}\\right) = \\pi ab$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\int_0^a \\sqrt{a^2 - x^2}\\,dx = \\frac{\\pi a^2}{4}$ (quarter-circle area).",
+    "explanation": "Solving for $y$ in the first quadrant gives $y = \\frac{b}{a}\\sqrt{a^2 - x^2}$. Integrating from $0$ to $a$ gives $\\frac{b}{a} \\cdot \\frac{\\pi a^2}{4} = \\frac{\\pi ab}{4}$, and multiplying by $4$ gives $\\pi ab$. Both statements are true.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-cd-367-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): For $y = \\log(\\log x)$ ($x > 1$), the derivative is $\\frac{dy}{dx} = \\frac{1}{x\\log x}$.\nReason (R): By the chain rule, $\\frac{d}{dx}[\\log(u)] = \\frac{1}{u}\\frac{du}{dx}$ with $u = \\log x$ and $\\frac{du}{dx} = \\frac{1}{x}$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the chain rule to the outer $\\log$ and inner $\\log x$.",
+    "explanation": "$\\frac{dy}{dx} = \\frac{1}{\\log x} \\cdot \\frac{d}{dx}(\\log x) = \\frac{1}{\\log x} \\cdot \\frac{1}{x} = \\frac{1}{x\\log x}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-det-367-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for any $3 \\times 3$ square matrix $A$:\nStatement-I: $A(\\text{adj } A) = (\\text{adj } A)A = |A|I_3$.\nStatement-II: Matrix $A$ is invertible if and only if $A$ is non-singular ($|A| \\ne 0$), in which case $A^{-1} = \\frac{1}{|A|}\\text{adj } A$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the fundamental theorem on adjoints and matrix invertibility.",
+    "explanation": "For any $n \\times n$ matrix $A$, $A(\\text{adj } A) = (\\text{adj } A)A = |A|I_n$. Dividing by $|A|$ when $|A| \\ne 0$ immediately yields $A^{-1} = \\frac{1}{|A|}\\text{adj } A$. Both statements are true.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-de-367-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Find the general solution of the differential equation $\\frac{dy}{dx} = \\frac{1 + y^2}{1 + x^2}$.",
+    "options": [
+      "$\\tan^{-1} y = \\tan^{-1} x + C$",
+      "$\\sin^{-1} y = \\sin^{-1} x + C$",
+      "$\\ln(1 + y^2) = \\ln(1 + x^2) + C$",
+      "$y = x + C$"
+    ],
+    "correctIndex": 0,
+    "hint": "Separate the variables to $\\frac{dy}{1 + y^2} = \\frac{dx}{1 + x^2}$ and integrate both sides.",
+    "explanation": "Separating variables:\n$\\int \\frac{dy}{1 + y^2} = \\int \\frac{dx}{1 + x^2} \\implies \\tan^{-1} y = \\tan^{-1} x + C$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-int-367-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement-I: $\\int e^x(\\sin x + \\cos x)\\,dx = e^x\\sin x + C$.\nStatement-II: Using the standard result $\\int e^x[f(x) + f'(x)]\\,dx = e^x f(x) + C$, choosing $f(x) = \\sin x$ gives $f'(x) = \\cos x$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate $e^x\\sin x$ using the product rule to verify.",
+    "explanation": "Since $\\frac{d}{dx}(\\sin x) = \\cos x$, the integrand matches $e^x[f(x) + f'(x)]$ with $f(x) = \\sin x$, so the integral is $e^x\\sin x + C$. Both statements are true.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-itf-367-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: Evaluate the expression $\\sin\\left(\\frac{\\pi}{3} - \\sin^{-1}\\left(-\\frac{1}{2}\\right)\\right)$.",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$-1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the principal value $\\sin^{-1}(-1/2) = -\\frac{\\pi}{6}$.",
+    "explanation": "$\\sin^{-1}\\left(-\\frac{1}{2}\\right) = -\\frac{\\pi}{6}$, so $\\frac{\\pi}{3} - \\left(-\\frac{\\pi}{6}\\right) = \\frac{\\pi}{3} + \\frac{\\pi}{6} = \\frac{\\pi}{2}$.\nTherefore, $\\sin\\left(\\frac{\\pi}{2}\\right) = 1$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-lpp-367-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A Linear Programming Problem has a bounded feasible region with corner points $(0, 0)$, $(5, 0)$, $(4, 3)$, and $(0, 5)$. At which corner point does the objective function $Z = 4x + 5y$ attain its **maximum** value, and what is $Z_{\\max}$?",
+    "options": [
+      "$Z_{\\max} = 31$ at $(4, 3)$",
+      "$Z_{\\max} = 25$ at $(0, 5)$",
+      "$Z_{\\max} = 20$ at $(5, 0)$",
+      "$Z_{\\max} = 35$ at $(4, 3)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $Z = 4x + 5y$ at each of the four corner points.",
+    "explanation": "- At $(0, 0)$: $Z = 0$.\n- At $(5, 0)$: $Z = 4(5) + 5(0) = 20$.\n- At $(4, 3)$: $Z = 4(4) + 5(3) = 16 + 15 = 31$.\n- At $(0, 5)$: $Z = 4(0) + 5(5) = 25$.\nHence $Z_{\\max} = 31$ at $(4, 3)$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-mat-367-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Every square matrix $A$ can be uniquely expressed as the sum of a symmetric matrix and a skew-symmetric matrix: $A = \\frac{1}{2}(A + A^T) + \\frac{1}{2}(A - A^T)$.\nReason (R): For any square matrix $A$, $(A + A^T)^T = A + A^T$ (symmetric) and $(A - A^T)^T = -(A - A^T)$ (skew-symmetric).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $(X + Y)^T = X^T + Y^T$ and $(A^T)^T = A$.",
+    "explanation": "Let $P = \\frac{1}{2}(A + A^T)$ and $Q = \\frac{1}{2}(A - A^T)$. Then $P^T = P$ (symmetric), $Q^T = -Q$ (skew-symmetric), and $P + Q = A$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-prob-367-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: Bag I contains $3$ red and $4$ black balls, while Bag II contains $5$ red and $6$ black balls. One ball is drawn at random from one of the bags (each bag is equally likely) and is found to be **red**. Find the probability that it was drawn from Bag II.",
+    "options": [
+      "$\\frac{35}{68}$",
+      "$\\frac{33}{68}$",
+      "$\\frac{5}{11}$",
+      "$\\frac{35}{77}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Bayes' theorem with $P(B_1) = P(B_2) = \\frac{1}{2}$, $P(R \\mid B_1) = \\frac{3}{7}$, and $P(R \\mid B_2) = \\frac{5}{11}$.",
+    "explanation": "By Bayes' theorem:\n$P(B_2 \\mid R) = \\frac{\\frac{1}{2} \\cdot \\frac{5}{11}}{\\frac{1}{2} \\cdot \\frac{3}{7} + \\frac{1}{2} \\cdot \\frac{5}{11}} = \\frac{5/11}{3/7 + 5/11} = \\frac{35}{33 + 35} = \\frac{35}{68}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-rf-367-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the types of relations on a non-empty set $A$ in List I with their defining conditions in List II:\n\nList I:\n(P) Reflexive relation\n(Q) Symmetric relation\n(R) Transitive relation\n(S) Equivalence relation\n\nList II:\n(1) $(a, b) \\in R$ and $(b, c) \\in R \\implies (a, c) \\in R$ for all $a, b, c \\in A$\n(2) $(a, b) \\in R \\implies (b, a) \\in R$ for all $a, b \\in A$\n(3) $(a, a) \\in R$ for every $a \\in A$\n(4) A relation that is reflexive, symmetric, and transitive",
+    "options": [
+      "P-3, Q-2, R-1, S-4",
+      "P-2, Q-3, R-1, S-4",
+      "P-3, Q-1, R-2, S-4",
+      "P-4, Q-2, R-1, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "An equivalence relation satisfies all three properties: reflexivity, symmetry, and transitivity.",
+    "explanation": "- (P) Reflexive: $(a, a) \\in R\\ \\forall\\ a \\in A$ $\\rightarrow$ (3).\n- (Q) Symmetric: $(a, b) \\in R \\implies (b, a) \\in R$ $\\rightarrow$ (2).\n- (R) Transitive: $(a, b) \\in R,\\ (b, c) \\in R \\implies (a, c) \\in R$ $\\rightarrow$ (1).\n- (S) Equivalence: reflexive + symmetric + transitive $\\rightarrow$ (4).\nHence P-3, Q-2, R-1, S-4.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

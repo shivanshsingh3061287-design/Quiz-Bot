@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_phy_ed_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "When a $p$-$n$ junction diode is forward biased, what happens to the width of its depletion region?",
+    "options": [
+      "It increases",
+      "It decreases",
+      "It remains unchanged",
+      "It becomes infinite"
+    ],
+    "correctIndex": 1,
+    "hint": "The applied forward voltage opposes the built-in barrier potential.",
+    "explanation": "Under forward bias, the applied voltage opposes the built-in potential barrier, reducing the effective barrier height and decreasing the width of the depletion layer.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 14 (Semiconductor Electronics)"
+  },
+  {
+    "id": "neet_phy_elec_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the SI unit of electric dipole moment?",
+    "options": [
+      "$\\text{C/m}$",
+      "$\\text{C}\\cdot\\text{m}$",
+      "$\\text{N/C}$",
+      "$\\text{V}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Electric dipole moment has magnitude $p = q \\times 2a$, the product of charge and separation distance.",
+    "explanation": "Since electric dipole moment is the product of charge (coulomb, $\\text{C}$) and distance (metre, $\\text{m}$), its SI unit is $\\text{C}\\cdot\\text{m}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 1 (Electric Charges and Fields)"
+  },
+  {
+    "id": "neet_phy_emiac_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "A transformer works on the principle of:",
+    "options": [
+      "Self-induction",
+      "Mutual induction",
+      "Eddy currents",
+      "Thermionic emission"
+    ],
+    "correctIndex": 1,
+    "hint": "An alternating current in the primary coil produces a changing magnetic flux linked with the secondary coil.",
+    "explanation": "A transformer operates on the principle of mutual induction between two magnetically coupled coils (primary and secondary) wound on a laminated soft iron core.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 7 (Alternating Current)"
+  },
+  {
+    "id": "neet_phy_grav_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "How is the escape speed $v_e$ from the surface of the Earth related to the orbital speed $v_o$ of a satellite orbiting very close to the Earth's surface?",
+    "options": [
+      "$v_e = v_o$",
+      "$v_e = \\sqrt{2}\\,v_o$",
+      "$v_e = 2v_o$",
+      "$v_e = \\frac{v_o}{\\sqrt{2}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare $v_o = \\sqrt{gR_E}$ with $v_e = \\sqrt{2gR_E}$.",
+    "explanation": "For a near-Earth satellite, $v_o = \\sqrt{gR_E}$, whereas escape speed from Earth's surface is $v_e = \\sqrt{2gR_E} = \\sqrt{2}\\,v_o$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 7 (Gravitation)"
+  },
+  {
+    "id": "neet_phy_kin_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "At the highest point of the trajectory of a projectile launched obliquely from the ground ($0^\\circ < \\theta < 90^\\circ$), what is the angle between its velocity vector and acceleration vector?",
+    "options": [
+      "$0^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$180^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "At the top of the path, the vertical component of velocity is zero, leaving only the horizontal component.",
+    "explanation": "At the highest point, velocity is purely horizontal ($v_y = 0$) while acceleration due to gravity $\\vec{g}$ acts vertically downward, so the angle between them is $90^\\circ$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 3 (Motion in a Plane)"
+  },
+  {
+    "id": "neet_phy_lom_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the SI unit of impulse?",
+    "options": [
+      "$\\text{N/s}$",
+      "$\\text{N}\\cdot\\text{s}$",
+      "$\\text{J}\\cdot\\text{s}$",
+      "$\\text{kg}\\cdot\\text{m/s}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Impulse equals the product of average force and time interval ($J = F_{\\text{avg}}\\Delta t$), which also equals change in momentum.",
+    "explanation": "Impulse $J = F\\Delta t = \\Delta p$ has SI unit $\\text{N}\\cdot\\text{s}$ (which is equivalent to $\\text{kg}\\cdot\\text{m/s}$).",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 4 (Laws of Motion)"
+  },
+  {
+    "id": "neet_phy_mecm_11",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the magnitude of the magnetic field $B$ well inside a long straight solenoid having $n$ turns per unit length and carrying a steady current $I$?",
+    "options": [
+      "$B = \\frac{\\mu_0 n I}{2}$",
+      "$B = \\mu_0 n I$",
+      "$B = \\frac{\\mu_0 I}{n}$",
+      "$B = 2\\mu_0 n I$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Ampere's circuital law to a rectangular loop of length $l$ enclosing $nl$ turns.",
+    "explanation": "By Ampere's circuital law, the uniform magnetic field inside a long solenoid is $B = \\mu_0 n I$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 4 (Moving Charges and Magnetism)"
+  },
+  {
+    "id": "neet_phy_msprb_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the moment of inertia of a uniform thin circular ring of mass $M$ and radius $R$ about an axis passing through its centre and perpendicular to its plane?",
+    "options": [
+      "$\\frac{1}{2}MR^2$",
+      "$MR^2$",
+      "$\\frac{2}{5}MR^2$",
+      "$\\frac{1}{4}MR^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Every mass element of the ring lies at the same perpendicular distance $R$ from the axis.",
+    "explanation": "Since all mass elements of a thin ring are at distance $R$ from the central perpendicular axis, $I = \\sum m_i R^2 = MR^2$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 6 (System of Particles and Rotational Motion)"
+  },
+  {
+    "id": "neet_phy_ow_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "In a longitudinal wave (such as sound in air), in which direction do the particles of the medium oscillate?",
+    "options": [
+      "Perpendicular to the direction of wave propagation",
+      "Parallel to the direction of wave propagation",
+      "At $45^\\circ$ to the direction of wave propagation",
+      "Particles remain completely stationary"
+    ],
+    "correctIndex": 1,
+    "hint": "Transverse waves have perpendicular oscillations, whereas longitudinal waves consist of compressions and rarefactions.",
+    "explanation": "In a longitudinal wave, the constituents of the medium oscillate back and forth parallel to (along) the direction of wave propagation.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 14 (Waves)"
+  },
+  {
+    "id": "neet_phy_pbm_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Which principle states that whenever external pressure is applied on any part of a fluid contained in a vessel, it is transmitted undiminished and equally in all directions?",
+    "options": [
+      "Archimedes' principle",
+      "Pascal's law",
+      "Bernoulli's principle",
+      "Stokes' law"
+    ],
+    "correctIndex": 1,
+    "hint": "Hydraulic lifts and hydraulic brakes work on this law.",
+    "explanation": "Pascal's law states that pressure applied to an enclosed incompressible fluid is transmitted undiminished to every point in the fluid and the walls of the container.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 9 (Mechanical Properties of Fluids)"
+  },
+  {
+    "id": "neet_phy_tkt_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the molar specific heat capacity at constant volume ($C_V$) of a monatomic ideal gas?",
+    "options": [
+      "$\\frac{1}{2}R$",
+      "$\\frac{3}{2}R$",
+      "$\\frac{5}{2}R$",
+      "$\\frac{7}{2}R$"
+    ],
+    "correctIndex": 1,
+    "hint": "A monatomic gas molecule has $f = 3$ translational degrees of freedom, and $C_V = \\frac{f}{2}R$.",
+    "explanation": "For a monatomic ideal gas, internal energy per mole is $U = \\frac{3}{2}RT$, so $C_V = \\frac{dU}{dT} = \\frac{3}{2}R$.",
+    "source": "NCERT Class 11 Physics, Part II, Ch. 12 (Kinetic Theory)"
+  },
+  {
+    "id": "neet_phy_um_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the dimensional formula of force?",
+    "options": [
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-1}]$",
+      "$[\\text{M}^1\\text{L}^1\\text{T}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^2\\text{T}^{-2}]$",
+      "$[\\text{M}^1\\text{L}^{-1}\\text{T}^{-2}]$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $F = m \\times a$, where mass has dimension $[\\text{M}]$ and acceleration has dimension $[\\text{L}\\text{T}^{-2}]$.",
+    "explanation": "Force $= \\text{mass} \\times \\text{acceleration}$, so its dimensional formula is $[\\text{M}][\\text{L}\\text{T}^{-2}] = [\\text{M}^1\\text{L}^1\\text{T}^{-2}]$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 1 (Units and Measurements)"
+  },
+  {
+    "id": "neet_phy_wep_11",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "What is the SI unit of power?",
+    "options": [
+      "Joule ($\\text{J}$)",
+      "Newton ($\\text{N}$)",
+      "Watt ($\\text{W}$)",
+      "Pascal ($\\text{Pa}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Power is the rate of doing work ($1\\text{ J/s}$).",
+    "explanation": "The SI unit of power is the watt ($\\text{W}$), where $1\\text{ W} = 1\\text{ J/s}$.",
+    "source": "NCERT Class 11 Physics, Part I, Ch. 5 (Work, Energy and Power)"
+  },
+  {
+    "id": "ssc_eng_apdi_11",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Select the correct passive form of the given sentence: \"The chef cooked a delicious meal.\"",
+    "options": [
+      "A delicious meal is cooked by the chef.",
+      "A delicious meal was cooked by the chef.",
+      "A delicious meal was being cooked by the chef.",
+      "A delicious meal had been cooked by the chef."
+    ],
+    "correctIndex": 1,
+    "hint": "The active sentence is in the simple past tense (`cooked`), so use `was/were + past participle`.",
+    "explanation": "Simple past active (`cooked`) changes to simple past passive (`was cooked`), yielding: \"A delicious meal was cooked by the chef.\"",
+    "source": "SSC-CGL Tier-I/II English — Active & Passive Voice"
+  },
+  {
+    "id": "ssc_eng_essi_11",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Identify the segment in the sentence that contains a grammatical error:\n\n\"One of my friend / lives / in Mumbai / near the sea.\"",
+    "options": [
+      "One of my friend",
+      "lives",
+      "in Mumbai",
+      "near the sea"
+    ],
+    "correctIndex": 0,
+    "hint": "The phrase `One of + plural noun` is followed by a singular verb.",
+    "explanation": "`One of` must be followed by a plural noun (`One of my friends`), not the singular `friend`. The singular verb `lives` is correct.",
+    "source": "SSC-CGL English — Error Spotting"
+  }
+]

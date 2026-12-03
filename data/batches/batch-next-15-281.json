@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_gt_gk_13",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "General Knowledge & Current Affairs",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In India, the Reserve Bank of India (RBI) functions as the \"lender of last resort\" for scheduled commercial banks.\\nReason (R): During temporary liquidity shortages when commercial banks cannot raise funds from the interbank market, the RBI provides emergency liquidity against eligible securities to preserve systemic financial stability.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the central bank's statutory role in preventing bank runs and systemic liquidity crises.",
+    "explanation": "As India's central bank, the RBI acts as the lender of last resort by extending emergency liquidity to solvent but temporarily illiquid banks against approved collateral, preventing contagion. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CUET-UG General Test — Indian Economy & Banking)"
+  },
+  {
+    "id": "cuet_gt_lr_13",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements on deductive syllogisms:\\nStatement I: From the premises \"All researchers are analysts\" and \"Some analysts are coders\", it necessarily follows that \"Some researchers are coders\".\\nStatement II: From the premises \"All researchers are analysts\" and \"No analyst is a freelancer\", it necessarily follows that \"No researcher is a freelancer\".\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Draw Venn diagrams: in Statement I, the 'coders' circle can intersect 'analysts' entirely outside 'researchers'.",
+    "explanation": "In Statement I, if Researchers $\\subseteq$ Analysts and Some Analysts are Coders, the Coders could belong to the portion of Analysts that are not Researchers, so \"Some researchers are coders\" does NOT necessarily follow (Statement I is false). In Statement II, since Researchers $\\subseteq$ Analysts and Analysts are disjoint from Freelancers, no researcher can be a freelancer (Statement II is true).",
+    "source": "PYQ-Pattern (CUET-UG General Test — Logical Reasoning)"
+  },
+  {
+    "id": "cuet_gt_na_13",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List I (Quantitative Problem) with List II (Exact Answer):\\nList I:\\n(A) Compound interest on ₹$10{,}000$ at $10\\%$ p.a. for $2\\text{ years}$ (compounded annually)\\n(B) Single equivalent discount for successive discounts of $20\\%$ and $10\\%$\\n(C) Speed in $\\text{m s}^{-1}$ equivalent to $72\\text{ km h}^{-1}$\\n(D) Average of the first $10$ positive even integers\\n\\nList II:\\n(I) $28\\%$\\n(II) $11$\\n(III) ₹$2{,}100$\\n(IV) $20\\text{ m s}^{-1}$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $10000(1.1^2 - 1)$, $20 + 10 - \\frac{20\\times 10}{100}$, $72 \\times \\frac{5}{18}$, and $\\frac{2 + 20}{2}$.",
+    "explanation": "CI $= 10000(1.21 - 1) = ₹2{,}100$ (A-III); equivalent discount $= 20 + 10 - 2 = 28\\%$ (B-I); $72\\text{ km h}^{-1} = 72 \\times \\frac{5}{18} = 20\\text{ m s}^{-1}$ (C-IV); and the average of $2, 4, \\dots, 20$ is $\\frac{2 + 20}{2} = 11$ (D-II).",
+    "source": "PYQ-Pattern (CUET-UG General Test — Numerical Ability)"
+  },
+  {
+    "id": "cuet_gt_qr_13",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: A $60\\text{ L}$ mixture contains milk and water in the ratio $2 : 1$. How many litres of water must be added to this mixture so that the new ratio of milk to water becomes $1 : 2$?",
+    "options": [
+      "$60\\text{ L}$",
+      "$40\\text{ L}$",
+      "$30\\text{ L}$",
+      "$80\\text{ L}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Milk stays constant at $40\\text{ L}$, while water increases from $20\\text{ L}$ to $20 + x\\text{ L}$.",
+    "explanation": "Initially, milk $= \\frac{2}{3} \\times 60 = 40\\text{ L}$ and water $= 20\\text{ L}$. Adding $x\\text{ L}$ of water gives $\\frac{40}{20 + x} = \\frac{1}{2} \\implies 20 + x = 80 \\implies x = 60\\text{ L}$.",
+    "source": "PYQ-Pattern (CUET-UG General Test — Quantitative Reasoning)"
+  },
+  {
+    "id": "jee_chem_as_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: An electron in a hydrogen atom transitions from $n_2 = 4$ to $n_1 = 2$ (Balmer series). What is the wave number $\\bar{\\nu}$ of the emitted photon in terms of the Rydberg constant $R_H$, and what is the maximum number of distinct spectral lines emitted when a sample of hydrogen atoms de-excites from $n = 4$ to the ground state ($n = 1$)?",
+    "options": [
+      "$\\bar{\\nu} = \\frac{3R_H}{16}$, $6$ spectral lines",
+      "$\\bar{\\nu} = \\frac{15R_H}{16}$, $6$ spectral lines",
+      "$\\bar{\\nu} = \\frac{3R_H}{16}$, $4$ spectral lines",
+      "$\\bar{\\nu} = \\frac{5R_H}{36}$, $6$ spectral lines"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\bar{\\nu} = R_H\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$ and the combinatorial formula $\\frac{n(n-1)}{2}$.",
+    "explanation": "For $n_2 = 4 \\to n_1 = 2$, $\\bar{\\nu} = R_H\\left(\\frac{1}{2^2} - \\frac{1}{4^2}\\right) = R_H\\left(\\frac{1}{4} - \\frac{1}{16}\\right) = \\frac{3R_H}{16}$. The maximum number of distinct emission lines from $n = 4$ to $n = 1$ is $\\frac{4(4-1)}{2} = 6$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Atomic Structure)"
+  },
+  {
+    "id": "jee_chem_bpc_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "In the qualitative salt-analysis scheme, passing $\\text{H}_2\\text{S}$ gas through an acidic solution (dil. $\\text{HCl}$) selectively precipitates Group II cations (e.g., $\\text{Cu}^{2+}$), whereas Group IV cations (e.g., $\\text{Zn}^{2+}$) precipitate as sulphides only in an ammoniacal medium ($\\text{NH}_4\\text{OH}$). Which equilibrium principle explains this selectivity?",
+    "options": [
+      "Common ion effect: $\\text{H}^+$ suppresses $\\text{H}_2\\text{S}$ ionisation so $[\\text{S}^{2-}]$ exceeds only the lower $K_{sp}$ of Group II sulphides, while $\\text{OH}^-$ raises $[\\text{S}^{2-}]$ for Group IV",
+      "Le Chatelier's principle: $\\text{Cl}^-$ ions oxidise Group IV sulphides into soluble chlorides in acidic medium",
+      "Hydrolysis: Group II sulphides are basic and dissolve in $\\text{NH}_4\\text{OH}$, whereas Group IV sulphides are acidic",
+      "Chelation: $\\text{NH}_4\\text{OH}$ forms an insoluble ammine complex with $\\text{S}^{2-}$ ions"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $K_{sp}$ values of Group II vs Group IV sulphides and the effect of $\\text{H}^+$ on $\\text{H}_2\\text{S} \\rightleftharpoons 2\\text{H}^+ + \\text{S}^{2-}$.",
+    "explanation": "In acidic medium, high $[\\text{H}^+]$ suppresses $\\text{H}_2\\text{S}$ dissociation via the common ion effect, keeping $[\\text{S}^{2-}]$ very low—enough to exceed the smaller $K_{sp}$ of Group II sulphides ($\\text{CuS}, \\text{PbS}$) but not Group IV ($\\text{ZnS}, \\text{NiS}$). In $\\text{NH}_4\\text{OH}$, $\\text{OH}^-$ removes $\\text{H}^+$, shifting equilibrium forward to raise $[\\text{S}^{2-}]$ and precipitate Group IV.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Practical Chemistry)"
+  },
+  {
+    "id": "jee_chem_cb_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Using Molecular Orbital Theory (MOT), calculate the sum of the bond orders of $\\text{N}_2^+$, $\\text{O}_2^-$, and $\\text{NO}^+$.",
+    "options": [
+      "$7.0$",
+      "$6.5$",
+      "$7.5$",
+      "$6.0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Determine total valence/molecular electrons: $\\text{N}_2^+$ ($13$), $\\text{O}_2^-$ ($17$), and $\\text{NO}^+$ ($14$).",
+    "explanation": "By MOT: $\\text{N}_2^+$ has $13$ electrons ($\\text{BO} = \\frac{9 - 4}{2} = 2.5$); $\\text{O}_2^-$ has $17$ electrons ($\\text{BO} = \\frac{10 - 7}{2} = 1.5$); and $\\text{NO}^+$ has $14$ electrons, isoelectronic with $\\text{N}_2$ ($\\text{BO} = \\frac{10 - 4}{2} = 3.0$). The sum is $2.5 + 1.5 + 3.0 = 7.0$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Chemical Bonding)"
+  },
+  {
+    "id": "jee_chem_ck_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding a first-order reaction:\\nStatement I: The time required for $75\\%$ completion ($t_{75\\%}$) of a first-order reaction is exactly twice its half-life ($t_{50\\%}$).\\nStatement II: The half-life of a first-order reaction is independent of the initial concentration of the reactant.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "$75\\%$ completion leaves $25\\% = \\left(\\frac{1}{2}\\right)^2$ of the initial reactant.",
+    "explanation": "Both statements are true. For a first-order reaction, $t_{1/2} = \\frac{\\ln 2}{k}$ is independent of $[R]_0$, so reducing $[R]_0$ to $\\frac{1}{4}[R]_0$ ($75\\%$ completion) takes two consecutive half-lives: $t_{75\\%} = 2t_{1/2}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Chemical Kinetics)"
+  },
+  {
+    "id": "jee_chem_cep_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\\nStatement I: The first ionisation enthalpy of nitrogen ($\\text{N}$) is greater than that of oxygen ($\\text{O}$), whereas the second ionisation enthalpy of oxygen ($\\text{O}^+$) is greater than that of nitrogen ($\\text{N}^+$).\\nStatement II: Neutral $\\text{N}$ ($2p^3$) possesses a stable half-filled $2p$ subshell, while after losing one electron, $\\text{O}^+$ ($2p^3$) attains the same half-filled $2p^3$ stability whereas $\\text{N}^+$ has $2p^2$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $2p$ electron configurations of $\\text{N}, \\text{O}$ and $\\text{N}^+, \\text{O}^+$.",
+    "explanation": "Both statements are true. Removing the first electron from $\\text{N}$ ($2p^3$) disrupts a half-filled subshell, making $\\text{IE}_1(\\text{N}) > \\text{IE}_1(\\text{O})$. For the second ionisation, $\\text{O}^+$ ($2p^3$) has the half-filled configuration while $\\text{N}^+$ ($2p^2$) does not, so $\\text{IE}_2(\\text{O}) > \\text{IE}_2(\\text{N})$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Periodicity)"
+  },
+  {
+    "id": "jee_chem_cc_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List I (Octahedral Complex Ion) with List II (CFSE in $\\Delta_o$ units, neglecting pairing energy $P$, and Magnetic Nature):\\nList I:\\n(A) $[\\text{Ti}(\\text{H}_2\\text{O})_6]^{3+}$\\n(B) $[\\text{Fe}(\\text{CN})_6]^{4-}$\\n(C) $[\\text{Cr}(\\text{NH}_3)_6]^{3+}$\\n(D) $[\\text{Fe}(\\text{H}_2\\text{O})_6]^{3+}$\\n\\nList II:\\n(I) $-2.4\\Delta_o$, diamagnetic\\n(II) $0.0\\Delta_o$, paramagnetic\\n(III) $-0.4\\Delta_o$, paramagnetic\\n(IV) $-1.2\\Delta_o$, paramagnetic",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{CFSE} = (-0.4 n_{t_{2g}} + 0.6 n_{e_g})\\Delta_o$ for $d^1$, low-spin $d^6$, $d^3$, and high-spin $d^5$.",
+    "explanation": "$\\text{Ti}^{3+}$ ($d^1$, $t_{2g}^1$) gives $-0.4\\Delta_o$, paramagnetic (A-III); low-spin $\\text{Fe}^{2+}$ ($d^6$, $t_{2g}^6$) gives $6(-0.4) = -2.4\\Delta_o$, diamagnetic (B-I); $\\text{Cr}^{3+}$ ($d^3$, $t_{2g}^3$) gives $3(-0.4) = -1.2\\Delta_o$, paramagnetic (C-IV); and high-spin $\\text{Fe}^{3+}$ ($d^5$, $t_{2g}^3 e_g^2$) gives $3(-0.4) + 2(0.6) = 0.0\\Delta_o$, paramagnetic (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Coordination Compounds)"
+  },
+  {
+    "id": "jee_chem_df_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: Fusion of chromite ore ($\\text{FeCr}_2\\text{O}_4$) with $\\text{Na}_2\\text{CO}_3$ in free excess of air produces a yellow solution of compound $A$. Acidification of $A$ with $\\text{H}_2\\text{SO}_4$ yields an orange solution of compound $B$. Identify $A$, $B$, and the geometry around each $\\text{Cr}$ atom in $B$.",
+    "options": [
+      "$A = \\text{Na}_2\\text{CrO}_4$, $B = \\text{Na}_2\\text{Cr}_2\\text{O}_7$, tetrahedral around each $\\text{Cr}$",
+      "$A = \\text{Na}_2\\text{Cr}_2\\text{O}_7$, $B = \\text{Na}_2\\text{CrO}_4$, octahedral around each $\\text{Cr}$",
+      "$A = \\text{Na}_2\\text{CrO}_4$, $B = \\text{CrO}_3$, square planar around each $\\text{Cr}$",
+      "$A = \\text{Fe}_2\\text{O}_3$, $B = \\text{Na}_2\\text{Cr}_2\\text{O}_7$, tetrahedral around each $\\text{Cr}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Chromate ($\\text{CrO}_4^{2-}$, yellow) converts to dichromate ($\\text{Cr}_2\\text{O}_7^{2-}$, orange) in acidic medium.",
+    "explanation": "Oxidative fusion of $\\text{FeCr}_2\\text{O}_4$ with $\\text{Na}_2\\text{CO}_3$ forms yellow sodium chromate ($A = \\text{Na}_2\\text{CrO}_4$). Acidification converts it to orange sodium dichromate ($B = \\text{Na}_2\\text{Cr}_2\\text{O}_7$). The $\\text{Cr}_2\\text{O}_7^{2-}$ ion consists of two $\\text{CrO}_4$ tetrahedra sharing one oxygen atom.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — d- and f-Block Elements)"
+  },
+  {
+    "id": "jee_chem_eq_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "On the pH titration curve of $50\\text{ mL}$ of $0.1\\text{ M}$ $\\text{CH}_3\\text{COOH}$ ($K_a = 1.8 \\times 10^{-5}$, $\\log_{10} 1.8 = 0.255$) against $0.1\\text{ M}$ $\\text{NaOH}$, what is the pH at the half-equivalence point ($25\\text{ mL}$ of $\\text{NaOH}$ added), corresponding to maximum buffer capacity?",
+    "options": [
+      "$4.75$",
+      "$5.26$",
+      "$2.87$",
+      "$8.72$"
+    ],
+    "correctIndex": 0,
+    "hint": "At the half-equivalence point, $[\\text{CH}_3\\text{COO}^-] = [\\text{CH}_3\\text{COOH}]$, so $\\text{pH} = \\text{p}K_a$.",
+    "explanation": "At half-neutralisation, half of $\\text{CH}_3\\text{COOH}$ is converted to $\\text{CH}_3\\text{COONa}$, giving $[\\text{Salt}] = [\\text{Acid}]$. By the Henderson-Hasselbalch equation, $\\text{pH} = \\text{p}K_a + \\log(1) = -\\log(1.8 \\times 10^{-5}) = 5 - 0.255 = 4.745 \\approx 4.75$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Ionic Equilibrium)"
+  },
+  {
+    "id": "jee_chem_hc_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "$2.8\\text{ g}$ of an acyclic mono-alkene $\\text{C}_n\\text{H}_{2n}$ reacts completely with $8.0\\text{ g}$ of $\\text{Br}_2$ in $\\text{CCl}_4$ to form a dibromoalkane (atomic masses: $\\text{C} = 12$, $\\text{H} = 1$, $\\text{Br} = 80$). Calculate the number of acyclic structural isomers possible for this alkene $\\text{C}_n\\text{H}_{2n}$.",
+    "options": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find moles of $\\text{Br}_2 = \\frac{8.0}{160} = 0.05\\text{ mol}$ to determine the molar mass ($14n$) and formula of the alkene.",
+    "explanation": "Moles of $\\text{Br}_2 = \\frac{8.0}{160} = 0.05\\text{ mol}$, which equals moles of the alkene ($1:1$ addition). Thus molar mass $= \\frac{2.8}{0.05} = 56\\text{ g mol}^{-1}$, giving $14n = 56 \\implies n = 4$ ($\\text{C}_4\\text{H}_8$). Its acyclic structural isomers are but-1-ene, but-2-ene, and 2-methylpropene ($3$ structural isomers).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Hydrocarbons)"
+  },
+  {
+    "id": "jee_chem_och_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): $p$-Nitrochlorobenzene undergoes nucleophilic aromatic substitution with aqueous $\\text{NaOH}$ much faster and under milder conditions than chlorobenzene.\\nReason (R): The $-\\text{NO}_2$ group at the *para* position stabilises the negatively charged Meisenheimer carbanion intermediate via $-R$ and $-I$ effects, lowering the activation energy of the rate-determining addition step.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the addition-elimination ($S_N\\text{Ar}$) mechanism for activated aryl halides.",
+    "explanation": "In $S_N\\text{Ar}$, nucleophilic attack at the *ipso* carbon generates a carbanion intermediate with negative charge at the *ortho* and *para* carbons. A *para* $-\\text{NO}_2$ group delocalises this negative charge strongly, accelerating the reaction. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Haloarenes)"
+  },
+  {
+    "id": "jee_chem_onoc_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding the basicity of methylamines:\\nStatement I: In aqueous solution, the order of basic strength is $(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$.\\nStatement II: In the gas phase, the order of basic strength is $(\\text{CH}_3)_3\\text{N} > (\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > \\text{NH}_3$, because only the $+I$ inductive effect operates without solvation or steric hindrance.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the interplay of $+I$ effect, hydration energy of conjugate acids, and steric hindrance in water vs gas phase.",
+    "explanation": "Both statements are true. In the gas phase, only $+I$ operates so $3^\\circ > 2^\\circ > 1^\\circ > \\text{NH}_3$. In aqueous solution, hydration stability of $1^\\circ$ ammonium ions and steric hindrance around $3^\\circ$ amines shift the order for methylamines to $2^\\circ > 1^\\circ > 3^\\circ > \\text{NH}_3$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Amines)"
+  }
+]

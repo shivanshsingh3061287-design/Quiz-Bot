@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_chem_cc_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 60,
+    "question": "What is the IUPAC name of the coordination compound $[\\text{Co}(\\text{NH}_3)_5(\\text{CO}_3)]\\text{Cl}$?",
+    "options": [
+      "Pentaamminecarbonatocobalt(III) chloride",
+      "Carbonatopentaamminecobalt(III) chloride",
+      "Pentaamminecarbonatocobalt(II) chloride",
+      "Pentaamminecarboxylatocobalt(III) chloride"
+    ],
+    "correctIndex": 0,
+    "hint": "Name the neutral and anionic ligands alphabetically before the metal, and find the oxidation state of Co.",
+    "explanation": "Ligands are named alphabetically: 'ammine' ($\\text{NH}_3$) before 'carbonato' ($\\text{CO}_3^{2-}$). Let the oxidation state of Co be $x$: $x + 5(0) + (-2) + (-1) = 0 \\implies x = +3$. Hence, the IUPAC name is Pentaamminecarbonatocobalt(III) chloride.",
+    "source": "NCERT Class 12 Chemistry, Ch. 5 (Coordination Compounds)"
+  },
+  {
+    "id": "cbse12_chem_elec_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "For a galvanic cell, how is the standard Gibbs energy change $\\Delta_r G^\\circ$ related to the standard cell potential $E^\\circ_{\\text{cell}}$?",
+    "options": [
+      "$\\Delta_r G^\\circ = -n F E^\\circ_{\\text{cell}}$",
+      "$\\Delta_r G^\\circ = n F E^\\circ_{\\text{cell}}$",
+      "$\\Delta_r G^\\circ = -\\frac{RT}{nF} \\ln E^\\circ_{\\text{cell}}$",
+      "$\\Delta_r G^\\circ = -\\frac{nF}{E^\\circ_{\\text{cell}}}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Electrical work done by a reversible galvanic cell equals the decrease in Gibbs energy.",
+    "explanation": "In a galvanic cell, the maximum electrical work done is $nFE^\\circ_{\\text{cell}}$, which equals $-\\Delta_r G^\\circ$. Therefore, $\\Delta_r G^\\circ = -n F E^\\circ_{\\text{cell}}$.",
+    "source": "NCERT Class 12 Chemistry, Ch. 2 (Electrochemistry)"
+  },
+  {
+    "id": "cbse12_chem_hh_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Which of the following alkyl halides undergoes $\\text{S}_\\text{N}1$ reaction at the fastest rate?",
+    "options": [
+      "$(\\text{CH}_3)_3\\text{C-Br}$",
+      "$\\text{CH}_3\\text{CH(Br)CH}_3$",
+      "$\\text{CH}_3\\text{CH}_2\\text{Br}$",
+      "$\\text{CH}_3\\text{Br}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The rate of an $\\text{S}_\\text{N}1$ reaction depends on the stability of the carbocation intermediate formed.",
+    "explanation": "$\\text{S}_\\text{N}1$ reactions proceed via a carbocation intermediate, and reactivity follows the order $3^\\circ > 2^\\circ > 1^\\circ > \\text{methyl}$. $(\\text{CH}_3)_3\\text{C-Br}$ forms the most stable tertiary carbocation, so it reacts fastest.",
+    "source": "NCERT Class 12 Chemistry, Ch. 6 (Haloalkanes and Haloarenes)"
+  },
+  {
+    "id": "cbse12_chem_sol_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "What is the van't Hoff factor ($i$) for the complete dissociation of $\\text{K}_2\\text{SO}_4$ in a dilute aqueous solution?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "hint": "Count the total number of ions produced per formula unit upon complete dissociation.",
+    "explanation": "Each formula unit of $\\text{K}_2\\text{SO}_4$ dissociates completely as $\\text{K}_2\\text{SO}_4 \\to 2\\text{K}^+ + \\text{SO}_4^{2-}$, producing $2 + 1 = 3$ ions. Hence, $i = 3$.",
+    "source": "NCERT Class 12 Chemistry, Ch. 1 (Solutions)"
+  },
+  {
+    "id": "cbse12_chem_df_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 60,
+    "question": "What is the spin-only magnetic moment of the $\\text{Mn}^{2+}$ ion (atomic number $Z = 25$)?",
+    "options": [
+      "$4.90\\text{ BM}$",
+      "$5.92\\text{ BM}$",
+      "$3.87\\text{ BM}$",
+      "$2.84\\text{ BM}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\mu = \\sqrt{n(n+2)}\\text{ BM}$, where $n$ is the number of unpaired electrons in $\\text{Mn}^{2+}$.",
+    "explanation": "The electronic configuration of $\\text{Mn}$ ($Z = 25$) is $[\\text{Ar}]3d^5 4s^2$, so $\\text{Mn}^{2+}$ is $[\\text{Ar}]3d^5$ with $n = 5$ unpaired electrons. Thus, $\\mu = \\sqrt{5(5+2)} = \\sqrt{35} \\approx 5.92\\text{ BM}$.",
+    "source": "NCERT Class 12 Chemistry, Ch. 4 (The d- and f-Block Elements)"
+  },
+  {
+    "id": "cbse12_cs_dsn_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Which networking device forwards data packets between different networks based on their IP addresses?",
+    "options": [
+      "Hub",
+      "Repeater",
+      "Router",
+      "Switch"
+    ],
+    "correctIndex": 2,
+    "hint": "Think of the device that connects distinct networks and reads logical (IP) addresses.",
+    "explanation": "A router operates at the Network layer and uses IP addresses to route packets between different networks, whereas a hub/repeater broadcasts signals and a switch forwards frames within a LAN using MAC addresses.",
+    "source": "NCERT Class 12 Computer Science, Ch. 10 (Computer Networks)"
+  },
+  {
+    "id": "cbse12_cs_sql_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "In SQL, which clause is used to apply a condition on groups created by the `GROUP BY` clause?",
+    "options": [
+      "WHERE",
+      "HAVING",
+      "ORDER BY",
+      "DISTINCT"
+    ],
+    "correctIndex": 1,
+    "hint": "`WHERE` filters rows before grouping; another clause filters aggregated groups.",
+    "explanation": "The `HAVING` clause is used with `GROUP BY` to filter groups based on aggregate functions, whereas `WHERE` filters individual rows before grouping.",
+    "source": "NCERT Class 12 Computer Science, Ch. 9 (Structured Query Language)"
+  },
+  {
+    "id": "cbse12_cs_efh_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "In Python, which file mode opens a binary file for both writing and reading, overwriting the file if it already exists or creating a new one if it does not?",
+    "options": [
+      "rb+",
+      "wb+",
+      "ab+",
+      "r+"
+    ],
+    "correctIndex": 1,
+    "hint": "The mode must indicate write (`w`), binary (`b`), and read-write (`+`).",
+    "explanation": "Mode `wb+` opens a binary file for both writing and reading, truncating an existing file to zero length or creating a new file if it does not exist.",
+    "source": "NCERT Class 12 Computer Science, Ch. 2 (File Handling in Python)"
+  },
+  {
+    "id": "cbse12_eng_flam_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "In Pablo Neruda's poem 'Keeping Quiet', what does the poet refer to as an 'exotic moment'?",
+    "options": [
+      "A moment of sudden wealth and material prosperity",
+      "A rare moment of complete stillness and silence free from rush and engines",
+      "A festive celebration of victory after a war",
+      "A journey to a distant foreign land"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the stanza beginning with 'It would be an exotic moment / without rush, without engines'.",
+    "explanation": "Neruda calls the moment of universal silence and stillness an 'exotic moment' because humanity would pause from frantic activity and machinery, experiencing sudden togetherness and introspection.",
+    "source": "NCERT Class 12 Flamingo, Poem 2 (Keeping Quiet)"
+  },
+  {
+    "id": "cbse12_eng_rccw_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "In the standard CBSE Class 12 format for a formal Notice, where is the word 'NOTICE' placed?",
+    "options": [
+      "At the bottom right corner above the signature",
+      "Below the name of the issuing organisation, in capital letters and centred",
+      "To the left of the date at the top margin",
+      "Inside the body paragraph after the event details"
+    ],
+    "correctIndex": 1,
+    "hint": "A notice starts with the issuing authority's name at the top centre.",
+    "explanation": "In a standard CBSE notice box, the name of the issuing organisation appears at the top centre, followed directly below by the word 'NOTICE' in capital letters and centred.",
+    "source": "CBSE Class 12 English Core Syllabus (Creative Writing Skills)"
+  },
+  {
+    "id": "cbse12_eng_vis_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "In Pearl S. Buck's 'The Enemy', why does Dr. Sadao Hoki decide to operate on and save the wounded American prisoner of war?",
+    "options": [
+      "He hopes to receive a financial reward from the American military",
+      "His medical ethics compel him to save a dying human life regardless of nationality",
+      "Hana threatens to leave him if he refuses to treat the soldier",
+      "The General orders him to keep the prisoner alive for interrogation"
+    ],
+    "correctIndex": 1,
+    "hint": "Consider Dr. Sadao's training as a surgeon and his inner conflict between patriotism and humanity.",
+    "explanation": "Despite knowing the man is an enemy soldier, Dr. Sadao's training and professional conscience as a doctor compel him to save a dying human being rather than let him perish.",
+    "source": "NCERT Class 12 Vistas, Ch. 4 (The Enemy)"
+  },
+  {
+    "id": "cbse12_math_aod_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "The rate of change of the area of a circle with respect to its radius $r$ when $r = 5\\text{ cm}$ is:",
+    "options": [
+      "$5\\pi\\text{ cm}^2/\\text{cm}$",
+      "$10\\pi\\text{ cm}^2/\\text{cm}$",
+      "$25\\pi\\text{ cm}^2/\\text{cm}$",
+      "$20\\pi\\text{ cm}^2/\\text{cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Differentiate $A = \\pi r^2$ with respect to $r$ and substitute $r = 5$.",
+    "explanation": "The area of a circle is $A = \\pi r^2$. Differentiating with respect to $r$ gives $\\frac{dA}{dr} = 2\\pi r$. At $r = 5\\text{ cm}$, $\\frac{dA}{dr} = 2\\pi(5) = 10\\pi\\text{ cm}^2/\\text{cm}$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 6 (Application of Derivatives)"
+  },
+  {
+    "id": "cbse12_math_aoi_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 50,
+    "question": "The area bounded by the curve $y = x^2$, the $x$-axis, and the lines $x = 0$ and $x = 3$ is:",
+    "options": [
+      "$3\\text{ sq. units}$",
+      "$6\\text{ sq. units}$",
+      "$9\\text{ sq. units}$",
+      "$27\\text{ sq. units}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Evaluate $\\int_0^3 x^2\\,dx$.",
+    "explanation": "Since $y = x^2 \\ge 0$ on $[0, 3]$, the required area is $\\int_0^3 x^2\\,dx = \\left[\\frac{x^3}{3}\\right]_0^3 = \\frac{27}{3} - 0 = 9\\text{ sq. units}$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 8 (Application of Integrals)"
+  },
+  {
+    "id": "cbse12_math_cd_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "If $y = \\sin(x^2)$, then $\\frac{dy}{dx}$ is equal to:",
+    "options": [
+      "$\\cos(x^2)$",
+      "$2x\\cos(x^2)$",
+      "$-2x\\cos(x^2)$",
+      "$2\\cos(x^2)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the chain rule: differentiate $\\sin(u)$ with respect to $u = x^2$, then multiply by $\\frac{du}{dx}$.",
+    "explanation": "Using the chain rule, $\\frac{dy}{dx} = \\cos(x^2) \\cdot \\frac{d}{dx}(x^2) = 2x\\cos(x^2)$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 5 (Continuity and Differentiability)"
+  },
+  {
+    "id": "cbse12_math_det_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "If $A$ is a square matrix of order $3$ and $|A| = 4$, then $|2A|$ is equal to:",
+    "options": [
+      "$8$",
+      "$16$",
+      "$32$",
+      "$64$"
+    ],
+    "correctIndex": 2,
+    "hint": "For a square matrix $A$ of order $n$ and scalar $k$, $|kA| = k^n |A|$.",
+    "explanation": "Using the property $|kA| = k^n |A|$ with $k = 2$ and $n = 3$, we get $|2A| = 2^3 |A| = 8 \\times 4 = 32$.",
+    "source": "NCERT Class 12 Mathematics, Ch. 4 (Determinants)"
+  }
+]

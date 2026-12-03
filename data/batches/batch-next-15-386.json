@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-chem-soa-386-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A microscope using suitable photons is employed to locate an electron in an atom within a distance of $0.1\\text{ \\AA}$ ($10^{-11}\\text{ m}$). What is the minimum uncertainty in the measurement of its velocity? (Take $h = 6.626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$, $m_e = 9.1 \\times 10^{-31}\\text{ kg}$, $\\pi = 3.14$)",
+    "options": [
+      "$5.79 \\times 10^6\\text{ m s}^{-1}$",
+      "$5.79 \\times 10^4\\text{ m s}^{-1}$",
+      "$2.89 \\times 10^6\\text{ m s}^{-1}$",
+      "$1.16 \\times 10^7\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Heisenberg's uncertainty principle: $\\Delta x \\cdot m\\Delta v \\ge \\frac{h}{4\\pi}$.",
+    "explanation": "From $\\Delta v_{\\min} = \\frac{h}{4\\pi m_e \\Delta x}$, substituting values gives $\\Delta v_{\\min} = \\frac{6.626 \\times 10^{-34}}{4 \\times 3.14 \\times 9.1 \\times 10^{-31} \\times 10^{-11}} \\approx 5.79 \\times 10^6\\text{ m s}^{-1}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-td-386-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: At $298\\text{ K}$, the standard enthalpies of formation are $\\Delta_f H^\\circ(\\text{CO}_2(g)) = -393.5\\text{ kJ mol}^{-1}$, $\\Delta_f H^\\circ(\\text{H}_2\\text{O}(l)) = -285.8\\text{ kJ mol}^{-1}$, and $\\Delta_f H^\\circ(\\text{CH}_4(g)) = -74.8\\text{ kJ mol}^{-1}$. Calculate the standard enthalpy of combustion of methane for $\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$.",
+    "options": [
+      "$-890.3\\text{ kJ mol}^{-1}$",
+      "$-1039.9\\text{ kJ mol}^{-1}$",
+      "$-604.5\\text{ kJ mol}^{-1}$",
+      "$+890.3\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $\\Delta_c H^\\circ = \\sum \\Delta_f H^\\circ(\\text{products}) - \\sum \\Delta_f H^\\circ(\\text{reactants})$, noting $\\Delta_f H^\\circ(\\text{O}_2(g)) = 0$.",
+    "explanation": "$\\Delta_c H^\\circ = [-393.5 + 2(-285.8)] - [-74.8 + 0] = -965.1 + 74.8 = -890.3\\text{ kJ mol}^{-1}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-ctp-386-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Consider the following Python code snippet:\n`data = [10, 20, 30, 40, 50]`\n`res = [x * 2 for x in data if x > 20]`\n`print(res[-2] + len(res))`\nWhat output will this code produce?",
+    "options": [
+      "$83$",
+      "$103$",
+      "$63$",
+      "$82$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate the filtered list comprehension `res` first, then index `res[-2]` (second from the end).",
+    "explanation": "The comprehension selects elements $> 20$ (`30, 40, 50`) and doubles them, giving `res = [60, 80, 100]`. Thus `res[-2]` is `80` and `len(res)` is `3`, so `80 + 3 = 83`.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-cso-386-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Convert the hexadecimal number $(2\\text{F})_{16}$ and the octal number $(15)_8$ into decimal and compute their sum in base $10$.",
+    "options": [
+      "$60$",
+      "$58$",
+      "$62$",
+      "$44$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember $\\text{F}_{16} = 15_{10}$, so $(2\\text{F})_{16} = 2 \\times 16 + 15$ and $(15)_8 = 1 \\times 8 + 5$.",
+    "explanation": "$(2\\text{F})_{16} = 2 \\times 16^1 + 15 \\times 16^0 = 32 + 15 = 47_{10}$, and $(15)_8 = 1 \\times 8^1 + 5 \\times 8^0 = 13_{10}$. Their sum is $47 + 13 = 60$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-sle-386-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A school lab audits $120$ workstations: $45$ use proprietary software costing ₹$1{,}200$ per seat annually, $55$ run free and open-source software (FOSS) at zero licence cost, and $20$ are found running unlicenced pirated copies that must be replaced with legitimate ₹$1{,}200$ licences plus a one-time ₹$6{,}000$ compliance audit fee. What is the total cost to regularize all non-FOSS workstations?",
+    "options": [
+      "₹$84{,}000$",
+      "₹$78{,}000$",
+      "₹$60{,}000$",
+      "₹$30{,}000$"
+    ],
+    "correctIndex": 0,
+    "hint": "Total paid seats required $= 45 + 20 = 65$; multiply by ₹$1{,}200$ and add ₹$6{,}000$.",
+    "explanation": "Both the $45$ existing proprietary seats and the $20$ regularized seats require ₹$1{,}200$ licences: $65 \\times 1{,}200 = ₹78{,}000$. Adding the ₹$6{,}000$ compliance audit fee yields ₹$84{,}000$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-g-386-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: Consider the sentence \"No sooner did the bell ring than the students rushed out of the classroom.\" Which transformation using \"As soon as\" preserves both the meaning and grammatical accuracy?",
+    "options": [
+      "As soon as the bell rang, the students rushed out of the classroom.",
+      "As soon as the bell rang than the students rushed out of the classroom.",
+      "As soon as did the bell ring, the students rushed out of the classroom.",
+      "As soon as the bell rings, the students rushed out of the classroom."
+    ],
+    "correctIndex": 0,
+    "hint": "'As soon as' takes normal subject–verb order in the simple past ('rang') and uses a comma instead of 'than'.",
+    "explanation": "Replacing 'No sooner did...than' with 'As soon as' removes subject–auxiliary inversion ('did the bell ring' becomes 'the bell rang') and replaces 'than' with a comma while keeping the past tense consistent.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-hs-386-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: In Khushwant Singh's *The Portrait of a Lady*, thousands of sparrows sit silently around the grandmother's body on the verandah without chirping or eating the breadcrumbs offered by the author's mother.\nStatement-II: In Marga Minco's *The Address*, the narrator visits Mrs. Dorling's house at 46 Marconi Street after the war and ultimately decides to forget the address rather than reclaim her mother's belongings.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the silent mourning of the sparrows in *The Portrait of a Lady* and the narrator's realization in *The Address*.",
+    "explanation": "In *The Portrait of a Lady*, the sparrows mourn silently and ignore the breadcrumbs (Statement-I is true). In *The Address*, seeing the objects in unfamiliar, tasteless surroundings makes the narrator resolve to leave them and forget the address (Statement-II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-rcnm-386-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: In CBSE note-making, notes must be structured hierarchically using short phrases and recognizable abbreviations (listed in a key) rather than full sentences copied verbatim.\nStatement-II: The summary following the notes should synthesize the main points from the notes into a concise, coherent paragraph in the student's own words.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the standard CBSE Class 11 format and marking scheme for Note-Making and Summarising.",
+    "explanation": "Effective note-making uses indentation, short phrases, and standard abbreviations with a key (Statement-I is true), followed by a brief coherent summary written in one's own words (Statement-II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-bt-386-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Find the term independent of $x$ in the binomial expansion of $\\left(x^2 - \\frac{1}{2x}\\right)^9$.",
+    "options": [
+      "$\\frac{21}{16}$",
+      "$-\\frac{21}{16}$",
+      "$\\frac{21}{8}$",
+      "$\\frac{7}{16}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $T_{r+1} = \\binom{9}{r}(x^2)^{9-r}\\left(-\\frac{1}{2x}\\right)^r$ and set the exponent of $x$ equal to $0$.",
+    "explanation": "The general term is $T_{r+1} = \\binom{9}{r}\\left(-\\frac{1}{2}\\right)^r x^{18 - 3r}$. Setting $18 - 3r = 0$ gives $r = 6$. Thus $T_7 = \\binom{9}{6}\\left(-\\frac{1}{2}\\right)^6 = 84 \\times \\frac{1}{64} = \\frac{21}{16}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cn-386-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The multiplicative inverse of the complex number $z = 3 - 4i$ is $\\frac{3}{25} + \\frac{4}{25}i$.\nStatement-II: For any integer $k$, $i^{4k} + i^{4k+1} + i^{4k+2} + i^{4k+3} = 0$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $z^{-1} = \\frac{\\overline{z}}{|z|^2}$ and factor $i^{4k}(1 + i + i^2 + i^3)$.",
+    "explanation": "For $z = 3 - 4i$, $z^{-1} = \\frac{3 + 4i}{3^2 + (-4)^2} = \\frac{3}{25} + \\frac{4}{25}i$ (Statement-I is true). Also $i^{4k}(1 + i - 1 - i) = 0$ for every integer $k$ (Statement-II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cs-386-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case Study: A semi-elliptical arch has a horizontal base width of $10\\text{ m}$ and a maximum height of $4\\text{ m}$ at its centre. Taking the centre of the base as the origin and the base along the $x$-axis, what is the height of the arch at a horizontal distance of $3\\text{ m}$ from the centre?",
+    "options": [
+      "$3.2\\text{ m}$",
+      "$2.4\\text{ m}$",
+      "$3.6\\text{ m}$",
+      "$2.8\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ with $a = 5\\text{ m}$, $b = 4\\text{ m}$, and substitute $x = 3\\text{ m}$.",
+    "explanation": "With semi-major axis $a = 5$ and semi-minor axis $b = 4$, the ellipse is $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$. At $x = 3$, $\\frac{9}{25} + \\frac{y^2}{16} = 1 \\implies \\frac{y^2}{16} = \\frac{16}{25} \\implies y = \\frac{16}{5} = 3.2\\text{ m}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-3d-386-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: The point $(-2, 4, -5)$ lies in the sixth octant (octant VI).\nStatement-II: The distance of the point $P(3, -4, 12)$ from the origin $(0, 0, 0)$ is $13\\text{ units}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the sign triplet $(-, +, -)$ in the octant table and compute $\\sqrt{3^2 + (-4)^2 + 12^2}$.",
+    "explanation": "Points with signs $(-, +, -)$ lie in octant VI (Statement-I is true), and $OP = \\sqrt{3^2 + (-4)^2 + 12^2} = \\sqrt{9 + 16 + 144} = \\sqrt{169} = 13$ (Statement-II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ld-386-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): $\\lim_{x \\to 0} \\frac{\\sin(5x)}{\\sin(3x)} = \\frac{5}{3}$.\nReason (R): Using $\\lim_{\\theta \\to 0} \\frac{\\sin\\theta}{\\theta} = 1$, we can write $\\frac{\\sin(5x)}{\\sin(3x)} = \\frac{5}{3} \\cdot \\frac{\\sin(5x)/(5x)}{\\sin(3x)/(3x)}$, which approaches $\\frac{5}{3} \\cdot \\frac{1}{1} = \\frac{5}{3}$ as $x \\to 0$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide numerator and denominator by $x$ and apply the standard trigonometric limit.",
+    "explanation": "Multiplying and dividing by $5x$ and $3x$ gives $\\frac{5}{3} \\cdot \\frac{\\sin(5x)/(5x)}{\\sin(3x)/(3x)} \\to \\frac{5}{3}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-li-386-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement-I: The solution set of the system of inequalities $3x - 7 < 5 + x$ and $11 - 5x \\le 1$ is $[2, 6)$.\nStatement-II: Multiplying or dividing both sides of a linear inequality by a negative real number reverses the direction of the inequality sign.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $2x < 12$ and $-5x \\le -10$ separately and take their intersection.",
+    "explanation": "From $3x - 7 < 5 + x$ we get $x < 6$, and from $11 - 5x \\le 1$ we get $-5x \\le -10 \\implies x \\ge 2$ (reversing the sign on dividing by $-5$). Their intersection is $[2, 6)$. Both statements are true.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-pnc-386-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case Study: A committee of $5$ members is to be formed from $6$ men and $4$ women. In how many ways can the committee be chosen if it must include at least $3$ women?",
+    "options": [
+      "$66$",
+      "$60$",
+      "$120$",
+      "$72$"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider two mutually exclusive cases: ($3$ women, $2$ men) and ($4$ women, $1$ man).",
+    "explanation": "Case 1 ($3$ women, $2$ men): $\\binom{4}{3}\\binom{6}{2} = 4 \\times 15 = 60$ ways. Case 2 ($4$ women, $1$ man): $\\binom{4}{4}\\binom{6}{1} = 1 \\times 6 = 6$ ways. Total $= 60 + 6 = 66$ ways.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

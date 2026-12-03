@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-chem-sbcc-355-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "$1.0\\text{ g}$ of magnesium ($\\text{Mg}$, atomic mass $= 24\\text{ g mol}^{-1}$) is burnt with $0.56\\text{ g}$ of oxygen ($\\text{O}_2$, molar mass $= 32\\text{ g mol}^{-1}$) in a closed vessel according to $2\\text{Mg}(s) + \\text{O}_2(g) \\rightarrow 2\\text{MgO}(s)$. Identify the limiting reagent and the mass of the excess reactant left unreacted.",
+    "options": [
+      "$\\text{O}_2$ is limiting; $0.16\\text{ g}$ of $\\text{Mg}$ is left",
+      "$\\text{Mg}$ is limiting; $0.16\\text{ g}$ of $\\text{O}_2$ is left",
+      "$\\text{O}_2$ is limiting; $0.84\\text{ g}$ of $\\text{Mg}$ is left",
+      "Neither is in excess; complete reaction occurs"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert both masses to moles and check the $2 : 1$ molar requirement of $\\text{Mg}$ to $\\text{O}_2$.",
+    "explanation": "- Moles of $\\text{Mg} = \\frac{1.0}{24} \\approx 0.0417\\text{ mol}$; moles of $\\text{O}_2 = \\frac{0.56}{32} = 0.0175\\text{ mol}$.\n- $0.0175\\text{ mol}$ of $\\text{O}_2$ requires $2 \\times 0.0175 = 0.035\\text{ mol}$ of $\\text{Mg}$, which is less than $0.0417\\text{ mol}$. Thus $\\text{O}_2$ is the limiting reagent.\n- Mass of $\\text{Mg}$ consumed $= 0.035 \\times 24 = 0.84\\text{ g}$.\n- Mass of $\\text{Mg}$ left unreacted $= 1.0 - 0.84 = 0.16\\text{ g}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-soa-355-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the four quantum numbers in List I with the atomic/orbital properties they determine in List II:\n\nList I:\n(P) Principal quantum number ($n$)\n(Q) Azimuthal quantum number ($l$)\n(R) Magnetic quantum number ($m_l$)\n(S) Spin quantum number ($m_s$)\n\nList II:\n(1) Spatial orientation of the orbital\n(2) Size and energy of the main shell\n(3) Intrinsic spin orientation of the electron\n(4) Three-dimensional shape of the orbital",
+    "options": [
+      "P-2, Q-4, R-1, S-3",
+      "P-4, Q-2, R-1, S-3",
+      "P-2, Q-1, R-4, S-3",
+      "P-2, Q-4, R-3, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that $l$ defines subshell shape ($s, p, d, f$) and $m_l$ defines spatial orientation ($p_x, p_y, p_z$).",
+    "explanation": "- (P) Principal quantum number ($n$): size and energy of the shell $\\rightarrow$ (2).\n- (Q) Azimuthal quantum number ($l$): 3D shape of the orbital $\\rightarrow$ (4).\n- (R) Magnetic quantum number ($m_l$): spatial orientation of the orbital $\\rightarrow$ (1).\n- (S) Spin quantum number ($m_s$): spin orientation ($+1/2$ or $-1/2$) $\\rightarrow$ (3).\nHence P-2, Q-4, R-1, S-3.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-ce-355-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Two resistors of $6\\,\\Omega$ and $3\\,\\Omega$ are connected in parallel, and this combination is connected in series with a $2\\,\\Omega$ resistor across an ideal $12\\text{ V}$ battery. Calculate the total current drawn from the battery and the current through the $3\\,\\Omega$ resistor.",
+    "options": [
+      "Total $I = 3\\text{ A}$; $I_{3\\Omega} = 2\\text{ A}$",
+      "Total $I = 3\\text{ A}$; $I_{3\\Omega} = 1\\text{ A}$",
+      "Total $I = 6\\text{ A}$; $I_{3\\Omega} = 4\\text{ A}$",
+      "Total $I = 2\\text{ A}$; $I_{3\\Omega} = 1.33\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the parallel equivalent $R_p$, add the series $2\\,\\Omega$ to get $R_{\\text{total}}$, then find the voltage drop across $R_p$.",
+    "explanation": "- Parallel resistance: $R_p = \\frac{6 \\times 3}{6 + 3} = 2\\,\\Omega$.\n- Total resistance: $R_{\\text{total}} = 2 + 2 = 4\\,\\Omega$.\n- Total current: $I = \\frac{12}{4} = 3\\text{ A}$.\n- Voltage across the parallel combination: $V_p = I R_p = 3 \\times 2 = 6\\text{ V}$.\n- Current through $3\\,\\Omega$ resistor: $I_{3\\Omega} = \\frac{6}{3} = 2\\text{ A}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-dnan-355-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a radioactive decay sequence, a ${}_{92}^{238}\\text{U}$ nucleus emits one $\\alpha$-particle followed by two $\\beta^-$-particles to form a daughter nucleus $X$. What are the mass number $A$ and atomic number $Z$ of $X$?",
+    "options": [
+      "$A = 234,\\ Z = 92$",
+      "$A = 234,\\ Z = 88$",
+      "$A = 230,\\ Z = 90$",
+      "$A = 234,\\ Z = 90$"
+    ],
+    "correctIndex": 0,
+    "hint": "$\\alpha$-emission reduces $A$ by $4$ and $Z$ by $2$; each $\\beta^-$-emission leaves $A$ unchanged and increases $Z$ by $1$.",
+    "explanation": "- After one $\\alpha$-decay: $A = 238 - 4 = 234$, $Z = 92 - 2 = 90$.\n- After two $\\beta^-$-decays: $A$ remains $234$, and $Z = 90 + 2(1) = 92$.\nThus $X$ has $A = 234$ and $Z = 92$ (${}_{92}^{234}\\text{U}$).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-emwo-355-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a compound microscope:\nStatement-I: Both the objective and the eyepiece are convex lenses, with the objective having a shorter focal length and smaller aperture than the eyepiece.\nStatement-II: The objective forms a real, inverted, magnified intermediate image within the focal length of the eyepiece, which then produces a final virtual, inverted, magnified image.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the ray diagram of a compound microscope for normal adjustment or near point.",
+    "explanation": "In a compound microscope, a short-focal-length convex objective forms a real, inverted, magnified image of the object just inside the first focal point of the eyepiece. The eyepiece acts as a simple magnifier to form a final virtual, enlarged image. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-ed-355-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): A Zener diode is operated in the reverse-breakdown region when used as a DC voltage regulator.\nReason (R): In the reverse-breakdown region, large changes in Zener reverse current produce negligible changes in the voltage across the Zener diode, keeping the load voltage nearly constant at $V_Z$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about the sharp vertical drop in the reverse $I$-$V$ characteristic of a Zener diode.",
+    "explanation": "In reverse breakdown, the Zener diode maintains an almost constant voltage $V_Z$ across its terminals even as the current through it varies widely. Connecting the load in parallel with the Zener diode therefore regulates the output voltage. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-elec-355-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Two electric field lines can never intersect each other.\nReason (R): The tangent to an electric field line at any point gives the unique direction of the net electric field $\\vec{E}$ at that point; an intersection would imply two different directions of $\\vec{E}$ at the same point.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "At any point in space, the net electric field vector $\\vec{E}$ can have only one direction.",
+    "explanation": "Because the electrostatic field $\\vec{E}$ at any point is a single, well-defined vector, two field lines cannot cross—otherwise there would be two tangents and hence two directions of $\\vec{E}$ at the point of intersection. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-emiac-355-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding an ideal transformer:\nStatement-I: An ideal step-up transformer increases the alternating output voltage while decreasing the alternating output current in the same ratio, so that average power is conserved ($V_p I_p = V_s I_s$).\nStatement-II: A transformer operates on mutual induction between its primary and secondary coils and therefore cannot step up or step down a steady direct current (DC).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Mutual induction requires a time-varying magnetic flux ($\\varepsilon = -N\\frac{d\\Phi_B}{dt}$).",
+    "explanation": "An ideal transformer has no power loss, so $V_s/V_p = I_p/I_s = N_s/N_p$. Because a steady DC produces a constant magnetic flux ($d\\Phi_B/dt = 0$), no EMF is induced in the secondary coil. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-grav-355-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "At what height $h$ above the surface of the Earth (of radius $R$) does the acceleration due to gravity become $\\frac{1}{9}$ of its value $g$ at the Earth's surface?",
+    "options": [
+      "$2R$",
+      "$3R$",
+      "$R$",
+      "$8R$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the exact variation formula $g(h) = g\\left(\\frac{R}{R + h}\\right)^2$.",
+    "explanation": "Since $g(h) = g\\left(\\frac{R}{R + h}\\right)^2 = \\frac{g}{9}$:\nTaking the positive square root gives $\\frac{R}{R + h} = \\frac{1}{3} \\implies R + h = 3R \\implies h = 2R$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-kin-355-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for ground-to-ground projectile motion (neglecting air resistance) with launch speed $u$ at angle $\\theta$ ($0^\\circ < \\theta < 90^\\circ$):\nStatement-I: The horizontal component of velocity $u\\cos\\theta$ remains constant throughout the entire trajectory.\nStatement-II: Because $a_x = 0$ and $a_y = -g$, the speed of the projectile is minimum at the highest point and equals $u\\cos\\theta$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "At the highest point of a projectile's path, $v_y = 0$ while $v_x = u\\cos\\theta$.",
+    "explanation": "Gravity acts purely vertically ($a_x = 0, a_y = -g$), so $v_x = u\\cos\\theta$ stays constant. Since $v = \\sqrt{v_x^2 + v_y^2}$, speed is minimum when $v_y = 0$ (at the peak), where $v = u\\cos\\theta$. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-lom-355-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A $5\\text{ kg}$ block rests on a rough horizontal floor with $\\mu_s = 0.4$ and $\\mu_k = 0.3$. Taking $g = 10\\text{ m/s}^2$, if a horizontal force $F = 25\\text{ N}$ is applied to the block, what is its acceleration?",
+    "options": [
+      "$2\\text{ m/s}^2$",
+      "$1\\text{ m/s}^2$",
+      "$5\\text{ m/s}^2$",
+      "$0\\text{ m/s}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "First check whether $F > f_{s,\\max} = \\mu_s mg$; if it moves, use kinetic friction $f_k = \\mu_k mg$.",
+    "explanation": "- Normal reaction: $N = mg = 5 \\times 10 = 50\\text{ N}$.\n- Maximum static friction: $f_{s,\\max} = \\mu_s N = 0.4 \\times 50 = 20\\text{ N}$.\n- Since $F = 25\\text{ N} > 20\\text{ N}$, the block slides, and kinetic friction acts: $f_k = \\mu_k N = 0.3 \\times 50 = 15\\text{ N}$.\n- Acceleration: $a = \\frac{F - f_k}{m} = \\frac{25 - 15}{5} = 2\\text{ m/s}^2$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-mecm-355-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two long, straight, parallel conductors separated by $d = 10\\text{ cm}$ carry steady currents $I_1 = 4\\text{ A}$ and $I_2 = 6\\text{ A}$ in the **same** direction. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m/A}$, what is the nature and magnitude of the magnetic force per unit length between them?",
+    "options": [
+      "Attractive; $4.8 \\times 10^{-5}\\text{ N/m}$",
+      "Repulsive; $4.8 \\times 10^{-5}\\text{ N/m}$",
+      "Attractive; $2.4 \\times 10^{-5}\\text{ N/m}$",
+      "Repulsive; $9.6 \\times 10^{-5}\\text{ N/m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Parallel currents attract each other with force per unit length $\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$.",
+    "explanation": "Parallel currents in the same direction attract each other.\n$\n\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d} = \\frac{(4\\pi \\times 10^{-7}) \\times 4 \\times 6}{2\\pi \\times 0.10} = \\frac{2 \\times 10^{-7} \\times 24}{0.10} = 4.8 \\times 10^{-5}\\text{ N/m}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-msprb-355-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): A spinning ice skater increases her angular speed when she pulls her outstretched arms close to her body.\nReason (R): Pulling her arms inward decreases her moment of inertia $I$ about the rotation axis; with zero external torque, conservation of angular momentum ($L = I\\omega = \\text{constant}$) causes $\\omega$ to increase.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $I_1\\omega_1 = I_2\\omega_2$ when $\\tau_{\\text{ext}} = 0$.",
+    "explanation": "Bringing mass closer to the spin axis reduces the moment of inertia $I$. Since no external torque acts about the vertical axis, angular momentum $L = I\\omega$ is conserved, so $\\omega$ increases proportionally as $I$ decreases. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-ow-355-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a simple pendulum executing small-amplitude oscillations:\nStatement-I: The time period $T = 2\\pi\\sqrt{\\frac{L}{g}}$ of a simple pendulum is independent of the mass of the bob.\nStatement-II: If the same pendulum is taken to a planet where the acceleration due to gravity is $g/4$, its time period doubles ($2T$).\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $T' = 2\\pi\\sqrt{\\frac{L}{g/4}}$.",
+    "explanation": "In $T = 2\\pi\\sqrt{L/g}$, mass $m$ does not appear, so $T$ is independent of the bob's mass. Replacing $g$ by $g/4$ gives $T' = 2\\pi\\sqrt{4L/g} = 2T$. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-pbm-355-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a hydraulic lift, the small piston has cross-sectional area $A_1 = 5\\text{ cm}^2$ and the large piston has area $A_2 = 500\\text{ cm}^2$. What downward force $F_1$ must be applied on the small piston to support a car of weight $F_2 = 15{,}000\\text{ N}$ on the large piston at the same horizontal level?",
+    "options": [
+      "$150\\text{ N}$",
+      "$1500\\text{ N}$",
+      "$300\\text{ N}$",
+      "$15\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "By Pascal's law, the pressure transmitted is equal: $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$.",
+    "explanation": "Applying Pascal's law at the same horizontal level:\n$\\frac{F_1}{A_1} = \\frac{F_2}{A_2} \\implies F_1 = 15{,}000 \\times \\frac{5}{500} = 150\\text{ N}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

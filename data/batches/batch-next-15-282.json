@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_chem_pb_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Chlorine gas ($0.60\\text{ mol}$) undergoes complete disproportionation in hot concentrated aqueous $\\text{NaOH}$ according to $3\\text{Cl}_2 + 6\\text{NaOH} \\rightarrow 5\\text{NaCl} + \\text{NaClO}_3 + 3\\text{H}_2\\text{O}$. Calculate the total moles of $\\text{NaCl}$ and $\\text{NaClO}_3$ produced and the oxidation state of $\\text{Cl}$ in $\\text{NaClO}_3$.",
+    "options": [
+      "$1.20\\text{ mol}$ total ($1.00\\text{ mol }\\text{NaCl} + 0.20\\text{ mol }\\text{NaClO}_3$); $+5$",
+      "$1.20\\text{ mol}$ total ($0.60\\text{ mol }\\text{NaCl} + 0.60\\text{ mol }\\text{NaClO}_3$); $+1$",
+      "$0.60\\text{ mol}$ total ($0.50\\text{ mol }\\text{NaCl} + 0.10\\text{ mol }\\text{NaClO}_3$); $+5$",
+      "$1.20\\text{ mol}$ total ($1.00\\text{ mol }\\text{NaCl} + 0.20\\text{ mol }\\text{NaClO}_3$); $+3$"
+    ],
+    "correctIndex": 0,
+    "hint": "Scale the $3 : 5 : 1$ molar stoichiometry by $\\frac{0.60}{3} = 0.20$ and solve $+1 + x + 3(-2) = 0$ for $\\text{NaClO}_3$.",
+    "explanation": "From $3\\text{Cl}_2 + 6\\text{NaOH} \\rightarrow 5\\text{NaCl} + \\text{NaClO}_3 + 3\\text{H}_2\\text{O}$, $0.60\\text{ mol}$ of $\\text{Cl}_2$ ($0.20 \\times 3\\text{ mol}$) yields $0.20 \\times 5 = 1.00\\text{ mol}$ of $\\text{NaCl}$ and $0.20 \\times 1 = 0.20\\text{ mol}$ of $\\text{NaClO}_3$ ($1.20\\text{ mol}$ total). In $\\text{NaClO}_3$, $\\text{Cl}$ has oxidation state $+5$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — p-Block Elements)"
+  },
+  {
+    "id": "jee_chem_pboc_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In Lassaigne's test for nitrogen, an organic compound containing both nitrogen and sulphur gives a blood-red colouration upon adding $\\text{FeCl}_3$ to the acidified sodium fusion extract (when sodium is not in excess).\\nReason (R): During sodium fusion, nitrogen and sulphur combine with sodium to form sodium thiocyanate ($\\text{NaSCN}$), which reacts with $\\text{Fe}^{3+}$ to form the blood-red $[\\text{Fe(SCN)}]^{2+}$ complex.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the formation of $\\text{NaSCN}$ when both $\\text{N}$ and $\\text{S}$ are fused with limited $\\text{Na}$.",
+    "explanation": "When both $\\text{N}$ and $\\text{S}$ are present without excess sodium, fusion produces $\\text{NaSCN}$ instead of $\\text{NaCN}$ and $\\text{Na}_2\\text{S}$. Adding $\\text{Fe}^{3+}$ forms blood-red $[\\text{Fe(SCN)}]^{2+}$ rather than Prussian blue. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Basic Organic Chemistry)"
+  },
+  {
+    "id": "jee_chem_re_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding galvanic cells:\\nStatement I: For a galvanic cell reaction that is spontaneous under standard conditions, $\\Delta G^\\circ < 0$, $E^\\circ_{\\text{cell}} > 0$, and the equilibrium constant $K_c > 1$.\\nStatement II: At chemical equilibrium, $E_{\\text{cell}} = 0$ and $\\Delta G = 0$, while at $298\\text{ K}$ the standard emf satisfies $E^\\circ_{\\text{cell}} = \\frac{0.0591}{n}\\log_{10} K_c$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}} = -RT\\ln K_c$ and the Nernst equation at equilibrium.",
+    "explanation": "Both statements are true. Since $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}} = -2.303RT\\log_{10} K_c$, $E^\\circ_{\\text{cell}} > 0$ implies $\\Delta G^\\circ < 0$ and $K_c > 1$. At equilibrium, $Q = K_c$ and $E_{\\text{cell}} = 0$, yielding $E^\\circ_{\\text{cell}} = \\frac{0.0591}{n}\\log_{10} K_c$ at $298\\text{ K}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Electrochemistry)"
+  },
+  {
+    "id": "jee_chem_sol_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Assuming $100\\%$ dissociation for strong electrolytes in dilute aqueous solution and $100\\%$ dimerisation for acetic acid in benzene, match List I (Solute / Solvent) with List II (van 't Hoff factor $i$):\\nList I:\\n(A) $\\text{K}_4[\\text{Fe(CN)}_6]$ in water\\n(B) $\\text{AlCl}_3$ in water\\n(C) $\\text{CaCl}_2$ in water\\n(D) $\\text{CH}_3\\text{COOH}$ in benzene\\n\\nList II:\\n(I) $i = 4$\\n(II) $i = 0.5$\\n(III) $i = 5$\\n(IV) $i = 3$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Count total ions per formula unit for dissociation, and note $i = 1 - \\frac{\\alpha}{2}$ for dimerisation.",
+    "explanation": "$\\text{K}_4[\\text{Fe(CN)}_6]$ dissociates into $4\\text{K}^+ + [\\text{Fe(CN)}_6]^{4-}$ ($i = 5$, A-III); $\\text{AlCl}_3$ gives $1\\text{Al}^{3+} + 3\\text{Cl}^-$ ($i = 4$, B-I); $\\text{CaCl}_2$ gives $1\\text{Ca}^{2+} + 2\\text{Cl}^-$ ($i = 3$, C-IV); and complete dimerisation of $\\text{CH}_3\\text{COOH}$ in benzene halves the particle count ($i = 0.5$, D-II).",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Solutions)"
+  },
+  {
+    "id": "jee_chem_sbcc_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case-Based Data: Complete combustion of $1.5\\text{ g}$ of an organic compound containing only $\\text{C}$, $\\text{H}$, and $\\text{O}$ yields $2.2\\text{ g}$ of $\\text{CO}_2$ and $0.9\\text{ g}$ of $\\text{H}_2\\text{O}$. What is the empirical formula of the compound? (Atomic masses: $\\text{C} = 12$, $\\text{H} = 1$, $\\text{O} = 16$)",
+    "options": [
+      "$\\text{CH}_2\\text{O}$",
+      "$\\text{C}_2\\text{H}_4\\text{O}$",
+      "$\\text{CH}_3\\text{O}$",
+      "$\\text{C}_2\\text{H}_2\\text{O}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find masses of $\\text{C}$ and $\\text{H}$ from $\\text{CO}_2$ and $\\text{H}_2\\text{O}$, subtract from $1.5\\text{ g}$ to get $\\text{O}$, then divide by atomic masses.",
+    "explanation": "Mass of $\\text{C} = \\frac{12}{44} \\times 2.2 = 0.6\\text{ g}$ ($0.05\\text{ mol}$); mass of $\\text{H} = \\frac{2}{18} \\times 0.9 = 0.1\\text{ g}$ ($0.10\\text{ mol}$). Thus mass of $\\text{O} = 1.5 - (0.6 + 0.1) = 0.8\\text{ g}$ ($0.05\\text{ mol}$). The mole ratio $\\text{C}:\\text{H}:\\text{O} = 0.05:0.10:0.05 = 1:2:1$, giving empirical formula $\\text{CH}_2\\text{O}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Some Basic Concepts in Chemistry)"
+  },
+  {
+    "id": "jee_chem_th_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "For the gaseous reaction $2\\text{A}(g) + \\text{B}(g) \\rightarrow 2\\text{D}(g)$ at $300\\text{ K}$, $\\Delta U^\\circ = -10.5\\text{ kJ}$ and $\\Delta S^\\circ = -44.1\\text{ J K}^{-1}$. Calculate $\\Delta G^\\circ$ for the reaction at $300\\text{ K}$. (Take $R = 8.314\\text{ J K}^{-1}\\text{ mol}^{-1}$)",
+    "options": [
+      "$+0.24\\text{ kJ}$",
+      "$-23.73\\text{ kJ}$",
+      "$-0.24\\text{ kJ}$",
+      "$+2.73\\text{ kJ}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First find $\\Delta H^\\circ = \\Delta U^\\circ + \\Delta n_g RT$ with $\\Delta n_g = -1$, then compute $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$.",
+    "explanation": "Here $\\Delta n_g = 2 - (2 + 1) = -1\\text{ mol}$. Thus $\\Delta H^\\circ = -10.5\\text{ kJ} + (-1)(8.314 \\times 10^{-3})(300) = -10.5 - 2.494 = -12.994\\text{ kJ}$. Next, $T\\Delta S^\\circ = 300 \\times (-44.1 \\times 10^{-3}) = -13.230\\text{ kJ}$. Hence $\\Delta G^\\circ = -12.994 - (-13.230) = +0.236\\text{ kJ} \\approx +0.24\\text{ kJ}$.",
+    "source": "PYQ-Pattern (JEE-Main Chemistry — Thermodynamics)"
+  },
+  {
+    "id": "jee_math_bt_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Calculate the term independent of $x$ in the binomial expansion of $\\left(2x^2 - \\frac{1}{x^3}\\right)^5$.",
+    "options": [
+      "$80$",
+      "$-80$",
+      "$40$",
+      "$160$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set the exponent of $x$ in $T_{r+1} = \\binom{5}{r}(2x^2)^{5-r}\\left(-x^{-3}\\right)^r$ equal to $0$.",
+    "explanation": "The general term is $T_{r+1} = \\binom{5}{r} 2^{5-r}(-1)^r x^{10 - 5r}$. Setting $10 - 5r = 0$ gives $r = 2$. Thus the constant term is $T_3 = \\binom{5}{2} 2^3 (-1)^2 = 10 \\times 8 = 80$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Binomial Theorem)"
+  },
+  {
+    "id": "jee_math_cnq_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): If a complex number $z$ satisfies $|z - 2| = |z + 2|$, then $z$ lies on the imaginary axis ($\\text{Re}(z) = 0$).\\nReason (R): Geometrically, the equation $|z - z_1| = |z - z_2|$ represents the perpendicular bisector of the line segment joining $z_1$ and $z_2$ in the Argand plane.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Identify $z_1 = 2 + 0i$ and $z_2 = -2 + 0i$ on the real axis.",
+    "explanation": "The locus $|z - 2| = |z - (-2)|$ is the perpendicular bisector of the segment joining $(2, 0)$ and $(-2, 0)$, which is the $y$-axis (imaginary axis, $\\text{Re}(z) = 0$). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Complex Numbers)"
+  },
+  {
+    "id": "jee_math_cg_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding the circle $x^2 + y^2 = a^2$:\\nStatement I: The locus of a point $P$ from which the two tangents drawn to the circle $x^2 + y^2 = a^2$ are mutually perpendicular is the director circle $x^2 + y^2 = 2a^2$.\\nStatement II: The length of the tangent drawn from an external point $(x_1, y_1)$ to the circle $x^2 + y^2 = a^2$ is $\\sqrt{x_1^2 + y_1^2 - a^2}$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "When two tangents are perpendicular, the radii and tangents form a square of side $a$ with diagonal $OP$.",
+    "explanation": "Both statements are true. For perpendicular tangents, $OP$ is the diagonal of a square of side $a$, so $OP^2 = x^2 + y^2 = 2a^2$ (director circle). Also, by Pythagoras' theorem on the right triangle formed by radius $a$, tangent length $L$, and $OP = \\sqrt{x_1^2 + y_1^2}$, $L = \\sqrt{x_1^2 + y_1^2 - a^2}$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Coordinate Geometry)"
+  },
+  {
+    "id": "jee_math_di_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List I (Definite Integral) with List II (Exact Value):\\nList I:\\n(A) $\\int_0^{\\pi/2} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$\\n(B) $\\int_0^{\\pi} x\\sin x\\,dx$\\n(C) $\\int_{-1}^{1} x^3 \\cos^2 x\\,dx$\\n(D) $\\int_0^{\\sqrt{3}} \\frac{dx}{1 + x^2}$\\n\\nList II:\\n(I) $\\pi$\\n(II) $\\frac{\\pi}{3}$\\n(III) $\\frac{\\pi}{4}$\\n(IV) $0$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use King's property for (A), integration by parts for (B), odd-function symmetry for (C), and $\\tan^{-1}x$ for (D).",
+    "explanation": "By King's property, $2I = \\int_0^{\\pi/2} 1\\,dx \\implies I = \\frac{\\pi}{4}$ (A-III); integrating $x\\sin x$ by parts gives $[-x\\cos x + \\sin x]_0^\\pi = \\pi$ (B-I); $x^3\\cos^2 x$ is odd on $[-1,1]$ so the integral is $0$ (C-IV); and $[\\tan^{-1}x]_0^{\\sqrt{3}} = \\frac{\\pi}{3}$ (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Definite Integration)"
+  },
+  {
+    "id": "jee_math_de_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case-Based Data: Consider the first-order linear differential equation $\\frac{dy}{dx} + y\\tan x = \\sec x$ on $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ with initial condition $y(0) = 1$. What are its integrating factor (IF) and the value of $y\\left(\\frac{\\pi}{4}\\right)$?",
+    "options": [
+      "$\\text{IF} = \\sec x$, $y\\left(\\frac{\\pi}{4}\\right) = \\sqrt{2}$",
+      "$\\text{IF} = \\cos x$, $y\\left(\\frac{\\pi}{4}\\right) = \\frac{1}{\\sqrt{2}}$",
+      "$\\text{IF} = \\sec x$, $y\\left(\\frac{\\pi}{4}\\right) = 1$",
+      "$\\text{IF} = e^{\\tan x}$, $y\\left(\\frac{\\pi}{4}\\right) = \\sqrt{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\text{IF} = e^{\\int \\tan x\\,dx} = \\sec x$, then integrate $y\\sec x = \\int \\sec^2 x\\,dx$.",
+    "explanation": "The integrating factor is $\\text{IF} = e^{\\int \\tan x\\,dx} = e^{\\ln\\sec x} = \\sec x$. Multiplying through gives $\\frac{d}{dx}(y\\sec x) = \\sec^2 x \\implies y\\sec x = \\tan x + C$. Using $y(0) = 1$, $1(1) = 0 + C \\implies C = 1$, so $y = \\sin x + \\cos x$. Hence $y\\left(\\frac{\\pi}{4}\\right) = \\frac{1}{\\sqrt{2}} + \\frac{1}{\\sqrt{2}} = \\sqrt{2}$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Differential Equations)"
+  },
+  {
+    "id": "jee_math_ic_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "In the $xy$-plane, find the area of the bounded region enclosed between the parabola $y^2 = 4ax$ ($a > 0$) and its latus rectum $x = a$.",
+    "options": [
+      "$\\frac{8}{3}a^2\\text{ sq. units}$",
+      "$\\frac{4}{3}a^2\\text{ sq. units}$",
+      "$\\frac{16}{3}a^2\\text{ sq. units}$",
+      "$2a^2\\text{ sq. units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use symmetry about the $x$-axis: $\\text{Area} = 2\\int_0^a 2\\sqrt{a}\\sqrt{x}\\,dx$.",
+    "explanation": "Because $y^2 = 4ax$ is symmetric about the $x$-axis, the required area is $2\\int_0^a 2\\sqrt{ax}\\,dx = 4\\sqrt{a}\\left[\\frac{2}{3}x^{3/2}\\right]_0^a = \\frac{8}{3}a^2\\text{ sq. units}$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Integral Calculus)"
+  },
+  {
+    "id": "jee_math_lcd_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\\nStatement I: $\\lim_{x \\to 0} \\frac{\\sin x - x}{x^3} = -\\frac{1}{6}$.\\nStatement II: Using the Maclaurin expansion $\\sin x = x - \\frac{x^3}{3!} + \\frac{x^5}{5!} - \\dots$, we obtain $\\frac{\\sin x - x}{x^3} = -\\frac{1}{6} + \\frac{x^2}{120} - \\dots$, which approaches $-\\frac{1}{6}$ as $x \\to 0$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Check the $x^3$ coefficient in the Taylor series of $\\sin x$ around $x = 0$.",
+    "explanation": "Both statements are true. Substituting $\\sin x = x - \\frac{x^3}{6} + O(x^5)$ immediately gives $\\lim_{x \\to 0}\\frac{\\sin x - x}{x^3} = -\\frac{1}{6}$ (which also follows from applying L'Hôpital's rule three times).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Limits)"
+  },
+  {
+    "id": "jee_math_md_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): If $A$ is a skew-symmetric matrix of odd order $n$, then $\\det(A) = 0$.\\nReason (R): For any skew-symmetric matrix $A^T = -A$, taking determinants yields $\\det(A) = \\det(A^T) = \\det(-A) = (-1)^n \\det(A)$, so for odd $n$, $\\det(A) = -\\det(A)$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\det(kA) = k^n\\det(A)$ with $k = -1$ and odd $n$.",
+    "explanation": "Since $\\det(A^T) = \\det(A)$ and $\\det(-A) = (-1)^n\\det(A) = -\\det(A)$ for odd $n$, we get $2\\det(A) = 0 \\implies \\det(A) = 0$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Matrices & Determinants)"
+  },
+  {
+    "id": "jee_math_pc_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements on combinatorics:\\nStatement I: The number of ways of distributing $n$ identical objects into $r$ distinct boxes (where any box may remain empty) is $\\binom{n + r - 1}{r - 1}$.\\nStatement II: The number of non-negative integer solutions to $x_1 + x_2 + \\dots + x_r = n$ is $\\binom{n + r - 1}{r - 1}$, whereas the number of positive integer solutions ($x_i \\ge 1$, $n \\ge r$) is $\\binom{n - 1}{r - 1}$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the stars-and-bars theorem for non-negative vs positive integer solutions.",
+    "explanation": "Both statements are true. By the stars-and-bars method, $n$ identical objects with $r - 1$ dividers can be arranged in $\\binom{n + r - 1}{r - 1}$ ways (empty boxes allowed); requiring at least $1$ object per box reduces the remaining objects to $n - r$, giving $\\binom{(n-r)+r-1}{r-1} = \\binom{n-1}{r-1}$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Permutations & Combinations)"
+  }
+]

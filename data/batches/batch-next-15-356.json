@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-phys-tkt-356-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): During an isothermal expansion of an ideal gas, the internal energy $U$ of the gas remains unchanged ($\\Delta U = 0$).\nReason (R): The internal energy of an ideal gas depends solely on its absolute temperature $T$, and temperature remains constant ($\\Delta T = 0$) in an isothermal process.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\Delta U = n C_V \\Delta T$ for an ideal gas.",
+    "explanation": "For an ideal gas, intermolecular potential energy is zero, so internal energy $U$ is purely a function of temperature $T$ ($\\Delta U = n C_V \\Delta T$). Since $\\Delta T = 0$ in an isothermal process, $\\Delta U = 0$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-um-356-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): A physical equation that is dimensionally correct may still be physically incorrect.\nReason (R): Dimensional analysis cannot determine dimensionless numerical constants (such as $\\frac{1}{2}$ or $2\\pi$) or distinguish between distinct physical quantities that share the same dimensions (such as work and torque).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Think of an equation like $s = ut + at^2$ (missing the $\\frac{1}{2}$ factor): it is dimensionally valid yet physically wrong.",
+    "explanation": "Dimensional consistency is a necessary but not sufficient condition for physical correctness because dimensionless constants and trigonometric/exponential arguments cannot be checked by dimensions alone. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phys-wep-356-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A block of mass $m = 2\\text{ kg}$ is dropped from rest from a height $h = 4.5\\text{ m}$ onto a vertical massless spring of force constant $k = 800\\text{ N/m}$ fixed on the ground. Taking $g = 10\\text{ m/s}^2$, what is the maximum compression $x$ of the spring?",
+    "options": [
+      "$0.5\\text{ m}$",
+      "$0.4\\text{ m}$",
+      "$0.25\\text{ m}$",
+      "$1.0\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate the total gravitational potential energy lost, $mg(h + x)$, to the elastic potential energy stored, $\\frac{1}{2}kx^2$.",
+    "explanation": "By conservation of mechanical energy from release to maximum compression $x$:\n$mg(h + x) = \\frac{1}{2}kx^2$\n$2(10)(4.5 + x) = \\frac{1}{2}(800)x^2 \\implies 90 + 20x = 400x^2 \\implies 20x^2 - x - 4.5 = 0$.\nTesting $x = 0.5\\text{ m}$: $20(0.25) - 0.5 - 4.5 = 5 - 5 = 0$. Thus $x = 0.5\\text{ m}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-apdi-356-04",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: Transform the two sentences below accurately:\n1. Active to Passive: *\"Who taught you French?\"*\n2. Direct to Indirect: *He said to me, \"Please lend me your dictionary.\"*\nChoose the correct pair:",
+    "options": [
+      "1. By whom were you taught French? | 2. He requested me to lend him my dictionary.",
+      "1. Who was taught French by you? | 2. He ordered me to lend him my dictionary.",
+      "1. By whom was you taught French? | 2. He asked me that lend him my dictionary.",
+      "1. By whom were French taught to you? | 2. He requested me that I lend him your dictionary."
+    ],
+    "correctIndex": 0,
+    "hint": "`Who` in active voice becomes `By whom` in passive voice; `Please` in direct speech becomes `requested ... to` in indirect speech.",
+    "explanation": "- In passive voice, `Who taught you French?` becomes `By whom were you taught French?` (using `were` with `you`).\n- In indirect speech, `Please` signals a request, so `said to` becomes `requested`, followed by the infinitive `to lend` and pronoun shifts (`me` $\\rightarrow$ `him`, `your` $\\rightarrow$ `my`).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-essi-356-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The sentence \"Scarcely had the train arrived at the platform when the passengers rushed in\" is grammatically correct.\nReason (R): When `Scarcely` or `Hardly` begins a sentence, it takes subject-auxiliary inversion (`had + subject + V3`) and pairs with the correlative conjunction `when` rather than `than`.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast `Hardly/Scarcely ... when` with `No sooner ... than`.",
+    "explanation": "With negative/restrictive adverbs like `Scarcely` or `Hardly` at the start of a clause, auxiliary inversion (`had the train arrived`) is mandatory, and the correct correlative pair is `when` (`than` is used with `No sooner`). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-iowc-356-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: Identify the accurate one-word substitution and idiom meaning for the two items below:\n1. One who walks in one's sleep\n2. *To burn the midnight oil*\nChoose the correct pair:",
+    "options": [
+      "1. Somnambulist | 2. To work or study late into the night",
+      "1. Somniloquist | 2. To waste money recklessly",
+      "1. Insomniac | 2. To work or study late into the night",
+      "1. Somnambulist | 2. To reveal a well-kept secret"
+    ],
+    "correctIndex": 0,
+    "hint": "Latin *somnus* (sleep) + *ambulare* (to walk) gives somnambulist.",
+    "explanation": "- **Somnambulist**: a person who walks while asleep (whereas *somniloquist* talks in sleep, and *insomniac* is unable to sleep).\n- **To burn the midnight oil**: to work or study late into the night.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gs-356-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Vitamin C (ascorbic acid) cannot be stored in large quantities in the human body and must be supplied regularly through the diet.\nReason (R): Unlike fat-soluble vitamins (A, D, E, and K), water-soluble vitamins (B-complex and C) are readily excreted in urine when consumed in excess.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish water-soluble vitamins (B, C) from fat-soluble vitamins (A, D, E, K).",
+    "explanation": "Vitamin C is water-soluble, so excess amounts are not stored in adipose tissue or the liver and are instead excreted in urine, necessitating regular dietary intake. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ge-356-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the National Parks of India in List I with their respective States in List II:\n\nList I:\n(P) Kaziranga National Park\n(Q) Keoladeo National Park\n(R) Sundarbans National Park\n(S) Gir National Park\n\nList II:\n(1) Gujarat\n(2) West Bengal\n(3) Assam\n(4) Rajasthan",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-4, Q-3, R-2, S-1",
+      "P-3, Q-2, R-4, S-1",
+      "P-1, Q-4, R-2, S-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Kaziranga (one-horned rhino) is in Assam; Gir (Asiatic lion) is in Gujarat.",
+    "explanation": "- (P) Kaziranga National Park $\\rightarrow$ Assam (3).\n- (Q) Keoladeo National Park (Bharatpur) $\\rightarrow$ Rajasthan (4).\n- (R) Sundarbans National Park $\\rightarrow$ West Bengal (2).\n- (S) Gir National Park $\\rightarrow$ Gujarat (1).\nHence P-3, Q-4, R-2, S-1.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-hc-356-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the famous Indian monuments in List I with their builders in List II:\n\nList I:\n(P) Brihadisvara Temple, Thanjavur\n(Q) Sun Temple, Konark\n(R) Kailasa Temple, Ellora\n(S) Buland Darwaza, Fatehpur Sikri\n\nList II:\n(1) Krishna I (Rashtrakuta dynasty)\n(2) Akbar (Mughal Empire)\n(3) Rajaraja Chola I (Chola dynasty)\n(4) Narasimhadeva I (Eastern Ganga dynasty)",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-4, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Brihadisvara is a Chola masterpiece; Kailasa at Ellora was rock-cut under the Rashtrakutas.",
+    "explanation": "- (P) Brihadisvara Temple, Thanjavur: Rajaraja Chola I $\\rightarrow$ (3).\n- (Q) Sun Temple, Konark: Narasimhadeva I $\\rightarrow$ (4).\n- (R) Kailasa Temple, Ellora: Krishna I $\\rightarrow$ (1).\n- (S) Buland Darwaza, Fatehpur Sikri: Akbar $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ie-356-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): When the Reserve Bank of India (RBI) raises the Cash Reserve Ratio (CRR), the lending capacity of commercial banks decreases.\nReason (R): A higher CRR requires commercial banks to keep a larger share of their Net Demand and Time Liabilities (NDTL) as cash reserves with the RBI, reducing the funds available for credit creation.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Raising CRR absorbs excess liquidity from the banking system.",
+    "explanation": "CRR is the mandatory fraction of NDTL that commercial banks must maintain as cash with the RBI. Increasing CRR locks up more bank funds with the central bank, directly curtailing banks' loanable funds and credit-creation capacity. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ip-356-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The 42nd Constitutional Amendment Act (1976) added Part IV-A (Article 51A) containing Fundamental Duties to the Constitution of India.\nReason (R): Fundamental Duties were incorporated on the recommendations of the Swaran Singh Committee to remind citizens of their obligations toward the nation alongside their Fundamental Rights.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the committee set up in 1976 that recommended Fundamental Duties.",
+    "explanation": "Following the recommendations of the Swaran Singh Committee, Parliament enacted the 42nd Amendment Act (1976), inserting Part IV-A (Article 51A) with 10 Fundamental Duties (an 11th was later added by the 86th Amendment, 2002). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gkca-356-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: Identify the correct headquarters locations of the following four major international organisations:\n1. International Court of Justice (ICJ)\n2. World Health Organization (WHO)\n3. UNESCO\n4. International Monetary Fund (IMF)",
+    "options": [
+      "ICJ: The Hague; WHO: Geneva; UNESCO: Paris; IMF: Washington, D.C.",
+      "ICJ: Geneva; WHO: Vienna; UNESCO: London; IMF: New York",
+      "ICJ: The Hague; WHO: New York; UNESCO: Geneva; IMF: Paris",
+      "ICJ: Vienna; WHO: Geneva; UNESCO: Rome; IMF: Washington, D.C."
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that ICJ is the only principal UN organ located outside New York (in the Netherlands).",
+    "explanation": "- International Court of Justice (ICJ): The Hague, Netherlands.\n- World Health Organization (WHO): Geneva, Switzerland.\n- UNESCO: Paris, France.\n- International Monetary Fund (IMF): Washington, D.C., USA.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-brds-356-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): A person walks $10\\text{ m}$ North, turns right and walks $6\\text{ m}$, turns right again and walks $10\\text{ m}$, and finally turns left and walks $4\\text{ m}$. The person is $10\\text{ m}$ East of the starting point.\nReason (R): In Cartesian coordinates starting from $(0, 0)$, the path traces $(0, 0) \\rightarrow (0, 10) \\rightarrow (6, 10) \\rightarrow (6, 0) \\rightarrow (10, 0)$, ending $10\\text{ m}$ along $+x$ (East).\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "When facing South after the second right turn, turning left faces East.",
+    "explanation": "Starting at $(0, 0)$ facing North: $10\\text{ m}$ North reaches $(0, 10)$; right turn (East) for $6\\text{ m}$ reaches $(6, 10)$; right turn (South) for $10\\text{ m}$ reaches $(6, 0)$; left turn (East) for $4\\text{ m}$ reaches $(10, 0)$, which is $10\\text{ m}$ East of the start. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-ca-356-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: In a certain code language, `EARTH` is written as `FCUXM`. Using the same pattern, how is `WATER` written in that code?",
+    "options": [
+      "XCWIW",
+      "XCWHV",
+      "XCVIW",
+      "YCWIX"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the positional letter shifts from `EARTH` to `FCUXM`: $+1, +2, +3, +4, +5$.",
+    "explanation": "Each letter in `EARTH` shifts forward by $+1, +2, +3, +4, +5$:\n- `E` $+1 =$ `F`, `A` $+2 =$ `C`, `R` $+3 =$ `U`, `T` $+4 =$ `X`, `H` $+5 =$ `M`.\nApplying the same rule to `WATER`:\n- `W` $+1 =$ `X`, `A` $+2 =$ `C`, `T` $+3 =$ `W`, `E` $+4 =$ `I`, `R` $+5 =$ `W` $\\rightarrow$ `XCWIW`.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-nvsr-356-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding cubes and dice:\nStatement-I: In a standard six-faced die where opposite faces sum to $7$, if $1$ is on the top face and $2$ is on the front face, then $6$ is on the bottom face and $5$ is on the back face.\nStatement-II: When a $4 \\times 4 \\times 4$ painted cube is cut into $64$ identical unit cubes, there are $8$ cubes with three faces painted and $24$ cubes with exactly two faces painted.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "For an $n \\times n \\times n$ painted cube, 3-face painted cubes $= 8$ and 2-face painted cubes $= 12(n - 2)$.",
+    "explanation": "- In a standard die, opposite faces sum to $7$: $1 + 6 = 7$ (bottom) and $2 + 5 = 7$ (back). (Statement-I is true).\n- For $n = 4$: $8$ corner cubes have $3$ faces painted, and $12(4 - 2) = 24$ edge-interior cubes have $2$ faces painted. (Statement-II is true).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

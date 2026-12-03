@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-eng-rccw-321-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** A formal printed card invitation for a school annual function is written in the third person, omits a salutation or complimentary close, and places the RSVP details at the bottom left.\\n**Reason (R):** Printed formal invitations follow an impersonal, standardised layout to communicate essential event details (host, occasion, date, time, venue) clearly to a wide audience.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the CBSE Class 12 format distinction between formal card invitations and formal letter invitations.",
+    "explanation": "Printed formal invitations are addressed to many guests at once, so they use a third-person, centred card format without personal salutations and include RSVP details at the bottom left. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-vis-321-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In Kalki's *The Tiger King*, the Maharaja of Pratibandapuram hunts ninety-nine real tigers to defy the chief astrologer's prophecy, yet ultimately dies from an infection caused by a tiny wooden sliver from a cheap toy tiger bought for his son's birthday. Which literary device is central to this ending?",
+    "options": [
+      "Dramatic and situational irony",
+      "Transferred epithet",
+      "Simile",
+      "Alliteration"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the Maharaja's obsession with slaying ferocious beasts with the trivial toy that fulfills the prophecy.",
+    "explanation": "The Maharaja's downfall at the hands of a wooden toy tiger—after surviving ninety-nine real tigers—is a classic example of situational and dramatic irony, mocking royal arrogance.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aod-321-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 180,
+    "question": "An open-top cylindrical water tank of fixed volume $V = 125\\pi\\text{ m}^3$ is to be constructed from sheet metal so that its total surface area $S = \\pi r^2 + 2\\pi r h$ is minimised. Find the radius $r$ and height $h$ of the tank that minimise $S$.",
+    "options": [
+      "$r = 5\\text{ m},\\ h = 5\\text{ m}$",
+      "$r = 5\\text{ m},\\ h = 10\\text{ m}$",
+      "$r = 2.5\\text{ m},\\ h = 20\\text{ m}$",
+      "$r = 10\\text{ m},\\ h = 1.25\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $h = \\frac{125}{r^2}$ into $S(r)$ and solve $\\frac{dS}{dr} = 0$.",
+    "explanation": "Since $V = \\pi r^2 h = 125\\pi$, we have $h = \\frac{125}{r^2}$.\\nThen $S(r) = \\pi r^2 + \\frac{250\\pi}{r}$.\\nSetting $S'(r) = 2\\pi r - \\frac{250\\pi}{r^2} = 0 \\Rightarrow r^3 = 125 \\Rightarrow r = 5\\text{ m}$.\\nSince $S''(5) = 2\\pi + \\frac{500\\pi}{125} = 6\\pi > 0$, $S$ is minimised at $r = 5\\text{ m}$ and $h = \\frac{125}{25} = 5\\text{ m}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aoi-321-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Find the area of the region bounded by the parabola $y = x^2$ and the horizontal line $y = 4$.",
+    "options": [
+      "$\\frac{16}{3}\\text{ sq. units}$",
+      "$\\frac{32}{3}\\text{ sq. units}$",
+      "$\\frac{8}{3}\\text{ sq. units}$",
+      "$\\frac{64}{3}\\text{ sq. units}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the points of intersection ($x = \\pm 2$) and integrate $2\\int_0^2 (4 - x^2)\\,dx$.",
+    "explanation": "The curve $y = x^2$ and line $y = 4$ intersect at $x = -2$ and $x = 2$. By symmetry:\\n$$\\text{Area} = 2\\int_{0}^{2} (4 - x^2)\\,dx = 2\\left[4x - \\frac{x^3}{3}\\right]_{0}^{2} = 2\\left(8 - \\frac{8}{3}\\right) = \\frac{32}{3}\\text{ sq. units}.$$",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-cd-321-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "If $y = e^{2x}\\sin(3x)$, find the value of $\\frac{d^2y}{dx^2}$ at $x = 0$.",
+    "options": [
+      "5",
+      "10",
+      "12",
+      "13"
+    ],
+    "correctIndex": 2,
+    "hint": "Differentiate twice using the product rule, then evaluate at $x = 0$.",
+    "explanation": "$\\frac{dy}{dx} = e^{2x}(2\\sin 3x + 3\\cos 3x)$.\\nDifferentiating again:\\n$\\frac{d^2y}{dx^2} = 2e^{2x}(2\\sin 3x + 3\\cos 3x) + e^{2x}(6\\cos 3x - 9\\sin 3x) = e^{2x}(12\\cos 3x - 5\\sin 3x)$.\\nAt $x = 0$: $\\left.\\frac{d^2y}{dx^2}\\right|_{x=0} = 1(12 \\cdot 1 - 5 \\cdot 0) = 12$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-det-321-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "If $A$ is a square matrix of order $3$ such that $|A| = 5$, find the value of $|2A| + |\\text{adj}(A)|$.",
+    "options": [
+      "35",
+      "55",
+      "65",
+      "135"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $|kA| = k^n |A|$ and $|\\text{adj}(A)| = |A|^{n-1}$ for a matrix of order $n = 3$.",
+    "explanation": "For $n = 3$ and $|A| = 5$:\\n$|2A| = 2^3 |A| = 8 \\times 5 = 40$.\\n$|\\text{adj}(A)| = |A|^{3-1} = 5^2 = 25$.\\nTherefore, $|2A| + |\\text{adj}(A)| = 40 + 25 = 65$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-de-321-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Match List-I (Differential equation) with List-II (Order & Degree or Integrating Factor):\\n\\n**List-I**\\n(P) $\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + y = 0$\\n(Q) $\\frac{dy}{dx} + \\frac{2}{x}y = x^2$ ($x > 0$)\\n(R) $\\frac{dy}{dx} + y = e^x$\\n(S) $\\frac{d^3y}{dx^3} + 2\\left(\\frac{d^2y}{dx^2}\\right)^2 + y = 0$\\n\\n**List-II**\\n(1) Integrating factor $= e^x$\\n(2) Order $= 3$, Degree $= 1$\\n(3) Order $= 2$, Degree $= 3$\\n(4) Integrating factor $= x^2$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Order is the highest derivative present; Integrating Factor for $y' + P(x)y = Q(x)$ is $e^{\\int P(x)\\,dx}$.",
+    "explanation": "(P) Highest derivative is $y''$ raised to power $3$ $\\rightarrow$ Order $2$, Degree $3$ (3).\\n(Q) $\\text{IF} = e^{\\int (2/x)\\,dx} = e^{2\\ln x} = x^2$ $\\rightarrow$ (4).\\n(R) $\\text{IF} = e^{\\int 1\\,dx} = e^x$ $\\rightarrow$ (1).\\n(S) Highest derivative is $y'''$ raised to power $1$ $\\rightarrow$ Order $3$, Degree $1$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-int-321-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** $\\int_{-\\pi/2}^{\\pi/2} x^3 \\cos^2 x\\,dx = 0$.\\n**Reason (R):** The integrand $f(x) = x^3 \\cos^2 x$ is an odd function ($f(-x) = -f(x)$), and for any continuous odd function on $[-a, a]$, $\\int_{-a}^{a} f(x)\\,dx = 0$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $f(-x) = (-x)^3 \\cos^2(-x)$.",
+    "explanation": "Since $(-x)^3 = -x^3$ and $\\cos^2(-x) = \\cos^2 x$, $f(-x) = -f(x)$, so $f$ is odd. By the symmetric-interval definite integral property, the integral over $[-\\pi/2, \\pi/2]$ vanishes. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-itf-321-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Assertion (A):** $\\sin^{-1}\\left(\\sin\\frac{2\\pi}{3}\\right) = \\frac{\\pi}{3}$.\\n**Reason (R):** The principal value branch of $\\sin^{-1} x$ is $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, and $\\sin\\frac{2\\pi}{3} = \\sin\\left(\\pi - \\frac{\\pi}{3}\\right) = \\sin\\frac{\\pi}{3}$ with $\\frac{\\pi}{3} \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Note that $\\frac{2\\pi}{3} \\notin \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$.",
+    "explanation": "Because $\\sin^{-1}(\\sin\\theta) = \\theta$ only when $\\theta \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, we rewrite $\\sin\\frac{2\\pi}{3} = \\sin\\frac{\\pi}{3}$, giving $\\sin^{-1}\\left(\\sin\\frac{\\pi}{3}\\right) = \\frac{\\pi}{3}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-lpp-321-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "**Statement-I:** In a Linear Programming Problem (LPP), if the feasible region is bounded, the optimal value (maximum or minimum) of the objective function $Z = ax + by$ always occurs at a corner point (vertex) of the feasible region.\\n**Statement-II:** If the feasible region of an LPP is unbounded, an optimal value of $Z = ax + by$ can never exist.",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the Corner Point Theorem for bounded vs unbounded feasible regions.",
+    "explanation": "Statement-I is true by the Corner Point Theorem. Statement-II is false because an unbounded feasible region can still yield a valid minimum or maximum (verified by checking that the open half-plane $ax + by < m$ or $> M$ has no point in common with the feasible region).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-mat-321-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 150,
+    "question": "If the matrix $A = \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}$ satisfies $A^2 - kA + I = O$, find the value of $k$ and $\\det(A^{-1})$.",
+    "options": [
+      "$k = 4$ and $\\det(A^{-1}) = 1$",
+      "$k = 3$ and $\\det(A^{-1}) = 1$",
+      "$k = 4$ and $\\det(A^{-1}) = 4$",
+      "$k = -4$ and $\\det(A^{-1}) = -1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $A^2$ explicitly and equate $A^2 + I = kA$; use $\\det(A^{-1}) = \\frac{1}{\\det(A)}$.",
+    "explanation": "$A^2 = \\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix}\\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix} = \\begin{pmatrix} 7 & 12 \\\\ 4 & 7 \\end{pmatrix}$.\\nThen $A^2 + I = \\begin{pmatrix} 8 & 12 \\\\ 4 & 8 \\end{pmatrix} = 4\\begin{pmatrix} 2 & 3 \\\\ 1 & 2 \\end{pmatrix} = 4A$, so $k = 4$.\\nSince $\\det(A) = 4 - 3 = 1$, $\\det(A^{-1}) = \\frac{1}{\\det(A)} = 1$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-prob-321-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A discrete random variable $X$ has the probability distribution $P(X = 0) = k$, $P(X = 1) = 2k$, $P(X = 2) = 3k$, $P(X = 3) = 4k$, and $P(X = x) = 0$ otherwise. Find $k$ and the mean $E(X)$.",
+    "options": [
+      "$k = 0.1,\\ E(X) = 2.0$",
+      "$k = 0.1,\\ E(X) = 1.5$",
+      "$k = 0.2,\\ E(X) = 2.0$",
+      "$k = 0.1,\\ E(X) = 2.5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\sum P(X = x_i) = 1$ to find $k$, then compute $E(X) = \\sum x_i P(X = x_i)$.",
+    "explanation": "Total probability: $k + 2k + 3k + 4k = 10k = 1 \\Rightarrow k = 0.1$.\\nMean: $E(X) = 0(0.1) + 1(0.2) + 2(0.3) + 3(0.4) = 0 + 0.2 + 0.6 + 1.2 = 2.0$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-rf-321-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Let $A = \\{1, 2, 3\\}$ and $B = \\{a, b\\}$. Find the total number of functions from $A$ to $B$, and the number of **onto** (surjective) functions from $A$ to $B$.",
+    "options": [
+      "$8$ total and $6$ onto",
+      "$8$ total and $4$ onto",
+      "$9$ total and $6$ onto",
+      "$6$ total and $2$ onto"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract the number of constant functions (which miss one element of $B$) from the total number of functions $2^3$.",
+    "explanation": "Total functions from $A$ ($3$ elements) to $B$ ($2$ elements) $= 2^3 = 8$.\\nExactly $2$ of these are non-surjective (all elements mapped to $a$, or all mapped to $b$).\\nHence, number of onto functions $= 8 - 2 = 6$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-3d-321-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A straight line in 3D space passes through the point $(1, -2, 3)$ and is parallel to the vector $2\\hat{i} + 3\\hat{j} - 6\\hat{k}$. Find the direction cosines $(l, m, n)$ of this line along the given vector.",
+    "options": [
+      "$\\left(\\frac{2}{7},\\ \\frac{3}{7},\\ -\\frac{6}{7}\\right)$",
+      "$\\left(\\frac{1}{7},\\ -\\frac{2}{7},\\ \\frac{3}{7}\\right)$",
+      "$\\left(\\frac{2}{\\sqrt{13}},\\ \\frac{3}{\\sqrt{13}},\\ -\\frac{6}{\\sqrt{13}}\\right)$",
+      "$\\left(\\frac{2}{5},\\ \\frac{3}{5},\\ -\\frac{6}{5}\\right)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the direction ratios $(2, 3, -6)$ by $\\sqrt{2^2 + 3^2 + (-6)^2}$.",
+    "explanation": "Direction ratios are $a = 2, b = 3, c = -6$.\\nMagnitude $= \\sqrt{2^2 + 3^2 + (-6)^2} = \\sqrt{4 + 9 + 36} = \\sqrt{49} = 7$.\\nThus the direction cosines are $\\left(\\frac{2}{7}, \\frac{3}{7}, -\\frac{6}{7}\\right)$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-vec-321-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "For $\\vec{a} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$ and $\\vec{b} = \\hat{i} + 2\\hat{j} - 2\\hat{k}$, match List-I with List-II:\\n\\n**List-I**\\n(P) $|\\vec{a}|$\\n(Q) $\\vec{a} \\cdot \\vec{b}$\\n(R) Scalar projection of $\\vec{a}$ on $\\vec{b}$\\n(S) $|\\vec{a} + \\vec{b}|$\\n\\n**List-II**\\n(1) $-\\frac{4}{3}$\\n(2) $\\sqrt{10}$\\n(3) $3$\\n(4) $-4$",
+    "options": [
+      "P-3, Q-4, R-2, S-1",
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $|\\vec{a}|, |\\vec{b}|, \\vec{a}\\cdot\\vec{b}$, and $\\vec{a} + \\vec{b}$ step by step.",
+    "explanation": "(P) $|\\vec{a}| = \\sqrt{4 + 1 + 4} = 3$ $\\rightarrow$ (3).\\n(Q) $\\vec{a} \\cdot \\vec{b} = 2(1) + (-1)(2) + 2(-2) = -4$ $\\rightarrow$ (4).\\n(R) $|\\vec{b}| = \\sqrt{1 + 4 + 4} = 3$, so projection $= \\frac{-4}{3}$ $\\rightarrow$ (1).\\n(S) $\\vec{a} + \\vec{b} = 3\\hat{i} + \\hat{j}$, so $|\\vec{a} + \\vec{b}| = \\sqrt{9 + 1} = \\sqrt{10}$ $\\rightarrow$ (2).\\nThus P-3, Q-4, R-1, S-2.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

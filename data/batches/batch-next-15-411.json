@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-phy-osc-411-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A particle of mass $0.2\\text{ kg}$ executes simple harmonic motion (SHM) with amplitude $A = 0.05\\text{ m}$ and angular frequency $\\omega = 10\\text{ rad s}^{-1}$. What is its kinetic energy when its displacement from the mean position is $x = 0.03\\text{ m}$?",
+    "options": [
+      "$0.016\\text{ J}$",
+      "$0.025\\text{ J}$",
+      "$0.009\\text{ J}$",
+      "$0.032\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $K = \\frac{1}{2}m\\omega^2(A^2 - x^2)$.",
+    "explanation": "In SHM, kinetic energy at displacement $x$ is $K = \\frac{1}{2}m\\omega^2(A^2 - x^2) = \\frac{1}{2}(0.2)(10^2)(0.05^2 - 0.03^2) = 10(0.0025 - 0.0009) = 10(0.0016) = 0.016\\text{ J}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-rot-411-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** When a solid sphere and a hollow spherical shell of the same mass and radius roll down an inclined plane from rest without slipping, the solid sphere reaches the bottom first.\n**Reason (R):** For pure rolling down an incline of angle $\\theta$, the linear acceleration is $a = \\frac{g\\sin\\theta}{1 + I/(MR^2)}$, and a solid sphere has a smaller moment of inertia $I$ than a hollow spherical shell of the same mass and radius.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare $I_{\\text{solid}} = \\frac{2}{5}MR^2$ with $I_{\\text{hollow}} = \\frac{2}{3}MR^2$ in the rolling acceleration formula.",
+    "explanation": "For a solid sphere, $I/(MR^2) = 2/5 = 0.4$, whereas for a hollow spherical shell, $I/(MR^2) = 2/3 \\approx 0.67$. Because $a = \\frac{g\\sin\\theta}{1 + I/(MR^2)}$ is larger for a smaller $I/(MR^2)$, the solid sphere accelerates faster and reaches the bottom first. Both A and R are true, and R correctly explains A.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-tpm-411-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A bimetallic strip consists of a brass layer bonded firmly to a steel layer, initially straight at $20^\\circ\\text{C}$. Given that the coefficient of linear thermal expansion of brass ($\\alpha_{\\text{brass}} \\approx 1.9 \\times 10^{-5}\\text{ K}^{-1}$) is greater than that of steel ($\\alpha_{\\text{steel}} \\approx 1.2 \\times 10^{-5}\\text{ K}^{-1}$), how does the strip bend when heated uniformly to $120^\\circ\\text{C}$?",
+    "options": [
+      "It bends with the brass layer on the outer (convex) side and the steel layer on the inner (concave) side",
+      "It bends with the steel layer on the outer (convex) side and the brass layer on the inner (concave) side",
+      "It remains completely straight because both metals are bonded together",
+      "It contracts uniformly toward the brass side"
+    ],
+    "correctIndex": 0,
+    "hint": "The metal with the larger $\\alpha$ expands more and therefore occupies the longer arc on the outside of the curve.",
+    "explanation": "Since $\\alpha_{\\text{brass}} > \\alpha_{\\text{steel}}$, the brass strip undergoes a greater increase in length for the same $\\Delta T$. To accommodate this longer length while remaining bonded, the strip curves with brass on the outer (convex) side and steel on the inner (concave) side.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-td-411-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (Thermodynamic Process for an ideal gas) with Column II (First Law / Work Relation):\n**Column I**\nA. Isobaric process\nB. Isochoric process\nC. Isothermal process\nD. Adiabatic process\n\n**Column II**\n(i) $\\Delta Q = W$ (since $\\Delta U = 0$)\n(ii) $W = P\\Delta V = nR\\Delta T$\n(iii) $W = -\\Delta U$ (since $\\Delta Q = 0$)\n(iv) $\\Delta Q = \\Delta U$ (since $W = 0$)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the First Law $\\Delta Q = \\Delta U + W$ to each constraint ($\\Delta P=0$, $\\Delta V=0$, $\\Delta T=0$, $\\Delta Q=0$).",
+    "explanation": "At constant pressure (isobaric), $W = P\\Delta V = nR\\Delta T$ [A-(ii)]. At constant volume (isochoric), $W = 0 \\implies \\Delta Q = \\Delta U$ [B-(iv)]. At constant temperature (isothermal), $\\Delta U = 0 \\implies \\Delta Q = W$ [C-(i)]. In an adiabatic process, $\\Delta Q = 0 \\implies W = -\\Delta U$ [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-um-411-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\n**Statement I:** Every dimensionally consistent physical equation is necessarily physically correct.\n**Statement II:** According to the principle of homogeneity of dimensions, all terms being added or subtracted in a valid physical equation must have identical dimensions.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 3,
+    "hint": "Think of an equation like $s = ut + 2at^2$: is it dimensionally consistent, and is it physically correct?",
+    "explanation": "Dimensional consistency is a necessary but not sufficient condition for physical correctness because dimensionless constants (like $\\frac{1}{2}$ vs $2$ in $s = ut + \\frac{1}{2}at^2$) cannot be determined by dimensional analysis (Statement I is false). The principle of homogeneity requires all added/subtracted terms to share the same dimensions (Statement II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wav-411-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A snapshot ($y\\text{-}x$) graph of a transverse sinusoidal wave on a string shows consecutive crests separated by $0.40\\text{ m}$. If a marked point on the string completes $5$ full oscillations every $2.0\\text{ s}$, what is the speed of the wave?",
+    "options": [
+      "$1.0\\text{ m s}^{-1}$",
+      "$0.8\\text{ m s}^{-1}$",
+      "$2.0\\text{ m s}^{-1}$",
+      "$0.16\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find wavelength $\\lambda$ from crest-to-crest distance, frequency $f$ from oscillations per second, and use $v = f\\lambda$.",
+    "explanation": "The distance between consecutive crests is the wavelength $\\lambda = 0.40\\text{ m}$. The frequency is $f = \\frac{5}{2.0\\text{ s}} = 2.5\\text{ Hz}$. Therefore, the wave speed is $v = f\\lambda = 2.5 \\times 0.40 = 1.0\\text{ m s}^{-1}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wep-411-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\n**Statement I:** According to the work-energy theorem, the net work done by all forces (both conservative and non-conservative) acting on a particle equals the change in its kinetic energy ($\\Delta K$).\n**Statement II:** The work done by a conservative force around any closed path is always zero.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the general validity of $W_{\\text{net}} = \\Delta K$ and the defining property of conservative forces.",
+    "explanation": "The work-energy theorem $W_{\\text{net}} = K_f - K_i$ holds for all forces—conservative, non-conservative, constant, or variable (Statement I is true). By definition, work done by a conservative force depends only on the initial and final positions, so over a closed loop ($r_f = r_i$), $W = 0$ (Statement II is true).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bc-411-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Biodiversity Conservation Concept / Example) with Column II (Category / Association):\n**Column I**\nA. Sacred groves (e.g., Khasi and Jaintia hills)\nB. Seed banks and cryopreservation\nC. \"The Evil Quartet\"\nD. Species-area relationship ($\\log S = \\log C + Z\\log A$)\n\n**Column II**\n(i) *Ex-situ* conservation\n(ii) Alexander von Humboldt\n(iii) *In-situ* conservation\n(iv) Four major causes of biodiversity loss",
+    "options": [
+      "A-(iii), B-(i), C-(iv), D-(ii)",
+      "A-(i), B-(iii), C-(iv), D-(ii)",
+      "A-(iii), B-(iv), C-(i), D-(ii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 0,
+    "hint": "Sacred groves protect species in their natural habitat (*in-situ*), whereas cryopreservation stores gametes/seeds outside (*ex-situ*).",
+    "explanation": "Sacred groves are protected patches of natural forest (*in-situ* conservation) [A-(iii)]. Seed banks and cryopreservation preserve genetic material off-site (*ex-situ* conservation) [B-(i)]. 'The Evil Quartet' refers to habitat loss/fragmentation, over-exploitation, alien species invasions, and co-extinctions [C-(iv)]. Alexander von Humboldt formulated the species-area relationship [D-(ii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-ba-411-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Mature human insulin (*Humulin*) consists of $51$ amino acids distributed across Chain A ($21$ amino acids) and Chain B ($30$ amino acids), whereas natural pro-insulin additionally contains a C-peptide of $33$ amino acids that is excised during maturation. How many mRNA coding nucleotides (excluding the stop codon) correspond to the $51$ amino acids of mature insulin, and how many amino acids are present in the complete pro-insulin polypeptide?",
+    "options": [
+      "$153$ nucleotides and $84$ amino acids",
+      "$102$ nucleotides and $84$ amino acids",
+      "$153$ nucleotides and $51$ amino acids",
+      "$252$ nucleotides and $51$ amino acids"
+    ],
+    "correctIndex": 0,
+    "hint": "Each amino acid is encoded by a $3$-nucleotide codon, and pro-insulin = Chain A + Chain B + C-peptide.",
+    "explanation": "Since each amino acid is specified by one triplet codon ($3$ nucleotides), $51$ amino acids require $51 \\times 3 = 153$ coding nucleotides. Pro-insulin contains Chain A ($21$) + Chain B ($30$) + C-peptide ($33$) $= 84$ amino acids.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bpp-411-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Given below are two statements:\n**Statement I:** In recombinant DNA screening using insertional inactivation of the $\\beta$-galactosidase (*lacZ*) gene, recombinant colonies appear white (colourless) on a chromogenic substrate, whereas non-recombinant colonies appear blue.\n**Statement II:** During agarose gel electrophoresis, DNA fragments migrate toward the cathode (negative electrode) because DNA carries a net positive charge.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the charge on the sugar-phosphate backbone of DNA and which electrode attracts negatively charged molecules.",
+    "explanation": "Insertion of foreign DNA into the *lacZ* coding sequence inactivates $\\beta$-galactosidase, preventing conversion of the chromogenic substrate into a blue product, so recombinants stay white while non-recombinants turn blue (Statement I is true). DNA is negatively charged due to its phosphate groups and therefore migrates toward the positive electrode (anode), not the cathode (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-eco-411-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** The pyramid of energy is always upright in an ecosystem because energy flows unidirectionally from lower to higher trophic levels and a portion is lost as heat at every step.\n**Statement II:** The pyramid of biomass in a marine (sea) ecosystem is generally inverted because the standing crop biomass of fishes exceeds that of phytoplankton at a given instant.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check whether an energy pyramid can ever be inverted and recall the classic sea biomass pyramid exception.",
+    "explanation": "Energy available decreases at each successive trophic level (roughly $10\\%$ is transferred), so the pyramid of energy is always upright (Statement I is true). In the sea, tiny rapidly reproducing phytoplankton support a larger standing biomass of fishes at any instant, making the biomass pyramid inverted (Statement II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-evo-411-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Evolutionary Concept / Example) with Column II (Interpretation / Formula):\n**Column I**\nA. Thorn of *Bougainvillea* and tendril of *Cucurbita*\nB. Eye of *Octopus* and eye of mammals\nC. Hardy-Weinberg equilibrium\nD. Industrial melanism in *Biston betularia*\n\n**Column II**\n(i) $p^2 + 2pq + q^2 = 1$\n(ii) Homologous organs (divergent evolution)\n(iii) Natural selection\n(iv) Analogous organs (convergent evolution)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Thorns and tendrils are both axillary stem modifications; *Octopus* and mammalian eyes evolved independently for vision.",
+    "explanation": "Thorns of *Bougainvillea* and tendrils of *Cucurbita* share a common stem origin but serve different functions (homologous, divergent evolution) [A-(ii)]. Eyes of *Octopus* and mammals have different anatomical origins but similar function (analogous, convergent evolution) [B-(iv)]. Hardy-Weinberg equilibrium is expressed as $p^2 + 2pq + q^2 = 1$ [C-(i)]. Industrial melanism illustrates natural selection [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hhd-411-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match Column I (Human Disease) with Column II (Causative Pathogen / Diagnostic Feature):\n**Column I**\nA. Typhoid\nB. Malaria\nC. AIDS\nD. Filariasis (Elephantiasis)\n\n**Column II**\n(i) *Plasmodium* (transmitted by female *Anopheles*)\n(ii) *Wuchereria bancrofti* (transmitted by female *Culex*)\n(iii) *Salmonella typhi* (confirmed by Widal test)\n(iv) HIV retrovirus (screened by ELISA)",
+    "options": [
+      "A-(iii), B-(i), C-(iv), D-(ii)",
+      "A-(i), B-(iii), C-(iv), D-(ii)",
+      "A-(iii), B-(iv), C-(i), D-(ii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Widal test for typhoid, ELISA for HIV/AIDS, *Anopheles* for malaria, and *Culex* for filariasis.",
+    "explanation": "Typhoid is caused by *Salmonella typhi* and confirmed by the Widal test [A-(iii)]. Malaria is caused by *Plasmodium* via female *Anopheles* [B-(i)]. AIDS is caused by HIV and screened via ELISA [C-(iv)]. Filariasis is caused by *Wuchereria bancrofti* via female *Culex* [D-(ii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hr-411-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Reproductive Cell / Structure) with Column II (Primary Role):\n**Column I**\nA. Leydig cells (Interstitial cells)\nB. Sertoli cells\nC. Corpus luteum\nD. Acrosome of sperm\n\n**Column II**\n(i) Secretes progesterone to maintain the endometrium\n(ii) Synthesize and secrete androgens (testosterone)\n(iii) Contains hydrolytic enzymes for ovum penetration\n(iv) Provide nutrition to developing germ cells",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish between testosterone-producing Leydig cells and nurse-like Sertoli cells inside seminiferous tubules.",
+    "explanation": "Leydig cells secrete androgens [A-(ii)], Sertoli cells nourish germ cells [B-(iv)], the corpus luteum secretes progesterone essential for endometrial maintenance [C-(i)], and the sperm acrosome houses hydrolytic enzymes that aid fertilization [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mhw-411-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Cyclosporin A, an immunosuppressive drug used in organ-transplant patients, is produced by the fungus *Trichoderma polysporum*, whereas blood-cholesterol lowering statins are produced by the yeast *Monascus purpureus*.\n**Statement II:** In sewage treatment, primary treatment is a biological process in which aerobic microbial flocs digest organic matter to lower Biochemical Oxygen Demand (BOD).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check which stage of sewage treatment (primary vs secondary) uses aerobic flocs.",
+    "explanation": "Cyclosporin A comes from *Trichoderma polysporum* and statins come from *Monascus purpureus* (Statement I is true). Primary sewage treatment is purely physical (filtration and sedimentation); biological treatment using aerobic flocs to reduce BOD is secondary treatment (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

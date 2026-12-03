@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_math_3dg_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 60,
+    "question": "What is the shortest distance between the parallel lines $\\vec{r} = (\\hat{i} + 2\\hat{j} + 3\\hat{k}) + \\lambda(\\hat{i} - 2\\hat{j} + 2\\hat{k})$ and $\\vec{r} = (2\\hat{i} + 4\\hat{j} + 5\\hat{k}) + \\mu(\\hat{i} - 2\\hat{j} + 2\\hat{k})$?",
+    "options": [
+      "$\\frac{2\\sqrt{5}}{3}$",
+      "$\\frac{4\\sqrt{5}}{3}$",
+      "$\\frac{\\sqrt{5}}{3}$",
+      "$4\\sqrt{5}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $d = \\frac{|\\vec{b} \\times (\\vec{a}_2 - \\vec{a}_1)|}{|\\vec{b}|}$.",
+    "explanation": "Here $\\vec{a}_2 - \\vec{a}_1 = \\hat{i} + 2\\hat{j} + 2\\hat{k}$ and $\\vec{b} = \\hat{i} - 2\\hat{j} + 2\\hat{k}$ with $|\\vec{b}| = \\sqrt{1+4+4} = 3$. Then $\\vec{b} \\times (\\vec{a}_2 - \\vec{a}_1) = -8\\hat{i} + 4\\hat{k}$, whose magnitude is $\\sqrt{64 + 16} = 4\\sqrt{5}$. Thus $d = \\frac{4\\sqrt{5}}{3}$.",
+    "source": "JEE Main Mathematics Syllabus (Three Dimensional Geometry)"
+  },
+  {
+    "id": "jeem_math_trig_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the exact value of $\\sin 15^\\circ$?",
+    "options": [
+      "$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$",
+      "$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$",
+      "$\\frac{\\sqrt{3} - 1}{\\sqrt{2}}$",
+      "$\\frac{1}{2\\sqrt{2}}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Write $15^\\circ = 45^\\circ - 30^\\circ$ and apply $\\sin(A - B) = \\sin A \\cos B - \\cos A \\sin B$.",
+    "explanation": "$\\sin 15^\\circ = \\sin(45^\\circ - 30^\\circ) = \\sin 45^\\circ \\cos 30^\\circ - \\cos 45^\\circ \\sin 30^\\circ = \\frac{1}{\\sqrt{2}} \\cdot \\frac{\\sqrt{3}}{2} - \\frac{1}{\\sqrt{2}} \\cdot \\frac{1}{2} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$.",
+    "source": "JEE Main Mathematics Syllabus (Trigonometry)"
+  },
+  {
+    "id": "jeem_math_vec_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "If $|\\vec{a}| = 3$, $|\\vec{b}| = 4$, and $|\\vec{a} \\times \\vec{b}| = 6$, what is the value of $|\\vec{a} \\cdot \\vec{b}|$?",
+    "options": [
+      "$6$",
+      "$6\\sqrt{3}$",
+      "$12$",
+      "$3\\sqrt{3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use Lagrange's identity: $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$.",
+    "explanation": "From $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$, we have $6^2 + (\\vec{a} \\cdot \\vec{b})^2 = 3^2 \\times 4^2 = 144 \\implies (\\vec{a} \\cdot \\vec{b})^2 = 108 \\implies |\\vec{a} \\cdot \\vec{b}| = 6\\sqrt{3}$.",
+    "source": "JEE Main Mathematics Syllabus (Vector Algebra)"
+  },
+  {
+    "id": "jeem_phy_ce_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "A uniform wire of resistance $16\\,\\Omega$ is melted and recast into a wire of half its original length (keeping volume constant). What is the resistance of the new wire?",
+    "options": [
+      "$2\\,\\Omega$",
+      "$4\\,\\Omega$",
+      "$8\\,\\Omega$",
+      "$64\\,\\Omega$"
+    ],
+    "correctIndex": 1,
+    "hint": "At constant volume $V = A L$, resistance $R = \\rho \\frac{L}{A} = \\rho \\frac{L^2}{V} \\propto L^2$.",
+    "explanation": "Since volume $V = A L$ remains constant, $R \\propto L^2$. When length is halved ($L' = L/2$), the new resistance is $R' = \\left(\\frac{1}{2}\\right)^2 \\times 16 = 4\\,\\Omega$.",
+    "source": "JEE Main Physics Syllabus (Current Electricity)"
+  },
+  {
+    "id": "jeem_phy_dnan_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "What is the de Broglie wavelength of an electron accelerated from rest through a potential difference of $100\\text{ V}$?",
+    "options": [
+      "$1.227\\text{ nm}$",
+      "$0.1227\\text{ nm}$",
+      "$0.01227\\text{ nm}$",
+      "$12.27\\text{ nm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the formula $\\lambda \\approx \\frac{1.227}{\\sqrt{V}}\\text{ nm}$.",
+    "explanation": "For an electron accelerated through $V = 100\\text{ V}$, $\\lambda = \\frac{1.227}{\\sqrt{100}}\\text{ nm} = \\frac{1.227}{10}\\text{ nm} = 0.1227\\text{ nm}$.",
+    "source": "JEE Main Physics Syllabus (Dual Nature of Matter)"
+  },
+  {
+    "id": "jeem_phy_emw_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "In a plane electromagnetic wave in vacuum, the electric field oscillates sinusoidally with an amplitude of $60\\text{ V/m}$. What is the amplitude of the oscillating magnetic field? ($c = 3 \\times 10^8\\text{ m/s}$)",
+    "options": [
+      "$2 \\times 10^{-7}\\text{ T}$",
+      "$1.8 \\times 10^{10}\\text{ T}$",
+      "$5 \\times 10^{-8}\\text{ T}$",
+      "$3 \\times 10^{-7}\\text{ T}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $B_0 = \\frac{E_0}{c}$.",
+    "explanation": "In an electromagnetic wave in vacuum, $B_0 = \\frac{E_0}{c} = \\frac{60}{3 \\times 10^8} = 2 \\times 10^{-7}\\text{ T}$.",
+    "source": "JEE Main Physics Syllabus (Electromagnetic Waves)"
+  },
+  {
+    "id": "jeem_phy_edes_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which logic gate produces a LOW ($0$) output if and only if all of its inputs are HIGH ($1$)?",
+    "options": [
+      "AND gate",
+      "OR gate",
+      "NAND gate",
+      "NOR gate"
+    ],
+    "correctIndex": 2,
+    "hint": "It is the complement of an AND gate.",
+    "explanation": "A NAND gate outputs $Y = \\overline{A \\cdot B}$, which is $0$ only when all inputs are $1$, and $1$ otherwise.",
+    "source": "JEE Main Physics Syllabus (Electronic Devices)"
+  },
+  {
+    "id": "jeem_phy_elec_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "Two point charges $+4\\,\\mu\\text{C}$ and $+1\\,\\mu\\text{C}$ are separated by a distance of $3\\text{ m}$ in air. At what distance from the $+4\\,\\mu\\text{C}$ charge on the line joining them is the net electric field zero?",
+    "options": [
+      "$1\\text{ m}$",
+      "$1.5\\text{ m}$",
+      "$2\\text{ m}$",
+      "$2.5\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Set the magnitudes of electric fields from both charges equal at distance $x$ between them: $\\frac{4}{x^2} = \\frac{1}{(3-x)^2}$.",
+    "explanation": "At distance $x$ from $+4\\,\\mu\\text{C}$ between the charges, $\\frac{k(4)}{x^2} = \\frac{k(1)}{(3-x)^2} \\implies \\frac{2}{x} = \\frac{1}{3-x} \\implies 6 - 2x = x \\implies x = 2\\text{ m}$.",
+    "source": "JEE Main Physics Syllabus (Electrostatics)"
+  },
+  {
+    "id": "jeem_phy_emi_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "What is the resonant angular frequency $\\omega_0$ of a series $LCR$ circuit with $L = 2\\text{ H}$ and $C = 32\\,\\mu\\text{F}$?",
+    "options": [
+      "$62.5\\text{ rad/s}$",
+      "$125\\text{ rad/s}$",
+      "$250\\text{ rad/s}$",
+      "$500\\text{ rad/s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\omega_0 = \\frac{1}{\\sqrt{LC}}$.",
+    "explanation": "$\\omega_0 = \\frac{1}{\\sqrt{2 \\times 32 \\times 10^{-6}}} = \\frac{1}{\\sqrt{64 \\times 10^{-6}}} = \\frac{1}{8 \\times 10^{-3}} = 125\\text{ rad/s}$.",
+    "source": "JEE Main Physics Syllabus (Alternating Currents)"
+  },
+  {
+    "id": "jeem_phy_kinb_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "A ball is projected vertically upwards with an initial speed of $20\\text{ m/s}$. Taking $g = 10\\text{ m/s}^2$, what is the maximum height reached by the ball?",
+    "options": [
+      "$10\\text{ m}$",
+      "$20\\text{ m}$",
+      "$40\\text{ m}$",
+      "$80\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v^2 = u^2 - 2gH$ with $v = 0$ at the highest point.",
+    "explanation": "At maximum height $H$, final velocity $v = 0$. Therefore, $H = \\frac{u^2}{2g} = \\frac{20^2}{2 \\times 10} = \\frac{400}{20} = 20\\text{ m}$.",
+    "source": "JEE Main Physics Syllabus (Kinematics)"
+  },
+  {
+    "id": "jeem_phy_mem_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the magnitude of the magnetic field at the centre of a circular coil of $N$ turns and radius $R$ carrying a steady current $I$?",
+    "options": [
+      "$\\frac{\\mu_0 N I}{2\\pi R}$",
+      "$\\frac{\\mu_0 N I}{2R}$",
+      "$\\frac{\\mu_0 N I}{4\\pi R}$",
+      "$\\frac{\\mu_0 N I}{R}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Biot-Savart's law along the circular loop of radius $R$.",
+    "explanation": "By Biot-Savart's law, a single circular turn of radius $R$ produces $B = \\frac{\\mu_0 I}{2R}$ at its centre; for $N$ turns, $B = \\frac{\\mu_0 N I}{2R}$.",
+    "source": "JEE Main Physics Syllabus (Magnetic Effects of Current)"
+  },
+  {
+    "id": "jeem_phy_opt_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the critical angle for total internal reflection when light travels from a medium of refractive index $\\mu = \\sqrt{2}$ into air ($\\mu_{\\text{air}} = 1$)?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\sin i_c = \\frac{1}{\\mu}$.",
+    "explanation": "$\\sin i_c = \\frac{1}{\\mu} = \\frac{1}{\\sqrt{2}} \\implies i_c = 45^\\circ$.",
+    "source": "JEE Main Physics Syllabus (Ray Optics)"
+  },
+  {
+    "id": "jeem_phy_ow_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "A particle executes Simple Harmonic Motion (SHM) with amplitude $A$. At what displacement $x$ from the mean position is its kinetic energy equal to its potential energy?",
+    "options": [
+      "$\\pm\\frac{A}{2}$",
+      "$\\pm\\frac{A}{\\sqrt{2}}$",
+      "$\\pm\\frac{A}{4}$",
+      "$\\pm\\frac{\\sqrt{3}A}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equate $K = \\frac{1}{2}k(A^2 - x^2)$ and $U = \\frac{1}{2}kx^2$.",
+    "explanation": "Setting $\\frac{1}{2}k(A^2 - x^2) = \\frac{1}{2}kx^2$ gives $A^2 = 2x^2 \\implies x = \\pm\\frac{A}{\\sqrt{2}}$.",
+    "source": "JEE Main Physics Syllabus (Oscillations & Waves)"
+  },
+  {
+    "id": "jeem_phy_psl_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "According to Stokes' law, the viscous drag force $F$ acting on a small sphere of radius $r$ moving with velocity $v$ through a fluid of coefficient of viscosity $\\eta$ is:",
+    "options": [
+      "$6\\pi \\eta r v$",
+      "$4\\pi \\eta r v$",
+      "$6\\pi \\eta r^2 v$",
+      "$2\\pi \\eta r v^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the standard expression for viscous drag on a falling sphere.",
+    "explanation": "Stokes' law states that the viscous drag force on a small spherical body moving through a viscous medium is $F = 6\\pi \\eta r v$.",
+    "source": "JEE Main Physics Syllabus (Mechanical Properties of Fluids)"
+  },
+  {
+    "id": "jeem_phy_wep_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "A constant force $\\vec{F} = (3\\hat{i} + 4\\hat{j})\\text{ N}$ displaces a particle by $\\vec{s} = (2\\hat{i} + 5\\hat{j})\\text{ m}$. What is the work done by the force?",
+    "options": [
+      "$14\\text{ J}$",
+      "$20\\text{ J}$",
+      "$26\\text{ J}$",
+      "$35\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Work done by a constant force is $W = \\vec{F} \\cdot \\vec{s}$.",
+    "explanation": "$W = \\vec{F} \\cdot \\vec{s} = (3)(2) + (4)(5) = 6 + 20 = 26\\text{ J}$.",
+    "source": "JEE Main Physics Syllabus (Work, Energy & Power)"
+  }
+]

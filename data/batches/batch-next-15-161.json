@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_chem_ec_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "By convention, what is the standard electrode potential ($E^\\circ$) assigned to the Standard Hydrogen Electrode (SHE) at all temperatures?",
+    "options": [
+      "$0.00\\text{ V}$",
+      "$0.34\\text{ V}$",
+      "$1.00\\text{ V}$",
+      "$-0.76\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "It serves as the universal reference electrode against which all other half-cell potentials are measured.",
+    "explanation": "According to convention, the Standard Hydrogen Electrode (SHE), represented by $\\text{Pt}(s)\\,|\\,\\text{H}_2(g, 1\\text{ bar})\\,|\\,\\text{H}^+(aq, 1\\text{ M})$, is assigned a zero potential ($0.00\\text{ V}$) at all temperatures.",
+    "source": "NCERT Class 12 Chemistry — Electrochemistry"
+  },
+  {
+    "id": "cbse12_chem_hh_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which halogen-exchange reaction converts an alkyl chloride or alkyl bromide into an alkyl iodide by treating it with $\\text{NaI}$ in dry acetone?",
+    "options": [
+      "Swarts reaction",
+      "Finkelstein reaction",
+      "Wurtz reaction",
+      "Sandmeyer reaction"
+    ],
+    "correctIndex": 1,
+    "hint": "Swarts reaction prepares alkyl fluorides, whereas this reaction prepares alkyl iodides.",
+    "explanation": "Alkyl iodides are often prepared by the reaction of alkyl chlorides/bromides with $\\text{NaI}$ in dry acetone. This reaction is known as the Finkelstein reaction.",
+    "source": "NCERT Class 12 Chemistry — Haloalkanes and Haloarenes"
+  },
+  {
+    "id": "cbse12_chem_sol_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which law states that at a constant temperature, the solubility of a gas in a liquid is directly proportional to the partial pressure of the gas present above the surface of the liquid or solution?",
+    "options": [
+      "Raoult's law",
+      "Henry's law",
+      "Dalton's law",
+      "Boyle's law"
+    ],
+    "correctIndex": 1,
+    "hint": "It is mathematically expressed as $p = K_H x$.",
+    "explanation": "Henry's law states that the partial pressure of a gas in vapour phase ($p$) is proportional to the mole fraction of the gas ($x$) in the solution: $p = K_H x$.",
+    "source": "NCERT Class 12 Chemistry — Solutions"
+  },
+  {
+    "id": "cbse12_chem_df_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Why do most transition metal ions exhibit characteristic colours in aqueous solutions?",
+    "options": [
+      "Due to their high melting points",
+      "Due to $d\\text{-}d$ electronic transitions in partially filled $d$-orbitals",
+      "Due to complete absence of unpaired electrons",
+      "Due to nuclear fission"
+    ],
+    "correctIndex": 1,
+    "hint": "When an electron from a lower-energy $d$-orbital is excited to a higher-energy $d$-orbital, the energy of excitation corresponds to the frequency of visible light absorbed.",
+    "explanation": "Most transition metal ions have partially filled $d$-orbitals. Excitation of an electron from a lower-energy $d$-orbital to a higher-energy $d$-orbital ($d\\text{-}d$ transition) absorbs light in the visible region, imparting the complementary colour.",
+    "source": "NCERT Class 12 Chemistry — The d- and f-Block Elements"
+  },
+  {
+    "id": "cbse12_cs_dssn_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which networking device connects multiple devices on a Local Area Network (LAN) and forwards data frames only to the intended destination port using MAC addresses?",
+    "options": [
+      "Hub",
+      "Repeater",
+      "Switch",
+      "Modem"
+    ],
+    "correctIndex": 2,
+    "hint": "Unlike a Hub (which broadcasts to all ports), this intelligent device inspects MAC addresses.",
+    "explanation": "A network Switch is an intelligent device that maintains a MAC address table and forwards incoming data frames only to the specific port connected to the destination device.",
+    "source": "NCERT Class 12 Computer Science — Computer Networks"
+  },
+  {
+    "id": "cbse12_cs_dmsql_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In a relational database table, what is the attribute (or set of attributes) chosen to uniquely identify each tuple (row) in the relation called?",
+    "options": [
+      "Foreign Key",
+      "Primary Key",
+      "Degree",
+      "Cardinality"
+    ],
+    "correctIndex": 1,
+    "hint": "It cannot contain NULL values and must be unique for every row.",
+    "explanation": "Out of one or more candidate keys, the attribute (or combination of attributes) selected by the database designer to uniquely identify each tuple in a relation is called the Primary Key.",
+    "source": "NCERT Class 12 Computer Science — Database Concepts"
+  },
+  {
+    "id": "cbse12_cs_efhp_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In Python exception handling, which block is ALWAYS executed regardless of whether an exception occurred in the `try` block or not?",
+    "options": [
+      "`except`",
+      "`else`",
+      "`finally`",
+      "`raise`"
+    ],
+    "correctIndex": 2,
+    "hint": "It is commonly used for cleanup actions such as closing files or database connections.",
+    "explanation": "The `finally` block in Python always executes after the `try` and `except` blocks finish, whether an exception was raised or not.",
+    "source": "NCERT Class 12 Computer Science — Exception Handling in Python"
+  },
+  {
+    "id": "cbse12_eng_fpp_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In Anees Jung's *Lost Spring*, how does the meaning of 'garbage' differ for the ragpicker children of Seemapuri compared to their parents?",
+    "options": [
+      "For the children it is wrapped in wonder, whereas for the elders it is a means of survival.",
+      "For the children it is a school project, whereas for the elders it is a hobby.",
+      "Both children and elders treat it only as a playground.",
+      "It is used solely as fuel for cooking."
+    ],
+    "correctIndex": 0,
+    "hint": "The children sometimes find a rupee or a ten-rupee note in it, keeping their hope alive.",
+    "explanation": "Anees Jung writes that garbage to the elders of Seemapuri is gold — their daily bread and a roof over their heads — whereas for the children it is 'wrapped in wonder' because they might find a coin or silver note in it.",
+    "source": "NCERT Class 12 English (Flamingo) — Lost Spring"
+  },
+  {
+    "id": "cbse12_eng_rccw_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In CBSE Class 12 English Core writing skills, what is the standard word limit for a formal Notice?",
+    "options": [
+      "$20$ words",
+      "$50$ words",
+      "$120$ words",
+      "$200$ words"
+    ],
+    "correctIndex": 1,
+    "hint": "A notice is a short, formal announcement placed inside a box.",
+    "explanation": "In CBSE Class 12 English Core, a formal Notice must be concise, enclosed in a box, and written within a word limit of $50$ words.",
+    "source": "CBSE Class 12 English Core — Notice Writing"
+  },
+  {
+    "id": "cbse12_eng_vis_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In Jack Finney's *The Third Level*, where does Charley discover the mysterious 'third level'?",
+    "options": [
+      "At Heathrow Airport",
+      "At Grand Central Station in New York",
+      "At Victoria Terminus in Mumbai",
+      "In Galesburg, Illinois"
+    ],
+    "correctIndex": 1,
+    "hint": "The Presidents of the New York Central and New York, New Haven and Hartford railroads swore there were only two levels there.",
+    "explanation": "Charley claims to have wandered onto a 'third level' at Grand Central Station in New York, which transported him back to the year 1894.",
+    "source": "NCERT Class 12 English (Vistas) — The Third Level"
+  },
+  {
+    "id": "cbse12_math_ad_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Find the slope of the tangent to the curve $y = 3x^4 - 4x$ at $x = 4$.",
+    "options": [
+      "$760$",
+      "$764$",
+      "$768$",
+      "$772$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $\\frac{dy}{dx}$ and evaluate it at $x = 4$.",
+    "explanation": "$\\frac{dy}{dx} = 12x^3 - 4$. At $x = 4$, the slope of the tangent is $12(4)^3 - 4 = 12(64) - 4 = 768 - 4 = 764$.",
+    "source": "NCERT Class 12 Mathematics — Application of Derivatives"
+  },
+  {
+    "id": "cbse12_math_ai_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the total area enclosed by the circle $x^2 + y^2 = a^2$ ($a > 0$)?",
+    "options": [
+      "$2\\pi a$",
+      "$\\pi a^2$",
+      "$2\\pi a^2$",
+      "$4\\pi a^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $4\\int_0^a \\sqrt{a^2 - x^2}\\,dx$.",
+    "explanation": "Using symmetry across the four quadrants, Area $= 4\\int_0^a \\sqrt{a^2 - x^2}\\,dx = 4 \\cdot \\frac{\\pi a^2}{4} = \\pi a^2$.",
+    "source": "NCERT Class 12 Mathematics — Application of Integrals"
+  },
+  {
+    "id": "cbse12_math_cd_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Find $\\frac{dy}{dx}$ if $y = e^{2x}$.",
+    "options": [
+      "$e^{2x}$",
+      "$2e^{2x}$",
+      "$\\frac{1}{2}e^{2x}$",
+      "$2xe^{2x-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the chain rule: $\\frac{d}{dx}(e^{kx}) = k e^{kx}$.",
+    "explanation": "By the chain rule, $\\frac{dy}{dx} = e^{2x} \\cdot \\frac{d}{dx}(2x) = 2e^{2x}$.",
+    "source": "NCERT Class 12 Mathematics — Continuity and Differentiability"
+  },
+  {
+    "id": "cbse12_math_det_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Evaluate the determinant $\\begin{vmatrix} 2 & 4 \\\\ -5 & -1 \\end{vmatrix}$.",
+    "options": [
+      "$-22$",
+      "$-18$",
+      "$18$",
+      "$22$"
+    ],
+    "correctIndex": 2,
+    "hint": "For $\\begin{vmatrix} a & b \\\\ c & d \\end{vmatrix}$, the value is $ad - bc$.",
+    "explanation": "$\\begin{vmatrix} 2 & 4 \\\\ -5 & -1 \\end{vmatrix} = (2)(-1) - (4)(-5) = -2 + 20 = 18$.",
+    "source": "NCERT Class 12 Mathematics — Determinants"
+  },
+  {
+    "id": "cbse12_math_de_08",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the integrating factor (IF) of the linear differential equation $\\frac{dy}{dx} + y = e^x$?",
+    "options": [
+      "$e^{-x}$",
+      "$e^x$",
+      "$x$",
+      "$\\ln x$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $\\frac{dy}{dx} + P(x)y = Q(x)$, the integrating factor is $e^{\\int P(x)\\,dx}$.",
+    "explanation": "Comparing with $\\frac{dy}{dx} + P(x)y = Q(x)$, we have $P(x) = 1$. Therefore, $\\text{IF} = e^{\\int 1\\,dx} = e^x$.",
+    "source": "NCERT Class 12 Mathematics — Differential Equations"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_p_edes_03",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which basic logic gate produces a HIGH ($1$) output if and only if *all* of its inputs are HIGH ($1$)?",
+    "options": [
+      "OR gate",
+      "AND gate",
+      "NAND gate",
+      "NOR gate"
+    ],
+    "correctIndex": 1,
+    "hint": "Its Boolean expression for two inputs $A$ and $B$ is $Y = A \\cdot B$.",
+    "explanation": "An AND gate outputs $1$ if and only if all its inputs are $1$; if any input is $0$, the output is $0$.",
+    "source": "NCERT Class 12 Physics, Chapter 14 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_es_03",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A parallel-plate capacitor with air between its plates has capacitance $C = 8\\text{ pF}$. If the separation between the plates is halved and the space is filled with a dielectric of dielectric constant $K = 5$, what is the new capacitance?",
+    "options": [
+      "$20\\text{ pF}$",
+      "$40\\text{ pF}$",
+      "$80\\text{ pF}$",
+      "$160\\text{ pF}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $C' = K\\frac{\\varepsilon_0 A}{d/2} = 2KC$.",
+    "explanation": "Originally $C = \\frac{\\varepsilon_0 A}{d} = 8\\text{ pF}$. When $d \\to d/2$ and a dielectric of constant $K = 5$ is inserted, $C' = \\frac{K\\varepsilon_0 A}{d/2} = 2KC = 2 \\times 5 \\times 8\\text{ pF} = 80\\text{ pF}$.",
+    "source": "NCERT Class 12 Physics, Chapter 2 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_emi_03",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In a series $LCR$ circuit with $L = 2\\text{ H}$, $C = 32\\text{ }\\mu\\text{F}$, and $R = 10\\text{ }\\Omega$, what is the resonant angular frequency $\\omega_r$?",
+    "options": [
+      "$62.5\\text{ rad s}^{-1}$",
+      "$125\\text{ rad s}^{-1}$",
+      "$250\\text{ rad s}^{-1}$",
+      "$500\\text{ rad s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\omega_r = \\frac{1}{\\sqrt{LC}}$.",
+    "explanation": "The resonant angular frequency is $\\omega_r = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{2 \\times 32 \\times 10^{-6}}} = \\frac{1}{\\sqrt{64 \\times 10^{-6}}} = \\frac{1}{8 \\times 10^{-3}} = 125\\text{ rad s}^{-1}$.",
+    "source": "NCERT Class 12 Physics, Chapter 7 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_kin_sb_03",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "[Section B — Numerical Integer Type] A ball is thrown vertically upwards with an initial speed of $20\\text{ m s}^{-1}$ from the ground. Taking $g = 10\\text{ m s}^{-2}$, find the maximum height (in $\\text{m}$) reached by the ball.",
+    "options": [
+      "$10$",
+      "$20$",
+      "$40$",
+      "$80$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $v^2 = u^2 - 2gH$ with $v = 0$ at the highest point.",
+    "explanation": "At maximum height $H$, the vertical velocity becomes $0$. Hence $H = \\frac{u^2}{2g} = \\frac{20^2}{2 \\times 10} = \\frac{400}{20} = 20\\text{ m}$.",
+    "source": "JEE-Main Physics syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_mem_03",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the magnitude of the magnetic field at the centre of a circular coil of radius $R$ having $N$ turns and carrying a steady current $I$?",
+    "options": [
+      "$\\frac{\\mu_0 N I}{2\\pi R}$",
+      "$\\frac{\\mu_0 N I}{2R}$",
+      "$\\frac{\\mu_0 N I}{4R}$",
+      "$\\frac{\\mu_0 I}{2N R}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the Biot–Savart law for a circular loop and multiply by $N$ turns.",
+    "explanation": "From the Biot–Savart law, each turn contributes $\\frac{\\mu_0 I}{2R}$ at the centre, so $N$ closely wound turns produce $B = \\frac{\\mu_0 N I}{2R}$.",
+    "source": "NCERT Class 12 Physics, Chapter 4 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_opt_03",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "A ray of light passes through an equilateral glass prism (refracting angle $A = 60^\\circ$) and undergoes a minimum deviation $\\delta_m = 30^\\circ$. What is the refractive index $\\mu$ of the glass?",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\sqrt{2}$",
+      "$1.5$",
+      "$\\sqrt{3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the prism formula $\\mu = \\frac{\\sin\\left(\\frac{A + \\delta_m}{2}\\right)}{\\sin\\left(\\frac{A}{2}\\right)}$.",
+    "explanation": "Using $\\mu = \\frac{\\sin\\left(\\frac{60^\\circ + 30^\\circ}{2}\\right)}{\\sin\\left(\\frac{60^\\circ}{2}\\right)} = \\frac{\\sin 45^\\circ}{\\sin 30^\\circ} = \\frac{1/\\sqrt{2}}{1/2} = \\sqrt{2}$.",
+    "source": "NCERT Class 12 Physics, Chapter 9 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_ow_03",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Two sound waves of frequencies $256\\text{ Hz}$ and $260\\text{ Hz}$ interfere to produce beats. What is the beat frequency?",
+    "options": [
+      "$2\\text{ Hz}$",
+      "$4\\text{ Hz}$",
+      "$8\\text{ Hz}$",
+      "$258\\text{ Hz}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Beat frequency equals the absolute difference between the two frequencies.",
+    "explanation": "The beat frequency is $\\nu_{\\text{beat}} = |\\nu_1 - \\nu_2| = |256 - 260| = 4\\text{ Hz}$.",
+    "source": "NCERT Class 11 Physics, Chapter 14 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_psl_03",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the excess pressure inside a spherical soap bubble of radius $R$ and surface tension $T$?",
+    "options": [
+      "$\\frac{T}{R}$",
+      "$\\frac{2T}{R}$",
+      "$\\frac{4T}{R}$",
+      "$\\frac{8T}{R}$"
+    ],
+    "correctIndex": 2,
+    "hint": "A soap bubble has two free surfaces (inner and outer), unlike a liquid drop.",
+    "explanation": "Because a soap bubble has two air–liquid interfaces, the excess pressure inside is twice that of a liquid drop of the same radius: $\\Delta P = \\frac{4T}{R}$.",
+    "source": "NCERT Class 11 Physics, Chapter 9 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_wep_03",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A constant force $\\vec{F} = (3\\hat{i} + 4\\hat{j} - 5\\hat{k})\\text{ N}$ displaces a particle by $\\vec{d} = (2\\hat{i} - \\hat{j} + 2\\hat{k})\\text{ m}$. What is the work done by the force?",
+    "options": [
+      "$-8\\text{ J}$",
+      "$8\\text{ J}$",
+      "$12\\text{ J}$",
+      "$-12\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Work done by a constant force is $W = \\vec{F} \\cdot \\vec{d}$.",
+    "explanation": "$W = \\vec{F} \\cdot \\vec{d} = (3)(2) + (4)(-1) + (-5)(2) = 6 - 4 - 10 = -8\\text{ J}$.",
+    "source": "NCERT Class 11 Physics, Chapter 5 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_bhw_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Which bioactive molecule, produced by the fungus *Trichoderma polysporum*, is used as an immunosuppressive agent in organ-transplant patients?",
+    "options": [
+      "Streptokinase",
+      "Cyclosporin A",
+      "Statin",
+      "Penicillin"
+    ],
+    "correctIndex": 1,
+    "hint": "Streptokinase is a 'clot buster' from *Streptococcus*, and statins are from *Monascus purpureus*.",
+    "explanation": "Cyclosporin A, a bioactive molecule produced by the fungus *Trichoderma polysporum*, is used as an immunosuppressive agent in organ-transplant patients.",
+    "source": "NCERT Class 12 Biology, Chapter 8 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_ba_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Why does the Bt toxin protein produced by *Bacillus thuringiensis* not kill the bacterium itself?",
+    "options": [
+      "The bacterium has a thick chitinous cell wall that blocks the toxin",
+      "The toxin exists as an inactive protoxin in the bacterium and is activated only by alkaline gut pH in insects",
+      "The bacterium rapidly degrades the toxin with restriction enzymes",
+      "The toxin binds only to plant chloroplasts"
+    ],
+    "correctIndex": 1,
+    "hint": "The crystal protein requires the alkaline pH of the insect midgut to solubilise and become active.",
+    "explanation": "Bt toxin exists as inactive protoxins in *Bacillus thuringiensis*; once ingested by an insect, the alkaline pH of the gut solubilises the crystals and converts the protoxin into an active toxin.",
+    "source": "NCERT Class 12 Biology, Chapter 10 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_csf_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "During which phase of the eukaryotic cell cycle does DNA synthesis (replication) take place?",
+    "options": [
+      "$\\text{G}_1$ phase",
+      "$\\text{S}$ phase",
+      "$\\text{G}_2$ phase",
+      "$\\text{M}$ phase"
+    ],
+    "correctIndex": 1,
+    "hint": "Its name stands for 'Synthesis' phase.",
+    "explanation": "S or synthesis phase marks the period during which DNA synthesis or replication takes place, doubling the amount of DNA per cell without increasing chromosome number.",
+    "source": "NCERT Class 11 Biology, Chapter 10 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_dlw_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Which animal phylum is characterised by the presence of stinging capsules or nematocysts inside specialised cells called cnidoblasts (cnidocytes)?",
+    "options": [
+      "Porifera",
+      "Coelenterata (Cnidaria)",
+      "Ctenophora",
+      "Platyhelminthes"
+    ],
+    "correctIndex": 1,
+    "hint": "The phylum name itself is derived from cnidoblasts.",
+    "explanation": "Phylum Coelenterata (Cnidaria) derives its name from cnidoblasts or cnidocytes, which contain stinging capsules (nematocysts) used for anchorage, defense, and capture of prey.",
+    "source": "NCERT Class 11 Biology, Chapter 4 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_ee_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "According to Robert May's conservative and scientifically sound global estimate, approximately how many species exist on Earth?",
+    "options": [
+      "$1.5\\text{ million}$",
+      "$7\\text{ million}$",
+      "$20\\text{ million}$",
+      "$50\\text{ million}$"
+    ],
+    "correctIndex": 1,
+    "hint": "NCERT explicitly contrasts this conservative estimate against extreme estimates of $20$ to $50\\text{ million}$.",
+    "explanation": "Robert May's conservative and scientifically sound estimate places the global species diversity at about $7\\text{ million}$.",
+    "source": "NCERT Class 12 Biology, Chapter 13 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_ep_03",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Which segment of a human nephron is lined by simple cuboidal brush border epithelium and reabsorbs nearly $70\\text{–}80\\%$ of electrolytes and water?",
+    "options": [
+      "Bowman's capsule",
+      "Proximal Convoluted Tubule (PCT)",
+      "Distal Convoluted Tubule (DCT)",
+      "Collecting duct"
+    ],
+    "correctIndex": 1,
+    "hint": "Its brush border microvilli greatly increase the surface area for reabsorption.",
+    "explanation": "The Proximal Convoluted Tubule (PCT) is lined by simple cuboidal brush border epithelium that increases surface area for reabsorption; nearly all essential nutrients and $70\\text{–}80\\%$ of electrolytes and water are reabsorbed here.",
+    "source": "NCERT Class 11 Biology, Chapter 16 / NEET-UG syllabus (pattern-based)"
+  }
+]

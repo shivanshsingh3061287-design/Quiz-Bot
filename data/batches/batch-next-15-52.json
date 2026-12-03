@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c12_m_rf_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 40,
+    "question": "Let $A = \\{1, 2, 3\\}$. How many reflexive relations can be defined on the set $A$?",
+    "options": [
+      "$8$",
+      "$16$",
+      "$64$",
+      "$512$"
+    ],
+    "correctIndex": 2,
+    "hint": "All $n$ diagonal pairs $(a, a)$ must be included; each of the remaining $n^2 - n$ pairs can be either included or excluded.",
+    "explanation": "On a set of $n$ elements, a reflexive relation must contain all $n$ pairs $(a, a)$. Each of the remaining $n(n - 1)$ ordered pairs may or may not be included, giving $2^{n(n-1)}$ reflexive relations. For $n = 3$, this is $2^{3 \\times 2} = 2^6 = 64$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c12_m_3d_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What are the direction ratios of the line passing through the points $A(1, 2, 3)$ and $B(4, 6, 3)$?",
+    "options": [
+      "$(5, 8, 6)$",
+      "$(3, 4, 0)$",
+      "$(-3, -4, 6)$",
+      "$(4, 12, 9)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Subtract the coordinates of $A$ from the corresponding coordinates of $B$: $(x_2 - x_1, y_2 - y_1, z_2 - z_1)$.",
+    "explanation": "The direction ratios of the line joining $A(x_1, y_1, z_1)$ and $B(x_2, y_2, z_2)$ are $(x_2 - x_1, y_2 - y_1, z_2 - z_1) = (4 - 1, 6 - 2, 3 - 3) = (3, 4, 0)$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c12_m_vec_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the scalar projection of the vector $\\vec{a} = 2\\hat{i} + 3\\hat{j} + 2\\hat{k}$ on the vector $\\vec{b} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$12$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$.",
+    "explanation": "We have $\\vec{a} \\cdot \\vec{b} = 2(1) + 3(2) + 2(2) = 12$ and $|\\vec{b}| = \\sqrt{1^2 + 2^2 + 2^2} = \\sqrt{9} = 3$. Hence the projection is $\\frac{12}{3} = 4$.",
+    "source": "NCERT Class 12 Mathematics, Chapter 10 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ac_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the average power dissipated over a complete cycle in an AC circuit containing a pure inductor or a pure capacitor?",
+    "options": [
+      "$\\frac{1}{2}V_{\\text{rms}}I_{\\text{rms}}$",
+      "$V_{\\text{rms}}I_{\\text{rms}}$",
+      "$0$",
+      "$\\sqrt{2}V_{\\text{rms}}I_{\\text{rms}}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The phase difference between voltage and current is $\\frac{\\pi}{2}$.",
+    "explanation": "In a purely inductive or purely capacitive AC circuit, the phase difference between voltage and current is $\\phi = \\frac{\\pi}{2}$, so the power factor $\\cos\\phi = 0$ and the average power $P = V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi = 0$.",
+    "source": "NCERT Class 12 Physics, Chapter 7 (pattern-based)"
+  },
+  {
+    "id": "c12_p_at_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Which spectral series of the hydrogen atom lies in the visible region of the electromagnetic spectrum?",
+    "options": [
+      "Lyman series",
+      "Balmer series",
+      "Paschen series",
+      "Brackett series"
+    ],
+    "correctIndex": 1,
+    "hint": "Transitions in this series terminate at $n = 2$.",
+    "explanation": "In the hydrogen emission spectrum, the Balmer series (transitions ending at $n = 2$) lies in the visible region, whereas Lyman is in the ultraviolet and Paschen/Brackett are in the infrared region.",
+    "source": "NCERT Class 12 Physics, Chapter 12 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ce_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Kirchhoff's junction rule (first rule) in electrical networks is a direct consequence of the law of conservation of:",
+    "options": [
+      "Energy",
+      "Electric charge",
+      "Linear momentum",
+      "Angular momentum"
+    ],
+    "correctIndex": 1,
+    "hint": "In steady current flow, charge cannot accumulate at a junction.",
+    "explanation": "Kirchhoff's junction rule states that at any junction, the sum of currents entering equals the sum of currents leaving, which follows from the conservation of electric charge.",
+    "source": "NCERT Class 12 Physics, Chapter 3 (pattern-based)"
+  },
+  {
+    "id": "c12_p_dn_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the de Broglie wavelength $\\lambda$ associated with a particle of mass $m$ moving with speed $v$?",
+    "options": [
+      "$\\lambda = \\frac{mv}{h}$",
+      "$\\lambda = \\frac{h}{mv}$",
+      "$\\lambda = hmv$",
+      "$\\lambda = \\frac{h^2}{mv}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Wavelength is inversely proportional to linear momentum $p = mv$.",
+    "explanation": "According to de Broglie's hypothesis, the wavelength associated with a moving particle of momentum $p = mv$ is $\\lambda = \\frac{h}{p} = \\frac{h}{mv}$.",
+    "source": "NCERT Class 12 Physics, Chapter 11 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ecf_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of electric flux ($\\Phi_E$)?",
+    "options": [
+      "$\\text{N C}^{-1}$",
+      "$\\text{N m C}^{-1}$",
+      "$\\text{N m}^2\\text{ C}^{-1}$",
+      "$\\text{V m}^{-1}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Electric flux is $\\vec{E} \\cdot \\Delta\\vec{S}$, where $\\vec{E}$ is in $\\text{N C}^{-1}$ and area is in $\\text{m}^2$.",
+    "explanation": "Since $\\Phi_E = E \\Delta S \\cos\\theta$, its SI unit is $(\\text{N C}^{-1}) \\times \\text{m}^2 = \\text{N m}^2\\text{ C}^{-1}$ (also equivalent to $\\text{V m}$).",
+    "source": "NCERT Class 12 Physics, Chapter 1 (pattern-based)"
+  },
+  {
+    "id": "c12_p_emi_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of self-inductance ($L$) and mutual inductance ($M$)?",
+    "options": [
+      "Weber ($\\text{Wb}$)",
+      "Tesla ($\\text{T}$)",
+      "Henry ($\\text{H}$)",
+      "Farad ($\\text{F}$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Named after the American physicist Joseph Henry.",
+    "explanation": "The SI unit of both self-inductance and mutual inductance is the henry ($\\text{H}$), where $1\\text{ H} = 1\\text{ Wb A}^{-1}$.",
+    "source": "NCERT Class 12 Physics, Chapter 6 (pattern-based)"
+  },
+  {
+    "id": "c12_p_emw_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Which region of the electromagnetic spectrum is primarily used in radar systems for aircraft navigation?",
+    "options": [
+      "Infrared waves",
+      "Microwaves",
+      "Ultraviolet rays",
+      "X-rays"
+    ],
+    "correctIndex": 1,
+    "hint": "Their short wavelengths make them suitable for radar and microwave ovens.",
+    "explanation": "Microwaves (short-wavelength radio waves) are suitable for radar systems used in aircraft navigation because of their ability to be directed in narrow beams.",
+    "source": "NCERT Class 12 Physics, Chapter 8 (pattern-based)"
+  },
+  {
+    "id": "c12_p_epc_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the electrostatic energy $U$ stored in a capacitor of capacitance $C$ charged to a potential difference $V$?",
+    "options": [
+      "$U = CV$",
+      "$U = \\frac{1}{2}CV^2$",
+      "$U = CV^2$",
+      "$U = \\frac{1}{2}\\frac{C}{V^2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Also equal to $\\frac{Q^2}{2C}$ and $\\frac{1}{2}QV$.",
+    "explanation": "The electrostatic energy stored in a capacitor is $U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$.",
+    "source": "NCERT Class 12 Physics, Chapter 2 (pattern-based)"
+  },
+  {
+    "id": "c12_p_mm_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to Curie's law, how does the magnetic susceptibility ($\\chi$) of a paramagnetic material depend on its absolute temperature $T$?",
+    "options": [
+      "$\\chi \\propto T$",
+      "$\\chi \\propto \\frac{1}{T}$",
+      "$\\chi \\propto T^2$",
+      "$\\chi$ is independent of $T$"
+    ],
+    "correctIndex": 1,
+    "hint": "Thermal agitation opposes alignment of magnetic dipoles at higher temperatures.",
+    "explanation": "Curie's law states that the magnetic susceptibility of a paramagnetic substance is inversely proportional to its absolute temperature: $\\chi = \\frac{C\\mu_0}{T}$ (i.e., $\\chi \\propto \\frac{1}{T}$).",
+    "source": "NCERT Class 12 Physics, Chapter 5 (pattern-based)"
+  },
+  {
+    "id": "c12_p_mcm_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the shape of the path of a charged particle entering a uniform magnetic field $\\vec{B}$ with velocity $\\vec{v}$ perpendicular to $\\vec{B}$?",
+    "options": [
+      "Straight line",
+      "Parabolic",
+      "Circular",
+      "Hyperbolic"
+    ],
+    "correctIndex": 2,
+    "hint": "The magnetic force $q(\\vec{v} \\times \\vec{B})$ always acts perpendicular to $\\vec{v}$ and provides centripetal force.",
+    "explanation": "When $\\vec{v} \\perp \\vec{B}$, the magnetic force has constant magnitude $qvB$ and always acts perpendicular to $\\vec{v}$, providing the centripetal force for uniform circular motion.",
+    "source": "NCERT Class 12 Physics, Chapter 4 (pattern-based)"
+  },
+  {
+    "id": "c12_p_nuc_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the approximate energy equivalent of $1\\text{ atomic mass unit}$ ($1\\text{ u}$) according to Einstein's mass–energy relation?",
+    "options": [
+      "$0.511\\text{ MeV}$",
+      "$13.6\\text{ MeV}$",
+      "$931.5\\text{ MeV}$",
+      "$1836\\text{ MeV}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $E = mc^2$ with $1\\text{ u} \\approx 1.6605 \\times 10^{-27}\\text{ kg}$.",
+    "explanation": "Using $E = \\Delta m c^2$, one atomic mass unit ($1\\text{ u}$) is equivalent to approximately $931.5\\text{ MeV}$ of energy.",
+    "source": "NCERT Class 12 Physics, Chapter 13 (pattern-based)"
+  },
+  {
+    "id": "c12_p_ro_03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "Two thin lenses of powers $+5\\text{ D}$ and $-2\\text{ D}$ are placed in contact coaxially. What is the net power of the combination?",
+    "options": [
+      "$+3\\text{ D}$",
+      "$+7\\text{ D}$",
+      "$-3\\text{ D}$",
+      "$-10\\text{ D}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For thin lenses in contact, $P = P_1 + P_2$.",
+    "explanation": "The net power of thin lenses in contact is the algebraic sum of their individual powers: $P = P_1 + P_2 = +5\\text{ D} + (-2\\text{ D}) = +3\\text{ D}$.",
+    "source": "NCERT Class 12 Physics, Chapter 9 (pattern-based)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_math_li_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the largest integer $x$ that satisfies the linear inequality $5x - 3 < 3x + 1$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Transpose $3x$ to the left and $-3$ to the right.",
+    "explanation": "Solving $5x - 3 < 3x + 1$ gives $2x < 4 \\implies x < 2$. The largest integer strictly less than $2$ is $1$.",
+    "source": "NCERT Class 11 Mathematics — Linear Inequalities"
+  },
+  {
+    "id": "cbse11_math_pc_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In how many distinct ways can all the letters of the word `APPLE` be arranged?",
+    "options": [
+      "$30$",
+      "$60$",
+      "$120$",
+      "$240$"
+    ],
+    "correctIndex": 1,
+    "hint": "Count total letters and divide by $2!$ for the repeated letter `P`.",
+    "explanation": "The word `APPLE` has $5$ letters in total, with `P` repeated $2$ times. The number of distinct permutations is $\\frac{5!}{2!} = \\frac{120}{2} = 60$.",
+    "source": "NCERT Class 11 Mathematics — Permutations and Combinations"
+  },
+  {
+    "id": "cbse11_math_prob_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If $A$ and $B$ are mutually exclusive events with $P(A) = 0.35$ and $P(B) = 0.45$, what is $P(A \\cup B)$?",
+    "options": [
+      "$0.10$",
+      "$0.64$",
+      "$0.80$",
+      "$0.90$"
+    ],
+    "correctIndex": 2,
+    "hint": "For mutually exclusive events, $P(A \\cap B) = 0$.",
+    "explanation": "Since $A$ and $B$ are mutually exclusive, $P(A \\cup B) = P(A) + P(B) = 0.35 + 0.45 = 0.80$.",
+    "source": "NCERT Class 11 Mathematics — Probability"
+  },
+  {
+    "id": "cbse11_math_rf_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "If set $A$ has $3$ elements and set $B$ has $4$ elements, how many total relations can be defined from $A$ to $B$?",
+    "options": [
+      "$12$",
+      "$2^7$",
+      "$2^{12}$",
+      "$3^4$"
+    ],
+    "correctIndex": 2,
+    "hint": "A relation from $A$ to $B$ is any subset of $A \\times B$.",
+    "explanation": "The number of elements in $A \\times B$ is $n(A) \\times n(B) = 3 \\times 4 = 12$. Hence, the total number of subsets (relations from $A$ to $B$) is $2^{12}$.",
+    "source": "NCERT Class 11 Mathematics — Relations and Functions"
+  },
+  {
+    "id": "cbse11_math_ss_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the geometric mean (GM) of the two positive numbers $4$ and $16$?",
+    "options": [
+      "$6$",
+      "$8$",
+      "$10$",
+      "$12$"
+    ],
+    "correctIndex": 1,
+    "hint": "The geometric mean of $a$ and $b$ is $\\sqrt{ab}$.",
+    "explanation": "The geometric mean of $4$ and $16$ is $\\sqrt{4 \\times 16} = \\sqrt{64} = 8$.",
+    "source": "NCERT Class 11 Mathematics — Sequences and Series"
+  },
+  {
+    "id": "cbse11_math_sets_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If $A = \\{1, 2, 3, 4\\}$ and $B = \\{3, 4, 5, 6\\}$, what is the set $A - B$?",
+    "options": [
+      "$\\{1, 2\\}$",
+      "$\\{3, 4\\}$",
+      "$\\{5, 6\\}$",
+      "$\\{1, 2, 5, 6\\}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$A - B$ consists of elements that belong to $A$ but not to $B$.",
+    "explanation": "Removing the common elements $3$ and $4$ from $A$ gives $A - B = \\{1, 2\\}$.",
+    "source": "NCERT Class 11 Mathematics — Sets"
+  },
+  {
+    "id": "cbse11_math_stat_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "If the variance of a dataset is $25$, what is its standard deviation?",
+    "options": [
+      "$5$",
+      "$12.5$",
+      "$25$",
+      "$625$"
+    ],
+    "correctIndex": 0,
+    "hint": "Standard deviation is the positive square root of variance.",
+    "explanation": "Standard deviation $\\sigma = \\sqrt{\\text{Variance}} = \\sqrt{25} = 5$.",
+    "source": "NCERT Class 11 Mathematics — Statistics"
+  },
+  {
+    "id": "cbse11_math_sl_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "What is the slope of a line perpendicular to the line $2x - 3y + 5 = 0$?",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$-\\frac{2}{3}$",
+      "$-\\frac{3}{2}$",
+      "$\\frac{3}{2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "For two perpendicular non-vertical lines, $m_1 m_2 = -1$.",
+    "explanation": "Rewriting $2x - 3y + 5 = 0$ as $y = \\frac{2}{3}x + \\frac{5}{3}$ gives slope $m_1 = \\frac{2}{3}$. The perpendicular line has slope $m_2 = -\\frac{1}{m_1} = -\\frac{3}{2}$.",
+    "source": "NCERT Class 11 Mathematics — Straight Lines"
+  },
+  {
+    "id": "cbse11_math_tf_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the degree measure corresponding to $\\frac{5\\pi}{6}$ radians?",
+    "options": [
+      "$120^\\circ$",
+      "$135^\\circ$",
+      "$150^\\circ$",
+      "$210^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Multiply radians by $\\frac{180^\\circ}{\\pi}$.",
+    "explanation": "$\\frac{5\\pi}{6} \\times \\frac{180^\\circ}{\\pi} = 5 \\times 30^\\circ = 150^\\circ$.",
+    "source": "NCERT Class 11 Mathematics — Trigonometric Functions"
+  },
+  {
+    "id": "cbse11_phy_grav_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "What is the approximate escape speed of a body from the surface of the Earth?",
+    "options": [
+      "$7.9\\text{ km s}^{-1}$",
+      "$9.8\\text{ km s}^{-1}$",
+      "$11.2\\text{ km s}^{-1}$",
+      "$16.7\\text{ km s}^{-1}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $v_e = \\sqrt{2gR}$ with $g \\approx 9.8\\text{ m s}^{-2}$ and $R \\approx 6.4 \\times 10^6\\text{ m}$.",
+    "explanation": "The escape speed from Earth's surface is $v_e = \\sqrt{2gR} \\approx 11.2\\text{ km s}^{-1}$ (whereas $7.9\\text{ km s}^{-1}$ is the low-Earth orbital speed).",
+    "source": "NCERT Class 11 Physics — Gravitation"
+  },
+  {
+    "id": "cbse11_phy_kt_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "What is the total internal energy of $1\\text{ mole}$ of a monoatomic ideal gas at absolute temperature $T$?",
+    "options": [
+      "$\\frac{1}{2}RT$",
+      "$\\frac{3}{2}RT$",
+      "$\\frac{5}{2}RT$",
+      "$3RT$"
+    ],
+    "correctIndex": 1,
+    "hint": "A monoatomic gas molecule has $3$ translational degrees of freedom.",
+    "explanation": "By the law of equipartition of energy, each degree of freedom contributes $\\frac{1}{2}RT$ per mole. Since a monoatomic gas has $3$ translational degrees of freedom, its internal energy per mole is $\\frac{3}{2}RT$.",
+    "source": "NCERT Class 11 Physics — Kinetic Theory"
+  },
+  {
+    "id": "cbse11_phy_lom_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 45,
+    "question": "A bullet of mass $0.04\\text{ kg}$ moving with a speed of $90\\text{ m s}^{-1}$ enters a heavy wooden block and stops after penetrating a distance of $60\\text{ cm}$. What is the average resistive force exerted by the block on the bullet?",
+    "options": [
+      "$135\\text{ N}$",
+      "$270\\text{ N}$",
+      "$540\\text{ N}$",
+      "$90\\text{ N}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the retardation using $v^2 = u^2 + 2as$, then multiply by mass.",
+    "explanation": "Given $u = 90\\text{ m s}^{-1}$, $v = 0$, $s = 0.60\\text{ m}$. Retardation magnitude is $|a| = \\frac{u^2}{2s} = \\frac{8100}{1.2} = 6750\\text{ m s}^{-2}$. Average resistive force $F = m|a| = 0.04 \\times 6750 = 270\\text{ N}$.",
+    "source": "NCERT Class 11 Physics — Laws of Motion"
+  },
+  {
+    "id": "cbse11_phy_mpf_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Which physical law forms the working principle of a hydraulic lift?",
+    "options": [
+      "Archimedes' principle",
+      "Pascal's law",
+      "Bernoulli's principle",
+      "Torricelli's theorem"
+    ],
+    "correctIndex": 1,
+    "hint": "Pressure applied to an enclosed fluid is transmitted undiminished to every portion of the fluid.",
+    "explanation": "A hydraulic lift works on Pascal's law, which states that an external pressure applied to an enclosed incompressible fluid is transmitted equally in all directions.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  },
+  {
+    "id": "cbse11_phy_mps_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Within the elastic limit, what is the ratio of tensile (or compressive) stress to longitudinal strain called?",
+    "options": [
+      "Shear modulus",
+      "Bulk modulus",
+      "Young's modulus",
+      "Poisson's ratio"
+    ],
+    "correctIndex": 2,
+    "hint": "It measures the resistance of a solid wire or rod to stretching or compression.",
+    "explanation": "Within the proportional/elastic limit, Young's modulus ($Y$) is defined as the ratio of longitudinal stress to longitudinal strain.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Solids"
+  },
+  {
+    "id": "cbse11_phy_mp_05",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "Neglecting air resistance, at what angle of projection with the horizontal does a projectile achieve maximum horizontal range for a given launch speed?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Horizontal range is $R = \\frac{u^2 \\sin 2\\theta}{g}$.",
+    "explanation": "Since $R = \\frac{u^2 \\sin 2\\theta}{g}$ is maximum when $\\sin 2\\theta = 1$, we have $2\\theta = 90^\\circ \\implies \\theta = 45^\\circ$.",
+    "source": "NCERT Class 11 Physics — Motion in a Plane"
+  }
+]

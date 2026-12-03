@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10_math_cg_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the distance of the point $P(3, 4)$ from the origin $O(0, 0)$?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$7$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the distance from origin formula $\\sqrt{x^2 + y^2}$.",
+    "explanation": "Distance $OP = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = \\sqrt{25} = 5$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 7 (Coordinate Geometry)"
+  },
+  {
+    "id": "cbse10_math_trig_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Introduction to Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the value of $\\sin 30^\\circ + \\cos 60^\\circ$?",
+    "options": [
+      "$0$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\sqrt{3}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Both $\\sin 30^\\circ$ and $\\cos 60^\\circ$ equal $\\frac{1}{2}$.",
+    "explanation": "$\\sin 30^\\circ + \\cos 60^\\circ = \\frac{1}{2} + \\frac{1}{2} = 1$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 8 (Introduction to Trigonometry)"
+  },
+  {
+    "id": "cbse10_math_ple_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Pair of Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "If the pair of linear equations $2x + 3y = 5$ and $4x + ky = 10$ represents coincident lines (infinitely many solutions), what is the value of $k$?",
+    "options": [
+      "$3$",
+      "$5$",
+      "$6$",
+      "$12$"
+    ],
+    "correctIndex": 2,
+    "hint": "For coincident lines, $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$.",
+    "explanation": "For coincident lines, $\\frac{2}{4} = \\frac{3}{k} = \\frac{5}{10} \\implies \\frac{1}{2} = \\frac{3}{k} \\implies k = 6$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 3 (Pair of Linear Equations in Two Variables)"
+  },
+  {
+    "id": "cbse10_math_poly_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the product of the zeroes of the quadratic polynomial $p(x) = x^2 - 5x + 6$?",
+    "options": [
+      "$-5$",
+      "$5$",
+      "$-6$",
+      "$6$"
+    ],
+    "correctIndex": 3,
+    "hint": "For $ax^2 + bx + c$, the product of zeroes is $\\frac{c}{a}$.",
+    "explanation": "With $a = 1$ and $c = 6$, the product of zeroes is $\\frac{c}{a} = \\frac{6}{1} = 6$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 2 (Polynomials)"
+  },
+  {
+    "id": "cbse10_math_prob_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the probability of an impossible event (an event that cannot occur)?",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$0.5$",
+      "$1$"
+    ],
+    "correctIndex": 1,
+    "hint": "The probability of a sure (certain) event is $1$, whereas an impossible event has $0$ favourable outcomes.",
+    "explanation": "The probability of an impossible event is always $0$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 14 (Probability)"
+  },
+  {
+    "id": "cbse10_math_qe_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What are the roots of the quadratic equation $x^2 - 9 = 0$?",
+    "options": [
+      "$3$ only",
+      "$-3$ only",
+      "$3$ and $-3$",
+      "$9$ and $-9$"
+    ],
+    "correctIndex": 2,
+    "hint": "Factorise as $(x - 3)(x + 3) = 0$.",
+    "explanation": "$x^2 - 9 = (x - 3)(x + 3) = 0$ gives the two real roots $x = 3$ and $x = -3$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 4 (Quadratic Equations)"
+  },
+  {
+    "id": "cbse10_math_rn_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the HCF of any two distinct prime numbers $p$ and $q$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$p$",
+      "$pq$"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinct prime numbers have no common prime factors other than $1$.",
+    "explanation": "Two distinct prime numbers are co-prime, so their Highest Common Factor (HCF) is $1$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 1 (Real Numbers)"
+  },
+  {
+    "id": "cbse10_math_aot_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "A ladder $10\\text{ m}$ long leans against a vertical wall, making an angle of $30^\\circ$ with the horizontal ground. At what height above the ground does the top of the ladder touch the wall?",
+    "options": [
+      "$5\\text{ m}$",
+      "$5\\sqrt{2}\\text{ m}$",
+      "$5\\sqrt{3}\\text{ m}$",
+      "$10\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\sin 30^\\circ = \\frac{\\text{Height}}{\\text{Length of ladder}}$.",
+    "explanation": "Height $= 10\\sin 30^\\circ = 10 \\times \\frac{1}{2} = 5\\text{ m}$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 9 (Some Applications of Trigonometry)"
+  },
+  {
+    "id": "cbse10_math_stat_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "In a grouped frequency distribution, what is the class interval having the maximum frequency called?",
+    "options": [
+      "Median class",
+      "Modal class",
+      "Mean class",
+      "Cumulative class"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the class inside which the mode is located.",
+    "explanation": "In a grouped frequency distribution, the class with the maximum frequency is called the **modal class**.",
+    "source": "NCERT Class 10 Mathematics, Ch. 13 (Statistics)"
+  },
+  {
+    "id": "cbse10_math_sav_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "What is the total surface area (TSA) of a solid hemisphere of radius $r$?",
+    "options": [
+      "$2\\pi r^2$",
+      "$3\\pi r^2$",
+      "$4\\pi r^2$",
+      "$\\frac{2}{3}\\pi r^3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add the curved surface area ($2\\pi r^2$) and the area of the flat circular base ($\\pi r^2$).",
+    "explanation": "A solid hemisphere has a curved surface area of $2\\pi r^2$ plus a flat circular face of area $\\pi r^2$, giving $\\text{TSA} = 3\\pi r^2$.",
+    "source": "NCERT Class 10 Mathematics, Ch. 12 (Surface Areas and Volumes)"
+  },
+  {
+    "id": "cbse10_math_tri_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "According to the Basic Proportionality Theorem (Thales' Theorem), if a line is drawn parallel to one side of a triangle to intersect the other two sides in distinct points, then the other two sides are:",
+    "options": [
+      "Bisected at those points",
+      "Divided in the same ratio",
+      "Equal in length",
+      "Perpendicular to each other"
+    ],
+    "correctIndex": 1,
+    "hint": "In $\\triangle ABC$, if $DE \\parallel BC$, then $\\frac{AD}{DB} = \\frac{AE}{EC}$.",
+    "explanation": "The Basic Proportionality Theorem states that a line parallel to one side of a triangle intersecting the other two sides divides those two sides in the same ratio.",
+    "source": "NCERT Class 10 Mathematics, Ch. 6 (Triangles)"
+  },
+  {
+    "id": "cbse10_sci_cre_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 25,
+    "question": "Why should a magnesium ribbon be cleaned with sandpaper before burning it in air?",
+    "options": [
+      "To make it heavier",
+      "To remove the protective layer of magnesium oxide from its surface",
+      "To coat it with carbon powder",
+      "To cool the ribbon down"
+    ],
+    "correctIndex": 1,
+    "hint": "Magnesium reacts slowly with oxygen in air at room temperature to form an oxide coating.",
+    "explanation": "Cleaning the magnesium ribbon with sandpaper removes the dull layer of magnesium oxide formed on its surface so that it burns readily with a dazzling white flame.",
+    "source": "NCERT Class 10 Science, Ch. 1 (Chemical Reactions and Equations)"
+  },
+  {
+    "id": "cbse10_sci_light_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "Which type of mirror is preferred as a rear-view (wing) mirror in vehicles because it always forms an erect, diminished image and provides a wider field of view?",
+    "options": [
+      "Concave mirror",
+      "Convex mirror",
+      "Plane mirror",
+      "Parabolic concave mirror"
+    ],
+    "correctIndex": 1,
+    "hint": "This curved mirror curves outward, allowing drivers to view a much larger area behind them.",
+    "explanation": "A **convex mirror** is used as a rear-view mirror in vehicles because it always gives an erect, diminished image and has a wider field of view as it is curved outwards.",
+    "source": "NCERT Class 10 Science, Ch. 9 (Light — Reflection and Refraction)"
+  },
+  {
+    "id": "cbse10_sst_ds_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "In health and nutrition indicators, what does **BMI** stand for?",
+    "options": [
+      "Basic Medical Index",
+      "Body Mass Index",
+      "Balanced Meal Indicator",
+      "Basal Metabolic Index"
+    ],
+    "correctIndex": 1,
+    "hint": "It is calculated by dividing a person's weight in kilograms by the square of their height in metres.",
+    "explanation": "BMI stands for **Body Mass Index**, calculated as $\\frac{\\text{Weight (kg)}}{(\\text{Height (m)})^2}$ to assess whether an adult is undernourished or overweight.",
+    "source": "NCERT Class 10 Economics (Understanding Economic Development), Ch. 1 (Development)"
+  },
+  {
+    "id": "cbse10_sst_fwr_13",
+    "exam": "CBSE-10",
+    "classLevel": 10,
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 20,
+    "question": "In which year was **Project Tiger**, one of the world's most well-known wildlife conservation campaigns, launched in India?",
+    "options": [
+      "$1965$",
+      "$1973$",
+      "$1982$",
+      "$1991$"
+    ],
+    "correctIndex": 1,
+    "hint": "It was launched one year after the Wildlife (Protection) Act of 1972.",
+    "explanation": "**Project Tiger** was launched in **1973** to protect the dwindling tiger population in India and preserve their natural habitats.",
+    "source": "NCERT Class 10 Geography (Contemporary India-II), Ch. 2 (Forest and Wildlife Resources)"
+  }
+]

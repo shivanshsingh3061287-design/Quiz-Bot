@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_phy_emw_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which electromagnetic waves are commonly used in radar systems for aircraft navigation and speed guns?",
+    "options": [
+      "Infrared waves",
+      "Microwaves",
+      "Ultraviolet rays",
+      "Gamma rays"
+    ],
+    "correctIndex": 1,
+    "hint": "These waves have short wavelengths suitable for directional beams and minimal atmospheric scattering.",
+    "explanation": "Microwaves have short wavelengths (millimetres to centimetres), making them ideal for radar systems used in aircraft navigation and speed detection.",
+    "source": "NCERT Class 12 Physics, Ch. 8 (Electromagnetic Waves)"
+  },
+  {
+    "id": "cbse12_phy_epc_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 60,
+    "question": "A parallel plate capacitor with air between its plates has a capacitance of $8\\text{ pF}$. What will be its capacitance if the distance between the plates is halved and the space is filled with a dielectric of dielectric constant $K = 6$?",
+    "options": [
+      "$24\\text{ pF}$",
+      "$48\\text{ pF}$",
+      "$96\\text{ pF}$",
+      "$12\\text{ pF}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $C' = \\frac{K\\varepsilon_0 A}{d'}$ where $d' = d/2$.",
+    "explanation": "Initially, $C = \\frac{\\varepsilon_0 A}{d} = 8\\text{ pF}$. With $d' = d/2$ and dielectric constant $K = 6$, $C' = \\frac{K\\varepsilon_0 A}{d/2} = 2KC = 2 \\times 6 \\times 8 = 96\\text{ pF}$.",
+    "source": "NCERT Class 12 Physics, Ch. 2 (Electrostatic Potential and Capacitance)"
+  },
+  {
+    "id": "cbse12_phy_mm_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which type of magnetic material has a small, negative magnetic susceptibility ($\\chi < 0$) and is feebly repelled by a magnet?",
+    "options": [
+      "Paramagnetic",
+      "Ferromagnetic",
+      "Diamagnetic",
+      "Ferrimagnetic"
+    ],
+    "correctIndex": 2,
+    "hint": "These materials tend to move from stronger to weaker parts of a non-uniform magnetic field.",
+    "explanation": "Diamagnetic substances have a small negative magnetic susceptibility ($-1 \\le \\chi < 0$) and are weakly repelled by an external magnetic field.",
+    "source": "NCERT Class 12 Physics, Ch. 5 (Magnetism and Matter)"
+  },
+  {
+    "id": "cbse12_phy_mcm_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "A particle of charge $q$ enters a uniform magnetic field $\\vec{B}$ with velocity $\\vec{v}$ perpendicular to $\\vec{B}$. What is the work done by the magnetic force on the particle?",
+    "options": [
+      "$q v B$",
+      "$\\frac{1}{2} m v^2$",
+      "Zero",
+      "$\\frac{qB}{v}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Look at the direction of the magnetic Lorentz force $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ relative to $\\vec{v}$.",
+    "explanation": "The magnetic force $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ is always perpendicular to the velocity $\\vec{v}$ (and hence to the instantaneous displacement). Therefore, the work done by the magnetic force is zero.",
+    "source": "NCERT Class 12 Physics, Ch. 4 (Moving Charges and Magnetism)"
+  },
+  {
+    "id": "cbse12_phy_nuc_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "What is the ratio of the nuclear radii of two nuclei having mass numbers $27$ and $64$?",
+    "options": [
+      "$27 : 64$",
+      "$3 : 4$",
+      "$9 : 16$",
+      "$4 : 3$"
+    ],
+    "correctIndex": 1,
+    "hint": "Nuclear radius $R$ is related to mass number $A$ by $R = R_0 A^{1/3}$.",
+    "explanation": "Since $R \\propto A^{1/3}$, the ratio of their radii is $\\frac{R_1}{R_2} = \\left(\\frac{27}{64}\\right)^{1/3} = \\frac{3}{4}$, or $3 : 4$.",
+    "source": "NCERT Class 12 Physics, Ch. 13 (Nuclei)"
+  },
+  {
+    "id": "cbse12_phy_ro_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "A convex lens of focal length $25\\text{ cm}$ is placed in contact with a concave lens of focal length $50\\text{ cm}$. What is the power of the combination?",
+    "options": [
+      "$+6\\text{ D}$",
+      "$+2\\text{ D}$",
+      "$-2\\text{ D}$",
+      "$+1\\text{ D}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert focal lengths to metres first, then add $P = P_1 + P_2$.",
+    "explanation": "For the convex lens, $f_1 = +0.25\\text{ m} \\implies P_1 = \\frac{1}{0.25} = +4\\text{ D}$. For the concave lens, $f_2 = -0.50\\text{ m} \\implies P_2 = \\frac{1}{-0.50} = -2\\text{ D}$. Total power $P = 4 - 2 = +2\\text{ D}$.",
+    "source": "NCERT Class 12 Physics, Ch. 9 (Ray Optics and Optical Instruments)"
+  },
+  {
+    "id": "cbse12_phy_semi_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "In a $p$-$n$ junction diode under forward bias, how does the width of the depletion region change?",
+    "options": [
+      "It increases",
+      "It decreases",
+      "It remains unchanged",
+      "It becomes infinite"
+    ],
+    "correctIndex": 1,
+    "hint": "Forward bias opposes the built-in barrier potential across the junction.",
+    "explanation": "Under forward bias, the applied voltage opposes the built-in barrier potential, reducing the effective potential barrier and causing the depletion layer width to decrease.",
+    "source": "NCERT Class 12 Physics, Ch. 14 (Semiconductor Electronics)"
+  },
+  {
+    "id": "cbse12_phy_wo_09",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "In Young's double-slit experiment, if the distance between the slits and the screen is doubled and the separation between the two slits is halved, the fringe width becomes:",
+    "options": [
+      "Half",
+      "Double",
+      "Four times",
+      "Unchanged"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the fringe width formula $\\beta = \\frac{\\lambda D}{d}$.",
+    "explanation": "Fringe width is $\\beta = \\frac{\\lambda D}{d}$. When $D' = 2D$ and $d' = d/2$, the new fringe width is $\\beta' = \\frac{\\lambda (2D)}{d/2} = 4\\frac{\\lambda D}{d} = 4\\beta$.",
+    "source": "NCERT Class 12 Physics, Ch. 10 (Wave Optics)"
+  },
+  {
+    "id": "cbse9_exp_am_09",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the molecular mass of water ($\\text{H}_2\\text{O}$)? (Atomic masses: $\\text{H} = 1\\text{ u}$, $\\text{O} = 16\\text{ u}$)",
+    "options": [
+      "$17\\text{ u}$",
+      "$18\\text{ u}$",
+      "$20\\text{ u}$",
+      "$16\\text{ u}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add the atomic masses of two hydrogen atoms and one oxygen atom.",
+    "explanation": "Molecular mass of $\\text{H}_2\\text{O} = 2 \\times 1\\text{ u} + 1 \\times 16\\text{ u} = 18\\text{ u}$.",
+    "source": "NCERT Class 9 Science, Ch. 3 (Atoms and Molecules)"
+  },
+  {
+    "id": "cbse9_exp_flm_09",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which law of motion explains why passengers tend to fall backward when a stationary bus suddenly starts moving forward?",
+    "options": [
+      "Newton's First Law of Motion",
+      "Newton's Second Law of Motion",
+      "Newton's Third Law of Motion",
+      "Universal Law of Gravitation"
+    ],
+    "correctIndex": 0,
+    "hint": "The upper body resists a change in its state of rest.",
+    "explanation": "Due to inertia of rest (Newton's First Law of Motion), the lower part of the passenger's body moves with the bus while the upper part tends to remain at rest, causing them to fall backward.",
+    "source": "NCERT Class 9 Science, Ch. 8 (Force and Laws of Motion)"
+  },
+  {
+    "id": "cbse9_exp_fwsm_09",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "A porter lifts a luggage of $15\\text{ kg}$ from the ground and puts it on his head $1.5\\text{ m}$ above the ground. What is the work done by him on the luggage? (Take $g = 10\\text{ m/s}^2$)",
+    "options": [
+      "$150\\text{ J}$",
+      "$225\\text{ J}$",
+      "$22.5\\text{ J}$",
+      "$100\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $W = F \\times s = m g h$.",
+    "explanation": "Work done against gravity is $W = mgh = 15 \\times 10 \\times 1.5 = 225\\text{ J}$.",
+    "source": "NCERT Class 9 Science, Ch. 10 (Work and Energy)"
+  },
+  {
+    "id": "cbse9_exp_grav_09",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "If the mass of an object on Earth is $60\\text{ kg}$, what is its mass on the Moon?",
+    "options": [
+      "$10\\text{ kg}$",
+      "$60\\text{ kg}$",
+      "$360\\text{ kg}$",
+      "$0\\text{ kg}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish between mass (amount of matter) and weight (gravitational force).",
+    "explanation": "Mass is a measure of inertia and remains constant everywhere in the universe. Only weight changes on the Moon (to $\\frac{1}{6}$th of Earth's weight), so the mass remains $60\\text{ kg}$.",
+    "source": "NCERT Class 9 Science, Ch. 9 (Gravitation)"
+  },
+  {
+    "id": "cbse9_exp_ifr_09",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which of the following is a micronutrient required by plants in very small quantities?",
+    "options": [
+      "Nitrogen",
+      "Phosphorus",
+      "Zinc",
+      "Potassium"
+    ],
+    "correctIndex": 2,
+    "hint": "N, P, and K are primary macronutrients.",
+    "explanation": "Nitrogen, phosphorus, and potassium are macronutrients needed in large amounts, whereas zinc (along with iron, manganese, boron, copper, molybdenum, and chlorine) is a micronutrient.",
+    "source": "NCERT Class 9 Science, Ch. 12 (Improvement in Food Resources)"
+  },
+  {
+    "id": "cbse9_exp_mpn_09",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which process involves the direct change of a solid into a gas without passing through the liquid state?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Sublimation",
+      "Fusion"
+    ],
+    "correctIndex": 2,
+    "hint": "Camphor and ammonium chloride undergo this phase transition upon heating.",
+    "explanation": "Sublimation is the direct change of state from solid to gas without turning into a liquid.",
+    "source": "NCERT Class 9 Science, Ch. 1 (Matter in Our Surroundings)"
+  },
+  {
+    "id": "cbse9_exp_mot_09",
+    "exam": "CBSE-9",
+    "classLevel": 9,
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What physical quantity does the slope of a velocity-time graph represent?",
+    "options": [
+      "Displacement",
+      "Speed",
+      "Acceleration",
+      "Distance"
+    ],
+    "correctIndex": 2,
+    "hint": "Slope is $\\frac{\\Delta v}{\\Delta t}$.",
+    "explanation": "The slope of a velocity-time graph is $\\frac{\\text{change in velocity}}{\\text{time taken}}$, which equals acceleration.",
+    "source": "NCERT Class 9 Science, Ch. 7 (Motion)"
+  }
+]

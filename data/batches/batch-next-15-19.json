@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_qa_tsd_01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "A car covers a distance of $240\\text{ km}$ in $4\\text{ hours}$. At what constant speed must it travel to cover the same distance in $3\\text{ hours}$?",
+    "options": [
+      "$60\\text{ km/h}$",
+      "$75\\text{ km/h}$",
+      "$80\\text{ km/h}$",
+      "$90\\text{ km/h}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}}$.",
+    "explanation": "Required speed $= \\frac{240\\text{ km}}{3\\text{ h}} = 80\\text{ km/h}$.",
+    "source": "SSC CGL Quantitative Aptitude (pattern-based)"
+  },
+  {
+    "id": "ssc_qa_th_01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "If $\\sin\\theta = \\frac{3}{5}$ where $0^\\circ < \\theta < 90^\\circ$, what is the value of $\\tan\\theta$?",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{5}{4}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\cos\\theta = \\sqrt{1 - \\sin^2\\theta}$ (a $3$-$4$-$5$ right triangle) and $\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}$.",
+    "explanation": "For a $3$-$4$-$5$ right triangle with opposite $= 3$ and hypotenuse $= 5$, adjacent $= \\sqrt{5^2 - 3^2} = 4$. Therefore, $\\tan\\theta = \\frac{3}{4}$.",
+    "source": "SSC CGL Quantitative Aptitude (pattern-based)"
+  },
+  {
+    "id": "upsc_csat_clr_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following statements:\n1. All successful leaders listen carefully to feedback.\n2. Priya is a successful leader.\n\nWhich of the following conclusions is logically valid?",
+    "options": [
+      "Priya listens carefully to feedback.",
+      "Everyone who listens carefully to feedback is a successful leader.",
+      "Priya never makes any mistakes.",
+      "Only Priya is a successful leader."
+    ],
+    "correctIndex": 0,
+    "hint": "Apply basic deductive reasoning (Modus Ponens / universal instantiation).",
+    "explanation": "Since all members of the set 'successful leaders' possess the property 'listens carefully to feedback', and Priya belongs to 'successful leaders', it logically follows that Priya listens carefully to feedback. The converse ('everyone who listens...') is not necessarily true.",
+    "source": "UPSC CSAT Paper II (pattern-based)"
+  },
+  {
+    "id": "upsc_gs_amac_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which Indus Valley (Harappan) Civilisation site in Gujarat is famous for its ancient brick-built dockyard?",
+    "options": [
+      "Mohenjo-daro",
+      "Kalibangan",
+      "Lothal",
+      "Rakhigarhi"
+    ],
+    "correctIndex": 2,
+    "hint": "This site was located near a tributary of the Sabarmati river close to the Gulf of Khambhat.",
+    "explanation": "Lothal (in present-day Gujarat) is renowned for its large rectangular brick-built dockyard, bead-making factories, and evidence of maritime trade.",
+    "source": "UPSC Prelims GS Paper I (pattern-based)"
+  },
+  {
+    "id": "upsc_gs_ce_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which international institution publishes the flagship 'World Economic Outlook' (WEO) report?",
+    "options": [
+      "World Bank",
+      "International Monetary Fund (IMF)",
+      "World Trade Organization (WTO)",
+      "United Nations Development Programme (UNDP)"
+    ],
+    "correctIndex": 1,
+    "hint": "This Washington-based Bretton Woods institution monitors global macroeconomic stability and balance of payments.",
+    "explanation": "The World Economic Outlook (WEO) is published twice a year (with interim updates) by the International Monetary Fund (IMF).",
+    "source": "UPSC Prelims GS Paper I (pattern-based)"
+  },
+  {
+    "id": "upsc_gs_iesd_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In Indian government budgeting, how is 'Fiscal Deficit' defined?",
+    "options": [
+      "Total revenue receipts minus total revenue expenditure",
+      "Total expenditure minus total receipts excluding borrowings",
+      "Primary deficit minus interest payments",
+      "Total exports minus total imports"
+    ],
+    "correctIndex": 1,
+    "hint": "It represents the total borrowing requirement of the government from all sources.",
+    "explanation": "Fiscal Deficit = Total Expenditure − (Revenue Receipts + Non-debt Creating Capital Receipts), i.e., total expenditure minus total receipts excluding borrowings. It indicates the government's total borrowing requirements.",
+    "source": "UPSC Prelims GS Paper I (pattern-based)"
+  },
+  {
+    "id": "upsc_gs_st_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In CRISPR-Cas9 gene-editing technology, what is the primary function of the Cas9 protein?",
+    "options": [
+      "It transports edited DNA across cell membranes using viral capsids",
+      "It acts as molecular scissors (an endonuclease) to cut DNA at a specific target sequence guided by RNA",
+      "It translates mRNA into polypeptides in the cytoplasm",
+      "It randomly mutates all genes in the mitochondrial genome"
+    ],
+    "correctIndex": 1,
+    "hint": "Guide RNA directs Cas9 to a matching DNA sequence, where Cas9 makes a double-stranded break.",
+    "explanation": "In CRISPR-Cas9, a guide RNA (gRNA) locates the target DNA sequence, and the Cas9 enzyme acts as molecular scissors (an RNA-guided endonuclease) to cleave the DNA at that exact site.",
+    "source": "UPSC Prelims GS Paper I (pattern-based)"
+  },
+  {
+    "id": "c10_eng_drs_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Fill in the blank with the correct determiner: \"There is ______ milk left in the jug, so we can still make one cup of tea.\"",
+    "options": [
+      "a few",
+      "a little",
+      "many",
+      "few"
+    ],
+    "correctIndex": 1,
+    "hint": "'Milk' is an uncountable noun, and the context indicates a small but sufficient positive amount.",
+    "explanation": "'A little' is used with uncountable nouns to mean a small, sufficient quantity. ('A few' and 'few' are used with plural countable nouns.)",
+    "source": "CBSE Class 10 English Grammar (pattern-based)"
+  },
+  {
+    "id": "c10_eng_ff_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In Nelson Mandela's 'Long Walk to Freedom' (First Flight), how does Mandela define courage?",
+    "options": [
+      "The complete absence of fear",
+      "The triumph over fear",
+      "Physical strength in battle",
+      "Refusal to feel any emotion"
+    ],
+    "correctIndex": 1,
+    "hint": "Mandela writes that the brave man is not he who does not feel afraid, but he who conquers that fear.",
+    "explanation": "In 'Long Walk to Freedom', Nelson Mandela states that he learned that courage was not the absence of fear, but the triumph over it.",
+    "source": "NCERT First Flight, Class 10"
+  },
+  {
+    "id": "c10_eng_fw_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In Ruskin Bond's 'The Thief's Story' (Footprints Without Feet), why did Hari Singh decide to return to Anil's room with the stolen money?",
+    "options": [
+      "The railway station was closed for the night",
+      "He valued Anil's trust and the chance to get an education above the stolen rupees",
+      "He discovered that the currency notes were counterfeit",
+      "A police constable chased him back to Anil's house"
+    ],
+    "correctIndex": 1,
+    "hint": "Think about what Anil had promised to teach Hari Singh.",
+    "explanation": "Hari Singh realised that while stealing was easy, becoming a genuinely respected, educated person through Anil's teaching—and keeping Anil's trust—was worth far more than a few hundred rupees.",
+    "source": "NCERT Footprints Without Feet, Class 10"
+  },
+  {
+    "id": "c10_eng_mod_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Modals & Clauses",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Identify the subordinate (dependent) clause in the sentence: \"Although it was raining heavily, they continued the match.\"",
+    "options": [
+      "they continued the match",
+      "Although it was raining heavily",
+      "continued the match",
+      "raining heavily"
+    ],
+    "correctIndex": 1,
+    "hint": "Look for the clause introduced by a subordinating conjunction that cannot stand alone as a complete sentence.",
+    "explanation": "'Although it was raining heavily' is an adverbial subordinate clause of concession introduced by the subordinating conjunction 'Although'. 'They continued the match' is the main (independent) clause.",
+    "source": "CBSE Class 10 English Grammar (pattern-based)"
+  },
+  {
+    "id": "c10_eng_rc_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Reading Comprehension & Analytical Paragraph",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which of the following represents the standard three-part structure of a CBSE Class 10 Analytical Paragraph?",
+    "options": [
+      "Salutation, Subject, Sign-off",
+      "Introduction (topic sentence), Body (analysis & comparisons of data), and Conclusion (overall summary)",
+      "Title, Byline, Dateline, and Dialogue",
+      "Rhyming couplets followed by a moral"
+    ],
+    "correctIndex": 1,
+    "hint": "An analytical paragraph is a single cohesive paragraph of 100–120 words.",
+    "explanation": "An Analytical Paragraph should include: (1) an Introduction stating what the chart/data is about, (2) a Body describing key trends, figures, and comparisons, and (3) a Conclusion summarising the overall takeaway.",
+    "source": "CBSE Class 10 English Syllabus 2026-27 (pattern-based)"
+  },
+  {
+    "id": "c10_eng_sva_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Subject-Verb Agreement & Tenses",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Choose the correct verb form to complete the sentence: \"By the time we reached the station, the train ______.\"",
+    "options": [
+      "has left",
+      "had left",
+      "was leave",
+      "leaves"
+    ],
+    "correctIndex": 1,
+    "hint": "When two actions happen in the past, the earlier action takes the past perfect tense.",
+    "explanation": "The train's departure happened before we reached the station (past time). Therefore, the past perfect tense ('had left') is required.",
+    "source": "CBSE Class 10 English Grammar (pattern-based)"
+  },
+  {
+    "id": "c10_hi_alk_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Hindi (Course A / B)",
+    "chapter": "अलंकार एवं समास",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "\"नीलकमल\" शब्द में कौन-सा समास है?",
+    "options": [
+      "द्वंद्व समास",
+      "कर्मधारय समास",
+      "द्विगु समास",
+      "अव्ययीभाव समास"
+    ],
+    "correctIndex": 1,
+    "hint": "इसका समास-विग्रह 'नीला है जो कमल' होता है, जहाँ पहला पद विशेषण और दूसरा विशेष्य है।",
+    "explanation": "\"नीलकमल\" का विग्रह 'नीला है जो कमल' है। इसमें पूर्वपद 'नील' विशेषण तथा उत्तरपद 'कमल' विशेष्य है, इसलिए यहाँ कर्मधारय समास है।",
+    "source": "NCERT हिंदी व्याकरण, कक्षा 10 (pattern-based)"
+  },
+  {
+    "id": "c10_hi_path_02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Hindi (Course A / B)",
+    "chapter": "पठित गद्यांश एवं काव्यांश",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "तुलसीदास कृत 'राम-लक्ष्मण-परशुराम संवाद' (क्षितिज भाग-2) में परशुराम का क्रोध किसके द्वारा शिव-धनुष टूटने पर भड़कता है?",
+    "options": [
+      "भरत",
+      "श्रीराम",
+      "लक्ष्मण",
+      "विश्वामित्र"
+    ],
+    "correctIndex": 1,
+    "hint": "सीता स्वयंवर में प्रत्यंचा चढ़ाते समय धनुष टूटा था।",
+    "explanation": "सीता स्वयंवर में श्रीराम द्वारा शिव-धनुष टूटने का समाचार पाकर मुनि परशुराम अत्यंत क्रोधित होकर जनक की सभा में आते हैं।",
+    "source": "NCERT क्षितिज भाग-2, कक्षा 10"
+  }
+]

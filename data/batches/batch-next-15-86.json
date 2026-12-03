@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_p_msprb_04",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 45,
+    "question": "What is the moment of inertia of a uniform solid sphere of mass $M$ and radius $R$ about an axis tangential to its surface?",
+    "options": [
+      "$\\frac{2}{5}MR^2$",
+      "$\\frac{7}{5}MR^2$",
+      "$\\frac{5}{3}MR^2$",
+      "$\\frac{3}{2}MR^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the parallel axis theorem starting from $I_{\\text{CM}} = \\frac{2}{5}MR^2$.",
+    "explanation": "The moment of inertia of a solid sphere about its diameter is $I_{\\text{CM}} = \\frac{2}{5}MR^2$. By the parallel axis theorem, about a tangent at distance $R$ from the centre, $I = I_{\\text{CM}} + MR^2 = \\frac{2}{5}MR^2 + MR^2 = \\frac{7}{5}MR^2$.",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "neet_p_ow_04",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 45,
+    "question": "A particle executes simple harmonic motion with amplitude $A$. At what displacement $x$ from the mean position is its kinetic energy equal to its potential energy?",
+    "options": [
+      "$\\pm\\frac{A}{2}$",
+      "$\\pm\\frac{A}{\\sqrt{2}}$",
+      "$\\pm\\frac{\\sqrt{3}A}{2}$",
+      "$\\pm\\frac{A}{4}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Equate $\\frac{1}{2}m\\omega^2(A^2 - x^2)$ and $\\frac{1}{2}m\\omega^2 x^2$.",
+    "explanation": "In SHM, kinetic energy is $K = \\frac{1}{2}m\\omega^2(A^2 - x^2)$ and potential energy is $U = \\frac{1}{2}m\\omega^2 x^2$. Setting $K = U$ gives $A^2 - x^2 = x^2 \\implies 2x^2 = A^2 \\implies x = \\pm\\frac{A}{\\sqrt{2}}$.",
+    "source": "NCERT Class 11 Physics — Oscillations"
+  },
+  {
+    "id": "neet_p_pbm_04",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 40,
+    "question": "Two soap bubbles have radii in the ratio $2 : 3$. What is the ratio of the excess pressures inside them?",
+    "options": [
+      "$2 : 3$",
+      "$3 : 2$",
+      "$4 : 9$",
+      "$9 : 4$"
+    ],
+    "correctIndex": 1,
+    "hint": "Excess pressure inside a soap bubble is $\\Delta P = \\frac{4T}{r}$.",
+    "explanation": "Excess pressure inside a soap bubble is inversely proportional to its radius: $\\Delta P = \\frac{4T}{r}$. Therefore, $\\frac{\\Delta P_1}{\\Delta P_2} = \\frac{r_2}{r_1} = \\frac{3}{2}$, or $3 : 2$.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  },
+  {
+    "id": "neet_p_tkt_04",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 45,
+    "question": "What is the ratio of the root-mean-square speed of $\\text{O}_2$ molecules to that of $\\text{H}_2$ molecules at the same temperature?",
+    "options": [
+      "$1 : 4$",
+      "$4 : 1$",
+      "$1 : 16$",
+      "$16 : 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$.",
+    "explanation": "At constant temperature $T$, $v_{\\text{rms}} \\propto \\frac{1}{\\sqrt{M}}$. Taking $M_{\\text{O}_2} = 32\\text{ g mol}^{-1}$ and $M_{\\text{H}_2} = 2\\text{ g mol}^{-1}$, $\\frac{v_{\\text{O}_2}}{v_{\\text{H}_2}} = \\sqrt{\\frac{2}{32}} = \\sqrt{\\frac{1}{16}} = \\frac{1}{4}$.",
+    "source": "NCERT Class 11 Physics — Kinetic Theory"
+  },
+  {
+    "id": "neet_p_um_04",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 40,
+    "question": "If the percentage errors in the measurement of mass and speed of a body are $2\\%$ and $3\\%$, respectively, what is the maximum percentage error in its kinetic energy?",
+    "options": [
+      "$5\\%$",
+      "$6\\%$",
+      "$8\\%$",
+      "$11\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "For $K = \\frac{1}{2}mv^2$, add the percentage error in $m$ and twice the percentage error in $v$.",
+    "explanation": "Kinetic energy is $K = \\frac{1}{2}mv^2$. The maximum fractional error is $\\frac{\\Delta K}{K} = \\frac{\\Delta m}{m} + 2\\frac{\\Delta v}{v}$. Thus, the maximum percentage error is $2\\% + 2(3\\%) = 8\\%$.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "neet_p_wep_04",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 45,
+    "question": "A body of mass $2\\text{ kg}$ initially at rest is accelerated to a speed of $10\\text{ m s}^{-1}$ in $5\\text{ s}$. What is the average power delivered to the body during this interval?",
+    "options": [
+      "$10\\text{ W}$",
+      "$20\\text{ W}$",
+      "$40\\text{ W}$",
+      "$100\\text{ W}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the work done using the work-energy theorem, then divide by time.",
+    "explanation": "By the work-energy theorem, work done $W = \\Delta K = \\frac{1}{2}mv^2 - 0 = \\frac{1}{2} \\times 2 \\times 10^2 = 100\\text{ J}$. Average power is $P_{\\text{avg}} = \\frac{W}{t} = \\frac{100\\text{ J}}{5\\text{ s}} = 20\\text{ W}$.",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "ssc_ec_apdis_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "Select the option that expresses the given sentence in indirect speech:\nHe said to me, \"Do you know where the station is?\"",
+    "options": [
+      "He asked me if I know where the station was.",
+      "He asked me if I knew where the station was.",
+      "He told me if I knew where was the station.",
+      "He asked me that did I know where the station is."
+    ],
+    "correctIndex": 1,
+    "hint": "Change the reporting verb to 'asked', use 'if/whether', shift present tense to past tense, and use assertive word order.",
+    "explanation": "In indirect speech for a yes/no question, 'said to' becomes 'asked', 'if' introduces the reported clause, 'do you know' shifts to past simple 'I knew', and 'is' shifts to 'was' in assertive order ('where the station was').",
+    "source": "SSC CGL Tier-I & Tier-II English Grammar Syllabus"
+  },
+  {
+    "id": "ssc_ec_essi_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "Identify the segment in the sentence which contains a grammatical error:\n\"Neither the teacher nor the students / was present in the auditorium / during the morning seminar.\"",
+    "options": [
+      "Neither the teacher nor the students",
+      "was present in the auditorium",
+      "during the morning seminar",
+      "No error"
+    ],
+    "correctIndex": 1,
+    "hint": "Check subject-verb agreement with correlative conjunctions 'neither...nor'.",
+    "explanation": "When two subjects are joined by 'neither...nor', the verb agrees with the nearer subject. Since 'the students' is plural, 'was present' must be replaced with 'were present'.",
+    "source": "SSC CGL English Comprehension — Subject-Verb Agreement"
+  },
+  {
+    "id": "ssc_ec_iowct_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Select the most appropriate one-word substitution for the given group of words:\n\"A person who is indifferent to pleasure or pain.\"",
+    "options": [
+      "Cynic",
+      "Stoic",
+      "Hedonist",
+      "Epicurean"
+    ],
+    "correctIndex": 1,
+    "hint": "Think of the ancient Greek philosophy that teaches self-control and fortitude.",
+    "explanation": "A 'Stoic' is a person who can endure pain or hardship without showing feelings or complaining. A 'Cynic' distrusts others' motives, while a 'Hedonist' or 'Epicurean' pursues pleasure.",
+    "source": "SSC CGL English Vocabulary — One-Word Substitution"
+  },
+  {
+    "id": "ssc_ga_gs_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Which vitamin is essential for the synthesis of clotting factors such as prothrombin and normal coagulation of blood?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "correctIndex": 3,
+    "hint": "Deficiency of this fat-soluble vitamin leads to prolonged bleeding time.",
+    "explanation": "Vitamin K (phylloquinone) is required by the liver for the synthesis of prothrombin and several other blood-clotting factors.",
+    "source": "NCERT Science & SSC CGL General Awareness Syllabus"
+  },
+  {
+    "id": "ssc_ga_ge_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Which river is commonly referred to as the 'Sorrow of Bihar' due to its frequent course changes and devastating floods?",
+    "options": [
+      "Gandak",
+      "Kosi",
+      "Son",
+      "Damodar"
+    ],
+    "correctIndex": 1,
+    "hint": "It is a major left-bank tributary of the Ganga originating in Nepal/Tibet.",
+    "explanation": "The Kosi river carries a heavy sediment load from the Himalayas, causing frequent shifting of its channel and widespread flooding in northern Bihar, earning it the name 'Sorrow of Bihar'.",
+    "source": "NCERT Class 11 India: Physical Environment"
+  },
+  {
+    "id": "ssc_ga_hc_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Who founded the Arya Samaj in Bombay in 1875?",
+    "options": [
+      "Raja Ram Mohan Roy",
+      "Swami Vivekananda",
+      "Swami Dayananda Saraswati",
+      "Ishwar Chandra Vidyasagar"
+    ],
+    "correctIndex": 2,
+    "hint": "He gave the slogan 'Go back to the Vedas'.",
+    "explanation": "Swami Dayananda Saraswati founded the Arya Samaj on 10 April 1875 in Bombay to promote Vedic ideals, social reform, and opposition to idol worship and caste rigidity.",
+    "source": "NCERT Class 8/12 History — Socio-Religious Reform Movements"
+  },
+  {
+    "id": "ssc_ga_ie_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Which institution acts as the 'lender of last resort' for commercial banks in India?",
+    "options": [
+      "State Bank of India (SBI)",
+      "Reserve Bank of India (RBI)",
+      "NABARD",
+      "SEBI"
+    ],
+    "correctIndex": 1,
+    "hint": "It is India's central bank.",
+    "explanation": "The Reserve Bank of India (RBI), as the central bank, provides emergency liquidity to solvent commercial banks facing temporary liquidity shortages, functioning as the lender of last resort.",
+    "source": "NCERT Class 12 Macroeconomics — Money and Banking"
+  },
+  {
+    "id": "ssc_ga_ip_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 35,
+    "question": "Which Constitutional Amendment Act lowered the voting age in India from $21$ years to $18$ years?",
+    "options": [
+      "42nd Amendment Act",
+      "44th Amendment Act",
+      "61st Amendment Act",
+      "73rd Amendment Act"
+    ],
+    "correctIndex": 2,
+    "hint": "This amendment amended Article 326 of the Constitution in 1988 (effective 1989).",
+    "explanation": "The 61st Constitutional Amendment Act, 1988 amended Article 326 of the Indian Constitution to reduce the minimum voting age for Lok Sabha and State Legislative Assembly elections from 21 years to 18 years.",
+    "source": "Indian Polity — Constitutional Amendments (SSC CGL Syllabus)"
+  },
+  {
+    "id": "ssc_ga_sgca_04",
+    "exam": "SSC-CGL",
+    "classLevel": "Graduation",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "Where is the headquarters of the International Labour Organization (ILO) located?",
+    "options": [
+      "Vienna, Austria",
+      "Geneva, Switzerland",
+      "Paris, France",
+      "Rome, Italy"
+    ],
+    "correctIndex": 1,
+    "hint": "This Swiss city also hosts the headquarters of the WHO and WTO.",
+    "explanation": "The International Labour Organization (ILO), a specialized agency of the United Nations founded in 1919, is headquartered in Geneva, Switzerland.",
+    "source": "SSC CGL Static GK — International Organizations"
+  }
+]

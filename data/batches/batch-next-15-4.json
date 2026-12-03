@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_c_eq_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "For the reversible reaction $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, according to Le Chatelier's principle, how does increasing the pressure at constant temperature affect the equilibrium?",
+    "options": [
+      "It shifts the equilibrium towards the reactants",
+      "It shifts the equilibrium towards the products (ammonia formation)",
+      "It has no effect on the equilibrium position",
+      "It decreases the value of the equilibrium constant $K_c$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare the total number of moles of gaseous reactants ($1 + 3 = 4$) with gaseous products ($2$).",
+    "explanation": "When pressure is increased, the equilibrium shifts in the direction of fewer moles of gas to relieve the stress. Here, $4$ moles of gaseous reactants form $2$ moles of gaseous $\\text{NH}_3$, so the equilibrium shifts towards the products. Note that $K_c$ depends only on temperature.",
+    "source": "NCERT Chemistry Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_c_hc_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the major product formed when propene ($\\text{CH}_3\\text{-CH=CH}_2$) reacts with $\\text{HBr}$ in the absence of peroxides?",
+    "options": [
+      "1-Bromopropane",
+      "2-Bromopropane",
+      "1,2-Dibromopropane",
+      "2-Bromopropene"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Markovnikov's rule: the negative part ($\\text{Br}^-$) adds to the doubly bonded carbon with fewer hydrogen atoms.",
+    "explanation": "In the absence of peroxides, $\\text{HBr}$ adds to propene according to Markovnikov's rule via the more stable secondary carbocation intermediate, yielding 2-bromopropane as the major product.",
+    "source": "NCERT Chemistry Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_c_oc_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which of the following carbocations is the most stable?",
+    "options": [
+      "$\\text{CH}_3^+$",
+      "$\\text{CH}_3\\text{CH}_2^+$",
+      "$(\\text{CH}_3)_2\\text{CH}^+$",
+      "$(\\text{CH}_3)_3\\text{C}^+$"
+    ],
+    "correctIndex": 3,
+    "hint": "More alkyl groups attached to the positively charged carbon provide greater $+I$ inductive stabilisation and hyperconjugation.",
+    "explanation": "The stability of alkyl carbocations follows the order: $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$. Therefore, the tertiary butyl carbocation $(\\text{CH}_3)_3\\text{C}^+$ (with 9 $\\alpha$-hydrogens for hyperconjugation) is the most stable.",
+    "source": "NCERT Chemistry Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_c_red_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the oxidation number of manganese ($\\text{Mn}$) in potassium permanganate ($\\text{KMnO}_4$)?",
+    "options": [
+      "$+5$",
+      "$+6$",
+      "$+7$",
+      "$+4$"
+    ],
+    "correctIndex": 2,
+    "hint": "Take the oxidation number of $\\text{K}$ as $+1$ and $\\text{O}$ as $-2$, and set the sum equal to $0$.",
+    "explanation": "In $\\text{KMnO}_4$, let the oxidation number of $\\text{Mn}$ be $x$. Then $(+1) + x + 4(-2) = 0 \\implies x - 7 = 0 \\implies x = +7$.",
+    "source": "NCERT Chemistry Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_c_sbc_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "How many molecules are present in $1\\text{ mole}$ of any substance (Avogadro's constant, $N_A$)?",
+    "options": [
+      "$6.022 \\times 10^{22}$",
+      "$6.022 \\times 10^{23}$",
+      "$3.011 \\times 10^{23}$",
+      "$1.204 \\times 10^{24}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the standard value of Avogadro's constant $N_A$.",
+    "explanation": "One mole of any substance always contains $6.022 \\times 10^{23}$ elementary entities (atoms, molecules, or ions), known as Avogadro's constant ($N_A$).",
+    "source": "NCERT Chemistry Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_c_td_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "For a process to be spontaneous at constant temperature and pressure, what must be true about the Gibbs energy change ($\\Delta G$)?",
+    "options": [
+      "$\\Delta G > 0$",
+      "$\\Delta G < 0$",
+      "$\\Delta G = 0$",
+      "$\\Delta G = \\Delta H$"
+    ],
+    "correctIndex": 1,
+    "hint": "Spontaneous processes proceed with a decrease in free energy.",
+    "explanation": "At constant temperature and pressure, $\\Delta G = \\Delta H - T\\Delta S$. A process is spontaneous when $\\Delta G < 0$ (negative), non-spontaneous when $\\Delta G > 0$, and at equilibrium when $\\Delta G = 0$.",
+    "source": "NCERT Chemistry Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_cs_cso_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Which type of computer memory is volatile and loses its stored contents when the power supply is turned off?",
+    "options": [
+      "ROM (Read Only Memory)",
+      "RAM (Random Access Memory)",
+      "Hard Disk Drive (HDD)",
+      "Solid State Drive (SSD)"
+    ],
+    "correctIndex": 1,
+    "hint": "This primary memory holds active programs and data currently being processed by the CPU.",
+    "explanation": "RAM (Random Access Memory) is volatile primary memory: it retains data only as long as power is supplied to the computer. ROM, HDD, and SSD are non-volatile.",
+    "source": "NCERT Computer Science Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_cs_sle_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Presenting someone else's idea, text, or program code as one's own work without proper acknowledgement is known as:",
+    "options": [
+      "Phishing",
+      "Plagiarism",
+      "Encryption",
+      "Spamming"
+    ],
+    "correctIndex": 1,
+    "hint": "It is an ethical and intellectual property violation involving copying another's work without attribution.",
+    "explanation": "Plagiarism is the act of using or imitating the language, thoughts, code, or creative work of another person and representing them as one's own original work without crediting the source.",
+    "source": "NCERT Computer Science Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_eng_hs_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "In Khushwant Singh's 'The Portrait of a Lady' (Hornbill), how did the sparrows express their grief on the day the author's grandmother died?",
+    "options": [
+      "They chirped loudly all night outside her window",
+      "They sat silently in thousands around her body and took no notice of the bread crumbs offered to them",
+      "They flew away from the city and never returned",
+      "They pecked at the wooden doors of the courtyard"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the quiet, mournful scene in the verandah after the grandmother passed away.",
+    "explanation": "Thousands of sparrows sat scattered on the verandah floor near the grandmother's body with no chirruping. When the author's mother threw little crumbs of bread to them, they took no notice and flew away quietly once her corpse was carried off.",
+    "source": "NCERT Hornbill, Class 11"
+  },
+  {
+    "id": "c11_eng_rc_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In CBSE Class 11 English Core Note-Making, why are standard abbreviations and symbols used while drafting notes?",
+    "options": [
+      "To make the notes longer than the original passage",
+      "To save space and time while presenting key ideas concisely in a structured format",
+      "To avoid writing a title and headings",
+      "To replace the summary completely"
+    ],
+    "correctIndex": 1,
+    "hint": "Think about the core purpose of notes and why a 'Key to Abbreviations' box is included.",
+    "explanation": "Note-Making uses recognisable abbreviations and symbols (listed in a Key to Abbreviations) to record the main points and sub-points of a passage concisely, saving space and time.",
+    "source": "CBSE Class 11 English Core Syllabus 2026-27 (pattern-based)"
+  },
+  {
+    "id": "c11_m_bt_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In the binomial expansion of $(a + b)^n$, where $n$ is a positive integer, what is the total number of terms?",
+    "options": [
+      "$n$",
+      "$n - 1$",
+      "$n + 1$",
+      "$2n$"
+    ],
+    "correctIndex": 2,
+    "hint": "Check for small values like $(a+b)^1$ (2 terms) or $(a+b)^2$ (3 terms).",
+    "explanation": "The expansion $(a+b)^n = \\sum_{k=0}^{n} {}^nC_k a^{n-k} b^k$ has terms indexed from $k = 0$ to $k = n$, giving $n + 1$ terms in total.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_cs_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the eccentricity $e$ of a parabola?",
+    "options": [
+      "$e = 0$",
+      "$0 < e < 1$",
+      "$e = 1$",
+      "$e > 1$"
+    ],
+    "correctIndex": 2,
+    "hint": "By definition, every point on a parabola is equidistant from the focus and the directrix.",
+    "explanation": "For a parabola, the ratio of the distance from the focus to the distance from the directrix is always $1$, so eccentricity $e = 1$. (For an ellipse $0 < e < 1$, for a hyperbola $e > 1$, and for a circle $e = 0$.)",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_3d_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "What is the distance between the points $P(1, -3, 4)$ and $Q(-4, 1, 2)$ in three-dimensional space?",
+    "options": [
+      "$\\sqrt{41}$",
+      "$3\\sqrt{5}$",
+      "$\\sqrt{29}$",
+      "$5\\sqrt{3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the 3D distance formula: $PQ = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$.",
+    "explanation": "$PQ = \\sqrt{(-4 - 1)^2 + (1 - (-3))^2 + (2 - 4)^2} = \\sqrt{(-5)^2 + 4^2 + (-2)^2} = \\sqrt{25 + 16 + 4} = \\sqrt{45} = 3\\sqrt{5}$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_li_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "If $-3x > 12$, what is the solution for real $x$?",
+    "options": [
+      "$x > -4$",
+      "$x < -4$",
+      "$x > 4$",
+      "$x < 4$"
+    ],
+    "correctIndex": 1,
+    "hint": "Remember to reverse the inequality sign when dividing both sides by a negative number.",
+    "explanation": "Dividing both sides of $-3x > 12$ by $-3$ reverses the inequality sign: $x < \\frac{12}{-3} \\implies x < -4$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_m_pc_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "What is the value of ${}^5C_2$?",
+    "options": [
+      "$10$",
+      "$20$",
+      "$15$",
+      "$5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use ${}^nC_r = \\frac{n!}{r!(n-r)!}$.",
+    "explanation": "${}^5C_2 = \\frac{5!}{2!(5-2)!} = \\frac{5 \\times 4}{2 \\times 1} = 10$.",
+    "source": "NCERT Mathematics Class 11 (pattern-based)"
+  }
+]

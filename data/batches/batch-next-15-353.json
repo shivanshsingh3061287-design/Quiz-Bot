@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-phys-emi-353-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the alternating current (AC) circuit properties in List I with their expressions/phase relations in List II:\n\nList I:\n(P) Purely inductive AC circuit\n(Q) Purely capacitive AC circuit\n(R) Average power in a series $LCR$ circuit\n(S) Quality factor ($Q$-factor) of a series $LCR$ resonant circuit\n\nList II:\n(1) $V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi$\n(2) $\\frac{1}{R}\\sqrt{\\frac{L}{C}}$\n(3) Current lags behind voltage by $\\frac{\\pi}{2}$\n(4) Current leads voltage by $\\frac{\\pi}{2}$",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-4, R-2, S-1",
+      "P-1, Q-4, R-3, S-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall \"ELI the ICE man\": in an inductor $E$ leads $I$ by $\\pi/2$; in a capacitor $I$ leads $E$ by $\\pi/2$.",
+    "explanation": "- (P) Purely inductive AC circuit: current lags behind voltage by $\\pi/2$ $\\rightarrow$ (3).\n- (Q) Purely capacitive AC circuit: current leads voltage by $\\pi/2$ $\\rightarrow$ (4).\n- (R) Average power: $P_{\\text{avg}} = V_{\\text{rms}}I_{\\text{rms}}\\cos\\phi$ $\\rightarrow$ (1).\n- (S) Quality factor at resonance: $Q = \\frac{\\omega_r L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$ $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-kin-353-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A particle starts from rest at $t = 0$ and moves along a straight line. Its acceleration-time ($a$-$t$) graph rises linearly from $a = 0$ at $t = 0$ to $a = 6\\text{ m/s}^2$ at $t = 4\\text{ s}$, and then remains constant at $6\\text{ m/s}^2$ from $t = 4\\text{ s}$ to $t = 8\\text{ s}$. Find the velocity of the particle at $t = 8\\text{ s}$.",
+    "options": [
+      "$36\\text{ m/s}$",
+      "$24\\text{ m/s}$",
+      "$48\\text{ m/s}$",
+      "$18\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The change in velocity $\\Delta v$ equals the area under the acceleration-time ($a$-$t$) graph.",
+    "explanation": "Since $v(0) = 0$, $v(8)$ equals the area under the $a$-$t$ graph from $t = 0$ to $t = 8\\text{ s}$:\n- Area from $t = 0$ to $4\\text{ s}$ (triangle): $\\frac{1}{2} \\times 4 \\times 6 = 12\\text{ m/s}$.\n- Area from $t = 4$ to $8\\text{ s}$ (rectangle): $4 \\times 6 = 24\\text{ m/s}$.\n- Total velocity at $t = 8\\text{ s}$: $12 + 24 = 36\\text{ m/s}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-mem-353-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A proton (charge $+e$, mass $m_p$) and an alpha particle (charge $+2e$, mass $4m_p$) enter a uniform magnetic field $\\vec{B}$ perpendicularly with the same kinetic energy $K$. What is the ratio of the radii of their circular trajectories, $r_p : r_\\alpha$?",
+    "options": [
+      "$1 : 1$",
+      "$1 : 2$",
+      "$2 : 1$",
+      "$1 : 4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Express the cyclotron radius $r = \\frac{mv}{qB}$ in terms of kinetic energy $K$ as $r = \\frac{\\sqrt{2mK}}{qB}$.",
+    "explanation": "The radius of circular motion in a perpendicular magnetic field is $r = \\frac{\\sqrt{2mK}}{qB}$. Since $K$ and $B$ are identical:\n$\\frac{r_p}{r_\\alpha} = \\frac{\\sqrt{m_p}}{e} \\cdot \\frac{2e}{\\sqrt{4m_p}} = \\frac{2}{2} = 1 : 1$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-opt-353-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): When light travels from an optically denser medium (refractive index $n_1$) to a rarer medium ($n_2 < n_1$), total internal reflection occurs if the angle of incidence exceeds the critical angle $\\theta_c = \\sin^{-1}(n_2 / n_1)$.\nReason (R): At the critical angle of incidence, the refracted ray travels along the interface ($r = 90^\\circ$), and Snell's law gives $n_1\\sin\\theta_c = n_2\\sin 90^\\circ = n_2$.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Snell's law at $r = 90^\\circ$ and note that $\\sin r$ cannot exceed $1$ for $i > \\theta_c$.",
+    "explanation": "By Snell's law, $n_1\\sin i = n_2\\sin r$. At $i = \\theta_c$, $r = 90^\\circ$, so $\\sin\\theta_c = n_2/n_1$. For any $i > \\theta_c$, Snell's law would require $\\sin r > 1$, which is impossible, so the light is completely reflected back into the denser medium. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-ow-353-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A standing wave on a string is described by $y(x, t) = 0.04\\sin\\left(\\frac{\\pi x}{3}\\right)\\cos(20\\pi t)$, where $x$ and $y$ are in metres and $t$ is in seconds. Find the distance between two consecutive nodes and the speed of each constituent progressive wave.",
+    "options": [
+      "$3\\text{ m};\\ 60\\text{ m/s}$",
+      "$6\\text{ m};\\ 60\\text{ m/s}$",
+      "$3\\text{ m};\\ 30\\text{ m/s}$",
+      "$1.5\\text{ m};\\ 20\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare with $y = 2A\\sin(kx)\\cos(\\omega t)$ to extract $k$ and $\\omega$; node spacing is $\\frac{\\lambda}{2} = \\frac{\\pi}{k}$ and wave speed is $v = \\frac{\\omega}{k}$.",
+    "explanation": "Comparing with $y(x, t) = 2A\\sin(kx)\\cos(\\omega t)$:\n- $k = \\frac{\\pi}{3}\\text{ m}^{-1}$ and $\\omega = 20\\pi\\text{ rad/s}$.\n- Distance between consecutive nodes $= \\frac{\\lambda}{2} = \\frac{\\pi}{k} = \\frac{\\pi}{\\pi/3} = 3\\text{ m}$.\n- Speed of each constituent wave: $v = \\frac{\\omega}{k} = \\frac{20\\pi}{\\pi/3} = 60\\text{ m/s}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-psl-353-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A spherical liquid drop of radius $R = 1\\text{ mm}$ is broken into $1000$ identical smaller droplets. If the surface tension of the liquid is $T = 0.07\\text{ N/m}$ (use $\\pi = \\frac{22}{7}$), calculate the work done in this process.",
+    "options": [
+      "$7.92 \\times 10^{-6}\\text{ J}$",
+      "$8.80 \\times 10^{-7}\\text{ J}$",
+      "$7.92 \\times 10^{-5}\\text{ J}$",
+      "$3.96 \\times 10^{-6}\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use volume conservation ($R^3 = 1000r^3$) to find $r = R/10$, then compute $W = T\\Delta A$.",
+    "explanation": "- By volume conservation, $\\frac{4}{3}\\pi R^3 = 1000 \\cdot \\frac{4}{3}\\pi r^3 \\implies r = \\frac{R}{10}$.\n- Increase in surface area: $\\Delta A = 1000(4\\pi r^2) - 4\\pi R^2 = 10(4\\pi R^2) - 4\\pi R^2 = 36\\pi R^2$.\n- Work done: $W = T\\Delta A = 0.07 \\times 36 \\times \\frac{22}{7} \\times (10^{-3})^2 = 0.01 \\times 36 \\times 22 \\times 10^{-6} = 7.92 \\times 10^{-6}\\text{ J}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phys-wep-353-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A particle of mass $2\\text{ kg}$, initially at rest at $x = 0$, moves along the $x$-axis under a variable force $F(x) = (3x^2 - 2x)\\text{ N}$ up to $x = 4\\text{ m}$. Calculate the work done by the force and the speed of the particle at $x = 4\\text{ m}$.",
+    "options": [
+      "$W = 48\\text{ J};\\ v = 4\\sqrt{3}\\text{ m/s}$",
+      "$W = 64\\text{ J};\\ v = 8\\text{ m/s}$",
+      "$W = 48\\text{ J};\\ v = 24\\text{ m/s}$",
+      "$W = 32\\text{ J};\\ v = 4\\sqrt{2}\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Integrate $W = \\int_0^4 F(x)\\,dx$, then apply the work-energy theorem $W = \\frac{1}{2}mv^2$.",
+    "explanation": "- Work done: $W = \\int_0^4 (3x^2 - 2x)\\,dx = \\left[x^3 - x^2\\right]_0^4 = 64 - 16 = 48\\text{ J}$.\n- By work-energy theorem: $\\frac{1}{2}(2)v^2 = 48 \\implies v^2 = 48 \\implies v = 4\\sqrt{3}\\text{ m/s}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-bhw-353-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the life cycle of *Plasmodium* (malarial parasite), where does fertilisation of male and female gametocytes occur, and in which infective stage does the parasite enter the human body via a female *Anopheles* mosquito bite?",
+    "options": [
+      "Fertilisation occurs in the mosquito's gut; infective stage entering humans is sporozoite",
+      "Fertilisation occurs in human liver cells; infective stage entering humans is merozoite",
+      "Fertilisation occurs in human RBCs; infective stage entering humans is gametocyte",
+      "Fertilisation occurs in the mosquito's salivary glands; infective stage entering humans is trophozoite"
+    ],
+    "correctIndex": 0,
+    "hint": "Gametocytes are formed in human RBCs, taken up during a blood meal, and fuse inside the mosquito vector.",
+    "explanation": "*Plasmodium* enters the human body as **sporozoites** (infectious form) through the bite of an infected female *Anopheles* mosquito. When a mosquito bites an infected human, gametocytes enter the mosquito's **gut**, where fertilisation and further development take place before sporozoites migrate to the salivary glands.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ba-353-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Starting with $1$ double-stranded DNA (dsDNA) template molecule in a Polymerase Chain Reaction (PCR), how many dsDNA copies are present at the end of $6$ complete amplification cycles (assuming $100\\%$ efficiency), and how many single DNA strands are newly synthesised?",
+    "options": [
+      "64 dsDNA copies; 126 newly synthesised strands",
+      "32 dsDNA copies; 62 newly synthesised strands",
+      "64 dsDNA copies; 128 newly synthesised strands",
+      "128 dsDNA copies; 254 newly synthesised strands"
+    ],
+    "correctIndex": 0,
+    "hint": "After $n$ cycles, total dsDNA molecules $= 2^n$; subtract the $2$ original template strands from total single strands.",
+    "explanation": "- Total dsDNA molecules after $6$ cycles $= 2^6 = 64$.\n- Total single strands $= 64 \\times 2 = 128$.\n- Subtracting the $2$ original parental template strands gives $128 - 2 = 126$ newly synthesised strands.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-csf-353-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the fluid mosaic model of the plasma membrane (Singer and Nicolson, 1972):\nStatement-I: The quasi-fluid nature of the lipid bilayer enables lateral movement of proteins within the overall membrane.\nStatement-II: Membrane fluidity is essential for cellular functions such as cell growth, formation of intercellular junctions, secretion, endocytosis, and cell division.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how membrane fluidity (measured as ability of proteins to move laterally) supports dynamic cell processes.",
+    "explanation": "According to the fluid mosaic model, the quasi-fluid nature of lipids allows lateral movement of proteins within the bilayer (Statement-I). This fluid nature is vital for cell growth, intercellular junction formation, secretion, endocytosis, and cell division (Statement-II). Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-dlw-353-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Under optimal laboratory conditions, a bacterium (Kingdom Monera) divides by binary fission every $20\\text{ minutes}$. Starting from a single bacterial cell, how many bacterial cells will be present at the end of $2\\text{ hours}$?",
+    "options": [
+      "64",
+      "32",
+      "128",
+      "16"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the number of $20$-minute generations in $2\\text{ hours}$ ($120\\text{ minutes}$), then compute $2^n$.",
+    "explanation": "- Total time $= 2\\text{ hours} = 120\\text{ minutes}$.\n- Number of generations: $n = \\frac{120}{20} = 6$.\n- Number of bacterial cells $= 1 \\times 2^6 = 64$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ee-353-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A population follows the Verhulst–Pearl logistic growth model $\\frac{dN}{dt} = rN\\left(\\frac{K - N}{K}\\right)$ with carrying capacity $K = 1000$ and intrinsic rate of natural increase $r = 0.2\\text{ month}^{-1}$. When the population size reaches $N = 500$, what is the instantaneous population growth rate $\\frac{dN}{dt}$?",
+    "options": [
+      "50 individuals/month",
+      "100 individuals/month",
+      "25 individuals/month",
+      "200 individuals/month"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $r = 0.2$, $N = 500$, and $K = 1000$ directly into the logistic growth equation.",
+    "explanation": "$\\frac{dN}{dt} = 0.2 \\times 500 \\times \\left(\\frac{1000 - 500}{1000}\\right) = 100 \\times 0.5 = 50$ individuals/month.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ep-353-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The counter-current mechanism between the Henle's loop and the vasa recta maintains an increasing osmolarity gradient towards the inner medullary interstitium (from $300\\text{ mOsmol L}^{-1}$ in the cortex to about $1200\\text{ mOsmol L}^{-1}$ in the inner medulla).\nReason (R): This medullary interstitial gradient facilitates the easy passive passage of water out of the collecting duct, concentrating the urine nearly four times.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the physiological role of the NaCl and urea gradient in the renal medulla.",
+    "explanation": "The counter-current flow in the two limbs of Henle's loop and vasa recta establishes a steep osmotic gradient from $300$ to $1200\\text{ mOsmol L}^{-1}$ in the renal medulla. This gradient drives water reabsorption from the collecting duct, allowing mammals to produce concentrated urine. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ge-353-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the genetic disorders in List I with their chromosomal or molecular basis in List II:\n\nList I:\n(P) Down's syndrome\n(Q) Klinefelter's syndrome\n(R) Turner's syndrome\n(S) Sickle-cell anaemia\n\nList II:\n(1) Monosomy of X chromosome ($45$ with XO)\n(2) Point mutation replacing glutamic acid with valine at the 6th position of $\\beta$-globin\n(3) Trisomy of chromosome 21 ($47$ chromosomes)\n(4) Additional copy of X chromosome ($47$ with XXY)",
+    "options": [
+      "P-3, Q-4, R-1, S-2",
+      "P-4, Q-3, R-1, S-2",
+      "P-3, Q-1, R-4, S-2",
+      "P-3, Q-4, R-2, S-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Down's is autosomal trisomy (21), whereas Klinefelter's and Turner's are sex-chromosomal aneuploidies.",
+    "explanation": "- (P) Down's syndrome: trisomy of chromosome 21 $\\rightarrow$ (3).\n- (Q) Klinefelter's syndrome: $47$, XXY $\\rightarrow$ (4).\n- (R) Turner's syndrome: $45$, XO $\\rightarrow$ (1).\n- (S) Sickle-cell anaemia: $\\text{GAG} \\rightarrow \\text{GUG}$ (Glu $\\rightarrow$ Val at position 6 of $\\beta$-globin) $\\rightarrow$ (2).\nHence P-3, Q-4, R-1, S-2.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-hp-353-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a standard human electrocardiogram (ECG), what electrical events of the cardiac cycle do the **P-wave**, **QRS complex**, and **T-wave** represent, respectively?",
+    "options": [
+      "P-wave: atrial depolarisation; QRS complex: ventricular depolarisation; T-wave: ventricular repolarisation",
+      "P-wave: ventricular depolarisation; QRS complex: atrial depolarisation; T-wave: atrial repolarisation",
+      "P-wave: atrial repolarisation; QRS complex: ventricular repolarisation; T-wave: ventricular depolarisation",
+      "P-wave: closure of AV valves; QRS complex: closure of semilunar valves; T-wave: opening of AV valves"
+    ],
+    "correctIndex": 0,
+    "hint": "Atrial contraction follows P-wave, ventricular contraction follows QRS, and T-wave marks return to normal state.",
+    "explanation": "In a standard ECG:\n- **P-wave** represents electrical excitation (depolarisation) of the atria.\n- **QRS complex** represents depolarisation of the ventricles.\n- **T-wave** represents repolarisation of the ventricles (return from excited to normal state).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

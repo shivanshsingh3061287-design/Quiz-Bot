@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_chem_as_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "What is the maximum number of electrons in an atom that can have quantum numbers $n = 4$ and $m_s = +\\frac{1}{2}$?",
+    "options": [
+      "$8$",
+      "$16$",
+      "$32$",
+      "$4$"
+    ],
+    "correctIndex": 1,
+    "hint": "The total number of orbitals in the $n^{\\text{th}}$ shell is $n^2$, and each orbital can hold at most one electron with a given spin.",
+    "explanation": "For $n = 4$, the total number of orbitals is $n^2 = 4^2 = 16$. Each orbital can accommodate only one electron with $m_s = +\\frac{1}{2}$, so the maximum number of such electrons is $16$.",
+    "source": "JEE Main Chemistry Syllabus (Atomic Structure)"
+  },
+  {
+    "id": "jeem_chem_bpc_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which of the following vitamins is water-soluble and must be supplied regularly in the diet because it cannot be stored in the human body?",
+    "options": [
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin K"
+    ],
+    "correctIndex": 2,
+    "hint": "Vitamins A, D, E, and K are fat-soluble and stored in liver and adipose tissues.",
+    "explanation": "Vitamin C (ascorbic acid) and B-group vitamins are water-soluble and are excreted readily in urine, whereas Vitamins A, D, E, and K are fat-soluble.",
+    "source": "JEE Main Chemistry Syllabus (Biomolecules)"
+  },
+  {
+    "id": "jeem_chem_cb_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "According to Molecular Orbital Theory, what is the bond order of the $\\text{O}_2^+$ ion?",
+    "options": [
+      "$1.5$",
+      "$2.0$",
+      "$2.5$",
+      "$3.0$"
+    ],
+    "correctIndex": 2,
+    "hint": "$\\text{O}_2$ has $16$ electrons with bond order $2$; removing one electron removes it from an antibonding $\\pi^*_{2p}$ orbital.",
+    "explanation": "$\\text{O}_2^+$ has $15$ electrons: $(\\sigma 1s)^2(\\sigma^* 1s)^2(\\sigma 2s)^2(\\sigma^* 2s)^2(\\sigma 2p_z)^2(\\pi 2p_x)^2(\\pi 2p_y)^2(\\pi^* 2p_x)^1$. Bond order $= \\frac{N_b - N_a}{2} = \\frac{10 - 5}{2} = 2.5$.",
+    "source": "JEE Main Chemistry Syllabus (Chemical Bonding)"
+  },
+  {
+    "id": "jeem_chem_ck_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "For a zero-order reaction $A \\to \\text{Products}$, how does the half-life $t_{1/2}$ depend on the initial concentration $[A]_0$?",
+    "options": [
+      "Independent of $[A]_0$",
+      "Directly proportional to $[A]_0$",
+      "Inversely proportional to $[A]_0$",
+      "Directly proportional to $[A]_0^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the integrated rate law $[A] = [A]_0 - kt$ at $t = t_{1/2}$ where $[A] = \\frac{[A]_0}{2}$.",
+    "explanation": "For a zero-order reaction, $t_{1/2} = \\frac{[A]_0}{2k}$, so the half-life is directly proportional to the initial concentration $[A]_0$.",
+    "source": "JEE Main Chemistry Syllabus (Chemical Kinetics)"
+  },
+  {
+    "id": "jeem_chem_cep_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Among the halogens, which element has the most negative electron gain enthalpy?",
+    "options": [
+      "Fluorine ($\\text{F}$)",
+      "Chlorine ($\\text{Cl}$)",
+      "Bromine ($\\text{Br}$)",
+      "Iodine ($\\text{I}$)"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare the inter-electronic repulsion in the compact $2p$ subshell of $\\text{F}$ versus the $3p$ subshell of $\\text{Cl}$.",
+    "explanation": "Chlorine has a more negative electron gain enthalpy ($-349\\text{ kJ/mol}$) than fluorine ($-328\\text{ kJ/mol}$) because the incoming electron experiences greater repulsion in the small $2p$ orbital of fluorine.",
+    "source": "JEE Main Chemistry Syllabus (Periodicity)"
+  },
+  {
+    "id": "jeem_chem_cc_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 55,
+    "question": "According to Crystal Field Theory, what is the crystal field stabilisation energy (CFSE) of a high-spin $d^6$ octahedral complex (ignoring pairing energy)?",
+    "options": [
+      "$-0.4\\Delta_o$",
+      "$-0.8\\Delta_o$",
+      "$-1.2\\Delta_o$",
+      "$-2.4\\Delta_o$"
+    ],
+    "correctIndex": 0,
+    "hint": "For a high-spin $d^6$ octahedral complex, the electronic configuration is $t_{2g}^4 e_g^2$.",
+    "explanation": "With configuration $t_{2g}^4 e_g^2$, $\\text{CFSE} = (-0.4 \\times 4 + 0.6 \\times 2)\\Delta_o = (-1.6 + 1.2)\\Delta_o = -0.4\\Delta_o$.",
+    "source": "JEE Main Chemistry Syllabus (Coordination Compounds)"
+  },
+  {
+    "id": "jeem_chem_df_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the primary cause of lanthanoid contraction across the lanthanoid series?",
+    "options": [
+      "High electronegativity of lanthanoid ions",
+      "Poor shielding effect of $4f$ electrons",
+      "Strong shielding effect of $5d$ electrons",
+      "Increase in principal quantum number"
+    ],
+    "correctIndex": 1,
+    "hint": "Think about the shielding efficiency of $f$-orbitals compared to $s$-, $p$-, and $d$-orbitals.",
+    "explanation": "As atomic number increases across the lanthanoid series, electrons are added to the $4f$ subshell. Due to the diffuse shape and poor shielding of $4f$ electrons, the effective nuclear charge increases steadily, causing atomic and ionic radii to contract.",
+    "source": "JEE Main Chemistry Syllabus (d- and f-Block Elements)"
+  },
+  {
+    "id": "jeem_chem_eq_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "For the gaseous equilibrium $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, how are $K_p$ and $K_c$ related?",
+    "options": [
+      "$K_p = K_c(RT)^2$",
+      "$K_p = K_c(RT)^{-2}$",
+      "$K_p = K_c(RT)^{-1}$",
+      "$K_p = K_c$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $K_p = K_c(RT)^{\\Delta n_g}$ where $\\Delta n_g = n_{\\text{products}} - n_{\\text{reactants}}$.",
+    "explanation": "Here, $\\Delta n_g = 2 - (1 + 3) = -2$. Substituting into $K_p = K_c(RT)^{\\Delta n_g}$ gives $K_p = K_c(RT)^{-2}$.",
+    "source": "JEE Main Chemistry Syllabus (Equilibrium)"
+  },
+  {
+    "id": "jeem_chem_hc_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Reductive ozonolysis of ethene ($\\text{CH}_2=\\text{CH}_2$) using $\\text{O}_3$ followed by $\\text{Zn}/\\text{H}_2\\text{O}$ yields:",
+    "options": [
+      "Ethanal",
+      "Methanal",
+      "Propanone",
+      "Ethanol"
+    ],
+    "correctIndex": 1,
+    "hint": "Cleaving the $\\text{C}=\\text{C}$ double bond and attaching $=\\text{O}$ to each $=\\text{CH}_2$ carbon gives what aldehyde?",
+    "explanation": "Reductive ozonolysis of ethene cleaves the double bond to produce two molecules of methanal (formaldehyde, $\\text{HCHO}$).",
+    "source": "JEE Main Chemistry Syllabus (Hydrocarbons)"
+  },
+  {
+    "id": "jeem_chem_och_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "Which reagent and solvent system is used in the Finkelstein reaction to prepare alkyl iodides from alkyl chlorides or bromides?",
+    "options": [
+      "$\\text{AgF}$ in water",
+      "$\\text{NaI}$ in dry acetone",
+      "$\\text{KI}$ in concentrated $\\text{H}_2\\text{SO}_4$",
+      "$\\text{I}_2$ in $\\text{CCl}_4$"
+    ],
+    "correctIndex": 1,
+    "hint": "The reaction is driven forward by the precipitation of $\\text{NaCl}$ or $\\text{NaBr}$ in an aprotic solvent.",
+    "explanation": "In the Finkelstein reaction, an alkyl chloride or bromide reacts with $\\text{NaI}$ in dry acetone to form an alkyl iodide, while $\\text{NaCl}$ or $\\text{NaBr}$ precipitates out.",
+    "source": "JEE Main Chemistry Syllabus (Haloalkanes and Haloarenes)"
+  },
+  {
+    "id": "jeem_chem_ono_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 45,
+    "question": "Which of the following amines gives a foul-smelling isocyanide (carbylamine) when warmed with chloroform and ethanolic $\\text{KOH}$?",
+    "options": [
+      "Dimethylamine",
+      "Triethylamine",
+      "Aniline",
+      "$N$-Methylaniline"
+    ],
+    "correctIndex": 2,
+    "hint": "Only primary ($1^\\circ$) amines respond positively to the carbylamine test.",
+    "explanation": "The carbylamine reaction is a characteristic test for primary amines (both aliphatic and aromatic). Among the options, only aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) is a primary amine.",
+    "source": "JEE Main Chemistry Syllabus (Amines)"
+  },
+  {
+    "id": "jeem_chem_pb_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which noble gas has the highest first ionisation enthalpy?",
+    "options": [
+      "Helium ($\\text{He}$)",
+      "Neon ($\\text{Ne}$)",
+      "Argon ($\\text{Ar}$)",
+      "Xenon ($\\text{Xe}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Ionisation enthalpy decreases down Group 18 as atomic size increases.",
+    "explanation": "Helium has the smallest atomic radius and a completely filled $1s^2$ shell, giving it the highest first ionisation enthalpy among all elements.",
+    "source": "JEE Main Chemistry Syllabus (p-Block Elements)"
+  },
+  {
+    "id": "jeem_chem_pboc_09",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 45,
+    "question": "In Lassaigne's test for detecting nitrogen in an organic compound, the Prussian blue colour is due to the formation of:",
+    "options": [
+      "$\\text{Na}_4[\\text{Fe(CN)}_6]$",
+      "$\\text{Fe}_4[\\text{Fe(CN)}_6]_3$",
+      "$\\text{Fe(SCN)}_3$",
+      "$\\text{Na}_2[\\text{Fe(CN)}_5\\text{NO}]$"
+    ],
+    "correctIndex": 1,
+    "hint": "Sodium ferrocyanide reacts with $\\text{Fe}^{3+}$ ions to form iron(III) hexacyanoferrate(II).",
+    "explanation": "In Lassaigne's test for nitrogen, $\\text{NaCN}$ reacts with $\\text{FeSO}_4$ to form $\\text{Na}_4[\\text{Fe(CN)}_6]$, which on reaction with $\\text{Fe}^{3+}$ yields Prussian blue $\\text{Fe}_4[\\text{Fe(CN)}_6]_3$.",
+    "source": "JEE Main Chemistry Syllabus (Purification & Characterisation)"
+  },
+  {
+    "id": "jeem_chem_re_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "What is the oxidation state of chromium in potassium dichromate ($\\text{K}_2\\text{Cr}_2\\text{O}_7$)?",
+    "options": [
+      "$+3$",
+      "$+4$",
+      "$+6$",
+      "$+7$"
+    ],
+    "correctIndex": 2,
+    "hint": "Set the sum of oxidation numbers in the neutral compound to zero, using $\\text{K} = +1$ and $\\text{O} = -2$.",
+    "explanation": "Let the oxidation state of $\\text{Cr}$ be $x$. Then $2(+1) + 2x + 7(-2) = 0 \\implies 2 + 2x - 14 = 0 \\implies 2x = 12 \\implies x = +6$.",
+    "source": "JEE Main Chemistry Syllabus (Redox Reactions)"
+  },
+  {
+    "id": "jeem_chem_sol_09",
+    "exam": "JEE-Main",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 50,
+    "question": "Assuming complete dissociation, which of the following $0.1\\text{ M}$ aqueous solutions will exhibit the highest boiling point?",
+    "options": [
+      "$0.1\\text{ M Glucose}$",
+      "$0.1\\text{ M NaCl}$",
+      "$0.1\\text{ M CaCl}_2$",
+      "$0.1\\text{ M Al}_2(\\text{SO}_4)_3$"
+    ],
+    "correctIndex": 3,
+    "hint": "Boiling point elevation $\\Delta T_b = i K_b m$ is proportional to the van't Hoff factor $i$.",
+    "explanation": "For equal molarity, the solution with the highest van't Hoff factor ($i$) has the greatest boiling point elevation: Glucose ($i=1$), $\\text{NaCl}$ ($i=2$), $\\text{CaCl}_2$ ($i=3$), and $\\text{Al}_2(\\text{SO}_4)_3$ ($i=5$). Thus, $0.1\\text{ M Al}_2(\\text{SO}_4)_3$ has the highest boiling point.",
+    "source": "JEE Main Chemistry Syllabus (Solutions)"
+  }
+]

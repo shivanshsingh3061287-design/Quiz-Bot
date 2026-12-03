@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_phy_mps_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the SI unit of Young's modulus of elasticity?",
+    "options": [
+      "$\\text{N}\\cdot\\text{m}$",
+      "$\\text{N/m}$",
+      "$\\text{N/m}^2$ (or $\\text{Pa}$)",
+      "Dimensionless"
+    ],
+    "correctIndex": 2,
+    "hint": "Young's modulus is the ratio of longitudinal stress to longitudinal strain, and strain is dimensionless.",
+    "explanation": "Since strain is a dimensionless quantity, Young's modulus ($Y = \\frac{\\text{Stress}}{\\text{Strain}}$) has the same SI unit as stress, which is $\\text{N/m}^2$ or Pascal ($\\text{Pa}$).",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Solids"
+  },
+  {
+    "id": "cbse11_phy_mp_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "For a projectile launched with initial speed $u$ on level ground (neglecting air resistance), at what angle of projection $\\theta$ is the horizontal range maximum?",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 1,
+    "hint": "Horizontal range $R = \\frac{u^2 \\sin 2\\theta}{g}$ is maximum when $\\sin 2\\theta = 1$.",
+    "explanation": "Since $R = \\frac{u^2 \\sin 2\\theta}{g}$, $R$ is maximum when $\\sin 2\\theta = 1$, which gives $2\\theta = 90^\\circ$ or $\\theta = 45^\\circ$.",
+    "source": "NCERT Class 11 Physics — Motion in a Plane"
+  },
+  {
+    "id": "cbse11_phy_msl_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A car accelerates uniformly from rest at $2\\text{ m/s}^2$ for $5\\text{ s}$. What is the distance covered by the car in this time?",
+    "options": [
+      "$10\\text{ m}$",
+      "$20\\text{ m}$",
+      "$25\\text{ m}$",
+      "$50\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the kinematic equation $s = ut + \\frac{1}{2}at^2$ with $u = 0$.",
+    "explanation": "With $u = 0$, $a = 2\\text{ m/s}^2$, and $t = 5\\text{ s}$: $s = 0 + \\frac{1}{2}(2)(5)^2 = 25\\text{ m}$.",
+    "source": "NCERT Class 11 Physics — Motion in a Straight Line"
+  },
+  {
+    "id": "cbse11_phy_osc_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In Simple Harmonic Motion (SHM), where is the kinetic energy of the oscillating particle maximum?",
+    "options": [
+      "At the extreme positions",
+      "At the mean (equilibrium) position",
+      "Halfway between the mean and extreme positions",
+      "It remains constant at all positions"
+    ],
+    "correctIndex": 1,
+    "hint": "Speed $v = \\omega\\sqrt{A^2 - x^2}$ is maximum when displacement $x = 0$.",
+    "explanation": "At the mean position ($x = 0$), the velocity of the particle in SHM is maximum ($v_{\\max} = \\omega A$), so the kinetic energy ($K = \\frac{1}{2}m\\omega^2 A^2$) is maximum and potential energy is zero.",
+    "source": "NCERT Class 11 Physics — Oscillations"
+  },
+  {
+    "id": "cbse11_phy_sprm_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the moment of inertia of a thin uniform circular ring of mass $M$ and radius $R$ about an axis passing through its centre and perpendicular to its plane?",
+    "options": [
+      "$\\frac{1}{2}MR^2$",
+      "$MR^2$",
+      "$\\frac{2}{5}MR^2$",
+      "$\\frac{1}{4}MR^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Every mass element $dm$ of the ring is at the same distance $R$ from the axis.",
+    "explanation": "Since every mass element of the thin circular ring is at distance $R$ from the central perpendicular axis, $I = \\int R^2\\,dm = MR^2$.",
+    "source": "NCERT Class 11 Physics — Systems of Particles and Rotational Motion"
+  },
+  {
+    "id": "cbse11_phy_tpm_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "At what temperature do the Celsius and Fahrenheit scales show the exact same numerical reading?",
+    "options": [
+      "$0^\\circ$",
+      "$-32^\\circ$",
+      "$-40^\\circ$",
+      "$-273^\\circ$"
+    ],
+    "correctIndex": 2,
+    "hint": "Set $T_C = T_F = x$ in the conversion relation $\\frac{T_C}{5} = \\frac{T_F - 32}{9}$.",
+    "explanation": "Setting $x = \\frac{5}{9}(x - 32)$ gives $9x = 5x - 160 \\implies 4x = -160 \\implies x = -40$. Thus, $-40^\\circ\\text{C} = -40^\\circ\\text{F}$.",
+    "source": "NCERT Class 11 Physics — Thermal Properties of Matter"
+  },
+  {
+    "id": "cbse11_phy_td_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which thermodynamic process takes place at constant temperature?",
+    "options": [
+      "Isobaric process",
+      "Isochoric process",
+      "Isothermal process",
+      "Adiabatic process"
+    ],
+    "correctIndex": 2,
+    "hint": "Isobaric = constant pressure; Isochoric = constant volume; Adiabatic = no heat exchange.",
+    "explanation": "An isothermal process is a thermodynamic process in which the temperature of the system remains constant throughout ($\\Delta T = 0$).",
+    "source": "NCERT Class 11 Physics — Thermodynamics"
+  },
+  {
+    "id": "cbse11_phy_um_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "What is the dimensional formula for Force?",
+    "options": [
+      "$[\\text{M L T}^{-1}]$",
+      "$[\\text{M L T}^{-2}]$",
+      "$[\\text{M L}^2 \\text{T}^{-2}]$",
+      "$[\\text{M L}^{-1} \\text{T}^{-2}]$"
+    ],
+    "correctIndex": 1,
+    "hint": "Force $=$ mass $\\times$ acceleration.",
+    "explanation": "Since $\\text{Force} = \\text{mass} \\times \\text{acceleration}$, its dimensions are $[\\text{M}] \\times [\\text{L T}^{-2}] = [\\text{M L T}^{-2}]$.",
+    "source": "NCERT Class 11 Physics — Units and Measurements"
+  },
+  {
+    "id": "cbse11_phy_wav_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A sound wave has a frequency of $500\\text{ Hz}$ and travels with a speed of $340\\text{ m/s}$ in air. What is its wavelength?",
+    "options": [
+      "$0.34\\text{ m}$",
+      "$0.68\\text{ m}$",
+      "$1.47\\text{ m}$",
+      "$170\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the wave relation $v = f\\lambda$.",
+    "explanation": "$\\lambda = \\frac{v}{f} = \\frac{340}{500} = 0.68\\text{ m}$.",
+    "source": "NCERT Class 11 Physics — Waves"
+  },
+  {
+    "id": "cbse11_phy_wep_07",
+    "exam": "CBSE-11",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A body of mass $4\\text{ kg}$ is moving with a velocity of $5\\text{ m/s}$. What is its kinetic energy?",
+    "options": [
+      "$10\\text{ J}$",
+      "$20\\text{ J}$",
+      "$50\\text{ J}$",
+      "$100\\text{ J}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $K = \\frac{1}{2}mv^2$.",
+    "explanation": "$K = \\frac{1}{2}mv^2 = \\frac{1}{2}(4)(5)^2 = 2 \\times 25 = 50\\text{ J}$.",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "cbse12_bio_bc_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which sociobiologist popularised the term 'Biodiversity' to describe the combined diversity at all levels of biological organisation?",
+    "options": [
+      "Norman Myers",
+      "Edward Wilson",
+      "Alexander von Humboldt",
+      "Paul Ehrlich"
+    ],
+    "correctIndex": 1,
+    "hint": "He highlighted diversity at genetic, species, and ecological levels.",
+    "explanation": "Biodiversity is the term popularised by the sociobiologist Edward Wilson to describe the combined diversity at all the levels of biological organisation.",
+    "source": "NCERT Class 12 Biology — Biodiversity and Conservation"
+  },
+  {
+    "id": "cbse12_bio_ba_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In *Bt* cotton, the proteins encoded by the genes *cryIAc* and *cryIIAb* obtained from *Bacillus thuringiensis* specifically control which insect pest?",
+    "options": [
+      "Corn borer",
+      "Cotton bollworms",
+      "Mosquito larvae",
+      "Aphids"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall that *cryIAb* controls corn borer, whereas *cryIAc* and *cryIIAb* target a cotton pest.",
+    "explanation": "The proteins encoded by the genes *cryIAc* and *cryIIAb* control the cotton bollworms, while that of *cryIAb* controls corn borer.",
+    "source": "NCERT Class 12 Biology — Biotechnology and its Applications"
+  },
+  {
+    "id": "cbse12_bio_bpp_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "During agarose gel electrophoresis, DNA fragments separate according to their size. Towards which electrode do the DNA fragments migrate under an electric field?",
+    "options": [
+      "Towards the cathode (negative electrode)",
+      "Towards the anode (positive electrode)",
+      "They remain stationary in the sample wells",
+      "Randomly towards both electrodes"
+    ],
+    "correctIndex": 1,
+    "hint": "DNA molecules carry a net negative charge due to their phosphate backbone.",
+    "explanation": "Since DNA fragments are negatively charged molecules, they can be separated by forcing them to move towards the anode (positive electrode) under an electric field through a medium/matrix (agarose gel).",
+    "source": "NCERT Class 12 Biology — Biotechnology: Principles and Processes"
+  },
+  {
+    "id": "cbse12_bio_eco_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which type of ecological pyramid is ALWAYS upright and can never be inverted in any ecosystem?",
+    "options": [
+      "Pyramid of numbers",
+      "Pyramid of biomass",
+      "Pyramid of energy",
+      "All three pyramids"
+    ],
+    "correctIndex": 2,
+    "hint": "Energy is always lost as heat when it flows from a particular trophic level to the next trophic level.",
+    "explanation": "A pyramid of energy is always upright and can never be inverted, because when energy flows from a particular trophic level to the next trophic level, some energy is always lost as heat at each step.",
+    "source": "NCERT Class 12 Biology — Ecosystem"
+  },
+  {
+    "id": "cbse12_bio_evo_07",
+    "exam": "CBSE-12",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "In the Hardy-Weinberg equation $p^2 + 2pq + q^2 = 1$, what does the term $2pq$ represent?",
+    "options": [
+      "Frequency of homozygous dominant individuals ($AA$)",
+      "Frequency of homozygous recessive individuals ($aa$)",
+      "Frequency of heterozygous individuals ($Aa$)",
+      "Total number of alleles in the population"
+    ],
+    "correctIndex": 2,
+    "hint": "$p$ is the frequency of allele $A$ and $q$ is the frequency of allele $a$.",
+    "explanation": "In the binomial expansion $(p + q)^2 = p^2 + 2pq + q^2 = 1$, $p^2$ represents the frequency of $AA$, $q^2$ represents $aa$, and $2pq$ represents the frequency of heterozygous ($Aa$) individuals.",
+    "source": "NCERT Class 12 Biology — Evolution"
+  }
+]

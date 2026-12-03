@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_c_se_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the $\\text{pH}$ of a $0.001\\text{ M}$ aqueous $\\text{HCl}$ solution at $298\\text{ K}$ (assuming complete dissociation)?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "hint": "Write $[\\text{H}^+] = 10^{-3}\\text{ M}$ and use $\\text{pH} = -\\log_{10}[\\text{H}^+]$.",
+    "explanation": "Since $\\text{HCl}$ is a strong acid, $[\\text{H}^+] = 0.001\\text{ M} = 10^{-3}\\text{ M}$. Thus, $\\text{pH} = -\\log_{10}(10^{-3}) = 3$.",
+    "source": "NCERT Chemistry Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_c_sbc_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "How many moles are present in $36\\text{ g}$ of pure water ($\\text{H}_2\\text{O}$, molar mass $= 18\\text{ g/mol}$)?",
+    "options": [
+      "$1\\text{ mol}$",
+      "$2\\text{ mol}$",
+      "$3\\text{ mol}$",
+      "$18\\text{ mol}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $n = \\frac{\\text{Given mass}}{\\text{Molar mass}}$.",
+    "explanation": "Number of moles of water $= \\frac{36\\text{ g}}{18\\text{ g/mol}} = 2\\text{ mol}$.",
+    "source": "NCERT Chemistry Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_c_sa_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "According to the Pauli Exclusion Principle, what is the maximum number of electrons that can occupy a single atomic orbital?",
+    "options": [
+      "$1$",
+      "$2$ (with opposite spins)",
+      "$6$",
+      "$8$"
+    ],
+    "correctIndex": 1,
+    "hint": "No two electrons in an atom can have the same set of all four quantum numbers.",
+    "explanation": "The Pauli Exclusion Principle implies that an orbital can hold a maximum of $2$ electrons, and these two electrons must have opposite spins ($+\\frac{1}{2}$ and $-\\frac{1}{2}$).",
+    "source": "NCERT Chemistry Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_ce_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of electrical resistivity ($\\rho$)?",
+    "options": [
+      "$\\Omega$ (Ohm)",
+      "$\\Omega\\cdot\\text{m}$ (Ohm-metre)",
+      "$\\Omega/\\text{m}$",
+      "$\\text{S/m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $R = \\rho \\frac{l}{A} \\implies \\rho = \\frac{RA}{l}$.",
+    "explanation": "From $\\rho = \\frac{RA}{l}$, the SI unit of resistivity is $\\frac{\\Omega \\cdot \\text{m}^2}{\\text{m}} = \\Omega\\cdot\\text{m}$ (Ohm-metre).",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_dnan_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In $\\beta^-$-decay of a radioactive nucleus, a neutron converts into a proton inside the nucleus along with the emission of:",
+    "options": [
+      "A positron and a neutrino",
+      "An electron and an antineutrino",
+      "An $\\alpha$-particle and a gamma photon",
+      "Two neutrons"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the weak nuclear reaction $n \\to p + e^- + \\bar{\\nu}_e$.",
+    "explanation": "In $\\beta^-$-decay, a neutron transforms into a proton within the nucleus, emitting an electron ($e^-$) and an electron antineutrino ($\\bar{\\nu}_e$) to conserve charge, lepton number, and energy-momentum.",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_emwo_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Which type of mirror is used by dentists to view an enlarged, upright image of a patient's teeth?",
+    "options": [
+      "Plane mirror",
+      "Convex mirror",
+      "Concave mirror",
+      "Diverging spherical mirror"
+    ],
+    "correctIndex": 2,
+    "hint": "When an object is placed between the pole and the principal focus of this mirror, it forms a virtual, erect, and magnified image.",
+    "explanation": "A concave mirror forms a virtual, erect, and magnified image when the object (tooth) is placed within its focal length ($u < f$), making it ideal for dentists.",
+    "source": "NCERT Physics Class 10–12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_ed_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "In a $p$-type extrinsic semiconductor, what are the majority charge carriers?",
+    "options": [
+      "Free electrons",
+      "Holes",
+      "Protons",
+      "Neutrons"
+    ],
+    "correctIndex": 1,
+    "hint": "The 'p' in $p$-type stands for positive-type charge carriers created by trivalent acceptor impurities.",
+    "explanation": "Doping pure Si or Ge with a trivalent impurity (e.g., B, Al, In) creates an abundance of holes, making holes the majority charge carriers and electrons the minority carriers ($n_h \\gg n_e$).",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_es_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "According to Coulomb's law, if the distance $r$ between two fixed point charges in vacuum is doubled, the electrostatic force $F$ between them becomes:",
+    "options": [
+      "Doubled ($2F$)",
+      "Halved ($F/2$)",
+      "Reduced to one-fourth ($F/4$)",
+      "Increased four times ($4F$)"
+    ],
+    "correctIndex": 2,
+    "hint": "Coulomb's force follows the inverse-square law: $F \\propto \\frac{1}{r^2}$.",
+    "explanation": "Since $F = \\frac{1}{4\\pi\\varepsilon_0}\\frac{|q_1 q_2|}{r^2}$, doubling the distance ($r' = 2r$) gives $F' = \\frac{F}{2^2} = \\frac{F}{4}$.",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_emi_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the power factor ($\\cos\\phi$) of a purely resistive AC circuit?",
+    "options": [
+      "$0$",
+      "$0.5$",
+      "$1$",
+      "$\\frac{1}{\\sqrt{2}}$"
+    ],
+    "correctIndex": 2,
+    "hint": "In a purely resistive AC circuit, alternating current and voltage are in the same phase ($\\phi = 0^\\circ$).",
+    "explanation": "In a purely resistive AC circuit, the phase difference between voltage and current is $\\phi = 0^\\circ$, so the power factor is $\\cos 0^\\circ = 1$.",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_gr_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the relationship between the orbital speed ($v_o$) of a satellite orbiting very close to Earth's surface and the escape speed ($v_e$) from Earth's surface?",
+    "options": [
+      "$v_e = v_o$",
+      "$v_e = \\sqrt{2}\\,v_o$",
+      "$v_e = 2\\,v_o$",
+      "$v_o = \\sqrt{2}\\,v_e$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare $v_o = \\sqrt{gR_E}$ and $v_e = \\sqrt{2gR_E}$.",
+    "explanation": "Near Earth's surface, $v_o = \\sqrt{gR_E} \\approx 7.9\\text{ km/s}$ and $v_e = \\sqrt{2gR_E} \\approx 11.2\\text{ km/s}$, so $v_e = \\sqrt{2}\\,v_o$.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_kin_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "A ball is thrown vertically upwards with an initial speed $u$ under uniform gravity $g$. At the highest point of its flight, what are its velocity and acceleration?",
+    "options": [
+      "Velocity $= 0$, acceleration $= 0$",
+      "Velocity $= 0$, acceleration $= g$ downwards",
+      "Velocity $= u$, acceleration $= g$ upwards",
+      "Velocity $= g$, acceleration $= 0$"
+    ],
+    "correctIndex": 1,
+    "hint": "Gravity continues to act even at the instant the ball momentarily stops at the top.",
+    "explanation": "At the highest point, the ball momentarily comes to rest so its instantaneous velocity is $0$, while gravitational acceleration $g$ continues to act vertically downwards.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_lm_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of impulse ($\\vec{J} = \\vec{F}\\Delta t$)?",
+    "options": [
+      "$\\text{N/s}$",
+      "$\\text{N}\\cdot\\text{s}$ (or $\\text{kg}\\cdot\\text{m/s}$)",
+      "$\\text{J/s}$",
+      "$\\text{N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Impulse equals the change in linear momentum ($\\Delta\\vec{p}$).",
+    "explanation": "Impulse is the product of force (Newton, $\\text{N}$) and time (second, $\\text{s}$), equal to the change in momentum, so its SI unit is $\\text{N}\\cdot\\text{s}$ (equivalent to $\\text{kg}\\cdot\\text{m/s}$).",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_mecm_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the nature of the magnetic force between two long, parallel straight conductors carrying steady electric currents in the *same* direction?",
+    "options": [
+      "Repulsive",
+      "Attractive",
+      "Zero",
+      "Perpendicular to the plane of the wires"
+    ],
+    "correctIndex": 1,
+    "hint": "Parallel currents attract; antiparallel (opposite) currents repel.",
+    "explanation": "By the right-hand thumb rule and Lorentz force $\\vec{F} = I(\\vec{L} \\times \\vec{B})$, two parallel conductors carrying currents in the same direction attract each other.",
+    "source": "NCERT Physics Class 12 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_mspr_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "For a rigid body rotating about a fixed axis, what is the relation between net external torque ($\\tau$), moment of inertia ($I$), and angular acceleration ($\\alpha$)?",
+    "options": [
+      "$\\tau = \\frac{I}{\\alpha}$",
+      "$\\tau = I\\alpha$",
+      "$\\tau = \\frac{1}{2}I\\alpha^2$",
+      "$\\tau = I\\alpha^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare with the translational analogue $F = ma$.",
+    "explanation": "The rotational analogue of Newton's Second Law ($F = ma$) for a rigid body about a fixed axis is $\\tau = I\\alpha$.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  },
+  {
+    "id": "neet_p_ow_02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the fundamental relation connecting wave speed ($v$), frequency ($f$), and wavelength ($\\lambda$) of a progressive wave?",
+    "options": [
+      "$v = \\frac{f}{\\lambda}$",
+      "$v = f\\lambda$",
+      "$v = \\frac{\\lambda}{f}$",
+      "$v = f\\lambda^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "A wave travels one wavelength $\\lambda$ in one time period $T = \\frac{1}{f}$.",
+    "explanation": "Since a wave advances a distance of one wavelength $\\lambda$ in one time period $T$, its speed is $v = \\frac{\\lambda}{T} = f\\lambda$.",
+    "source": "NCERT Physics Class 11 / NEET-UG (pattern-based)"
+  }
+]

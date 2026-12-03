@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc_qa_sci_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the compound interest on ₹$10,000$ at $10\\%$ per annum for $2$ years, compounded annually?",
+    "options": [
+      "₹$2,000$",
+      "₹$2,100$",
+      "₹$2,200$",
+      "₹$2,400$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $A = P\\left(1 + \\frac{R}{100}\\right)^T$ and $\\text{CI} = A - P$.",
+    "explanation": "$A = 10000\\left(1 + \\frac{10}{100}\\right)^2 = 10000 \\times 1.21 = \\text{₹}12,100$. Compound Interest $= 12100 - 10000 = \\text{₹}2,100$.",
+    "source": "SSC-CGL Quantitative Aptitude — Compound Interest"
+  },
+  {
+    "id": "ssc_qa_tw_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "If $12$ men can complete a piece of work in $15$ days, in how many days can $18$ men complete the same work (working at the same rate)?",
+    "options": [
+      "$8$ days",
+      "$10$ days",
+      "$12$ days",
+      "$22.5$ days"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $M_1 D_1 = M_2 D_2$.",
+    "explanation": "Since total man-days remain constant, $12 \\times 15 = 18 \\times D_2 \\implies D_2 = \\frac{180}{18} = 10$ days.",
+    "source": "SSC-CGL Quantitative Aptitude — Time & Work"
+  },
+  {
+    "id": "ssc_qa_tsd_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "A car covers a certain distance at $40\\text{ km/h}$ and returns along the same route at $60\\text{ km/h}$. What is its average speed for the entire journey?",
+    "options": [
+      "$45\\text{ km/h}$",
+      "$48\\text{ km/h}$",
+      "$50\\text{ km/h}$",
+      "$52\\text{ km/h}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For equal distances at speeds $x$ and $y$, average speed $= \\frac{2xy}{x + y}$.",
+    "explanation": "Average speed $= \\frac{2 \\times 40 \\times 60}{40 + 60} = \\frac{4800}{100} = 48\\text{ km/h}$.",
+    "source": "SSC-CGL Quantitative Aptitude — Time, Speed & Distance"
+  },
+  {
+    "id": "ssc_qa_th_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If $\\tan\\theta = \\frac{1}{\\sqrt{3}}$ (where $0^\\circ < \\theta < 90^\\circ$), what is the value of $\\sin\\theta + \\cos\\theta$?",
+    "options": [
+      "$\\frac{1 + \\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{3} - 1}{2}$",
+      "$1$",
+      "$\\sqrt{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the acute angle $\\theta$ from $\\tan\\theta = \\frac{1}{\\sqrt{3}}$.",
+    "explanation": "Since $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\theta = 30^\\circ$. Therefore, $\\sin 30^\\circ + \\cos 30^\\circ = \\frac{1}{2} + \\frac{\\sqrt{3}}{2} = \\frac{1 + \\sqrt{3}}{2}$.",
+    "source": "SSC-CGL Quantitative Aptitude — Trigonometry"
+  },
+  {
+    "id": "upsc_csat_bndi_08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the greatest 3-digit number that is completely divisible by $15$, $20$, and $25$?",
+    "options": [
+      "$600$",
+      "$750$",
+      "$900$",
+      "$975$"
+    ],
+    "correctIndex": 2,
+    "hint": "First find $\\text{LCM}(15, 20, 25)$, then find its largest 3-digit multiple.",
+    "explanation": "$\\text{LCM}(15, 20, 25) = 300$. The multiples of $300$ are $300, 600, 900, 1200, \\dots$, so the greatest 3-digit multiple is $900$.",
+    "source": "UPSC CSAT — Basic Numeracy (LCM & Divisibility)"
+  },
+  {
+    "id": "upsc_csat_clr_08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "If `DELHI` is coded as `EFMIJ`, how is `MUMBAI` coded in the same code language?",
+    "options": [
+      "`NVNCBJ`",
+      "`NVNDBJ`",
+      "`NUNCBJ`",
+      "`MVNCBJ`"
+    ],
+    "correctIndex": 0,
+    "hint": "Each letter in `DELHI` is shifted forward by $1$ position in the English alphabet.",
+    "explanation": "Shifting each letter of `MUMBAI` forward by $+1$ gives: M$\\to$N, U$\\to$V, M$\\to$N, B$\\to$C, A$\\to$B, I$\\to$J, i.e., `NVNCBJ`.",
+    "source": "UPSC CSAT — Logical Reasoning (Coding)"
+  },
+  {
+    "id": "upsc_gs1_amac_08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which of the following Indus Valley (Harappan) sites is famous for its brick-lined dockyard structure?",
+    "options": [
+      "Kalibangan",
+      "Lothal",
+      "Dholavira",
+      "Banawali"
+    ],
+    "correctIndex": 1,
+    "hint": "It is located in Gujarat near the Bhogava river (Gulf of Khambhat).",
+    "explanation": "Lothal (in Gujarat) is a prominent Indus Valley site famous for its large brick-built tidal dockyard, bead-making factories, and maritime trade.",
+    "source": "Ancient Indian History — Indus Valley Civilisation"
+  },
+  {
+    "id": "upsc_gs1_ce_08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which international institution publishes the flagship *World Economic Outlook* report?",
+    "options": [
+      "World Bank",
+      "International Monetary Fund (IMF)",
+      "World Trade Organisation (WTO)",
+      "World Economic Forum (WEF)"
+    ],
+    "correctIndex": 1,
+    "hint": "This Bretton Woods institution also publishes the *Global Financial Stability Report*.",
+    "explanation": "The International Monetary Fund (IMF) publishes the *World Economic Outlook* twice a year (with interim updates), analysing global macroeconomic developments.",
+    "source": "UPSC General Studies — International Reports & Organisations"
+  },
+  {
+    "id": "upsc_gs1_ge_08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Which international treaty is specifically dedicated to the conservation and sustainable (wise) use of wetlands?",
+    "options": [
+      "Basel Convention",
+      "Ramsar Convention",
+      "Rotterdam Convention",
+      "Bonn Convention"
+    ],
+    "correctIndex": 1,
+    "hint": "It was adopted in an Iranian city in 1971.",
+    "explanation": "The Ramsar Convention on Wetlands (adopted in Ramsar, Iran, in 1971) is an intergovernmental treaty providing the framework for the conservation and wise use of wetlands and their resources.",
+    "source": "UPSC Environment & Ecology — International Conventions"
+  },
+  {
+    "id": "upsc_gs1_iesd_08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What does 'Repo Rate' refer to in the Reserve Bank of India's (RBI) monetary policy framework?",
+    "options": [
+      "The rate at which RBI borrows money from commercial banks without collateral",
+      "The interest rate at which RBI lends short-term funds to commercial banks against eligible government securities",
+      "The minimum cash reserve commercial banks must maintain with RBI",
+      "The interest rate at which commercial banks lend to their prime corporate borrowers"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the primary policy rate used by the Monetary Policy Committee (MPC) to manage liquidity and inflation.",
+    "explanation": "The Repo Rate (Repurchase Option Rate) is the interest rate at which the Reserve Bank of India lends short-term money to commercial banks against government securities under a repurchase agreement.",
+    "source": "UPSC Indian Economy — Monetary Policy & Banking"
+  },
+  {
+    "id": "upsc_gs1_ip_08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Under which Article of the Constitution of India can the Supreme Court issue writs (Habeas Corpus, Mandamus, Prohibition, Quo Warranto, and Certiorari) for the enforcement of Fundamental Rights?",
+    "options": [
+      "Article 19",
+      "Article 32",
+      "Article 131",
+      "Article 226"
+    ],
+    "correctIndex": 1,
+    "hint": "Article 226 empowers High Courts, whereas this Article (called the 'heart and soul' of the Constitution by Dr. Ambedkar) empowers the Supreme Court.",
+    "explanation": "Article 32 (Right to Constitutional Remedies) empowers the Supreme Court to issue writs for the enforcement of Fundamental Rights, whereas Article 226 empowers High Courts.",
+    "source": "Indian Polity — Fundamental Rights"
+  },
+  {
+    "id": "upsc_gs1_mih_08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Who founded the 'Servants of India Society' in Pune in 1905?",
+    "options": [
+      "Bal Gangadhar Tilak",
+      "Gopal Krishna Gokhale",
+      "Lala Lajpat Rai",
+      "Bipin Chandra Pal"
+    ],
+    "correctIndex": 1,
+    "hint": "He was a prominent Moderate leader of the Indian National Congress and Mahatma Gandhi's political mentor.",
+    "explanation": "Gopal Krishna Gokhale founded the Servants of India Society in Pune in 1905 to train Indians for selfless national service and social reform.",
+    "source": "Modern Indian History — Socio-Political Organisations"
+  },
+  {
+    "id": "upsc_gs1_st_08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Graduation",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 20,
+    "question": "What is the primary scientific objective of ISRO's Aditya-L1 mission?",
+    "options": [
+      "Landing a rover on the lunar south pole",
+      "Studying the Sun (including the solar corona, chromosphere, and solar wind) from a halo orbit around the Sun-Earth Lagrange point L1",
+      "Mapping the surface of Mars",
+      "Operating a crewed space station in Low Earth Orbit"
+    ],
+    "correctIndex": 1,
+    "hint": "'Aditya' means the Sun in Sanskrit, and L1 is located about $1.5\\text{ million km}$ from Earth towards the Sun.",
+    "explanation": "Aditya-L1 is India's first space-based solar observatory, placed in a halo orbit around the Sun-Earth Lagrange point L1 to continuously observe the Sun without occultation or eclipses.",
+    "source": "UPSC Science & Technology — Space Technology (ISRO)"
+  },
+  {
+    "id": "cbse10_eng_drs_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "Fill in the blank with the most appropriate determiner:\n\"______ of the two sisters was willing to give up her claim.\"",
+    "options": [
+      "Both",
+      "Neither",
+      "All",
+      "Many"
+    ],
+    "correctIndex": 1,
+    "hint": "Notice the singular verb 'was' and singular pronoun 'her', referring to two people.",
+    "explanation": "'Neither' refers to not one nor the other of two persons or things and takes a singular verb ('was') and singular pronoun ('her'). 'Both', 'All', and 'Many' take plural verbs.",
+    "source": "CBSE Class 10 English Grammar — Determiners"
+  },
+  {
+    "id": "cbse10_eng_ffpp_09",
+    "exam": "CBSE-10",
+    "classLevel": "10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 15,
+    "question": "In Robert Frost's poem *Dust of Snow*, which bird shook down the dust of snow from the hemlock tree onto the poet?",
+    "options": [
+      "A sparrow",
+      "A crow",
+      "A nightingale",
+      "A pigeon"
+    ],
+    "correctIndex": 1,
+    "hint": "Both the bird and the hemlock tree are traditionally associated with gloom, yet they uplifted the poet's mood.",
+    "explanation": "In *Dust of Snow*, a crow perched on a hemlock tree shook down snow onto the poet, changing his mood and saving some part of a day he had rued.",
+    "source": "NCERT Class 10 English (First Flight) — Dust of Snow"
+  }
+]

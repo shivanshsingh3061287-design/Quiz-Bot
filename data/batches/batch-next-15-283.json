@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_math_qeb_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2 - 5x + 3 = 0$, then $\\alpha^3 + \\beta^3 = 80$.\\nReason (R): For $ax^2 + bx + c = 0$ ($a \\neq 0$), $\\alpha + \\beta = -\\frac{b}{a}$, $\\alpha\\beta = \\frac{c}{a}$, and $\\alpha^3 + \\beta^3 = (\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta)$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $\\alpha + \\beta = 5$ and $\\alpha\\beta = 3$ into $(\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta)$.",
+    "explanation": "From $x^2 - 5x + 3 = 0$, $\\alpha + \\beta = 5$ and $\\alpha\\beta = 3$. Therefore $\\alpha^3 + \\beta^3 = 5^3 - 3(3)(5) = 125 - 45 = 80$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Quadratic Equations)"
+  },
+  {
+    "id": "jee_math_ss_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): For any two distinct positive real numbers $a$ and $b$, their Arithmetic Mean ($A$), Geometric Mean ($G$), and Harmonic Mean ($H$) satisfy $A > G > H$ and $G^2 = AH$.\\nReason (R): Since $(\\sqrt{a} - \\sqrt{b})^2 > 0$ for $a \\neq b$, we obtain $\\frac{a + b}{2} > \\sqrt{ab}$, and $H = \\frac{2ab}{a + b} = \\frac{G^2}{A} < G$.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Expand $(\\sqrt{a} - \\sqrt{b})^2 > 0$ and use $A = \\frac{a+b}{2}$, $G = \\sqrt{ab}$, $H = \\frac{2ab}{a+b}$.",
+    "explanation": "Expanding $(\\sqrt{a} - \\sqrt{b})^2 > 0$ gives $A > G$. Since $A \\cdot H = \\frac{a+b}{2} \\cdot \\frac{2ab}{a+b} = ab = G^2$, $A > G$ implies $\\frac{G}{H} = \\frac{A}{G} > 1$, so $G > H$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Sequences & Series)"
+  },
+  {
+    "id": "jee_math_srf_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements on counting relations:\\nStatement I: If $A$ and $B$ are finite sets with $|A| = m$ and $|B| = n$, the total number of relations from $A$ to $B$ is $2^{mn}$.\\nStatement II: On a finite set $A$ with $|A| = n$, the number of reflexive relations is $2^{n(n-1)}$ and the number of symmetric relations is $2^{\\frac{n(n+1)}{2}}$.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "A relation on $A$ corresponds to a subset of the $n \\times n$ matrix of pairs $(a_i, a_j)$.",
+    "explanation": "Both statements are true. $|A \\times B| = mn$, so there are $2^{mn}$ subsets (relations). On $A \\times A$, a reflexive relation fixes the $n$ diagonal pairs $(a_i, a_i)$ and freely chooses among $n^2 - n = n(n-1)$ off-diagonal pairs ($2^{n(n-1)}$); a symmetric relation freely chooses the $n$ diagonal pairs and $\\frac{n(n-1)}{2}$ upper-triangular pairs, totalling $\\frac{n(n+1)}{2}$ independent choices ($2^{n(n+1)/2}$).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Sets, Relations & Functions)"
+  },
+  {
+    "id": "jee_math_sp_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Statistical / Probability Quantity) with List II (Exact Formula):\\nList I:\\n(A) Variance of the first $n$ natural numbers ($1, 2, \\dots, n$)\\n(B) Mean of a Binomial distribution $B(n, p)$\\n(C) Variance of a Binomial distribution $B(n, p)$\\n(D) New variance when every observation of variance $\\sigma^2$ is multiplied by $k$\\n\\nList II:\\n(I) $np$\\n(II) $k^2\\sigma^2$\\n(III) $\\frac{n^2 - 1}{12}$\\n(IV) $np(1 - p)$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\text{Var}(kX) = k^2\\text{Var}(X)$ and standard formulas for $B(n,p)$.",
+    "explanation": "The variance of $1, 2, \\dots, n$ is $\\frac{n^2 - 1}{12}$ (A-III); for $B(n, p)$, mean $= np$ (B-I) and variance $= np(1 - p)$ (C-IV); and scaling all observations by $k$ multiplies variance by $k^2$ (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Statistics & Probability)"
+  },
+  {
+    "id": "jee_math_3d_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case-Based Data: A line $L$ passes through the point $P(1, 2, 3)$ and is perpendicular to both the vectors $\\vec{u} = \\hat{i} + 2\\hat{j} - 2\\hat{k}$ and $\\vec{v} = 2\\hat{i} - \\hat{j} + \\hat{k}$. What is the acute angle made by the line $L$ with the $z$-axis?",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the direction vector $\\vec{d} = \\vec{u} \\times \\vec{v}$ and find $|\\cos\\gamma| = \\frac{|d_z|}{|\\vec{d}|}$.",
+    "explanation": "The direction vector of $L$ is $\\vec{d} = \\vec{u} \\times \\vec{v} = (1, 2, -2) \\times (2, -1, 1) = 0\\hat{i} - 5\\hat{j} - 5\\hat{k}$. Its magnitude is $\\sqrt{0 + 25 + 25} = 5\\sqrt{2}$. Thus $|\\cos\\gamma| = \\frac{|-5|}{5\\sqrt{2}} = \\frac{1}{\\sqrt{2}}$, so the acute angle with the $z$-axis is $\\frac{\\pi}{4}$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — 3D Geometry)"
+  },
+  {
+    "id": "jee_math_trig_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "On the coordinate graph of $f(x) = 3\\cos x + 4\\sin x + 10$ ($x \\in \\mathbb{R}$), find the maximum value, the minimum value, and their sum.",
+    "options": [
+      "Max $= 15$, Min $= 5$, Sum $= 20$",
+      "Max $= 17$, Min $= 3$, Sum $= 20$",
+      "Max $= 15$, Min $= -5$, Sum $= 10$",
+      "Max $= 14$, Min $= 6$, Sum $= 20$"
+    ],
+    "correctIndex": 0,
+    "hint": "The range of $a\\cos x + b\\sin x$ is $\\left[-\\sqrt{a^2 + b^2}, \\sqrt{a^2 + b^2}\\right]$.",
+    "explanation": "Since $-\\sqrt{3^2 + 4^2} \\le 3\\cos x + 4\\sin x \\le \\sqrt{3^2 + 4^2}$, we have $-5 \\le 3\\cos x + 4\\sin x \\le 5$. Adding $10$ gives $5 \\le f(x) \\le 15$, so the maximum is $15$, the minimum is $5$, and their sum is $20$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Trigonometry)"
+  },
+  {
+    "id": "jee_math_vec_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Let $\\vec{a} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$ and $\\vec{b} = \\hat{i} + 2\\hat{j} - 2\\hat{k}$. Calculate the scalar projection of $\\vec{a}$ on $\\vec{b}$ and the area of the parallelogram with adjacent sides $\\vec{a}$ and $\\vec{b}$.",
+    "options": [
+      "$-\\frac{4}{3}$ and $\\sqrt{65}\\text{ sq. units}$",
+      "$\\frac{4}{3}$ and $\\sqrt{61}\\text{ sq. units}$",
+      "$-\\frac{4}{3}$ and $\\sqrt{61}\\text{ sq. units}$",
+      "$-4$ and $\\sqrt{65}\\text{ sq. units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|}$ for scalar projection and $|\\vec{a} \\times \\vec{b}|$ for parallelogram area.",
+    "explanation": "Here $\\vec{a}\\cdot\\vec{b} = 2(1) + (-1)(2) + 2(-2) = -4$ and $|\\vec{b}| = \\sqrt{1 + 4 + 4} = 3$, so scalar projection $= -\\frac{4}{3}$. Next, $\\vec{a} \\times \\vec{b} = -2\\hat{i} + 6\\hat{j} + 5\\hat{k}$, giving area $= |\\vec{a} \\times \\vec{b}| = \\sqrt{(-2)^2 + 6^2 + 5^2} = \\sqrt{65}\\text{ sq. units}$.",
+    "source": "PYQ-Pattern (JEE-Main Mathematics — Vector Algebra)"
+  },
+  {
+    "id": "jee_phy_ce_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In a balanced Wheatstone bridge, interchanging the positions of the cell (battery) and the galvanometer does not disturb the null-deflection balance condition.\\nReason (R): The balance condition $\\frac{P}{Q} = \\frac{R}{S}$ is algebraically equivalent to $\\frac{P}{R} = \\frac{Q}{S}$, which is the balance condition after interchanging the battery and galvanometer.",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A).",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A).",
+      "Assertion (A) is true, but Reason (R) is false.",
+      "Assertion (A) is false, but Reason (R) is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $\\frac{P}{Q} = \\frac{R}{S}$ by swapping the means $Q$ and $R$.",
+    "explanation": "Interchanging the battery and galvanometer transforms the bridge ratio condition from $\\frac{P}{Q} = \\frac{R}{S}$ into $\\frac{P}{R} = \\frac{Q}{S}$, which is mathematically identical. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main Physics — Current Electricity)"
+  },
+  {
+    "id": "jee_phy_dnan_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match List I (Modern Physics Quantity) with List II (Expression):\\nList I:\\n(A) de Broglie wavelength of an electron accelerated through potential $V$\\n(B) Stopping potential $V_0$ in photoelectric effect\\n(C) Wavelength of the $H_\\alpha$ line ($n_2 = 3 \\to n_1 = 2$) in the Balmer series\\n(D) Binding energy per nucleon of a nucleus\\n\\nList II:\\n(I) $\\frac{h\\nu - \\phi_0}{e}$\\n(II) $\\frac{\\Delta m \\cdot c^2}{A}$\\n(III) $\\frac{1.227}{\\sqrt{V}}\\text{ nm}$\\n(IV) $\\frac{36}{5R}$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $\\frac{1}{\\lambda} = R\\left(\\frac{1}{2^2} - \\frac{1}{3^2}\\right) = \\frac{5R}{36}$ for the $H_\\alpha$ line.",
+    "explanation": "Electron de Broglie wavelength is $\\frac{1.227}{\\sqrt{V}}\\text{ nm}$ (A-III); stopping potential is $\\frac{h\\nu - \\phi_0}{e}$ (B-I); $H_\\alpha$ wavelength is $\\frac{36}{5R}$ (C-IV); and binding energy per nucleon is $\\frac{\\Delta m\\cdot c^2}{A}$ (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Physics — Dual Nature, Atoms & Nuclei)"
+  },
+  {
+    "id": "jee_phy_emw_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List I (Electromagnetic Wave Region) with List II (Typical Wavelength / Source):\\nList I:\\n(A) Gamma rays\\n(B) X-rays\\n(C) Microwaves\\n(D) Infrared waves\\n\\nList II:\\n(I) $10^{-3}\\text{ nm}$ to $1\\text{ nm}$; produced by decelerating fast electrons on high-$Z$ metal targets\\n(II) $1\\text{ mm}$ to $700\\text{ nm}$; produced by hot bodies and molecular vibrations\\n(III) $< 10^{-3}\\text{ nm}$; emitted during nuclear transitions\\n(IV) $0.1\\text{ m}$ to $1\\text{ mm}$; generated by klystron/magnetron valves",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Order the regions from shortest wavelength (gamma rays) to longest among the four (microwaves).",
+    "explanation": "Gamma rays have $\\lambda < 10^{-3}\\text{ nm}$ from nuclear decay (A-III); X-rays span $10^{-3}\\text{–}1\\text{ nm}$ from X-ray tubes (B-I); microwaves span $0.1\\text{ m–}1\\text{ mm}$ from klystrons/magnetrons (C-IV); and infrared waves span $1\\text{ mm–}700\\text{ nm}$ (D-II).",
+    "source": "PYQ-Pattern (JEE-Main Physics — Electromagnetic Waves)"
+  },
+  {
+    "id": "jee_phy_ede_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: In a Vernier callipers with zero error $= 0$, $1$ main scale division ($\\text{MSD}$) equals $1\\text{ mm}$, and $10$ Vernier scale divisions ($\\text{VSD}$) coincide with $9\\text{ MSD}$. While measuring the diameter of a sphere, the main scale reading is $2.4\\text{ cm}$ and the $6^{\\text{th}}$ Vernier division coincides with a main scale division. What is the measured diameter?",
+    "options": [
+      "$2.46\\text{ cm}$",
+      "$2.406\\text{ cm}$",
+      "$2.54\\text{ cm}$",
+      "$2.44\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute Least Count $= 1\\text{ MSD} - 1\\text{ VSD} = 0.01\\text{ cm}$ and add $6 \\times \\text{LC}$ to the main scale reading.",
+    "explanation": "Here $1\\text{ VSD} = \\frac{9}{10}\\text{ mm} = 0.9\\text{ mm}$, so Least Count $= 1\\text{ mm} - 0.9\\text{ mm} = 0.1\\text{ mm} = 0.01\\text{ cm}$. Total reading $= \\text{MSR} + (n \\times \\text{LC}) = 2.4\\text{ cm} + 6(0.01\\text{ cm}) = 2.46\\text{ cm}$.",
+    "source": "PYQ-Pattern (JEE-Main Physics — Experimental Skills)"
+  },
+  {
+    "id": "jee_phy_elec_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "In a square geometry diagram of side $a$, four point charges $+q, +q, -q, -q$ are placed at the four corners $A, B, C, D$ in cyclic order. What are the electric potential $V$ and magnitude of the net electric field $E$ at the centre $O$ of the square?",
+    "options": [
+      "$V = 0$ and $E = \\frac{\\sqrt{2}\\,q}{\\pi\\varepsilon_0 a^2}$",
+      "$V = 0$ and $E = 0$",
+      "$V = \\frac{q}{\\pi\\varepsilon_0 a}$ and $E = \\frac{\\sqrt{2}\\,q}{\\pi\\varepsilon_0 a^2}$",
+      "$V = 0$ and $E = \\frac{q}{\\sqrt{2}\\pi\\varepsilon_0 a^2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Distance from each corner to $O$ is $r = \\frac{a}{\\sqrt{2}}$; add diagonal field vectors along $OC$ and $OD$ at $90^\\circ$.",
+    "explanation": "Since all four corners are at distance $r = \\frac{a}{\\sqrt{2}}$ from $O$, $V = \\frac{1}{4\\pi\\varepsilon_0 r}(q + q - q - q) = 0$. For the field, charges at $A(+q)$ and $C(-q)$ produce $\\frac{2kq}{r^2}$ along $OC$, while $B(+q)$ and $D(-q)$ produce $\\frac{2kq}{r^2}$ along $OD$. Since $OC \\perp OD$, $E = \\sqrt{2}\\left(\\frac{2kq}{a^2/2}\\right) = \\frac{4\\sqrt{2}\\,q}{4\\pi\\varepsilon_0 a^2} = \\frac{\\sqrt{2}\\,q}{\\pi\\varepsilon_0 a^2}$.",
+    "source": "PYQ-Pattern (JEE-Main Physics — Electrostatics)"
+  },
+  {
+    "id": "jee_phy_emi_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding resonance in a series $LCR$ AC circuit:\\nStatement I: The quality factor $Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$ measures the sharpness of resonance; a higher $Q$-factor corresponds to a narrower bandwidth $\\Delta\\omega = \\frac{R}{L}$.\\nStatement II: At the half-power angular frequencies $\\omega_1$ and $\\omega_2$, the current amplitude drops to $\\frac{I_{\\max}}{\\sqrt{2}}$ and the average power dissipated is half the maximum resonant power.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $Q = \\frac{\\omega_0}{\\Delta\\omega}$ and $P \\propto I_{\\text{rms}}^2$.",
+    "explanation": "Both statements are true. Since $Q = \\frac{\\omega_0}{\\Delta\\omega} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$ with $\\Delta\\omega = \\omega_2 - \\omega_1 = \\frac{R}{L}$, a larger $Q$ yields a sharper resonance peak. At $\\omega_1, \\omega_2$, $I = \\frac{I_{\\max}}{\\sqrt{2}}$, so $P = I_{\\text{rms}}^2 R$ drops to half its resonant value.",
+    "source": "PYQ-Pattern (JEE-Main Physics — Alternating Current)"
+  },
+  {
+    "id": "jee_phy_kin_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Data: A projectile is launched from horizontal ground with initial speed $u = 20\\text{ m s}^{-1}$ at an angle $\\theta = 30^\\circ$ above the horizontal (take $g = 10\\text{ m s}^{-2}$). What are its maximum height $H$ and horizontal range $R$?",
+    "options": [
+      "$H = 5\\text{ m}$, $R = 20\\sqrt{3}\\text{ m}$",
+      "$H = 10\\text{ m}$, $R = 20\\sqrt{3}\\text{ m}$",
+      "$H = 5\\text{ m}$, $R = 40\\text{ m}$",
+      "$H = 15\\text{ m}$, $R = 20\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $H = \\frac{u^2\\sin^2\\theta}{2g}$ and $R = \\frac{u^2\\sin 2\\theta}{g}$.",
+    "explanation": "Maximum height $H = \\frac{20^2 \\sin^2 30^\\circ}{2 \\times 10} = \\frac{400 \\times 0.25}{20} = 5\\text{ m}$. Horizontal range $R = \\frac{20^2 \\sin 60^\\circ}{10} = 40 \\times \\frac{\\sqrt{3}}{2} = 20\\sqrt{3}\\text{ m}$.",
+    "source": "PYQ-Pattern (JEE-Main Physics — Kinematics)"
+  },
+  {
+    "id": "jee_phy_mem_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements regarding electrical measuring instruments:\\nStatement I: A moving-coil galvanometer is converted into an ammeter by connecting a low-resistance shunt in parallel, and into a voltmeter by connecting a high resistance in series.\\nStatement II: An ideal ammeter has zero resistance so it does not alter the branch current, whereas an ideal voltmeter has infinite resistance so it draws zero current when connected in parallel.\\nIn the light of the above statements, choose the correct answer:",
+    "options": [
+      "Both Statement I and Statement II are true.",
+      "Statement I is true, but Statement II is false.",
+      "Statement I is false, but Statement II is true.",
+      "Both Statement I and Statement II are false."
+    ],
+    "correctIndex": 0,
+    "hint": "Ammeters are wired in series (need minimal resistance); voltmeters are wired in parallel (need maximal resistance).",
+    "explanation": "Both statements are true. A parallel shunt lowers the effective resistance and bypasses excess current for an ammeter, while a high series resistance raises effective resistance to limit current through a voltmeter.",
+    "source": "PYQ-Pattern (JEE-Main Physics — Magnetic Effects & Magnetism)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem_phy_wep_10",
+    "exam": "JEE-Main",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "A spring of force constant $k = 800\\text{ N/m}$ is already stretched by $5\\text{ cm}$. What is the work done in extending it further from $5\\text{ cm}$ to $15\\text{ cm}$?",
+    "options": [
+      "$4\\text{ J}$",
+      "$8\\text{ J}$",
+      "$12\\text{ J}$",
+      "$16\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $W = \\frac{1}{2}k(x_2^2 - x_1^2)$ with $x_1$ and $x_2$ in metres.",
+    "explanation": "Converting to metres, $x_1 = 0.05\\text{ m}$ and $x_2 = 0.15\\text{ m}$. Work done $W = \\frac{1}{2}(800)(0.15^2 - 0.05^2) = 400(0.0225 - 0.0025) = 400 \\times 0.02 = 8\\text{ J}$.",
+    "source": "JEE Main Physics Syllabus (Work, Energy & Power)"
+  },
+  {
+    "id": "neet_bio_bhw_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which mosquito genus acts as the vector for both dengue and chikungunya?",
+    "options": [
+      "*Anopheles*",
+      "*Culex*",
+      "*Aedes*",
+      "*Mansonia*"
+    ],
+    "correctIndex": 2,
+    "hint": "Female *Anopheles* transmits malaria; this day-biting mosquito transmits dengue and chikungunya.",
+    "explanation": "Dengue and chikungunya are viral diseases transmitted by *Aedes* mosquitoes (especially *Aedes aegypti*).",
+    "source": "NEET-UG Biology Syllabus (Human Health and Disease)"
+  },
+  {
+    "id": "neet_bio_bta_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Why does the *Bt* toxin protein produced by *Bacillus thuringiensis* NOT kill the bacterium itself?",
+    "options": [
+      "The bacterium has a thick chitinous cell wall",
+      "The toxin exists as an inactive protoxin in the bacterium and becomes active only in the alkaline pH of the insect gut",
+      "The bacterium immediately degrades the toxin inside its cytoplasm",
+      "The toxin requires sunlight to become active"
+    ],
+    "correctIndex": 1,
+    "hint": "Think about the pH difference inside the bacterium versus the midgut of the insect.",
+    "explanation": "The *Bt* toxin exists as inactive protoxins inside *Bacillus thuringiensis*. Once ingested by an insect, the alkaline pH of its gut solubilises the crystals and converts the protoxin into active toxin.",
+    "source": "NEET-UG Biology Syllabus (Biotechnology and its Applications)"
+  },
+  {
+    "id": "neet_bio_csf_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which stage of mitosis is best suited for studying the morphology of chromosomes?",
+    "options": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "correctIndex": 1,
+    "hint": "At this stage, condensation of chromosomes is complete and they align at the equator.",
+    "explanation": "At metaphase, chromosomes are maximally condensed and aligned along the equatorial plate, making their morphology easiest to observe under a microscope.",
+    "source": "NEET-UG Biology Syllabus (Cell Cycle and Cell Division)"
+  },
+  {
+    "id": "neet_bio_dlw_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which class of fungi is commonly known as 'imperfect fungi' because only their asexual or vegetative phases are known?",
+    "options": [
+      "Phycomycetes",
+      "Ascomycetes",
+      "Basidiomycetes",
+      "Deuteromycetes"
+    ],
+    "correctIndex": 3,
+    "hint": "Examples include *Alternaria*, *Colletotrichum*, and *Trichoderma*.",
+    "explanation": "Deuteromycetes are called imperfect fungi because only their asexual or vegetative stages have been discovered; when sexual forms are found, they are moved into Ascomycetes or Basidiomycetes.",
+    "source": "NEET-UG Biology Syllabus (Biological Classification)"
+  },
+  {
+    "id": "neet_bio_ee_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In Alexander von Humboldt's species-area relationship $\\log S = \\log C + Z \\log A$, what is the typical range of the regression coefficient $Z$ for most taxonomic groups and regions?",
+    "options": [
+      "$0.1$ to $0.2$",
+      "$0.6$ to $1.2$",
+      "$1.5$ to $2.0$",
+      "$2.5$ to $3.5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Only for very large areas like entire continents does $Z$ become steeper ($0.6$ to $1.2$).",
+    "explanation": "Ecologists have found that for small-to-moderate regions, the value of $Z$ lies in the remarkably consistent range of $0.1$ to $0.2$ regardless of taxonomic group or region.",
+    "source": "NEET-UG Biology Syllabus (Biodiversity and Conservation)"
+  },
+  {
+    "id": "neet_bio_ep_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the primary nitrogenous waste excreted by bony fishes, aquatic amphibians, and aquatic insects?",
+    "options": [
+      "Urea",
+      "Uric acid",
+      "Ammonia",
+      "Guanine"
+    ],
+    "correctIndex": 2,
+    "hint": "This compound is the most toxic and requires a large amount of water for elimination.",
+    "explanation": "Bony fishes, aquatic amphibians, and aquatic insects are ammonotelic—they excrete ammonia, which is readily soluble in water and diffuses out across body surfaces or gill surfaces.",
+    "source": "NEET-UG Biology Syllabus (Excretory Products and their Elimination)"
+  },
+  {
+    "id": "neet_bio_ge_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which human genetic disorder is caused by the presence of an extra copy of chromosome number $21$ (trisomy of $21$)?",
+    "options": [
+      "Turner's syndrome",
+      "Klinefelter's syndrome",
+      "Down's syndrome",
+      "Phenylketonuria"
+    ],
+    "correctIndex": 2,
+    "hint": "It was first described by Langdon Down in 1866.",
+    "explanation": "Down's syndrome is an autosomal aneuploidy caused by trisomy of chromosome $21$ ($47, +21$).",
+    "source": "NEET-UG Biology Syllabus (Principles of Inheritance and Variation)"
+  },
+  {
+    "id": "neet_bio_hp_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which blood vessel carries oxygenated blood from the lungs to the left atrium of the human heart?",
+    "options": [
+      "Pulmonary artery",
+      "Pulmonary vein",
+      "Superior vena cava",
+      "Aorta"
+    ],
+    "correctIndex": 1,
+    "hint": "Veins carry blood towards the heart; this is an exception among veins as it carries oxygenated blood.",
+    "explanation": "Pulmonary veins collect oxygenated blood from the lungs and deliver it into the left atrium of the heart.",
+    "source": "NEET-UG Biology Syllabus (Body Fluids and Circulation)"
+  },
+  {
+    "id": "neet_bio_mbi_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "In the *lac* operon of *E. coli*, which molecule acts as the inducer by binding to the repressor protein and inactivating it?",
+    "options": [
+      "Glucose",
+      "Lactose (Allolactose)",
+      "Tryptophan",
+      "Galactose"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the substrate for the enzyme $\\beta$-galactosidase.",
+    "explanation": "Lactose (specifically its isomer allolactose) acts as the inducer in the *lac* operon; it binds to the repressor protein, preventing it from binding to the operator and allowing transcription.",
+    "source": "NEET-UG Biology Syllabus (Molecular Basis of Inheritance)"
+  },
+  {
+    "id": "neet_bio_php_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Where does the photolysis (splitting) of water take place during the light reaction of photosynthesis?",
+    "options": [
+      "In the chloroplast stroma",
+      "On the outer membrane of the chloroplast",
+      "On the inner side of the thylakoid membrane (associated with PS II)",
+      "In the mitochondrial matrix"
+    ],
+    "correctIndex": 2,
+    "hint": "The released $\\text{H}^+$ ions accumulate in the thylakoid lumen.",
+    "explanation": "The water-splitting complex is associated with Photosystem II and is located on the inner side of the thylakoid membrane, releasing protons ($\\text{H}^+$) into the lumen.",
+    "source": "NEET-UG Biology Syllabus (Photosynthesis in Higher Plants)"
+  },
+  {
+    "id": "neet_bio_ppg_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which plant growth regulator is known as the 'stress hormone' because it stimulates stomatal closure and increases tolerance to various stresses?",
+    "options": [
+      "Gibberellic acid",
+      "Cytokinin",
+      "Abscisic acid (ABA)",
+      "Indole-3-acetic acid (IAA)"
+    ],
+    "correctIndex": 2,
+    "hint": "It acts as a general plant growth inhibitor and promotes seed dormancy.",
+    "explanation": "Abscisic acid (ABA) stimulates the closure of stomata during water stress and induces seed dormancy, earning it the name 'stress hormone'.",
+    "source": "NEET-UG Biology Syllabus (Plant Growth and Development)"
+  },
+  {
+    "id": "neet_bio_rep_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "In human females, fertilisation of the ovum by a sperm normally takes place in the:",
+    "options": [
+      "Uterus",
+      "Cervix",
+      "Ampullary region of the fallopian tube",
+      "Ovary"
+    ],
+    "correctIndex": 2,
+    "hint": "Both the ovum and sperms must be transported simultaneously to this widened region of the oviduct.",
+    "explanation": "Fertilisation in humans occurs in the ampullary region of the fallopian tube (oviduct).",
+    "source": "NEET-UG Biology Syllabus (Human Reproduction)"
+  },
+  {
+    "id": "neet_bio_soap_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which type of aestivation is observed in *Cassia* and gulmohur, where the margins of sepals or petals overlap one another but not in any particular direction?",
+    "options": [
+      "Valvate",
+      "Twisted",
+      "Imbricate",
+      "Vexillary"
+    ],
+    "correctIndex": 2,
+    "hint": "In twisted aestivation, overlapping occurs in a regular one-way direction; here there is no particular direction.",
+    "explanation": "In imbricate aestivation (as in *Cassia* and gulmohur), the margins of petals overlap one another without any particular direction.",
+    "source": "NEET-UG Biology Syllabus (Morphology of Flowering Plants)"
+  },
+  {
+    "id": "neet_chem_bpc_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which vitamin is chemically known as ascorbic acid, and its deficiency causes scurvy (bleeding gums)?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B12",
+      "Vitamin C",
+      "Vitamin D"
+    ],
+    "correctIndex": 2,
+    "hint": "It is abundant in citrus fruits and amla.",
+    "explanation": "Vitamin C (ascorbic acid) is a water-soluble vitamin abundant in citrus fruits; its deficiency leads to scurvy.",
+    "source": "NEET-UG Chemistry Syllabus (Biomolecules)"
+  }
+]

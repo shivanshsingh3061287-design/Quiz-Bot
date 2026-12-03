@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11_eng_rcnm_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which of the following is a key requirement when writing the 'Summary' section following Note-Making?",
+    "options": [
+      "Using only bullet points and abbreviations",
+      "Writing the main points in complete, connected sentences as a concise paragraph",
+      "Copying the first and last sentences of the passage word for word",
+      "Adding personal opinions and examples not present in the passage"
+    ],
+    "correctIndex": 1,
+    "hint": "Unlike notes, a summary is written in continuous prose.",
+    "explanation": "The summary must condense the main points from the notes into complete, grammatically connected sentences in a single concise paragraph without abbreviations.",
+    "source": "CBSE Class 11 English Core Syllabus (Note-Making & Summarising)"
+  },
+  {
+    "id": "cbse11_math_bt_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which term is the middle term in the binomial expansion of $(x + y)^8$?",
+    "options": [
+      "$4^{\\text{th}}$ term",
+      "$5^{\\text{th}}$ term",
+      "$6^{\\text{th}}$ term",
+      "$8^{\\text{th}}$ term"
+    ],
+    "correctIndex": 1,
+    "hint": "When $n$ is even, the unique middle term is the $\\left(\\frac{n}{2} + 1\\right)^{\\text{th}}$ term.",
+    "explanation": "For $n = 8$ (even), there are $9$ terms, and the middle term is $\\left(\\frac{8}{2} + 1\\right)^{\\text{th}} = 5^{\\text{th}}$ term.",
+    "source": "NCERT Class 11 Mathematics, Ch. 7 (Binomial Theorem)"
+  },
+  {
+    "id": "cbse11_math_cnqe_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "medium",
+    "expectedTimeSec": 40,
+    "question": "What is the complex conjugate of $z = \\frac{1}{2 - 3i}$?",
+    "options": [
+      "$\\frac{2}{13} + \\frac{3}{13}i$",
+      "$\\frac{2}{13} - \\frac{3}{13}i$",
+      "$2 + 3i$",
+      "$-\\frac{2}{13} + \\frac{3}{13}i$"
+    ],
+    "correctIndex": 1,
+    "hint": "First express $z$ in standard $a + ib$ form by multiplying numerator and denominator by $2 + 3i$.",
+    "explanation": "$z = \\frac{2 + 3i}{(2 - 3i)(2 + 3i)} = \\frac{2 + 3i}{4 + 9} = \\frac{2}{13} + \\frac{3}{13}i$. Therefore, $\\bar{z} = \\frac{2}{13} - \\frac{3}{13}i$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 4 (Complex Numbers and Quadratic Equations)"
+  },
+  {
+    "id": "cbse11_math_cs_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the length of the latus rectum of the parabola $y^2 = 12x$?",
+    "options": [
+      "$3$",
+      "$6$",
+      "$12$",
+      "$24$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare with the standard form $y^2 = 4ax$, where length of latus rectum is $4a$.",
+    "explanation": "Comparing $y^2 = 12x$ with $y^2 = 4ax$, the length of the latus rectum is $4a = 12$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 10 (Conic Sections)"
+  },
+  {
+    "id": "cbse11_math_3dg_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the general form of the coordinates of any point lying in the $XZ$-plane?",
+    "options": [
+      "$(0, y, z)$",
+      "$(x, 0, z)$",
+      "$(x, y, 0)$",
+      "$(0, 0, z)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Which coordinate is always zero for points in the $XZ$-plane?",
+    "explanation": "Every point in the $XZ$-plane has its $y$-coordinate equal to $0$, so its coordinates have the form $(x, 0, z)$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 11 (Introduction to Three Dimensional Geometry)"
+  },
+  {
+    "id": "cbse11_math_ld_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Evaluate $\\lim_{x \\to 2} \\frac{x^3 - 8}{x - 2}$.",
+    "options": [
+      "$4$",
+      "$8$",
+      "$12$",
+      "$16$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n-1}$ with $n = 3$ and $a = 2$.",
+    "explanation": "$\\lim_{x \\to 2} \\frac{x^3 - 2^3}{x - 2} = 3(2)^{3 - 1} = 3 \\times 4 = 12$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 12 (Limits and Derivatives)"
+  },
+  {
+    "id": "cbse11_math_li_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What happens to the direction of an inequality sign when both sides of an inequality are multiplied or divided by a negative real number?",
+    "options": [
+      "It remains unchanged",
+      "It reverses",
+      "The inequality turns into an equation",
+      "It becomes undefined"
+    ],
+    "correctIndex": 1,
+    "hint": "Test with $2 < 5$ and multiply both sides by $-1$.",
+    "explanation": "Multiplying or dividing both sides of an inequality by a negative number reverses the sign of the inequality (for example, $2 < 5 \\implies -2 > -5$).",
+    "source": "NCERT Class 11 Mathematics, Ch. 5 (Linear Inequalities)"
+  },
+  {
+    "id": "cbse11_math_pc_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "How many $3$-digit even numbers can be formed from the digits $1, 2, 3, 4, 5, 6$ if repetition of digits is NOT allowed?",
+    "options": [
+      "$60$",
+      "$108$",
+      "$120$",
+      "$216$"
+    ],
+    "correctIndex": 0,
+    "hint": "Fill the units place first using one of the $3$ even digits ($2, 4, 6$).",
+    "explanation": "The units place can be filled in $3$ ways ($2, 4,$ or $6$). The remaining two places can be filled from the remaining $5$ digits in $5 \\times 4 = 20$ ways. Total $= 3 \\times 20 = 60$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 6 (Permutations and Combinations)"
+  },
+  {
+    "id": "cbse11_math_prob_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Two fair coins are tossed simultaneously once. What is the probability of getting at least one head?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$1$"
+    ],
+    "correctIndex": 2,
+    "hint": "List the 4 outcomes in the sample space $\\{HH, HT, TH, TT\\}$.",
+    "explanation": "The outcomes with at least one head are $HH, HT, TH$ ($3$ out of $4$). Hence, the probability is $\\frac{3}{4}$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 14 (Probability)"
+  },
+  {
+    "id": "cbse11_math_rf_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If $A = \\{1, 2\\}$ and $B = \\{3, 4, 5\\}$, how many elements are in the Cartesian product $A \\times B$?",
+    "options": [
+      "$5$",
+      "$6$",
+      "$8$",
+      "$9$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $n(A \\times B) = n(A) \\times n(B)$.",
+    "explanation": "$n(A \\times B) = n(A) \\cdot n(B) = 2 \\times 3 = 6$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 2 (Relations and Functions)"
+  },
+  {
+    "id": "cbse11_math_ss_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the $6^{\\text{th}}$ term of the Geometric Progression (GP): $2, 6, 18, \\dots$?",
+    "options": [
+      "$162$",
+      "$324$",
+      "$486$",
+      "$729$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $a_n = a r^{n-1}$ with $a = 2$ and $r = 3$.",
+    "explanation": "Here $a = 2$ and $r = \\frac{6}{2} = 3$. Thus $a_6 = 2 \\times 3^{6 - 1} = 2 \\times 243 = 486$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 8 (Sequences and Series)"
+  },
+  {
+    "id": "cbse11_math_sets_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "How many subsets does a set $A$ containing $4$ elements have?",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$32$"
+    ],
+    "correctIndex": 2,
+    "hint": "The number of elements in the power set $\\mathcal{P}(A)$ is $2^{n(A)}$.",
+    "explanation": "A set with $n$ elements has $2^n$ subsets. For $n = 4$, the number of subsets is $2^4 = 16$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 1 (Sets)"
+  },
+  {
+    "id": "cbse11_math_stat_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If every observation in a data set is increased by $5$, how does the variance of the data set change?",
+    "options": [
+      "Increases by $5$",
+      "Increases by $25$",
+      "Remains unchanged",
+      "Decreases by $5$"
+    ],
+    "correctIndex": 2,
+    "hint": "Adding a constant shifts both $x_i$ and $\\bar{x}$ by the same amount, leaving deviations $(x_i - \\bar{x})$ unchanged.",
+    "explanation": "Variance is independent of change of origin: adding $5$ to each observation leaves $(x_i - \\bar{x})^2$ unchanged, so the variance remains unchanged.",
+    "source": "NCERT Class 11 Mathematics, Ch. 13 (Statistics)"
+  },
+  {
+    "id": "cbse11_math_sl_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the equation of a straight line passing through the origin $(0, 0)$ with slope $m$?",
+    "options": [
+      "$y = x + m$",
+      "$y = mx$",
+      "$x + y = m$",
+      "$my = x$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $y - y_1 = m(x - x_1)$ with $(x_1, y_1) = (0, 0)$.",
+    "explanation": "Substituting $(x_1, y_1) = (0, 0)$ into the point-slope form $y - y_1 = m(x - x_1)$ gives $y = mx$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 9 (Straight Lines)"
+  },
+  {
+    "id": "cbse11_math_tf_11",
+    "exam": "CBSE-11",
+    "classLevel": 11,
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is $\\cos(\\pi + x)$ equal to?",
+    "options": [
+      "$\\cos x$",
+      "$-\\cos x$",
+      "$\\sin x$",
+      "$-\\sin x$"
+    ],
+    "correctIndex": 1,
+    "hint": "For acute $x$, $\\pi + x$ lies in the third quadrant where cosine is negative.",
+    "explanation": "Using $\\cos(\\pi + x) = \\cos\\pi\\cos x - \\sin\\pi\\sin x = (-1)\\cos x - 0 = -\\cos x$.",
+    "source": "NCERT Class 11 Mathematics, Ch. 3 (Trigonometric Functions)"
+  }
+]

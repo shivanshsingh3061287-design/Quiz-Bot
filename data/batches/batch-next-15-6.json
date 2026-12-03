@@ -1,0 +1,317 @@
+[
+  {
+    "id": "c11_p_td_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "According to the First Law of Thermodynamics, if $\\Delta Q$ is the heat supplied to a system, $\\Delta U$ is the change in its internal energy, and $\\Delta W$ is the work done by the system, which relation is correct?",
+    "options": [
+      "$\\Delta Q = \\Delta U - \\Delta W$",
+      "$\\Delta Q = \\Delta U + \\Delta W$",
+      "$\\Delta U = \\Delta Q + \\Delta W$",
+      "$\\Delta W = \\Delta Q + \\Delta U$"
+    ],
+    "correctIndex": 1,
+    "hint": "Heat supplied to the system goes partly into increasing internal energy and partly into doing external work.",
+    "explanation": "The First Law of Thermodynamics is a statement of conservation of energy: $\\Delta Q = \\Delta U + \\Delta W$, where $\\Delta Q$ is heat supplied to the system, $\\Delta U$ is the change in internal energy, and $\\Delta W$ is work done by the system.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_um_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "What is the dimensional formula of the universal gravitational constant $G$?",
+    "options": [
+      "$[M^1 L^3 T^{-2}]$",
+      "$[M^{-1} L^3 T^{-2}]$",
+      "$[M^{-1} L^2 T^{-2}]$",
+      "$[M^{-1} L^3 T^{-1}]$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use Newton's law of gravitation $F = \\frac{G m_1 m_2}{r^2}$ to express $G = \\frac{F r^2}{m_1 m_2}$.",
+    "explanation": "Since $G = \\frac{F r^2}{m_1 m_2}$, its dimensions are $\\frac{[M^1 L^1 T^{-2}][L^2]}{[M^2]} = [M^{-1} L^3 T^{-2}]$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_wv_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which type of mechanical wave can propagate through all three media—solids, liquids, and gases?",
+    "options": [
+      "Transverse waves only",
+      "Longitudinal waves",
+      "Torsional waves only",
+      "Surface waves only"
+    ],
+    "correctIndex": 1,
+    "hint": "Sound waves in air are an example of this type of wave, which depends on volume (bulk) elasticity.",
+    "explanation": "Longitudinal waves involve compressions and rarefactions (volume elasticity), which all three states of matter (solids, liquids, and gases) possess. Transverse mechanical waves require shear rigidity and therefore cannot propagate through gases or inside bulk liquids.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c11_p_wep_01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "According to the Work-Energy Theorem, the net work done by all forces acting on a particle equals the change in its:",
+    "options": [
+      "Potential energy",
+      "Kinetic energy",
+      "Total mechanical energy",
+      "Linear momentum"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $W_{\\text{net}} = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$.",
+    "explanation": "The Work-Energy Theorem states that the change in kinetic energy of a particle is equal to the work done on it by the net force: $W_{\\text{net}} = K_f - K_i = \\Delta K$.",
+    "source": "NCERT Physics Class 11 (pattern-based)"
+  },
+  {
+    "id": "c12_b_bc_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "Conserving threatened animals and plants by taking them out from their natural habitat and placing them in special settings like zoological parks, botanical gardens, and seed banks is called:",
+    "options": [
+      "In-situ conservation",
+      "Ex-situ conservation",
+      "Biomagnification",
+      "Eutrophication"
+    ],
+    "correctIndex": 1,
+    "hint": "'Ex-situ' literally means off-site (outside the natural habitat).",
+    "explanation": "Ex-situ (off-site) conservation involves protecting threatened species outside their natural habitats in specialised facilities such as zoological parks, botanical gardens, wildlife safari parks, and cryopreservation/seed banks.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_ba_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Bt cotton is genetically modified to resist insect pests (such as cotton bollworms) by incorporating a crystal protein gene from which bacterium?",
+    "options": [
+      "Escherichia coli",
+      "Bacillus thuringiensis",
+      "Agrobacterium tumefaciens",
+      "Thermus aquaticus"
+    ],
+    "correctIndex": 1,
+    "hint": "The 'Bt' in Bt cotton stands for the initials of this soil bacterium.",
+    "explanation": "Bt toxin is produced by the bacterium Bacillus thuringiensis. Specific Bt toxin genes (cry genes) were isolated from Bacillus thuringiensis and incorporated into cotton plants to provide resistance against bollworms.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_eco_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "According to Lindeman's 10% law, what percentage of energy is transferred from one trophic level to the next higher trophic level in a food chain?",
+    "options": [
+      "$1\\%$",
+      "$10\\%$",
+      "$50\\%$",
+      "$90\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "The remaining 90% is lost primarily as heat during respiration and metabolic activities.",
+    "explanation": "According to the 10% law of energy transfer in an ecosystem, only about $10\\%$ of the energy at one trophic level is transferred to the next higher trophic level.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_ev_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Structures that share a similar basic anatomical plan (indicating common ancestry) but perform different functions—such as the forelimbs of whales, bats, cheetahs, and humans—are called:",
+    "options": [
+      "Analogous organs",
+      "Homologous organs",
+      "Vestigial organs",
+      "Atavistic organs"
+    ],
+    "correctIndex": 1,
+    "hint": "They represent divergent evolution.",
+    "explanation": "Homologous organs have the same basic structural origin (common ancestry) but have adapted to perform different functions, illustrating divergent evolution. Analogous organs, by contrast, have different origins but similar functions (convergent evolution).",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_hhd_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Which class of antibodies is abundantly present in colostrum (the yellowish fluid secreted by the mother during the initial days of lactation) to provide passive immunity to the newborn?",
+    "options": [
+      "IgE",
+      "IgA",
+      "IgM",
+      "IgG"
+    ],
+    "correctIndex": 1,
+    "hint": "This antibody is predominant in mucosal secretions such as saliva, tears, and breast milk.",
+    "explanation": "Colostrum has abundant IgA antibodies to protect the infant during the initial days of lactation, providing natural passive immunity.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_hr_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In human females, where does fertilisation of the ovum by the sperm normally occur?",
+    "options": [
+      "Uterine cavity",
+      "Ampullary region of the fallopian tube",
+      "Cervical canal",
+      "Ovary"
+    ],
+    "correctIndex": 1,
+    "hint": "Fertilisation takes place in a specific widened region of the oviduct.",
+    "explanation": "In humans, fertilisation occurs only if the ovum and sperms are transported simultaneously to the ampullary region of the fallopian tube (oviduct).",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_mhw_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Which bioactive molecule, produced by the fungus Trichoderma polysporum, is used as an immunosuppressive agent in organ-transplant patients?",
+    "options": [
+      "Statins",
+      "Cyclosporin A",
+      "Streptokinase",
+      "Penicillin"
+    ],
+    "correctIndex": 1,
+    "hint": "Statins lower blood cholesterol; streptokinase is a 'clot buster'.",
+    "explanation": "Cyclosporin A, produced by the fungus Trichoderma polysporum, is used as an immunosuppressive agent in organ-transplant patients to prevent graft rejection.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_mbi_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In a double-stranded DNA molecule, adenine (A) pairs with thymine (T) through how many hydrogen bonds?",
+    "options": [
+      "One hydrogen bond",
+      "Two hydrogen bonds",
+      "Three hydrogen bonds",
+      "Four hydrogen bonds"
+    ],
+    "correctIndex": 1,
+    "hint": "Guanine (G) and cytosine (C) pair through three hydrogen bonds.",
+    "explanation": "In DNA, adenine forms two hydrogen bonds with thymine ($\\text{A}=\\text{T}$) from the opposite strand, whereas guanine forms three hydrogen bonds with cytosine ($\\text{G}\\equiv\\text{C}$).",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_op_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Lichens represent an intimate ecological relationship between a fungus and a photosynthetic alga or cyanobacterium in which both partners benefit. What type of population interaction is this?",
+    "options": [
+      "Commensalism",
+      "Mutualism",
+      "Parasitism",
+      "Amensalism"
+    ],
+    "correctIndex": 1,
+    "hint": "This is a $(+, +)$ interaction where both species derive mutual benefit.",
+    "explanation": "Mutualism confers benefits on both interacting species $(+, +)$. In lichens, the fungus provides water, minerals, and shelter, while the alga/cyanobacterium prepares food by photosynthesis.",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_rh_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "In Assisted Reproductive Technologies (ART), transferring an embryo with more than $8$ blastomeres directly into the uterus to complete its further development is known as:",
+    "options": [
+      "ZIFT (Zygote Intra Fallopian Transfer)",
+      "IUT (Intra Uterine Transfer)",
+      "GIFT (Gamete Intra Fallopian Transfer)",
+      "ICSI (Intra Cytoplasmic Sperm Injection)"
+    ],
+    "correctIndex": 1,
+    "hint": "Embryos up to 8 blastomeres are transferred into the fallopian tube (ZIFT); embryos with more than 8 blastomeres are placed into the uterus.",
+    "explanation": "In IVF-ET, the zygote or early embryo with up to $8$ blastomeres is transferred into the fallopian tube (ZIFT), whereas an embryo with more than $8$ blastomeres is transferred into the uterus—a procedure called Intra Uterine Transfer (IUT).",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  },
+  {
+    "id": "c12_b_srfp_01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In angiosperms, double fertilisation involves syngamy and triple fusion. What is the ploidy of the Primary Endosperm Nucleus (PEN) formed as a result of triple fusion?",
+    "options": [
+      "Haploid ($n$)",
+      "Diploid ($2n$)",
+      "Triploid ($3n$)",
+      "Tetraploid ($4n$)"
+    ],
+    "correctIndex": 2,
+    "hint": "One haploid male gamete ($n$) fuses with two haploid polar nuclei ($n + n$) in the central cell.",
+    "explanation": "During triple fusion, one haploid male gamete ($n$) fuses with the two polar nuclei ($n + n$) located in the central cell to produce a triploid ($3n$) Primary Endosperm Nucleus (PEN).",
+    "source": "NCERT Biology Class 12 (pattern-based)"
+  }
+]

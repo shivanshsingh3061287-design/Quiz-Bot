@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_m_ic_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the indefinite integral $\\int \\frac{1}{x \\ln x}\\,dx$ for $x > 1$?",
+    "options": [
+      "$\\ln x + C$",
+      "$\\ln(\\ln x) + C$",
+      "$\\frac{1}{(\\ln x)^2} + C$",
+      "$x\\ln x + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the substitution $u = \\ln x$, so $du = \\frac{1}{x}\\,dx$.",
+    "explanation": "Let $u = \\ln x \\implies du = \\frac{1}{x}\\,dx$. Then $\\int \\frac{1}{x\\ln x}\\,dx = \\int \\frac{du}{u} = \\ln|u| + C = \\ln(\\ln x) + C$ (for $x > 1$).",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_lcd_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the value of $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$?",
+    "options": [
+      "$1$",
+      "$3$",
+      "$e^3$",
+      "$0$"
+    ],
+    "correctIndex": 1,
+    "hint": "Rewrite as $3 \\lim_{x \\to 0} \\frac{e^{3x} - 1}{3x}$ and use $\\lim_{u \\to 0} \\frac{e^u - 1}{u} = 1$.",
+    "explanation": "$\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x} = 3 \\cdot \\lim_{x \\to 0} \\frac{e^{3x} - 1}{3x} = 3 \\times 1 = 3$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_md_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "If $A$ is a non-singular square matrix of order $3 \\times 3$ with determinant $|A| = 4$, what is the value of $|\\text{adj}(A)|$?",
+    "options": [
+      "$4$",
+      "$12$",
+      "$16$",
+      "$64$"
+    ],
+    "correctIndex": 2,
+    "hint": "For any square matrix $A$ of order $n$, $|\\text{adj}(A)| = |A|^{n-1}$.",
+    "explanation": "Since $A$ is of order $n = 3$, $|\\text{adj}(A)| = |A|^{3-1} = 4^2 = 16$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_pc_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In how many distinct ways can $5$ people be seated around a circular table?",
+    "options": [
+      "$120$",
+      "$60$",
+      "$24$",
+      "$12$"
+    ],
+    "correctIndex": 2,
+    "hint": "The number of circular permutations of $n$ distinct objects is $(n - 1)!$.",
+    "explanation": "Fixing one person's position to account for rotational symmetry, the remaining $4$ people can be arranged in $(5 - 1)! = 4! = 24$ ways.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_qesb_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2 - 6x + 4 = 0$, what is the value of $\\alpha^2 + \\beta^2$?",
+    "options": [
+      "$24$",
+      "$28$",
+      "$32$",
+      "$36$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$.",
+    "explanation": "For $x^2 - 6x + 4 = 0$, $\\alpha + \\beta = 6$ and $\\alpha\\beta = 4$. Thus, $\\alpha^2 + \\beta^2 = 6^2 - 2(4) = 36 - 8 = 28$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_ss_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the sum of the first $n$ odd natural numbers, $1 + 3 + 5 + \\dots + (2n - 1)$?",
+    "options": [
+      "$n(n + 1)$",
+      "$n^2$",
+      "$2n - 1$",
+      "$\\frac{n(n + 1)}{2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the AP sum formula $S_n = \\frac{n}{2}(a + l)$ with $a = 1$ and $l = 2n - 1$.",
+    "explanation": "$S_n = \\frac{n}{2}[1 + (2n - 1)] = \\frac{n}{2}(2n) = n^2$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_srf_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = 2x + 3$. What is the inverse function $f^{-1}(x)$?",
+    "options": [
+      "$\\frac{x + 3}{2}$",
+      "$\\frac{x - 3}{2}$",
+      "$2x - 3$",
+      "$\\frac{1}{2x + 3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Set $y = 2x + 3$ and solve for $x$ in terms of $y$.",
+    "explanation": "Setting $y = 2x + 3$ gives $2x = y - 3 \\implies x = \\frac{y - 3}{2}$. Hence, $f^{-1}(x) = \\frac{x - 3}{2}$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_sp_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "If $P(A) = \\frac{1}{2}$, $P(B) = \\frac{1}{3}$, and $P(A \\cup B) = \\frac{2}{3}$, what is $P(A \\cap B)$?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{6}$",
+      "$\\frac{1}{12}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the addition theorem of probability: $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+    "explanation": "$P(A \\cap B) = P(A) + P(B) - P(A \\cup B) = \\frac{1}{2} + \\frac{1}{3} - \\frac{2}{3} = \\frac{3 + 2 - 4}{6} = \\frac{1}{6}$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_3d_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the perpendicular distance of the point $(2, 3, -5)$ from the $xy$-plane?",
+    "options": [
+      "$2$",
+      "$3$",
+      "$5$",
+      "$\\sqrt{38}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The $xy$-plane has the equation $z = 0$, and distance is always non-negative.",
+    "explanation": "The perpendicular distance of a point $(x, y, z)$ from the $xy$-plane is $|z| = |-5| = 5$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_tr_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the maximum value of the expression $3\\sin x + 4\\cos x$ for real $x$?",
+    "options": [
+      "$4$",
+      "$5$",
+      "$7$",
+      "$\\sqrt{7}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $a\\sin x + b\\cos x$, the maximum value is $\\sqrt{a^2 + b^2}$.",
+    "explanation": "The range of $a\\sin x + b\\cos x$ is $[-\\sqrt{a^2 + b^2}, \\sqrt{a^2 + b^2}]$. With $a = 3, b = 4$, the maximum value is $\\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_m_va_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "What is the area of a parallelogram whose two adjacent sides are represented by the vectors $\\vec{a}$ and $\\vec{b}$?",
+    "options": [
+      "$|\\vec{a} \\cdot \\vec{b}|$",
+      "$|\\vec{a} \\times \\vec{b}|$",
+      "$\\frac{1}{2}|\\vec{a} \\times \\vec{b}|$",
+      "$2|\\vec{a} \\times \\vec{b}|$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\frac{1}{2}|\\vec{a} \\times \\vec{b}|$ gives the area of a triangle with adjacent sides $\\vec{a}$ and $\\vec{b}$.",
+    "explanation": "The area of a parallelogram with adjacent sides $\\vec{a}$ and $\\vec{b}$ is given by $|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}|\\sin\\theta$.",
+    "source": "JEE Main Mathematics (pattern-based)"
+  },
+  {
+    "id": "jee_p_ce_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In a balanced Wheatstone bridge with resistors $P, Q, R,$ and $S$ in its four arms (with $P/Q$ on one side and $R/S$ on the other), what is the condition for null deflection in the galvanometer?",
+    "options": [
+      "$P + Q = R + S$",
+      "$\\frac{P}{Q} = \\frac{R}{S}$",
+      "$P \\cdot Q = R \\cdot S$",
+      "$P - Q = R - S$"
+    ],
+    "correctIndex": 1,
+    "hint": "At balance, the two ends of the galvanometer are at the exact same electric potential.",
+    "explanation": "In a balanced Wheatstone bridge, no current flows through the galvanometer when the potential across it is zero, which yields the balance condition $\\frac{P}{Q} = \\frac{R}{S}$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_dnan_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "What is the approximate maximum binding energy per nucleon observed in the binding energy curve (around mass number $A \\approx 56$, such as $^{56}\\text{Fe}$)?",
+    "options": [
+      "$2.2\\text{ MeV}$",
+      "$8.8\\text{ MeV}$",
+      "$13.6\\text{ MeV}$",
+      "$28.3\\text{ MeV}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For intermediate mass numbers ($30 < A < 170$), the binding energy per nucleon is nearly constant around $8\\text{–}8.8\\text{ MeV}$.",
+    "explanation": "The binding energy per nucleon reaches a broad maximum of about $8.75\\text{ MeV}$ (approx. $8.8\\text{ MeV}$) for $^{56}\\text{Fe}$, making iron-group nuclei the most tightly bound and stable.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_emw_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 35,
+    "question": "In a plane electromagnetic wave propagating in vacuum, what is the ratio of the electric field amplitude $E_0$ to the magnetic field amplitude $B_0$?",
+    "options": [
+      "$\\frac{1}{c}$",
+      "$c$",
+      "$c^2$",
+      "$\\sqrt{c}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $E_0 = c B_0$, where $c$ is the speed of light in vacuum.",
+    "explanation": "In a plane electromagnetic wave in vacuum, the amplitudes of the electric and magnetic fields are related by $\\frac{E_0}{B_0} = c \\approx 3 \\times 10^8\\text{ m/s}$.",
+    "source": "JEE Main Physics (pattern-based)"
+  },
+  {
+    "id": "jee_p_edes_02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 40,
+    "question": "In a Vernier callipers, $1\\text{ Main Scale Division (MSD)} = 1\\text{ mm}$ and $10\\text{ Vernier Scale Divisions (VSD)}$ coincide with $9\\text{ MSD}$. What is the Least Count (LC) of the callipers?",
+    "options": [
+      "$0.01\\text{ mm}$",
+      "$0.1\\text{ mm}$",
+      "$0.5\\text{ mm}$",
+      "$0.9\\text{ mm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD}$.",
+    "explanation": "Since $10\\text{ VSD} = 9\\text{ MSD}$, $1\\text{ VSD} = 0.9\\text{ mm}$. Therefore, $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD} = 1\\text{ mm} - 0.9\\text{ mm} = 0.1\\text{ mm}$ ($0.01\\text{ cm}$).",
+    "source": "JEE Main Physics (pattern-based)"
+  }
+]

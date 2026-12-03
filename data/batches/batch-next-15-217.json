@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet_phy_elec_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of electric flux?",
+    "options": [
+      "$\\text{N/C}$",
+      "$\\text{N}\\cdot\\text{m}^2/\\text{C}$",
+      "$\\text{C/m}^2$",
+      "$\\text{V/m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Electric flux is $\\Phi_E = E A \\cos\\theta$, where $E$ is in $\\text{N/C}$ and $A$ is in $\\text{m}^2$.",
+    "explanation": "Since $\\Phi_E = \\vec{E} \\cdot \\vec{A}$, its SI unit is $(\\text{N/C}) \\cdot \\text{m}^2 = \\text{N}\\cdot\\text{m}^2/\\text{C}$ (equivalently $\\text{V}\\cdot\\text{m}$).",
+    "source": "NEET-UG Physics Syllabus (Electrostatics)"
+  },
+  {
+    "id": "neet_phy_emi_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "An ideal step-up or step-down AC transformer works on the principle of:",
+    "options": [
+      "Self-induction",
+      "Mutual induction",
+      "Eddy currents",
+      "Thermionic emission"
+    ],
+    "correctIndex": 1,
+    "hint": "Changing current in the primary coil induces an emf in the magnetically coupled secondary coil.",
+    "explanation": "A transformer operates on the principle of mutual induction between two coils wound on a common laminated soft iron core.",
+    "source": "NEET-UG Physics Syllabus (Alternating Currents)"
+  },
+  {
+    "id": "neet_phy_grav_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "According to Kepler's third law of planetary motion, the square of the orbital time period ($T$) of a planet around the Sun is proportional to which power of the semi-major axis ($a$) of its elliptical orbit?",
+    "options": [
+      "$a$",
+      "$a^2$",
+      "$a^3$",
+      "$a^{-2}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the Law of Periods: $T^2 \\propto a^n$.",
+    "explanation": "Kepler's third law (Law of Periods) states that $T^2 \\propto a^3$.",
+    "source": "NEET-UG Physics Syllabus (Gravitation)"
+  },
+  {
+    "id": "neet_phy_kin_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "A car covers the first half of a total distance at a constant speed of $40\\text{ km/h}$ and the second half at $60\\text{ km/h}$. What is its average speed for the entire journey?",
+    "options": [
+      "$45\\text{ km/h}$",
+      "$48\\text{ km/h}$",
+      "$50\\text{ km/h}$",
+      "$52\\text{ km/h}$"
+    ],
+    "correctIndex": 1,
+    "hint": "For two equal distances covered at speeds $v_1$ and $v_2$, average speed is the harmonic mean $\\frac{2v_1 v_2}{v_1 + v_2}$.",
+    "explanation": "$v_{\\text{avg}} = \\frac{2 \\times 40 \\times 60}{40 + 60} = \\frac{4800}{100} = 48\\text{ km/h}$.",
+    "source": "NEET-UG Physics Syllabus (Motion in a Straight Line)"
+  },
+  {
+    "id": "neet_phy_lom_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the optimum banking angle $\\theta$ of a curved road of radius $r$ for a vehicle moving at speed $v$ (neglecting friction)?",
+    "options": [
+      "$\\sin\\theta = \\frac{v^2}{rg}$",
+      "$\\tan\\theta = \\frac{v^2}{rg}$",
+      "$\\cos\\theta = \\frac{v^2}{rg}$",
+      "$\\tan\\theta = \\frac{rg}{v^2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Balance the horizontal component of normal reaction $N\\sin\\theta = \\frac{mv^2}{r}$ with the vertical component $N\\cos\\theta = mg$.",
+    "explanation": "Dividing $N\\sin\\theta = \\frac{mv^2}{r}$ by $N\\cos\\theta = mg$ yields $\\tan\\theta = \\frac{v^2}{rg}$.",
+    "source": "NEET-UG Physics Syllabus (Laws of Motion)"
+  },
+  {
+    "id": "neet_phy_mecm_10",
+    "exam": "NEET-UG",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the magnetic susceptibility ($\\chi$) of a superconductor exhibiting perfect diamagnetism (Meissner effect)?",
+    "options": [
+      "$0$",
+      "$+1$",
+      "$-1$",
+      "$\\infty$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\mu_r = 1 + \\chi$ and the fact that inside a superconductor $B = 0$ (so $\\mu_r = 0$).",
+    "explanation": "For a superconductor, $\\mu_r = 0$. Since $\\mu_r = 1 + \\chi$, its magnetic susceptibility is $\\chi = -1$.",
+    "source": "NEET-UG Physics Syllabus (Magnetism and Matter)"
+  },
+  {
+    "id": "neet_phy_mspr_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the moment of inertia of a thin uniform circular ring of mass $M$ and radius $R$ about an axis passing through its centre and perpendicular to its plane?",
+    "options": [
+      "$\\frac{1}{2} M R^2$",
+      "$M R^2$",
+      "$\\frac{2}{5} M R^2$",
+      "$\\frac{1}{4} M R^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Every mass element $dm$ of the ring is at the exact same distance $R$ from the axis.",
+    "explanation": "Since all mass elements of a thin ring lie at distance $R$ from the central perpendicular axis, $I = \\int R^2\\,dm = M R^2$.",
+    "source": "NEET-UG Physics Syllabus (Rotational Motion)"
+  },
+  {
+    "id": "neet_phy_ow_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Which type of mechanical wave can propagate through solids, liquids, as well as gases?",
+    "options": [
+      "Only transverse mechanical waves",
+      "Only longitudinal mechanical waves",
+      "Both transverse and longitudinal mechanical waves",
+      "Neither transverse nor longitudinal waves"
+    ],
+    "correctIndex": 1,
+    "hint": "Transverse mechanical waves require shear elasticity, which fluids (gases and bulk liquids) lack.",
+    "explanation": "Longitudinal waves involve compressions and rarefactions (bulk elasticity), which all states of matter—solids, liquids, and gases—possess.",
+    "source": "NEET-UG Physics Syllabus (Waves)"
+  },
+  {
+    "id": "neet_phy_pbm_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which elastic modulus is defined as the ratio of shearing stress to shearing strain?",
+    "options": [
+      "Young's modulus",
+      "Bulk modulus",
+      "Modulus of rigidity (Shear modulus)",
+      "Poisson's ratio"
+    ],
+    "correctIndex": 2,
+    "hint": "It measures a solid's resistance to shape change under tangential force.",
+    "explanation": "The modulus of rigidity (or shear modulus, $G$) is defined as the ratio of shearing stress to the corresponding shearing strain.",
+    "source": "NEET-UG Physics Syllabus (Mechanical Properties of Solids)"
+  },
+  {
+    "id": "neet_phy_tkt_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the efficiency ($\\eta$) of an ideal Carnot heat engine operating between a source at $600\\text{ K}$ and a sink at $300\\text{ K}$?",
+    "options": [
+      "$25\\%$",
+      "$50\\%$",
+      "$60\\%$",
+      "$75\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\eta = 1 - \\frac{T_{\\text{sink}}}{T_{\\text{source}}}$.",
+    "explanation": "$\\eta = 1 - \\frac{300}{600} = 1 - 0.5 = 0.5$, which is $50\\%$.",
+    "source": "NEET-UG Physics Syllabus (Thermodynamics)"
+  },
+  {
+    "id": "neet_phy_um_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Which of the following physical quantities is dimensionless?",
+    "options": [
+      "Stress",
+      "Strain",
+      "Force",
+      "Pressure"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the ratio of change in dimension to the original dimension.",
+    "explanation": "Strain is defined as $\\frac{\\Delta L}{L}$ (or $\\frac{\\Delta V}{V}$), a ratio of two identical quantities, so it is dimensionless ($[M^0 L^0 T^0]$).",
+    "source": "NEET-UG Physics Syllabus (Units and Measurements)"
+  },
+  {
+    "id": "neet_phy_wep_10",
+    "exam": "NEET-UG",
+    "classLevel": 11,
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "One horsepower ($1\\text{ hp}$) is approximately equal to:",
+    "options": [
+      "$500\\text{ W}$",
+      "$746\\text{ W}$",
+      "$1000\\text{ W}$",
+      "$1340\\text{ W}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It is slightly less than three-quarters of a kilowatt.",
+    "explanation": "One mechanical horsepower is equal to $746\\text{ W}$ ($1\\text{ hp} = 746\\text{ W}$).",
+    "source": "NEET-UG Physics Syllabus (Work, Energy and Power)"
+  },
+  {
+    "id": "ssc_eng_apdi_10",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Select the correct indirect speech form of: He said to her, 'May you succeed in your mission!'",
+    "options": [
+      "He asked her if she might succeed in her mission.",
+      "He wished that she might succeed in her mission.",
+      "He told her that she may succeed in her mission.",
+      "He ordered her to succeed in her mission."
+    ],
+    "correctIndex": 1,
+    "hint": "An optative sentence expressing a wish/blessing uses 'wished' and changes 'may' to 'might'.",
+    "explanation": "For an optative sentence expressing a wish, 'said to' changes to 'wished', 'that' is used as the conjunction, 'may' changes to 'might', and pronouns shift accordingly: 'He wished that she might succeed in her mission.'",
+    "source": "SSC-CGL English Comprehension (Narration)"
+  },
+  {
+    "id": "ssc_eng_essi_10",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "Identify the segment containing a grammatical error: 'One of my friends / have gone / to Mumbai for a conference.'",
+    "options": [
+      "One of my friends",
+      "have gone",
+      "to Mumbai for a conference",
+      "No error"
+    ],
+    "correctIndex": 1,
+    "hint": "The structure 'One of + plural noun' takes a singular verb.",
+    "explanation": "In 'One of my friends', the subject is 'One' (singular), so the verb must be singular: 'has gone' instead of 'have gone'.",
+    "source": "SSC-CGL English Comprehension (Error Spotting)"
+  },
+  {
+    "id": "ssc_eng_ioc_10",
+    "exam": "SSC-CGL",
+    "classLevel": 12,
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "Select the most appropriate meaning of the idiom 'To spill the beans':",
+    "options": [
+      "To waste food carelessly",
+      "To reveal a secret unintentionally",
+      "To start a fierce argument",
+      "To work tirelessly"
+    ],
+    "correctIndex": 1,
+    "hint": "It refers to letting confidential information slip out.",
+    "explanation": "'To spill the beans' is an idiom meaning to disclose a secret or confidential information, often accidentally.",
+    "source": "SSC-CGL English Comprehension (Idioms & Phrases)"
+  }
+]

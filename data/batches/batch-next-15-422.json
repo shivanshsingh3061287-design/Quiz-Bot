@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem-phy-emw-422-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A plane electromagnetic wave of frequency $25\\text{ MHz}$ travels in vacuum along the $+x$-direction. At a particular point in space and time, the electric field is $\\vec{E} = 6.3\\,\\hat{j}\\text{ V m}^{-1}$. Taking $c = 3 \\times 10^8\\text{ m s}^{-1}$, what are the wavelength $\\lambda$ and the magnetic field vector $\\vec{B}$ at that point?",
+    "options": [
+      "$12\\text{ m}$ and $2.1 \\times 10^{-8}\\,\\hat{k}\\text{ T}$",
+      "$12\\text{ m}$ and $-2.1 \\times 10^{-8}\\,\\hat{k}\\text{ T}$",
+      "$1.2\\text{ m}$ and $2.1 \\times 10^{-8}\\,\\hat{k}\\text{ T}$",
+      "$12\\text{ m}$ and $1.89 \\times 10^9\\,\\hat{k}\\text{ T}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lambda = c/f$, $B = E/c$, and ensure $\\vec{E} \\times \\vec{B}$ points along $+\\hat{i}$.",
+    "explanation": "Wavelength $\\lambda = \\frac{c}{f} = \\frac{3 \\times 10^8}{25 \\times 10^6} = 12\\text{ m}$. Magnetic field magnitude $B = \\frac{E}{c} = \\frac{6.3}{3 \\times 10^8} = 2.1 \\times 10^{-8}\\text{ T}$. Since $\\hat{j} \\times \\hat{k} = \\hat{i}$ (propagation direction $+x$), $\\vec{B} = 2.1 \\times 10^{-8}\\,\\hat{k}\\text{ T}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-edes-422-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** A Zener diode operated in the reverse breakdown region maintains a nearly constant voltage across its terminals over a wide range of currents, enabling its use as a DC voltage regulator.\n**Statement II:** For a screw gauge with a pitch of $0.5\\text{ mm}$ and $50$ divisions on its circular scale, the least count is $0.001\\text{ mm}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\text{Least Count} = \\frac{\\text{Pitch}}{\\text{Number of circular scale divisions}}$.",
+    "explanation": "In reverse Zener breakdown, voltage remains nearly constant while current varies widely (Statement I is true). The screw gauge least count is $\\frac{0.5\\text{ mm}}{50} = 0.01\\text{ mm}$ ($0.001\\text{ cm}$), not $0.001\\text{ mm}$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-es-422-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "**Case Study:** An electric dipole of dipole moment $p = 4.0 \\times 10^{-9}\\text{ C m}$ is placed in a uniform electric field $E = 5.0 \\times 10^4\\text{ N C}^{-1}$ with its dipole moment oriented at $\\theta = 30^\\circ$ to $\\vec{E}$. What are the magnitude of the torque $\\tau$ acting on the dipole and its electrostatic potential energy $U$ (taking $U = 0$ at $\\theta = 90^\\circ$)?",
+    "options": [
+      "$\\tau = 1.0 \\times 10^{-4}\\text{ N m}$ and $U = -\\sqrt{3} \\times 10^{-4}\\text{ J}$",
+      "$\\tau = \\sqrt{3} \\times 10^{-4}\\text{ N m}$ and $U = -1.0 \\times 10^{-4}\\text{ J}$",
+      "$\\tau = 2.0 \\times 10^{-4}\\text{ N m}$ and $U = 0$",
+      "$\\tau = 1.0 \\times 10^{-4}\\text{ N m}$ and $U = +\\sqrt{3} \\times 10^{-4}\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\tau = pE\\sin\\theta$ and $U = -pE\\cos\\theta$.",
+    "explanation": "Here $pE = (4.0 \\times 10^{-9})(5.0 \\times 10^4) = 2.0 \\times 10^{-4}\\text{ J}$. Torque $\\tau = pE\\sin 30^\\circ = 2.0 \\times 10^{-4} \\times \\frac{1}{2} = 1.0 \\times 10^{-4}\\text{ N m}$. Potential energy $U = -pE\\cos 30^\\circ = -2.0 \\times 10^{-4} \\times \\frac{\\sqrt{3}}{2} = -\\sqrt{3} \\times 10^{-4}\\text{ J}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-emiac-422-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (AC / Electromagnetic Induction Concept) with Column II (Phase Relation / Formula):\n**Column I**\nA. Purely inductive AC circuit\nB. Purely capacitive AC circuit\nC. Power factor in a series LCR circuit\nD. Motional emf in a straight rod ($v \\perp B, l$)\n\n**Column II**\n(i) $\\cos\\phi = \\dfrac{R}{Z}$\n(ii) Current lags voltage by $\\dfrac{\\pi}{2}$\n(iii) $\\mathcal{E} = Blv$\n(iv) Current leads voltage by $\\dfrac{\\pi}{2}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall 'ELI the ICE man' for phase lag/lead in inductors and capacitors.",
+    "explanation": "In a pure inductor, current lags voltage by $\\pi/2$ [A-(ii)]; in a pure capacitor, current leads voltage by $\\pi/2$ [B-(iv)]. The power factor of a series LCR circuit is $\\cos\\phi = R/Z$ [C-(i)], and motional emf across a conductor moving perpendicular to $\\vec{B}$ is $\\mathcal{E} = Blv$ [D-(iii)].",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-kin-422-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** A ball thrown vertically upward with initial speed $u$ returns to the point of projection after a total time $T = \\frac{2u}{g}$, and at the highest point its instantaneous velocity is zero while its acceleration remains $g$ downward.\n**Statement II:** If a particle starts from rest with constant acceleration $a$, the distances travelled during the $1\\text{st}$, $2\\text{nd}$, and $3\\text{rd}$ seconds are in the ratio $1 : 2 : 3$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $s_n = u + \\frac{a}{2}(2n - 1)$ with $u = 0$ for $n = 1, 2, 3$.",
+    "explanation": "In vertical projectile motion under constant gravity, $T = 2u/g$ and at the apex $v = 0$ while $a = g$ downward (Statement I is true). From rest with uniform acceleration, $s_n = \\frac{a}{2}(2n - 1)$, giving distances in the odd-number ratio $1 : 3 : 5$, not $1 : 2 : 3$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-mem-422-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Two long, straight, parallel conductors separated by $d = 0.10\\text{ m}$ in air carry steady currents $I_1 = 4\\text{ A}$ and $I_2 = 6\\text{ A}$ in the **same** direction. Given $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$, what is the magnitude and nature of the magnetic force per unit length between them?",
+    "options": [
+      "$4.8 \\times 10^{-5}\\text{ N m}^{-1}$, attractive",
+      "$4.8 \\times 10^{-5}\\text{ N m}^{-1}$, repulsive",
+      "$2.4 \\times 10^{-5}\\text{ N m}^{-1}$, attractive",
+      "$9.6 \\times 10^{-5}\\text{ N m}^{-1}$, repulsive"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$; parallel currents in the same direction attract.",
+    "explanation": "The force per unit length is $\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d} = \\frac{(4\\pi \\times 10^{-7})(4)(6)}{2\\pi(0.10)} = \\frac{2 \\times 10^{-7} \\times 24}{0.10} = 4.8 \\times 10^{-5}\\text{ N m}^{-1}$. By the right-hand rule and $\\vec{F} = I\\vec{l}\\times\\vec{B}$, parallel currents in the same direction attract each other.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-opt-422-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** Total internal reflection (TIR) occurs when light travels from an optically denser medium to an optically rarer medium and the angle of incidence exceeds the critical angle $\\theta_c$.\n**Statement II:** In Young's double-slit experiment with monochromatic light, bright fringes all have equal width, whereas dark fringes are half as wide as bright fringes.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the fringe width formula $\\beta = \\frac{\\lambda D}{d}$ for both bright and dark fringes in YDSE.",
+    "explanation": "TIR requires denser-to-rarer propagation with $i > \\theta_c$ (Statement I is true). In YDSE, both bright fringes and dark fringes are equally spaced and have the exact same fringe width $\\beta = \\frac{\\lambda D}{d}$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-ow-422-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** For an organ pipe of length $L$ closed at one end, the fundamental frequency is $f_1 = \\frac{v}{4L}$, and only odd harmonics ($f_1, 3f_1, 5f_1, \\dots$) are produced.\n**Statement II:** If the length of a simple pendulum is quadrupled ($L' = 4L$), its time period doubles ($T' = 2T$).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check boundary conditions (node at closed end, antinode at open end) and $T = 2\\pi\\sqrt{L/g}$.",
+    "explanation": "A closed organ pipe has a node at the closed end and an antinode at the open end, supporting $L = (2k+1)\\frac{\\lambda}{4}$ and thus only odd harmonics of $f_1 = \\frac{v}{4L}$ (Statement I is true). Since $T \\propto \\sqrt{L}$, quadrupling $L$ multiplies $T$ by $\\sqrt{4} = 2$ (Statement II is true).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-psl-422-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** Small liquid drops tend to assume a spherical shape in the absence of dominant external forces.\n**Reason (R):** Due to surface tension, a liquid tends to minimize its surface area for a given volume, and a sphere has the smallest surface area for a given volume.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Surface energy $E = \\sigma \\cdot A$ is minimized when surface area $A$ is minimized.",
+    "explanation": "Surface tension seeks to minimize surface potential energy ($\\sigma A$), which for a fixed volume is achieved by minimizing surface area $A$—the geometric property of a sphere. Both A and R are true, and R explains A.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-wep-422-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** In a one-dimensional head-on elastic collision between two bodies of equal mass, the two bodies exchange their velocities.\n**Statement II:** In a completely inelastic collision, both linear momentum and total kinetic energy of the colliding system are conserved.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall whether kinetic energy is conserved in an inelastic collision.",
+    "explanation": "Solving momentum and kinetic energy conservation for $m_1 = m_2$ in a 1D elastic collision gives $v_1' = u_2$ and $v_2' = u_1$ (Statement I is true). In a completely inelastic collision, momentum is conserved (assuming no external impulse), but kinetic energy is NOT conserved—maximum kinetic energy is dissipated as heat/sound/deformation (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-bhw-422-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Bioactive Agent / Biocontrol) with Column II (Source Organism / Mechanism):\n**Column I**\nA. Streptokinase (clot buster)\nB. Cyclosporin A\nC. Statins\nD. Baculoviruses (*Nucleopolyhedrovirus*)\n\n**Column II**\n(i) *Monascus purpureus* (competitively inhibits cholesterol synthesis)\n(ii) *Streptococcus* (dissolves blood clots in myocardial infarction)\n(iii) Species-specific, narrow-spectrum insecticidal biocontrol\n(iv) *Trichoderma polysporum* (immunosuppressant)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the microbial sources of streptokinase, cyclosporin A, and statins.",
+    "explanation": "Streptokinase from *Streptococcus* acts as a clot buster [A-(ii)]. Cyclosporin A from *Trichoderma polysporum* is an immunosuppressant [B-(iv)]. Statins from *Monascus purpureus* lower blood cholesterol [C-(i)]. *Nucleopolyhedrovirus* baculoviruses provide species-specific insecticidal biocontrol [D-(iii)].",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ba-422-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "**Case Study:** A 4-year-old child with adenosine deaminase (ADA) deficiency is treated using *ex-vivo* gene therapy: lymphocytes from the patient's blood are cultured, transduced with a functional ADA cDNA via a retroviral vector, and re-infused into the patient. Why must this infusion be repeated periodically, and how could a permanent cure be achieved?",
+    "options": [
+      "Genetically engineered lymphocytes are not immortal; introducing the ADA gene into bone-marrow cells at an early embryonic stage can provide a permanent cure",
+      "Retroviral vectors degrade within 24 hours; injecting recombinant insulin permanently cures ADA deficiency",
+      "Lymphocytes divide indefinitely; adult blood transfusion gives a permanent cure",
+      "ADA is active only in the embryonic liver; lifelong antibiotic therapy gives a permanent cure"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why mature blood lymphocytes have a finite lifespan unlike early embryonic marrow stem cells.",
+    "explanation": "Mature lymphocytes are mortal (non-immortal), so the patient requires periodic infusions of genetically engineered lymphocytes. However, if the functional ADA gene isolated from marrow cells is introduced into cells at early embryonic stages, it could become a permanent cure.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-csf-422-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** According to Singer and Nicolson's Fluid Mosaic Model (1972), the quasi-fluid nature of the lipid bilayer permits lateral movement of proteins within the bilayer, which is measured as membrane fluidity.\n**Statement II:** Both mitochondria and chloroplasts contain $80\\text{S}$ ribosomes and linear nuclear-type DNA molecules.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the endosymbiotic features ($70\\text{S}$ ribosomes and circular DNA) of mitochondria and chloroplasts.",
+    "explanation": "The Fluid Mosaic Model describes a quasi-fluid lipid bilayer allowing lateral protein diffusion (Statement I is true). Mitochondria and chloroplasts possess $70\\text{S}$ ribosomes (smaller than cytoplasmic $80\\text{S}$ ribosomes) and single circular DNA molecules (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-dlw-422-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In *Pteridophytes*, the dominant plant body is a diploid sporophyte with true roots, stem, and leaves, while the gametophyte (prothallus) is generally small, inconspicuous, and restricted to cool, damp, shady habitats.\n**Statement II:** In *Gymnosperms*, double fertilization occurs, producing a triploid ($3n$) endosperm after fertilization.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare endosperm ploidy and timing of formation in Gymnosperms ($n$, pre-fertilization) vs Angiosperms ($3n$, post-fertilization).",
+    "explanation": "Pteridophytes have a dominant diploid sporophyte and a small, damp-loving prothallus requiring water for fertilization (Statement I is true). Double fertilization and triploid ($3n$) endosperm are unique to *Angiosperms*; in *Gymnosperms*, the endosperm is haploid ($n$) and develops from the female gametophyte before fertilization (Statement II is false).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ee-422-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In an ecosystem following Lindeman's $10\\%$ energy-transfer law, if the producers (phytoplankton) capture $20{,}000\\text{ J}$ of energy as Net Primary Productivity (NPP), how much energy is available to the **tertiary consumers** (fourth trophic level)?",
+    "options": [
+      "$20\\text{ J}$",
+      "$200\\text{ J}$",
+      "$2\\text{ J}$",
+      "$2{,}000\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the $10\\%$ transfer factor three times: Producers $\\to$ Primary $\\to$ Secondary $\\to$ Tertiary consumers.",
+    "explanation": "Producers ($T_1$) $= 20{,}000\\text{ J}$; Primary consumers ($T_2$) $= 10\\%$ of $20{,}000 = 2{,}000\\text{ J}$; Secondary consumers ($T_3$) $= 10\\%$ of $2{,}000 = 200\\text{ J}$; Tertiary consumers ($T_4$) $= 10\\%$ of $200 = 20\\text{ J}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

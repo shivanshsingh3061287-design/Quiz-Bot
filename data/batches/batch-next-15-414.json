@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-math-prob-414-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** If $A$ and $B$ are independent events with $P(A) = 0.4$ and $P(B) = 0.5$, then $P(A \\cup B) = 0.7$ and $P(A' \\cap B') = 0.3$.\n**Statement II:** Any two mutually exclusive events with non-zero probabilities ($P(A) > 0$, $P(B) > 0$) are always independent.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check $P(A \\cap B) = P(A)P(B)$ for independent events versus $P(A \\cap B) = 0$ for mutually exclusive events.",
+    "explanation": "For independent events, $P(A \\cap B) = 0.4 \\times 0.5 = 0.2$, so $P(A \\cup B) = 0.4 + 0.5 - 0.2 = 0.7$ and $P(A' \\cap B') = 1 - P(A \\cup B) = 0.3$ (Statement I is true). However, if $A$ and $B$ are mutually exclusive with $P(A), P(B) > 0$, then $P(A \\cap B) = 0 \\neq P(A)P(B)$, so they cannot be independent (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-rf-414-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** The relation $R = \\{(a, b) : a \\le b\\}$ defined on the set of real numbers $\\mathbb{R}$ is reflexive and transitive, but not symmetric.\n**Statement II:** The function $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = x^2$ is both one-one (injective) and onto (surjective).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Test $f(-1) = f(1)$ and check if negative real numbers have pre-images under $f(x) = x^2$.",
+    "explanation": "For $R = \\{(a, b) : a \\le b\\}$ on $\\mathbb{R}$, $a \\le a$ (reflexive) and $a \\le b, b \\le c \\implies a \\le c$ (transitive), while $1 \\le 2$ does not imply $2 \\le 1$ (not symmetric) (Statement I is true). For $f(x) = x^2$ on $\\mathbb{R} \\to \\mathbb{R}$, $f(-1) = f(1) = 1$ (not one-one) and $-1$ has no real pre-image (not onto) (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-3dg-414-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "In 3D space, a straight line passes through the point $A(1, -2, 3)$ and is parallel to the vector $\\vec{b} = 2\\hat{i} - 3\\hat{j} + 6\\hat{k}$. Which option correctly states its direction cosines (oriented along $\\vec{b}$) and its Cartesian equation?",
+    "options": [
+      "Direction cosines $\\left(\\dfrac{2}{7}, -\\dfrac{3}{7}, \\dfrac{6}{7}\\right)$ and equation $\\dfrac{x - 1}{2} = \\dfrac{y + 2}{-3} = \\dfrac{z - 3}{6}$",
+      "Direction cosines $\\left(\\dfrac{1}{7}, -\\dfrac{2}{7}, \\dfrac{3}{7}\\right)$ and equation $\\dfrac{x - 2}{1} = \\dfrac{y + 3}{-2} = \\dfrac{z - 6}{3}$",
+      "Direction cosines $\\left(\\dfrac{2}{7}, \\dfrac{3}{7}, \\dfrac{6}{7}\\right)$ and equation $\\dfrac{x + 1}{2} = \\dfrac{y - 2}{-3} = \\dfrac{z + 3}{6}$",
+      "Direction cosines $\\left(\\dfrac{2}{49}, -\\dfrac{3}{49}, \\dfrac{6}{49}\\right)$ and equation $\\dfrac{x - 1}{2} = \\dfrac{y + 2}{-3} = \\dfrac{z - 3}{6}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the direction ratios $(2, -3, 6)$ by $|\\vec{b}| = \\sqrt{2^2 + (-3)^2 + 6^2}$.",
+    "explanation": "The magnitude of $\\vec{b}$ is $\\sqrt{2^2 + (-3)^2 + 6^2} = \\sqrt{4 + 9 + 36} = 7$, so the direction cosines are $\\left(\\frac{2}{7}, -\\frac{3}{7}, \\frac{6}{7}\\right)$. Passing through $(1, -2, 3)$ with direction ratios $(2, -3, 6)$ gives $\\frac{x - 1}{2} = \\frac{y + 2}{-3} = \\frac{z - 3}{6}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-va-414-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Two adjacent sides of a parallelogram $ABCD$ are represented by the vectors $\\vec{a} = 3\\hat{i} + \\hat{j} + 2\\hat{k}$ and $\\vec{b} = \\hat{i} - 2\\hat{j} + 4\\hat{k}$. What is the area of parallelogram $ABCD$?",
+    "options": [
+      "$\\sqrt{213}$ sq. units",
+      "$\\dfrac{\\sqrt{213}}{2}$ sq. units",
+      "$\\sqrt{193}$ sq. units",
+      "$15$ sq. units"
+    ],
+    "correctIndex": 0,
+    "hint": "Area of a parallelogram with adjacent sides $\\vec{a}$ and $\\vec{b}$ is $|\\vec{a} \\times \\vec{b}|$.",
+    "explanation": "Compute $\\vec{a} \\times \\vec{b} = (1\\cdot 4 - 2\\cdot(-2))\\hat{i} - (3\\cdot 4 - 2\\cdot 1)\\hat{j} + (3\\cdot(-2) - 1\\cdot 1)\\hat{k} = 8\\hat{i} - 10\\hat{j} - 7\\hat{k}$. Its magnitude is $\\sqrt{8^2 + (-10)^2 + (-7)^2} = \\sqrt{64 + 100 + 49} = \\sqrt{213}$ sq. units.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ac-414-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A series LCR circuit consisting of $R = 44\\;\\Omega$, $L = 0.2\\text{ H}$, and $C = 20\\;\\mu\\text{F}$ is driven by a variable-frequency AC source of $V_{\\text{rms}} = 220\\text{ V}$. At resonance, what are the resonant angular frequency $\\omega_0$ and the rms current $I_{\\text{rms}}$ in the circuit?",
+    "options": [
+      "$500\\text{ rad s}^{-1}$ and $5\\text{ A}$",
+      "$250\\text{ rad s}^{-1}$ and $5\\text{ A}$",
+      "$500\\text{ rad s}^{-1}$ and $2.5\\text{ A}$",
+      "$1000\\text{ rad s}^{-1}$ and $10\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\omega_0 = \\frac{1}{\\sqrt{LC}}$ and $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{R}$ at resonance ($X_L = X_C$).",
+    "explanation": "At resonance, $\\omega_0 = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{0.2 \\times 20 \\times 10^{-6}}} = \\frac{1}{\\sqrt{4 \\times 10^{-6}}} = \\frac{1}{2 \\times 10^{-3}} = 500\\text{ rad s}^{-1}$. Since $Z = R = 44\\;\\Omega$ at resonance, $I_{\\text{rms}} = \\frac{220}{44} = 5\\text{ A}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-at-414-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "On the Bohr energy-level diagram of a hydrogen atom, let $\\lambda_{3\\to 2}$ be the wavelength of the photon emitted in the $n = 3 \\to n = 2$ transition (first Balmer line) and $\\lambda_{2\\to 1}$ be the wavelength emitted in the $n = 2 \\to n = 1$ transition (first Lyman line). What is the ratio $\\dfrac{\\lambda_{3\\to 2}}{\\lambda_{2\\to 1}}$?",
+    "options": [
+      "$\\dfrac{27}{5}$",
+      "$\\dfrac{5}{27}$",
+      "$\\dfrac{9}{4}$",
+      "$\\dfrac{15}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{1}{\\lambda} = R_H\\left(\\frac{1}{n_f^2} - \\frac{1}{n_i^2}\\right)$ for each transition and divide.",
+    "explanation": "For $n=3 \\to 2$: $\\frac{1}{\\lambda_{3\\to 2}} = R_H\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = \\frac{5}{36}R_H$. For $n=2 \\to 1$: $\\frac{1}{\\lambda_{2\\to 1}} = R_H\\left(1 - \\frac{1}{4}\\right) = \\frac{3}{4}R_H$. Therefore, $\\frac{\\lambda_{3\\to 2}}{\\lambda_{2\\to 1}} = \\frac{36/5}{4/3} = \\frac{36}{5} \\times \\frac{3}{4} = \\frac{27}{5}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ce-414-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** In a balanced Wheatstone bridge, if the positions of the cell and the galvanometer are interchanged, the bridge remains balanced.\n**Reason (R):** Interchanging the cell and the galvanometer changes the balance condition from $\\frac{P}{Q} = \\frac{R}{S}$ to $\\frac{P}{R} = \\frac{Q}{S}$, which is algebraically equivalent.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check if $\\frac{P}{Q} = \\frac{R}{S}$ implies $\\frac{P}{R} = \\frac{Q}{S}$ after swapping the diagonal branches.",
+    "explanation": "In a balanced Wheatstone bridge, $\\frac{P}{Q} = \\frac{R}{S}$. When the cell and galvanometer are interchanged across the two diagonals, the new balance condition is $\\frac{P}{R} = \\frac{Q}{S}$, which holds automatically whenever $\\frac{P}{Q} = \\frac{R}{S}$. Thus both A and R are true, and R explains A.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-dnrm-414-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In the photoelectric effect, for incident light above the threshold frequency $\\nu_0$, the stopping potential $V_0$ increases linearly with frequency $\\nu$ and is independent of the intensity of incident light.\n**Statement II:** If a proton and an electron are accelerated from rest through the same potential difference $V$, the de Broglie wavelength of the proton is greater than that of the electron.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\lambda = \\frac{h}{\\sqrt{2mqV}}$ and compare the masses $m_p$ and $m_e$.",
+    "explanation": "From Einstein's photoelectric equation $eV_0 = h\\nu - \\phi_0$, $V_0$ varies linearly with $\\nu$ and does not depend on intensity (Statement I is true). For the same accelerating potential $V$ and charge magnitude $e$, $\\lambda = \\frac{h}{\\sqrt{2meV}} \\propto \\frac{1}{\\sqrt{m}}$; since $m_p \\gg m_e$, the proton has a much smaller de Broglie wavelength than the electron (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ecf-414-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Electrostatic Charge Distribution) with Column II (Electric Field Magnitude $E$ at distance $r$):\n**Column I**\nA. Point charge $q$\nB. Infinite straight line charge of linear density $\\lambda$\nC. Infinite plane sheet of surface charge density $\\sigma$\nD. Inside a uniformly charged spherical shell ($r < R$)\n\n**Column II**\n(i) $E = \\dfrac{\\sigma}{2\\varepsilon_0}$\n(ii) $E = \\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{q}{r^2}$\n(iii) $E = 0$\n(iv) $E = \\dfrac{\\lambda}{2\\pi\\varepsilon_0 r}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Gauss's law to each symmetry (spherical, cylindrical, planar, and interior of a shell).",
+    "explanation": "A point charge gives $E = \\frac{q}{4\\pi\\varepsilon_0 r^2}$ [A-(ii)]; an infinite line charge gives $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$ [B-(iv)]; an infinite plane sheet gives $E = \\frac{\\sigma}{2\\varepsilon_0}$ [C-(i)]; and inside a uniformly charged spherical shell, $q_{\\text{enc}} = 0 \\implies E = 0$ [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emi-414-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Lenz's law is a direct consequence of the law of conservation of energy, because the induced current always opposes the change in magnetic flux that produces it.\n**Statement II:** The self-inductance $L$ of a long air-cored solenoid is directly proportional to the square of the number of turns per unit length ($n^2$) and to the volume ($Al$) of the solenoid.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the self-inductance formula $L = \\mu_0 n^2 A l$ for an air-cored solenoid.",
+    "explanation": "Opposing the cause of flux change requires external mechanical work, which is converted into electrical energy—confirming energy conservation (Statement I is true). For a long air-cored solenoid of cross-section $A$, length $l$, and $n$ turns per unit length, $L = \\mu_0 n^2 A l$, which is proportional to $n^2$ and volume $Al$ (Statement II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emw-414-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In a plane electromagnetic wave propagating in vacuum along the $+z$-direction, the electric field $\\vec{E}$ and magnetic field $\\vec{B}$ oscillate in phase, mutually perpendicular to each other and to the $z$-axis, with $\\vec{E} \\times \\vec{B}$ directed along $+z$.\n**Statement II:** In vacuum, the average energy density associated with the electric field of an electromagnetic wave is four times the average energy density associated with its magnetic field.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the ratio of $\\langle u_E \\rangle = \\frac{1}{4}\\varepsilon_0 E_0^2$ to $\\langle u_B \\rangle = \\frac{B_0^2}{4\\mu_0}$ using $E_0 = cB_0$ and $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$.",
+    "explanation": "In a plane EM wave, $\\vec{E}$, $\\vec{B}$, and propagation direction $\\hat{k}$ form a right-handed triad with $\\vec{E}$ and $\\vec{B}$ in phase (Statement I is true). Using $E_0 = cB_0$ and $c^2 = \\frac{1}{\\mu_0\\varepsilon_0}$, $\\langle u_E \\rangle = \\frac{1}{4}\\varepsilon_0 E_0^2 = \\frac{1}{4}\\varepsilon_0 c^2 B_0^2 = \\frac{B_0^2}{4\\mu_0} = \\langle u_B \\rangle$; thus electric and magnetic fields share energy equally (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-epc-414-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "**Case Study:** An air-filled parallel-plate capacitor of capacitance $C_0 = 10\\;\\mu\\text{F}$ is charged by connecting it to a $100\\text{ V}$ DC battery. The battery is then disconnected, and a dielectric slab of dielectric constant $K = 5$ is inserted to completely fill the space between the plates. What are the new capacitance $C$ and the new potential difference $V$ across the plates?",
+    "options": [
+      "$50\\;\\mu\\text{F}$ and $20\\text{ V}$",
+      "$50\\;\\mu\\text{F}$ and $100\\text{ V}$",
+      "$2\\;\\mu\\text{F}$ and $20\\text{ V}$",
+      "$50\\;\\mu\\text{F}$ and $500\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "With the battery disconnected, charge $Q$ remains constant while $C = KC_0$.",
+    "explanation": "Inserting a dielectric of constant $K = 5$ increases capacitance to $C = KC_0 = 5 \\times 10\\;\\mu\\text{F} = 50\\;\\mu\\text{F}$. Because the battery was disconnected, total charge $Q = C_0 V_0$ is conserved, so the new potential difference is $V = \\frac{Q}{C} = \\frac{V_0}{K} = \\frac{100}{5} = 20\\text{ V}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mm-414-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Diamagnetic materials possess a small negative magnetic susceptibility ($\\chi < 0$) and tend to move from stronger to weaker regions of a non-uniform magnetic field.\n**Statement II:** The magnetic susceptibility of a diamagnetic material obeys Curie's law ($\\chi \\propto \\frac{1}{T}$) and increases sharply at low temperatures.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall which class of magnetic materials obeys Curie's law ($\\chi \\propto 1/T$).",
+    "explanation": "Diamagnetic substances have small negative $\\chi$ and are weakly repelled by magnetic fields, moving from stronger to weaker field regions (Statement I is true). However, diamagnetic susceptibility is essentially independent of temperature; Curie's law ($\\chi \\propto 1/T$) applies to paramagnetic materials, not diamagnetic ones (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mcm-414-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** A charged particle entering perpendicular to a uniform magnetic field executes uniform circular motion with angular frequency $\\omega = \\frac{qB}{m}$, which is independent of the particle's speed and orbital radius.\n**Statement II:** Because the magnetic Lorentz force $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ acts perpendicular to $\\vec{v}$, the magnetic field does positive work on the particle and increases its kinetic energy.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute the work $dW = \\vec{F} \\cdot d\\vec{r} = \\vec{F} \\cdot \\vec{v}\\,dt$ when $\\vec{F} \\perp \\vec{v}$.",
+    "explanation": "From $\\frac{mv^2}{r} = qvB$, the angular frequency $\\omega = \\frac{v}{r} = \\frac{qB}{m}$ is independent of $v$ and $r$ (Statement I is true). Since $\\vec{F} \\perp \\vec{v}$ at all times, $\\vec{F} \\cdot \\vec{v} = 0$, so a static magnetic field does zero work and cannot change the particle's kinetic energy (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-nuc-414-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "The atomic nuclear mass of ${}_3^7\\text{Li}$ is $7.01600\\text{ u}$, while the masses of a proton and a neutron are $1.00728\\text{ u}$ and $1.00866\\text{ u}$, respectively. Taking $1\\text{ u} = 931.5\\text{ MeV}/c^2$, calculate the mass defect $\\Delta m$ and total binding energy of the ${}_3^7\\text{Li}$ nucleus.",
+    "options": [
+      "$0.04048\\text{ u}$ and $37.71\\text{ MeV}$",
+      "$0.03048\\text{ u}$ and $28.39\\text{ MeV}$",
+      "$0.04048\\text{ u}$ and $5.39\\text{ MeV}$",
+      "$0.05648\\text{ u}$ and $52.61\\text{ MeV}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\Delta m = [3m_p + 4m_n] - M({}_3^7\\text{Li})$ and multiply by $931.5\\text{ MeV/u}$.",
+    "explanation": "The ${}_3^7\\text{Li}$ nucleus has $3$ protons and $7 - 3 = 4$ neutrons. Total nucleon mass $= 3(1.00728) + 4(1.00866) = 3.02184 + 4.03464 = 7.05648\\text{ u}$. Mass defect $\\Delta m = 7.05648 - 7.01600 = 0.04048\\text{ u}$. Total binding energy $= 0.04048 \\times 931.5 = 37.707\\text{ MeV} \\approx 37.71\\text{ MeV}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

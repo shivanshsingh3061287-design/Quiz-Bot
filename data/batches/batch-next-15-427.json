@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-csat-bndi-427-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** The product of any three consecutive positive integers is always divisible by $6$.\n**Reason (R):** Among any three consecutive integers, at least one is divisible by $2$ and exactly one is divisible by $3$, and since $\\gcd(2, 3) = 1$, their product is divisible by $2 \\times 3 = 6$.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Test small triplets like $1\\cdot 2\\cdot 3 = 6$ and $4\\cdot 5\\cdot 6 = 120$ and check prime factors $2$ and $3$.",
+    "explanation": "In any three consecutive integers $n, n+1, n+2$, one is a multiple of $3$ and at least one is even (multiple of $2$). Because $2$ and $3$ are coprime, the product $n(n+1)(n+2)$ is always divisible by $6$. Both A and R are true, and R explains A.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-clr-427-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In critical reasoning, a *necessary assumption* is an unstated premise required for an argument's conclusion to hold; negating a necessary assumption undermines the argument.\n**Statement II:** In deductive logic, if the conditional statement \"If $P$, then $Q$\" is true, its converse \"If $Q$, then $P$\" must also necessarily be true.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish the converse ($Q \\to P$) from the contrapositive ($\\neg Q \\to \\neg P$).",
+    "explanation": "A necessary assumption is essential to the argument, so its negation breaks the logical link to the conclusion (Statement I is true). From $P \\to Q$, only the contrapositive $\\neg Q \\to \\neg P$ is logically guaranteed—the converse $Q \\to P$ does not necessarily follow (Statement II is false).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-amac-427-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** The *Nagara* style of North Indian temple architecture is characterized by a curvilinear *shikhara* tower, absence of elaborate boundary walls or *gopurams*, and placement on a raised stone platform (*jagati*).\n**Statement II:** The *Gandhara* school of sculpture flourished exclusively under the Chola dynasty using bronze and green schist for *Dravida*-style shrines.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the region (northwestern India) and patronage (Kushanas) of the Gandhara school.",
+    "explanation": "Nagara temples typically feature a curvilinear *shikhara*, raised *jagati*, and lack the massive enclosure walls/gopurams of Dravida temples (Statement I is true). The Gandhara school of Buddhist sculpture flourished in northwestern India under Kushana patronage with Greco-Roman influence using grey/bluish-grey schist and stucco—not under the Cholas (Statement II is false).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ce-427-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** The International Solar Alliance (ISA), jointly launched by India and France at COP21 in Paris (2015), has its headquarters in Gurugram, India.\n**Statement II:** India is currently a permanent, veto-wielding member of the United Nations Security Council (UNSC).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the five permanent (P5) members of the UN Security Council.",
+    "explanation": "The ISA Secretariat is headquartered in Gurugram, Haryana, India (Statement I is true). The five permanent veto-wielding members of the UNSC are the USA, UK, France, Russia, and China; India has served as an elected non-permanent member, not a permanent member (Statement II is false).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ge-427-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Western Disturbances are extra-tropical cyclonic systems originating over the Mediterranean region that bring vital winter precipitation to northwestern India, supporting *rabi* crops such as wheat.\n**Statement II:** The Southwest Monsoon arrives first on the Coromandel Coast (Tamil Nadu) in early June and withdraws last from the Malabar Coast (Kerala) in December.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall where the Southwest Monsoon makes landfall around June 1 and which coast receives Northeast Monsoon rain in Oct-Dec.",
+    "explanation": "Western Disturbances travel eastward with the subtropical westerly jet stream to bring winter rain to north/northwest India (Statement I is true). The Southwest Monsoon strikes the **Malabar Coast (Kerala)** first around June 1, while Tamil Nadu's Coromandel Coast lies in the rain shadow of the Western Ghats and receives most of its rainfall from the Northeast/retreating monsoon during October–December (Statement II is false).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-iesd-427-06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** Stagflation describes a macroeconomic condition marked simultaneously by high inflation, stagnant or sluggish economic growth, and elevated unemployment.\n**Statement II:** A progressive tax system is one in which the marginal tax rate decreases as the taxpayer's income increases.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish progressive taxation from regressive taxation.",
+    "explanation": "Stagflation combines economic stagnation with persistent inflation and high unemployment (Statement I is true). In a progressive tax system, the tax rate **increases** as taxable income rises (a decreasing rate as income rises is a *regressive* tax) (Statement II is false).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ip-427-07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Under Article 352 (as amended by the 44th Constitutional Amendment Act, 1978), the President can proclaim a National Emergency only after receiving a written recommendation from the Union Cabinet.\n**Statement II:** During a National Emergency, the President can suspend the enforcement of Fundamental Rights guaranteed under Articles 20 and 21.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the protection given to Articles 20 and 21 under Article 359 by the 44th Amendment, 1978.",
+    "explanation": "The 44th Amendment (1978) mandated a written recommendation of the Cabinet for proclaiming National Emergency under Article 352 (Statement I is true). It also amended Article 359 so that the right to move any court for the enforcement of Fundamental Rights under **Articles 20 and 21 can never be suspended** even during an Emergency (Statement II is false).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-mih-427-08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Nationalist Movement) with Column II (Year & Key Association):\n**Column I**\nA. Champaran Satyagraha\nB. Bardoli Satyagraha\nC. Dandi March (Salt Satyagraha)\nD. Quit India Resolution\n\n**Column II**\n(i) 1930 (Civil Disobedience Movement)\n(ii) 1917 (Gandhi's first Satyagraha in India, *tinkathia* system)\n(iii) 1942 (\"Do or Die\", Gowalia Tank Maidan)\n(iv) 1928 (Vallabhbhai Patel)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Sequence them chronologically: 1917 -> 1928 -> 1930 -> 1942.",
+    "explanation": "Champaran Satyagraha occurred in 1917 [A-(ii)]; Bardoli Satyagraha in 1928 under Vallabhbhai Patel [B-(iv)]; Dandi March in 1930 [C-(i)]; and the Quit India Resolution in August 1942 [D-(iii)].",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-st-427-09",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** A geostationary satellite orbits Earth in the equatorial plane at an altitude of about $35{,}786\\text{ km}$ with an orbital period matching Earth's sidereal rotation period ($\\approx 24\\text{ hours}$), appearing fixed over a single longitude on the equator.\n**Statement II:** CRISPR-Cas9 is a genome-editing tool that uses a synthetic guide RNA to direct the Cas9 endonuclease enzyme to a targeted DNA sequence for precise cleavage.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check both the orbital mechanics of GEO satellites and the mechanism of CRISPR-Cas9.",
+    "explanation": "A geostationary orbit lies in the equatorial plane at $\\sim 35{,}786\\text{ km}$ altitude with a $24$-hour period matching Earth's rotation (Statement I is true). CRISPR-Cas9 uses a guide RNA (gRNA) complementary to the target DNA to guide Cas9 endonuclease to create a double-strand break at the desired locus (Statement II is true).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-drs-427-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** In reported speech, \"He said to me, 'Did you finish the project yesterday?'\" becomes \"He asked me if I had finished the project the previous day.\"\n**Statement II:** The determiner *little* (without *a*) conveys a positive meaning (\"some, though not much\"), whereas *a little* conveys a negative meaning (\"hardly any\").\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the contrast between *little* (negative: hardly any) and *a little* (positive: some).",
+    "explanation": "Simple past `Did you finish` shifts to past perfect `had finished`, `yesterday` shifts to `the previous day`, and yes/no questions take `if`/`whether` (Statement I is true). *Little* means \"hardly any\" (negative), while *a little* means \"a small amount / some\" (positive) (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-ff-427-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements based on *First Flight*:\n**Statement I:** In G.L. Fuentes's *A Letter to God*, Lencho's absolute faith in God leads him to believe that the post-office employees—who had actually contributed the money—stole the remaining $30$ pesos.\n**Statement II:** In Robert Frost's *Dust of Snow*, the crow shaking snow from a hemlock tree onto the poet deepens his gloom and ruins the rest of his day.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the closing stanza of *Dust of Snow*: \"And saved some part / Of a day I had rued.\"",
+    "explanation": "Lencho calls the post-office employees \"a bunch of crooks\" because he refuses to doubt God (Statement I is true). In *Dust of Snow*, the small natural incident transforms the poet's mood for the better and saves the rest of his day (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-fwf-427-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "**Case Study:** In Victor Canning's *A Question of Trust*, Horace Danby, a careful locksmith who steals once a year to buy rare books, is outwitted at Shotover Grange by a young woman dressed in red who poses as the lady of the house and persuades him to open the safe without gloves. Who was the woman in reality, and how was Horace caught two days later?",
+    "options": [
+      "She was a fellow thief; Horace's ungloved fingerprints on the safe led to his arrest",
+      "She was the real owner's daughter; the family dog Sherry alerted the police",
+      "She was an undercover detective; security cameras recorded Horace entering the house",
+      "She was the housekeeper; Horace confessed to the police immediately"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember why Horace took off his gloves to light her cigarette and open the safe.",
+    "explanation": "The young woman in red was another clever jewel thief who tricked Horace into opening the safe for her. Because Horace had removed his gloves, his fingerprints were left all over the room and safe, leading to his arrest two days later.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-mc-427-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Modals & Clauses",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** The modal *ought to* expresses moral duty, obligation, or strong advisability (e.g., \"We ought to conserve natural resources\").\n**Statement II:** In the sentence \"The boy who won the gold medal is my cousin,\" the subordinate clause *who won the gold medal* is an adverbial clause of reason.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check what word *who won the gold medal* modifies (*The boy*, a noun).",
+    "explanation": "*Ought to* expresses moral obligation or duty (Statement I is true). Because *who won the gold medal* describes the noun *boy*, it functions as a relative (adjective) clause, not an adverbial clause of reason (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-rcap-427-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Reading Comprehension & Analytical Paragraph",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Analytical Paragraph / Comprehension Skill) with Column II (Function):\n**Column I**\nA. Topic sentence\nB. Comparative linkers (*whereas*, *in contrast*, *similarly*)\nC. Concluding sentence\nD. Skimming\n\n**Column II**\n(i) Summarizes the overall takeaway without introducing personal opinions or fabricated data\n(ii) Introduces the central subject and scope of the given chart or data\n(iii) Reading rapidly to grasp the gist or central idea of a passage\n(iv) Highlight similarities and differences across data categories",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Analytical paragraphs must remain objective and data-driven from start to finish.",
+    "explanation": "A topic sentence introduces the chart's subject [A-(ii)]; comparative linkers contrast/compare trends [B-(iv)]; a concluding sentence sums up the key finding objectively [C-(i)]; and skimming extracts the overall gist quickly [D-(iii)].",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-svat-427-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Subject-Verb Agreement & Tenses",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** When a collective noun such as *committee* or *jury* acts as a single unified body, it takes a singular verb (e.g., \"The committee has submitted its report\").\n**Statement II:** In \"Neither the captain nor the players was informed about the change,\" the singular verb *was* is grammatically correct.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "With *neither ... nor*, the verb agrees with the subject closer to it (*the players*).",
+    "explanation": "Unified collective nouns take singular verbs (Statement I is true). With *neither ... nor*, the verb agrees with the nearer subject (*the players*, plural), so it should be \"were informed,\" not \"was informed\" (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  }
+]

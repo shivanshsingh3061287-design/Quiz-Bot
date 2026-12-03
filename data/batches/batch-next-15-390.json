@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-cs-dmsql-390-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A relational table `ORDERS(OrderID, CustomerID, Amount)` contains $6$ rows with `Amount` values `[400, 750, NULL, 600, 250, 500]`. What will be the output of the SQL query `SELECT COUNT(Amount), SUM(Amount), AVG(Amount) FROM ORDERS;`?",
+    "options": [
+      "`5, 2500, 500`",
+      "`6, 2500, 416.67`",
+      "`5, 2500, 416.67`",
+      "`6, 2500, 500`"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that SQL column aggregate functions (`COUNT(col)`, `SUM(col)`, `AVG(col)`) ignore `NULL` values.",
+    "explanation": "SQL aggregate functions on a specific column ignore `NULL` values. Out of $6$ rows, $5$ have non-null `Amount` values summing to $400 + 750 + 600 + 250 + 500 = 2500$. Thus `COUNT(Amount)` is `5`, `SUM(Amount)` is `2500`, and `AVG(Amount)` is `2500 / 5 = 500`.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-efhp-390-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Python file mode / method) with List-II (Behaviour):\nList-I:\n(A) `'a'` mode\n(B) `'w+'` mode\n(C) `pickle.dump(obj, file)`\n(D) `file.tell()`\nList-II:\n(I) Opens a file for both writing and reading; truncates existing content to zero length\n(II) Returns the current byte position of the file pointer\n(III) Opens a file for appending at the end; creates the file if it does not exist\n(IV) Serializes a Python object and writes it to a binary file",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish append vs. write-plus truncation, binary serialization, and file-pointer position.",
+    "explanation": "`'a'` appends at EOF without truncating (III); `'w+'` opens for read/write and truncates existing data (I); `pickle.dump()` serializes objects to binary files (IV); and `file.tell()` returns the current byte offset (II).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-fpp-390-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: In Alphonse Daudet's *The Last Lesson*, M. Hamel writes \"Vive La France!\" on the blackboard at the end of his final class, expressing deep love for his country and language.\nStatement-II: In Pablo Neruda's *Keeping Quiet*, the poet advocates \"total inactivity\" and complete cessation of life.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall Neruda's explicit clarification: 'What I want should not be confused with total inactivity.'",
+    "explanation": "M. Hamel's final gesture 'Vive La France!' symbolizes patriotic devotion to French (Statement-I is true). In *Keeping Quiet*, Neruda explicitly rejects 'total inactivity' and 'death', advocating peaceful introspection instead (Statement-II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-rccw-390-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (CBSE Class 12 Writing Task) with List-II (Key Format Feature):\nList-I:\n(A) Formal Notice\n(B) Formal Printed Invitation (Card)\n(C) Job Application\n(D) Letter to the Editor\nList-II:\n(I) Written in the third person without a `Subject` line or signature at the bottom\n(II) Formal letter highlighting a public issue with sender's address, date, editor's address, subject, and subscription\n(III) Enclosed in a box with issuing authority, `NOTICE` heading, date, and signatory\n(IV) Includes a formal cover letter followed by a structured bio-data/resume",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Match the distinct layout conventions of CBSE notices, card invitations, job applications, and editor letters.",
+    "explanation": "A Notice uses a box with `NOTICE` heading (III); a Card Invitation uses third person with no subject/signature (I); a Job Application pairs a cover letter with a bio-data (IV); and a Letter to the Editor follows formal letter format on a public issue (II).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-vis-390-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: In Kalki's *The Tiger King*, the Maharaja is ironically killed by an infection caused by a tiny wooden sliver from a cheap toy tiger bought for his son's third birthday.\nStatement-II: In Susan Hill's *On the Face of It*, Mr. Lamb encourages Derry to overcome bitterness over his scarred face and engage openly with the world.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the ironic ending of *The Tiger King* and Mr. Lamb's uplifting philosophy in *On the Face of It*.",
+    "explanation": "The Tiger King's death from a wooden toy tiger fulfills the prophecy ironically (Statement-I is true), and Mr. Lamb inspires Derry to look beyond his physical scar and embrace life (Statement-II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aod-390-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A stone dropped into a quiet lake creates a circular ripple whose radius increases at a constant rate of $2\\text{ cm/s}$. At the instant when the radius is $10\\text{ cm}$, how fast is the enclosed circular area increasing?",
+    "options": [
+      "$40\\pi\\text{ cm}^2/\\text{s}$",
+      "$20\\pi\\text{ cm}^2/\\text{s}$",
+      "$100\\pi\\text{ cm}^2/\\text{s}$",
+      "$10\\pi\\text{ cm}^2/\\text{s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate $A = \\pi r^2$ with respect to $t$: $\\frac{dA}{dt} = 2\\pi r\\frac{dr}{dt}$.",
+    "explanation": "Given $\\frac{dr}{dt} = 2\\text{ cm/s}$ and $r = 10\\text{ cm}$, $\\frac{dA}{dt} = 2\\pi r\\frac{dr}{dt} = 2\\pi(10)(2) = 40\\pi\\text{ cm}^2/\\text{s}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aoi-390-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Case Study: A parabolic arch is bounded above by the curve $y = 4 - x^2$ and below by the $x$-axis ($y = 0$). Using definite integration, find the total area enclosed by the arch.",
+    "options": [
+      "$\\frac{32}{3}\\text{ sq. units}$",
+      "$\\frac{16}{3}\\text{ sq. units}$",
+      "$\\frac{64}{3}\\text{ sq. units}$",
+      "$8\\text{ sq. units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Integrate $4 - x^2$ from $x = -2$ to $x = 2$, using symmetry $2\\int_{0}^{2}(4 - x^2)\\,dx$.",
+    "explanation": "The curve meets $y = 0$ at $x = \\pm 2$. Area $= 2\\int_{0}^{2}(4 - x^2)\\,dx = 2\\left[4x - \\frac{x^3}{3}\\right]_{0}^{2} = 2\\left(8 - \\frac{8}{3}\\right) = \\frac{32}{3}\\text{ sq. units}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-cd-390-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Function $y$) with List-II (Derivative $\\frac{dy}{dx}$):\nList-I:\n(A) $y = \\sin^{-1} x$ ($|x| < 1$)\n(B) $y = \\tan^{-1} x$\n(C) $y = a^x$ ($a > 0$)\n(D) $y = \\ln(\\sec x)$ ($\\sec x > 0$)\nList-II:\n(I) $\\frac{1}{1 + x^2}$\n(II) $\\tan x$\n(III) $\\frac{1}{\\sqrt{1 - x^2}}$\n(IV) $a^x \\ln a$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the standard derivatives of inverse trigonometric, exponential, and logarithmic composite functions.",
+    "explanation": "$\\frac{d}{dx}(\\sin^{-1} x) = \\frac{1}{\\sqrt{1 - x^2}}$ (III), $\\frac{d}{dx}(\\tan^{-1} x) = \\frac{1}{1 + x^2}$ (I), $\\frac{d}{dx}(a^x) = a^x \\ln a$ (IV), and $\\frac{d}{dx}[\\ln(\\sec x)] = \\frac{\\sec x \\tan x}{\\sec x} = \\tan x$ (II).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-det-390-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A triangular plot of land has vertices $A(1, 2)$, $B(4, 6)$, and $C(7, 2)$ on a coordinate survey grid (in metres). Using determinants, find the area of $\\triangle ABC$ and state whether the points are collinear.",
+    "options": [
+      "$12\\text{ m}^2$; non-collinear",
+      "$24\\text{ m}^2$; non-collinear",
+      "$0\\text{ m}^2$; collinear",
+      "$6\\text{ m}^2$; non-collinear"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\text{Area} = \\frac{1}{2}\\left|\\det\\begin{pmatrix} 1 & 2 & 1 \\\\ 4 & 6 & 1 \\\\ 7 & 2 & 1 \\end{pmatrix}\\right|$.",
+    "explanation": "$\\Delta = \\frac{1}{2}[1(6 - 2) - 2(4 - 7) + 1(8 - 42)] = \\frac{1}{2}(4 + 6 - 34) = -12$. Thus the area is $|\\Delta| = 12\\text{ m}^2 \\neq 0$, meaning the points are non-collinear.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-de-390-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): The degree of the differential equation $\\left(\\frac{d^2 y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + \\sin\\left(\\frac{dy}{dx}\\right) = 0$ is not defined.\nReason (R): The degree of a differential equation is defined only when it is a polynomial equation in its derivatives, and the transcendental term $\\sin\\left(\\frac{dy}{dx}\\right)$ prevents this.\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check whether the differential equation is a polynomial in $y'$, $y''$, etc.",
+    "explanation": "Although the order of the differential equation is $2$, it cannot be written as a polynomial in its derivatives because of $\\sin\\left(\\frac{dy}{dx}\\right)$, so its degree is not defined. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-int-390-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Indefinite integral) with List-II (Antiderivative, omitting constant $+C$):\nList-I:\n(A) $\\int \\frac{dx}{\\sqrt{a^2 - x^2}}$\n(B) $\\int \\frac{dx}{x^2 + a^2}$\n(C) $\\int \\frac{dx}{x^2 - a^2}$\n(D) $\\int e^x (\\sin x + \\cos x)\\,dx$\nList-II:\n(I) $\\frac{1}{a}\\tan^{-1}\\left(\\frac{x}{a}\\right)$\n(II) $e^x \\sin x$\n(III) $\\sin^{-1}\\left(\\frac{x}{a}\\right)$\n(IV) $\\frac{1}{2a}\\ln\\left|\\frac{x - a}{x + a}\\right|$",
+    "options": [
+      "A-III, B-I, C-IV, D-II",
+      "A-III, B-IV, C-I, D-II",
+      "A-I, B-III, C-IV, D-II",
+      "A-II, B-I, C-IV, D-III"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the standard integration formulas and $\\int e^x[f(x) + f'(x)]\\,dx = e^x f(x) + C$.",
+    "explanation": "(A) $\\sin^{-1}(x/a)$ (III), (B) $\\frac{1}{a}\\tan^{-1}(x/a)$ (I), (C) $\\frac{1}{2a}\\ln\\left|\\frac{x - a}{x + a}\\right|$ (IV), and (D) with $f(x) = \\sin x$ gives $e^x \\sin x$ (II).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-itf-390-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Using the principal value branches of $\\cos^{-1}$ ($[0, \\pi]$) and $\\sin^{-1}$ ($\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$), evaluate $\\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right) + \\sin^{-1}\\left(\\sin\\frac{2\\pi}{3}\\right)$.",
+    "options": [
+      "$\\frac{7\\pi}{6}$",
+      "$\\frac{11\\pi}{6}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{5\\pi}{6}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Reduce $\\frac{7\\pi}{6}$ into $[0, \\pi]$ using $\\cos(2\\pi - \\theta) = \\cos\\theta$ and $\\frac{2\\pi}{3}$ into $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$ using $\\sin(\\pi - \\theta) = \\sin\\theta$.",
+    "explanation": "$\\cos\\frac{7\\pi}{6} = \\cos\\frac{5\\pi}{6}$ with $\\frac{5\\pi}{6} \\in [0, \\pi]$, and $\\sin\\frac{2\\pi}{3} = \\sin\\frac{\\pi}{3}$ with $\\frac{\\pi}{3} \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$. Thus the sum is $\\frac{5\\pi}{6} + \\frac{\\pi}{3} = \\frac{7\\pi}{6}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-lp-390-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Maximize the objective function $Z = 4x + 3y$ subject to the constraints $x + y \\le 6$, $x \\le 4$, $y \\le 5$, $x \\ge 0$, and $y \\ge 0$.",
+    "options": [
+      "$22$ at $(4, 2)$",
+      "$19$ at $(1, 5)$",
+      "$16$ at $(4, 0)$",
+      "$24$ at $(6, 0)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $Z = 4x + 3y$ at each corner point of the feasible polygon: $(0,0), (4,0), (4,2), (1,5), (0,5)$.",
+    "explanation": "At the corner points: $Z(0,0) = 0$, $Z(4,0) = 16$, $Z(4,2) = 4(4) + 3(2) = 22$, $Z(1,5) = 4(1) + 3(5) = 19$, and $Z(0,5) = 15$. Thus the maximum value is $22$ at $(4, 2)$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-mat-390-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Case Study: A $3 \\times 3$ real matrix $A$ is skew-symmetric ($A^T = -A$). Which statement is always true about its diagonal elements $a_{ii}$ and its determinant $\\det(A)$?",
+    "options": [
+      "Every diagonal element is $0$, and $\\det(A) = 0$",
+      "Diagonal elements can be any real numbers, and $\\det(A) = 1$",
+      "Every diagonal element is $1$, and $\\det(A) = 0$",
+      "Every diagonal element is $0$, and $\\det(A) = -1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $a_{ii} = -a_{ii}$ and $\\det(A^T) = \\det(-A) = (-1)^3\\det(A)$.",
+    "explanation": "From $A^T = -A$, $a_{ii} = -a_{ii} \\implies a_{ii} = 0$. For an odd-order ($3 \\times 3$) skew-symmetric matrix, $\\det(A) = \\det(A^T) = \\det(-A) = (-1)^3\\det(A) = -\\det(A) \\implies \\det(A) = 0$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-prob-390-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement-I: If $A$ and $B$ are two independent events with $P(A) = 0.4$ and $P(B) = 0.5$, then $P(A \\cup B) = 0.7$.\nStatement-II: For any two events $E$ and $F$ with $P(F) > 0$, $P(E \\mid F) = \\frac{P(E \\cap F)}{P(F)}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement-I and Statement-II are true",
+      "Both Statement-I and Statement-II are false",
+      "Statement-I is true, but Statement-II is false",
+      "Statement-I is false, but Statement-II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $P(A \\cap B) = P(A)P(B)$ for independent events and $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+    "explanation": "Since $A, B$ are independent, $P(A \\cap B) = 0.4 \\times 0.5 = 0.2$, giving $P(A \\cup B) = 0.4 + 0.5 - 0.2 = 0.7$ (Statement-I is true). Statement-II is the definition of conditional probability (true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

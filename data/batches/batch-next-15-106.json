@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_p_dnan_05",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A radioactive sample has a half-life of $20\\text{ minutes}$. How much time will it take for $75\\%$ of the initial nuclei to decay?",
+    "options": [
+      "$20\\text{ minutes}$",
+      "$30\\text{ minutes}$",
+      "$40\\text{ minutes}$",
+      "$60\\text{ minutes}$"
+    ],
+    "correctIndex": 2,
+    "hint": "When $75\\%$ decays, $25\\% = \\frac{1}{4}$ of the initial nuclei remain.",
+    "explanation": "Remaining fraction $\\frac{N}{N_0} = 1 - 0.75 = \\frac{1}{4} = \\left(\\frac{1}{2}\\right)^2$, which corresponds to $n = 2$ half-lives. Therefore, $t = 2 \\times 20 = 40\\text{ minutes}$.",
+    "source": "NCERT Class 12 Physics — Nuclei"
+  },
+  {
+    "id": "jee_p_emw_05",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In a plane electromagnetic wave propagating in vacuum, the electric field oscillates with an amplitude $E_0 = 60\\text{ V m}^{-1}$. What is the amplitude $B_0$ of the oscillating magnetic field? ($c = 3 \\times 10^8\\text{ m s}^{-1}$)",
+    "options": [
+      "$2 \\times 10^{-8}\\text{ T}$",
+      "$2 \\times 10^{-7}\\text{ T}$",
+      "$1.8 \\times 10^{10}\\text{ T}$",
+      "$5 \\times 10^{-7}\\text{ T}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $c = \\frac{E_0}{B_0}$.",
+    "explanation": "In vacuum, $B_0 = \\frac{E_0}{c} = \\frac{60}{3 \\times 10^8} = 2 \\times 10^{-7}\\text{ T}$.",
+    "source": "NCERT Class 12 Physics — Electromagnetic Waves"
+  },
+  {
+    "id": "jee_p_edes_05",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In a Vernier callipers, $1\\text{ main scale division (MSD)} = 1\\text{ mm}$ and $10\\text{ vernier scale divisions (VSD)}$ coincide with $9\\text{ main scale divisions}$. What is the least count of the instrument?",
+    "options": [
+      "$0.01\\text{ mm}$",
+      "$0.1\\text{ mm}$",
+      "$0.05\\text{ mm}$",
+      "$0.9\\text{ mm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Least Count $= 1\\text{ MSD} - 1\\text{ VSD}$.",
+    "explanation": "Given $10\\text{ VSD} = 9\\text{ MSD} \\implies 1\\text{ VSD} = 0.9\\text{ mm}$. Therefore, Least Count $= 1\\text{ MSD} - 1\\text{ VSD} = 1\\text{ mm} - 0.9\\text{ mm} = 0.1\\text{ mm}$.",
+    "source": "JEE-Main Physics — Experimental Skills"
+  },
+  {
+    "id": "jee_p_es_05",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 40,
+    "question": "Two point charges $+4\\ \\mu\\text{C}$ and $+16\\ \\mu\\text{C}$ are separated by $30\\text{ cm}$ in air. At what distance from the $+4\\ \\mu\\text{C}$ charge on the line joining them is the net electric field zero?",
+    "options": [
+      "$6\\text{ cm}$",
+      "$10\\text{ cm}$",
+      "$15\\text{ cm}$",
+      "$20\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Since both charges have the same sign, the null point lies between them where $\\frac{k q_1}{x^2} = \\frac{k q_2}{(30 - x)^2}$.",
+    "explanation": "Equating field magnitudes at distance $x$ from $+4\\ \\mu\\text{C}$: $\\frac{4}{x^2} = \\frac{16}{(30 - x)^2} \\implies \\frac{2}{x} = \\frac{4}{30 - x} \\implies 60 - 2x = 4x \\implies x = 10\\text{ cm}$.",
+    "source": "NCERT Class 12 Physics — Electric Charges and Fields"
+  },
+  {
+    "id": "jee_p_emiac_05",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "An alternating current is represented by $I = 10\\sin(100\\pi t)\\text{ A}$. What is the root-mean-square (rms) value of this current?",
+    "options": [
+      "$5\\text{ A}$",
+      "$5\\sqrt{2}\\text{ A}$",
+      "$10\\text{ A}$",
+      "$10\\sqrt{2}\\text{ A}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}}$.",
+    "explanation": "Here the peak current is $I_0 = 10\\text{ A}$, so $I_{\\text{rms}} = \\frac{10}{\\sqrt{2}} = 5\\sqrt{2}\\text{ A}$.",
+    "source": "NCERT Class 12 Physics — Alternating Current"
+  },
+  {
+    "id": "jee_p_kinb_05",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "A car starts from rest and accelerates uniformly to a speed of $20\\text{ m s}^{-1}$ in $5\\text{ s}$. What is the distance (in $\\text{m}$) covered by the car in this interval?",
+    "options": [
+      "$25\\text{ m}$",
+      "$40\\text{ m}$",
+      "$50\\text{ m}$",
+      "$100\\text{ m}$"
+    ],
+    "correctIndex": 2,
+    "hint": "For uniform acceleration, $s = \\left(\\frac{u + v}{2}\\right)t$.",
+    "explanation": "With $u = 0$, $v = 20\\text{ m s}^{-1}$, and $t = 5\\text{ s}$, the distance covered is $s = \\left(\\frac{0 + 20}{2}\\right) \\times 5 = 50\\text{ m}$.",
+    "source": "NCERT Class 11 Physics — Motion in a Straight Line"
+  },
+  {
+    "id": "jee_p_mem_05",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A long straight wire carries a steady current of $5\\text{ A}$. What is the magnitude of the magnetic field at a perpendicular distance of $10\\text{ cm}$ from the wire? ($\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$)",
+    "options": [
+      "$10^{-6}\\text{ T}$",
+      "$10^{-5}\\text{ T}$",
+      "$2 \\times 10^{-5}\\text{ T}$",
+      "$5 \\times 10^{-5}\\text{ T}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $B = \\frac{\\mu_0 I}{2\\pi r}$.",
+    "explanation": "$B = \\frac{\\mu_0 I}{2\\pi r} = \\frac{4\\pi \\times 10^{-7} \\times 5}{2\\pi \\times 0.1} = 10^{-5}\\text{ T}$.",
+    "source": "NCERT Class 12 Physics — Moving Charges and Magnetism"
+  },
+  {
+    "id": "jee_p_opt_05",
+    "exam": "JEE-Main",
+    "classLevel": "12",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A thin convex lens of focal length $20\\text{ cm}$ is placed coaxially in contact with a thin concave lens of focal length $40\\text{ cm}$. What is the equivalent focal length of the combination?",
+    "options": [
+      "$+13.3\\text{ cm}$",
+      "$+40\\text{ cm}$",
+      "$-40\\text{ cm}$",
+      "$+60\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\frac{1}{F} = \\frac{1}{f_1} + \\frac{1}{f_2}$ with $f_1 = +20\\text{ cm}$ and $f_2 = -40\\text{ cm}$.",
+    "explanation": "$\\frac{1}{F} = \\frac{1}{20} + \\frac{1}{-40} = \\frac{2 - 1}{40} = \\frac{1}{40}$, so $F = +40\\text{ cm}$ (converging combination).",
+    "source": "NCERT Class 12 Physics — Ray Optics and Optical Instruments"
+  },
+  {
+    "id": "jee_p_ow_05",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "A plane progressive wave is described by $y = 5\\sin(100\\pi t - 2\\pi x)$, where $x$ and $y$ are in metres and $t$ is in seconds. What is the wavelength of the wave?",
+    "options": [
+      "$0.5\\text{ m}$",
+      "$1.0\\text{ m}$",
+      "$2.0\\text{ m}$",
+      "$2\\pi\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare with $y = A\\sin(\\omega t - kx)$, where $k = \\frac{2\\pi}{\\lambda}$.",
+    "explanation": "Comparing with $y = A\\sin(\\omega t - kx)$, the angular wave number is $k = 2\\pi\\text{ m}^{-1}$. Using $k = \\frac{2\\pi}{\\lambda}$ gives $\\lambda = \\frac{2\\pi}{2\\pi} = 1.0\\text{ m}$.",
+    "source": "NCERT Class 11 Physics — Waves"
+  },
+  {
+    "id": "jee_p_psl_05",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Medium",
+    "expectedTimeSec": 40,
+    "question": "Eight identical spherical drops of a liquid, each falling through air with a terminal velocity $v$, coalesce to form a single large spherical drop. What is the terminal velocity of the large drop?",
+    "options": [
+      "$2v$",
+      "$4v$",
+      "$8v$",
+      "$16v$"
+    ],
+    "correctIndex": 1,
+    "hint": "Volume conservation gives $R = 8^{1/3}r = 2r$, and terminal velocity $v_T \\propto r^2$.",
+    "explanation": "By volume conservation, $\\frac{4}{3}\\pi R^3 = 8\\left(\\frac{4}{3}\\pi r^3\\right) \\implies R = 2r$. Since Stokes' terminal velocity $v_T \\propto r^2$, the new terminal velocity is $v' = \\left(\\frac{R}{r}\\right)^2 v = 2^2 v = 4v$.",
+    "source": "NCERT Class 11 Physics — Mechanical Properties of Fluids"
+  },
+  {
+    "id": "jee_p_wep_05",
+    "exam": "JEE-Main",
+    "classLevel": "11",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "A particle moves from $\\vec{r}_1 = (2\\hat{i} + 3\\hat{j})\\text{ m}$ to $\\vec{r}_2 = (5\\hat{i} + 7\\hat{j})\\text{ m}$ under the action of a constant force $\\vec{F} = (4\\hat{i} - \\hat{j})\\text{ N}$. What is the work done by the force?",
+    "options": [
+      "$4\\text{ J}$",
+      "$8\\text{ J}$",
+      "$12\\text{ J}$",
+      "$16\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute displacement $\\Delta\\vec{r} = \\vec{r}_2 - \\vec{r}_1$, then take the dot product $W = \\vec{F} \\cdot \\Delta\\vec{r}$.",
+    "explanation": "Displacement $\\Delta\\vec{r} = (5 - 2)\\hat{i} + (7 - 3)\\hat{j} = 3\\hat{i} + 4\\hat{j}\\text{ m}$. Work done $W = \\vec{F} \\cdot \\Delta\\vec{r} = (4)(3) + (-1)(4) = 12 - 4 = 8\\text{ J}$.",
+    "source": "NCERT Class 11 Physics — Work, Energy and Power"
+  },
+  {
+    "id": "neet_b_bhw_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "The large holes in 'Swiss cheese' are formed due to the production of a large amount of $\\text{CO}_2$ by which bacterium?",
+    "options": [
+      "*Lactobacillus acidophilus*",
+      "*Propionibacterium shermanii*",
+      "*Streptococcus thermophilus*",
+      "*Acetobacter aceti*"
+    ],
+    "correctIndex": 1,
+    "hint": "This bacterium ferments lactic acid to propionic acid and $\\text{CO}_2$.",
+    "explanation": "Swiss cheese gets its characteristic large holes from the large amount of $\\text{CO}_2$ produced by the bacterium *Propionibacterium shermanii*.",
+    "source": "NCERT Class 12 Biology — Microbes in Human Welfare"
+  },
+  {
+    "id": "neet_b_ba_05",
+    "exam": "NEET-UG",
+    "classLevel": "12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 30,
+    "question": "In RNA interference (RNAi) used to protect tobacco plants against the nematode *Meloidogyne incognita*, silencing of a specific mRNA occurs due to a complementary:",
+    "options": [
+      "Single-stranded DNA (ssDNA) molecule",
+      "Double-stranded RNA (dsRNA) molecule",
+      "Ribosomal RNA (rRNA) molecule",
+      "Transfer RNA (tRNA) molecule"
+    ],
+    "correctIndex": 1,
+    "hint": "This cellular defence mechanism is triggered when both sense and anti-sense RNA are produced in the host.",
+    "explanation": "RNA interference (RNAi) involves silencing of a specific mRNA due to a complementary double-stranded RNA (dsRNA) molecule that binds to and prevents translation of the target mRNA.",
+    "source": "NCERT Class 12 Biology — Biotechnology and its Applications"
+  },
+  {
+    "id": "neet_b_csf_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "During which substage of Prophase I of meiosis does crossing over occur between non-sister chromatids of homologous chromosomes?",
+    "options": [
+      "Zygotene",
+      "Pachytene",
+      "Diplotene",
+      "Diakinesis"
+    ],
+    "correctIndex": 1,
+    "hint": "Recombination nodules appear during this substage and the enzyme recombinase mediates crossing over.",
+    "explanation": "Crossing over (exchange of genetic material between non-sister chromatids of homologous chromosomes) occurs during the pachytene stage of Prophase I, catalyzed by recombinase.",
+    "source": "NCERT Class 11 Biology — Cell Cycle and Cell Division"
+  },
+  {
+    "id": "neet_b_dlw_05",
+    "exam": "NEET-UG",
+    "classLevel": "11",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Easy",
+    "expectedTimeSec": 25,
+    "question": "In R.H. Whittaker's five-kingdom classification, all single-celled eukaryotes (such as *Chrysophytes*, *Dinoflagellates*, and *Euglenoids*) are placed under which kingdom?",
+    "options": [
+      "Monera",
+      "Protista",
+      "Fungi",
+      "Plantae"
+    ],
+    "correctIndex": 1,
+    "hint": "Monera contains prokaryotes, whereas this kingdom contains unicellular eukaryotes.",
+    "explanation": "All single-celled eukaryotes are placed under Kingdom Protista in Whittaker's five-kingdom classification, forming a link with plants, animals, and fungi.",
+    "source": "NCERT Class 11 Biology — Biological Classification"
+  }
+]

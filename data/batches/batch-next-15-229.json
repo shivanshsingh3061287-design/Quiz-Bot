@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12_math_contdiff_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "For $x \\in (0, \\pi)$, what is $\\frac{d}{dx}\\left(\\log_e(\\sin x)\\right)$?",
+    "options": [
+      "$\\tan x$",
+      "$\\cot x$",
+      "$-\\cot x$",
+      "$\\sec x$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply the chain rule: $\\frac{d}{dx}(\\log_e u) = \\frac{1}{u}\\frac{du}{dx}$ with $u = \\sin x$.",
+    "explanation": "Using the chain rule, $\\frac{d}{dx}(\\log_e(\\sin x)) = \\frac{1}{\\sin x} \\cdot \\cos x = \\cot x$ for $x \\in (0, \\pi)$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 5 (Continuity and Differentiability)"
+  },
+  {
+    "id": "cbse12_math_det_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "If $A$ is a square matrix of order $3$ and $|A| = 4$, what is the value of $|2A|$?",
+    "options": [
+      "$8$",
+      "$12$",
+      "$16$",
+      "$32$"
+    ],
+    "correctIndex": 3,
+    "hint": "For a square matrix $A$ of order $n$ and scalar $k$, $|kA| = k^n |A|$.",
+    "explanation": "Since $A$ is of order $n = 3$, $|2A| = 2^3 |A| = 8 \\times 4 = 32$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 4 (Determinants)"
+  },
+  {
+    "id": "cbse12_math_diffeq_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What are the order and degree of the differential equation $\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + y = 0$?",
+    "options": [
+      "Order $2$, degree $3$",
+      "Order $2$, degree $4$",
+      "Order $3$, degree $2$",
+      "Order $4$, degree $2$"
+    ],
+    "correctIndex": 0,
+    "hint": "The order is the highest derivative present, and the degree is the power of that highest-order derivative.",
+    "explanation": "The highest-order derivative in the equation is $\\frac{d^2y}{dx^2}$ (order $2$), and its exponent is $3$ (degree $3$).",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 9 (Differential Equations)"
+  },
+  {
+    "id": "cbse12_math_int_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is $\\int \\frac{1}{1 + x^2}\\,dx$?",
+    "options": [
+      "$\\sin^{-1} x + C$",
+      "$\\tan^{-1} x + C$",
+      "$\\log_e(1 + x^2) + C$",
+      "$\\sec^{-1} x + C$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall which inverse trigonometric function has derivative $\\frac{1}{1 + x^2}$.",
+    "explanation": "Since $\\frac{d}{dx}(\\tan^{-1} x) = \\frac{1}{1 + x^2}$, the antiderivative is $\\int \\frac{1}{1 + x^2}\\,dx = \\tan^{-1} x + C$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 7 (Integrals)"
+  },
+  {
+    "id": "cbse12_math_itf_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the principal value of $\\cos^{-1}\\left(-\\frac{1}{2}\\right)$?",
+    "options": [
+      "$-\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{5\\pi}{6}$"
+    ],
+    "correctIndex": 2,
+    "hint": "The principal value branch of $\\cos^{-1} x$ is $[0, \\pi]$, and $\\cos^{-1}(-x) = \\pi - \\cos^{-1} x$.",
+    "explanation": "Using $\\cos^{-1}(-x) = \\pi - \\cos^{-1} x$, we get $\\cos^{-1}\\left(-\\frac{1}{2}\\right) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3} \\in [0, \\pi]$.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 2 (Inverse Trigonometric Functions)"
+  },
+  {
+    "id": "cbse12_math_lpp_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "In a Linear Programming Problem (LPP) with a bounded feasible region, where does the optimal (maximum or minimum) value of the linear objective function $Z = ax + by$ occur?",
+    "options": [
+      "Only at the origin $(0, 0)$",
+      "At a corner point (vertex) of the feasible region",
+      "At the centroid of the feasible region",
+      "Outside the feasible region"
+    ],
+    "correctIndex": 1,
+    "hint": "This result is stated by the Corner Point Theorem in linear programming.",
+    "explanation": "According to the Fundamental Theorem of Linear Programming (Corner Point Method), if the feasible region is bounded, the objective function $Z = ax + by$ attains both its maximum and minimum values at corner points (vertices) of the feasible region.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 12 (Linear Programming)"
+  },
+  {
+    "id": "cbse12_math_mat_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If a square matrix $A$ is both symmetric and skew-symmetric, then $A$ must be a:",
+    "options": [
+      "Identity matrix",
+      "Zero (null) matrix",
+      "Scalar matrix with non-zero diagonal entries",
+      "Invertible matrix"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $A^T = A$ and $A^T = -A$ together.",
+    "explanation": "Since $A$ is symmetric, $A^T = A$; since $A$ is skew-symmetric, $A^T = -A$. Hence $A = -A \\implies 2A = O \\implies A = O$ (a zero matrix).",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 3 (Matrices)"
+  },
+  {
+    "id": "cbse12_math_prob_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "If $A$ and $B$ are two independent events with $P(A) = \\frac{1}{2}$ and $P(B) = \\frac{1}{3}$, what is $P(A \\cap B)$?",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{5}{6}$",
+      "$\\frac{2}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For independent events, $P(A \\cap B) = P(A)\\cdot P(B)$.",
+    "explanation": "Since $A$ and $B$ are independent, $P(A \\cap B) = P(A)P(B) = \\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 13 (Probability)"
+  },
+  {
+    "id": "cbse12_math_relfun_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "A relation $R$ on a non-empty set $A$ that is reflexive, symmetric, and transitive is called:",
+    "options": [
+      "An empty relation",
+      "A universal relation",
+      "An equivalence relation",
+      "An antisymmetric relation"
+    ],
+    "correctIndex": 2,
+    "hint": "Such a relation partitions the set $A$ into disjoint equivalence classes.",
+    "explanation": "By definition, a relation $R$ in a set $A$ is called an equivalence relation if $R$ is reflexive, symmetric, and transitive.",
+    "source": "NCERT Class 12 Mathematics, Part I, Ch. 1 (Relations and Functions)"
+  },
+  {
+    "id": "cbse12_math_3dg_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 40,
+    "question": "If a line makes angles $90^\\circ$, $135^\\circ$, and $45^\\circ$ with the positive $x$-, $y$-, and $z$-axes respectively, what are its direction cosines?",
+    "options": [
+      "$\\left(0, \\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$",
+      "$\\left(0, -\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$",
+      "$\\left(1, -\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$",
+      "$\\left(0, -\\frac{1}{2}, \\frac{1}{2}\\right)$"
+    ],
+    "correctIndex": 1,
+    "hint": "The direction cosines are $l = \\cos \\alpha$, $m = \\cos \\beta$, and $n = \\cos \\gamma$.",
+    "explanation": "The direction cosines are $l = \\cos 90^\\circ = 0$, $m = \\cos 135^\\circ = -\\frac{1}{\\sqrt{2}}$, and $n = \\cos 45^\\circ = \\frac{1}{\\sqrt{2}}$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 11 (Three Dimensional Geometry)"
+  },
+  {
+    "id": "cbse12_math_vec_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the magnitude of the vector $\\vec{a} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$?",
+    "options": [
+      "$\\sqrt{5}$",
+      "$3$",
+      "$5$",
+      "$9$"
+    ],
+    "correctIndex": 1,
+    "hint": "For $\\vec{a} = x\\hat{i} + y\\hat{j} + z\\hat{k}$, the magnitude is $|\\vec{a}| = \\sqrt{x^2 + y^2 + z^2}$.",
+    "explanation": "The magnitude is $|\\vec{a}| = \\sqrt{1^2 + 2^2 + 2^2} = \\sqrt{1 + 4 + 4} = \\sqrt{9} = 3$.",
+    "source": "NCERT Class 12 Mathematics, Part II, Ch. 10 (Vector Algebra)"
+  },
+  {
+    "id": "cbse12_phy_ac_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "At resonance in a series $LCR$ alternating-current circuit, what is the phase difference between the applied voltage and the current?",
+    "options": [
+      "$0$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$"
+    ],
+    "correctIndex": 0,
+    "hint": "At resonance, $X_L = X_C$, so the circuit behaves as purely resistive.",
+    "explanation": "At resonance in a series $LCR$ circuit, $X_L = X_C$, making the impedance purely resistive ($Z = R$). Therefore, the voltage and current are in phase, with phase difference $0$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 7 (Alternating Current)"
+  },
+  {
+    "id": "cbse12_phy_atoms_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "According to Bohr's model of the hydrogen atom, what is the total energy of an electron in the ground state ($n = 1$)?",
+    "options": [
+      "$-3.4\\text{ eV}$",
+      "$-13.6\\text{ eV}$",
+      "$+13.6\\text{ eV}$",
+      "$-1.51\\text{ eV}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ with $n = 1$.",
+    "explanation": "In Bohr's model, the energy of an electron in the $n$-th orbit of a hydrogen atom is $E_n = -\\frac{13.6}{n^2}\\text{ eV}$. For the ground state ($n = 1$), $E_1 = -13.6\\text{ eV}$.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 12 (Atoms)"
+  },
+  {
+    "id": "cbse12_phy_ce_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 30,
+    "question": "What is the SI unit of electrical conductivity ($\\sigma$)?",
+    "options": [
+      "$\\Omega\\cdot\\text{m}$",
+      "$\\text{S}\\cdot\\text{m}^{-1}$",
+      "$\\Omega\\cdot\\text{m}^{-1}$",
+      "$\\text{S}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Conductivity is the reciprocal of resistivity ($\\sigma = 1/\\rho$), and $1\\text{ S} = 1\\text{ }\\Omega^{-1}$.",
+    "explanation": "Since resistivity $\\rho$ has SI unit $\\Omega\\cdot\\text{m}$, electrical conductivity $\\sigma = \\frac{1}{\\rho}$ has SI unit $\\Omega^{-1}\\cdot\\text{m}^{-1} = \\text{S}\\cdot\\text{m}^{-1}$.",
+    "source": "NCERT Class 12 Physics, Part I, Ch. 3 (Current Electricity)"
+  },
+  {
+    "id": "cbse12_phy_dnrm_11",
+    "exam": "CBSE-12",
+    "classLevel": 12,
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "easy",
+    "expectedTimeSec": 35,
+    "question": "What is the de Broglie wavelength $\\lambda$ (in $\\text{nm}$) associated with an electron accelerated from rest through a potential difference $V$ (in volts)?",
+    "options": [
+      "$\\lambda = \\frac{1.227}{V}\\text{ nm}$",
+      "$\\lambda = \\frac{1.227}{\\sqrt{V}}\\text{ nm}$",
+      "$\\lambda = 1.227\\sqrt{V}\\text{ nm}$",
+      "$\\lambda = \\frac{12.27}{V}\\text{ nm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\lambda = \\frac{h}{\\sqrt{2meV}}$ and substitute the constants $h$, $m$, and $e$.",
+    "explanation": "For an electron accelerated through potential difference $V$, $\\lambda = \\frac{h}{\\sqrt{2meV}} \\approx \\frac{1.227}{\\sqrt{V}}\\text{ nm}$.",
+    "source": "NCERT Class 12 Physics, Part II, Ch. 11 (Dual Nature of Radiation and Matter)"
+  }
+]

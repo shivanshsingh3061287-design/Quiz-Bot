@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee_p_emw_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the expression for Maxwell's displacement current ($I_d$) across a surface where the electric flux $\\Phi_E$ changes with time?",
+    "options": [
+      "$I_d = \\mu_0\\frac{d\\Phi_E}{dt}$",
+      "$I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt}$",
+      "$I_d = \\frac{1}{\\varepsilon_0}\\frac{d\\Phi_E}{dt}$",
+      "$I_d = \\varepsilon_0\\mu_0\\frac{d\\Phi_E}{dt}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the Ampere–Maxwell law $\\oint \\vec{B}\\cdot d\\vec{l} = \\mu_0(I_c + I_d)$.",
+    "explanation": "Displacement current arises due to a time-varying electric flux and is given by $I_d = \\varepsilon_0\\frac{d\\Phi_E}{dt}$.",
+    "source": "NCERT Class 12 Physics, Chapter 8 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_edes_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "A screw gauge has a pitch of $0.5\\text{ mm}$ and $50$ divisions on its circular scale. What is its least count?",
+    "options": [
+      "$0.001\\text{ mm}$",
+      "$0.01\\text{ mm}$",
+      "$0.05\\text{ mm}$",
+      "$0.1\\text{ mm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Least count $= \\frac{\\text{Pitch}}{\\text{Number of circular scale divisions}}$.",
+    "explanation": "Least count $= \\frac{0.5\\text{ mm}}{50} = 0.01\\text{ mm}$.",
+    "source": "JEE-Main Physics Experimental Skills syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_es_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the magnitude of the electric field at an interior point ($r < R$) inside a uniformly charged thin spherical shell of radius $R$ carrying total charge $Q$?",
+    "options": [
+      "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{R^2}$",
+      "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{Q}{r^2}$",
+      "$0$",
+      "$\\frac{1}{4\\pi\\varepsilon_0}\\frac{Qr}{R^3}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply Gauss's law to a concentric spherical Gaussian surface of radius $r < R$.",
+    "explanation": "A concentric spherical Gaussian surface of radius $r < R$ encloses zero charge ($q_{\\text{in}} = 0$). By symmetry and Gauss's law, the electric field inside the shell is $0$.",
+    "source": "NCERT Class 12 Physics, Chapter 1 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_emi_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the quality factor ($Q$-factor) of a series $LCR$ resonant circuit in terms of $R$, $L$, and $C$?",
+    "options": [
+      "$\\frac{1}{R}\\sqrt{\\frac{C}{L}}$",
+      "$\\frac{1}{R}\\sqrt{\\frac{L}{C}}$",
+      "$R\\sqrt{\\frac{L}{C}}$",
+      "$\\sqrt{LC}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $Q = \\frac{\\omega_r L}{R}$ with $\\omega_r = \\frac{1}{\\sqrt{LC}}$.",
+    "explanation": "At resonance, $\\omega_r = \\frac{1}{\\sqrt{LC}}$, so $Q = \\frac{\\omega_r L}{R} = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$.",
+    "source": "NCERT Class 12 Physics, Chapter 7 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_kin_sb_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "[Section B — Numerical Integer Type] A projectile is launched from level ground with an initial speed of $20\\text{ m s}^{-1}$ at an angle of $45^\\circ$ with the horizontal. Taking $g = 10\\text{ m s}^{-2}$, find its horizontal range (in $\\text{m}$).",
+    "options": [
+      "$20$",
+      "$30$",
+      "$40$",
+      "$80$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $R = \\frac{u^2 \\sin(2\\theta)}{g}$.",
+    "explanation": "The horizontal range is $R = \\frac{u^2\\sin(2\\theta)}{g} = \\frac{20^2 \\sin(90^\\circ)}{10} = \\frac{400 \\times 1}{10} = 40\\text{ m}$.",
+    "source": "NCERT Class 11 Physics, Chapter 3 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_mem_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "What is the magnitude of the magnetic field inside the core of a very long straight solenoid having $n$ turns per unit length and carrying a steady current $I$?",
+    "options": [
+      "$\\frac{\\mu_0 n I}{2}$",
+      "$\\mu_0 n I$",
+      "$2\\mu_0 n I$",
+      "$\\frac{\\mu_0 I}{2n}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply Ampere's circuital law to a rectangular loop with one side inside and one side outside the solenoid.",
+    "explanation": "By Ampere's circuital law, the magnetic field deep inside a long straight solenoid is uniform along its axis with magnitude $B = \\mu_0 n I$.",
+    "source": "NCERT Class 12 Physics, Chapter 4 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_opt_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "According to Brewster's law, when unpolarised light is incident from air onto a transparent medium of refractive index $\\mu$ at the polarising angle $i_p$, which relation holds?",
+    "options": [
+      "$\\sin i_p = \\mu$",
+      "$\\cos i_p = \\mu$",
+      "$\\tan i_p = \\mu$",
+      "$\\cot i_p = \\mu$"
+    ],
+    "correctIndex": 2,
+    "hint": "At the polarising angle, the reflected and refracted rays are perpendicular to each other ($i_p + r = 90^\\circ$).",
+    "explanation": "When the reflected ray is completely plane-polarised, $i_p + r = 90^\\circ$. By Snell's law, $\\mu = \\frac{\\sin i_p}{\\sin(90^\\circ - i_p)} = \\tan i_p$.",
+    "source": "NCERT Class 12 Physics, Chapter 10 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_ow_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 30,
+    "question": "What is the ratio of the fundamental frequency of an open organ pipe to that of a closed organ pipe of the *same* length $L$?",
+    "options": [
+      "$1 : 2$",
+      "$2 : 1$",
+      "$1 : 4$",
+      "$4 : 1$"
+    ],
+    "correctIndex": 1,
+    "hint": "$\\nu_{\\text{open}} = \\frac{v}{2L}$ and $\\nu_{\\text{closed}} = \\frac{v}{4L}$.",
+    "explanation": "For length $L$ and speed of sound $v$, $\\nu_{\\text{open}} = \\frac{v}{2L}$ and $\\nu_{\\text{closed}} = \\frac{v}{4L}$, so $\\frac{\\nu_{\\text{open}}}{\\nu_{\\text{closed}}} = \\frac{2}{1} = 2 : 1$.",
+    "source": "NCERT Class 11 Physics, Chapter 14 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_psl_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "A small spherical ball of radius $r$ falls through a viscous fluid and attains terminal velocity $v_t$. How does $v_t$ depend on the radius $r$?",
+    "options": [
+      "$v_t \\propto r$",
+      "$v_t \\propto r^2$",
+      "$v_t \\propto \\frac{1}{r}$",
+      "$v_t \\propto \\frac{1}{r^2}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall $v_t = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$.",
+    "explanation": "Equating net downward weight (minus buoyancy) to Stokes' viscous drag gives $v_t = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$, so $v_t \\propto r^2$.",
+    "source": "NCERT Class 11 Physics, Chapter 9 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "jee_p_wep_04",
+    "exam": "JEE-Main",
+    "classLevel": "Class 11–12 / JEE",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "A body of mass $4\\text{ kg}$ initially at rest is acted upon by a force that gives it a kinetic energy of $50\\text{ J}$. What is the speed of the body?",
+    "options": [
+      "$2.5\\text{ m s}^{-1}$",
+      "$5\\text{ m s}^{-1}$",
+      "$10\\text{ m s}^{-1}$",
+      "$25\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $K = \\frac{1}{2}mv^2$.",
+    "explanation": "From $K = \\frac{1}{2}mv^2$, we have $50 = \\frac{1}{2}(4)v^2 \\implies 2v^2 = 50 \\implies v^2 = 25 \\implies v = 5\\text{ m s}^{-1}$.",
+    "source": "NCERT Class 11 Physics, Chapter 5 / JEE-Main syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_bhw_04",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which class of antibodies is abundant in colostrum (the yellowish fluid secreted by the mother during the initial days of lactation) to protect the infant?",
+    "options": [
+      "$\\text{IgE}$",
+      "$\\text{IgA}$",
+      "$\\text{IgM}$",
+      "$\\text{IgD}$"
+    ],
+    "correctIndex": 1,
+    "hint": "It provides passive immunity to the newborn.",
+    "explanation": "Colostrum secreted by the mother during the initial days of lactation has abundant antibodies ($\\text{IgA}$) to protect the infant (passive immunity).",
+    "source": "NCERT Class 12 Biology, Chapter 7 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_ba_04",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which cellular defense mechanism involves silencing a specific mRNA using a complementary double-stranded RNA (dsRNA), used to protect tobacco plants against the nematode *Meloidogyne incognita*?",
+    "options": [
+      "Polymerase Chain Reaction (PCR)",
+      "RNA interference (RNAi)",
+      "Gel electrophoresis",
+      "Southern blotting"
+    ],
+    "correctIndex": 1,
+    "hint": "Complementary dsRNA binds to and prevents translation of the target mRNA.",
+    "explanation": "RNA interference (RNAi) takes place in all eukaryotic organisms as a method of cellular defense, involving silencing of a specific mRNA due to a complementary dsRNA molecule.",
+    "source": "NCERT Class 12 Biology, Chapter 10 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_csf_04",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "During which stage of Prophase I of meiosis does synapsis (pairing of homologous chromosomes) take place, accompanied by the formation of the synaptonemal complex?",
+    "options": [
+      "Leptotene",
+      "Zygotene",
+      "Pachytene",
+      "Diplotene"
+    ],
+    "correctIndex": 1,
+    "hint": "It is the second stage of Prophase I, immediately preceding pachytene.",
+    "explanation": "During zygotene, homologous chromosomes start pairing together (synapsis) and form a complex structure called the synaptonemal complex.",
+    "source": "NCERT Class 11 Biology, Chapter 10 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_dlw_04",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 20,
+    "question": "In R.H. Whittaker's Five Kingdom Classification, all single-celled eukaryotes (such as *Chrysophytes*, *Dinoflagellates*, and *Protozoans*) are placed under which kingdom?",
+    "options": [
+      "Monera",
+      "Protista",
+      "Fungi",
+      "Plantae"
+    ],
+    "correctIndex": 1,
+    "hint": "Prokaryotes are placed in Monera; unicellular eukaryotes are placed in this kingdom.",
+    "explanation": "All single-celled eukaryotes are placed under Kingdom Protista in Whittaker's Five Kingdom Classification.",
+    "source": "NCERT Class 11 Biology, Chapter 2 / NEET-UG syllabus (pattern-based)"
+  },
+  {
+    "id": "neet_b_ee_04",
+    "exam": "NEET-UG",
+    "classLevel": "Class 11–12 / NEET",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 25,
+    "question": "Which population growth model is described by the Verhulst–Pearl equation $\\frac{dN}{dt} = rN\\left(\\frac{K - N}{K}\\right)$ when resources are limiting?",
+    "options": [
+      "Exponential growth (J-shaped curve)",
+      "Logistic growth (sigmoid S-shaped curve)",
+      "Linear growth",
+      "Zero population growth"
+    ],
+    "correctIndex": 1,
+    "hint": "Here $K$ is the carrying capacity of the habitat.",
+    "explanation": "A population growing in a habitat with limited resources initially shows a lag phase, followed by acceleration and deceleration, and finally an asymptote at carrying capacity $K$—a sigmoid curve called Verhulst–Pearl Logistic Growth.",
+    "source": "NCERT Class 12 Biology, Chapter 11 / NEET-UG syllabus (pattern-based)"
+  }
+]
