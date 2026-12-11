@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-math-mat-437-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A company produces two items $P_1$ and $P_2$ at two plants, with monthly output represented by $Q = \\begin{bmatrix} 20 & 30 \\\\ 15 & 25 \\end{bmatrix}$ and unit selling prices (in ₹) represented by $P = \\begin{bmatrix} 100 \\\\ 200 \\end{bmatrix}$. What is the total revenue column matrix $QP$ for the two plants?",
+    "options": [
+      "$\\begin{bmatrix} 8000 \\\\ 6500 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 6500 \\\\ 8000 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 7000 \\\\ 7500 \\end{bmatrix}$",
+      "$\\begin{bmatrix} 8000 & 6500 \\end{bmatrix}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply each row of $Q$ by the column vector $P$.",
+    "explanation": "$QP = \\begin{bmatrix} 20(100) + 30(200) \\\\ 15(100) + 25(200) \\end{bmatrix} = \\begin{bmatrix} 2000 + 6000 \\\\ 1500 + 5000 \\end{bmatrix} = \\begin{bmatrix} 8000 \\\\ 6500 \\end{bmatrix}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-prob-437-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On a probability tree diagram for two independent Bernoulli trials, the probability of success in each trial is $p = 0.6$ and failure is $q = 0.4$. What is the probability of obtaining **at least one success**?",
+    "options": [
+      "$0.84$",
+      "$0.36$",
+      "$0.48$",
+      "$0.64$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the complement rule: $P(\\text{at least one success}) = 1 - P(\\text{no success})$.",
+    "explanation": "The complementary event \"no success\" means two failures, which has probability $q^2 = (0.4)^2 = 0.16$. Hence, $P(\\text{at least one success}) = 1 - 0.16 = 0.84$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-rf-437-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "An arrow diagram defines a function $f: X \\to Y$ from $X = \\{1, 2, 3\\}$ to $Y = \\{a, b, c\\}$ with $f(1) = b$, $f(2) = c$, and $f(3) = a$. Which classification accurately describes $f$?",
+    "options": [
+      "Both one-one and onto (bijective)",
+      "One-one but not onto",
+      "Onto but not one-one",
+      "Neither one-one nor onto"
+    ],
+    "correctIndex": 0,
+    "hint": "Check if distinct inputs have distinct images (one-one) and if every element of $Y$ is hit (onto).",
+    "explanation": "Every element of $X$ maps to a distinct element of $Y$ (one-one / injective), and the range $\\{a, b, c\\}$ equals the entire codomain $Y$ (onto / surjective). Thus $f$ is bijective.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-3dg-437-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** The shortest distance between two skew lines $\\vec{r} = \\vec{a}_1 + \\lambda\\vec{b}_1$ and $\\vec{r} = \\vec{a}_2 + \\mu\\vec{b}_2$ is $d = \\left|\\dfrac{(\\vec{b}_1 \\times \\vec{b}_2) \\cdot (\\vec{a}_2 - \\vec{a}_1)}{|\\vec{b}_1 \\times \\vec{b}_2|}\\right|$.\n**Statement II:** Two lines in 3D space having direction ratios $(1, 2, -1)$ and $(2, 4, -2)$ are perpendicular to each other.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether $(2, 4, -2) = 2(1, 2, -1)$ indicates parallel or perpendicular lines.",
+    "explanation": "The vector projection of $\\vec{a}_2 - \\vec{a}_1$ onto the common normal $\\vec{b}_1 \\times \\vec{b}_2$ gives the skew-line distance formula (Statement I is true). Because $(2, 4, -2) = 2(1, 2, -1)$, the direction ratios are proportional, so the lines are **parallel** (not perpendicular, where $a_1a_2 + b_1b_2 + c_1c_2 = 0$) (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-va-437-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Two non-zero vectors $\\vec{a}$ and $\\vec{b}$ are collinear if and only if $\\vec{a} \\times \\vec{b} = \\vec{0}$.\n**Statement II:** If $|\\vec{a}| = 3$, $|\\vec{b}| = 4$, and $\\vec{a} \\cdot \\vec{b} = 6$, then the angle between $\\vec{a}$ and $\\vec{b}$ is $30^\\circ$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\cos\\theta = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}||\\vec{b}|} = \\frac{6}{12} = \\frac{1}{2}$.",
+    "explanation": "$|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}|\\sin\\theta = 0 \\iff \\theta = 0^\\circ$ or $180^\\circ$ (collinear) (Statement I is true). From $\\cos\\theta = \\frac{6}{3 \\times 4} = \\frac{1}{2}$, we get $\\theta = 60^\\circ$, not $30^\\circ$ (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ac-437-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A pure inductor of inductance $L = \\dfrac{1}{\\pi}\\text{ H}$ is connected across a $220\\text{ V}$, $50\\text{ Hz}$ AC mains supply. What are its inductive reactance $X_L$ and the rms current $I_{\\text{rms}}$ in the circuit?",
+    "options": [
+      "$X_L = 100\\;\\Omega$ and $I_{\\text{rms}} = 2.2\\text{ A}$",
+      "$X_L = 50\\;\\Omega$ and $I_{\\text{rms}} = 4.4\\text{ A}$",
+      "$X_L = 100\\;\\Omega$ and $I_{\\text{rms}} = 22\\text{ A}$",
+      "$X_L = 200\\;\\Omega$ and $I_{\\text{rms}} = 1.1\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $X_L = 2\\pi f L$ and $I_{\\text{rms}} = V_{\\text{rms}} / X_L$.",
+    "explanation": "Inductive reactance $X_L = 2\\pi (50)\\left(\\frac{1}{\\pi}\\right) = 100\\;\\Omega$. Hence, $I_{\\text{rms}} = \\frac{220}{100} = 2.2\\text{ A}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-at-437-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** In Rutherford's $\\alpha$-particle scattering experiment, most $\\alpha$-particles passed undeflected through the thin gold foil, while only a tiny fraction deflected through angles greater than $90^\\circ$.\n**Reason (R):** Most of the space inside an atom is empty, and the entire positive charge and nearly all the atomic mass are concentrated in a very small, dense central nucleus.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect the rarity of large-angle backscattering with the tiny size of the positively charged nucleus.",
+    "explanation": "Because the atom is mostly empty space, most $\\alpha$-particles pass straight through; only those passing very close to the tiny, massive, positively charged nucleus experience strong Coulomb repulsion and large-angle deflection. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ce-437-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Electrical Law / Quantity) with Column II (Physical Basis / Formula):\n**Column I**\nA. Kirchhoff's Junction Rule (KCL)\nB. Kirchhoff's Loop Rule (KVL)\nC. Magnitude of drift velocity ($v_d$)\nD. Electrical power dissipated in resistor $R$\n\n**Column II**\n(i) $\\dfrac{eE\\tau}{m}$\n(ii) Conservation of electric charge ($\\sum I = 0$)\n(iii) $I^2 R = \\dfrac{V^2}{R}$\n(iv) Conservation of energy ($\\sum \\Delta V = 0$)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Junction rule tracks charge flow; loop rule tracks electrostatic potential energy around a closed loop.",
+    "explanation": "KCL expresses conservation of charge [A-(ii)]; KVL expresses conservation of energy [B-(iv)]; drift velocity magnitude is $v_d = \\frac{eE\\tau}{m}$ [C-(i)]; and Joule heating power is $I^2R = V^2/R$ [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-dnrm-437-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** Above the threshold frequency, the photoelectric saturation current is directly proportional to the intensity of incident radiation because higher intensity delivers more photons per second.\n**Statement II:** Photoelectric emission can occur at any frequency below the threshold frequency $\\nu_0$ if the incident light intensity is made sufficiently high.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the quantum requirement $h\\nu \\ge \\phi_0 = h\\nu_0$ for single-photon electron ejection.",
+    "explanation": "Above $\\nu_0$, each photon can eject an electron, so more photons per second (higher intensity) increase saturation current proportionally (Statement I is true). Below $\\nu_0$, no single photon has enough energy to overcome the work function $\\phi_0$, so no photoemission occurs regardless of intensity (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ecf-437-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A point charge $q = +2.0\\;\\mu\\text{C}$ is placed at the **centre** of a Gaussian cube of side $10\\text{ cm}$. Taking $\\varepsilon_0 = 8.85 \\times 10^{-12}\\text{ C}^2\\text{ N}^{-1}\\text{ m}^{-2}$, what is the electric flux passing through **one** of the six faces of the cube?",
+    "options": [
+      "$3.77 \\times 10^4\\text{ N m}^2\\text{ C}^{-1}$",
+      "$2.26 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}$",
+      "$1.13 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}$",
+      "$7.54 \\times 10^4\\text{ N m}^2\\text{ C}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "By Gauss's law and cubic symmetry, $\\Phi_{\\text{face}} = \\frac{1}{6}\\frac{q}{\\varepsilon_0}$.",
+    "explanation": "Total flux through all $6$ faces is $\\Phi_{\\text{total}} = \\frac{q}{\\varepsilon_0} = \\frac{2.0 \\times 10^{-6}}{8.85 \\times 10^{-12}} \\approx 2.26 \\times 10^5\\text{ N m}^2\\text{ C}^{-1}$. By symmetry, the flux through one face is $\\frac{\\Phi_{\\text{total}}}{6} \\approx 3.77 \\times 10^4\\text{ N m}^2\\text{ C}^{-1}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emi-437-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** An induced emf is generated in a closed conducting loop whenever the magnetic flux linked with the loop changes with time.\n**Reason (R):** According to Faraday's law of electromagnetic induction, the magnitude of the induced emf equals the time rate of change of magnetic flux through the circuit ($|\\mathcal{E}| = \\left|\\dfrac{d\\Phi_B}{dt}\\right|$).\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Faraday's laws of electromagnetic induction.",
+    "explanation": "Whenever magnetic flux $\\Phi_B$ changes, an emf of magnitude $|d\\Phi_B/dt|$ is induced in the loop. Both A and R are true, and R directly explains A.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emw-437-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On the electromagnetic spectrum chart, which two EM wave regions are used respectively for (i) aircraft radar systems and microwave ovens, and (ii) sterilizing surgical instruments and water purification?",
+    "options": [
+      "Microwaves and Ultraviolet (UV) rays",
+      "Infrared rays and Gamma rays",
+      "Radio waves and X-rays",
+      "Visible light and Infrared rays"
+    ],
+    "correctIndex": 0,
+    "hint": "Short-wavelength microwaves penetrate weather for radar and resonate with water molecules; UV light destroys microbial DNA.",
+    "explanation": "**Microwaves** ($\\sim 1\\text{ mm}$ to $0.1\\text{ m}$) are used in radar navigation and microwave ovens. **Ultraviolet (UV) rays** are used in germicidal lamps to sterilize surgical instruments and purify water.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-epc-437-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Two capacitors of capacitances $C_1 = 4\\;\\mu\\text{F}$ and $C_2 = 6\\;\\mu\\text{F}$ are connected in **series** across a $100\\text{ V}$ DC supply. Calculate the equivalent capacitance $C_{\\text{eq}}$ and the total electrostatic energy stored in the combination.",
+    "options": [
+      "$2.4\\;\\mu\\text{F}$ and $12\\text{ mJ}$",
+      "$10\\;\\mu\\text{F}$ and $50\\text{ mJ}$",
+      "$2.4\\;\\mu\\text{F}$ and $24\\text{ mJ}$",
+      "$5.0\\;\\mu\\text{F}$ and $25\\text{ mJ}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $C_{\\text{eq}} = \\frac{C_1 C_2}{C_1 + C_2}$ and $U = \\frac{1}{2}C_{\\text{eq}}V^2$.",
+    "explanation": "In series, $C_{\\text{eq}} = \\frac{4 \\times 6}{4 + 6} = 2.4\\;\\mu\\text{F}$. Total stored energy $U = \\frac{1}{2}(2.4 \\times 10^{-6})(100)^2 = 1.2 \\times 10^{-2}\\text{ J} = 12\\text{ mJ}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mm-437-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Comparing the magnetic field-line diagrams for specimens placed in a uniform external magnetic field, how do the magnetic field lines behave inside a **diamagnetic** specimen versus a **paramagnetic** specimen?",
+    "options": [
+      "Expelled (rarer) inside the diamagnetic specimen, and concentrated (denser) inside the paramagnetic specimen",
+      "Concentrated (denser) inside the diamagnetic specimen, and expelled inside the paramagnetic specimen",
+      "Completely unchanged inside both specimens",
+      "Expelled inside both specimens"
+    ],
+    "correctIndex": 0,
+    "hint": "Diamagnetic materials have $\\mu_r < 1$, whereas paramagnetic materials have $\\mu_r > 1$.",
+    "explanation": "A diamagnetic material ($\\mu_r < 1$) weakly expels magnetic field lines so the interior field is slightly weaker than $B_0$. A paramagnetic material ($\\mu_r > 1$) weakly draws field lines inward so the interior field is slightly denser.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mcm-437-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A moving-coil galvanometer of coil resistance $R_g = 20\\;\\Omega$ gives full-scale deflection at $I_g = 1\\text{ mA}$. How should it be converted into a voltmeter of range $0\\text{--}10\\text{ V}$?",
+    "options": [
+      "Connect $9{,}980\\;\\Omega$ in series with the galvanometer",
+      "Connect $9{,}980\\;\\Omega$ in parallel with the galvanometer",
+      "Connect $20\\;\\Omega$ in series with the galvanometer",
+      "Connect $0.002\\;\\Omega$ in parallel with the galvanometer"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $R_s = \\frac{V}{I_g} - R_g$ in series for a voltmeter.",
+    "explanation": "To convert a galvanometer into a voltmeter, a high resistance $R_s$ is connected in **series**: $R_s = \\frac{10}{1 \\times 10^{-3}} - 20 = 10{,}000 - 20 = 9{,}980\\;\\Omega$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

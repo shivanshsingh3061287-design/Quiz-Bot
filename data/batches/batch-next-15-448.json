@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-phy-mecm-448-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two long, straight, parallel conductors separated by $d = 10\\text{ cm}$ carry steady currents $I_1 = 4.0\\text{ A}$ and $I_2 = 6.0\\text{ A}$ in the same direction. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m A}^{-1}$, what is the magnitude and nature of the magnetic force per unit length between them?",
+    "options": [
+      "$4.8 \\times 10^{-5}\\text{ N m}^{-1}$, attractive",
+      "$4.8 \\times 10^{-5}\\text{ N m}^{-1}$, repulsive",
+      "$2.4 \\times 10^{-5}\\text{ N m}^{-1}$, attractive",
+      "$9.6 \\times 10^{-5}\\text{ N m}^{-1}$, repulsive"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$ and recall that parallel currents in the same direction attract.",
+    "explanation": "The magnetic force per unit length between two parallel current-carrying conductors is $\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d} = \\frac{(4\\pi \\times 10^{-7})(4.0)(6.0)}{2\\pi (0.10)} = 4.8 \\times 10^{-5}\\text{ N m}^{-1}$. Because the currents flow in the same direction, the force is attractive.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mspr-448-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A solid cylinder of mass $4\\text{ kg}$ and radius $0.5\\text{ m}$ rolls without slipping from rest down an inclined plane through a vertical height $h = 2.7\\text{ m}$. Taking $g = 10\\text{ m s}^{-2}$, what is the translational speed of its centre of mass at the bottom of the incline?",
+    "options": [
+      "$6.0\\text{ m s}^{-1}$",
+      "$3\\sqrt{6}\\text{ m s}^{-1}$",
+      "$4.5\\text{ m s}^{-1}$",
+      "$9.0\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use energy conservation for pure rolling: $mgh = \\frac{1}{2}mv^2\\left(1 + \\frac{I}{mR^2}\\right)$, with $I = \\frac{1}{2}mR^2$ for a solid cylinder.",
+    "explanation": "For a solid cylinder, $\\frac{I}{mR^2} = \\frac{1}{2}$. By conservation of mechanical energy, $v = \\sqrt{\\frac{2gh}{1 + \\frac{1}{2}}} = \\sqrt{\\frac{2 \\times 10 \\times 2.7}{1.5}} = \\sqrt{36} = 6.0\\text{ m s}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ow-448-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A particle executes simple harmonic motion along the $x$-axis with amplitude $A = 5\\text{ cm}$ and angular frequency $\\omega = 4\\text{ rad s}^{-1}$. What are its speed at displacement $x = 3\\text{ cm}$ from the mean position and its maximum acceleration?",
+    "options": [
+      "$16\\text{ cm s}^{-1}$ and $80\\text{ cm s}^{-2}$",
+      "$12\\text{ cm s}^{-1}$ and $80\\text{ cm s}^{-2}$",
+      "$16\\text{ cm s}^{-1}$ and $20\\text{ cm s}^{-2}$",
+      "$20\\text{ cm s}^{-1}$ and $64\\text{ cm s}^{-2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $v = \\omega\\sqrt{A^2 - x^2}$ and $a_{\\max} = \\omega^2 A$.",
+    "explanation": "At $x = 3\\text{ cm}$, the speed is $v = \\omega\\sqrt{A^2 - x^2} = 4\\sqrt{5^2 - 3^2} = 4 \\times 4 = 16\\text{ cm s}^{-1}$. The maximum acceleration at the extreme position is $a_{\\max} = \\omega^2 A = 4^2 \\times 5 = 80\\text{ cm s}^{-2}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-pbm-448-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement I: A small spherical raindrop falling through still air attains a constant terminal velocity ($v_t$) directly proportional to the square of its radius ($r^2$).\nStatement II: At terminal velocity, the downward weight of the drop balances the sum of the upward buoyant force and Stokes' viscous drag force $6\\pi\\eta r v_t$, giving $v_t = \\frac{2 r^2 (\\rho - \\sigma) g}{9\\eta}$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance $\\frac{4}{3}\\pi r^3 \\rho g = \\frac{4}{3}\\pi r^3 \\sigma g + 6\\pi\\eta r v_t$ and solve for $v_t$.",
+    "explanation": "Equating downward weight $\\frac{4}{3}\\pi r^3 \\rho g$ to upward buoyancy $\\frac{4}{3}\\pi r^3 \\sigma g$ plus viscous drag $6\\pi\\eta r v_t$ yields $v_t = \\frac{2 r^2 (\\rho - \\sigma) g}{9\\eta}$, which is proportional to $r^2$. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-tkt-448-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: At the same absolute temperature $T$, the root-mean-square (rms) speed of $\\text{H}_2$ molecules is $4$ times the rms speed of $\\text{O}_2$ molecules.\nStatement II: For an ideal gas, $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$, and the molar mass ratio is $\\frac{M_{\\text{O}_2}}{M_{\\text{H}_2}} = \\frac{32}{2} = 16$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare $v_{\\text{rms}} \\propto \\frac{1}{\\sqrt{M}}$ at constant $T$.",
+    "explanation": "Since $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$, at constant temperature $\\frac{v_{\\text{rms}}(\\text{H}_2)}{v_{\\text{rms}}(\\text{O}_2)} = \\sqrt{\\frac{M_{\\text{O}_2}}{M_{\\text{H}_2}}} = \\sqrt{\\frac{32}{2}} = \\sqrt{16} = 4$. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-um-448-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement I: For a physical quantity $Z = \\frac{A^2 B^{1/2}}{C^3}$, if the percentage errors in measuring $A$, $B$, and $C$ are $1\\%$, $2\\%$, and $1\\%$, respectively, then the maximum percentage error in $Z$ is $6\\%$.\nStatement II: The maximum relative error in a product or quotient of independent quantities is the sum of the relative errors of each quantity multiplied by the absolute value of its exponent.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $2(\\Delta A/A) + \\frac{1}{2}(\\Delta B/B) + 3(\\Delta C/C)$ in percent.",
+    "explanation": "By error propagation, the maximum percentage error in $Z$ is $2(1\\%) + \\frac{1}{2}(2\\%) + 3(1\\%) = 2\\% + 1\\% + 3\\% = 6\\%$. Both Statement I and Statement II are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-wep-448-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A particle of mass $2\\text{ kg}$, initially at rest at $x = 0$, moves along the $x$-axis under the action of a variable force $F(x) = (6x^2 - 4x + 4)\\text{ N}$, where $x$ is in metres. What are the work done by this force from $x = 0$ to $x = 2\\text{ m}$ and the speed of the particle at $x = 2\\text{ m}$?",
+    "options": [
+      "$16\\text{ J}$ and $4\\text{ m s}^{-1}$",
+      "$16\\text{ J}$ and $8\\text{ m s}^{-1}$",
+      "$20\\text{ J}$ and $2\\sqrt{5}\\text{ m s}^{-1}$",
+      "$12\\text{ J}$ and $2\\sqrt{3}\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Integrate $W = \\int_0^2 F(x)\\,dx$ and equate $W = \\frac{1}{2}mv^2$.",
+    "explanation": "The work done is $W = \\int_0^2 (6x^2 - 4x + 4)\\,dx = \\left[2x^3 - 2x^2 + 4x\\right]_0^2 = 16 - 8 + 8 = 16\\text{ J}$. By the work-energy theorem, $\\frac{1}{2}(2)v^2 = 16 \\implies v = 4\\text{ m s}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-apdi-448-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Case Context: During a morning briefing, a manager said to the team, \"Do not disclose the quarterly audit figures until the board approves them.\"\nWhich option expresses this sentence accurately in indirect speech?",
+    "options": [
+      "The manager instructed the team not to disclose the quarterly audit figures until the board approved them.",
+      "The manager instructed the team to not disclose the quarterly audit figures until the board approves them.",
+      "The manager told the team do not disclose the quarterly audit figures until the board approved them.",
+      "The manager forbade the team not to disclose the quarterly audit figures until the board had approved them."
+    ],
+    "correctIndex": 0,
+    "hint": "Negative imperatives convert using \"instructed/asked + object + not to + V1\", and present tense \"approves\" shifts to past tense \"approved\".",
+    "explanation": "A negative imperative (\"Do not disclose...\") changes to \"not to disclose\" after the reporting verb \"instructed\", and the simple present verb \"approves\" in the subordinate clause shifts to simple past \"approved\". Note that \"forbade... not to\" is a double negative and therefore incorrect.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-essi-448-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): In the sentence \"Neither the director nor the assistant managers was aware of the schedule change,\" the singular verb \"was\" is grammatically incorrect and must be replaced with \"were\".\nReason (R): When two subjects are joined by \"neither...nor\" or \"either...or\", the verb agrees in number and person with the subject placed nearer to it.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the rule of proximity for correlative conjunctions \"neither...nor\".",
+    "explanation": "Under subject-verb agreement for \"neither...nor\", the verb matches the closer subject. Here, the nearer subject \"assistant managers\" is plural, so the plural verb \"were\" is required. Both (A) and (R) are true, and (R) correctly explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-iowc-448-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements:\nStatement I: The idiom \"to burn the midnight oil\" means to work or study late into the night.\nStatement II: The word \"ephemeral\" is a one-word substitution for something that lasts for a very short time.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the standard idiomatic meaning of \"burn the midnight oil\" and the lexical meaning of \"ephemeral\".",
+    "explanation": "\"To burn the midnight oil\" figuratively means working late at night, and \"ephemeral\" means short-lived or transitory. Both Statement I and Statement II are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gs-448-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Match the vitamins in List I with the deficiency diseases they cause in List II:\nList I:\n(A) Vitamin A (Retinol)\n(B) Vitamin B1 (Thiamine)\n(C) Vitamin C (Ascorbic acid)\n(D) Vitamin D (Calciferol)\n\nList II:\n(I) Scurvy\n(II) Night blindness\n(III) Rickets\n(IV) Beriberi",
+    "options": [
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)",
+      "(A)-(II), (B)-(IV), (C)-(III), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the classic vitamin-deficiency pairs: A $\\to$ vision, B1 $\\to$ beriberi, C $\\to$ gums, D $\\to$ bones.",
+    "explanation": "Deficiency of Vitamin A causes night blindness (II); Vitamin B1 deficiency causes beriberi (IV); Vitamin C deficiency causes scurvy (I); and Vitamin D deficiency causes rickets in children (III).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ge-448-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Case Study: A major peninsular river originates near the Amarkantak Plateau in Madhya Pradesh, flows westward through a rift valley between the Vindhya and Satpura ranges, and empties into the Gulf of Khambhat via an estuary rather than a delta. Which river is this, and which famous waterfall lies on it near Jabalpur?",
+    "options": [
+      "Narmada River; Dhuandhar Falls",
+      "Tapi River; Dudhsagar Falls",
+      "Mahi River; Chitrakote Falls",
+      "Godavari River; Jog Falls"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the longest west-flowing peninsular river of India that carves the marble rocks at Bhedaghat.",
+    "explanation": "The Narmada River rises at Amarkantak in Madhya Pradesh, flows westward in a rift valley between the Vindhya and Satpura ranges, forms the Dhuandhar Falls at Bhedaghat near Jabalpur, and drains into the Gulf of Khambhat (Arabian Sea).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-hc-448-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): Mahatma Gandhi called off the Non-Cooperation Movement in February 1922 following the Chauri Chaura incident in Gorakhpur district.\nReason (R): During a clash at Chauri Chaura, an agitated mob set fire to a police station, killing 22 policemen and violating the movement's core pledge of non-violence.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why the Congress Working Committee at Bardoli ratified the suspension of the Non-Cooperation Movement in February 1922.",
+    "explanation": "After demonstrators set a police station ablaze at Chauri Chaura (4 February 1922), killing 22 policemen, Gandhi concluded that the country was not yet ready for mass non-violent struggle and suspended the Non-Cooperation Movement. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ie-448-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements regarding monetary policy tools in India:\nStatement I: An increase in the Cash Reserve Ratio (CRR) by the Reserve Bank of India reduces the lendable liquidity available with scheduled commercial banks.\nStatement II: Under CRR, commercial banks must maintain a specified fraction of their Net Demand and Time Liabilities (NDTL) as cash balances with the RBI.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about what happens to bank credit capacity when a larger share of NDTL must be parked with the central bank.",
+    "explanation": "CRR is the mandatory share of NDTL that scheduled commercial banks must hold in cash with the RBI. Raising CRR locks up more funds with the central bank and shrinks banks' lendable resources. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ip-448-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Match the Constitutional provisions in List I with their corresponding Articles in the Constitution of India in List II:\nList I:\n(A) Right to Constitutional Remedies (Supreme Court writs)\n(B) Abolition of Untouchability\n(C) Uniform Civil Code for citizens\n(D) Fundamental Duties\n\nList II:\n(I) Article 17\n(II) Article 32\n(III) Article 51A\n(IV) Article 44",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+      "(A)-(I), (B)-(II), (C)-(IV), (D)-(III)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Fundamental Rights (Articles 17, 32), Directive Principles (Article 44), and Part IVA (Article 51A).",
+    "explanation": "Article 32 guarantees the Right to Constitutional Remedies (II); Article 17 abolishes untouchability (I); Article 44 directs the State to endeavour to secure a Uniform Civil Code (IV); and Article 51A enumerates Fundamental Duties (III).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

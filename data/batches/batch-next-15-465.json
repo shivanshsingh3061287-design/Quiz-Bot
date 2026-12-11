@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-pe-ic-465-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Under Article 368 of the Constitution of India, a Constitutional Amendment Bill requires a special majority in each House: (i) a majority of the total membership of the House, and (ii) a majority of not less than two-thirds ($\\frac{2}{3}$) of the members present and voting. In a House of total strength $543$ where $450$ members are present and voting, what is the minimum number of affirmative votes required to pass the Bill?",
+    "options": [
+      "$300$",
+      "$272$",
+      "$362$",
+      "$226$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute both thresholds—majority of $543$ ($272$) and $\\frac{2}{3}$ of $450$—and take the larger number since both conditions must hold.",
+    "explanation": "Condition (i) requires more than half of $543$, which is $272$ votes. Condition (ii) requires at least $\\frac{2}{3} \\times 450 = 300$ votes. To satisfy both requirements simultaneously, at least $\\max(272, 300) = 300$ votes are needed.",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-pe-ied-465-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding India's 1991 economic reforms:\nStatement I: The New Economic Policy of 1991 introduced structural reforms across Liberalisation, Privatisation, and Globalisation (LPG) to overcome a severe balance-of-payments crisis and boost competitiveness.\nStatement II: Under industrial sector liberalisation, compulsory licensing was abolished for almost all product categories except a small list of strategic and hazardous industries, and MRTP asset-threshold restrictions were removed.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the 1991 industrial policy deregulation under LPG reforms.",
+    "explanation": "The 1991 LPG reforms dismantled the License Raj by abolishing industrial licensing for most sectors (retaining only hazardous/strategic items) and removing MRTP asset limits, alongside privatisation and global trade integration. Both statements are true.",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-pe-imic-465-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match the microeconomic concepts in List I with their exact mathematical expressions or conditions in List II:\nList I:\n(A) Marginal Rate of Substitution ($\\text{MRS}_{XY}$)\n(B) Price Elasticity of Demand ($e_d$)\n(C) Marginal Cost ($\\text{MC}$)\n(D) Condition for maximum Total Revenue ($\\text{TR}$)\n\nList II:\n(I) $\\frac{\\Delta \\text{TC}}{\\Delta Q}$\n(II) Marginal Revenue ($\\text{MR}$) $= 0$\n(III) $-\\frac{\\Delta Y}{\\Delta X}$ (magnitude of the slope of an indifference curve)\n(IV) $-\\frac{\\%\\Delta Q_d}{\\%\\Delta P}$",
+    "options": [
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)",
+      "(A)-(I), (B)-(IV), (C)-(III), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Match consumer theory ($\\text{MRS}$), demand elasticity ($e_d$), and producer theory ($\\text{MC}$, $\\text{MR}=0$).",
+    "explanation": "$\\text{MRS}_{XY}$ measures the rate at which a consumer substitutes $Y$ for $X$ along an indifference curve (III); $e_d$ is the percentage change in quantity demanded over percentage change in price (IV); $\\text{MC} = \\frac{\\Delta \\text{TC}}{\\Delta Q}$ (I); and $\\text{TR}$ peaks when $\\text{MR} = 0$ (II).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-pe-mac-465-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the macroeconomic concepts in List I with their corresponding formulas or definitions in List II:\nList I:\n(A) National Income ($\\text{NNP}_{\\text{FC}}$)\n(B) Investment Multiplier ($k$)\n(C) Repo Rate\n(D) Current Account of Balance of Payments\n\nList II:\n(I) $\\frac{1}{1 - \\text{MPC}} = \\frac{1}{\\text{MPS}}$\n(II) Policy rate at which RBI lends short-term funds to commercial banks against government securities\n(III) $\\text{GNP}_{\\text{MP}} - \\text{Depreciation} - \\text{Net Indirect Taxes}$\n(IV) Records trade in goods, trade in services, and unilateral transfers",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the conversion from Gross Market Price to Net Factor Cost and Keynes's multiplier formula.",
+    "explanation": "$\\text{NNP}_{\\text{FC}} = \\text{GNP}_{\\text{MP}} - \\text{Depreciation} - \\text{NIT}$ (III); the multiplier is $k = \\frac{1}{1 - \\text{MPC}}$ (I); the Repo Rate is RBI's short-term lending rate against G-Secs (II); and the Current Account covers visible trade, invisibles, and transfers (IV).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-pe-pisi-465-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "The States Reorganisation Act of 1956 created $14$ States and $6$ Union Territories. Comparing that 1956 map to India's current administrative structure of $28$ States and $8$ Union Territories, by what exact numbers have the counts of States and Union Territories increased, respectively?",
+    "options": [
+      "$14$ States and $2$ Union Territories",
+      "$15$ States and $2$ Union Territories",
+      "$14$ States and $3$ Union Territories",
+      "$13$ States and $1$ Union Territory"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract the 1956 counts ($14$ States, $6$ UTs) from the current counts ($28$ States, $8$ UTs).",
+    "explanation": "From $14$ States and $6$ Union Territories in 1956 to $28$ States and $8$ Union Territories today, the number of States increased by $28 - 14 = 14$ and the number of Union Territories increased by $8 - 6 = 2$.",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-eng-rci-465-06",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Match each authorial tone descriptor in List I with its exact meaning in Reading Comprehension in List II:\nList I:\n(A) Cynical\n(B) Pragmatic\n(C) Didactic\n(D) Ambivalent\n\nList II:\n(I) Practical, realistic, and focused on workable outcomes rather than idealism\n(II) Intended to instruct, teach, or convey a moral lesson\n(III) Experiencing simultaneous, conflicting feelings toward a subject\n(IV) Distrustful of human sincerity or motives; assuming self-interest",
+    "options": [
+      "(A)-(IV), (B)-(I), (C)-(II), (D)-(III)",
+      "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(I), (B)-(IV), (C)-(II), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use root clues: *ambi-* (both ways) for ambivalent and *didaktikos* (teaching) for didactic.",
+    "explanation": "Cynical means distrustful of motives (IV); pragmatic means practical and realistic (I); didactic means instructive or moralizing (II); and ambivalent means having mixed, conflicting feelings (III).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-eng-var-465-07",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Verbal Ability & Rearrangement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding sentence rearrangement:\n(P) which threatens coastal ecosystems\n(Q) Rapid urbanization and unchecked industrial waste\n(R) have accelerated marine pollution,\n(S) and marine biodiversity worldwide.\n\nStatement I: The grammatically coherent order of the four fragments is `Q-R-P-S`.\nStatement II: In `Q-R-P-S`, the plural compound subject (Q) pairs with the plural verb phrase (R), and the relative clause (P) seamlessly extends into the parallel object (S).",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Read `Q-R-P-S` aloud to verify subject-verb agreement and parallel coordination.",
+    "explanation": "Arranging as `Q-R-P-S` gives: \"Rapid urbanization and unchecked industrial waste have accelerated marine pollution, which threatens coastal ecosystems and marine biodiversity worldwide.\" Both statements are true.",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-eng-vsa-465-08",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Vocabulary, Synonyms & Antonyms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements:\nStatement I: The word *ubiquitous* means present or found everywhere, making *omnipresent* its synonym and *scarce* its antonym.\nStatement II: The word *mitigate* means to make less severe or painful, making *alleviate* its synonym and *aggravate* its antonym.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the meanings of *ubiquitous* and *mitigate* alongside their given synonyms and antonyms.",
+    "explanation": "*Ubiquitous* (everywhere) corresponds to synonym *omnipresent* and antonym *scarce*; *mitigate* (lessen severity) corresponds to synonym *alleviate* and antonym *aggravate*. Both statements are true.",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-gt-gkca-465-09",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "General Knowledge & Current Affairs",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Match the ISRO space missions in List I with their primary scientific objectives in List II:\nList I:\n(A) Chandrayaan-3\n(B) Aditya-L1\n(C) Mangalyaan (Mars Orbiter Mission)\n(D) AstroSat\n\nList II:\n(I) India's first dedicated multi-wavelength space astronomy observatory\n(II) Solar observation from a halo orbit around the Sun-Earth Lagrange point L1\n(III) Soft landing and rover exploration near the Moon's south polar region\n(IV) India's first interplanetary mission to study Martian morphology and atmosphere",
+    "options": [
+      "(A)-(III), (B)-(II), (C)-(IV), (D)-(I)",
+      "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)",
+      "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect *Aditya* (Sun) to L1, *Chandrayaan* (Moon) to south pole landing, and *Mangal* (Mars) to Martian orbit.",
+    "explanation": "Chandrayaan-3 achieved soft landing near the lunar south pole (III); Aditya-L1 studies the Sun from L1 (II); Mangalyaan orbited Mars (IV); and AstroSat is a multi-wavelength space telescope (I).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-gt-lr-465-10",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case Study: Five colleagues—$P, Q, R, S,$ and $T$—sit in a row facing North. (1) $R$ sits exactly in the middle. (2) $P$ sits immediately to the left of $R$. (3) $T$ sits at one of the extreme ends, and $Q$ sits immediately to the left of $T$. Who sits at the leftmost end of the row, and who sits between $R$ and $T$?",
+    "options": [
+      "$S$ at the leftmost end, and $Q$ between $R$ and $T$",
+      "$P$ at the leftmost end, and $Q$ between $R$ and $T$",
+      "$S$ at the leftmost end, and $P$ between $R$ and $T$",
+      "$Q$ at the leftmost end, and $S$ between $R$ and $T$"
+    ],
+    "correctIndex": 0,
+    "hint": "Place $R$ at seat $3$, $P$ at seat $2$, and note that since $Q$ is to the left of $T$, $T$ must be at seat $5$.",
+    "explanation": "With seats $1\\text{--}5$ from left to right: $R$ is at $3$, and $P$ is at $2$. Since $Q$ is immediately left of $T$ and $T$ is at an end, $T$ must be at $5$ and $Q$ at $4$. The remaining colleague $S$ takes seat $1$ (`S, P, R, Q, T`). Thus $S$ is leftmost and $Q$ is between $R$ and $T$.",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-gt-nadi-465-11",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match each quantitative problem in List I with its exact numerical result in List II:\nList I:\n(A) Average of the first $9$ positive multiples of $5$ ($5, 10, \\dots, 45$)\n(B) Compound interest on ₹$8000$ at $5\\%$ p.a. for $2$ years (compounded annually)\n(C) Fourth proportional to $6, 15,$ and $8$\n(D) Ratio $A : C$ when $A : B = 2 : 3$ and $B : C = 4 : 5$\n\nList II:\n(I) $20$\n(II) $8 : 15$\n(III) ₹$820$\n(IV) $25$",
+    "options": [
+      "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)",
+      "(A)-(IV), (B)-(I), (C)-(III), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $\\frac{5+45}{2}$, $8000(1.05)^2 - 8000$, $\\frac{15 \\times 8}{6}$, and $\\frac{2}{3} \\times \\frac{4}{5}$.",
+    "explanation": "The average of $5, 10, \\dots, 45$ is $\\frac{5 + 45}{2} = 25$ (IV); CI $= 8000(1.1025 - 1) = ₹820$ (III); fourth proportional $x = \\frac{15 \\times 8}{6} = 20$ (I); and $\\frac{A}{C} = \\frac{2}{3} \\times \\frac{4}{5} = \\frac{8}{15}$ (II).",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cuet-gt-qr-465-12",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: A grocer mixes $20\\text{ kg}$ of rice costing ₹$40\\text{ per kg}$ with $30\\text{ kg}$ of rice costing ₹$50\\text{ per kg}$ and sells the entire $50\\text{ kg}$ blend at ₹$55.20\\text{ per kg}$. What are the average cost price per kg of the mixture and the overall profit percentage?",
+    "options": [
+      "₹$46\\text{ per kg}$ and $20\\%$",
+      "₹$45\\text{ per kg}$ and $22.6\\%$",
+      "₹$46\\text{ per kg}$ and $18\\%$",
+      "₹$44\\text{ per kg}$ and $25\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide total cost ($20 \\times 40 + 30 \\times 50$) by $50\\text{ kg}$, then compute $\\frac{\\text{SP} - \\text{CP}}{\\text{CP}} \\times 100\\%$.",
+    "explanation": "Total cost $= 20(40) + 30(50) = 800 + 1500 = ₹2300$, so average cost price $= \\frac{2300}{50} = ₹46\\text{ per kg}$. Profit per kg is $55.20 - 46 = ₹9.20$, giving a profit percentage of $\\frac{9.20}{46} \\times 100\\% = 20\\%$.",
+    "source": "CUET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-as-465-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In a radial probability distribution curve ($4\\pi r^2 R^2(r)$ versus $r$) for a hydrogen-like atom, an orbital exhibits $2$ radial nodes and $1$ angular node. Which orbital does this curve represent, and how many total nodes does it have?",
+    "options": [
+      "$4p$ orbital and $3$ total nodes",
+      "$3p$ orbital and $2$ total nodes",
+      "$4d$ orbital and $3$ total nodes",
+      "$3s$ orbital and $2$ total nodes"
+    ],
+    "correctIndex": 0,
+    "hint": "Set angular nodes $l = 1$ and radial nodes $n - l - 1 = 2$.",
+    "explanation": "An angular node count of $l = 1$ identifies a $p$-orbital. Using radial nodes $= n - l - 1 = 2$, we get $n - 1 - 1 = 2 \\implies n = 4$. Thus it is a $4p$ orbital with $n - 1 = 3$ total nodes.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-bpc-465-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "During Lassaigne's test for qualitative elemental analysis of an organic compound, the sodium fusion extract is boiled with freshly prepared $\\text{FeSO}_4$ solution and acidified with concentrated $\\text{H}_2\\text{SO}_4$, producing a deep Prussian blue colouration. Which element is confirmed, and what is the chemical formula of the Prussian blue compound?",
+    "options": [
+      "Nitrogen; $\\text{Fe}_4[\\text{Fe}(\\text{CN})_6]_3$",
+      "Sulphur; $\\text{Na}_4[\\text{Fe}(\\text{CN})_5\\text{NOS}]$",
+      "Nitrogen; $\\text{Fe}(\\text{SCN})_3$",
+      "Halogen; $\\text{Ag}_4[\\text{Fe}(\\text{CN})_6]$"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the classic iron(III) hexacyanoferrate(II) complex formed in Lassaigne's nitrogen test.",
+    "explanation": "Sodium cyanide ($\\text{NaCN}$) in the Lassaigne extract reacts with $\\text{Fe}^{2+}$ to form $[\\text{Fe}(\\text{CN})_6]^{4-}$, which reacts with $\\text{Fe}^{3+}$ (formed on acidification) to yield Prussian blue, $\\text{Fe}_4[\\text{Fe}(\\text{CN})_6]_3$, confirming nitrogen.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-cb-465-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "According to VSEPR theory, what are the hybridization of the central iodine atom, the number of lone pairs on it, and the molecular geometry of the triiodide ion ($\\text{I}_3^-$)?",
+    "options": [
+      "$sp^3d$ hybridization, $3$ lone pairs, linear geometry",
+      "$sp^3d$ hybridization, $2$ lone pairs, bent geometry",
+      "$sp^3$ hybridization, $2$ lone pairs, bent geometry",
+      "$sp^3d^2$ hybridization, $4$ lone pairs, linear geometry"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the electron pairs around the central $\\text{I}$ atom: $\\frac{1}{2}(7 + 2 + 1) = 5$ steric pairs.",
+    "explanation": "The central iodine atom in $\\text{I}_3^-$ has $5$ electron pairs ($2$ bond pairs and $3$ lone pairs), corresponding to $sp^3d$ hybridization and a trigonal bipyramidal electron arrangement. Placing the $3$ lone pairs in the equatorial plane leaves the two terminal $\\text{I}$ atoms in axial positions, giving a linear shape.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

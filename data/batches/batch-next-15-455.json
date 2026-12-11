@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-chem-ocbp-455-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In a purification workflow, Mixture I contains aniline (b.p. $457\\text{ K}$, steam-volatile and immiscible with water) mixed with non-volatile impurities, while Mixture II contains chloroform (b.p. $334\\text{ K}$) and aniline (b.p. $457\\text{ K}$). Which distillation methods are best suited to purify Mixture I and Mixture II, respectively?",
+    "options": [
+      "Steam distillation for Mixture I; simple distillation for Mixture II",
+      "Simple distillation for Mixture I; chromatography for Mixture II",
+      "Fractional distillation for Mixture I; steam distillation for Mixture II",
+      "Sublimation for Mixture I; crystallization for Mixture II"
+    ],
+    "correctIndex": 0,
+    "hint": "Steam distillation separates steam-volatile, water-immiscible liquids; simple distillation separates miscible liquids whose boiling points differ significantly ($> 40\\text{ K}$).",
+    "explanation": "Aniline is steam-volatile and immiscible with water, so it is separated from non-volatile impurities by steam distillation. Chloroform ($334\\text{ K}$) and aniline ($457\\text{ K}$) have a large boiling-point difference of $123\\text{ K}$, so they are readily separated by simple distillation.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-rr-455-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: The reaction $\\text{Cl}_2(g) + 2\\text{OH}^-(aq) \\rightarrow \\text{ClO}^-(aq) + \\text{Cl}^-(aq) + \\text{H}_2\\text{O}(l)$ is an example of a disproportionation reaction.\nStatement II: In this reaction, chlorine in the $0$ oxidation state is simultaneously oxidized to $+1$ in $\\text{ClO}^-$ and reduced to $-1$ in $\\text{Cl}^-$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Determine the oxidation state of $\\text{Cl}$ in $\\text{Cl}_2$, $\\text{ClO}^-$, and $\\text{Cl}^-$.",
+    "explanation": "In $\\text{Cl}_2$, chlorine has oxidation number $0$. In $\\text{ClO}^-$, $\\text{Cl}$ is in the $+1$ state (oxidation), and in $\\text{Cl}^-$, $\\text{Cl}$ is in the $-1$ state (reduction). A single species undergoing both oxidation and reduction is a disproportionation reaction. Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sbcc-455-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the chemical terms in List I with their correct definitions or properties in List II:\nList I:\n(A) Molarity ($M$)\n(B) Molality ($m$)\n(C) Mole fraction ($\\chi$)\n(D) Law of Multiple Proportions\n\nList II:\n(I) Moles of solute per kilogram of solvent ($\\text{mol kg}^{-1}$, temperature-independent)\n(II) Dimensionless ratio of moles of a component to total moles in the solution\n(III) Moles of solute per litre of solution ($\\text{mol L}^{-1}$, temperature-dependent)\n(IV) Masses of one element combining with a fixed mass of another bear a small whole-number ratio",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice that Molarity depends on solution volume (hence temperature-dependent), whereas Molality depends on solvent mass.",
+    "explanation": "Molarity is moles of solute per litre of solution (III); Molality is moles of solute per kilogram of solvent (I); Mole fraction is the dimensionless mole ratio (II); and the Law of Multiple Proportions states that combining masses with a fixed mass of another element form small whole-number ratios (IV).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sa-455-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding quantum numbers and orbital nodes:\nStatement I: A $3d$ orbital ($n = 3, l = 2$) has $0$ radial nodes and $2$ angular nodes.\nStatement II: For any atomic orbital, the number of radial nodes is $n - l - 1$ and the number of angular nodes is $l$, giving a total of $n - 1$ nodes.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $n = 3$ and $l = 2$ into $n - l - 1$ and $l$.",
+    "explanation": "For a $3d$ orbital ($n = 3, l = 2$), radial nodes $= 3 - 2 - 1 = 0$ and angular nodes $= l = 2$, summing to $n - 1 = 2$ total nodes. Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-td-455-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "An ideal gas enclosed in a cylinder fitted with a frictionless piston absorbs $450\\text{ J}$ of heat and expands against a constant external pressure of $1.0 \\times 10^5\\text{ Pa}$, increasing its volume by $2.0 \\times 10^{-3}\\text{ m}^3$. Using the IUPAC sign convention, what are the work done ($w$) and the change in internal energy ($\\Delta U$)?",
+    "options": [
+      "$w = -200\\text{ J}$ and $\\Delta U = +250\\text{ J}$",
+      "$w = +200\\text{ J}$ and $\\Delta U = +650\\text{ J}$",
+      "$w = -200\\text{ J}$ and $\\Delta U = -250\\text{ J}$",
+      "$w = -450\\text{ J}$ and $\\Delta U = 0\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In IUPAC convention, work of expansion is negative: $w = -P_{\\text{ext}}\\Delta V$, and $\\Delta U = q + w$.",
+    "explanation": "Expansion work is $w = -P_{\\text{ext}}\\Delta V = -(1.0 \\times 10^5\\text{ Pa})(2.0 \\times 10^{-3}\\text{ m}^3) = -200\\text{ J}$. Since heat is absorbed ($q = +450\\text{ J}$), the first law gives $\\Delta U = q + w = 450 - 200 = +250\\text{ J}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-ctp-455-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Trace the following Python code and identify the exact output printed:\n```python\ndata = [10, 20, 30, 40, 50]\nres = []\nfor i in range(len(data)):\n    if i % 2 == 0:\n        res.append(data[i] // 10)\nprint(res)\n```",
+    "options": [
+      "`[1, 3, 5]`",
+      "`[2, 4]`",
+      "`[10, 30, 50]`",
+      "`[1, 2, 3, 4, 5]`"
+    ],
+    "correctIndex": 0,
+    "hint": "Check which indices `i` in `range(5)` satisfy `i % 2 == 0`, then apply integer division `// 10`.",
+    "explanation": "For `data` of length $5$, `i` takes values $0, 1, 2, 3, 4$. The condition `i % 2 == 0` is true for `i = 0, 2, 4`, appending `10 // 10 = 1`, `30 // 10 = 3`, and `50 // 10 = 5`, so `res` is `[1, 3, 5]`.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-cso-455-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "What are the binary equivalent of the decimal number $(157)_{10}$ and the decimal equivalent of the hexadecimal number $(\\text{2F})_{16}$, respectively?",
+    "options": [
+      "$(10011101)_2$ and $47$",
+      "$(10011011)_2$ and $47$",
+      "$(10011101)_2$ and $45$",
+      "$(10101101)_2$ and $47$"
+    ],
+    "correctIndex": 0,
+    "hint": "Express $157$ as a sum of powers of $2$, and evaluate $2 \\times 16^1 + 15 \\times 16^0$.",
+    "explanation": "$157 = 128 + 16 + 8 + 4 + 1 = (10011101)_2$. In hexadecimal, $\\text{F} = 15$, so $(\\text{2F})_{16} = 2 \\times 16 + 15 \\times 1 = 32 + 15 = 47$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-sle-455-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Case Study: A student copies an entire article from an online journal, replaces the author's name with their own, and submits it as original coursework without citation. Separately, a programmer releases a Python utility under the MIT License permitting anyone to reuse, modify, and distribute it with attribution. What are the violation committed by the student and the category of the MIT License?",
+    "options": [
+      "Plagiarism; permissive Free and Open-Source Software (FOSS) license",
+      "Phishing; proprietary closed-source license",
+      "Cyberbullying; copyleft viral license",
+      "Identity theft; shareware trial license"
+    ],
+    "correctIndex": 0,
+    "hint": "Presenting someone else's work as your own is an academic/IPR offence, while MIT is a well-known open-source license.",
+    "explanation": "Passing off another author's writing as one's own without attribution is plagiarism (an intellectual property violation). The MIT License is a permissive Free and Open-Source Software (FOSS) license.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-gtct-455-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match each sentence in List I with the grammatical role of its italicized subordinate clause in List II:\nList I:\n(A) \"*What she decided* surprised everyone.\"\n(B) \"The house *where I grew up* has been renovated.\"\n(C) \"Wait here *until the rain stops*.\"\n(D) \"I know *that he is honest*.\"\n\nList II:\n(I) Adjective (Relative) clause modifying \"house\"\n(II) Adverbial clause of time modifying \"wait\"\n(III) Noun clause acting as subject of \"surprised\"\n(IV) Noun clause acting as object of \"know\"",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(IV), (B)-(I), (C)-(II), (D)-(III)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Test what question each clause answers: \"What?\" (Noun), \"Which?\" (Adjective), or \"When?\" (Adverb).",
+    "explanation": "\"What she decided\" serves as the subject of \"surprised\" (III); \"where I grew up\" modifies the noun \"house\" (I); \"until the rain stops\" indicates time for \"wait\" (II); and \"that he is honest\" is the direct object of \"know\" (IV).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-hs-455-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: In Khushwant Singh's *The Portrait of a Lady*, the grandmother's calm acceptance of death is marked by her peaceful telling of rosary beads and the silent mourning of sparrows around her body.\nStatement II: In William Saroyan's *The Summer of the Beautiful White Horse*, Aram and Mourad return John Byro's horse because their Garoghlanian family is renowned for honesty and pride rather than out of fear of being caught.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the endings of *The Portrait of a Lady* (Hornbill) and *The Summer of the Beautiful White Horse* (Snapshots).",
+    "explanation": "Both statements accurately reflect the themes and events of the two NCERT Class 11 chapters: the grandmother's serene passing and the sparrows' silent tribute in *The Portrait of a Lady*, and the Garoghlanian tribe's hallmark honesty motivating the boys in *The Summer of the Beautiful White Horse*.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-rcnm-455-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the CBSE Class 11 Note-Making components in List I with their standard formatting conventions in List II:\nList I:\n(A) Title\n(B) Headings and Sub-headings\n(C) Abbreviations / Symbols\n(D) Summary\n\nList II:\n(I) Concise $3\\text{--}5$ word phrase capturing the central theme\n(II) Indented decimal/alphanumeric points ($1.$, $1.1$, $1.2$) written as phrases rather than full sentences\n(III) At least $4\\text{--}5$ recognizable shortened forms listed in a separate Key box\n(IV) Paragraph of about $50\\text{--}80$ words in complete sentences synthesizing the notes",
+    "options": [
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+      "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+      "(A)-(I), (B)-(II), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the four-part marking scheme for CBSE Note-Making and Summarising.",
+    "explanation": "A good Title is a brief thematic phrase (I); Headings/Sub-headings use indented numbering without full sentences (II); Abbreviations are tabulated in a Key (III); and the Summary condenses the notes into complete sentences (IV).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-bt-455-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In the binomial expansion of $\\left(x + \\frac{2}{x}\\right)^4$ ($x \\neq 0$), what is the constant term (the term independent of $x$)?",
+    "options": [
+      "$24$",
+      "$16$",
+      "$12$",
+      "$8$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write the general term $T_{r+1} = \\binom{4}{r} x^{4-r} \\left(\\frac{2}{x}\\right)^r$ and set the exponent of $x$ to $0$.",
+    "explanation": "The general term is $T_{r+1} = \\binom{4}{r} 2^r x^{4 - 2r}$. Setting $4 - 2r = 0$ gives $r = 2$. Thus the constant term is $T_3 = \\binom{4}{2} 2^2 = 6 \\times 4 = 24$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cnqe-455-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "For the complex number $z = \\frac{1 + 2i}{1 - 3i}$, what are its modulus $|z|$ and multiplicative inverse $z^{-1}$?",
+    "options": [
+      "$|z| = \\frac{1}{\\sqrt{2}}$ and $z^{-1} = -1 - i$",
+      "$|z| = \\frac{1}{\\sqrt{2}}$ and $z^{-1} = -1 + i$",
+      "$|z| = \\frac{1}{2}$ and $z^{-1} = -1 - i$",
+      "$|z| = \\sqrt{2}$ and $z^{-1} = \\frac{-1 - i}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First rationalize $z$ by multiplying numerator and denominator by $1 + 3i$, then use $z^{-1} = \\frac{\\bar{z}}{|z|^2}$.",
+    "explanation": "Multiplying by the conjugate gives $z = \\frac{(1 + 2i)(1 + 3i)}{1^2 + 3^2} = \\frac{1 + 5i - 6}{10} = -\\frac{1}{2} + \\frac{1}{2}i$. Its modulus is $|z| = \\sqrt{\\left(-\\frac{1}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2} = \\frac{1}{\\sqrt{2}}$, and its inverse is $z^{-1} = \\frac{\\bar{z}}{|z|^2} = \\frac{-\\frac{1}{2} - \\frac{1}{2}i}{1/2} = -1 - i$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cs-455-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ has eccentricity $e = \\frac{4}{5}$ and foci at $(\\pm 4, 0)$.\nReason (R): For an ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b > 0$), the focal distance $c$ satisfies $c^2 = a^2 - b^2$ and the eccentricity is $e = \\frac{c}{a}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $c = \\sqrt{a^2 - b^2}$ with $a = 5$ and $b = 3$.",
+    "explanation": "Here $a^2 = 25$ and $b^2 = 9$, so $c = \\sqrt{25 - 9} = 4$. Since the major axis is along the $x$-axis, the foci are $(\\pm 4, 0)$ and the eccentricity is $e = \\frac{c}{a} = \\frac{4}{5}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-3dg-455-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Three consecutive vertices of a parallelogram $ABCD$ in 3D space are $A(3, -1, 2)$, $B(1, 2, -4)$, and $C(-1, 1, 2)$. What are the coordinates of the fourth vertex $D$ and the length of diagonal $AC$?",
+    "options": [
+      "$D(1, -2, 8)$ and $AC = 2\\sqrt{5}$",
+      "$D(1, -2, 8)$ and $AC = 4\\sqrt{5}$",
+      "$D(3, 0, -4)$ and $AC = 2\\sqrt{5}$",
+      "$D(1, 2, 8)$ and $AC = \\sqrt{20}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate the midpoint of diagonal $AC$ to the midpoint of diagonal $BD$, and apply the 3D distance formula to $AC$.",
+    "explanation": "The midpoint of $AC$ is $\\left(\\frac{3-1}{2}, \\frac{-1+1}{2}, \\frac{2+2}{2}\\right) = (1, 0, 2)$. Equating this to the midpoint of $BD$ for $D(x, y, z)$ gives $\\frac{1+x}{2} = 1 \\implies x = 1$, $\\frac{2+y}{2} = 0 \\implies y = -2$, and $\\frac{-4+z}{2} = 2 \\implies z = 8$, so $D = (1, -2, 8)$. Also, $AC = \\sqrt{(-1-3)^2 + (1+1)^2 + (2-2)^2} = \\sqrt{16 + 4} = 2\\sqrt{5}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_contemp_world_550_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "In 1957, six European countries signed the Treaties of Rome to establish the European Economic Community (EEC). By 2004, the European Union (EU) had $25$ members, and after subsequent enlargements and the UK's exit (Brexit) in 2020, the EU stands at $27$ member states. By what percentage did the EU's membership grow from the original $6$ founding members to $27$ members, and what is the net change in membership from $25$ (2004) to $27$?",
+    "options": [
+      "$350\\%$ growth; net $+2$ members",
+      "$450\\%$ growth; net $+2$ members",
+      "$350\\%$ growth; net $+3$ members",
+      "$250\\%$ growth; net $+2$ members"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{27 - 6}{6} \\times 100\\%$ and $27 - 25$.",
+    "explanation": "Percentage growth from $6$ founding members to $27$ members is $\\frac{27 - 6}{6} \\times 100\\% = \\frac{21}{6} \\times 100\\% = 350\\%$. From $25$ members in 2004 to $27$ members post-Brexit, the net change is $27 - 25 = +2$ members.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_numeracy_550_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements in number theory:\nStatement I: If $p$ is a prime number greater than $3$, then $p^2 - 1$ is always divisible by $24$.\nStatement II: The product of any three consecutive positive integers is always divisible by $6$, and never divisible by $12$.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Factor $p^2 - 1 = (p-1)(p+1)$ for Statement I, and test $(2)(3)(4) = 24$ for Statement II.",
+    "explanation": "For any prime $p > 3$, $p$ is odd (so $p-1$ and $p+1$ are consecutive even integers, one divisible by $4$ and the other by $2$, giving $8 \\mid (p^2-1)$) and $3 \\nmid p$ (so $3 \\mid (p-1)(p+1)$); hence $24 \\mid (p^2-1)$ (Statement I is correct). Statement II is incorrect because $2 \\times 3 \\times 4 = 24$ is divisible by $12$.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_polity_const_550_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Constitutional Amendment Act) with List-II (Key Provision) and select the correct option:\nList-I:\nA. 42nd Amendment Act (1976)\nB. 44th Amendment Act (1978)\nC. 61st Amendment Act (1988)\nD. 73rd Amendment Act (1992)\n\nList-II:\n1. Lowered the voting age from $21$ to $18$ years\n2. Granted constitutional status to Panchayati Raj Institutions (Part IX)\n3. Added 'Socialist', 'Secular', and 'Integrity' to the Preamble and Fundamental Duties (Part IVA)\n4. Removed Right to Property from Fundamental Rights and placed it under Article 300A",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair the 61st Amendment with voting age reduction and the 73rd Amendment with Panchayati Raj.",
+    "explanation": "42nd Amendment (A-3) amended the Preamble and added Fundamental Duties; 44th Amendment (B-4) made Right to Property a legal right under Article 300A; 61st Amendment (C-1) lowered voting age to 18; 73rd Amendment (D-2) added Part IX for Panchayats.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_logic_550_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following table of conditional statements and their claimed logically equivalent forms:\nRow | Original Statement | Claimed Logical Equivalent\n1 | If it rains, the ground gets wet. ($P \\rightarrow Q$) | If the ground does not get wet, it did not rain. ($\\neg Q \\rightarrow \\neg P$)\n2 | If a number is divisible by $4$, it is even. ($P \\rightarrow Q$) | Either the number is not divisible by $4$, or it is even. ($\\neg P \\lor Q$)\n3 | If you study hard, you pass. ($P \\rightarrow Q$) | If you do not study hard, you do not pass. ($\\neg P \\rightarrow \\neg Q$)\n4 | $x^2 > 0$ only if $x \\neq 0$. ($Q \\rightarrow P$) | If $x^2 > 0$, then $x \\neq 0$. ($Q \\rightarrow P$)\n\nWhich row in the table states an invalid logical equivalence?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 2,
+    "hint": "Remember that the inverse ($\\neg P \\rightarrow \\neg Q$) is NOT logically equivalent to the implication ($P \\rightarrow Q$).",
+    "explanation": "Row 3 is invalid: the inverse ($\\neg P \\rightarrow \\neg Q$) is not equivalent to $P \\rightarrow Q$ (whereas the contrapositive $\\neg Q \\rightarrow \\neg P$ in Row 1, the disjunction $\\neg P \\lor Q$ in Row 2, and the 'only if' translation in Row 4 are all valid).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_ied_550_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding human capital formation:\nStatement I: Investment in education and health raises labour productivity and stimulates innovation, contributing directly to long-term economic growth.\nStatement II: Unlike physical capital, human capital is completely immobile across countries and cannot be enhanced through on-the-job training.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Consider international migration of skilled workers and on-the-job training as sources of human capital.",
+    "explanation": "Statement I is correct. Statement II is incorrect: human capital IS mobile across borders (though restricted by migration policies) and on-the-job training is one of the primary sources of human capital formation.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse_10_math_prob_550_06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "A bag contains $5$ red balls, $8$ white balls, and $7$ green balls. One ball is drawn at random from the bag. What are the probabilities that the ball drawn is (i) not green, and (ii) either red or green?",
+    "options": [
+      "$\\frac{13}{20}$ and $\\frac{3}{5}$",
+      "$\\frac{7}{20}$ and $\\frac{3}{5}$",
+      "$\\frac{13}{20}$ and $\\frac{2}{5}$",
+      "$\\frac{3}{4}$ and $\\frac{3}{5}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Total balls $= 5 + 8 + 7 = 20$. Count favourable outcomes for each event.",
+    "explanation": "Total number of balls $= 5 + 8 + 7 = 20$. (i) Number of non-green balls $= 5 + 8 = 13$, so $P(\\text{not green}) = \\frac{13}{20}$. (ii) Number of red or green balls $= 5 + 7 = 12$, so $P(\\text{red or green}) = \\frac{12}{20} = \\frac{3}{5}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_math_quad_eq_550_07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Find the value of $k$ ($k \\neq 0$) for which the quadratic equation $kx(x - 2) + 6 = 0$ has two equal real roots, and find that repeated root.",
+    "options": [
+      "$k = 6$; repeated root $x = -1$",
+      "$k = 6$; repeated root $x = 1$",
+      "$k = 3$; repeated root $x = 1$",
+      "$k = 12$; repeated root $x = 1$"
+    ],
+    "correctIndex": 1,
+    "hint": "Rewrite as $kx^2 - 2kx + 6 = 0$ and set the discriminant $b^2 - 4ac = 0$.",
+    "explanation": "Expanding gives $kx^2 - 2kx + 6 = 0$. For equal real roots, $D = (-2k)^2 - 4(k)(6) = 4k(k - 6) = 0$. Since $k \\neq 0$, we get $k = 6$. Substituting $k = 6$ gives $6(x - 1)^2 = 0$, so the repeated root is $x = 1$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_math_real_num_550_08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of pairs of positive integers with their $\\text{HCF}$ and claimed $\\text{LCM}$:\nRow | Pair $(a, b)$ | $\\text{HCF}(a, b)$ | Claimed $\\text{LCM}(a, b)$\n1 | $(12, 18)$ | $6$ | $36$\n2 | $(15, 25)$ | $5$ | $75$\n3 | $(24, 36)$ | $12$ | $72$\n4 | $(18, 45)$ | $9$ | $135$\n\nWhich row in the table states an incorrect $\\text{LCM}$?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Verify the identity $\\text{HCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$ for each row.",
+    "explanation": "Row 4 is incorrect: for $(18, 45)$, $\\text{LCM}(18, 45) = \\frac{18 \\times 45}{9} = 90$, not $135$. Rows 1, 2, and 3 satisfy $\\text{HCF} \\times \\text{LCM} = a \\times b$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_math_app_trig_550_09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following table of vertical poles and their shadow lengths ($L = h\\cot\\theta$) on level ground for a given Sun altitude $\\theta$:\nRow | Pole Height ($h$) | Sun's Altitude ($\\theta$) | Claimed Shadow Length ($L$)\n1 | $10\\sqrt{3}\\text{ m}$ | $30^\\circ$ | $30\\text{ m}$\n2 | $10\\sqrt{3}\\text{ m}$ | $45^\\circ$ | $10\\sqrt{3}\\text{ m}$\n3 | $10\\sqrt{3}\\text{ m}$ | $60^\\circ$ | $10\\text{ m}$\n4 | $20\\text{ m}$ | $30^\\circ$ | $\\frac{20}{\\sqrt{3}}\\text{ m}$\n\nWhich row in the table states an incorrect shadow length?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall $\\tan 30^\\circ = \\frac{h}{L} = \\frac{1}{\\sqrt{3}} \\implies L = h\\sqrt{3}$.",
+    "explanation": "Row 4 is incorrect: when $h = 20\\text{ m}$ and $\\theta = 30^\\circ$, $\\tan 30^\\circ = \\frac{20}{L} = \\frac{1}{\\sqrt{3}} \\implies L = 20\\sqrt{3}\\text{ m}$, not $\\frac{20}{\\sqrt{3}}\\text{ m}$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_math_stats_550_10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List-I (Statistical Quantity / Dataset) with List-II (Result / Formula) and select the correct option:\nList-I:\nA. Empirical relation between Mean, Median, and Mode\nB. Mean of the first five prime numbers ($2, 3, 5, 7, 11$)\nC. Median of $12, 15, 18, 21, 25$\nD. Mode of $4, 7, 7, 9, 10, 7, 12$\n\nList-II:\n1. $5.6$\n2. $7$\n3. $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$\n4. $18$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $(2+3+5+7+11)/5$ for the mean and recall $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$.",
+    "explanation": "Empirical relation: $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$ (A-3). Mean of $(2,3,5,7,11) = 28/5 = 5.6$ (B-1). Median of the five ordered numbers is $18$ (C-4). Mode (most frequent value) is $7$ (D-2).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_math_surf_vol_550_11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A solid toy is in the form of a hemisphere surmounted by a right circular cone of the same base radius, with dimensions given in the table below (take $\\pi = \\frac{22}{7}$):\nParameter | Value\nBase radius ($r$) | $7\\text{ cm}$\nHeight of cone ($h$) | $24\\text{ cm}$\n\nWhat are the slant height $l$ of the cone and the total surface area (TSA) of the toy?",
+    "options": [
+      "$l = 25\\text{ cm}$, $\\text{TSA} = 858\\text{ cm}^2$",
+      "$l = 25\\text{ cm}$, $\\text{TSA} = 704\\text{ cm}^2$",
+      "$l = 25\\text{ cm}$, $\\text{TSA} = 1012\\text{ cm}^2$",
+      "$l = 31\\text{ cm}$, $\\text{TSA} = 990\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $l = \\sqrt{r^2 + h^2}$, then $\\text{TSA} = \\pi r l + 2\\pi r^2 = \\pi r(l + 2r)$.",
+    "explanation": "Slant height $l = \\sqrt{7^2 + 24^2} = \\sqrt{625} = 25\\text{ cm}$. Total surface area $= \\text{CSA}_{\\text{cone}} + \\text{CSA}_{\\text{hemisphere}} = \\pi r(l + 2r) = \\frac{22}{7}(7)(25 + 14) = 22 \\times 39 = 858\\text{ cm}^2$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_math_triangles_550_12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of triangle similarity properties for $\\triangle ABC$ and $\\triangle DEF$:\nRow | Given Condition | Claimed Consequence\n1 | $\\frac{AB}{DE} = \\frac{BC}{EF}$ and $\\angle B = \\angle E$ | $\\triangle ABC \\sim \\triangle DEF$ (SAS similarity)\n2 | $\\angle A = \\angle D$ and $\\angle B = \\angle E$ | $\\triangle ABC \\sim \\triangle DEF$ (AA similarity)\n3 | $\\triangle ABC \\sim \\triangle DEF$ with $\\frac{AB}{DE} = \\frac{2}{3}$ | Ratio of perimeters is $2 : 3$\n4 | $\\triangle ABC \\sim \\triangle DEF$ with $\\frac{AB}{DE} = \\frac{3}{4}$ | $\\frac{\\text{Area}(\\triangle ABC)}{\\text{Area}(\\triangle DEF)} = \\frac{3}{4}$\n\nWhich row in the table states an incorrect consequence?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall how the ratio of areas of two similar triangles depends on the ratio of their corresponding sides.",
+    "explanation": "Row 4 is incorrect: the ratio of the areas of two similar triangles equals the SQUARE of the ratio of their corresponding sides, i.e., $\\left(\\frac{3}{4}\\right)^2 = \\frac{9}{16}$, not $\\frac{3}{4}$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sci_chem_rxn_550_13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "In the balanced chemical equation for the thermal decomposition of ferrous sulphate:\n$a\\,\\text{FeSO}_4(s) \\xrightarrow{\\Delta} b\\,\\text{Fe}_2\\text{O}_3(s) + c\\,\\text{SO}_2(g) + d\\,\\text{SO}_3(g)$\nwhere $a, b, c, d$ are the smallest positive integer stoichiometric coefficients, what are the values of $a, b, c, d$ and their sum $a + b + c + d$?",
+    "options": [
+      "$a = 2, b = 1, c = 1, d = 1$; sum $= 5$",
+      "$a = 2, b = 1, c = 2, d = 1$; sum $= 6$",
+      "$a = 4, b = 2, c = 2, d = 2$; sum $= 10$",
+      "$a = 2, b = 2, c = 1, d = 1$; sum $= 6$"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance Fe atoms first ($a = 2b$ with $b = 1$), then balance S and O atoms.",
+    "explanation": "Setting $b = 1$ requires $a = 2$ to balance Fe. Then $2$ S atoms on the left require $c + d = 2$, and $8$ O atoms require $3 + 2c + 3d = 8 \\implies c = 1, d = 1$. Thus $2\\,\\text{FeSO}_4 \\rightarrow \\text{Fe}_2\\text{O}_3 + \\text{SO}_2 + \\text{SO}_3$, and $a + b + c + d = 2 + 1 + 1 + 1 = 5$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sci_light_550_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of image formation by spherical mirrors and lenses for real objects:\nRow | Optical Device | Object Position | Claimed Image Nature & Magnification\n1 | Concave mirror | Beyond $C$ | Real, inverted, diminished ($|m| < 1$)\n2 | Concave mirror | Between $P$ and $F$ | Virtual, erect, magnified ($m > +1$)\n3 | Convex mirror | Anywhere in front of mirror | Virtual, erect, diminished ($0 < m < +1$)\n4 | Concave lens | At $2F_1$ | Real, inverted, same size ($m = -1$)\n\nWhich row in the table states an incorrect image description?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall whether a diverging (concave) lens can form a real image of a real object.",
+    "explanation": "Row 4 is incorrect: a concave (diverging) lens always forms a virtual, erect, and diminished image for any real object in front of it ($0 < m < +1$). A real, inverted, same-size image at $2F$ is formed by a convex lens. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_dev_sectors_550_15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding economic development and sectors of the Indian economy:\nStatement I: While the tertiary (service) sector has emerged as the largest contributor to India's GDP, the primary sector continues to employ the largest share of the workforce.\nStatement II: Per capita income of a country is calculated by dividing its total national income by its working-age population only.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the denominator used in the definition of per capita income.",
+    "explanation": "Statement I is correct (highlighting disguised unemployment in Indian agriculture alongside rapid service-sector GDP growth). Statement II is incorrect: per capita income equals total income divided by the TOTAL population of the country, not only the working-age population.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  }
+]

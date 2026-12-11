@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-phy-epc-507-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Three capacitors of capacitances $2\\text{ pF}$, $3\\text{ pF}$, and $4\\text{ pF}$ are connected in parallel across a $100\\text{ V}$ DC supply. What are the total capacitance $C_{\\text{eq}}$ of the combination and the charge $q_2$ on the $3\\text{ pF}$ capacitor?",
+    "options": [
+      "$C_{\\text{eq}} = 9\\text{ pF}$ and $q_2 = 300\\text{ pC}$",
+      "$C_{\\text{eq}} = \\frac{12}{13}\\text{ pF}$ and $q_2 = 300\\text{ pC}$",
+      "$C_{\\text{eq}} = 9\\text{ pF}$ and $q_2 = 900\\text{ pC}$",
+      "$C_{\\text{eq}} = 3\\text{ pF}$ and $q_2 = 100\\text{ pC}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In parallel, capacitances add ($C_{\\text{eq}} = C_1 + C_2 + C_3$) and each capacitor has the full $100\\text{ V}$ across it.",
+    "explanation": "For parallel capacitors, $C_{\\text{eq}} = 2 + 3 + 4 = 9\\text{ pF}$. Each capacitor experiences $V = 100\\text{ V}$, so the charge on the $3\\text{ pF}$ capacitor is $q_2 = C_2 V = 3\\text{ pF} \\times 100\\text{ V} = 300\\text{ pC}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mm-507-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Diamagnetic substances are weakly repelled by a magnet and tend to move from stronger to weaker regions of a non-uniform magnetic field.\nReason (R): Diamagnetic materials possess a small negative magnetic susceptibility ($\\chi < 0$) and a relative permeability slightly less than $1$ ($\\mu_r = 1 + \\chi < 1$).\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Connect negative susceptibility $\\chi$ (induced magnetisation opposing the applied field) to weak repulsion.",
+    "explanation": "In a diamagnetic material, an applied magnetic field induces a weak opposing magnetisation ($\\chi < 0$, $\\mu_r < 1$), causing the material to be repelled toward weaker field regions. Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mcm-507-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A proton ($m_p = 1.67 \\times 10^{-27}\\text{ kg}$, $q = 1.6 \\times 10^{-19}\\text{ C}$) enters a uniform magnetic field $B = 0.5\\text{ T}$ perpendicular to the field with a speed $v = 2 \\times 10^6\\text{ m s}^{-1}$. What is the radius $r$ of its circular trajectory (to two significant figures)?",
+    "options": [
+      "$4.2\\text{ cm}$",
+      "$2.1\\text{ cm}$",
+      "$8.4\\text{ cm}$",
+      "$0.42\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate magnetic Lorentz force $qvB$ to centripetal force $\\frac{mv^2}{r}$ to get $r = \\frac{mv}{qB}$.",
+    "explanation": "Using $r = \\frac{mv}{qB} = \\frac{(1.67 \\times 10^{-27})(2 \\times 10^6)}{(1.6 \\times 10^{-19})(0.5)} = \\frac{3.34 \\times 10^{-21}}{0.8 \\times 10^{-19}} = 4.175 \\times 10^{-2}\\text{ m} \\approx 4.2\\text{ cm}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-nuc-507-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "On the binding energy per nucleon ($E_{bn}$) versus mass number ($A$) curve, $E_{bn}$ rises steeply for light nuclei, forms a broad plateau around $8.0\\text{–}8.75\\text{ MeV}$ for $30 < A < 170$ (peaking at $^{56}\\text{Fe}$), and drops to $\\approx 7.6\\text{ MeV}$ for heavy nuclei like $^{238}\\text{U}$. Which two energy-releasing nuclear processes does this curve explain?",
+    "options": [
+      "Fission of a very heavy nucleus ($A \\approx 240$) into medium-mass fragments, and fusion of very light nuclei ($A \\le 10$) into a heavier nucleus—both increase $E_{bn}$ (tighter binding)",
+      "Fission of $^{56}\\text{Fe}$ into light nuclei releases maximum energy",
+      "Fusion of $^{238}\\text{U}$ nuclei at room temperature releases energy",
+      "Both fission and fusion move nuclei toward lower binding energy per nucleon"
+    ],
+    "correctIndex": 0,
+    "hint": "Energy is released whenever products have higher binding energy per nucleon than reactants.",
+    "explanation": "Both splitting a heavy nucleus (fission, moving $A \\approx 240$ down toward $A \\approx 120$) and combining very light nuclei (fusion, moving $A \\le 10$ up toward $A \\approx 4$) shift the nucleons to states of higher binding energy per nucleon, releasing the binding-energy difference.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-rooi-507-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "An astronomical refracting telescope in normal adjustment (final image at infinity) has an objective lens of focal length $f_o = 150\\text{ cm}$ and an eyepiece of focal length $f_e = 5\\text{ cm}$. What are its angular magnifying power $m$ and the length $L$ of the telescope tube?",
+    "options": [
+      "$m = 30$ and $L = 155\\text{ cm}$",
+      "$m = 30$ and $L = 145\\text{ cm}$",
+      "$m = 15$ and $L = 155\\text{ cm}$",
+      "$m = 750$ and $L = 30\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In normal adjustment, $m = \\frac{f_o}{f_e}$ and $L = f_o + f_e$.",
+    "explanation": "For normal adjustment, angular magnification is $m = \\frac{f_o}{f_e} = \\frac{150}{5} = 30$, and the separation between objective and eyepiece is $L = f_o + f_e = 150 + 5 = 155\\text{ cm}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-se-507-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Pure silicon at $300\\text{ K}$ has an intrinsic carrier concentration $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$. It is doped with phosphorus to a donor concentration of $N_d = 4.5 \\times 10^{22}\\text{ m}^{-3}$. Assuming complete donor ionisation ($n_e \\approx N_d$), what is the equilibrium hole concentration $n_h$ in the $n$-type silicon?",
+    "options": [
+      "$5.0 \\times 10^9\\text{ m}^{-3}$",
+      "$3.3 \\times 10^{-7}\\text{ m}^{-3}$",
+      "$5.0 \\times 10^{10}\\text{ m}^{-3}$",
+      "$1.5 \\times 10^{16}\\text{ m}^{-3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the mass-action law $n_e n_h = n_i^2$.",
+    "explanation": "Using $n_e n_h = n_i^2$ with $n_e \\approx 4.5 \\times 10^{22}\\text{ m}^{-3}$, we obtain $n_h = \\frac{(1.5 \\times 10^{16})^2}{4.5 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{4.5 \\times 10^{22}} = 5.0 \\times 10^9\\text{ m}^{-3}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-wo-507-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In Young's double-slit experiment, the slits are separated by $d = 0.28\\text{ mm}$ and the screen is placed $D = 1.4\\text{ m}$ away. The distance between the central bright fringe and the $4\\text{th}$ bright fringe is $1.2\\text{ cm}$. What is the wavelength $\\lambda$ of the light used?",
+    "options": [
+      "$600\\text{ nm}$",
+      "$450\\text{ nm}$",
+      "$500\\text{ nm}$",
+      "$750\\text{ nm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $y_n = \\frac{n\\lambda D}{d}$ with $n = 4$.",
+    "explanation": "From $y_4 = \\frac{4\\lambda D}{d}$, we get $\\lambda = \\frac{y_4 d}{4D} = \\frac{(1.2 \\times 10^{-2})(0.28 \\times 10^{-3})}{4 \\times 1.4} = \\frac{3.36 \\times 10^{-6}}{5.6} = 6.0 \\times 10^{-7}\\text{ m} = 600\\text{ nm}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-am-507-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List I (Chemical Formula) with List II (Formula Unit / Molecular Mass, taking $\\text{H}=1, \\text{C}=12, \\text{N}=14, \\text{O}=16, \\text{Na}=23, \\text{S}=32, \\text{Ca}=40, \\text{Cl}=35.5\\text{ u}$):\nList I:\nA. $\\text{CaCl}_2$\nB. $\\text{Na}_2\\text{CO}_3$\nC. $\\text{H}_2\\text{SO}_4$\nD. $(\\text{NH}_4)_2\\text{SO}_4$\nList II:\n1. $106\\text{ u}$\n2. $132\\text{ u}$\n3. $111\\text{ u}$\n4. $98\\text{ u}$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum the atomic masses of all atoms in each formula unit.",
+    "explanation": "$\\text{CaCl}_2 = 40 + 2(35.5) = 111\\text{ u}$ (A-3); $\\text{Na}_2\\text{CO}_3 = 2(23) + 12 + 3(16) = 106\\text{ u}$ (B-1); $\\text{H}_2\\text{SO}_4 = 2(1) + 32 + 4(16) = 98\\text{ u}$ (C-4); and $(\\text{NH}_4)_2\\text{SO}_4 = 2(14 + 4) + 32 + 64 = 132\\text{ u}$ (D-2).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-flm-507-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): A cricketer pulls his hands backward while catching a fast-moving cricket ball to prevent injury to his palms.\nReason (R): Drawing the hands back increases the time interval $\\Delta t$ during which the ball's momentum is reduced to zero, thereby decreasing the average impact force $F = \\frac{\\Delta p}{\\Delta t}$.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Newton's Second Law in impulse-momentum form: $F = \\frac{\\Delta p}{\\Delta t}$.",
+    "explanation": "For a given change in momentum $\\Delta p$, increasing the stopping time $\\Delta t$ by moving the hands backward reduces the rate of change of momentum (impact force $F$) on the palms. Both A and R are true, and R explains A.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-fwsm-507-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A crane lifts a steel beam of mass $500\\text{ kg}$ vertically upward at constant speed through a height of $8\\text{ m}$ in $20\\text{ seconds}$ (take $g = 10\\text{ m s}^{-2}$). What are the gravitational potential energy gained by the beam and the average power delivered by the crane?",
+    "options": [
+      "$40{,}000\\text{ J}$ and $2000\\text{ W}$",
+      "$4{,}000\\text{ J}$ and $200\\text{ W}$",
+      "$40{,}000\\text{ J}$ and $800\\text{ W}$",
+      "$20{,}000\\text{ J}$ and $1000\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $E_p = mgh$ and $P = \\frac{W}{t}$.",
+    "explanation": "Gravitational potential energy gained $= mgh = 500 \\times 10 \\times 8 = 40{,}000\\text{ J}$. Average power delivered $= \\frac{40{,}000\\text{ J}}{20\\text{ s}} = 2000\\text{ W}$.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-grav-507-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements on buoyancy:\nStatement I: According to Archimedes' principle, when a body is immersed fully or partially in a fluid, it experiences an upward buoyant force equal to the weight of the fluid displaced by it.\nStatement II: An iron nail sinks in water whereas a large iron ship floats because the ship's hollow hull displaces a volume of water whose weight equals or exceeds the total weight of the ship.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the weight of displaced water with the weight of the solid nail vs the hollow ship.",
+    "explanation": "Statement I accurately states Archimedes' principle. Statement II correctly explains why an iron ship floats: its hollow shape encloses air, making its average density less than water so it displaces water equal to its own weight before submerging.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ifr-507-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A farmer plans two adjacent fields sustainably:\n- Field 1: Grows maize in the *Kharif* season followed by chickpea (a legume) in the *Rabi* season on the same land.\n- Field 2: Grows two rows of soybean alternating with two rows of maize simultaneously in a definite row pattern.\nWhich pair of cropping patterns is illustrated, and what soil benefit do the legumes provide?",
+    "options": [
+      "Crop rotation (Field 1) and inter-cropping (Field 2); *Rhizobium* in legume root nodules fixes atmospheric nitrogen, replenishing soil nitrogen naturally",
+      "Mixed cropping (Field 1) and monoculture (Field 2); legumes deplete soil nitrogen rapidly",
+      "Inter-cropping (Field 1) and crop rotation (Field 2); legumes increase soil salinity",
+      "Shifting cultivation (Field 1) and hydroponics (Field 2); legumes eliminate the need for irrigation"
+    ],
+    "correctIndex": 0,
+    "hint": "Sequential seasonal cropping is crop rotation, whereas simultaneous alternating rows is inter-cropping.",
+    "explanation": "Growing different crops in pre-planned succession on the same piece of land is crop rotation (Field 1), while growing two or more crops simultaneously in a definite row pattern is inter-cropping (Field 2). Legumes harbour *Rhizobium* bacteria that fix atmospheric nitrogen.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mpn-507-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): A desert cooler cools a room much better on a hot, dry day than on a hot, humid day.\nReason (R): Evaporation causes cooling by absorbing latent heat from the surroundings, and the rate of evaporation increases when temperature is high and atmospheric humidity is low.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "High humidity means the air already holds a large amount of water vapour, slowing further evaporation.",
+    "explanation": "On a hot, dry day, low humidity and high temperature drive rapid evaporation inside the cooler, absorbing more latent heat and producing stronger cooling. Both A and R are true, and R explains A.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mot-507-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Kinematics Graph Feature) with List II (Physical Quantity / Meaning):\nList I:\nA. Slope of a Distance-Time ($s$-$t$) graph\nB. Slope of a Velocity-Time ($v$-$t$) graph\nC. Area under a Velocity-Time ($v$-$t$) graph\nD. Horizontal line parallel to the time axis on a $v$-$t$ graph\nList II:\n1. Acceleration\n2. Uniform velocity (zero acceleration)\n3. Speed\n4. Displacement",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Slope of $s$-$t$ gives speed, slope of $v$-$t$ gives acceleration, and area under $v$-$t$ gives displacement.",
+    "explanation": "Slope of the $s$-$t$ graph is speed (A-3); slope of the $v$-$t$ graph is acceleration (B-1); area under the $v$-$t$ graph is displacement (C-4); and a horizontal line on a $v$-$t$ graph represents constant/uniform velocity (D-2).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-snd-507-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding sound waves:\nStatement I: Sound waves are mechanical longitudinal waves that require a material medium (solid, liquid, or gas) to propagate and cannot travel through a vacuum.\nStatement II: At $25^\\circ\\text{C}$, the speed of sound is fastest in gases, slower in liquids, and slowest in solids.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the speed of sound in air ($\\approx 346\\text{ m s}^{-1}$), water ($\\approx 1498\\text{ m s}^{-1}$), and steel ($\\approx 5960\\text{ m s}^{-1}$).",
+    "explanation": "Statement I is correct: sound is a mechanical longitudinal wave needing a medium. Statement II is incorrect because sound travels fastest in solids, slower in liquids, and slowest in gases.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  }
+]

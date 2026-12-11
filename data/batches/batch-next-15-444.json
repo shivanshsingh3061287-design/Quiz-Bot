@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem-math-cg-444-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Two opposite sides of a square lie along the parallel lines $3x - 4y + 9 = 0$ and $6x - 8y - 15 = 0$. What is the area of the square?",
+    "options": [
+      "$10.89$ sq. units",
+      "$43.56$ sq. units",
+      "$3.61$ sq. units",
+      "$3.30$ sq. units"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite the second line so its $x$ and $y$ coefficients match the first line, then find the perpendicular distance between them.",
+    "explanation": "Dividing the second equation by $2$ gives $3x - 4y - \\frac{15}{2} = 0$. The perpendicular distance between $3x - 4y + 9 = 0$ and $3x - 4y - 7.5 = 0$ is $d = \\frac{|9 - (-7.5)|}{\\sqrt{3^2 + (-4)^2}} = \\frac{16.5}{5} = 3.3$. Since $d$ equals the side length of the square, the area is $d^2 = (3.3)^2 = 10.89$ sq. units.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-di-444-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement I: $\\int_{-\\pi/2}^{\\pi/2} \\frac{\\sin^2 x}{1 + 2^x} \\, dx = \\frac{\\pi}{4}$.\nStatement II: For any even integrable function $f(x)$ on $[-a, a]$ and any $b > 0$, $\\int_{-a}^{a} \\frac{f(x)}{1 + b^x} \\, dx = \\int_{0}^{a} f(x) \\, dx$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the King's property $x \\to -x$ in $\\int_{-a}^{a} \\frac{f(x)}{1 + b^x} \\, dx$ and add the two integrals.",
+    "explanation": "Let $I = \\int_{-a}^{a} \\frac{f(x)}{1 + b^x} \\, dx$. Replacing $x$ by $-x$ and using $f(-x) = f(x)$ gives $I = \\int_{-a}^{a} \\frac{b^x f(x)}{1 + b^x} \\, dx$. Adding gives $2I = \\int_{-a}^{a} f(x) \\, dx = 2\\int_{0}^{a} f(x) \\, dx$, so Statement II is true. Applying this to $f(x) = \\sin^2 x$, $a = \\pi/2$, and $b = 2$ yields $I = \\int_{0}^{\\pi/2} \\sin^2 x \\, dx = \\frac{\\pi}{4}$, so Statement I is also true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-de-444-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "A mixing tank initially contains $100\\text{ L}$ of pure water ($S(0) = 0$). Brine enters at $4\\text{ L/min}$ and leaves at the same rate, so the mass of salt $S(t)$ (in kg) at time $t$ minutes satisfies the linear differential equation $\\frac{dS}{dt} + \\frac{1}{25} S = 2$. What is the amount of salt in the tank at $t = 25 \\ln 2$ minutes?",
+    "options": [
+      "$25\\text{ kg}$",
+      "$50\\text{ kg}$",
+      "$12.5\\text{ kg}$",
+      "$37.5\\text{ kg}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply both sides by the integrating factor $e^{t/25}$ and apply the initial condition $S(0) = 0$.",
+    "explanation": "The integrating factor is $\\text{IF} = e^{\\int (1/25)\\,dt} = e^{t/25}$. Thus $\\frac{d}{dt}(S e^{t/25}) = 2e^{t/25}$, which integrates to $S e^{t/25} = 50 e^{t/25} + C$. Since $S(0) = 0$, we get $C = -50$, so $S(t) = 50(1 - e^{-t/25})$. At $t = 25\\ln 2$, $e^{-t/25} = e^{-\\ln 2} = \\frac{1}{2}$, giving $S = 50(1 - \\frac{1}{2}) = 25\\text{ kg}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-ic-444-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 100,
+    "question": "Case Study: Consider the sequence of definite integrals $I_n = \\int_{0}^{\\pi/4} \\tan^n x \\, dx$ for integers $n \\ge 0$. Writing $\\tan^n x = \\tan^{n-2} x (\\sec^2 x - 1)$ for $n \\ge 2$ yields the reduction formula $I_n + I_{n-2} = \\frac{1}{n-1}$. Based on this relation, what are the values of $I_6 + I_4$ and $I_6$, respectively?",
+    "options": [
+      "$\\frac{1}{5}$ and $\\frac{13}{15} - \\frac{\\pi}{4}$",
+      "$\\frac{1}{5}$ and $\\frac{\\pi}{4} - \\frac{13}{15}$",
+      "$\\frac{1}{6}$ and $\\frac{11}{15} - \\frac{\\pi}{4}$",
+      "$\\frac{1}{5}$ and $\\frac{7}{15} - \\frac{\\pi}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $I_0 = \\frac{\\pi}{4}$ first, then step through $I_2$, $I_4$, and $I_6$ using $I_n = \\frac{1}{n-1} - I_{n-2}$.",
+    "explanation": "Setting $n = 6$ in the reduction formula gives $I_6 + I_4 = \\frac{1}{5}$. Starting from $I_0 = \\int_0^{\\pi/4} 1\\,dx = \\frac{\\pi}{4}$, we obtain $I_2 = 1 - \\frac{\\pi}{4}$, $I_4 = \\frac{1}{3} - I_2 = \\frac{\\pi}{4} - \\frac{2}{3}$, and therefore $I_6 = \\frac{1}{5} - I_4 = \\frac{1}{5} - \\left(\\frac{\\pi}{4} - \\frac{2}{3}\\right) = \\frac{13}{15} - \\frac{\\pi}{4}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-lcd-444-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "If the function $f(x) = \\begin{cases} \\frac{1 - \\cos(4x)}{x \\sin x}, & x \\neq 0 \\\\ k, & x = 0 \\end{cases}$ is continuous at $x = 0$, and $m = \\lim_{x \\to 0} \\frac{e^{2x} - 1 - 2x}{x^2}$, what is the value of $\\frac{k}{m}$?",
+    "options": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$16$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $1 - \\cos(4x) = 2\\sin^2(2x)$ for $k$ and the Taylor expansion of $e^{2x}$ for $m$.",
+    "explanation": "For continuity at $x = 0$, $k = \\lim_{x \\to 0} \\frac{2\\sin^2(2x)}{x^2} \\cdot \\frac{x}{\\sin x} = 2(2)^2(1) = 8$. For the second limit, expanding $e^{2x} = 1 + 2x + \\frac{(2x)^2}{2} + \\cdots$ gives $m = \\lim_{x \\to 0} \\frac{2x^2 + \\cdots}{x^2} = 2$. Hence $\\frac{k}{m} = \\frac{8}{2} = 4$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-md-444-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a 2D graphics pipeline, a point $(x, y)$ is first reflected across the line $y = x$ and then rotated counterclockwise by $90^\\circ$ about the origin. Which $2 \\times 2$ matrix $M$ represents this combined transformation on column vectors $\\begin{pmatrix} x \\\\ y \\end{pmatrix}$, and what is the resulting image of $(2, 3)$?",
+    "options": [
+      "$M = \\begin{pmatrix} -1 & 0 \\\\ 0 & 1 \\end{pmatrix}$ and $(-2, 3)$",
+      "$M = \\begin{pmatrix} 1 & 0 \\\\ 0 & -1 \\end{pmatrix}$ and $(2, -3)$",
+      "$M = \\begin{pmatrix} 0 & -1 \\\\ -1 & 0 \\end{pmatrix}$ and $(-3, -2)$",
+      "$M = \\begin{pmatrix} 0 & 1 \\\\ -1 & 0 \\end{pmatrix}$ and $(3, -2)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply the rotation matrix $T = \\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$ on the left by the reflection matrix $R = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$ on the right.",
+    "explanation": "Reflection across $y = x$ is $R = \\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix}$ and $90^\\circ$ counterclockwise rotation is $T = \\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$. Applying $R$ first and then $T$ gives $M = TR = \\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}\\begin{pmatrix} 0 & 1 \\\\ 1 & 0 \\end{pmatrix} = \\begin{pmatrix} -1 & 0 \\\\ 0 & 1 \\end{pmatrix}$. Applying $M$ to $(2, 3)^T$ yields $(-2, 3)$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-pnc-444-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "How many $5$-digit numbers greater than $40000$ can be formed using the digits $\\{0, 2, 4, 5, 7, 9\\}$ without repetition such that the number is divisible by $5$?",
+    "options": [
+      "$168$",
+      "$192$",
+      "$144$",
+      "$120$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split into two mutually exclusive cases: units digit $= 0$ and units digit $= 5$.",
+    "explanation": "For divisibility by $5$, the units digit is either $0$ or $5$. For the number to exceed $40000$, the ten-thousands digit must be from $\\{4, 5, 7, 9\\}$. Case 1 (units digit $= 0$): $4$ choices for the first digit, and $4 \\times 3 \\times 2 = 24$ ways for the middle three digits, giving $4 \\times 24 = 96$. Case 2 (units digit $= 5$): $3$ choices ($4, 7, 9$) for the first digit, and $4 \\times 3 \\times 2 = 24$ ways for the middle three digits, giving $3 \\times 24 = 72$. Total $= 96 + 72 = 168$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-qe-444-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Match each quadratic equation with roots $\\alpha, \\beta$ in List I to the value of the corresponding expression in List II:\nList I:\n(A) $x^2 - 5x + 6 = 0$, value of $\\alpha^2 + \\beta^2$\n(B) $2x^2 - 7x + 3 = 0$, value of $\\frac{1}{\\alpha} + \\frac{1}{\\beta}$\n(C) $x^2 - 4x + 1 = 0$, value of $|\\alpha - \\beta|$\n(D) $3x^2 - 6x + 2 = 0$, value of $\\alpha^3 + \\beta^3$\n\nList II:\n(I) $\\frac{7}{3}$\n(II) $13$\n(III) $4$\n(IV) $2\\sqrt{3}$",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Vieta's formulas $\\alpha + \\beta = -\\frac{b}{a}$ and $\\alpha\\beta = \\frac{c}{a}$ for each quadratic.",
+    "explanation": "For (A), $\\alpha + \\beta = 5, \\alpha\\beta = 6 \\implies \\alpha^2 + \\beta^2 = 25 - 12 = 13$ (II). For (B), $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{7/2}{3/2} = \\frac{7}{3}$ (I). For (C), $|\\alpha - \\beta| = \\sqrt{16 - 4} = 2\\sqrt{3}$ (IV). For (D), $\\alpha + \\beta = 2, \\alpha\\beta = \\frac{2}{3} \\implies \\alpha^3 + \\beta^3 = 2^3 - 3\\left(\\frac{2}{3}\\right)(2) = 4$ (III).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-ss-444-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "In an arithmetic progression (AP), the sum of the first $n$ terms is denoted by $S_n$. If $S_5 = 35$ and $S_{10} = 120$, what are the sum of the first $15$ terms ($S_{15}$) and the $10\\text{th}$ term ($a_{10}$)?",
+    "options": [
+      "$S_{15} = 255$ and $a_{10} = 21$",
+      "$S_{15} = 240$ and $a_{10} = 19$",
+      "$S_{15} = 255$ and $a_{10} = 23$",
+      "$S_{15} = 225$ and $a_{10} = 21$"
+    ],
+    "correctIndex": 0,
+    "hint": "Express $S_5$ and $S_{10}$ in terms of the first term $a$ and common difference $d$ to solve for $a$ and $d$.",
+    "explanation": "From $S_5 = \\frac{5}{2}(2a + 4d) = 35$, we get $a + 2d = 7$. From $S_{10} = 5(2a + 9d) = 120$, we get $2a + 9d = 24$. Solving these gives $5d = 10 \\implies d = 2$ and $a = 3$. Therefore, $S_{15} = \\frac{15}{2}(6 + 28) = 255$ and $a_{10} = 3 + 9(2) = 21$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-srf-444-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A signal processor applies the function $f: \\mathbb{R} \\setminus \\{3\\} \\to \\mathbb{R} \\setminus \\{3\\}$ defined by $f(x) = \\frac{3x + 1}{x - 3}$ to an input $x$. If $f^{(k)}(x)$ denotes $f$ composed with itself $k$ times, what is the value of $f^{(2025)}(5) + f^{(2024)}(5)$?",
+    "options": [
+      "$13$",
+      "$10$",
+      "$16$",
+      "$11$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $f(f(x))$ first to check whether $f$ is an involution.",
+    "explanation": "Computing the composition gives $f(f(x)) = \\frac{3\\left(\\frac{3x+1}{x-3}\\right) + 1}{\\left(\\frac{3x+1}{x-3}\\right) - 3} = \\frac{9x + 3 + x - 3}{3x + 1 - 3x + 9} = \\frac{10x}{10} = x$. Thus $f^{(2)}(x) = x$ for all $x \\neq 3$. Since $2024$ is even and $2025$ is odd, $f^{(2024)}(5) = 5$ and $f^{(2025)}(5) = f(5) = \\frac{3(5)+1}{5-3} = 8$. Their sum is $8 + 5 = 13$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-sp-444-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A quality-control team records the lifetimes (in hours) of $5$ LED bulbs as $\\{12, 15, 18, 21, 24\\}$. Each reading is then adjusted by adding a $3$-hour calibration offset and dividing by $1.5$ to convert to shift units. What are the mean and variance of the transformed dataset?",
+    "options": [
+      "Mean $= 14$ and Variance $= 8$",
+      "Mean $= 14$ and Variance $= 12$",
+      "Mean $= 12$ and Variance $= 8$",
+      "Mean $= 14$ and Variance $= 18$"
+    ],
+    "correctIndex": 0,
+    "hint": "Adding a constant shifts the mean without changing variance, while dividing by $c$ divides the mean by $c$ and the variance by $c^2$.",
+    "explanation": "For $\\{12, 15, 18, 21, 24\\}$, the original mean is $\\bar{x} = 18$ and variance is $\\sigma_x^2 = \\frac{(-6)^2 + (-3)^2 + 0^2 + 3^2 + 6^2}{5} = 18$. Under $y = \\frac{x + 3}{1.5}$, the new mean is $\\bar{y} = \\frac{18 + 3}{1.5} = 14$ and the new variance is $\\sigma_y^2 = \\frac{18}{(1.5)^2} = \\frac{18}{2.25} = 8$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-3dg-444-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A drone at $P(2, 1, 3)$ hovers above a flat solar panel lying in the plane $2x - y + 2z = 18$. What are the perpendicular distance from the drone to the plane and the coordinates of the mirror image of $P$ across the plane?",
+    "options": [
+      "Distance $= 3$ and Image $= (6, -1, 7)$",
+      "Distance $= 3$ and Image $= (4, 0, 5)$",
+      "Distance $= 9$ and Image $= (6, -1, 7)$",
+      "Distance $= 3$ and Image $= (-2, 3, -1)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the point-to-plane distance formula and $\\frac{x' - x_0}{a} = \\frac{y' - y_0}{b} = \\frac{z' - z_0}{c} = -\\frac{2(ax_0 + by_0 + cz_0 + d)}{a^2 + b^2 + c^2}$.",
+    "explanation": "The perpendicular distance from $P(2, 1, 3)$ to $2x - y + 2z - 18 = 0$ is $d = \\frac{|2(2) - 1 + 2(3) - 18|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{|-9|}{3} = 3$. For the mirror image $P'(x', y', z')$, $\\frac{x'-2}{2} = \\frac{y'-1}{-1} = \\frac{z'-3}{2} = \\frac{-2(-9)}{9} = 2$, which gives $P' = (6, -1, 7)$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-trig-444-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "What is the exact value of $16 \\sin 20^\\circ \\sin 40^\\circ \\sin 60^\\circ \\sin 80^\\circ + 8 \\cos 20^\\circ \\cos 40^\\circ \\cos 80^\\circ$?",
+    "options": [
+      "$4$",
+      "$3$",
+      "$5$",
+      "$2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the triple-angle product identities $\\sin x \\sin(60^\\circ - x) \\sin(60^\\circ + x) = \\frac{1}{4}\\sin(3x)$ and $\\cos x \\cos(60^\\circ - x) \\cos(60^\\circ + x) = \\frac{1}{4}\\cos(3x)$.",
+    "explanation": "With $x = 20^\\circ$, $\\sin 20^\\circ \\sin 40^\\circ \\sin 80^\\circ = \\frac{1}{4}\\sin 60^\\circ = \\frac{\\sqrt{3}}{8}$, so $16(\\frac{\\sqrt{3}}{8})\\sin 60^\\circ = 2\\sqrt{3}\\cdot\\frac{\\sqrt{3}}{2} = 3$. Similarly, $\\cos 20^\\circ \\cos 40^\\circ \\cos 80^\\circ = \\frac{1}{4}\\cos 60^\\circ = \\frac{1}{8}$, so $8 \\times \\frac{1}{8} = 1$. The sum is $3 + 1 = 4$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-va-444-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "Two adjacent edges of a triangular rigid plate are given by $\\vec{a} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$ and $\\vec{b} = \\hat{i} + 2\\hat{j} - 2\\hat{k}$. What is the area of the triangle, and what is the magnitude of the scalar projection of $\\vec{c} = 3\\hat{i} + 4\\hat{j} + 5\\hat{k}$ onto a unit normal vector $\\hat{n}$ perpendicular to the plate?",
+    "options": [
+      "Area $= \\frac{\\sqrt{65}}{2}$ and Projection $= \\frac{43}{\\sqrt{65}}$",
+      "Area $= \\sqrt{65}$ and Projection $= \\frac{43}{\\sqrt{65}}$",
+      "Area $= \\frac{\\sqrt{65}}{2}$ and Projection $= \\frac{31}{\\sqrt{65}}$",
+      "Area $= \\frac{\\sqrt{57}}{2}$ and Projection $= \\frac{43}{\\sqrt{57}}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\vec{a} \\times \\vec{b}$ to get both the triangle area $\\frac{1}{2}|\\vec{a} \\times \\vec{b}|$ and the unit normal $\\hat{n}$.",
+    "explanation": "We have $\\vec{a} \\times \\vec{b} = -2\\hat{i} + 6\\hat{j} + 5\\hat{k}$, whose magnitude is $\\sqrt{(-2)^2 + 6^2 + 5^2} = \\sqrt{65}$. Thus the area of the triangle is $\\frac{\\sqrt{65}}{2}$. The projection magnitude of $\\vec{c}$ onto $\\hat{n} = \\frac{\\vec{a} \\times \\vec{b}}{|\\vec{a} \\times \\vec{b}|}$ is $\\frac{|\\vec{c} \\cdot (\\vec{a} \\times \\vec{b})|}{\\sqrt{65}} = \\frac{|-6 + 24 + 25|}{\\sqrt{65}} = \\frac{43}{\\sqrt{65}}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-ce-444-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A cell of emf $2.0\\text{ V}$ and internal resistance $1.0\\,\\Omega$ is connected across a parallel combination of two resistors $R_1 = 4\\,\\Omega$ and $R_2 = 12\\,\\Omega$. What are the terminal potential difference across the cell and the power dissipated in the $4\\,\\Omega$ resistor?",
+    "options": [
+      "$1.5\\text{ V}$ and $0.5625\\text{ W}$",
+      "$1.5\\text{ V}$ and $0.1875\\text{ W}$",
+      "$2.0\\text{ V}$ and $1.0000\\text{ W}$",
+      "$1.2\\text{ V}$ and $0.3600\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the equivalent external resistance $R_{\\text{eq}}$ first, then compute the total current $I = \\frac{E}{R_{\\text{eq}} + r}$.",
+    "explanation": "The parallel combination has equivalent resistance $R_{\\text{eq}} = \\frac{4 \\times 12}{4 + 12} = 3.0\\,\\Omega$. Total circuit resistance is $3.0 + 1.0 = 4.0\\,\\Omega$, so current $I = \\frac{2.0}{4.0} = 0.5\\text{ A}$. The terminal voltage is $V = I R_{\\text{eq}} = 0.5 \\times 3.0 = 1.5\\text{ V}$, and the power dissipated in $R_1 = 4\\,\\Omega$ is $P_1 = \\frac{V^2}{R_1} = \\frac{(1.5)^2}{4} = 0.5625\\text{ W}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

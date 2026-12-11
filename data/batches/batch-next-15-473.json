@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc-qa-tsd-473-01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A boatman rows $30\\text{ km}$ upstream and $44\\text{ km}$ downstream in $10\\text{ hours}$. In another trip, he rows $40\\text{ km}$ upstream and $55\\text{ km}$ downstream in $13\\text{ hours}$. What are the speed of the boat in still water and the speed of the stream, respectively?",
+    "options": [
+      "$8\\text{ km h}^{-1}$ and $3\\text{ km h}^{-1}$",
+      "$9\\text{ km h}^{-1}$ and $2\\text{ km h}^{-1}$",
+      "$11\\text{ km h}^{-1}$ and $5\\text{ km h}^{-1}$",
+      "$7\\text{ km h}^{-1}$ and $4\\text{ km h}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let upstream speed $= u$ and downstream speed $= d$, and solve $\\frac{30}{u} + \\frac{44}{d} = 10$ and $\\frac{40}{u} + \\frac{55}{d} = 13$.",
+    "explanation": "Solving $\\frac{30}{u} + \\frac{44}{d} = 10$ and $\\frac{40}{u} + \\frac{55}{d} = 13$ gives upstream speed $u = 5\\text{ km h}^{-1}$ and downstream speed $d = 11\\text{ km h}^{-1}$ (since $\\frac{30}{5} + \\frac{44}{11} = 10$ and $\\frac{40}{5} + \\frac{55}{11} = 13$). Thus boat speed $= \\frac{11 + 5}{2} = 8\\text{ km h}^{-1}$ and stream speed $= \\frac{11 - 5}{2} = 3\\text{ km h}^{-1}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-th-473-02",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for $\\theta \\in \\left(0, \\frac{\\pi}{2}\\right)$:\nStatement I: If $\\sin\\theta + \\cos\\theta = \\sqrt{2}\\cos\\theta$, then $\\cos\\theta - \\sin\\theta = \\sqrt{2}\\sin\\theta$.\nStatement II: Using $(\\cos\\theta - \\sin\\theta)^2 + (\\sin\\theta + \\cos\\theta)^2 = 2(\\cos^2\\theta + \\sin^2\\theta) = 2$ and substituting $\\sin\\theta + \\cos\\theta = \\sqrt{2}\\cos\\theta$ yields $(\\cos\\theta - \\sin\\theta)^2 = 2(1 - \\cos^2\\theta) = 2\\sin^2\\theta$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the algebraic identity $(a - b)^2 + (a + b)^2 = 2(a^2 + b^2)$ and note $\\cos\\theta > \\sin\\theta$ when $\\sin\\theta = (\\sqrt{2}-1)\\cos\\theta > 0$.",
+    "explanation": "From $\\sin\\theta + \\cos\\theta = \\sqrt{2}\\cos\\theta$, we get $\\sin\\theta = (\\sqrt{2}-1)\\cos\\theta$, so $\\cos\\theta - \\sin\\theta = (2 - \\sqrt{2})\\cos\\theta = \\sqrt{2}(\\sqrt{2}-1)\\cos\\theta = \\sqrt{2}\\sin\\theta > 0$. Both Statement I and Statement II are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-bndi-473-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: If a positive integer $N$ leaves a remainder of $5$ when divided by $12$, then $N^2$ leaves a remainder of $1$ when divided by $12$.\nStatement II: Writing $N = 12k + 5$ gives $N^2 = 144k^2 + 120k + 25 = 12(12k^2 + 10k + 2) + 1$, which leaves remainder $1$ upon division by $12$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $N^2 \\equiv 5^2 = 25 \\equiv 1 \\pmod{12}$.",
+    "explanation": "Expanding $(12k + 5)^2$ yields $12(12k^2 + 10k + 2) + 1$, proving that $N^2$ always leaves remainder $1$ when divided by $12$. Both statements are true.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-clr-473-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In reading comprehension, a valid \"assumption\" is an unstated premise that the author takes for granted and that must hold true for the author's conclusion to stand.\nReason (R): Unlike an inference (which follows *from* the stated facts), an assumption is a necessary underlying condition *behind* the argument such that negating it causes the argument to collapse.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the negation test for distinguishing assumptions from inferences.",
+    "explanation": "An assumption is an implicit bridge required for an argument's logic to work; under the negation test, denying a valid assumption invalidates the conclusion. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-amac-473-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding ancient Indian inscriptions:\nStatement I: The Aihole Inscription of Chalukya king Pulakeshin II, composed by his court poet Ravikirti in Sanskrit, records Pulakeshin II's victory over Harshavardhana on the banks of the Narmada.\nStatement II: The Allahabad Pillar Inscription (Prayaga Prashasti), composed in Sanskrit by Harishena, chronicles the military campaigns and conquests of Gupta emperor Samudragupta.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the court poets (Ravikirti and Harishena) and rulers (Pulakeshin II and Samudragupta) associated with Aihole and Prayaga Prashasti.",
+    "explanation": "Ravikirti's Aihole Prashasti celebrates Chalukya ruler Pulakeshin II's defeat of Harshavardhana, while Harishena's Prayaga Prashasti on the Allahabad Pillar details Samudragupta's conquests. Both statements are true.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ce-473-06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Case Study: Operationalized at COP28, a dedicated multilateral climate finance mechanism provides grant-based support to vulnerable developing nations facing irreversible climate impacts (such as sea-level rise and extreme droughts) that exceed the limits of adaptation. Which fund is this, and which institution was designated to host its secretariat on an interim basis?",
+    "options": [
+      "Loss and Damage Fund; hosted on an interim basis by the World Bank",
+      "Green Climate Fund; hosted permanently by the International Monetary Fund",
+      "Global Environment Facility; hosted by the World Trade Organization",
+      "Adaptation Fund; hosted by the Asian Development Bank"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the landmark COP28 agreement on compensating irreversible climate impacts in vulnerable countries.",
+    "explanation": "The Loss and Damage Fund was operationalized at COP28 (2023) to assist developing nations suffering irreversible climate-change losses, with the World Bank designated to host the fund's secretariat on an interim basis.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ge-473-07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Despite supporting dense, multi-layered vegetation, tropical evergreen rainforest soils are typically nutrient-poor and lose fertility rapidly once cleared for farming.\nReason (R): In warm, humid tropical rainforests, most nutrients are stored in living biomass and rapidly recycled at the surface by decomposers, while heavy rainfall continuously leaches soluble minerals from the soil.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect rapid surface nutrient cycling and intense leaching in tropical oxisols/latosols.",
+    "explanation": "Tropical rainforests hold most nutrients in above-ground biomass rather than in the soil; intense rainfall leaches minerals downward, so clearing the canopy exposes nutrient-poor soil. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-iesd-473-08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Case Study: During a macroeconomic slowdown, a government prioritizes public capital expenditure on highways, railways, and power grids rather than expanding revenue expenditure on untargeted subsidies. Why does capital expenditure generally generate a higher fiscal multiplier than revenue transfer expenditure?",
+    "options": [
+      "It creates durable productive assets, crowds in private investment, and stimulates sustained employment across supply chains",
+      "It immediately reduces the economy's productive capacity while raising import tariffs",
+      "It bypasses the banking system and eliminates all household consumption spending",
+      "It permanently fixes nominal wages and prevents private-sector credit growth"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare asset creation and supply-chain crowding-in effects versus one-off consumption transfers.",
+    "explanation": "Public capital expenditure builds long-term infrastructure that lowers logistics costs, crowds in private capital, and drives multi-round income and employment across construction, manufacturing, and services, resulting in a higher fiscal multiplier.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ip-473-09",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the Indian Parliamentary devices/motions in List I with their primary functions in List II:\nList I:\n(A) Zero Hour\n(B) Adjournment Motion\n(C) No-Confidence Motion\n(D) Calling Attention Motion\n\nList II:\n(I) Moved only in the Lok Sabha to test whether the Council of Ministers retains majority support\n(II) Informal Indian parliamentary device immediately after Question Hour to raise urgent matters without prior notice\n(III) Draws a Minister's attention to an urgent matter of public importance to elicit an official statement\n(IV) Extraordinary motion interrupting normal House business to debate a definite matter of urgent public importance",
+    "options": [
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)",
+      "(A)-(II), (B)-(IV), (C)-(III), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that No-Confidence Motions can only be moved in the Lok Sabha (Article 75(3)), and Zero Hour is an informal Indian innovation.",
+    "explanation": "Zero Hour follows Question Hour without formal Rules-of-Procedure mention (II); Adjournment Motion suspends normal business for urgent debate (IV); No-Confidence Motion tests Lok Sabha majority (I); and Calling Attention Motion seeks a Ministerial statement (III).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-mih-473-10",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding constitutional reforms in British India:\nStatement I: The Government of India Act, 1919 (Montagu-Chelmsford Reforms) introduced Dyarchy in the provinces, dividing provincial subjects into \"Reserved\" and \"Transferred\" lists.\nStatement II: The Government of India Act, 1935 abolished Dyarchy in the provinces, introduced Provincial Autonomy, and provided for Dyarchy at the Centre.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace the shift of Dyarchy from provinces (1919 Act) to the Centre (1935 Act).",
+    "explanation": "The 1919 Act introduced provincial Dyarchy (Reserved vs. Transferred subjects), whereas the 1935 Act ended provincial Dyarchy in favour of Provincial Autonomy while proposing Dyarchy at the federal Centre. Both statements are true.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-st-473-11",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the emerging technologies in List I with their core mechanisms in List II:\nList I:\n(A) CRISPR-Cas9\n(B) mRNA vaccine\n(C) Quantum superposition\n(D) LiDAR\n\nList II:\n(I) Delivers genetic instructions for host cells to synthesize a harmless viral antigen and trigger immunity\n(II) Uses pulsed laser light reflections to measure ranges and construct high-resolution 3D terrain maps\n(III) Programmable RNA-guided molecular scissors enabling targeted genome editing\n(IV) Ability of a qubit to exist in a linear combination of $|0\\rangle$ and $|1\\rangle$ states until measured",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair laser ranging (LiDAR), gene editing (CRISPR), qubit states (superposition), and antigen translation (mRNA).",
+    "explanation": "CRISPR-Cas9 performs RNA-guided gene editing (III); mRNA vaccines instruct cells to make a harmless antigen (I); quantum superposition lets qubits hold linear combinations of basis states (IV); and LiDAR maps 3D surfaces using laser pulses (II).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-drs-473-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Case Context: Read the dialogue below:\nTeacher: \"Did you submit your science project yesterday, Aarav?\"\nAarav: \"Yes, ma'am, I submitted it before noon.\"\nWhich option accurately reports the Teacher's question in indirect speech?",
+    "options": [
+      "The teacher asked Aarav if he had submitted his science project the previous day.",
+      "The teacher asked Aarav if did he submit his science project yesterday.",
+      "The teacher asked Aarav that he submitted his science project the previous day.",
+      "The teacher asked Aarav whether he submitted his science project tomorrow."
+    ],
+    "correctIndex": 0,
+    "hint": "Convert simple past interrogative (`Did you submit`) to `if + subject + had + V3`, and shift `yesterday` to `the previous day`.",
+    "explanation": "In indirect speech, a yes/no question uses `if` or `whether` with assertive word order, simple past (`Did... submit`) backshifts to past perfect (`had submitted`), `your` shifts to `his`, and `yesterday` shifts to `the previous day`.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-ff-473-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): In *A Letter to God* by G. L. Fuentes, Lencho's remark calling the post office employees \"a bunch of crooks\" in his second letter is deeply ironic.\nReason (R): Unbeknownst to Lencho, the postmaster and his staff had actually donated their own money out of compassion to send him seventy pesos so his faith in God would remain intact.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the situational irony at the end of *A Letter to God*.",
+    "explanation": "The situational irony arises because Lencho suspects the very benefactors who pooled seventy pesos out of kindness to help him. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-fwf-473-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match the characters from *Footprints Without Feet* in List I with their defining descriptions in List II:\nList I:\n(A) Hari Singh (*The Thief's Story*)\n(B) Griffin (*Footprints Without Feet*)\n(C) Richard Ebright (*The Making of a Scientist*)\n(D) Ausable (*The Midnight Visitor*)\n\nList II:\n(I) Brilliant but lawless scientist who discovers a formula to make the human body transparent\n(II) Quick-witted secret agent who outsmarts Max using a fabricated balcony story\n(III) Young thief transformed by Anil's quiet trust and kindness\n(IV) Curious young researcher whose monarch butterfly work leads to a theory on cell life",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(II), (C)-(IV), (D)-(I)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect each character to their central story arc in the CBSE Class 10 supplementary reader.",
+    "explanation": "Hari Singh is reformed by Anil's trust (III); Griffin becomes an invisible lawless scientist (I); Richard Ebright studies monarch butterflies and cell DNA (IV); and Ausable outwits Max with the imaginary balcony (II).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-mc-473-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Modals & Clauses",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Case Context: Examine the two sentences below:\n(1) \"You _____ not park your vehicle in front of the hospital gate; it blocks the ambulance.\" (strict prohibition)\n(2) \"Although the weather was stormy, the rescue team reached the village on time.\"\nWhich modal completes Sentence (1) to express strict prohibition, and what type of subordinate clause is \"Although the weather was stormy\" in Sentence (2)?",
+    "options": [
+      "`must`; adverbial clause of concession/contrast",
+      "`might`; noun clause acting as subject",
+      "`need`; adjective (relative) clause",
+      "`could`; adverbial clause of condition"
+    ],
+    "correctIndex": 0,
+    "hint": "`must not` expresses strict prohibition, and `Although` introduces a contrasting concession.",
+    "explanation": "In Sentence (1), `must not` conveys strict prohibition. In Sentence (2), \"Although the weather was stormy\" modifies the main clause by expressing contrast/concession, making it an adverbial clause of concession.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  }
+]

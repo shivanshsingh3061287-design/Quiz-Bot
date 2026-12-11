@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_gs1_sci_tech_516_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Assertion (A): Geostationary satellites appear stationary relative to a fixed observer on Earth and are widely used for telecommunications and weather monitoring.\nReason (R): A geostationary satellite orbits in Earth's equatorial plane at an altitude of about 35,786 km with an orbital period equal to Earth's sidereal rotation period.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is NOT the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the orbital altitude, inclination, and period that synchronize a satellite with Earth's rotation.",
+    "explanation": "Both A and R are true, and R directly explains A: orbiting eastward in the equatorial plane at ~35,786 km gives an orbital period equal to Earth's sidereal rotation period (~23 h 56 min), keeping the satellite fixed over one longitude.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_csat_basic_numeracy_516_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "A natural number $N$ is divisible by both $12$ and $15$. Consider the following statements:\nStatement-I: $N$ must be divisible by $60$.\nStatement-II: $N$ must be divisible by $180$.\n\nWhich of the statements given above is/are necessarily true?",
+    "options": [
+      "Statement-I only",
+      "Statement-II only",
+      "Both Statement-I and Statement-II",
+      "Neither Statement-I nor Statement-II"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $\\text{LCM}(12, 15)$ and test $N = 60$.",
+    "explanation": "Any integer divisible by both $12$ and $15$ must be divisible by $\\text{LCM}(12, 15) = 60$, so Statement-I is necessarily true. However, $N = 60$ satisfies the premise ($60/12 = 5$, $60/15 = 4$) yet is not divisible by $180$, so Statement-II is not necessarily true.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_csat_logical_reasoning_516_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 100,
+    "question": "Consider the following table of quarterly revenue and profit margins of a firm over a financial year:\nQuarter | Revenue (₹ crore) | Profit Margin (% of Revenue)\nQ1 | 200 | 15%\nQ2 | 300 | 20%\nQ3 | 100 | 10%\nQ4 | 400 | 25%\n\nWhat is the overall annual profit margin (Total Profit as a percentage of Total Revenue)?",
+    "options": [
+      "17.5%",
+      "18.0%",
+      "20.0%",
+      "22.5%"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute the absolute profit in each quarter, sum all four profits, and divide by total revenue.",
+    "explanation": "Quarterly profits are: Q1 = 15% of 200 = 30; Q2 = 20% of 300 = 60; Q3 = 10% of 100 = 10; Q4 = 25% of 400 = 100. Total Profit = 30 + 60 + 10 + 100 = 200 ₹ crore. Total Revenue = 200 + 300 + 100 + 400 = 1000 ₹ crore. Overall profit margin = (200 / 1000) * 100% = 20.0%.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_medieval_516_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Read the following passage carefully:\nBuilt in the 11th century under the Solanki (Chaulukya) dynasty of Gujarat, this temple complex features a large stepped rectangular tank (Surya Kund) adorned with 108 miniature shrines, an open pillared assembly hall (Sabha Mandapa) with 52 carved pillars representing the weeks of the year, and an inner sanctum aligned to the equinoctial sunrise.\n\nWhich historic monument is described in the passage above?",
+    "options": [
+      "Konark Sun Temple, Odisha",
+      "Modhera Sun Temple, Gujarat",
+      "Martand Sun Temple, Jammu & Kashmir",
+      "Dilwara Temples, Mount Abu"
+    ],
+    "correctIndex": 1,
+    "hint": "Look for the 11th-century Solanki-era Sun Temple featuring the Surya Kund in Gujarat.",
+    "explanation": "The Modhera Sun Temple (built in 1026–27 CE under Bhima I of the Solanki/Chaulukya dynasty on the banks of the Pushpavati River in Gujarat) is renowned for its Surya Kund with 108 miniature shrines and 52-pillar Sabha Mandapa.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_current_events_516_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Read the following passage carefully:\nAt COP28 in Dubai, participating nations operationalized a dedicated global climate finance mechanism, hosted initially by the World Bank, to assist vulnerable developing countries in addressing irreversible climate impacts—such as coastal inundation and severe droughts—that exceed adaptation limits.\n\nWhich international mechanism is described in the passage above?",
+    "options": [
+      "Clean Development Mechanism (CDM)",
+      "Loss and Damage Fund",
+      "Global Environment Facility (GEF)",
+      "Carbon Border Adjustment Mechanism (CBAM)"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the landmark climate compensation fund agreed at COP27 and operationalized at COP28.",
+    "explanation": "The Loss and Damage Fund was operationalized at COP28 (2023) with the World Bank as interim host to provide financial assistance to climate-vulnerable developing countries facing unavoidable climate damages.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "neet_ug_bio_struct_org_516_06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of animal epithelial tissues, their structural features, and primary locations:\nRow | Epithelium Type | Structural Feature | Primary Location\n1 | Simple squamous | Single layer of flattened cells with irregular boundaries | Alveoli of lungs and blood vessel walls\n2 | Simple cuboidal | Single layer of cube-like cells | Ducts of glands and tubular parts of nephrons\n3 | Ciliated columnar | Columnar cells bearing cilia on free surface | Inner surface of bronchioles and fallopian tubes\n4 | Compound (stratified) | Single layer of tall cells specialized for rapid diffusion | Dry surface of skin and buccal cavity\n\nWhich row in the table above states an incorrect structural feature and function?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall how many cell layers compound epithelium has and its main protective role.",
+    "explanation": "Row 4 is incorrect: compound (stratified) epithelium consists of multiple layers of cells and plays a protective role against chemical and mechanical stress (with limited role in secretion/absorption), rather than being a single layer for rapid diffusion. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_biomolecules_516_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A linear tetrapeptide is formed by the condensation of $4$ molecules of glycine (molar mass $= 75\\text{ g mol}^{-1}$). Calculate the number of peptide bonds present in the tetrapeptide and its molar mass, respectively.",
+    "options": [
+      "$3$ peptide bonds; $246\\text{ g mol}^{-1}$",
+      "$4$ peptide bonds; $228\\text{ g mol}^{-1}$",
+      "$3$ peptide bonds; $264\\text{ g mol}^{-1}$",
+      "$4$ peptide bonds; $300\\text{ g mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Each peptide bond formation eliminates one $\\text{H}_2\\text{O}$ molecule ($18\\text{ g mol}^{-1}$).",
+    "explanation": "A linear tetrapeptide has $4 - 1 = 3$ peptide bonds, releasing $3$ molecules of $\\text{H}_2\\text{O}$ during condensation. Thus molar mass $= 4(75) - 3(18) = 300 - 54 = 246\\text{ g mol}^{-1}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_chem_bonding_516_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of homonuclear diatomic molecules, their Molecular Orbital (MO) bond orders, and magnetic behaviour:\nRow | Species | Bond Order | Magnetic Behaviour\n1 | $\\text{H}_2$ | $1$ | Diamagnetic\n2 | $\\text{N}_2$ | $3$ | Diamagnetic\n3 | $\\text{O}_2$ | $2$ | Paramagnetic\n4 | $\\text{B}_2$ | $1$ | Diamagnetic\n\nWhich row in the table above lists an incorrect magnetic behaviour?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check the occupancy of the degenerate $\\pi_{2p_x}$ and $\\pi_{2p_y}$ orbitals in $\\text{B}_2$ ($10$ electrons).",
+    "explanation": "Row 4 is incorrect: in $\\text{B}_2$ ($10$ electrons), the last two electrons occupy degenerate $\\pi_{2p_x}$ and $\\pi_{2p_y}$ orbitals singly with parallel spins (Hund's rule), making $\\text{B}_2$ paramagnetic rather than diamagnetic. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_kinetics_516_09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A first-order reaction has a rate constant $k = 0.0693\\text{ min}^{-1}$. Calculate its half-life $t_{1/2}$ and the time required for $75\\%$ completion of the reaction, respectively (take $\\ln 2 = 0.693$).",
+    "options": [
+      "$10\\text{ min}$ and $20\\text{ min}$",
+      "$10\\text{ min}$ and $30\\text{ min}$",
+      "$20\\text{ min}$ and $40\\text{ min}$",
+      "$5\\text{ min}$ and $10\\text{ min}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$t_{1/2} = \\frac{0.693}{k}$, and $75\\%$ completion corresponds to $2$ half-lives.",
+    "explanation": "$t_{1/2} = \\frac{0.693}{0.0693} = 10\\text{ min}$. For $75\\%$ completion, $25\\%$ ($1/4 = (1/2)^2$) of reactant remains, which takes $2 \\times t_{1/2} = 20\\text{ min}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_thermodynamics_516_10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table summarizing the spontaneity criterion $\\Delta G = \\Delta H - T\\Delta S$:\nRow | Sign of $\\Delta H$ | Sign of $\\Delta S$ | Spontaneity Condition\n1 | $-$ (exothermic) | $+$ | Spontaneous at all temperatures\n2 | $+$ (endothermic) | $-$ | Non-spontaneous at all temperatures\n3 | $-$ (exothermic) | $-$ | Spontaneous at low temperatures ($T < \\Delta H/\\Delta S$)\n4 | $+$ (endothermic) | $+$ | Spontaneous at low temperatures ($T < \\Delta H/\\Delta S$)\n\nWhich row in the table above states an incorrect spontaneity condition?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check when $\\Delta H - T\\Delta S < 0$ if both $\\Delta H > 0$ and $\\Delta S > 0$.",
+    "explanation": "Row 4 is incorrect: when $\\Delta H > 0$ and $\\Delta S > 0$, $\\Delta G = \\Delta H - T\\Delta S$ becomes negative only when $T\\Delta S > \\Delta H$, i.e., at HIGH temperatures ($T > \\Delta H/\\Delta S$), not low temperatures. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_coordination_516_11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of isomerism types in coordination compounds and representative examples:\nRow | Isomerism Type | Example Pair\n1 | Linkage isomerism | $[\\text{Co}(\\text{NH}_3)_5(\\text{NO}_2)]\\text{Cl}_2$ and $[\\text{Co}(\\text{NH}_3)_5(\\text{ONO})]\\text{Cl}_2$\n2 | Ionisation isomerism | $[\\text{Co}(\\text{NH}_3)_5(\\text{SO}_4)]\\text{Br}$ and $[\\text{Co}(\\text{NH}_3)_5\\text{Br}]\\text{SO}_4$\n3 | Coordination isomerism | $[\\text{Co}(\\text{NH}_3)_6][\\text{Cr}(\\text{CN})_6]$ and $[\\text{Cr}(\\text{NH}_3)_6][\\text{Co}(\\text{CN})_6]$\n4 | Solvate (hydrate) isomerism | *cis*- and *trans*-$[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$\n\nWhich row in the table above is incorrectly matched?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Classify *cis*- and *trans*-$[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$ under stereoisomerism versus structural isomerism.",
+    "explanation": "Row 4 is incorrectly matched: *cis*- and *trans*-$[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$ are geometrical isomers (stereoisomers), whereas solvate isomerism involves exchange of solvent molecules (such as $\\text{H}_2\\text{O}$) between the coordination sphere and outer sphere (e.g., $[\\text{Cr}(\\text{H}_2\\text{O})_6]\\text{Cl}_3$). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_halogens_on_516_12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following table of named organic reactions and their major products:\nRow | Named Reaction | Reactants $\\rightarrow$ Major Product\n1 | Reimer-Tiemann reaction | Phenol + $\\text{CHCl}_3$ + aq. $\\text{NaOH} \\rightarrow$ Salicylaldehyde\n2 | Kolbe's reaction | Sodium phenoxide + $\\text{CO}_2$, then $\\text{H}^+ \\rightarrow$ Salicylic acid\n3 | Hoffmann bromamide degradation | $\\text{RCONH}_2 + \\text{Br}_2 + 4\\text{NaOH} \\rightarrow \\text{RNH}_2$\n4 | Gabriel phthalimide synthesis | Potassium phthalimide + $\\text{C}_6\\text{H}_5\\text{Cl} \\rightarrow$ Aniline\n\nWhich row in the table above represents a reaction that does NOT occur as stated?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall whether aryl halides undergo nucleophilic substitution with potassium phthalimide.",
+    "explanation": "Row 4 does not occur: aromatic primary amines such as aniline cannot be prepared by Gabriel phthalimide synthesis because aryl halides ($\\text{C}_6\\text{H}_5\\text{Cl}$) do not undergo nucleophilic substitution ($S_N2$) with the phthalimide anion. Rows 1, 2, and 3 are standard valid reactions.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_goc_hydrocarbons_516_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of planar, cyclic, fully conjugated species and their aromaticity according to Hückel's $(4n+2)\\pi$ rule:\nRow | Species | Number of $\\pi$ electrons | Aromatic?\n1 | Benzene ($\\text{C}_6\\text{H}_6$) | $6$ | Yes\n2 | Cyclopentadienyl anion ($\\text{C}_5\\text{H}_5^-$) | $6$ | Yes\n3 | Tropylium cation ($\\text{C}_7\\text{H}_7^+$) | $6$ | Yes\n4 | Cyclobutadiene ($\\text{C}_4\\text{H}_4$) | $4$ | Yes\n\nWhich row in the table above lists an incorrect aromaticity classification?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Apply Hückel's rule: aromatic species must have $(4n + 2)\\pi$ electrons ($2, 6, 10, \\dots$), not $4n\\pi$ electrons.",
+    "explanation": "Row 4 is incorrect: cyclobutadiene has $4\\pi$ electrons ($4n$ with $n = 1$), making it antiaromatic rather than aromatic. Rows 1, 2, and 3 each have $6\\pi$ electrons ($n = 1$) and are aromatic.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_periodicity_blocks_516_14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of oxides and their acid-base nature:\nRow | Oxide | Acid-Base Character\n1 | $\\text{Na}_2\\text{O}$ | Basic\n2 | $\\text{Al}_2\\text{O}_3$ | Amphoteric\n3 | $\\text{Cl}_2\\text{O}_7$ | Strongly acidic\n4 | $\\text{CO}$ | Strongly acidic\n\nWhich row in the table above lists an incorrect acid-base character?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the three classic neutral oxides among p-block oxides ($\\text{CO}$, $\\text{NO}$, $\\text{N}_2\\text{O}$).",
+    "explanation": "Row 4 is incorrect: carbon monoxide ($\\text{CO}$) is a neutral oxide (along with $\\text{NO}$ and $\\text{N}_2\\text{O}$), not strongly acidic. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_redox_electrochem_516_15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following table describing the effect of dilution (decreasing concentration) on electrolytic solutions:\nRow | Parameter | Strong Electrolyte | Weak Electrolyte\n1 | Specific conductivity ($\\kappa$) | Decreases | Decreases\n2 | Molar conductivity ($\\Lambda_m$) | Increases slightly | Increases steeply\n3 | Limiting molar conductivity ($\\Lambda_m^\\circ$) | Extrapolation of $\\Lambda_m$ vs $\\sqrt{c}$ | Calculated via Kohlrausch's law\n4 | Degree of dissociation ($\\alpha$) | Remains $\\approx 1$ | Decreases on dilution\n\nWhich row in the table above contains an incorrect statement?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall Ostwald's dilution law ($\\alpha = \\sqrt{K_a/c}$) for weak electrolytes.",
+    "explanation": "Row 4 is incorrect: for a weak electrolyte, Ostwald's dilution law gives $\\alpha \\approx \\sqrt{K_a/c}$, so the degree of dissociation $\\alpha$ INCREASES upon dilution (causing the steep rise in $\\Lambda_m$), rather than decreasing. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  }
+]

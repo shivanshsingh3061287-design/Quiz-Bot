@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-math-qe-498-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A rectangular park diagram shows a park of length $20\\text{ m}$ and breadth $12\\text{ m}$. A uniform grassy border of width $x\\text{ m}$ is laid all around the outside of the park, making the total area of the park together with the border equal to $384\\text{ m}^2$. What is the width $x$ of the border?",
+    "options": [
+      "$2\\text{ m}$",
+      "$4\\text{ m}$",
+      "$3\\text{ m}$",
+      "$1.5\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The outer rectangle has dimensions $(20 + 2x)\\text{ m}$ by $(12 + 2x)\\text{ m}$; equate their product to $384$.",
+    "explanation": "The outer dimensions are $(20 + 2x)$ and $(12 + 2x)$. Setting $(20 + 2x)(12 + 2x) = 384$ and dividing by $4$ gives $(10 + x)(6 + x) = 96 \\implies x^2 + 16x - 36 = 0 \\implies (x + 18)(x - 2) = 0$. Since $x > 0$, the border width is $x = 2\\text{ m}$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-rn-498-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a teachers' seminar, $60$ Hindi, $84$ English, and $108$ Mathematics teachers participate. Each room must seat the same number of teachers, and all teachers in a room must teach the same subject. Using prime factorisation, what is the maximum number of teachers in each room, and what is the minimum total number of rooms required?",
+    "options": [
+      "$12$ teachers per room and $21$ rooms",
+      "$6$ teachers per room and $42$ rooms",
+      "$12$ teachers per room and $12$ rooms",
+      "$24$ teachers per room and $11$ rooms"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $\\operatorname{HCF}(60, 84, 108)$ for teachers per room, then divide total teachers ($252$) by the HCF.",
+    "explanation": "Prime factorisations: $60 = 2^2 \\times 3 \\times 5$, $84 = 2^2 \\times 3 \\times 7$, and $108 = 2^2 \\times 3^3$. Thus $\\operatorname{HCF} = 2^2 \\times 3 = 12$ teachers per room. Minimum number of rooms $= \\frac{60}{12} + \\frac{84}{12} + \\frac{108}{12} = 5 + 7 + 9 = 21$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sat-498-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "From the top of a $60\\text{ m}$ high lighthouse, the angles of depression of two ships directly east of the lighthouse (one directly behind the other) are $30^\\circ$ and $45^\\circ$. What is the exact distance between the two ships?",
+    "options": [
+      "$60(\\sqrt{3} - 1)\\text{ m}$",
+      "$60(\\sqrt{3} + 1)\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$60\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the horizontal distances $d_1 = \\frac{60}{\\tan 45^\\circ}$ and $d_2 = \\frac{60}{\\tan 30^\\circ}$, then subtract $d_1$ from $d_2$.",
+    "explanation": "For the nearer ship ($45^\\circ$), horizontal distance $d_1 = \\frac{60}{\\tan 45^\\circ} = 60\\text{ m}$. For the farther ship ($30^\\circ$), horizontal distance $d_2 = \\frac{60}{\\tan 30^\\circ} = 60\\sqrt{3}\\text{ m}$. The distance between the ships is $d_2 - d_1 = 60(\\sqrt{3} - 1)\\text{ m}$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-stat-498-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A grouped frequency histogram has its modal class $40\\text{–}50$ with frequency $f_1 = 20$, preceded by class $30\\text{–}40$ ($f_0 = 12$) and followed by class $50\\text{–}60$ ($f_2 = 11$). What is the mode of the distribution (rounded to two decimal places)?",
+    "options": [
+      "$44.71$",
+      "$45.00$",
+      "$46.15$",
+      "$42.35$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{Mode} = l + \\left(\\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\\right) \\times h$ with $l = 40$ and $h = 10$.",
+    "explanation": "Substituting $l = 40$, $h = 10$, $f_1 = 20$, $f_0 = 12$, and $f_2 = 11$: $\\text{Mode} = 40 + \\left(\\frac{20 - 12}{40 - 12 - 11}\\right) \\times 10 = 40 + \\frac{80}{17} \\approx 40 + 4.71 = 44.71$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sav-498-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "A solid toy is in the form of a hemisphere surmounted by a right circular cone of the same base radius $r = 7\\text{ cm}$ and slant height $l = 10\\text{ cm}$ (take $\\pi = \\frac{22}{7}$). What is the total surface area of the toy?",
+    "options": [
+      "$528\\text{ cm}^2$",
+      "$374\\text{ cm}^2$",
+      "$572\\text{ cm}^2$",
+      "$440\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Add the curved surface area of the cone ($\\pi rl$) and the curved surface area of the hemisphere ($2\\pi r^2$).",
+    "explanation": "Total surface area $= \\pi r l + 2\\pi r^2 = \\pi r (l + 2r) = \\frac{22}{7} \\times 7 \\times (10 + 14) = 22 \\times 24 = 528\\text{ cm}^2$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-tri-498-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a triangle diagram $\\triangle ABC$, line segment $DE$ is drawn parallel to side $BC$ intersecting $AB$ at $D$ and $AC$ at $E$. If $AD = 2.4\\text{ cm}$, $DB = 3.6\\text{ cm}$, and $AE = 3.0\\text{ cm}$, what are the lengths of $EC$ and $AC$?",
+    "options": [
+      "$EC = 4.5\\text{ cm}$ and $AC = 7.5\\text{ cm}$",
+      "$EC = 2.0\\text{ cm}$ and $AC = 5.0\\text{ cm}$",
+      "$EC = 4.5\\text{ cm}$ and $AC = 6.0\\text{ cm}$",
+      "$EC = 5.4\\text{ cm}$ and $AC = 8.4\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Basic Proportionality Theorem (Thales' theorem): $\\frac{AD}{DB} = \\frac{AE}{EC}$.",
+    "explanation": "Since $DE \\parallel BC$, $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies \\frac{2.4}{3.6} = \\frac{3.0}{EC} \\implies \\frac{2}{3} = \\frac{3.0}{EC} \\implies EC = 4.5\\text{ cm}$. Hence, $AC = AE + EC = 3.0 + 4.5 = 7.5\\text{ cm}$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-cre-498-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a labelled experimental diagram of the electrolysis of acidified water using graphite electrodes connected to a $6\\text{ V}$ battery, gas $X$ collects over the cathode in double the volume of gas $Y$ collecting over the anode. What are $X$ and $Y$, and how are they identified?",
+    "options": [
+      "$X = \\text{H}_2$ (burns with a 'pop' sound) and $Y = \\text{O}_2$ (rekindles a glowing splinter)",
+      "$X = \\text{O}_2$ (burns with a 'pop' sound) and $Y = \\text{H}_2$ (turns lime water milky)",
+      "$X = \\text{H}_2$ (turns lime water milky) and $Y = \\text{O}_2$ (burns with a 'pop' sound)",
+      "$X = \\text{Cl}_2$ and $Y = \\text{H}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Electrolysis of $2\\text{H}_2\\text{O}$ yields $2\\text{H}_2$ at the cathode and $1\\text{O}_2$ at the anode.",
+    "explanation": "During electrolysis ($2\\text{H}_2\\text{O}(l) \\to 2\\text{H}_2(g) + \\text{O}_2(g)$), hydrogen gas ($X$) is liberated at the cathode in twice the volume of oxygen gas ($Y$) at the anode. Hydrogen burns with a 'pop' sound near a candle flame, while oxygen supports combustion and rekindles a glowing splinter.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-lrr-498-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "An object $4\\text{ cm}$ tall is placed at a distance of $30\\text{ cm}$ in front of a convex lens of focal length $+20\\text{ cm}$. Using the New Cartesian Sign Convention, what are the image distance $v$, magnification $m$, and nature/height of the image?",
+    "options": [
+      "$v = +60\\text{ cm}$, $m = -2$, real and inverted image of height $8\\text{ cm}$",
+      "$v = -60\\text{ cm}$, $m = +2$, virtual and erect image of height $8\\text{ cm}$",
+      "$v = +12\\text{ cm}$, $m = -0.4$, real and inverted image of height $1.6\\text{ cm}$",
+      "$v = +60\\text{ cm}$, $m = +2$, real and erect image of height $8\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$ with $u = -30\\text{ cm}$ and $f = +20\\text{ cm}$, then compute $m = \\frac{v}{u}$.",
+    "explanation": "With $u = -30\\text{ cm}$ and $f = +20\\text{ cm}$, $\\frac{1}{v} = \\frac{1}{20} + \\frac{1}{-30} = \\frac{1}{60} \\implies v = +60\\text{ cm}$. Magnification $m = \\frac{v}{u} = \\frac{60}{-30} = -2$, giving a real, inverted image of height $h' = -2 \\times 4 = -8\\text{ cm}$ ($8\\text{ cm}$ tall).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ds-498-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A dual bar-chart comparing India's Primary, Secondary, and Tertiary sectors shows that the Tertiary sector generates the largest share of GDP (over $50\\%$), yet the Primary sector still employs the largest share of workers (over $40\\%$). What economic issue does this chart highlight?",
+    "options": [
+      "Underemployment (disguised unemployment) in agriculture and insufficient job creation in the secondary and tertiary sectors relative to their output growth",
+      "Over-mechanisation of agriculture causing severe labour shortages in cities",
+      "A complete shift of India's workforce from farming into manufacturing",
+      "Higher per-worker productivity in the primary sector than in the tertiary sector"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the mismatch between GDP share and employment share across the three sectors.",
+    "explanation": "Although the secondary and tertiary sectors grew rapidly in GDP share, they did not generate enough jobs to absorb surplus labour from agriculture. Consequently, more people work in the primary sector than needed, resulting in disguised unemployment (underemployment) and lower per-worker productivity.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-fwr-498-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: Reserved Forests are regarded as the most valuable for the conservation of forest and wildlife resources, and together with Protected Forests they are referred to as permanent forest estates.\nStatement II: In Odisha, the Joint Forest Management (JFM) programme—involving local village institutions protecting degraded forest land in return for intermediate benefits—formally began in 1988.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the classification of forests and Odisha's pioneering 1988 JFM resolution.",
+    "explanation": "Both statements are correct: Reserved and Protected Forests constitute permanent forest estates (with Reserved Forests most strictly conserved), and Odisha passed the first formal Joint Forest Management (JFM) resolution in 1988.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-grc-498-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a Municipal Corporation of $90$ elected seats, one-third ($\\frac{1}{3}$) of the seats are constitutionally reserved for women under local self-government provisions. If women candidates also win $6$ unreserved seats, what is the minimum number of reserved seats for women and the total percentage of seats held by women?",
+    "options": [
+      "$30$ reserved seats and $40\\%$ total representation",
+      "$33$ reserved seats and $43.3\\%$ total representation",
+      "$30$ reserved seats and $36\\%$ total representation",
+      "$27$ reserved seats and $36.7\\%$ total representation"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{1}{3} \\times 90 = 30$, add $6$, and divide by $90$.",
+    "explanation": "One-third of $90$ is $\\frac{1}{3} \\times 90 = 30$ reserved seats. Adding $6$ unreserved seats gives $36$ women councillors out of $90$, which is $\\frac{36}{90} \\times 100\\% = 40\\%$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-gie-498-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A global production-chain diagram for a multinational corporation (MNC) shows product design in the USA, component manufacturing in China, assembly in Mexico, and customer-care call centres in India. What primary economic objective guides this spatial distribution?",
+    "options": [
+      "Minimising production costs and maximising profits by locating each stage where skilled labour, low-cost manufacturing, or market proximity is most advantageous",
+      "Complying with a UN rule forbidding any company from operating in one country",
+      "Eliminating international trade and foreign direct investment (FDI)",
+      "Ensuring every country manufactures identical components independently"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about why MNCs spread production across multiple countries.",
+    "explanation": "MNCs set up production where it is close to markets, where skilled and unskilled labour is available at low cost, and where other factors of production are favourable, thereby lowering costs and earning greater profits.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mi-498-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A cotton textile mill purchases $500\\text{ kg}$ of raw cotton at ₹$60$ per kg, incurs ₹$15{,}000$ in spinning and weaving wages, and sells the finished cotton fabric for ₹$60{,}000$. What is the total value added by the manufacturing process, and what percentage of the final selling price does this value addition represent?",
+    "options": [
+      "Value added $= ₹30{,}000$ ($50\\%$ of final selling price)",
+      "Value added $= ₹15{,}000$ ($25\\%$ of final selling price)",
+      "Value added $= ₹45{,}000$ ($75\\%$ of final selling price)",
+      "Value added $= ₹60{,}000$ ($100\\%$ of final selling price)"
+    ],
+    "correctIndex": 0,
+    "hint": "Value added equals Final Output Value minus Intermediate Raw Material Cost ($500 \\times 60$).",
+    "explanation": "The cost of raw cotton (intermediate input) is $500 \\times ₹60 = ₹30{,}000$. Subtracting this from the final fabric value (₹$60{,}000$) gives a value added of ₹$30{,}000$, which is $\\frac{30{,}000}{60{,}000} \\times 100\\% = 50\\%$ of the final selling price.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mer-498-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: Anthracite is the highest-quality hard coal, while bituminous coal is the most popular coal in commercial use.\nStatement II: Conventional energy sources (such as coal, petroleum, and natural gas) are non-renewable, whereas non-conventional sources (such as solar, wind, and biogas) are renewable and less polluting.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the grades of coal (peat, lignite, bituminous, anthracite) and the distinction between conventional and non-conventional energy.",
+    "explanation": "Both statements are correct: anthracite is the highest-grade hard coal and bituminous is the most widely used commercial coal; conventional fossil fuels are exhaustible, whereas non-conventional renewables like solar, wind, and biogas are sustainable.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mc-498-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A commercial bank receives a fresh demand deposit of ₹$10{,}000$ and maintains a Cash Reserve Ratio (CRR) of $20\\%$, lending out the remainder. If every subsequent borrower redeposits the loaned amount into the banking system at the same $20\\%$ reserve ratio, what are (i) the cash reserve held from the initial deposit, (ii) the amount lent in the first round, and (iii) the maximum total deposits created?",
+    "options": [
+      "Reserve $= ₹2000$, first-round loan $= ₹8000$, maximum total deposits $= ₹50{,}000$",
+      "Reserve $= ₹2000$, first-round loan $= ₹8000$, maximum total deposits $= ₹40{,}000$",
+      "Reserve $= ₹8000$, first-round loan $= ₹2000$, maximum total deposits $= ₹50{,}000$",
+      "Reserve $= ₹2000$, first-round loan $= ₹8000$, maximum total deposits $= ₹20{,}000$"
+    ],
+    "correctIndex": 0,
+    "hint": "Keep $20\\%$ of ₹$10{,}000$ as reserve, lend the rest, and multiply the initial deposit by $\\frac{1}{\\text{CRR}}$.",
+    "explanation": "With $\\text{CRR} = 20\\%$, the bank retains $0.20 \\times ₹10{,}000 = ₹2000$ as cash reserve and lends ₹$8000$ in the first round. The money multiplier is $\\frac{1}{0.20} = 5$, so maximum total deposits created $= 5 \\times ₹10{,}000 = ₹50{,}000$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-math-li-433-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Find the solution set of real values of $x$ satisfying both linear inequalities simultaneously:\n$$3(x - 2) \\le 5(x - 4) \\quad \\text{and} \\quad \\frac{2x - 1}{3} < 5$$",
+    "options": [
+      "$[7, 8)$",
+      "$(7, 8]$",
+      "$[7, 8]$",
+      "$(-\\infty, 7] \\cup (8, \\infty)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve each inequality separately and take the intersection of their solution intervals.",
+    "explanation": "From $3x - 6 \\le 5x - 20$, we get $14 \\le 2x \\implies x \\ge 7$. From $\\frac{2x - 1}{3} < 5$, we get $2x - 1 < 15 \\implies 2x < 16 \\implies x < 8$. The intersection is $7 \\le x < 8$, i.e., $[7, 8)$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-pc-433-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A convex $12$-sided polygon (dodecagon) is drawn in a plane. How many distinct diagonals can be drawn inside it, and how many distinct triangles can be formed using its $12$ vertices?",
+    "options": [
+      "$54$ diagonals and $220$ triangles",
+      "$66$ diagonals and $220$ triangles",
+      "$54$ diagonals and $1320$ triangles",
+      "$44$ diagonals and $220$ triangles"
+    ],
+    "correctIndex": 0,
+    "hint": "Diagonals $= \\binom{n}{2} - n$ and triangles $= \\binom{n}{3}$ for $n = 12$.",
+    "explanation": "Total line segments joining $12$ vertices $= \\binom{12}{2} = 66$; subtracting the $12$ polygon sides leaves $66 - 12 = 54$ diagonals. Number of triangles $= \\binom{12}{3} = \\frac{12 \\times 11 \\times 10}{6} = 220$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-prob-433-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "**Case Study:** A fair six-sided die is rolled twice, and the sum $S$ of the two numbers appearing on top is recorded. What is the probability that $S \\ge 10$, and what is the probability that $S$ is an even number?",
+    "options": [
+      "$\\dfrac{1}{6}$ and $\\dfrac{1}{2}$",
+      "$\\dfrac{5}{36}$ and $\\dfrac{1}{2}$",
+      "$\\dfrac{1}{6}$ and $\\dfrac{1}{3}$",
+      "$\\dfrac{1}{9}$ and $\\dfrac{1}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "List pairs with sum $\\ge 10$: $(4,6), (5,5), (6,4), (5,6), (6,5), (6,6)$ out of $36$ total pairs.",
+    "explanation": "Out of $36$ equally likely outcomes, $S \\ge 10$ occurs for $6$ outcomes: $(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)$, giving $P(S \\ge 10) = \\frac{6}{36} = \\frac{1}{6}$. Half of the $36$ outcomes ($18$ pairs) yield an even sum, giving $P(S\\text{ even}) = \\frac{18}{36} = \\frac{1}{2}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-rf-433-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "**Case Study:** Let $A = \\{1, 2, 3\\}$ and $B = \\{4, 5\\}$. How many total relations can be defined from $A$ to $B$, and how many of those relations are **functions** from $A$ to $B$?",
+    "options": [
+      "$64$ relations and $8$ functions",
+      "$64$ relations and $9$ functions",
+      "$32$ relations and $8$ functions",
+      "$6$ relations and $8$ functions"
+    ],
+    "correctIndex": 0,
+    "hint": "Relations are subsets of $A \\times B$ ($2^{|A|\\cdot|B|}$), whereas each of the $|A|$ elements has $|B|$ image choices for a function ($|B|^{|A|}$).",
+    "explanation": "Since $n(A \\times B) = 3 \\times 2 = 6$, the total number of relations is $2^6 = 64$. For a function from $A$ to $B$, each of the $3$ elements in $A$ can independently map to $2$ choices in $B$, giving $2^3 = 8$ functions.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ss-433-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a Geometric Progression (G.P.), the $3$rd term is $24$ and the $6$th term is $192$. Find the first term $a$, the common ratio $r$, and the sum of the first $5$ terms $S_5$.",
+    "options": [
+      "$a = 6,\\; r = 2,\\; S_5 = 186$",
+      "$a = 3,\\; r = 2,\\; S_5 = 93$",
+      "$a = 6,\\; r = 2,\\; S_5 = 96$",
+      "$a = 6,\\; r = 4,\\; S_5 = 2046$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $T_6 = ar^5 = 192$ by $T_3 = ar^2 = 24$ to find $r^3 = 8$.",
+    "explanation": "$\\frac{T_6}{T_3} = \\frac{ar^5}{ar^2} = r^3 = \\frac{192}{24} = 8 \\implies r = 2$. Then $ar^2 = 4a = 24 \\implies a = 6$. Therefore, $S_5 = \\frac{6(2^5 - 1)}{2 - 1} = 6 \\times 31 = 186$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sets-433-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "In a Venn diagram of three overlapping sets $A$, $B$, and $C$ inside a universal set $U$, which set expression represents the region containing elements that belong to **both $A$ and $B$, but NOT to $C$**?",
+    "options": [
+      "$(A \\cap B) - C$",
+      "$(A \\cup B) - C$",
+      "$A \\cap (B \\cup C')$",
+      "$(A - B) \\cap C$"
+    ],
+    "correctIndex": 0,
+    "hint": "Elements in both $A$ and $B$ form $A \\cap B$; excluding $C$ subtracts $C$.",
+    "explanation": "Elements belonging to both $A$ and $B$ form the intersection $A \\cap B$. Removing any elements that also belong to $C$ gives $(A \\cap B) - C$ (equivalently $A \\cap B \\cap C'$).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-stat-433-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** If all $n$ observations in a data set are equal to a constant $c$ ($x_1 = x_2 = \\dots = x_n = c$), then both the mean deviation about the mean and the standard deviation are zero.\n**Reason (R):** Mean deviation and standard deviation measure dispersion around the mean, and when every observation equals $\\bar{x} = c$, every deviation $(x_i - \\bar{x})$ equals $0$.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $\\frac{1}{n}\\sum |x_i - \\bar{x}|$ and $\\sqrt{\\frac{1}{n}\\sum (x_i - \\bar{x})^2}$ when $x_i = c = \\bar{x}$.",
+    "explanation": "When all observations equal $c$, the mean is $\\bar{x} = c$, so every deviation $x_i - \\bar{x} = 0$. Consequently, both mean deviation and standard deviation vanish. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sl-433-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Two non-vertical lines with slopes $m_1$ and $m_2$ are perpendicular to each other if and only if $m_1 m_2 = -1$.\n**Statement II:** The perpendicular distance between the parallel lines $3x - 4y + 7 = 0$ and $3x - 4y - 13 = 0$ is $2$ units.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $d = \\frac{|c_1 - c_2|}{\\sqrt{a^2 + b^2}}$ with $c_1 = 7$ and $c_2 = -13$.",
+    "explanation": "Non-vertical lines are perpendicular iff $m_1 m_2 = -1$ (Statement I is true). The distance between $3x - 4y + 7 = 0$ and $3x - 4y - 13 = 0$ is $d = \\frac{|7 - (-13)|}{\\sqrt{3^2 + (-4)^2}} = \\frac{20}{5} = 4$ units, not $2$ units (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-tf-433-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** For $x \\in \\mathbb{R}$, the maximum value of $f(x) = 3\\sin x + 4\\cos x$ is $5$ and its minimum value is $-5$.\n**Statement II:** For all real $x$, $\\cos 2x = \\cos^2 x + \\sin^2 x$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall $\\pm\\sqrt{a^2 + b^2}$ for $a\\sin x + b\\cos x$, and check the sign in $\\cos 2x$.",
+    "explanation": "The range of $a\\sin x + b\\cos x$ is $[-\\sqrt{a^2+b^2}, \\sqrt{a^2+b^2}] = [-5, 5]$ (Statement I is true). The double-angle identity is $\\cos 2x = \\cos^2 x - \\sin^2 x$, whereas $\\cos^2 x + \\sin^2 x = 1$ (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-grav-433-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** The escape speed from the Earth's surface ($v_e = \\sqrt{2gR_E} \\approx 11.2\\text{ km s}^{-1}$) is $\\sqrt{2}$ times the orbital speed of a satellite revolving very close to the Earth's surface ($v_o = \\sqrt{gR_E}$).\n**Statement II:** Escape speed from the Earth's surface depends directly on the mass $m$ of the projected body, so heavier spacecraft require a larger escape speed than lighter probes.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check if the projectile's mass $m$ appears in $v_e = \\sqrt{\\frac{2GM_E}{R_E}}$.",
+    "explanation": "Since $v_e = \\sqrt{2gR_E} = \\sqrt{2}v_o$ (Statement I is true). Because $m$ cancels out in $\\frac{1}{2}mv_e^2 = \\frac{GM_E m}{R_E}$, escape speed is completely independent of the mass of the projected body (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-kt-433-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Kinetic Theory Quantity) with Column II (Value / Expression):\n**Column I**\nA. Degrees of freedom ($f$) of a rigid diatomic molecule at room temperature\nB. Ratio $\\gamma = \\dfrac{C_P}{C_V}$ for a monatomic ideal gas\nC. Mean free path ($\\lambda$) of gas molecules (diameter $d$, number density $n$)\nD. Average energy per degree of freedom per molecule\n\n**Column II**\n(i) $\\dfrac{1}{\\sqrt{2}\\pi n d^2}$\n(ii) $5$\n(iii) $\\dfrac{1}{2}k_B T$\n(iv) $\\dfrac{5}{3}$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Monatomic gas has $f = 3$, so $\\gamma = 1 + 2/f = 5/3$.",
+    "explanation": "A rigid diatomic molecule has $3$ translational + $2$ rotational $= 5$ degrees of freedom [A-(ii)]. For a monatomic gas ($f=3$), $\\gamma = 5/3$ [B-(iv)]. Mean free path is $\\frac{1}{\\sqrt{2}\\pi nd^2}$ [C-(i)], and equipartition assigns $\\frac{1}{2}k_B T$ per degree of freedom [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-lom-433-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Mechanics Concept) with Column II (Expression):\n**Column I**\nA. Impulse ($\\vec{J}$)\nB. Angle of repose ($\\theta$) on a rough incline\nC. Maximum safe speed on a flat unbanked circular road\nD. Recoil speed $V$ of a gun (mass $M$) firing a bullet (mass $m$, speed $v$)\n\n**Column II**\n(i) $v_{\\max} = \\sqrt{\\mu_s R g}$\n(ii) $\\vec{F}_{\\text{avg}}\\Delta t = \\Delta\\vec{p}$\n(iii) $V = \\dfrac{mv}{M}$\n(iv) $\\tan\\theta = \\mu_s$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Use impulse-momentum theorem, limiting friction on an incline ($mg\\sin\\theta = \\mu_s mg\\cos\\theta$), and momentum conservation.",
+    "explanation": "Impulse equals change in momentum [A-(ii)]; angle of repose satisfies $\\tan\\theta = \\mu_s$ [B-(iv)]; flat-road friction limits speed to $\\sqrt{\\mu_s Rg}$ [C-(i)]; and momentum conservation gives gun recoil speed $V = mv/M$ [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mpf-433-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** By Stokes' law, the viscous drag on a small sphere of radius $r$ moving at speed $v$ through a fluid of viscosity $\\eta$ is $F = 6\\pi\\eta r v$, so its terminal velocity under gravity is proportional to $r^2$.\n**Statement II:** With a rise in temperature, the viscosity of liquids increases while the viscosity of gases decreases.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Think of honey flowing faster when warmed (liquid viscosity drops with $T$).",
+    "explanation": "Equating net weight $\\frac{4}{3}\\pi r^3(\\rho - \\sigma)g$ to $6\\pi\\eta r v_t$ gives $v_t \\propto r^2$ (Statement I is true). Heating weakens cohesive forces in liquids (viscosity **decreases**), whereas in gases faster molecular collisions increase momentum transfer (viscosity **increases**) (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mps-433-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "On a stress-strain graph for a ductile metal wire, what physical quantities do the **slope of the initial linear (Hooke's law) region** and the **area under the curve up to the elastic limit** represent, respectively?",
+    "options": [
+      "Slope: Young's modulus; Area: elastic potential energy stored per unit volume",
+      "Slope: Bulk modulus; Area: total stretching force applied to the wire",
+      "Slope: elastic potential energy per unit volume; Area: Young's modulus",
+      "Slope: Poisson's ratio; Area: ultimate tensile strength"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $Y = \\frac{\\text{Stress}}{\\text{Strain}}$ and $u = \\frac{1}{2} \\times \\text{Stress} \\times \\text{Strain}$.",
+    "explanation": "On a stress (y-axis) vs strain (x-axis) curve, the slope of the linear proportional region is $\\frac{\\text{Stress}}{\\text{Strain}} = Y$ (Young's modulus), and the triangular area up to the elastic limit is $\\frac{1}{2} \\times \\text{Stress} \\times \\text{Strain}$, which equals the elastic potential energy stored per unit volume.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mp-433-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A swimmer capable of swimming at $v_s = 5\\text{ km h}^{-1}$ in still water wishes to cross a $1\\text{ km}$ wide river flowing at $v_r = 3\\text{ km h}^{-1}$ along the **shortest path** (perpendicular to the riverbanks). At what upstream angle $\\theta$ to the perpendicular must the swimmer head, and how long will the crossing take?",
+    "options": [
+      "$\\sin^{-1}(3/5) \\approx 37^\\circ$ upstream from the perpendicular, taking $15\\text{ minutes}$",
+      "$\\cos^{-1}(3/5) \\approx 53^\\circ$ upstream from the perpendicular, taking $20\\text{ minutes}$",
+      "$0^\\circ$ (straight across), taking $12\\text{ minutes}$",
+      "$\\sin^{-1}(3/5) \\approx 37^\\circ$ downstream from the perpendicular, taking $15\\text{ minutes}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Cancel the river drift with $v_s\\sin\\theta = v_r$, then use $v_\\perp = v_s\\cos\\theta = \\sqrt{v_s^2 - v_r^2}$.",
+    "explanation": "For zero downstream drift, $v_s\\sin\\theta = v_r \\implies \\sin\\theta = \\frac{3}{5} \\implies \\theta \\approx 37^\\circ$ upstream from the perpendicular. The across-river speed is $v_\\perp = \\sqrt{5^2 - 3^2} = 4\\text{ km h}^{-1}$, so crossing time $= \\frac{1\\text{ km}}{4\\text{ km h}^{-1}} = 0.25\\text{ h} = 15\\text{ minutes}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

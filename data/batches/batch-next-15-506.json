@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-math-int-506-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Evaluate the definite integral $I = \\int_0^{\\pi} \\frac{x\\sin x}{1 + \\cos^2 x}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi^2}{4}$",
+      "$\\frac{\\pi^2}{2}$",
+      "$\\pi^2$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ to eliminate $x$, then substitute $t = \\cos x$.",
+    "explanation": "Using $\\int_0^\\pi f(x)\\,dx = \\int_0^\\pi f(\\pi - x)\\,dx$, we get $I = \\int_0^\\pi \\frac{(\\pi - x)\\sin x}{1 + \\cos^2 x}\\,dx$. Adding both forms gives $2I = \\pi \\int_0^\\pi \\frac{\\sin x}{1 + \\cos^2 x}\\,dx$. Substituting $t = \\cos x$ ($dt = -\\sin x\\,dx$) yields $2I = \\pi \\int_{-1}^1 \\frac{dt}{1 + t^2} = 2\\pi \\left[\\tan^{-1} t\\right]_0^1 = 2\\pi \\left(\\frac{\\pi}{4}\\right) = \\frac{\\pi^2}{2}$, so $I = \\frac{\\pi^2}{4}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-itf-506-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): $\\tan^{-1}\\left(\\frac{1}{2}\\right) + \\tan^{-1}\\left(\\frac{1}{3}\\right) = \\frac{\\pi}{4}$.\nReason (R): For $x > 0$ and $y > 0$ with $xy < 1$, $\\tan^{-1} x + \\tan^{-1} y = \\tan^{-1}\\left(\\frac{x + y}{1 - xy}\\right)$.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Check $xy = \\frac{1}{2} \\cdot \\frac{1}{3} = \\frac{1}{6} < 1$ and evaluate $\\frac{1/2 + 1/3}{1 - 1/6}$.",
+    "explanation": "Since $xy = \\frac{1}{6} < 1$, applying the identity in Reason (R) gives $\\tan^{-1}\\left(\\frac{1/2 + 1/3}{1 - 1/6}\\right) = \\tan^{-1}\\left(\\frac{5/6}{5/6}\\right) = \\tan^{-1}(1) = \\frac{\\pi}{4}$. Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-lpp-506-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Maximise the objective function $Z = 3x + 4y$ subject to the constraints $x + y \\le 4$, $2x + y \\le 6$, $x \\ge 0$, and $y \\ge 0$. What are the corner points of the feasible region and the maximum value of $Z$?",
+    "options": [
+      "Corner points $(0,0), (3,0), (2,2), (0,4)$; $Z_{\\max} = 16$ at $(0,4)$",
+      "Corner points $(0,0), (4,0), (2,2), (0,6)$; $Z_{\\max} = 24$ at $(0,6)$",
+      "Corner points $(0,0), (3,0), (2,2), (0,4)$; $Z_{\\max} = 14$ at $(2,2)$",
+      "Corner points $(0,0), (3,0), (0,4)$; $Z_{\\max} = 16$ at $(0,4)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the intersection of $x + y = 4$ and $2x + y = 6$, list all four vertices of the feasible quadrilateral, and evaluate $Z = 3x + 4y$ at each.",
+    "explanation": "Solving $x + y = 4$ and $2x + y = 6$ gives $(2, 2)$. The feasible region has corner points $(0, 0)$, $(3, 0)$, $(2, 2)$, and $(0, 4)$. Evaluating $Z = 3x + 4y$ gives $0, 9, 14,$ and $16$, respectively, so $Z_{\\max} = 16$ occurs at $(0, 4)$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-mat-506-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Matrix Type) with List II (Defining Condition):\nList I:\nA. Symmetric matrix $A$\nB. Skew-symmetric matrix $A$\nC. Orthogonal matrix $A$\nD. Invertible square matrix $A$\nList II:\n1. $A^T = -A$ (with all main diagonal elements equal to $0$)\n2. $AB = BA = I$ for a unique matrix $B = A^{-1}$\n3. $A^T = A$\n4. $A A^T = A^T A = I$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish $A^T = A$ (symmetric), $A^T = -A$ (skew-symmetric), and $A^T = A^{-1}$ (orthogonal).",
+    "explanation": "A symmetric matrix satisfies $A^T = A$ (A-3); a skew-symmetric matrix satisfies $A^T = -A$ (B-1); an orthogonal matrix satisfies $AA^T = A^T A = I$ (C-4); and an invertible matrix has a unique inverse $B$ such that $AB = BA = I$ (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-prob-506-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A probability tree diagram models two independent events $A$ and $B$ with $P(A) = 0.3$ and $P(B) = 0.6$. Tracing the branches of the tree, what is $P(A \\cup B)$ (the probability that at least one of $A$ or $B$ occurs)?",
+    "options": [
+      "$0.72$",
+      "$0.90$",
+      "$0.18$",
+      "$0.42$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $P(A \\cup B) = 1 - P(A')P(B')$ or $P(A) + P(B) - P(A)P(B)$.",
+    "explanation": "Since $A$ and $B$ are independent, $P(A' \\cap B') = (1 - 0.3)(1 - 0.6) = 0.7 \\times 0.4 = 0.28$. Thus $P(A \\cup B) = 1 - 0.28 = 0.72$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-rf-506-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Relation $R$) with List II (Properties Satisfied):\nList I:\nA. $R = \\{(a, b) \\in \\mathbb{Z} \\times \\mathbb{Z} : a - b\\text{ is divisible by }5\\}$\nB. $R = \\{(a, b) \\in \\mathbb{R} \\times \\mathbb{R} : a \\le b\\}$\nC. $R = \\{(a, b) \\in \\mathbb{R} \\times \\mathbb{R} : a < b\\}$\nD. $R = \\{(1, 2), (2, 1)\\}$ on $A = \\{1, 2, 3\\}$\nList II:\n1. Reflexive and transitive, but not symmetric\n2. Symmetric only (neither reflexive nor transitive)\n3. Equivalence relation (reflexive, symmetric, and transitive)\n4. Transitive only (neither reflexive nor symmetric)",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Congruence modulo $5$ is an equivalence relation; $\\le$ is reflexive and transitive; $<$ is strictly transitive.",
+    "explanation": "Divisibility of $a - b$ by $5$ is an equivalence relation (A-3); $a \\le b$ is reflexive and transitive but not symmetric (B-1); $a < b$ is transitive only (C-4); and $\\{(1, 2), (2, 1)\\}$ is symmetric only (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-3d-506-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What is the acute angle $\\theta$ between the two lines $\\frac{x - 2}{2} = \\frac{y - 1}{5} = \\frac{z + 3}{-3}$ and $\\frac{x + 2}{-1} = \\frac{y - 4}{8} = \\frac{z - 5}{4}$?",
+    "options": [
+      "$\\cos^{-1}\\left(\\frac{26}{9\\sqrt{38}}\\right)$",
+      "$\\cos^{-1}\\left(\\frac{26}{9\\sqrt{30}}\\right)$",
+      "$\\cos^{-1}\\left(\\frac{13}{9\\sqrt{38}}\\right)$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\cos\\theta = \\frac{|\\vec{b}_1 \\cdot \\vec{b}_2|}{|\\vec{b}_1||\\vec{b}_2|}$ with direction ratios $(2, 5, -3)$ and $(-1, 8, 4)$.",
+    "explanation": "Here $\\vec{b}_1 = 2\\hat{i} + 5\\hat{j} - 3\\hat{k}$ and $\\vec{b}_2 = -\\hat{i} + 8\\hat{j} + 4\\hat{k}$. Their dot product is $2(-1) + 5(8) + (-3)(4) = 26$, $|\\vec{b}_1| = \\sqrt{4 + 25 + 9} = \\sqrt{38}$, and $|\\vec{b}_2| = \\sqrt{1 + 64 + 16} = 9$. Hence, $\\theta = \\cos^{-1}\\left(\\frac{26}{9\\sqrt{38}}\\right)$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-vec-506-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The scalar projection of the vector $\\vec{a} = \\hat{i} + 3\\hat{j} + 7\\hat{k}$ on the vector $\\vec{b} = 7\\hat{i} - \\hat{j} + 8\\hat{k}$ is $\\frac{60}{\\sqrt{114}}$.\nReason (R): The scalar projection of $\\vec{a}$ on $\\vec{b}$ is given by $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\vec{a} \\cdot \\vec{b} = 7 - 3 + 56$ and $|\\vec{b}| = \\sqrt{49 + 1 + 64}$.",
+    "explanation": "Using $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$, we get $\\vec{a} \\cdot \\vec{b} = 1(7) + 3(-1) + 7(8) = 60$ and $|\\vec{b}| = \\sqrt{49 + 1 + 64} = \\sqrt{114}$, giving $\\frac{60}{\\sqrt{114}}$. Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ac-506-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A series $LCR$ circuit with $R = 30\\text{ }\\Omega$, $X_L = 80\\text{ }\\Omega$, and $X_C = 40\\text{ }\\Omega$ is connected to an AC source of $V_{\\text{rms}} = 250\\text{ V}$. What are the total impedance $Z$ of the circuit and the average power $P$ dissipated?",
+    "options": [
+      "$Z = 50\\text{ }\\Omega$ and $P = 750\\text{ W}$",
+      "$Z = 50\\text{ }\\Omega$ and $P = 1250\\text{ W}$",
+      "$Z = 70\\text{ }\\Omega$ and $P = 535.7\\text{ W}$",
+      "$Z = 30\\text{ }\\Omega$ and $P = 1250\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, then $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{Z}$, and $P = I_{\\text{rms}}^2 R$.",
+    "explanation": "Impedance $Z = \\sqrt{30^2 + (80 - 40)^2} = \\sqrt{900 + 1600} = 50\\text{ }\\Omega$. Current $I_{\\text{rms}} = \\frac{250}{50} = 5\\text{ A}$, so average power dissipated is $P = I_{\\text{rms}}^2 R = 5^2 \\times 30 = 750\\text{ W}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-at-506-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding Bohr's model of the hydrogen atom:\nStatement I: The radius of the $n\\text{th}$ stationary orbit scales as $r_n \\propto n^2$, and the speed of the electron in the $n\\text{th}$ orbit scales as $v_n \\propto \\frac{1}{n}$.\nStatement II: Consequently, the orbital time period $T_n = \\frac{2\\pi r_n}{v_n}$ of the electron in the $n\\text{th}$ orbit is proportional to $n^3$.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $r_n \\propto n^2$ and $v_n \\propto n^{-1}$ into $T_n = \\frac{2\\pi r_n}{v_n}$.",
+    "explanation": "In Bohr's model, $r_n \\propto n^2$ and $v_n \\propto \\frac{1}{n}$ (Statement I). Therefore, $T_n = \\frac{2\\pi r_n}{v_n} \\propto \\frac{n^2}{1/n} = n^3$ (Statement II). Both statements are correct.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ce-506-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two cells of emfs $\\mathcal{E}_1 = 6\\text{ V}$, $\\mathcal{E}_2 = 4\\text{ V}$ and internal resistances $r_1 = 2\\text{ }\\Omega$, $r_2 = 2\\text{ }\\Omega$ are connected in parallel with their positive terminals joined together and negative terminals joined together. What are the equivalent emf $\\mathcal{E}_{\\text{eq}}$ and equivalent internal resistance $r_{\\text{eq}}$ of this parallel combination?",
+    "options": [
+      "$\\mathcal{E}_{\\text{eq}} = 5\\text{ V}$ and $r_{\\text{eq}} = 1\\text{ }\\Omega$",
+      "$\\mathcal{E}_{\\text{eq}} = 10\\text{ V}$ and $r_{\\text{eq}} = 4\\text{ }\\Omega$",
+      "$\\mathcal{E}_{\\text{eq}} = 5\\text{ V}$ and $r_{\\text{eq}} = 4\\text{ }\\Omega$",
+      "$\\mathcal{E}_{\\text{eq}} = 2\\text{ V}$ and $r_{\\text{eq}} = 1\\text{ }\\Omega$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $r_{\\text{eq}} = \\frac{r_1 r_2}{r_1 + r_2}$ and $\\mathcal{E}_{\\text{eq}} = \\frac{\\mathcal{E}_1 r_2 + \\mathcal{E}_2 r_1}{r_1 + r_2}$.",
+    "explanation": "For parallel cells, $r_{\\text{eq}} = \\frac{2 \\times 2}{2 + 2} = 1\\text{ }\\Omega$ and $\\mathcal{E}_{\\text{eq}} = \\frac{6(2) + 4(2)}{2 + 2} = \\frac{20}{4} = 5\\text{ V}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-dnrm-506-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In photoelectric emission, increasing the intensity of incident monochromatic light (with $\\nu > \\nu_0$) increases the saturation photocurrent proportionally without altering the stopping potential $V_0$.\nReason (R): Higher intensity at a fixed frequency increases the number of incident photons per second (ejecting more photoelectrons per second), while the energy $h\\nu$ of each photon—and hence $K_{\\max} = h\\nu - \\phi_0 = eV_0$—remains unchanged.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "In the photon picture, intensity controls photon flux, whereas frequency controls single-photon energy.",
+    "explanation": "Each absorbed photon of frequency $\\nu > \\nu_0$ can eject one electron with maximum kinetic energy $h\\nu - \\phi_0$. Increasing intensity raises the photon arrival rate (increasing saturation current) without changing $h\\nu$ (keeping $V_0$ constant). Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ecf-506-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "An electric dipole consists of charges $\\pm 2\\text{ }\\mu\\text{C}$ separated by $4\\text{ mm}$, placed in a uniform electric field $E = 5 \\times 10^4\\text{ N C}^{-1}$ at an angle $\\theta = 30^\\circ$ to the field. What are the magnitude of its dipole moment $p$ and the torque $\\tau$ acting on it?",
+    "options": [
+      "$p = 8 \\times 10^{-9}\\text{ C m}$ and $\\tau = 2.0 \\times 10^{-4}\\text{ N m}$",
+      "$p = 8 \\times 10^{-6}\\text{ C m}$ and $\\tau = 2.0 \\times 10^{-1}\\text{ N m}$",
+      "$p = 8 \\times 10^{-9}\\text{ C m}$ and $\\tau = 4.0 \\times 10^{-4}\\text{ N m}$",
+      "$p = 4 \\times 10^{-9}\\text{ C m}$ and $\\tau = 1.0 \\times 10^{-4}\\text{ N m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $p = q \\cdot 2a$ (in metres) and $\\tau = pE\\sin\\theta$.",
+    "explanation": "The dipole moment is $p = (2 \\times 10^{-6}\\text{ C})(4 \\times 10^{-3}\\text{ m}) = 8 \\times 10^{-9}\\text{ C m}$. The torque magnitude is $\\tau = pE\\sin 30^\\circ = (8 \\times 10^{-9})(5 \\times 10^4)(0.5) = 2.0 \\times 10^{-4}\\text{ N m}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emi-506-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two concentric, coplanar circular coils have radii $r = 2\\text{ cm}$ and $R = 20\\text{ cm}$ ($r \\ll R$) in air. What is the mutual inductance $M$ of this pair of coils? (Take $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$).",
+    "options": [
+      "$4\\pi^2 \\times 10^{-10}\\text{ H}$",
+      "$2\\pi^2 \\times 10^{-10}\\text{ H}$",
+      "$4\\pi^2 \\times 10^{-8}\\text{ H}$",
+      "$8\\pi^2 \\times 10^{-10}\\text{ H}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $M = \\frac{\\mu_0 \\pi r^2}{2R}$ by assuming a uniform field $B_2 = \\frac{\\mu_0 I_2}{2R}$ across the small inner coil.",
+    "explanation": "Passing current $I_2$ through the outer coil produces magnetic field $B_2 = \\frac{\\mu_0 I_2}{2R}$ at the centre, giving flux $\\Phi_1 = B_2 (\\pi r^2)$ through the inner coil. Thus, $M = \\frac{\\mu_0 \\pi r^2}{2R} = \\frac{4\\pi \\times 10^{-7} \\times \\pi \\times (2 \\times 10^{-2})^2}{2 \\times 0.20} = \\frac{16\\pi^2 \\times 10^{-11}}{0.4} = 4\\pi^2 \\times 10^{-10}\\text{ H}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emw-506-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: Displacement current $i_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$ exists in the space between the plates of a charging parallel-plate capacitor due to the time-varying electric flux.\nStatement II: During the charging of a parallel-plate capacitor, the conduction current $i_c$ in the connecting wires is non-zero while the displacement current $i_d$ between the plates is zero.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Ampere-Maxwell's law and the continuity of $i_c + i_d$ across the capacitor gap.",
+    "explanation": "Statement I is correct: changing electric flux between the plates generates displacement current $i_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$. Statement II is incorrect because during charging, $i_d$ between the plates equals $i_c$ in the wires at every instant ($i_d = i_c$).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]

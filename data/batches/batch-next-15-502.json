@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-math-cs-502-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What are the eccentricity $e$ and the length of the latus rectum of the ellipse $9x^2 + 25y^2 = 225$?",
+    "options": [
+      "$e = \\frac{4}{5}$ and latus rectum $= \\frac{18}{5}$",
+      "$e = \\frac{3}{5}$ and latus rectum $= \\frac{18}{5}$",
+      "$e = \\frac{4}{5}$ and latus rectum $= \\frac{50}{3}$",
+      "$e = \\frac{4}{3}$ and latus rectum $= \\frac{9}{5}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite in standard form $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, then compute $c = \\sqrt{a^2 - b^2}$, $e = \\frac{c}{a}$, and $\\text{LR} = \\frac{2b^2}{a}$.",
+    "explanation": "Dividing $9x^2 + 25y^2 = 225$ by $225$ gives $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, so $a = 5$ and $b = 3$. Here $c = \\sqrt{25 - 9} = 4$, giving eccentricity $e = \\frac{4}{5}$ and latus rectum $= \\frac{2b^2}{a} = \\frac{2 \\times 9}{5} = \\frac{18}{5}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-3d-502-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Three points in 3D space have coordinates $A(0, 7, -10)$, $B(1, 6, -6)$, and $C(4, 9, -6)$. Using the 3D distance formula, what are the side lengths $AB$, $BC$, and $AC$, and what type of triangle is $\\triangle ABC$?",
+    "options": [
+      "$AB = 3\\sqrt{2},\\; BC = 3\\sqrt{2},\\; AC = 6$; $\\triangle ABC$ is right-angled isosceles at $B$",
+      "$AB = 3\\sqrt{2},\\; BC = 3\\sqrt{2},\\; AC = 6$; $\\triangle ABC$ is equilateral",
+      "$AB = 3,\\; BC = 3,\\; AC = 6$; the points are collinear",
+      "$AB = \\sqrt{14},\\; BC = \\sqrt{18},\\; AC = 6$; $\\triangle ABC$ is scalene"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $AB^2, BC^2, AC^2$ and check whether $AB^2 + BC^2 = AC^2$ in addition to $AB = BC$.",
+    "explanation": "Computing distances: $AB = \\sqrt{1^2 + (-1)^2 + 4^2} = \\sqrt{18} = 3\\sqrt{2}$; $BC = \\sqrt{3^2 + 3^2 + 0^2} = \\sqrt{18} = 3\\sqrt{2}$; and $AC = \\sqrt{4^2 + 2^2 + 4^2} = \\sqrt{36} = 6$. Since $AB = BC$ and $AB^2 + BC^2 = 18 + 18 = 36 = AC^2$, $\\triangle ABC$ is right-angled isosceles at $B$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ld-502-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List I (Function $f(x)$) with List II (Derivative $f'(x)$):\nList I:\nA. $f(x) = \\sin x \\cos x$\nB. $f(x) = \\frac{x}{1 + \\tan x}$\nC. $f(x) = x^3 \\sin x$\nD. $f(x) = \\sec x$\nList II:\n1. $\\frac{1 + \\tan x - x\\sec^2 x}{(1 + \\tan x)^2}$\n2. $\\sec x \\tan x$\n3. $\\cos 2x$\n4. $3x^2 \\sin x + x^3 \\cos x$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Use product rule for A and C, and quotient rule for B.",
+    "explanation": "Differentiating $\\sin x \\cos x = \\frac{1}{2}\\sin 2x$ gives $\\cos 2x$ (A-3); quotient rule on $\\frac{x}{1+\\tan x}$ gives $\\frac{1+\\tan x - x\\sec^2 x}{(1+\\tan x)^2}$ (B-1); product rule on $x^3\\sin x$ gives $3x^2\\sin x + x^3\\cos x$ (C-4); and $\\frac{d}{dx}(\\sec x) = \\sec x \\tan x$ (D-2).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-li-502-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On a real number line diagram, the solution set of the linear inequality $3(2 - x) \\ge 2(1 - x)$ is represented with a shaded ray. Which representation is correct?",
+    "options": [
+      "Closed dot at $x = 4$, shaded leftward toward $-\\infty$, representing $(-\\infty, 4]$",
+      "Open circle at $x = 4$, shaded leftward toward $-\\infty$, representing $(-\\infty, 4)$",
+      "Closed dot at $x = 4$, shaded rightward toward $+\\infty$, representing $[4, \\infty)$",
+      "Closed dot at $x = -4$, shaded leftward toward $-\\infty$, representing $(-\\infty, -4]$"
+    ],
+    "correctIndex": 0,
+    "hint": "Expand both sides: $6 - 3x \\ge 2 - 2x$, and solve for $x$.",
+    "explanation": "Expanding gives $6 - 3x \\ge 2 - 2x \\implies 4 \\ge x$, i.e., $x \\le 4$. Because the inequality is non-strict ($\\le$), $x = 4$ is included (closed dot) and all values less than $4$ (to the left) are shaded: $(-\\infty, 4]$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-pc-502-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Counting Expression / Problem) with List II (Exact Value):\nList I:\nA. Distinct permutations of the letters of the word `APPLE`\nB. Value of $^8P_2$\nC. Value of $^{10}C_3$\nD. Number of ways $4$ students can sit in a row of $4$ chairs\nList II:\n1. $56$\n2. $24$\n3. $60$\n4. $120$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $5!$ by $2!$ for the two `P`s in `APPLE`, and compute $^8P_2 = 8 \\times 7$.",
+    "explanation": "Permutations of `APPLE` $= \\frac{5!}{2!} = 60$ (A-3); $^8P_2 = 8 \\times 7 = 56$ (B-1); $^{10}C_3 = \\frac{10 \\times 9 \\times 8}{6} = 120$ (C-4); and $4! = 24$ (D-2).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-prob-502-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Three fair coins are tossed simultaneously once. What is the probability of obtaining at least $2$ heads?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{7}{8}$"
+    ],
+    "correctIndex": 0,
+    "hint": "List the $8$ outcomes and count those with $2$ or $3$ heads.",
+    "explanation": "Out of $2^3 = 8$ equally likely outcomes, those with at least $2$ heads are $\\{\\text{HHT}, \\text{HTH}, \\text{THH}, \\text{HHH}\\}$ ($4$ outcomes). Thus, $P(\\text{at least } 2\\text{ heads}) = \\frac{4}{8} = \\frac{1}{2}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-rf-502-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The domain of the real function $f(x) = \\sqrt{9 - x^2}$ is $[-3, 3]$, and its range is $[0, 3]$.\nReason (R): For $\\sqrt{9 - x^2}$ to be real-valued, $9 - x^2 \\ge 0$ (which gives $-3 \\le x \\le 3$), and the non-negative square root varies from $0$ (at $x = \\pm 3$) to $3$ (at $x = 0$).\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Check the minimum and maximum values of $\\sqrt{9 - x^2}$ for $x \\in [-3, 3]$.",
+    "explanation": "Since $9 - x^2 \\ge 0 \\iff x \\in [-3, 3]$, the domain is $[-3, 3]$. As $x^2$ ranges from $0$ to $9$, $\\sqrt{9 - x^2}$ ranges from $0$ to $3$. Both A and R are true, and R explains A.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ss-502-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A person mails a letter to $4$ friends, asking each recipient to mail copies to $4$ new people (so Round 1 sends $4$ letters, Round 2 sends $16$ letters, Round 3 sends $64$ letters, and so on, with no duplicates). If the chain runs through $6$ rounds (Rounds 1 to 6) and postage costs ₹$5$ per letter, what are the total number of letters mailed and the total postage cost?",
+    "options": [
+      "$5460$ letters and ₹$27{,}300$ postage",
+      "$4096$ letters and ₹$20{,}480$ postage",
+      "$5460$ letters and ₹$5{,}460$ postage",
+      "$1365$ letters and ₹$6{,}825$ postage"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum the geometric progression $4 + 4^2 + \\dots + 4^6$ using $S_n = \\frac{a(r^n - 1)}{r - 1}$, then multiply by ₹$5$.",
+    "explanation": "This forms a G.P. with $a = 4$, $r = 4$, and $n = 6$. Total letters $= \\frac{4(4^6 - 1)}{4 - 1} = \\frac{4(4096 - 1)}{3} = 4 \\times 1365 = 5460$. At ₹$5$ per letter, total postage $= 5460 \\times 5 = ₹27{,}300$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sets-502-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Two finite sets $A$ and $B$ have $m$ and $k$ elements, respectively. If the total number of subsets of $A$ is $56$ more than the total number of subsets of $B$, what are the values of $m$ and $k$?",
+    "options": [
+      "$m = 6$ and $k = 3$",
+      "$m = 7$ and $k = 4$",
+      "$m = 5$ and $k = 2$",
+      "$m = 6$ and $k = 2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Factor $2^m - 2^k = 56$ as $2^k(2^{m-k} - 1) = 8 \\times 7$.",
+    "explanation": "We have $2^m - 2^k = 56 \\implies 2^k(2^{m-k} - 1) = 2^3 \\times 7$. Equating the even and odd factors gives $k = 3$ and $2^{m-3} - 1 = 7 \\implies 2^{m-3} = 8 = 2^3 \\implies m = 6$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-stat-502-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A dot-plot diagram displays $5$ test scores: $4, 7, 8, 9, 12$. What are the arithmetic mean $\\bar{x}$ and the mean deviation about the mean $\\text{MD}(\\bar{x})$?",
+    "options": [
+      "$\\bar{x} = 8$ and $\\text{MD}(\\bar{x}) = 2$",
+      "$\\bar{x} = 8$ and $\\text{MD}(\\bar{x}) = 2.5$",
+      "$\\bar{x} = 8$ and $\\text{MD}(\\bar{x}) = 4$",
+      "$\\bar{x} = 9$ and $\\text{MD}(\\bar{x}) = 2$"
+    ],
+    "correctIndex": 0,
+    "hint": "First compute $\\bar{x}$, then average the absolute deviations $|x_i - \\bar{x}|$.",
+    "explanation": "The mean is $\\bar{x} = \\frac{4 + 7 + 8 + 9 + 12}{5} = \\frac{40}{5} = 8$. The absolute deviations are $|4-8|=4, |7-8|=1, |8-8|=0, |9-8|=1, |12-8|=4$, summing to $10$. Thus $\\text{MD}(\\bar{x}) = \\frac{10}{5} = 2$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sl-502-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What is the equation of the straight line passing through $(-3, 5)$ and perpendicular to the line joining $(2, 5)$ and $(-3, 6)$?",
+    "options": [
+      "$5x - y + 20 = 0$",
+      "$5x + y + 10 = 0$",
+      "$x + 5y - 22 = 0$",
+      "$5x - y - 20 = 0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $m_1 = \\frac{6 - 5}{-3 - 2} = -\\frac{1}{5}$, take the negative reciprocal $m_2 = 5$, and use point-slope form.",
+    "explanation": "The slope of the line through $(2, 5)$ and $(-3, 6)$ is $m_1 = \\frac{6 - 5}{-3 - 2} = -\\frac{1}{5}$, so the perpendicular line has slope $m_2 = 5$. Using $y - 5 = 5(x + 3)$ gives $5x - y + 20 = 0$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-tf-502-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: The radian measure corresponding to $240^\\circ$ is $\\frac{4\\pi}{3}\\text{ radians}$.\nStatement II: In a circle of radius $r = 10\\text{ cm}$, an arc of length $l = 15\\text{ cm}$ subtends a central angle of $\\theta = 1.5\\text{ radians}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply degrees by $\\frac{\\pi}{180^\\circ}$, and use $\\theta = \\frac{l}{r}$ in radians.",
+    "explanation": "Converting $240^\\circ$ to radians gives $240 \\times \\frac{\\pi}{180} = \\frac{4\\pi}{3}\\text{ rad}$ (Statement I is correct). Using $\\theta = \\frac{l}{r} = \\frac{15}{10} = 1.5\\text{ rad}$ confirms Statement II. Both statements are correct.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-grav-502-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A satellite orbits just above the Earth's surface with orbital speed $v_0 = \\sqrt{gR} \\approx 7.92\\text{ km s}^{-1}$. What is the escape speed $v_e$ from the Earth's surface, and by what percentage must the satellite's speed be increased to escape Earth's gravity?",
+    "options": [
+      "$v_e \\approx 11.2\\text{ km s}^{-1}$, requiring a $41.4\\%$ increase in speed",
+      "$v_e \\approx 15.8\\text{ km s}^{-1}$, requiring a $100\\%$ increase in speed",
+      "$v_e \\approx 11.2\\text{ km s}^{-1}$, requiring a $29.3\\%$ increase in speed",
+      "$v_e \\approx 9.8\\text{ km s}^{-1}$, requiring a $23.7\\%$ increase in speed"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $v_e = \\sqrt{2}\\,v_0$ and compute $(\\sqrt{2} - 1) \\times 100\\%$.",
+    "explanation": "Escape speed is $v_e = \\sqrt{2gR} = \\sqrt{2}\\,v_0 \\approx 1.414 \\times 7.92 \\approx 11.2\\text{ km s}^{-1}$. The required fractional increase in speed is $\\frac{v_e - v_0}{v_0} = \\sqrt{2} - 1 \\approx 0.414 = 41.4\\%$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-kt-502-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On a $P$-$V$ indicator diagram for $1\\text{ mol}$ of an ideal gas, three isothermal curves are plotted at temperatures $T_1$, $T_2$, and $T_3$, with curve $T_3$ lying farthest from the origin and curve $T_1$ lying closest to the origin. Which temperature ordering is correct, and how does the molecular rms speed $v_{\\text{rms}}$ compare across the isotherms?",
+    "options": [
+      "$T_3 > T_2 > T_1$, and $v_{\\text{rms}}$ is highest on isotherm $T_3$",
+      "$T_1 > T_2 > T_3$, and $v_{\\text{rms}}$ is highest on isotherm $T_1$",
+      "$T_3 > T_2 > T_1$, and $v_{\\text{rms}}$ is identical on all three isotherms",
+      "$T_1 = T_2 = T_3$, because $PV$ is constant for all ideal gases"
+    ],
+    "correctIndex": 0,
+    "hint": "At a fixed volume $V$, $P = \\frac{RT}{V} \\propto T$, and $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$.",
+    "explanation": "For a given volume $V$, a higher curve has greater pressure $P$, and by $PV = RT$ a higher temperature, so $T_3 > T_2 > T_1$. Since $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}} \\propto \\sqrt{T}$, the rms speed is greatest on isotherm $T_3$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-lom-502-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A bullet of mass $0.04\\text{ kg}$ moving with a speed of $90\\text{ m s}^{-1}$ enters a heavy wooden block and comes to rest after penetrating $60\\text{ cm}$. Assuming uniform retardation, what is the average resistive force exerted by the block on the bullet?",
+    "options": [
+      "$270\\text{ N}$",
+      "$135\\text{ N}$",
+      "$540\\text{ N}$",
+      "$180\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $60\\text{ cm}$ to $0.60\\text{ m}$, find retardation using $v^2 = u^2 + 2as$, and multiply by $m = 0.04\\text{ kg}$.",
+    "explanation": "From $0 = 90^2 + 2a(0.60)$, the retardation magnitude is $|a| = \\frac{8100}{1.2} = 6750\\text{ m s}^{-2}$. Thus the average resistive force is $F = m|a| = 0.04 \\times 6750 = 270\\text{ N}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  }
+]

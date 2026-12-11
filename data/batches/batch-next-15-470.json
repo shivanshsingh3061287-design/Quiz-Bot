@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-chem-honc-470-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "An aromatic primary amine of molar mass $107\\text{ g mol}^{-1}$ is treated with excess acetic anhydride in pyridine to yield its monoacetylated amide derivative. What is the molar mass of the acetylated product, and how many moles of acetic acid are released per mole of amine?",
+    "options": [
+      "$149\\text{ g mol}^{-1}$ and $1\\text{ mol}$ of acetic acid",
+      "$150\\text{ g mol}^{-1}$ and $1\\text{ mol}$ of acetic acid",
+      "$149\\text{ g mol}^{-1}$ and $2\\text{ mol}$ of acetic acid",
+      "$191\\text{ g mol}^{-1}$ and $1\\text{ mol}$ of acetic acid"
+    ],
+    "correctIndex": 0,
+    "hint": "Monoacetylation replaces one $-\\text{H}$ ($1\\text{ g mol}^{-1}$) with an acetyl group $-\\text{COCH}_3$ ($43\\text{ g mol}^{-1}$).",
+    "explanation": "In monoacetylation, $\\text{R}-\\text{NH}_2 + (\\text{CH}_3\\text{CO})_2\\text{O} \\rightarrow \\text{R}-\\text{NHCOCH}_3 + \\text{CH}_3\\text{COOH}$. Replacing one hydrogen ($1\\text{ g mol}^{-1}$) with $-\\text{COCH}_3$ ($43\\text{ g mol}^{-1}$) adds $42\\text{ g mol}^{-1}$ to the molar mass: $107 + 42 = 149\\text{ g mol}^{-1}$, while $1\\text{ mol}$ of acetic acid is formed.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ocph-470-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "When $2$-methylpropene ($(\\text{CH}_3)_2\\text{C}=\\text{CH}_2$) reacts with $\\text{HBr}$ in the absence of peroxides, what are the major product formed and the key reactive intermediate responsible for this regioselectivity?",
+    "options": [
+      "$2$-bromo-$2$-methylpropane via a $3^\\circ$ carbocation intermediate",
+      "$1$-bromo-$2$-methylpropane via a $1^\\circ$ carbocation intermediate",
+      "$2$-bromo-$2$-methylpropane via a $3^\\circ$ free-radical intermediate",
+      "$1$-bromo-$2$-methylpropane via a bromonium ion intermediate"
+    ],
+    "correctIndex": 0,
+    "hint": "Without peroxides, $\\text{HBr}$ adds by an ionic Markovnikov mechanism favouring the most stable carbocation.",
+    "explanation": "In the absence of peroxides, protonation of $2$-methylpropene yields the highly stable $3^\\circ$ tert-butyl carbocation ($(\\text{CH}_3)_3\\text{C}^+$), which is trapped by $\\text{Br}^-$ to give $2$-bromo-$2$-methylpropane as the major Markovnikov product.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ppdf-470-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Trisilylamine, $\\text{N}(\\text{SiH}_3)_3$, adopts a trigonal planar geometry around nitrogen, whereas trimethylamine, $\\text{N}(\\text{CH}_3)_3$, is trigonal pyramidal. What accounts for this structural difference?",
+    "options": [
+      "The nitrogen lone pair in $\\text{N}(\\text{SiH}_3)_3$ delocalizes into vacant $3d$ orbitals of silicon ($p\\pi\\text{--}d\\pi$ back-bonding), making nitrogen $sp^2$ hybridized",
+      "Silicon is more electronegative than carbon, pulling the nitrogen lone pair into an $s$ orbital",
+      "Trimethylamine exhibits stronger $p\\pi\\text{--}d\\pi$ back-bonding than trisilylamine",
+      "Trisilylamine has an extra lone pair on silicon that forces a planar shape"
+    ],
+    "correctIndex": 0,
+    "hint": "Check which central substituent atom ($\\text{Si}$ vs. $\\text{C}$) possesses vacant low-lying $3d$ orbitals.",
+    "explanation": "In $\\text{N}(\\text{SiH}_3)_3$, nitrogen's lone pair participates in $p\\pi\\text{--}d\\pi$ back-bonding with the vacant $3d$ orbitals of silicon, giving nitrogen $sp^2$ hybridization and a planar geometry. Carbon lacks vacant $d$ orbitals in $\\text{N}(\\text{CH}_3)_3$, so nitrogen stays $sp^3$ pyramidal.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-rre-470-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case Study: At $298\\text{ K}$, the limiting molar conductivities ($\\Lambda^\\circ_m$) of $\\text{NaCl}$, $\\text{HCl}$, and $\\text{CH}_3\\text{COONa}$ in water are $126.4$, $425.9$, and $91.0\\text{ S cm}^2\\text{ mol}^{-1}$, respectively. Using Kohlrausch's law of independent migration of ions, what is $\\Lambda^\\circ_m$ for acetic acid ($\\text{CH}_3\\text{COOH}$)?",
+    "options": [
+      "$390.5\\text{ S cm}^2\\text{ mol}^{-1}$",
+      "$643.3\\text{ S cm}^2\\text{ mol}^{-1}$",
+      "$461.3\\text{ S cm}^2\\text{ mol}^{-1}$",
+      "$208.5\\text{ S cm}^2\\text{ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Combine $\\Lambda^\\circ_m(\\text{CH}_3\\text{COONa}) + \\Lambda^\\circ_m(\\text{HCl}) - \\Lambda^\\circ_m(\\text{NaCl})$.",
+    "explanation": "By Kohlrausch's law, $\\Lambda^\\circ_m(\\text{CH}_3\\text{COOH}) = \\Lambda^\\circ_m(\\text{CH}_3\\text{COONa}) + \\Lambda^\\circ_m(\\text{HCl}) - \\Lambda^\\circ_m(\\text{NaCl}) = 91.0 + 425.9 - 126.4 = 390.5\\text{ S cm}^2\\text{ mol}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-se-470-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "The solubility product constant ($K_{sp}$) of $\\text{Ag}_2\\text{CrO}_4$ in pure water at $298\\text{ K}$ is $4.0 \\times 10^{-12}$. What are the molar solubility $S$ of $\\text{Ag}_2\\text{CrO}_4$ and the equilibrium concentration $[\\text{Ag}^+]$ in its saturated aqueous solution?",
+    "options": [
+      "$S = 1.0 \\times 10^{-4}\\text{ M}$ and $[\\text{Ag}^+] = 2.0 \\times 10^{-4}\\text{ M}$",
+      "$S = 2.0 \\times 10^{-6}\\text{ M}$ and $[\\text{Ag}^+] = 4.0 \\times 10^{-6}\\text{ M}$",
+      "$S = 1.0 \\times 10^{-4}\\text{ M}$ and $[\\text{Ag}^+] = 1.0 \\times 10^{-4}\\text{ M}$",
+      "$S = 1.0 \\times 10^{-3}\\text{ M}$ and $[\\text{Ag}^+] = 2.0 \\times 10^{-3}\\text{ M}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For $\\text{Ag}_2\\text{CrO}_4 \\rightleftharpoons 2\\text{Ag}^+ + \\text{CrO}_4^{2-}$, write $K_{sp} = (2S)^2(S) = 4S^3$.",
+    "explanation": "From $K_{sp} = 4S^3 = 4.0 \\times 10^{-12}$, we obtain $S^3 = 1.0 \\times 10^{-12} \\implies S = 1.0 \\times 10^{-4}\\text{ mol L}^{-1}$. Since each mole of $\\text{Ag}_2\\text{CrO}_4$ yields $2\\text{ mol}$ of $\\text{Ag}^+$, $[\\text{Ag}^+] = 2S = 2.0 \\times 10^{-4}\\text{ M}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sbcc-470-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "What is the molarity ($M$) of a $20\\%$ (w/w) aqueous solution of $\\text{KI}$ (molar mass $= 166\\text{ g mol}^{-1}$) having a density of $1.245\\text{ g mL}^{-1}$?",
+    "options": [
+      "$1.50\\text{ M}$",
+      "$1.20\\text{ M}$",
+      "$1.80\\text{ M}$",
+      "$2.50\\text{ M}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $M = \\frac{(\\%\\text{ w/w}) \\times \\text{density} \\times 10}{\\text{Molar mass of solute}}$.",
+    "explanation": "In $100\\text{ g}$ of solution, there is $20\\text{ g}$ of $\\text{KI}$ ($\\frac{20}{166}\\text{ mol}$) in a volume of $\\frac{100}{1.245}\\text{ mL} = \\frac{0.100}{1.245}\\text{ L}$. Thus $M = \\frac{20 \\times 1.245}{166 \\times 0.100} = \\frac{249}{166} = 1.50\\text{ mol L}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sa-470-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding Heisenberg's uncertainty principle:\nStatement I: It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of a microscopic particle such as an electron.\nStatement II: The relation $\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$ shows that decreasing position uncertainty ($\\Delta x$) increases the minimum velocity uncertainty ($\\Delta v_x = \\frac{\\Delta p_x}{m}$), ruling out fixed classical orbits for electrons.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the mathematical statement $\\Delta x \\cdot m\\Delta v_x \\ge \\frac{h}{4\\pi}$ and its consequence for Bohr orbits.",
+    "explanation": "Heisenberg's uncertainty principle ($\\Delta x \\cdot \\Delta p_x \\ge \\frac{h}{4\\pi}$) makes exact simultaneous knowledge of position and momentum impossible for quantum particles, replacing definite classical trajectories with probability orbitals. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ce-470-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "In a potentiometer experiment, a primary cell of EMF $E_1 = 1.5\\text{ V}$ gives a null point at a balancing length of $60\\text{ cm}$ on a uniform potentiometer wire. When replaced by another cell of EMF $E_2$ under identical driver-circuit conditions, the null point shifts to $80\\text{ cm}$. What is $E_2$, and why does a potentiometer measure EMF accurately?",
+    "options": [
+      "$2.0\\text{ V}$; at the null point, no current is drawn from the cell being measured",
+      "$2.0\\text{ V}$; the potentiometer has zero internal resistance in its driver battery",
+      "$1.125\\text{ V}$; at the null point, maximum current flows through the galvanometer",
+      "$2.5\\text{ V}$; the potentiometer wire has infinite resistance"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{E_2}{E_1} = \\frac{l_2}{l_1}$ and recall what the galvanometer reading is at balance.",
+    "explanation": "Since potential drop along a uniform wire is proportional to length ($E \\propto l$), $E_2 = 1.5 \\times \\frac{80}{60} = 2.0\\text{ V}$. At the null point, the galvanometer draws zero current from the test cell, so $V = E - Ir = E$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-dnan-470-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding the photoelectric effect:\nStatement I: Above the threshold frequency $\\nu_0$, the stopping potential $V_0$ increases linearly with the frequency $\\nu$ of incident radiation and is independent of light intensity.\nStatement II: From Einstein's photoelectric equation $eV_0 = h\\nu - \\phi_0$, the slope of the $V_0$ versus $\\nu$ graph equals $\\frac{h}{e}$, which is a universal constant independent of the metal used.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $eV_0 = h\\nu - \\phi_0$ as $V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}$.",
+    "explanation": "Plotting $V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}$ gives parallel straight lines for all metals with universal slope $\\frac{h}{e}$, while intensity only affects photocurrent (saturation current), not $V_0$. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emwo-470-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case Study: In Young's double-slit experiment, two slits separated by $d = 0.50\\text{ mm}$ are illuminated with monochromatic light of wavelength $\\lambda = 600\\text{ nm}$, and the interference pattern is observed on a screen $D = 1.5\\text{ m}$ away. What are the fringe width $\\beta$ and the distance of the $3\\text{rd}$ bright fringe from the central maximum?",
+    "options": [
+      "$1.8\\text{ mm}$ and $5.4\\text{ mm}$",
+      "$1.8\\text{ mm}$ and $4.5\\text{ mm}$",
+      "$0.9\\text{ mm}$ and $2.7\\text{ mm}$",
+      "$3.6\\text{ mm}$ and $10.8\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\beta = \\frac{\\lambda D}{d}$ and $y_3 = 3\\beta$.",
+    "explanation": "The fringe width is $\\beta = \\frac{\\lambda D}{d} = \\frac{(600 \\times 10^{-9})(1.5)}{0.50 \\times 10^{-3}} = 1.8 \\times 10^{-3}\\text{ m} = 1.8\\text{ mm}$. The $3\\text{rd}$ bright fringe lies at $y_3 = 3\\beta = 3 \\times 1.8 = 5.4\\text{ mm}$ from the central maximum.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ed-470-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A Zener diode with breakdown voltage $V_Z = 5.0\\text{ V}$ regulates voltage across a load resistor $R_L = 500\\,\\Omega$. It is connected in series with a current-limiting resistor $R_S = 150\\,\\Omega$ to a $12.5\\text{ V}$ DC supply. What are the current through the Zener diode and the power dissipated in it?",
+    "options": [
+      "$40\\text{ mA}$ and $0.20\\text{ W}$",
+      "$50\\text{ mA}$ and $0.25\\text{ W}$",
+      "$10\\text{ mA}$ and $0.05\\text{ W}$",
+      "$40\\text{ mA}$ and $0.30\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $I_S = \\frac{V_{\\text{in}} - V_Z}{R_S}$, subtract $I_L = \\frac{V_Z}{R_L}$ to get $I_Z$, then compute $P_Z = V_Z I_Z$.",
+    "explanation": "The series current is $I_S = \\frac{12.5 - 5.0}{150} = 0.050\\text{ A} = 50\\text{ mA}$, and the load current is $I_L = \\frac{5.0}{500} = 0.010\\text{ A} = 10\\text{ mA}$. Thus $I_Z = 50 - 10 = 40\\text{ mA}$, and power dissipated in the Zener diode is $P_Z = V_Z I_Z = 5.0 \\times 0.040 = 0.20\\text{ W}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-es-470-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Three point charges $+q$, $+q$, and $-2q$ are placed at the three vertices of an equilateral triangle of side length $a$. What is the magnitude of the net electric dipole moment of this charge system?",
+    "options": [
+      "$\\sqrt{3}\\,qa$",
+      "$2\\,qa$",
+      "$qa$",
+      "$\\sqrt{2}\\,qa$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split $-2q$ into two $-q$ charges to form two equal dipoles of magnitude $qa$ inclined at $60^\\circ$ to each other.",
+    "explanation": "Decomposing $-2q$ into $-q$ and $-q$ creates two equal electric dipoles of magnitude $p = qa$ pointing from the $-2q$ vertex toward the two $+q$ vertices at an angle of $60^\\circ$. Their resultant has magnitude $\\sqrt{p^2 + p^2 + 2p^2\\cos 60^\\circ} = \\sqrt{3}\\,qa$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emi-470-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "A rectangular conducting loop of area $0.20\\text{ m}^2$ and resistance $4.0\\,\\Omega$ lies in the $x$-$y$ plane in a spatially uniform magnetic field $\\vec{B}(t) = (5.0 - 2.0t^2)\\hat{k}\\text{ T}$ (with $t$ in seconds). What are the magnitude of the induced EMF and the induced current in the loop at $t = 2.0\\text{ s}$?",
+    "options": [
+      "$1.6\\text{ V}$ and $0.40\\text{ A}$",
+      "$0.8\\text{ V}$ and $0.20\\text{ A}$",
+      "$1.6\\text{ V}$ and $6.40\\text{ A}$",
+      "$3.2\\text{ V}$ and $0.80\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\Phi(t) = B(t)A$, differentiate to get $|\\varepsilon| = \\left|\\frac{d\\Phi}{dt}\\right|$, and divide by $R$.",
+    "explanation": "The magnetic flux is $\\Phi(t) = 0.20(5.0 - 2.0t^2) = 1.0 - 0.40t^2\\text{ Wb}$. By Faraday's law, $|\\varepsilon| = \\left|\\frac{d\\Phi}{dt}\\right| = 0.80t$. At $t = 2.0\\text{ s}$, $|\\varepsilon| = 1.6\\text{ V}$ and the induced current is $I = \\frac{1.6}{4.0} = 0.40\\text{ A}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-grav-470-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements regarding planetary motion:\nStatement I: According to Kepler's second law, the radius vector from the Sun to a planet sweeps out equal areas in equal intervals of time, so the planet moves faster at perihelion than at aphelion.\nStatement II: Because the Sun's gravitational pull is a central force exerting zero torque about the Sun, the planet's angular momentum $L$ is conserved and its areal velocity $\\frac{dA}{dt} = \\frac{L}{2m}$ remains constant.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect Kepler's law of areas to conservation of angular momentum for a central force.",
+    "explanation": "A central gravitational force produces zero torque about the Sun, conserving angular momentum $L = mvr\\sin\\theta$ and keeping areal velocity $\\frac{L}{2m}$ constant. Thus the planet speeds up when $r$ is smallest (perihelion). Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-kin-470-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Rain falls vertically downward at $12\\text{ m s}^{-1}$ while a cyclist rides eastward along a level road at $5\\text{ m s}^{-1}$. At what speed does the rain appear to strike the cyclist, and at what angle $\\theta$ from the vertical must the cyclist tilt an umbrella forward (toward the east) to stay dry?",
+    "options": [
+      "$13\\text{ m s}^{-1}$ and $\\tan^{-1}\\left(\\frac{5}{12}\\right)$",
+      "$13\\text{ m s}^{-1}$ and $\\tan^{-1}\\left(\\frac{12}{5}\\right)$",
+      "$17\\text{ m s}^{-1}$ and $\\tan^{-1}\\left(\\frac{5}{12}\\right)$",
+      "$7\\text{ m s}^{-1}$ and $\\tan^{-1}\\left(\\frac{5}{13}\\right)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the relative velocity $\\vec{v}_{rc} = \\vec{v}_r - \\vec{v}_c$ with $v_r = 12$ downward and $v_c = 5$ eastward.",
+    "explanation": "Relative to the cyclist, $\\vec{v}_{rc} = -5\\hat{i} - 12\\hat{j}\\text{ m s}^{-1}$, which has magnitude $\\sqrt{5^2 + 12^2} = 13\\text{ m s}^{-1}$. To block the rain, the umbrella must point opposite to $\\vec{v}_{rc}$—tilted eastward from the vertical by $\\theta = \\tan^{-1}\\left(\\frac{5}{12}\\right)$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

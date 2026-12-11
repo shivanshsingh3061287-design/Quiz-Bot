@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc-qa-th-450-01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "From the top of a $60\\text{ m}$ high lighthouse, the angles of depression of two ships approaching it from the same side on the sea are $30^\\circ$ and $60^\\circ$. What is the distance between the two ships?",
+    "options": [
+      "$40\\sqrt{3}\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$60\\sqrt{3}\\text{ m}$",
+      "$80\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the horizontal distances of both ships from the base of the lighthouse using $\\tan 60^\\circ$ and $\\tan 30^\\circ$, then subtract.",
+    "explanation": "The horizontal distance of the closer ship (angle of depression $60^\\circ$) is $d_1 = \\frac{60}{\\tan 60^\\circ} = \\frac{60}{\\sqrt{3}} = 20\\sqrt{3}\\text{ m}$. The distance of the farther ship ($30^\\circ$) is $d_2 = \\frac{60}{\\tan 30^\\circ} = 60\\sqrt{3}\\text{ m}$. Since both ships are on the same side, the distance between them is $d_2 - d_1 = 60\\sqrt{3} - 20\\sqrt{3} = 40\\sqrt{3}\\text{ m}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-bndi-450-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Case Study: A student's monthly expenditure of ₹$12000$ is allocated as follows: Rent $40\\%$, Food $30\\%$, Transport $15\\%$, and Books/Stationery $15\\%$. How much more is spent on Rent than on Transport, and what is the combined expenditure on Food and Books/Stationery?",
+    "options": [
+      "₹$3000$ more and ₹$5400$ combined",
+      "₹$3600$ more and ₹$5400$ combined",
+      "₹$3000$ more and ₹$4800$ combined",
+      "₹$2400$ more and ₹$6000$ combined"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the percentage differences directly on ₹$12000$: $(40\\% - 15\\%)$ and $(30\\% + 15\\%)$.",
+    "explanation": "Rent minus Transport is $(40\\% - 15\\%) = 25\\%$ of ₹$12000 = ₹3000$. Food plus Books/Stationery is $(30\\% + 15\\%) = 45\\%$ of ₹$12000 = ₹5400$.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-clr-450-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match each logical argument in List I with its logical classification in List II:\nList I:\n(A) \"All mammals are warm-blooded. All whales are mammals. Therefore, all whales are warm-blooded.\"\n(B) \"If it rains, the ground gets wet. The ground is wet. Therefore, it rained.\"\n(C) \"No reptiles have fur. All snakes are reptiles. Therefore, no snakes have fur.\"\n(D) \"If a number is divisible by $4$, it is even. $14$ is not divisible by $4$. Therefore, $14$ is not even.\"\n\nList II:\n(I) Valid universal affirmative syllogism\n(II) Valid universal negative syllogism\n(III) Fallacy of affirming the consequent (invalid)\n(IV) Fallacy of denying the antecedent (invalid)",
+    "options": [
+      "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)",
+      "(A)-(I), (B)-(IV), (C)-(II), (D)-(III)",
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish valid Barbara/Celarent syllogisms from formal conditional fallacies.",
+    "explanation": "(A) is a valid universal affirmative syllogism (I). (B) infers the antecedent from a true consequent, committing the fallacy of affirming the consequent (III). (C) is a valid universal negative syllogism (II). (D) infers the negation of the consequent from a negated antecedent, committing the fallacy of denying the antecedent (IV).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-amac-450-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Case Study: A celebrated $8\\text{th}$-century CE monolithic Shiva temple in Maharashtra was excavated top-down from a single basalt rock cliff under the patronage of the Rashtrakuta ruler Krishna I. Which temple and UNESCO World Heritage complex are described?",
+    "options": [
+      "Kailasa Temple (Cave 16) at Ellora",
+      "Trimurti Cave at Elephanta",
+      "Chaitya Hall (Cave 19) at Ajanta",
+      "Shore Temple at Mamallapuram"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Rashtrakuta masterpiece carved vertically from the Charanandri hills.",
+    "explanation": "The Kailasa (Kailashanatha) Temple, Cave 16 at Ellora in Maharashtra, was commissioned by Rashtrakuta king Krishna I in the $8\\text{th}$ century CE and carved downward out of a single basalt cliff.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ce-450-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): India's Digital Public Infrastructure (DPI) stack—anchored by Aadhaar, UPI, and DigiLocker—is widely recognized globally as a catalyst for financial inclusion and paperless service delivery.\nReason (R): Open, interoperable digital protocols enable both public institutions and private innovators to build low-cost, verifiable population-scale services without proprietary vendor lock-in.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider why open APIs and interoperability are central to the DPI architecture.",
+    "explanation": "Digital Public Infrastructure combines open standards, interoperability, and public governance so that banks, fintechs, and government bodies can plug into shared identity and payment rails at minimal marginal cost. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ge-450-06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match the Biosphere Reserves of India in List I with the States in which they are primarily located in List II:\nList I:\n(A) Nanda Devi\n(B) Nokrek\n(C) Simlipal\n(D) Pachmarhi\n\nList II:\n(I) Meghalaya\n(II) Uttarakhand\n(III) Madhya Pradesh\n(IV) Odisha",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+      "(A)-(I), (B)-(II), (C)-(IV), (D)-(III)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Locate Garo Hills (Nokrek), Mayurbhanj (Simlipal), Satpura (Pachmarhi), and Garhwal Himalayas (Nanda Devi).",
+    "explanation": "Nanda Devi is in Uttarakhand (II); Nokrek is in the Garo Hills of Meghalaya (I); Simlipal is in Mayurbhanj district, Odisha (IV); and Pachmarhi is in the Satpura range of Madhya Pradesh (III).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-iesd-450-07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match the macroeconomic indicators in List I with their standard definitions in List II:\nList I:\n(A) Primary Deficit\n(B) Revenue Deficit\n(C) GDP Deflator\n(D) Gini Coefficient\n\nList II:\n(I) Fiscal Deficit minus Interest Payments\n(II) Revenue Expenditure minus Revenue Receipts\n(III) Ratio of Nominal GDP to Real GDP multiplied by $100$\n(IV) Statistical measure of income or wealth inequality ($0$ to $1$)",
+    "options": [
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+      "(A)-(I), (B)-(II), (C)-(IV), (D)-(III)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that Primary Deficit isolates current-year borrowing excluding past debt-servicing interest.",
+    "explanation": "Primary Deficit = Fiscal Deficit $-$ Interest Payments (I); Revenue Deficit = Revenue Expenditure $-$ Revenue Receipts (II); GDP Deflator = $(\\text{Nominal GDP} / \\text{Real GDP}) \\times 100$ (III); and the Gini Coefficient measures inequality from $0$ (perfect equality) to $1$ (IV).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ip-450-08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: A Money Bill passed by the Lok Sabha is transmitted to the Rajya Sabha under Article 109 of the Constitution of India. The Rajya Sabha neither returns the Bill within $14$ days nor passes it without amendment. What is the constitutional outcome?",
+    "options": [
+      "The Bill is deemed to have been passed by both Houses in the form passed by the Lok Sabha",
+      "A joint sitting of both Houses is summoned by the President under Article 108",
+      "The Bill lapses automatically and must be reintroduced in the next session",
+      "The Speaker certifies the Bill for fresh consideration by a Select Committee of the Rajya Sabha"
+    ],
+    "correctIndex": 0,
+    "hint": "Check Article 109(5) of the Constitution of India regarding the $14$-day limit for Money Bills.",
+    "explanation": "Under Article 109(5), if a Money Bill passed by the Lok Sabha is not returned by the Rajya Sabha within $14$ days, it is deemed to have been passed by both Houses in the exact form passed by the Lok Sabha. Article 108 joint sittings do not apply to Money Bills.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-mih-450-09",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements regarding the Ilbert Bill Controversy (1883):\nStatement I: Introduced during Lord Ripon's viceroyalty, the original Ilbert Bill sought to empower senior Indian magistrates and sessions judges to try European British subjects in district courts.\nStatement II: Strong agitation by the European community in India forced a compromise under which European British subjects could claim trial by a jury of which at least half the members were Europeans or Americans.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the racial disparity in criminal jurisdiction that Lord Ripon and C. P. Ilbert attempted to remove in 1883.",
+    "explanation": "The Ilbert Bill (1883) aimed to abolish judicial racial privilege by allowing Indian judges to try Europeans in mofussil courts. Fierce European backlash led to a watered-down compromise granting Europeans the right to a jury with at least $50\\%$ European/American jurors. Both statements are true.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-st-450-10",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding geostationary satellites:\nStatement I: A geostationary satellite orbits Earth in the equatorial plane at an altitude of about $35786\\text{ km}$ with an orbital period matching Earth's sidereal rotation period.\nStatement II: Because it revolves from west to east at the same angular rate as Earth's rotation, it appears stationary above a fixed point on the equator, making it ideal for telecommunications and meteorological observation.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the altitude, orbital plane (equatorial), direction (west to east), and period ($\\approx 23\\text{ h } 56\\text{ min}$) of a geostationary orbit.",
+    "explanation": "A geostationary orbit lies directly above Earth's equator at $\\approx 35786\\text{ km}$ altitude with a west-to-east period equal to Earth's sidereal day, keeping the satellite fixed relative to ground antennas. Both statements are true.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-drs-450-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each sentence in List I with the determiner from List II that fits its exact grammatical meaning:\nList I:\n(A) \"There is _____ hope of catching the train now; it departed ten minutes ago.\" (practically none)\n(B) \"_____ knowledge is a dangerous thing.\" (a small amount)\n(C) \"She handed _____ of the two finalists a trophy.\" (each individual of two)\n(D) \"Do you have _____ updates on the revised timetable?\" (general interrogative)\n\nList II:\n(I) `A little`\n(II) `little`\n(III) `each`\n(IV) `any`",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(IV), (B)-(I), (C)-(III), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast `little` (negative: hardly any) with `a little` (positive: some).",
+    "explanation": "`little` conveys negative scarcity (\"practically no hope\", II); `A little` conveys a small positive amount (\"A little knowledge...\", I); `each` refers individually to two items (III); and `any` is standard in open-ended questions (IV).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-ff-450-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Case Extract (Nelson Mandela: Long Walk to Freedom): \"I knew that the oppressor must be liberated just as surely as the oppressed. A man who takes away another man's freedom is a prisoner of hatred; he is locked behind the bars of prejudice and narrow-mindedness.\"\nWhat central idea does Mandela express in this extract?",
+    "options": [
+      "Oppression dehumanizes both victim and perpetrator, so true freedom requires liberating both from subjugation and hatred",
+      "Only the oppressed suffer under injustice, while the oppressor enjoys complete moral freedom",
+      "Political independence automatically eliminates all forms of personal prejudice without inner change",
+      "Physical imprisonment is the only barrier to human dignity and freedom"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice Mandela's metaphor describing the oppressor as \"locked behind the bars of prejudice\".",
+    "explanation": "Mandela emphasizes that denying another person's humanity traps the oppressor in hatred and prejudice. Therefore, true liberation frees both the oppressed from bondage and the oppressor from moral captivity.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-fwf-450-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In Guy de Maupassant's *The Necklace*, Matilda Loisel's decade of grinding poverty could have been avoided if she had confessed the loss of the necklace to Madame Forestier immediately.\nReason (R): The borrowed necklace was made of imitation diamonds worth no more than five hundred francs, whereas the Loisels spent thirty-six thousand francs replacing it with real diamonds.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the ironic revelation at the end of *The Necklace*.",
+    "explanation": "Madame Forestier reveals at the end that the original necklace was paste (imitation) worth under $500$ francs. Had Matilda been honest from the start, she would never have incurred the $36000$-franc debt. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-mc-450-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Modals & Clauses",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements:\nStatement I: In the sentence \"We must follow traffic signals to stay safe,\" the modal \"must\" expresses strong obligation or necessity.\nStatement II: In the sentence \"The novel that you recommended yesterday is gripping,\" the clause \"that you recommended yesterday\" is a relative (adjective) clause modifying \"novel\".",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the function of \"must\" and the noun modified by \"that you recommended yesterday\".",
+    "explanation": "The modal \"must\" denotes strong obligation/necessity, and \"that you recommended yesterday\" describes the noun \"novel\", functioning as a relative (adjective) clause. Both statements are true.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-rcap-450-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Reading Comprehension & Analytical Paragraph",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "When writing a CBSE Class 10 Analytical Paragraph summarizing a line graph of declining groundwater levels across four districts from 2015 to 2025, which of the following best exemplifies an objective, data-driven concluding sentence?",
+    "options": [
+      "Overall, all four districts recorded a steady decline over the decade, with District B experiencing the steepest drop while District D showed the mildest decrease.",
+      "I strongly feel that local authorities have completely neglected water conservation and deserve strict penalties immediately.",
+      "Groundwater levels will certainly recover by 2030 if every household installs a rainwater harvesting tank next month.",
+      "In conclusion, District A is clearly the worst place to live because nobody cares about water usage there."
+    ],
+    "correctIndex": 0,
+    "hint": "An analytical paragraph must remain objective, formal, and strictly grounded in the given visual data without personal bias or unverified predictions.",
+    "explanation": "An effective analytical paragraph conclusion synthesizes the overall trend and key contrasts directly observed in the chart in neutral, third-person language, avoiding personal opinions, unsupported predictions, or emotional judgments.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  }
+]

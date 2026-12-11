@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-chem-cc-493-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a crystal field splitting energy-level diagram for an octahedral complex ($t_{2g}$ at $-0.4\\Delta_o$ and $e_g$ at $+0.6\\Delta_o$), a $d^5$ metal ion forms a low-spin complex ($\\Delta_o > P$). What are its $d$-electron configuration, Crystal Field Stabilisation Energy (CFSE, excluding pairing energy $P$), and number of unpaired electrons?",
+    "options": [
+      "$t_{2g}^5 e_g^0$, $\\text{CFSE} = -2.0\\Delta_o$, $1$ unpaired electron",
+      "$t_{2g}^3 e_g^2$, $\\text{CFSE} = 0\\Delta_o$, $5$ unpaired electrons",
+      "$t_{2g}^4 e_g^1$, $\\text{CFSE} = -1.0\\Delta_o$, $3$ unpaired electrons",
+      "$t_{2g}^5 e_g^0$, $\\text{CFSE} = -1.2\\Delta_o$, $1$ unpaired electron"
+    ],
+    "correctIndex": 0,
+    "hint": "In a low-spin $d^5$ octahedral complex, all $5$ electrons occupy the lower $t_{2g}$ set before entering $e_g$.",
+    "explanation": "Because $\\Delta_o > P$, all five $d$ electrons pair up in the lower $t_{2g}$ orbitals, giving $t_{2g}^5 e_g^0$ with $1$ unpaired electron. The CFSE (excluding $P$) is $5(-0.4\\Delta_o) + 0(+0.6\\Delta_o) = -2.0\\Delta_o$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-hon-493-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "An organic compound $A$ ($\\text{C}_3\\text{H}_6\\text{O}$) forms an orange-red precipitate with $2,4$-DNP reagent, does not reduce Tollens' reagent, and gives a yellow precipitate of iodoform ($\\text{CHI}_3$) upon warming with $\\text{I}_2$ and aqueous $\\text{NaOH}$. Which compound is $A$?",
+    "options": [
+      "Propanone ($\\text{CH}_3\\text{COCH}_3$)",
+      "Propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$)",
+      "Propan-1-ol ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{OH}$)",
+      "Methyl ethanoate ($\\text{CH}_3\\text{COOCH}_3$)"
+    ],
+    "correctIndex": 0,
+    "hint": "$2,4$-DNP indicates a carbonyl group, negative Tollens' rules out aldehydes, and positive iodoform confirms a $\\text{CH}_3\\text{CO}-$ group.",
+    "explanation": "Giving a $2,4$-DNP derivative while failing Tollens' test identifies $A$ as a ketone. A positive iodoform test confirms a methyl ketone ($\\text{CH}_3\\text{CO}-$), which for $\\text{C}_3\\text{H}_6\\text{O}$ is propanone (acetone).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ocph-493-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a potential-energy reaction coordinate diagram for the acid-catalysed dehydration of $3,3$-dimethylbutan-$2$-ol ($(\\text{CH}_3)_3\\text{C-CH(OH)-CH}_3$) with conc. $\\text{H}_2\\text{SO}_4$, the initially formed $2^\\circ$ carbocation rearranges via a $1,2$-methyl shift into a deeper energy valley ($3^\\circ$ carbocation) before losing $\\text{H}^+$. What is the major alkene product formed?",
+    "options": [
+      "$2,3$-dimethylbut-$2$-ene",
+      "$3,3$-dimethylbut-$1$-ene",
+      "$2,3$-dimethylbut-$1$-ene",
+      "$2$-methylpent-$2$-ene"
+    ],
+    "correctIndex": 0,
+    "hint": "After the $1,2$-methyl shift to $(\\text{CH}_3)_2\\text{C}^+\\text{-CH(CH}_3)_2$, apply Zaitsev's (Saytzeff's) rule to form the most substituted alkene.",
+    "explanation": "Protonation and loss of $\\text{H}_2\\text{O}$ gives the $2^\\circ$ carbocation $(\\text{CH}_3)_3\\text{C-CH}^+\\text{-CH}_3$, which undergoes a $1,2$-methyl shift to the more stable $3^\\circ$ carbocation $(\\text{CH}_3)_2\\text{C}^+\\text{-CH(CH}_3)_2$. Loss of $\\text{H}^+$ yields the tetrasubstituted Zaitsev alkene $2,3$-dimethylbut-$2$-ene as the major product.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ppdf-493-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On an atomic radius plot across the $4d$ and $5d$ transition series, the $4d$ metal Zirconium ($\\text{Zr}$, $160\\text{ pm}$) and the $5d$ metal Hafnium ($\\text{Hf}$, $159\\text{ pm}$) have nearly identical atomic radii despite $\\text{Hf}$ possessing an extra electron shell. Which phenomenon explains this?",
+    "options": [
+      "Lanthanoid contraction, caused by poor shielding of the nuclear charge by $4f$ electrons",
+      "Inert pair effect, caused by relativistic stabilisation of $6s$ electrons",
+      "Diagonal relationship between Group 4 and Group 5 elements",
+      "Complete screening of nuclear charge by $5d$ electrons"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about the $14$ lanthanoid elements ($4f^1$ to $4f^{14}$) that precede $\\text{Hf}$.",
+    "explanation": "Between $\\text{La}$ ($Z=57$) and $\\text{Hf}$ ($Z=72$), $14$ electrons fill the $4f$ subshell. Because $4f$ orbitals have very poor shielding ability, the effective nuclear charge increases steadily (lanthanoid contraction), making the $5d$ elements like $\\text{Hf}$ nearly equal in size to their $4d$ congeners like $\\text{Zr}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-rre-493-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Copper does not dissolve in dilute $\\text{HCl}$ to liberate $\\text{H}_2$ gas, whereas zinc dissolves readily in dilute $\\text{HCl}$ with evolution of $\\text{H}_2$.\nReason (R): The standard reduction potential $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0.34\\text{ V}$ is higher than $E^\\circ(\\text{H}^+/\\text{H}_2) = 0.00\\text{ V}$, whereas $E^\\circ(\\text{Zn}^{2+}/\\text{Zn}) = -0.76\\text{ V}$ is lower.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Only metals with $E^\\circ(\\text{M}^{n+}/\\text{M}) < 0\\text{ V}$ can reduce $\\text{H}^+$ to $\\text{H}_2$ in dilute acid.",
+    "explanation": "Since $E^\\circ(\\text{Zn}^{2+}/\\text{Zn}) = -0.76\\text{ V} < 0$, $\\text{Zn}$ reduces $\\text{H}^+$ to $\\text{H}_2$ ($E^\\circ_{\\text{cell}} = +0.76\\text{ V} > 0$). Because $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0.34\\text{ V} > 0$, $\\text{Cu}$ cannot reduce $\\text{H}^+$ to $\\text{H}_2$. Both A and R are true, and R explains A.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-se-493-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What is the pH of an acidic buffer prepared by mixing equal volumes of $0.2\\text{ M CH}_3\\text{COOH}$ ($pK_a = 4.76$) and $0.2\\text{ M CH}_3\\text{COONa}$, and what happens to the pH if the concentrations of both the acid and the salt are simultaneously doubled to $0.4\\text{ M}$ each?",
+    "options": [
+      "$\\text{pH} = 4.76$; remains unchanged at $4.76$ when both are doubled",
+      "$\\text{pH} = 4.76$; increases to $5.06$ when both are doubled",
+      "$\\text{pH} = 7.00$; remains unchanged at $7.00$ when both are doubled",
+      "$\\text{pH} = 9.24$; decreases to $8.94$ when both are doubled"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Henderson-Hasselbalch equation $\\text{pH} = pK_a + \\log\\left(\\frac{[\\text{Salt}]}{[\\text{Acid}]}\\right)$.",
+    "explanation": "By the Henderson-Hasselbalch equation, $\\text{pH} = 4.76 + \\log\\left(\\frac{0.1}{0.1}\\right) = 4.76$. Because the pH depends only on the ratio $\\frac{[\\text{Salt}]}{[\\text{Acid}]}$, doubling both concentrations keeps the ratio equal to $1$, leaving the pH unchanged at $4.76$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sbcc-493-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Molarity ($M$) of an aqueous solution varies with temperature, whereas molality ($m$) is independent of temperature.\nReason (R): Molarity is defined per unit volume of solution (which changes with temperature due to thermal expansion), whereas molality is defined per kilogram of solvent (mass is temperature-independent).\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the denominators of molarity (litres of solution) and molality (kilograms of solvent).",
+    "explanation": "Volume changes with temperature while mass does not. Since molarity has volume in its denominator ($\\text{mol L}^{-1}$) and molality has mass of solvent in its denominator ($\\text{mol kg}^{-1}$), molarity varies with temperature whereas molality does not. Both A and R are true, and R explains A.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sa-493-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a Bohr energy-level transition diagram for the hydrogen atom, Transition P goes from $n = 3$ to $n = 2$, and Transition Q goes from $n = 2$ to $n = 1$. Which spectral series do P and Q belong to, and which transition emits a photon of shorter wavelength?",
+    "options": [
+      "P belongs to the Balmer series and Q belongs to the Lyman series; Q emits a shorter-wavelength photon",
+      "P belongs to the Lyman series and Q belongs to the Balmer series; P emits a shorter-wavelength photon",
+      "P belongs to the Paschen series and Q belongs to the Balmer series; P emits a shorter-wavelength photon",
+      "Both P and Q belong to the Balmer series; P emits a shorter-wavelength photon"
+    ],
+    "correctIndex": 0,
+    "hint": "Shorter wavelength corresponds to larger energy difference $\\Delta E = \\frac{hc}{\\lambda}$.",
+    "explanation": "Transitions ending at $n = 2$ belong to the Balmer series (P, $\\Delta E = 1.89\\text{ eV}$), while transitions ending at $n = 1$ belong to the Lyman series (Q, $\\Delta E = 10.2\\text{ eV}$). Because Q has a much larger energy drop, it emits a photon of shorter wavelength.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ce-493-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Two resistors of $6\\text{ }\\Omega$ and $3\\text{ }\\Omega$ are connected in parallel, and this combination is connected in series with a $2\\text{ }\\Omega$ resistor across a $12\\text{ V}$ ideal battery. What are the total current drawn from the battery and the current flowing through the $6\\text{ }\\Omega$ resistor?",
+    "options": [
+      "Total current $= 3\\text{ A}$ and current through $6\\text{ }\\Omega$ resistor $= 1\\text{ A}$",
+      "Total current $= 3\\text{ A}$ and current through $6\\text{ }\\Omega$ resistor $= 2\\text{ A}$",
+      "Total current $= 1.5\\text{ A}$ and current through $6\\text{ }\\Omega$ resistor $= 0.5\\text{ A}$",
+      "Total current $= 6\\text{ A}$ and current through $6\\text{ }\\Omega$ resistor $= 2\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $R_p = \\frac{6 \\times 3}{6 + 3}$, add $2\\text{ }\\Omega$ for $R_{\\text{eq}}$, then use the current-divider rule.",
+    "explanation": "The parallel combination gives $R_p = \\frac{6 \\times 3}{6 + 3} = 2\\text{ }\\Omega$, so $R_{\\text{eq}} = 2 + 2 = 4\\text{ }\\Omega$ and total current $I = \\frac{12}{4} = 3\\text{ A}$. By current division, the current through the $6\\text{ }\\Omega$ resistor is $3 \\times \\frac{3}{6 + 3} = 1\\text{ A}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-dnan-493-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On a photoelectric effect graph plotting stopping potential $V_0$ against incident frequency $\\nu$ for two metals $A$ and $B$, both plots are parallel straight lines with threshold frequencies $\\nu_{0A} < \\nu_{0B}$. What does the slope of each line equal, and which metal has the larger work function $\\phi_0$?",
+    "options": [
+      "Slope $= \\frac{h}{e}$; metal $B$ has the larger work function",
+      "Slope $= h$; metal $A$ has the larger work function",
+      "Slope $= \\frac{e}{h}$; metal $B$ has the larger work function",
+      "Slope $= \\frac{h}{e}$; metal $A$ has the larger work function"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite Einstein's photoelectric equation as $V_0 = \\left(\\frac{h}{e}\\right)\\nu - \\frac{\\phi_0}{e}$.",
+    "explanation": "From $eV_0 = h\\nu - \\phi_0$, we get $V_0 = \\frac{h}{e}\\nu - \\frac{\\phi_0}{e}$, so the slope is $\\frac{h}{e}$ for every metal. Since $\\phi_0 = h\\nu_0$ and $\\nu_{0B} > \\nu_{0A}$, metal $B$ has the larger work function.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emwo-493-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: In Young's double-slit experiment, if monochromatic light is replaced by white light, the central fringe is white and is bordered by a few coloured fringes.\nStatement II: In a single-slit Fraunhofer diffraction pattern, the width of the central bright maximum is twice the width of each secondary bright maximum.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "At the centre of YDSE, path difference is $0$ for all wavelengths; in single-slit diffraction, central angular width is $\\frac{2\\lambda}{a}$.",
+    "explanation": "With white light in YDSE, all wavelengths interfere constructively at the central point (zero path difference), producing a white central fringe with coloured fringes nearby (Statement I is correct). In single-slit diffraction, the central maximum spans $\\frac{2\\lambda}{a}$ whereas each secondary maximum spans $\\frac{\\lambda}{a}$ (Statement II is correct).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ed-493-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A silicon $p$-$n$ junction diode has a forward-bias knee voltage of $0.7\\text{ V}$ and negligible forward resistance above $0.7\\text{ V}$. It is connected in series with a $430\\text{ }\\Omega$ resistor across a $5.0\\text{ V}$ DC battery in forward bias. What is the current flowing through the resistor?",
+    "options": [
+      "$10\\text{ mA}$",
+      "$11.6\\text{ mA}$",
+      "$1.0\\text{ mA}$",
+      "$100\\text{ mA}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract the $0.7\\text{ V}$ diode drop from $5.0\\text{ V}$ before dividing by $430\\text{ }\\Omega$.",
+    "explanation": "The potential difference across the resistor is $V_R = 5.0 - 0.7 = 4.3\\text{ V}$. By Ohm's law, $I = \\frac{4.3\\text{ V}}{430\\text{ }\\Omega} = 0.01\\text{ A} = 10\\text{ mA}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-es-493-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A $4\\text{ }\\mu\\text{F}$ capacitor is charged by a $200\\text{ V}$ supply and then disconnected. It is subsequently connected in parallel to an uncharged $4\\text{ }\\mu\\text{F}$ capacitor. What is the common potential $V$ across the combination, and how much electrostatic energy is lost in the process?",
+    "options": [
+      "$V = 100\\text{ V}$ and energy lost $= 0.04\\text{ J}$",
+      "$V = 100\\text{ V}$ and energy lost $= 0.08\\text{ J}$",
+      "$V = 200\\text{ V}$ and energy lost $= 0.00\\text{ J}$",
+      "$V = 50\\text{ V}$ and energy lost $= 0.02\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Conserve total charge $Q = C_1 V_1$ to find $V$, then compute $U_i - U_f$.",
+    "explanation": "Initial charge $Q = 4\\text{ }\\mu\\text{F} \\times 200\\text{ V} = 800\\text{ }\\mu\\text{C}$, and initial energy $U_i = \\frac{1}{2}(4 \\times 10^{-6})(200)^2 = 0.08\\text{ J}$. When connected in parallel, $C_{\\text{eq}} = 8\\text{ }\\mu\\text{F}$, so $V = \\frac{800\\text{ }\\mu\\text{C}}{8\\text{ }\\mu\\text{F}} = 100\\text{ V}$ and $U_f = \\frac{1}{2}(8 \\times 10^{-6})(100)^2 = 0.04\\text{ J}$. Energy lost $= 0.08 - 0.04 = 0.04\\text{ J}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emiac-493-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "An ideal step-down transformer has $2000$ turns in the primary coil and $200$ turns in the secondary coil. If the primary is connected to a $220\\text{ V}$ AC supply and the secondary delivers $4\\text{ A}$ to a resistive load, what are the secondary voltage $V_s$ and the primary current $I_p$?",
+    "options": [
+      "$V_s = 22\\text{ V}$ and $I_p = 0.4\\text{ A}$",
+      "$V_s = 2200\\text{ V}$ and $I_p = 40\\text{ A}$",
+      "$V_s = 22\\text{ V}$ and $I_p = 4.0\\text{ A}$",
+      "$V_s = 11\\text{ V}$ and $I_p = 0.2\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{V_s}{V_p} = \\frac{N_s}{N_p}$ and $V_p I_p = V_s I_s$ for an ideal transformer.",
+    "explanation": "The secondary voltage is $V_s = 220 \\times \\frac{200}{2000} = 22\\text{ V}$. Since input power equals output power in an ideal transformer, $I_p = \\frac{V_s I_s}{V_p} = \\frac{22 \\times 4}{220} = 0.4\\text{ A}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-grav-493-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "At what height $h$ above the surface of the Earth (radius $R = 6400\\text{ km}$) does the acceleration due to gravity drop to $25\\%$ of its value at the Earth's surface?",
+    "options": [
+      "$6400\\text{ km}$",
+      "$3200\\text{ km}$",
+      "$12800\\text{ km}$",
+      "$1600\\text{ km}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $g(h) = g\\left(\\frac{R}{R + h}\\right)^2 = \\frac{g}{4}$.",
+    "explanation": "Setting $g\\left(\\frac{R}{R + h}\\right)^2 = \\frac{g}{4}$ and taking the positive square root gives $\\frac{R}{R + h} = \\frac{1}{2} \\implies R + h = 2R \\implies h = R = 6400\\text{ km}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

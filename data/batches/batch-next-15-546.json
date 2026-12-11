@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_microecon_546_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A perfectly competitive firm has the short-run total cost function $TC(q) = 100 + 20q + 2q^2$ (in Rs.), where $q$ is output in units. If the prevailing market price is $P = \\text{Rs. } 60$ per unit, find the profit-maximizing output $q^*$ and the maximum profit $\\pi_{\\max}$.",
+    "options": [
+      "$q^* = 10\\text{ units}$, $\\pi_{\\max} = \\text{Rs. } 100$",
+      "$q^* = 10\\text{ units}$, $\\pi_{\\max} = \\text{Rs. } 200$",
+      "$q^* = 15\\text{ units}$, $\\pi_{\\max} = \\text{Rs. } 150$",
+      "$q^* = 20\\text{ units}$, $\\pi_{\\max} = \\text{Rs. } 100$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $P = MC(q) = \\frac{d(TC)}{dq}$ to find $q^*$, then compute $\\pi_{\\max} = P q^* - TC(q^*)$.",
+    "explanation": "Marginal cost is $MC(q) = \\frac{d}{dq}(100 + 20q + 2q^2) = 20 + 4q$. Setting $P = MC$ gives $60 = 20 + 4q \\implies q^* = 10\\text{ units}$. At $q^* = 10$, $TR = 60 \\times 10 = \\text{Rs. } 600$ and $TC(10) = 100 + 200 + 200 = \\text{Rs. } 500$, so $\\pi_{\\max} = 600 - 500 = \\text{Rs. } 100$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_sci_tech_546_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding optical fibres:\nStatement I: Optical fibres transmit signals over long distances as pulses of light using the principle of total internal reflection (TIR).\nStatement II: For total internal reflection to occur at the core–cladding boundary, the refractive index of the cladding must be greater than that of the core.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the refractive index condition required for light to undergo total internal reflection.",
+    "explanation": "Statement I is correct: optical fibres rely on total internal reflection. Statement II is incorrect: TIR requires light to travel from an optically denser medium to a rarer medium, so the core must have a HIGHER refractive index than the cladding ($n_{\\text{core}} > n_{\\text{cladding}}$).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_macroecon_546_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Macroeconomic Concept) with List-II (Definition / Identity) and select the correct option:\nList-I:\nA. $\\text{GNP}_{\\text{MP}}$\nB. $\\text{NNP}_{\\text{FC}}$ (National Income)\nC. Primary Deficit\nD. Repo Rate\n\nList-II:\n1. Fiscal Deficit minus Interest Payments\n2. Rate at which the RBI lends short-term funds to commercial banks against securities\n3. $\\text{GDP}_{\\text{MP}} + \\text{Net Factor Income from Abroad (NFIA)}$\n4. $\\text{GNP}_{\\text{MP}} - \\text{Depreciation} - \\text{Net Indirect Taxes}$",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Primary Deficit with Fiscal Deficit minus Interest Payments, and National Income with $\\text{NNP}_{\\text{FC}}$.",
+    "explanation": "$\\text{GNP}_{\\text{MP}} = \\text{GDP}_{\\text{MP}} + \\text{NFIA}$ (A-3); National Income $\\text{NNP}_{\\text{FC}} = \\text{GNP}_{\\text{MP}} - \\text{Depreciation} - \\text{Net Indirect Taxes}$ (B-4); Primary Deficit equals Fiscal Deficit minus Interest Payments (C-1); Repo Rate is the RBI's short-term lending rate to banks (D-2).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_numeracy_546_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Read the following data and answer the question:\nIn an election between two candidates, $10\\%$ of the registered voters did not cast their votes, and $10\\%$ of the votes polled were declared invalid. The winning candidate secured $54\\%$ of the valid votes and won by a majority of $1,620$ valid votes.\n\nHow many total registered voters were on the voter list?",
+    "options": [
+      "$20,000$",
+      "$25,000$",
+      "$27,000$",
+      "$30,000$"
+    ],
+    "correctIndex": 1,
+    "hint": "Valid votes $= 0.90 \\times 0.90 V = 0.81 V$, and the winning margin is $(54\\% - 46\\%) = 8\\%$ of valid votes.",
+    "explanation": "Let $V$ be total registered voters. Valid votes $= 0.90 \\times 0.90 V = 0.81 V$. The winner received $54\\%$ and the loser $46\\%$ of valid votes, so the winning margin is $8\\%$ of $0.81 V = 0.0648 V = 1620 \\implies V = \\frac{1620}{0.0648} = 25,000$.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_politics_indep_546_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In India's first Lok Sabha general election (1951–52), out of $489$ elected seats, the Indian National Congress won $364$ seats. What percentage of the $489$ seats did the Congress win (rounded to two decimal places), and by how many seats did its tally exceed the simple-majority mark ($> 50\\%$ of $489$)?",
+    "options": [
+      "$74.44\\%$; exceeds by $119$ seats",
+      "$74.44\\%$; exceeds by $120$ seats",
+      "$72.44\\%$; exceeds by $119$ seats",
+      "$74.85\\%$; exceeds by $119$ seats"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{364}{489} \\times 100\\%$ and subtract the simple-majority threshold ($245$ seats) from $364$.",
+    "explanation": "Seat share $= \\frac{364}{489} \\times 100\\% = 74.44\\%$. A simple majority of $489$ seats is $\\lfloor 489/2 \\rfloor + 1 = 245$ seats, so $364 - 245 = 119$ seats above the simple-majority mark.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "ssc_cgl_eng_error_546_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of English sentences:\nRow | Sentence\n1 | Neither the manager nor the employees were present.\n2 | Each of the students has submitted the assignment.\n3 | Scarcely had I reached the station than the train left.\n4 | One of my friends lives in Bengaluru.\n\nWhich row in the table contains a grammatical error?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the correlative conjunction pair used with 'Scarcely' or 'Hardly'.",
+    "explanation": "Row 3 is grammatically incorrect: 'Scarcely' and 'Hardly' take 'when' (not 'than', which is paired with 'No sooner'). The correct sentence is 'Scarcely had I reached the station when the train left.' Rows 1, 2, and 4 are grammatically correct.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_eng_idioms_546_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): The idiom 'to spill the beans' means to reveal secret or confidential information, often inadvertently.\nReason (R): In English, idioms carry figurative meanings that differ from literal word-for-word definitions—for instance, 'to bite the bullet' means to endure a difficult or painful situation with courage.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify whether both statements are true and whether R explains the specific meaning of 'to spill the beans'.",
+    "explanation": "Both A and R are true statements about English idioms. However, R states the general property of idiomaticity using a different example ('bite the bullet') rather than explaining why 'spill the beans' specifically means revealing a secret.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_ga_science_546_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Match List-I (Scientific Instrument) with List-II (Quantity Measured) and select the correct option:\nList-I:\nA. Hygrometer\nB. Barometer\nC. Anemometer\nD. Galvanometer\n\nList-II:\n1. Wind speed\n2. Detection of small electric currents\n3. Relative humidity of air\n4. Atmospheric pressure",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-1, C-4, D-2",
+      "A-3, B-4, C-2, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Barometer with atmospheric pressure and Anemometer with wind speed.",
+    "explanation": "Hygrometer measures relative humidity (A-3); Barometer measures atmospheric pressure (B-4); Anemometer measures wind speed (C-1); Galvanometer detects small electric currents (D-2).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_ga_geo_546_09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding India's geography and standard time:\nStatement I: The Tropic of Cancer ($23\\frac{1}{2}^\\circ\\text{ N}$) passes through eight Indian states, including Gujarat, Rajasthan, Madhya Pradesh, and West Bengal.\nStatement II: Indian Standard Time (IST) is based on the $82^\\circ 30'\\text{ E}$ longitude and is $5\\text{ hours } 30\\text{ minutes}$ behind Greenwich Mean Time (GMT).\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether Eastern longitudes ($82^\\circ 30'\\text{ E}$) are ahead of or behind GMT.",
+    "explanation": "Statement I is correct (the 8 states are Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram). Statement II is incorrect: because $82^\\circ 30'\\text{ E}$ lies east of the Prime Meridian, IST is $5\\text{ hours } 30\\text{ minutes}$ AHEAD of GMT, not behind.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_ga_history_546_10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following table of Indian classical dance forms and their states of origin:\nRow | Classical Dance Form | State\n1 | Bharatanatyam | Tamil Nadu\n2 | Kathakali | Kerala\n3 | Kuchipudi | Andhra Pradesh\n4 | Sattriya | Manipur\n\nWhich row in the table contains an incorrect pairing?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the northeastern state associated with Srimanta Sankardev's Sattriya tradition.",
+    "explanation": "Row 4 is incorrect: Sattriya is a classical dance form originating from Assam (introduced by Srimanta Sankardev), whereas the classical dance of Manipur is Manipuri. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_ga_economy_546_11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Economic Term) with List-II (Definition) and select the correct option:\nList-I:\nA. Progressive Tax\nB. Fiscal Deficit\nC. Cash Reserve Ratio (CRR)\nD. Disinvestment\n\nList-II:\n1. Sale of government equity in Public Sector Enterprises\n2. Total expenditure minus total receipts excluding borrowings\n3. Tax rate increases as taxable income increases\n4. Fraction of bank deposits kept as cash reserves with the RBI",
+    "options": [
+      "A-3, B-2, C-4, D-1",
+      "A-2, B-3, C-4, D-1",
+      "A-3, B-2, C-1, D-4",
+      "A-3, B-4, C-2, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Fiscal Deficit with total expenditure minus non-debt receipts.",
+    "explanation": "Progressive Tax has an increasing tax rate with income (A-3); Fiscal Deficit is total expenditure minus total non-borrowing receipts (B-2); CRR is the cash reserve fraction held with the RBI (C-4); Disinvestment is selling government equity in PSEs (D-1).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_ga_polity_546_12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following table of Fundamental Rights in Part III of the Constitution of India and their Articles:\nRow | Fundamental Right | Articles\n1 | Right to Equality | Articles 14–18\n2 | Right to Freedom | Articles 19–22\n3 | Right against Exploitation | Articles 23–24\n4 | Right to Constitutional Remedies | Articles 29–30\n\nWhich row in the table contains an incorrect pairing?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall which Article Dr. B. R. Ambedkar called the 'heart and soul' of the Constitution.",
+    "explanation": "Row 4 is incorrect: Right to Constitutional Remedies is guaranteed under Article 32, whereas Articles 29–30 cover Cultural and Educational Rights. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_ga_static_gk_546_13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: The headquarters of the United Nations Environment Programme (UNEP) is located in Nairobi, Kenya.\nStatement II: World Environment Day is observed every year on June 5, commemorating the opening of the 1972 Stockholm Conference on the Human Environment.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify UNEP's headquarters city and the date of World Environment Day.",
+    "explanation": "Both statements are correct: UNEP is headquartered in Nairobi, Kenya, and World Environment Day has been observed on June 5 since the 1972 UN Conference on the Human Environment in Stockholm.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_gi_direction_546_14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A person starts from point $O$ and walks along four consecutive straight segments as recorded in the table below:\nStep | Direction | Distance ($\\text{m}$)\n1 | North | $12$\n2 | East | $9$\n3 | South | $12$\n4 | East | $6$\n\nWhat is the shortest (straight-line) distance and direction of the final position from the starting point $O$?",
+    "options": [
+      "$15\\text{ m}$, North-East",
+      "$15\\text{ m}$, East",
+      "$24\\text{ m}$, East",
+      "$39\\text{ m}$, North-East"
+    ],
+    "correctIndex": 1,
+    "hint": "Sum the North–South displacements and East–West displacements separately.",
+    "explanation": "Net North–South displacement $= 12\\text{ m North} - 12\\text{ m South} = 0\\text{ m}$. Net East–West displacement $= 9\\text{ m East} + 6\\text{ m East} = 15\\text{ m East}$. Hence the final position is $15\\text{ m}$ due East of $O$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_gi_coding_546_15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In a certain code language, every letter of a word is shifted forward by $+2$ positions in the English alphabet ($\\text{A} \\rightarrow \\text{C}, \\text{B} \\rightarrow \\text{D}, \\dots$). Consider the following table:\nRow | Word | Claimed Code\n1 | CAT | ECV\n2 | DOG | FQI\n3 | PEN | RGP\n4 | SUN | UWO\n\nWhich row in the table violates the $+2$ letter-shift rule?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check the third letter of 'SUN' ($\\text{N} + 2$).",
+    "explanation": "Row 4 violates the rule: shifting S($19$), U($21$), N($14$) by $+2$ gives U($21$), W($23$), P($16$), i.e., 'UWP', not 'UWO'. Rows 1, 2, and 3 follow the $+2$ rule accurately.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  }
+]

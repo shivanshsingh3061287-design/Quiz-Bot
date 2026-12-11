@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-phy-mm-484-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A short bar magnet of magnetic moment $m = 0.40\\text{ J T}^{-1}$ is placed with its axis at an angle $\\theta = 30^\\circ$ to a uniform external magnetic field $B = 0.25\\text{ T}$. What is the magnitude of the torque $\\tau$ acting on the magnet, and what is the work done $W$ in rotating it from its most stable equilibrium ($\\theta = 0^\\circ$) to its most unstable equilibrium ($\\theta = 180^\\circ$)?",
+    "options": [
+      "$\\tau = 0.05\\text{ N m}$ and $W = 0.20\\text{ J}$",
+      "$\\tau = 0.10\\text{ N m}$ and $W = 0.10\\text{ J}$",
+      "$\\tau = 0.05\\text{ N m}$ and $W = 0.10\\text{ J}$",
+      "$\\tau = 0.087\\text{ N m}$ and $W = 0.20\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\tau = mB\\sin\\theta$ and $W = mB(\\cos\\theta_1 - \\cos\\theta_2)$.",
+    "explanation": "The torque magnitude is $\\tau = mB\\sin 30^\\circ = 0.40 \\times 0.25 \\times 0.5 = 0.05\\text{ N m}$. Rotating the dipole from $\\theta_1 = 0^\\circ$ to $\\theta_2 = 180^\\circ$ requires work $W = mB(\\cos 0^\\circ - \\cos 180^\\circ) = 2mB = 2 \\times 0.40 \\times 0.25 = 0.20\\text{ J}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mcm-484-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Magnetic Formula) with List II (Physical System):\nList I:\nA. $B = \\frac{\\mu_0 I}{2R}$\nB. $B = \\mu_0 n I$\nC. $f = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$\nD. $r = \\frac{mv}{qB}$\nList II:\n1. Magnetic field inside a long straight solenoid ($n$ turns per unit length)\n2. Radius of circular path of charge $q$ moving perpendicular to uniform $\\vec{B}$\n3. Magnetic field at the centre of a circular current-carrying loop of radius $R$\n4. Force per unit length between two long parallel current-carrying wires separated by $d$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish the circular loop centre field ($\\frac{\\mu_0 I}{2R}$) from the long solenoid field ($\\mu_0 n I$).",
+    "explanation": "The magnetic field at the centre of a circular loop is $\\frac{\\mu_0 I}{2R}$ (A-3); inside a long solenoid it is $\\mu_0 n I$ (B-1); force per unit length between two parallel wires is $\\frac{\\mu_0 I_1 I_2}{2\\pi d}$ (C-4); and the cyclotron/circular radius of a charge in a perpendicular field is $\\frac{mv}{qB}$ (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-nuc-484-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Nuclear Property / Process) with List II (Characteristic Fact):\nList I:\nA. Nuclear radius ($R$)\nB. Nuclear density ($\\rho$)\nC. Binding energy per nucleon ($E_{bn}$)\nD. Nuclear fusion\nList II:\n1. Practically independent of mass number $A$ ($\\approx 2.3 \\times 10^{17}\\text{ kg m}^{-3}$)\n2. Light nuclei combine at extremely high temperature to form a heavier, more stable nucleus\n3. $R = R_0 A^{1/3}$ ($R_0 \\approx 1.2 \\times 10^{-15}\\text{ m}$)\n4. Peaks at $\\approx 8.75\\text{ MeV}$ near $A = 56$ ($^{56}\\text{Fe}$)",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Since nuclear volume $V \\propto R^3 \\propto A$, nuclear density $M/V$ is constant across nuclei.",
+    "explanation": "Nuclear radius follows $R = R_0 A^{1/3}$ (A-3); nuclear density is independent of $A$ (B-1); binding energy per nucleon peaks near $^{56}\\text{Fe}$ at $8.75\\text{ MeV}$ (C-4); and nuclear fusion joins light nuclei at very high temperature (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-rooi-484-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "An equiconvex lens made of glass ($n = 1.5$) has radii of curvature of magnitude $20\\text{ cm}$ each. What is its focal length $f_{\\text{air}}$ in air, and what does its focal length $f_{\\text{liq}}$ become when immersed in a transparent liquid of refractive index $n_l = 1.25$?",
+    "options": [
+      "$f_{\\text{air}} = +20\\text{ cm}$ and $f_{\\text{liq}} = +50\\text{ cm}$",
+      "$f_{\\text{air}} = +10\\text{ cm}$ and $f_{\\text{liq}} = +25\\text{ cm}$",
+      "$f_{\\text{air}} = +20\\text{ cm}$ and $f_{\\text{liq}} = -50\\text{ cm}$",
+      "$f_{\\text{air}} = +40\\text{ cm}$ and $f_{\\text{liq}} = +100\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the lens maker's formula $\\frac{1}{f} = \\left(\\frac{n}{n_{\\text{med}}} - 1\\right)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$ with $R_1 = +20\\text{ cm}$ and $R_2 = -20\\text{ cm}$.",
+    "explanation": "In air ($n_{\\text{med}} = 1$), $\\frac{1}{f_{\\text{air}}} = (1.5 - 1)\\left(\\frac{1}{20} - \\frac{1}{-20}\\right) = 0.5 \\times \\frac{2}{20} = \\frac{1}{20} \\implies f_{\\text{air}} = +20\\text{ cm}$. In the liquid ($n_l = 1.25$), $\\frac{1}{f_{\\text{liq}}} = \\left(\\frac{1.5}{1.25} - 1\\right)\\left(\\frac{1}{10}\\right) = (1.2 - 1)(0.1) = \\frac{1}{50} \\implies f_{\\text{liq}} = +50\\text{ cm}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-se-484-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A student tests silicon $p$-$n$ junction diodes in a full-wave rectifier circuit connected to a $50\\text{ Hz}$ AC mains supply and observes the unidirectional pulsating DC voltage across the load resistor $R_L$. What is the fundamental ripple frequency of the full-wave rectified output (compared to a half-wave rectifier), and how does the depletion layer width of a diode change under forward bias?",
+    "options": [
+      "Full-wave output frequency is $100\\text{ Hz}$ (vs $50\\text{ Hz}$ for half-wave); depletion layer width decreases under forward bias",
+      "Full-wave output frequency is $50\\text{ Hz}$ (vs $25\\text{ Hz}$ for half-wave); depletion layer width increases under forward bias",
+      "Full-wave output frequency is $100\\text{ Hz}$ (vs $50\\text{ Hz}$ for half-wave); depletion layer width increases under forward bias",
+      "Full-wave output frequency is $25\\text{ Hz}$ (vs $50\\text{ Hz}$ for half-wave); depletion layer width vanishes at $0\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "A full-wave rectifier produces two output pulses per AC input cycle, and forward bias opposes the built-in barrier potential.",
+    "explanation": "A half-wave rectifier passes only one half-cycle per AC period, giving an output frequency equal to $50\\text{ Hz}$. A full-wave rectifier converts both half-cycles into unidirectional pulses, doubling the output ripple frequency to $2 \\times 50 = 100\\text{ Hz}$. Under forward bias, the applied voltage opposes the barrier potential, reducing the depletion layer width.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-wo-484-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): In Young's double-slit experiment (YDSE), if the entire apparatus is immersed in water (refractive index $n = \\frac{4}{3}$), the fringe width $\\beta$ decreases to $\\frac{3}{4}$ of its value in air.\nReason (R): The wavelength of light in a medium of refractive index $n$ is $\\lambda' = \\frac{\\lambda}{n}$, and fringe width $\\beta = \\frac{\\lambda D}{d}$ is directly proportional to the wavelength.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $\\lambda' = \\frac{\\lambda}{n}$ into $\\beta' = \\frac{\\lambda' D}{d}$.",
+    "explanation": "In water ($n = 4/3$), the wavelength shrinks to $\\lambda' = \\frac{\\lambda}{n} = \\frac{3}{4}\\lambda$. Since $\\beta = \\frac{\\lambda D}{d}$ and $D, d$ are unchanged, $\\beta' = \\frac{\\beta}{n} = \\frac{3}{4}\\beta$. Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-am-484-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: According to the Law of Constant Proportions, in pure water ($\\text{H}_2\\text{O}$) from any natural or laboratory source, hydrogen and oxygen are always combined in a fixed mass ratio of $1 : 8$.\nStatement II: The molecular mass of nitric acid ($\\text{HNO}_3$), taking atomic masses $\\text{H} = 1\\text{ u}$, $\\text{N} = 14\\text{ u}$, and $\\text{O} = 16\\text{ u}$, is $63\\text{ u}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Check the mass ratio $2(1) : 16$ in $\\text{H}_2\\text{O}$ and sum $1 + 14 + 3(16)$ for $\\text{HNO}_3$.",
+    "explanation": "In $\\text{H}_2\\text{O}$, the mass ratio of $\\text{H} : \\text{O}$ is $2 \\times 1 : 16 = 2 : 16 = 1 : 8$ regardless of source (Statement I is correct). For $\\text{HNO}_3$, molecular mass $= 1 + 14 + 3(16) = 63\\text{ u}$ (Statement II is correct).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-flm-484-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Law / Quantity) with List II (Example / Mathematical Form):\nList I:\nA. Newton's First Law (Inertia)\nB. Newton's Second Law\nC. Newton's Third Law\nD. SI unit of momentum ($p = mv$)\nList II:\n1. $F = ma$ (rate of change of momentum is proportional to applied unbalanced force)\n2. $\\text{kg m s}^{-1}$\n3. A standing passenger lurches forward when a moving bus brakes suddenly\n4. Recoil of a gun when a bullet is fired forward",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Match inertia to the braking bus, action-reaction to gun recoil, and $p = mv$ to $\\text{kg m s}^{-1}$.",
+    "explanation": "A passenger lurching forward when a bus brakes illustrates inertia of motion / Newton's First Law (A-3); $F = ma$ expresses Newton's Second Law (B-1); gun recoil illustrates Newton's Third Law (C-4); and the SI unit of momentum is $\\text{kg m s}^{-1}$ (D-2).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-fwsm-484-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): A porter carrying a heavy suitcase on his head while walking horizontally at constant speed along a level railway platform does zero mechanical work against gravity.\nReason (R): Gravity acts vertically downward while the displacement is horizontal (angle $\\theta = 90^\\circ$), so $W = F s \\cos 90^\\circ = 0$.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Mechanical work is $W = Fs\\cos\\theta$, where $\\theta$ is the angle between force and displacement.",
+    "explanation": "When walking horizontally on a level platform, the upward force exerted against gravity is perpendicular ($90^\\circ$) to the horizontal displacement. Since $\\cos 90^\\circ = 0$, the work done against gravity is $0\\text{ J}$. Both A and R are true, and R explains A.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-grav-484-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The weight of a given object is slightly less at the equator than at the poles of the Earth.\nReason (R): The Earth bulges at the equator and is flattened at the poles (equatorial radius $>$ polar radius), and acceleration due to gravity $g = \\frac{GM}{R^2}$ decreases as $R$ increases.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Weight $W = mg$ depends on $g = \\frac{GM}{R^2}$, where $R_{\\text{equator}} > R_{\\text{pole}}$.",
+    "explanation": "Because the equatorial radius of the Earth is larger than the polar radius, $g = \\frac{GM}{R^2}$ is smaller at the equator than at the poles. Hence $W = mg$ is smaller at the equator. Both A and R are true, and R explains A.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ifr-484-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Agricultural / Animal Husbandry Practice) with List II (Description / Example):\nList I:\nA. Kharif crops\nB. Rabi crops\nC. Mixed cropping\nD. Apiculture\nList II:\n1. Grown in winter season (November to April), e.g., wheat, gram, mustard\n2. Rearing honeybees such as *Apis mellifera* for honey and beeswax\n3. Grown in rainy season (June to October), e.g., paddy, maize, soybean\n4. Growing two or more crops simultaneously on the same piece of land (e.g., wheat + gram)",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Kharif is the monsoon crop, Rabi is the winter crop, and apiculture refers to bee-keeping.",
+    "explanation": "Kharif crops are grown in the rainy season (A-3); Rabi crops are grown in winter (B-1); mixed cropping grows two or more crops together on the same land (C-4); and apiculture is bee-keeping (D-2).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mpn-484-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A student heats $100\\text{ g}$ of ice at $-5^\\circ\\text{C}$ continuously in a beaker while recording the temperature. The temperature rises to $0^\\circ\\text{C}$, remains steady at $0^\\circ\\text{C}$ until all ice melts, then rises to $100^\\circ\\text{C}$, and remains steady at $100^\\circ\\text{C}$ while water boils into steam. Why does the temperature stay constant at $0^\\circ\\text{C}$ and $100^\\circ\\text{C}$ despite continuous heating?",
+    "options": [
+      "The supplied heat (latent heat) is used to overcome the forces of attraction between particles to change the state without increasing kinetic energy (temperature)",
+      "The thermometer stops responding whenever a phase change occurs",
+      "All supplied heat escapes immediately into the air at $0^\\circ\\text{C}$ and $100^\\circ\\text{C}$",
+      "The specific heat capacity of water becomes zero at $0^\\circ\\text{C}$ and $100^\\circ\\text{C}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about latent heat of fusion and latent heat of vaporisation.",
+    "explanation": "During melting ($0^\\circ\\text{C}$) and boiling ($100^\\circ\\text{C}$), the supplied heat energy—called latent heat—is absorbed to break or weaken the intermolecular forces of attraction between particles during the change of state, rather than raising their average kinetic energy (temperature).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mot-484-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): An object moving along a circular path with constant speed is in accelerated motion.\nReason (R): Although the speed remains constant, the direction of motion (and hence the velocity vector) changes continuously at every point on the circular path.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Velocity is a vector quantity having both magnitude (speed) and direction.",
+    "explanation": "Acceleration is the rate of change of velocity. In uniform circular motion, speed is constant, but the direction of velocity changes continuously along the tangent, producing centripetal acceleration. Both A and R are true, and R explains A.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-snd-484-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Sound Concept) with List II (Controlling Factor / Value):\nList I:\nA. Pitch of sound\nB. Loudness of sound\nC. Minimum distance for a distinct echo in air at $22^\\circ\\text{C}$ ($v = 344\\text{ m s}^{-1}$, persistence $= 0.1\\text{ s}$)\nD. Ultrasound ($> 20\\text{ kHz}$)\nList II:\n1. Determined by amplitude ($A$) of vibration\n2. Used in echocardiography and detecting cracks in metal blocks\n3. Determined by frequency ($\\nu$) of the sound wave\n4. $17.2\\text{ m}$ from the reflecting obstacle",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "For echo, total round-trip distance is $2d = v \\times t = 344 \\times 0.1 = 34.4\\text{ m}$.",
+    "explanation": "Pitch depends on frequency (A-3); loudness depends on amplitude (B-1); minimum echo distance is $d = \\frac{344 \\times 0.1}{2} = 17.2\\text{ m}$ (C-4); and ultrasound above $20\\text{ kHz}$ is used in medical imaging and flaw detection (D-2).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-sa-484-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: Isotopes are atoms of the same element having the same atomic number ($Z$) but different mass numbers ($A$), so they possess similar chemical properties.\nStatement II: Isobars are atoms of different elements having different atomic numbers ($Z$) but the same mass number ($A$), such as $^{40}_{18}\\text{Ar}$ and $^{40}_{20}\\text{Ca}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Chemical properties depend on atomic number (number of protons/electrons), whereas mass number is protons + neutrons.",
+    "explanation": "Isotopes share the same atomic number $Z$ (same electronic configuration and chemical properties) but differ in neutron count and mass number $A$ (Statement I is correct). Isobars have different $Z$ but the same mass number $A$, such as $^{40}_{18}\\text{Ar}$ and $^{40}_{20}\\text{Ca}$ (Statement II is correct).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  }
+]

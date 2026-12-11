@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-math-bt-490-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "On a rectangular grid diagram of city blocks, a courier starts at $(0, 0)$ and moves only $1$ unit Right ($R$) or $1$ unit Up ($U$) at each step to reach $(8, 5)$. How many distinct shortest paths exist, and how does this count relate to $(R + U)^{13}$?",
+    "options": [
+      "$1287$ paths, equal to the coefficient of $R^8 U^5$ in $(R + U)^{13}$",
+      "$1716$ paths, equal to the coefficient of $R^7 U^6$ in $(R + U)^{13}$",
+      "$715$ paths, equal to the coefficient of $R^8 U^5$ in $(R + U)^{13}$",
+      "$1287$ paths, equal to the coefficient of $R^8 U^5$ in $(R + U)^{8}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Every shortest path consists of $8 + 5 = 13$ steps ($8$ $R$'s and $5$ $U$'s); count $\\binom{13}{5}$.",
+    "explanation": "Reaching $(8, 5)$ from $(0, 0)$ requires $13$ steps in total: $8$ rightward ($R$) and $5$ upward ($U$). The number of distinct arrangements is $\\binom{13}{5} = \\frac{13 \\times 12 \\times 11 \\times 10 \\times 9}{5!} = 1287$, which is precisely the coefficient of $R^8 U^5$ in the binomial expansion of $(R + U)^{13}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-cnqe-490-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List I (Complex Expression / Locus in the Argand Plane) with List II (Geometric Description / Value):\nList I:\nA. $|z - 2| = |z - 4|$\nB. $|z - 3i| = 5$\nC. $\\arg\\left(\\frac{z - 1}{z + 1}\\right) = \\frac{\\pi}{2}$\nD. $1 + \\omega + \\omega^2$ ($\\omega$ is a non-real cube root of unity)\nList II:\n1. Circle centred at $(0, 3)$ with radius $5$\n2. $0$\n3. Straight line $\\operatorname{Re}(z) = 3$ (perpendicular bisector of $(2,0)$ and $(4,0)$)\n4. Upper semicircle on the diameter joining $(-1, 0)$ and $(1, 0)$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "$|z - z_1| = |z - z_2|$ is the perpendicular bisector of $z_1 z_2$, and $\\arg\\left(\\frac{z - 1}{z + 1}\\right) = \\frac{\\pi}{2}$ means the angle subtended by $[-1, 1]$ at $z$ is $90^\\circ$.",
+    "explanation": "$|z - 2| = |z - 4|$ represents the perpendicular bisector $\\operatorname{Re}(z) = 3$ (A-3); $|z - 3i| = 5$ is a circle centred at $(0, 3)$ of radius $5$ (B-1); $\\arg\\left(\\frac{z - 1}{z + 1}\\right) = \\frac{\\pi}{2}$ traces the upper semicircle on diameter $[-1, 1]$ (C-4); and $1 + \\omega + \\omega^2 = 0$ (D-2).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-cg-490-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A circle passes through the origin $(0, 0)$ and cuts intercepts $6$ and $8$ on the positive $x$-axis and positive $y$-axis, respectively. What are the coordinates of its centre and its radius?",
+    "options": [
+      "Centre $(3, 4)$ and radius $5\\text{ units}$",
+      "Centre $(6, 8)$ and radius $10\\text{ units}$",
+      "Centre $(3, 4)$ and radius $25\\text{ units}$",
+      "Centre $(4, 3)$ and radius $5\\text{ units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The chord joining $(6, 0)$ and $(0, 8)$ subtends a $90^\\circ$ angle at the origin, so it must be a diameter of the circle.",
+    "explanation": "Since $(6, 0)$ and $(0, 8)$ subtend a right angle at $(0, 0)$, the segment joining $(6, 0)$ and $(0, 8)$ is a diameter. Its midpoint gives the centre $\\left(\\frac{6+0}{2}, \\frac{0+8}{2}\\right) = (3, 4)$, and the radius is $\\sqrt{3^2 + 4^2} = 5\\text{ units}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-di-490-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A curve-sketching diagram displays $y = x^3 \\cos^2 x + \\sin^5 x + 2$ on the symmetric interval $[-\\pi, \\pi]$. Using odd-even symmetry, what is the value of $\\int_{-\\pi}^{\\pi} (x^3 \\cos^2 x + \\sin^5 x + 2)\\,dx$?",
+    "options": [
+      "$4\\pi$",
+      "$2\\pi$",
+      "$0$",
+      "$8\\pi$"
+    ],
+    "correctIndex": 0,
+    "hint": "For any odd continuous function $g(x)$, $\\int_{-a}^a g(x)\\,dx = 0$.",
+    "explanation": "Both $x^3 \\cos^2 x$ ($\\text{odd} \\times \\text{even}$) and $\\sin^5 x$ are odd functions, so their integrals over $[-\\pi, \\pi]$ vanish. The remaining constant term integrates to $\\int_{-\\pi}^{\\pi} 2\\,dx = 2[\\pi - (-\\pi)] = 4\\pi$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-de-490-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Differential Equation) with List II (Order/Degree or Integrating Factor):\nList I:\nA. $\\left(\\frac{d^2 y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + y = 0$\nB. $\\frac{dy}{dx} + \\frac{y}{x} = x^2$ ($x > 0$)\nC. $\\frac{dy}{dx} + y\\tan x = \\sec x$\nD. $\\frac{d^3 y}{dx^3} + \\sin\\left(\\frac{dy}{dx}\\right) = 0$\nList II:\n1. Integrating factor $= x$\n2. Order $= 3$, Degree not defined\n3. Order $= 2$, Degree $= 3$\n4. Integrating factor $= \\sec x$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\text{IF} = e^{\\int P(x)\\,dx}$ for B and C, and check whether D is a polynomial in derivatives.",
+    "explanation": "Equation A has highest derivative order $2$ with power $3$ (A-3). For B, $\\text{IF} = e^{\\int (1/x)\\,dx} = x$ (B-1). For C, $\\text{IF} = e^{\\int \\tan x\\,dx} = \\sec x$ (C-4). Equation D has order $3$, and degree is undefined due to $\\sin(dy/dx)$ (D-2).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-ic-490-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A region diagram in the first quadrant shows the area enclosed between the two parabolas $y^2 = 4x$ and $x^2 = 4y$, which intersect at $(0, 0)$ and $(4, 4)$. What is the exact area of this enclosed region?",
+    "options": [
+      "$\\frac{16}{3}\\text{ sq. units}$",
+      "$\\frac{32}{3}\\text{ sq. units}$",
+      "$\\frac{8}{3}\\text{ sq. units}$",
+      "$4\\text{ sq. units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $\\int_0^4 \\left(2\\sqrt{x} - \\frac{x^2}{4}\\right)\\,dx$.",
+    "explanation": "On $[0, 4]$, $y = 2\\sqrt{x}$ lies above $y = \\frac{x^2}{4}$. The enclosed area is $\\int_0^4 \\left(2x^{1/2} - \\frac{x^2}{4}\\right)\\,dx = \\left[\\frac{4}{3}x^{3/2} - \\frac{x^3}{12}\\right]_0^4 = \\frac{4}{3}(8) - \\frac{64}{12} = \\frac{32}{3} - \\frac{16}{3} = \\frac{16}{3}\\text{ sq. units}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-lcd-490-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "If the function $f(x) = \\begin{cases} \\frac{1 - \\cos 4x}{x^2}, & x \\ne 0 \\\\ k, & x = 0 \\end{cases}$ is continuous at $x = 0$, what is the value of $k$?",
+    "options": [
+      "$8$",
+      "$4$",
+      "$2$",
+      "$16$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $1 - \\cos 4x = 2\\sin^2(2x)$ and $\\lim_{\\theta \\to 0} \\frac{\\sin\\theta}{\\theta} = 1$.",
+    "explanation": "For continuity at $x = 0$, $k = \\lim_{x \\to 0} \\frac{1 - \\cos 4x}{x^2} = \\lim_{x \\to 0} \\frac{2\\sin^2(2x)}{x^2} = 2 \\times 4 \\lim_{x \\to 0} \\left(\\frac{\\sin 2x}{2x}\\right)^2 = 8 \\times 1 = 8$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-md-490-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): If $A$ is a $3 \\times 3$ skew-symmetric matrix with real entries, then $\\det(A) = 0$.\nReason (R): For any skew-symmetric matrix $A$ of order $n$, $A^T = -A$, so $\\det(A) = \\det(A^T) = (-1)^n \\det(A)$; when $n$ is odd, $\\det(A) = -\\det(A) \\implies \\det(A) = 0$.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\det(A^T) = \\det(A)$ and $\\det(-A) = (-1)^n \\det(A)$ for $n = 3$.",
+    "explanation": "Since $A^T = -A$ for a skew-symmetric matrix and $n = 3$ is odd, $\\det(A) = \\det(A^T) = \\det(-A) = (-1)^3 \\det(A) = -\\det(A)$, which forces $2\\det(A) = 0 \\implies \\det(A) = 0$. Both A and R are true, and R explains A.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-pc-490-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "How many $4$-digit even numbers strictly greater than $3000$ can be formed using the digits $\\{1, 2, 3, 4, 5, 6\\}$ if repetition of digits is not allowed?",
+    "options": [
+      "$120$",
+      "$96$",
+      "$144$",
+      "$72$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split into two cases for the units digit: $2$ (leaves all $4$ choices $\\{3,4,5,6\\}$ for the thousands place) vs $4$ or $6$ (leaves $3$ choices for the thousands place).",
+    "explanation": "For the number to be $> 3000$ and even: if the units digit is $2$ ($1$ choice), the thousands digit has $4$ choices ($\\{3,4,5,6\\}$) and the middle two digits have $4 \\times 3 = 12$ choices, giving $1 \\times 4 \\times 12 = 48$ numbers. If the units digit is $4$ or $6$ ($2$ choices), the thousands digit has $3$ remaining choices from $\\{3,4,5,6\\}$ and the middle two have $4 \\times 3 = 12$ choices, giving $2 \\times 3 \\times 12 = 72$ numbers. Total $= 48 + 72 = 120$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-qe-490-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: If $\\alpha$ and $\\beta$ are the roots of $x^2 - 5x + 6 = 0$, then $\\alpha^3 + \\beta^3 = 35$.\nStatement II: For any two numbers $\\alpha$ and $\\beta$, $\\alpha^3 + \\beta^3 = (\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta)$.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Use Vieta's formulas $\\alpha + \\beta = 5$, $\\alpha\\beta = 6$ in the algebraic identity.",
+    "explanation": "By Vieta's formulas, $\\alpha + \\beta = 5$ and $\\alpha\\beta = 6$. Using the identity $\\alpha^3 + \\beta^3 = (\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta)$ (Statement II), we get $5^3 - 3(6)(5) = 125 - 90 = 35$ (Statement I). Both statements are correct.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-ss-490-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In an arithmetic progression (A.P.), the $5\\text{th}$ term is $19$ and the $11\\text{th}$ term is $43$. What is the sum of the first $20$ terms ($S_{20}$) of this A.P.?",
+    "options": [
+      "$820$",
+      "$800$",
+      "$780$",
+      "$860$"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $a + 4d = 19$ and $a + 10d = 43$ for $a$ and $d$, then compute $S_{20} = \\frac{20}{2}[2a + 19d]$.",
+    "explanation": "Subtracting $a + 4d = 19$ from $a + 10d = 43$ gives $6d = 24 \\implies d = 4$, and $a = 19 - 4(4) = 3$. Therefore, $S_{20} = \\frac{20}{2}[2(3) + 19(4)] = 10(6 + 76) = 820$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-srf-490-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In a Cartesian graph diagram of $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = x^3 + x$, every horizontal line $y = c$ ($c \\in \\mathbb{R}$) intersects the curve at exactly one point because $f'(x) = 3x^2 + 1 > 0$ for all $x \\in \\mathbb{R}$ and $\\lim_{x \\to \\pm\\infty} f(x) = \\pm\\infty$. What does this imply about $f$?",
+    "options": [
+      "$f$ is both one-one (injective) and onto (surjective), hence bijective and invertible on $\\mathbb{R}$",
+      "$f$ is one-one (injective) but not onto (surjective)",
+      "$f$ is onto (surjective) but not one-one (injective)",
+      "$f$ is neither one-one nor onto on $\\mathbb{R}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Every horizontal line meeting the graph *at most once* proves injectivity, and *at least once* proves surjectivity.",
+    "explanation": "Because $f'(x) = 3x^2 + 1 > 0$ everywhere, $f$ is strictly increasing and thus one-one (injective). Because $f$ is continuous with range $(-\\infty, \\infty) = \\mathbb{R}$, every $y \\in \\mathbb{R}$ has a pre-image, making $f$ onto (surjective). Hence $f$ is bijective and invertible.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-sp-490-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A bag contains $4$ red and $6$ black balls. Two balls are drawn one after another without replacement. What is the probability that both drawn balls are red?",
+    "options": [
+      "$\\frac{2}{15}$",
+      "$\\frac{4}{25}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{15}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply the probability of drawing a red ball first ($4/10$) by the conditional probability of drawing a second red ball ($3/9$).",
+    "explanation": "Without replacement, $P(\\text{both red}) = \\frac{4}{10} \\times \\frac{3}{9} = \\frac{12}{90} = \\frac{2}{15}$ (equivalently, $\\frac{\\binom{4}{2}}{\\binom{10}{2}} = \\frac{6}{45} = \\frac{2}{15}$).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-3d-490-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: The direction cosines $(l, m, n)$ of any line in 3D space satisfy $l^2 + m^2 + n^2 = 1$.\nStatement II: A line equally inclined to the positive $x$-, $y$-, and $z$-axes has direction cosines $\\left(\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}\\right)$ and makes an angle $\\cos^{-1}\\left(\\frac{1}{\\sqrt{3}}\\right)$ with each axis.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Set $l = m = n > 0$ in $l^2 + m^2 + n^2 = 1$.",
+    "explanation": "Direction cosines satisfy $l^2 + m^2 + n^2 = 1$ (Statement I). When a line is equally inclined to the positive axes, $l = m = n > 0$, giving $3l^2 = 1 \\implies l = m = n = \\frac{1}{\\sqrt{3}}$, so the angle with each axis is $\\cos^{-1}\\left(\\frac{1}{\\sqrt{3}}\\right)$ (Statement II). Both statements are correct.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-math-trig-490-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "What is the exact value of $\\cos 20^\\circ \\cos 40^\\circ \\cos 60^\\circ \\cos 80^\\circ$?",
+    "options": [
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{32}$",
+      "$\\frac{\\sqrt{3}}{16}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the identity $\\cos\\theta \\cos(60^\\circ - \\theta) \\cos(60^\\circ + \\theta) = \\frac{1}{4}\\cos(3\\theta)$ with $\\theta = 20^\\circ$, then multiply by $\\cos 60^\\circ = \\frac{1}{2}$.",
+    "explanation": "Using $\\cos\\theta \\cos(60^\\circ - \\theta) \\cos(60^\\circ + \\theta) = \\frac{1}{4}\\cos(3\\theta)$ for $\\theta = 20^\\circ$, we get $\\cos 20^\\circ \\cos 40^\\circ \\cos 80^\\circ = \\frac{1}{4}\\cos 60^\\circ = \\frac{1}{8}$. Multiplying by the remaining $\\cos 60^\\circ = \\frac{1}{2}$ yields $\\frac{1}{8} \\times \\frac{1}{2} = \\frac{1}{16}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

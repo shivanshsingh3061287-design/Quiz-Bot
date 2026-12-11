@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-math-vec-491-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A 3D parallelepiped diagram has three coterminous edges represented by the vectors $\\vec{a} = 2\\hat{i} - 3\\hat{j} + \\hat{k}$, $\\vec{b} = \\hat{i} + \\hat{j} - \\hat{k}$, and $\\vec{c} = 3\\hat{i} - \\hat{j} + 2\\hat{k}$. What is the volume of this parallelepiped?",
+    "options": [
+      "$13\\text{ cubic units}$",
+      "$11\\text{ cubic units}$",
+      "$21\\text{ cubic units}$",
+      "$9\\text{ cubic units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The volume of a parallelepiped with coterminous edges $\\vec{a}, \\vec{b}, \\vec{c}$ is $|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$.",
+    "explanation": "The scalar triple product is $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = \\begin{vmatrix} 2 & -3 & 1 \\\\ 1 & 1 & -1 \\\\ 3 & -1 & 2 \\end{vmatrix} = 2(2 - 1) - (-3)(2 + 3) + 1(-1 - 3) = 2 + 15 - 4 = 13$. Hence, the volume is $|13| = 13\\text{ cubic units}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-ce-491-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Electrical Concept / Circuit) with List II (Governing Principle / Formula):\nList I:\nA. Balanced Wheatstone bridge\nB. Kirchhoff's Junction Rule\nC. Kirchhoff's Loop Rule\nD. Drift velocity ($v_d$)\nList II:\n1. Conservation of electric charge ($\\sum I = 0$)\n2. $v_d = \\frac{I}{n e A}$\n3. Null deflection in galvanometer ($\\frac{R_1}{R_2} = \\frac{R_3}{R_4}$)\n4. Conservation of energy ($\\sum \\Delta V = 0$)",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Junction rule conserves charge; loop rule conserves energy.",
+    "explanation": "A balanced Wheatstone bridge shows zero galvanometer current when $\\frac{R_1}{R_2} = \\frac{R_3}{R_4}$ (A-3); Kirchhoff's junction rule reflects charge conservation (B-1); loop rule reflects energy conservation (C-4); and drift velocity satisfies $I = n e A v_d$ (D-2).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-dnan-491-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "An $\\alpha$-particle ($m_\\alpha = 4m_p$, $q_\\alpha = 2q_p$) and a proton are accelerated from rest through the same potential difference $V$. What is the ratio of their de Broglie wavelengths $\\frac{\\lambda_\\alpha}{\\lambda_p}$?",
+    "options": [
+      "$\\frac{1}{2\\sqrt{2}}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$2\\sqrt{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lambda = \\frac{h}{\\sqrt{2mqV}}$ so that $\\lambda \\propto \\frac{1}{\\sqrt{mq}}$ at fixed $V$.",
+    "explanation": "Since $\\lambda = \\frac{h}{\\sqrt{2mqV}}$ and $V$ is the same for both particles, $\\frac{\\lambda_\\alpha}{\\lambda_p} = \\sqrt{\\frac{m_p q_p}{m_\\alpha q_\\alpha}} = \\sqrt{\\frac{1 \\times 1}{4 \\times 2}} = \\frac{1}{\\sqrt{8}} = \\frac{1}{2\\sqrt{2}}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-emw-491-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On a labelled electromagnetic spectrum chart arranged in order of increasing frequency (decreasing wavelength), four regions appear in sequence: Radio waves $\\to$ Microwaves $\\to$ Region X $\\to$ Visible light $\\to$ Region Y $\\to$ X-rays $\\to$ Gamma rays. Which option correctly identifies X and Y along with a standard application of each?",
+    "options": [
+      "X = Infrared (remote controls, thermal imaging); Y = Ultraviolet (water purification / sterilisation)",
+      "X = Ultraviolet; Y = Infrared",
+      "X = Gamma rays; Y = Infrared",
+      "X = Infrared; Y = Radio waves"
+    ],
+    "correctIndex": 0,
+    "hint": "Visible light sits between Infrared (lower frequency) and Ultraviolet (higher frequency).",
+    "explanation": "In order of increasing frequency, Infrared lies between Microwaves and Visible light (X), while Ultraviolet lies between Visible light and X-rays (Y). Infrared is used in remote controls and thermal imaging, and UV is used in water purifiers to kill microbes.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-edes-491-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a Vernier callipers experiment, $1\\text{ main scale division (MSD)} = 1\\text{ mm}$, and $10\\text{ vernier scale divisions (VSD)}$ coincide with $9\\text{ MSD}$. When measuring the diameter of a cylinder (with zero error $= 0$), the zero of the vernier scale lies just past $2.4\\text{ cm}$ on the main scale and the $6\\text{th}$ vernier division coincides with a main scale mark. What are the least count (LC) and the measured diameter?",
+    "options": [
+      "$\\text{LC} = 0.01\\text{ cm}$ and diameter $= 2.46\\text{ cm}$",
+      "$\\text{LC} = 0.02\\text{ cm}$ and diameter $= 2.52\\text{ cm}$",
+      "$\\text{LC} = 0.01\\text{ cm}$ and diameter $= 2.406\\text{ cm}$",
+      "$\\text{LC} = 0.1\\text{ cm}$ and diameter $= 3.0\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD}$, then use $\\text{Reading} = \\text{MSR} + (\\text{VSR} \\times \\text{LC})$.",
+    "explanation": "Here $1\\text{ VSD} = \\frac{9}{10}\\text{ MSD} = 0.9\\text{ mm}$, so $\\text{LC} = 1\\text{ mm} - 0.9\\text{ mm} = 0.1\\text{ mm} = 0.01\\text{ cm}$. The measured diameter is $2.4\\text{ cm} + (6 \\times 0.01\\text{ cm}) = 2.46\\text{ cm}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-es-491-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Three point charges $+q$, $+2q$, and $-q$ are placed at the three vertices of an equilateral triangle of side length $a$. What is the total electrostatic potential energy $U$ of this system of charges?",
+    "options": [
+      "$-\\frac{q^2}{4\\pi\\varepsilon_0 a}$",
+      "$+\\frac{q^2}{4\\pi\\varepsilon_0 a}$",
+      "$-\\frac{3q^2}{4\\pi\\varepsilon_0 a}$",
+      "$0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum $\\frac{1}{4\\pi\\varepsilon_0 a} q_i q_j$ over all three pairs of charges.",
+    "explanation": "Summing over the three pairs: $U = \\frac{1}{4\\pi\\varepsilon_0 a}\\left[(+q)(+2q) + (+2q)(-q) + (+q)(-q)\\right] = \\frac{q^2}{4\\pi\\varepsilon_0 a}(2 - 2 - 1) = -\\frac{q^2}{4\\pi\\varepsilon_0 a}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-emiac-491-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A circular coil of $50\\text{ turns}$ and cross-sectional area $0.04\\text{ m}^2$ is placed with its plane perpendicular to a uniform magnetic field $B$ that decreases uniformly from $0.8\\text{ T}$ to $0.2\\text{ T}$ in $0.3\\text{ s}$. If the total resistance of the coil is $4\\text{ }\\Omega$, what are the magnitudes of the induced emf $\\mathcal{E}$ and induced current $I$?",
+    "options": [
+      "$\\mathcal{E} = 4.0\\text{ V}$ and $I = 1.0\\text{ A}$",
+      "$\\mathcal{E} = 2.0\\text{ V}$ and $I = 0.5\\text{ A}$",
+      "$\\mathcal{E} = 0.08\\text{ V}$ and $I = 0.02\\text{ A}$",
+      "$\\mathcal{E} = 8.0\\text{ V}$ and $I = 2.0\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Faraday's law $|\\mathcal{E}| = NA\\left|\\frac{\\Delta B}{\\Delta t}\\right|$ and Ohm's law $I = \\frac{|\\mathcal{E}|}{R}$.",
+    "explanation": "The induced emf magnitude is $|\\mathcal{E}| = 50 \\times 0.04 \\times \\frac{0.8 - 0.2}{0.3} = 2.0 \\times 2.0 = 4.0\\text{ V}$. The induced current is $I = \\frac{4.0}{4} = 1.0\\text{ A}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-kin-491-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In projectile motion on level ground (neglecting air resistance), the horizontal range $R$ is identical for complementary launch angles $\\theta$ and $90^\\circ - \\theta$ at the same initial speed $u$.\nReason (R): The horizontal range is $R = \\frac{u^2 \\sin(2\\theta)}{g}$, and $\\sin\\left(2(90^\\circ - \\theta)\\right) = \\sin(180^\\circ - 2\\theta) = \\sin(2\\theta)$.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Check $\\sin(180^\\circ - 2\\theta)$ in the range formula.",
+    "explanation": "Replacing $\\theta$ by $90^\\circ - \\theta$ in $R = \\frac{u^2 \\sin(2\\theta)}{g}$ gives $\\frac{u^2 \\sin(180^\\circ - 2\\theta)}{g} = \\frac{u^2 \\sin(2\\theta)}{g}$, proving identical ranges. Both A and R are true, and R explains A.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-mem-491-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Two long, straight, parallel wires separated by $d = 10\\text{ cm}$ carry steady currents $I_1 = 4\\text{ A}$ and $I_2 = 6\\text{ A}$ in the same direction. What is the magnitude and nature of the magnetic force per unit length between them? (Take $\\frac{\\mu_0}{2\\pi} = 2 \\times 10^{-7}\\text{ T m A}^{-1}$).",
+    "options": [
+      "$4.8 \\times 10^{-5}\\text{ N m}^{-1}$, attractive",
+      "$4.8 \\times 10^{-5}\\text{ N m}^{-1}$, repulsive",
+      "$4.8 \\times 10^{-7}\\text{ N m}^{-1}$, attractive",
+      "$2.4 \\times 10^{-5}\\text{ N m}^{-1}$, repulsive"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$ with $d = 0.10\\text{ m}$; parallel currents attract.",
+    "explanation": "Force per unit length is $\\frac{F}{L} = \\frac{2 \\times 10^{-7} \\times 4 \\times 6}{0.10} = 4.8 \\times 10^{-5}\\text{ N m}^{-1}$. Since the currents flow in the same direction, the force is attractive.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-opt-491-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: Total internal reflection (TIR) occurs only when light travels from an optically denser medium to an optically rarer medium and the angle of incidence exceeds the critical angle ($i > i_c$).\nStatement II: For a glass-air interface with $n_{\\text{glass}} = \\sqrt{2}$ and $n_{\\text{air}} = 1$, the critical angle is $i_c = 45^\\circ$.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Snell's law at the critical angle: $\\sin i_c = \\frac{n_{\\text{rarer}}}{n_{\\text{denser}}}$.",
+    "explanation": "Statement I states the two necessary conditions for TIR. For $n_{\\text{glass}} = \\sqrt{2}$ and $n_{\\text{air}} = 1$, $\\sin i_c = \\frac{1}{\\sqrt{2}} \\implies i_c = 45^\\circ$ (Statement II). Both statements are correct.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-ow-491-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A progressive transverse wave on a string is described by $y(x, t) = 0.04\\sin(20\\pi t - 0.5\\pi x)$, where $x$ and $y$ are in metres and $t$ is in seconds. What are the frequency $\\nu$, wavelength $\\lambda$, and wave speed $v$?",
+    "options": [
+      "$\\nu = 10\\text{ Hz}$, $\\lambda = 4\\text{ m}$, $v = 40\\text{ m s}^{-1}$",
+      "$\\nu = 20\\text{ Hz}$, $\\lambda = 2\\text{ m}$, $v = 40\\text{ m s}^{-1}$",
+      "$\\nu = 10\\text{ Hz}$, $\\lambda = 2\\text{ m}$, $v = 20\\text{ m s}^{-1}$",
+      "$\\nu = 5\\text{ Hz}$, $\\lambda = 4\\text{ m}$, $v = 20\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare with $y = A\\sin(\\omega t - kx)$ to extract $\\omega = 2\\pi\\nu$ and $k = \\frac{2\\pi}{\\lambda}$.",
+    "explanation": "Here $\\omega = 20\\pi\\text{ rad s}^{-1} \\implies \\nu = \\frac{20\\pi}{2\\pi} = 10\\text{ Hz}$, and $k = 0.5\\pi\\text{ m}^{-1} \\implies \\lambda = \\frac{2\\pi}{0.5\\pi} = 4\\text{ m}$. Thus, wave speed $v = \\nu\\lambda = 10 \\times 4 = 40\\text{ m s}^{-1}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-psl-491-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "On a stress-strain diagram for a ductile metal wire, Region O–A is linear (Hooke's law), Point B is the yield point (elastic limit), Point D is the ultimate tensile strength, and Point E is the fracture point. What happens if the tensile load is completely removed at a point between B and D?",
+    "options": [
+      "The wire does not return to its original zero-strain length and retains a permanent plastic deformation (permanent set)",
+      "The wire returns completely to zero strain along the original straight line A–O",
+      "The wire fractures immediately upon unloading",
+      "The wire's Young's modulus becomes infinite"
+    ],
+    "correctIndex": 0,
+    "hint": "Beyond the elastic limit (Point B), deformation enters the plastic region.",
+    "explanation": "Between the yield point (B) and the ultimate tensile strength (D), the material undergoes plastic deformation. When the load is removed, it unloads along a line parallel to the elastic region and retains a permanent strain (permanent set).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-phy-wep-491-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A spring of force constant $k = 800\\text{ N m}^{-1}$ is initially compressed by $x_1 = 0.05\\text{ m}$ from its natural length. How much additional work is required to compress it further from $x_1 = 0.05\\text{ m}$ to $x_2 = 0.15\\text{ m}$?",
+    "options": [
+      "$8.0\\text{ J}$",
+      "$9.0\\text{ J}$",
+      "$4.0\\text{ J}$",
+      "$1.0\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $W = \\frac{1}{2}k(x_2^2 - x_1^2)$.",
+    "explanation": "Additional work required equals the change in elastic potential energy: $W = \\frac{1}{2}(800)(0.15^2 - 0.05^2) = 400(0.0225 - 0.0025) = 400 \\times 0.02 = 8.0\\text{ J}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-bhw-491-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: Active immunity is slow and takes time to mount its full effective response, whereas passive immunity (such as anti-tetanus serum or colostrum IgA) provides immediate protection via ready-made antibodies.\nStatement II: Both active and passive immunity generate long-lasting immunological memory cells in the recipient's body.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Memory cells are produced only when the host's own immune system encounters the antigen.",
+    "explanation": "Statement I is correct: active immunity develops slowly, while passive immunity delivers pre-formed antibodies for rapid protection. Statement II is incorrect because only active immunity induces immunological memory; passive immunity is short-lived and does not form memory cells.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ba-491-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Mature functional human insulin consists of an A-chain of $21$ amino acids and a B-chain of $30$ amino acids linked by disulphide bridges. How many peptide bonds and how many total disulphide bonds (both interchain and intrachain) are present in one mature human insulin molecule?",
+    "options": [
+      "$49$ peptide bonds and $3$ disulphide bonds",
+      "$50$ peptide bonds and $2$ disulphide bonds",
+      "$51$ peptide bonds and $3$ disulphide bonds",
+      "$49$ peptide bonds and $2$ disulphide bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "A polypeptide of $n$ amino acids has $n - 1$ peptide bonds, and mature insulin has $2$ interchain plus $1$ intrachain disulphide bond.",
+    "explanation": "The A-chain ($21$ amino acids) has $21 - 1 = 20$ peptide bonds, and the B-chain ($30$ amino acids) has $30 - 1 = 29$ peptide bonds, giving $20 + 29 = 49$ peptide bonds in total. Mature insulin contains $3$ disulphide bonds ($2$ interchain and $1$ intrachain within the A-chain).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-math-rn-475-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given that $\\text{HCF}(306, 657) = 9$, what are $\\text{LCM}(306, 657)$ and the sum of the digits of this $\\text{LCM}$?",
+    "options": [
+      "$22338$ and digit sum $= 18$",
+      "$22338$ and digit sum $= 16$",
+      "$20104$ and digit sum $= 7$",
+      "$22383$ and digit sum $= 18$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $\\text{HCF}(a, b) \\times \\text{LCM}(a, b) = a \\times b$.",
+    "explanation": "Using $\\text{LCM}(306, 657) = \\frac{306 \\times 657}{9} = 34 \\times 657 = 22338$. Adding its digits gives $2 + 2 + 3 + 3 + 8 = 18$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sat-475-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case Study: A vertical flagstaff of height $h$ stands on top of a $12\\text{ m}$ tall building. From a point $P$ on level ground, the angle of elevation of the bottom of the flagstaff is $45^\\circ$ and that of the top of the flagstaff is $60^\\circ$. What are the horizontal distance of $P$ from the building and the height $h$ of the flagstaff?",
+    "options": [
+      "$12\\text{ m}$ and $12(\\sqrt{3} - 1)\\text{ m}$",
+      "$12\\text{ m}$ and $12\\sqrt{3}\\text{ m}$",
+      "$12\\sqrt{3}\\text{ m}$ and $12(\\sqrt{3} - 1)\\text{ m}$",
+      "$12\\text{ m}$ and $12(\\sqrt{3} + 1)\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\tan 45^\\circ = \\frac{12}{x}$ to find distance $x$, then $\\tan 60^\\circ = \\frac{12 + h}{x}$.",
+    "explanation": "From the building height, $\\tan 45^\\circ = \\frac{12}{x} \\implies x = 12\\text{ m}$. From the top of the flagstaff, $\\tan 60^\\circ = \\frac{12 + h}{12} \\implies 12 + h = 12\\sqrt{3} \\implies h = 12(\\sqrt{3} - 1)\\text{ m}$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-stat-475-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In a grouped frequency distribution of marks for $40$ students, the assumed mean is $a = 50$, the uniform class width is $h = 10$, and $\\sum f_i u_i = 20$ (where $u_i = \\frac{x_i - a}{h}$). Using the step-deviation method, what is the mean marks of the class?",
+    "options": [
+      "$55$",
+      "$52$",
+      "$60$",
+      "$54$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $\\bar{x} = a + h\\left(\\frac{\\sum f_i u_i}{\\sum f_i}\\right)$.",
+    "explanation": "By the step-deviation formula, $\\bar{x} = 50 + 10\\left(\\frac{20}{40}\\right) = 50 + 5 = 55$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sav-475-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A solid iron pole consists of a right circular cylinder of height $200\\text{ cm}$ and base diameter $24\\text{ cm}$, surmounted by another right circular cylinder of height $50\\text{ cm}$ and radius $8\\text{ cm}$. Taking $\\pi = 3.14$, what is the total volume of the iron pole?",
+    "options": [
+      "$100480\\text{ cm}^3$",
+      "$90432\\text{ cm}^3$",
+      "$110528\\text{ cm}^3$",
+      "$80384\\text{ cm}^3$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\pi r_1^2 h_1 + \\pi r_2^2 h_2$ with $r_1 = \\frac{24}{2} = 12\\text{ cm}$ and $r_2 = 8\\text{ cm}$.",
+    "explanation": "The lower cylinder has volume $\\pi(12^2)(200) = 28800\\pi\\text{ cm}^3$, and the upper cylinder has volume $\\pi(8^2)(50) = 3200\\pi\\text{ cm}^3$. Summing gives $32000\\pi = 32000 \\times 3.14 = 100480\\text{ cm}^3$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-tri-475-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): If $\\triangle ABC \\sim \\triangle PQR$ with corresponding side ratio $AB : PQ = 3 : 5$, then the ratio of their perimeters is also $3 : 5$.\nReason (R): In similar triangles, all three pairs of corresponding sides share the same constant ratio $k = \\frac{AB}{PQ} = \\frac{BC}{QR} = \\frac{CA}{RP}$, so $\\frac{AB + BC + CA}{PQ + QR + RP} = k = \\frac{3}{5}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast perimeter ratio ($k$) with area ratio ($k^2$) for similar triangles.",
+    "explanation": "Because $AB = k\\,PQ$, $BC = k\\,QR$, and $CA = k\\,RP$, factoring $k$ out of the sum of sides gives $\\frac{\\text{Perimeter}(\\triangle ABC)}{\\text{Perimeter}(\\triangle PQR)} = k = \\frac{3}{5}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-cre-475-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "During the electrolysis of acidified water in a laboratory apparatus, two inverted test tubes collect gases over the cathode and anode. If $24\\text{ mL}$ of gas is collected at the cathode, identify the gas at the cathode, the gas at the anode, and the volume of gas collected at the anode.",
+    "options": [
+      "Hydrogen ($\\text{H}_2$) at cathode, Oxygen ($\\text{O}_2$) at anode, and $12\\text{ mL}$ at anode",
+      "Oxygen ($\\text{O}_2$) at cathode, Hydrogen ($\\text{H}_2$) at anode, and $12\\text{ mL}$ at anode",
+      "Hydrogen ($\\text{H}_2$) at cathode, Oxygen ($\\text{O}_2$) at anode, and $48\\text{ mL}$ at anode",
+      "Hydrogen ($\\text{H}_2$) at cathode, Oxygen ($\\text{O}_2$) at anode, and $24\\text{ mL}$ at anode"
+    ],
+    "correctIndex": 0,
+    "hint": "From $2\\text{H}_2\\text{O}(l) \\to 2\\text{H}_2(g) + \\text{O}_2(g)$, hydrogen and oxygen evolve in a $2 : 1$ volume ratio.",
+    "explanation": "Reduction of $\\text{H}^+$ at the cathode evolves $\\text{H}_2$ gas, while oxidation at the anode evolves $\\text{O}_2$ gas in a $2:1$ molar (and volume) ratio. Thus $24\\text{ mL}$ of $\\text{H}_2$ at the cathode corresponds to $\\frac{24}{2} = 12\\text{ mL}$ of $\\text{O}_2$ at the anode.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-lrr-475-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "An object is placed $15\\text{ cm}$ in front of a concave mirror of focal length $10\\text{ cm}$. What are the image distance $v$ and the linear magnification $m$?",
+    "options": [
+      "$v = -30\\text{ cm}$ and $m = -2$",
+      "$v = +30\\text{ cm}$ and $m = +2$",
+      "$v = -6\\text{ cm}$ and $m = -0.4$",
+      "$v = -30\\text{ cm}$ and $m = +2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the mirror formula $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$ with $u = -15\\text{ cm}$, $f = -10\\text{ cm}$, and $m = -\\frac{v}{u}$.",
+    "explanation": "From $\\frac{1}{v} = \\frac{1}{-10} - \\frac{1}{-15} = -\\frac{1}{10} + \\frac{1}{15} = -\\frac{1}{30}$, we get $v = -30\\text{ cm}$ (real image in front of the mirror). Magnification is $m = -\\frac{-30}{-15} = -2$ (inverted and twice the object size).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ds-475-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In a Human Development Report comparison, Country A has a per capita income of $\\$12000$, life expectancy of $74\\text{ years}$, and mean schooling of $11\\text{ years}$, whereas Country B has a higher per capita income of $\\$18000$, but life expectancy of $62\\text{ years}$ and mean schooling of $6\\text{ years}$. Why does Country A rank higher on the UNDP Human Development Index (HDI) than Country B?",
+    "options": [
+      "HDI measures overall human development across health, education, and income combined rather than per capita income alone",
+      "UNDP excludes income completely when computing HDI rankings",
+      "HDI penalizes countries whose per capita income exceeds $\\$15000$",
+      "Country A has a larger total population than Country B"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three dimensions used by UNDP to calculate the Human Development Index.",
+    "explanation": "Unlike the World Bank's income-only classification, the UNDP's HDI evaluates countries across three dimensions—longevity (health), educational attainment, and standard of living (per capita income)—allowing Country A to rank higher due to superior health and education outcomes.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-fwr-475-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Case Study: In Alwar district (Rajasthan), inhabitants of five villages declared $1200\\text{ hectares}$ of forest as the *Bhairodev Dakav 'Sonchuri'*, enforcing community rules that banned hunting and stopped outside encroachments. Similarly, patches of untouched forests called \"Sacred Groves\" exist across India. What conservation approach do these illustrate, and what sustains Sacred Groves?",
+    "options": [
+      "Community-led conservation; traditional nature worship and cultural/religious taboos against felling trees",
+      "Private commercial forestry; monoculture timber plantations for export",
+      "Ex-situ zoo conservation; strict exclusion of all indigenous communities",
+      "Industrial mining-offset policy; chemical fertilization of natural forests"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how local communities and traditional beliefs protect virgin forests in India.",
+    "explanation": "The *Bhairodev Dakav 'Sonchuri'* exemplifies community-led conservation, while Sacred Groves are virgin forest patches preserved untouched for centuries due to traditional nature worship and cultural taboos.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-grc-475-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "India's Constitution establishes a secular state with no official religion, guarantees freedom of conscience and religion (Article 25), and prohibits religious discrimination (Article 15). Under this constitutional framework, may the Indian state intervene in religious matters?",
+    "options": [
+      "Yes, to ensure equality within religious communities and abolish social evils such as untouchability",
+      "No, the state is barred from passing any social reform law affecting religious customs",
+      "Yes, but only to declare one majority religion as the state religion during emergencies",
+      "No, because secularism requires complete separation with zero legislative oversight of discrimination"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT explanation of Indian secularism allowing state intervention to ensure equality (e.g., banning untouchability).",
+    "explanation": "Indian secularism allows the state to intervene in religious matters on principled grounds to uphold constitutional equality and eliminate discriminatory practices such as untouchability (Article 17).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-gie-475-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Case Study: A smartphone company designs its circuit architecture in Bengaluru, sources display screens from South Korea, fabricates processors in Taiwan, assembles phones in Chennai, and markets them worldwide. Which multinational corporation (MNC) practice does this exemplify, and what primarily drives it?",
+    "options": [
+      "Interlinking production across countries to minimize production costs and maximize profits",
+      "Imposing strict national autarky to eliminate all cross-border trade",
+      "Restricting manufacturing to a single domestic factory regardless of wage differences",
+      "Eliminating supply-chain specialization in favour of barter trade"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider why MNCs split R&D, component manufacturing, and assembly across different regions.",
+    "explanation": "MNCs interlink production across countries by locating each stage where skilled labour, components, or proximity to markets offer the lowest production cost and highest efficiency.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mi-475-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A cotton textile mill purchases raw cotton for ₹$400000$, processes it into finished dyed fabric, and sells the final fabric for ₹$800000$. What are the gross value added (Final Output Value minus Raw Cotton Cost) by manufacturing and the percentage of the final selling price that this value addition represents?",
+    "options": [
+      "₹$400000$ and $50\\%$",
+      "₹$800000$ and $100\\%$",
+      "₹$400000$ and $25\\%$",
+      "₹$200000$ and $25\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract ₹$400000$ from ₹$800000$ and divide by ₹$800000$.",
+    "explanation": "Gross value added $= 800000 - 400000 = ₹400000$. As a percentage of the final selling price, this is $\\frac{400000}{800000} \\times 100\\% = 50\\%$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mer-475-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "A thermal power station consumes $2500\\text{ tonnes}$ of bituminous coal per day, while a neighbouring steel plant consumes $1500\\text{ tonnes}$ of coking coal per day. Over a $30$-day month, what is their combined coal consumption, and what percentage of this monthly total is used by the thermal power station?",
+    "options": [
+      "$120000\\text{ tonnes}$ and $62.5\\%$",
+      "$120000\\text{ tonnes}$ and $37.5\\%$",
+      "$75000\\text{ tonnes}$ and $62.5\\%$",
+      "$90000\\text{ tonnes}$ and $60.0\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $(2500 + 1500)$ by $30$ days, and compute $\\frac{2500}{4000} \\times 100\\%$.",
+    "explanation": "Combined daily usage is $2500 + 1500 = 4000\\text{ tonnes/day}$, giving $4000 \\times 30 = 120000\\text{ tonnes}$ in $30$ days. The thermal power station's share is $\\frac{2500}{4000} \\times 100\\% = 62.5\\%$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mc-475-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements:\nStatement I: Money eliminates the need for a double coincidence of wants by serving as a universally accepted medium of exchange.\nStatement II: Demand deposits held in bank accounts share the essential features of money because they can be withdrawn on demand and used to settle payments directly via cheques or digital transfers.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why currency and demand deposits together constitute modern forms of money.",
+    "explanation": "Money solves the barter limitation of double coincidence of wants, and demand deposits function as money because cheques/digital payments settle transactions directly without cash. Both statements are true.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ne-475-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "In Philip Veit's 1848 allegorical painting of **Germania**, the female figure wears a crown of oak leaves and holds a sword around which an olive branch is twined. What do the crown of oak leaves and the olive branch around the sword symbolize, respectively?",
+    "options": [
+      "Heroism and willingness to make peace",
+      "Readiness to fight and beginning of a new era",
+      "Being freed from bondage and strength of the German empire",
+      "Imperial monarchy and colonial expansion"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT symbol table for Germania: broken chains (being freed), breastplate with eagle (strength), oak leaves, and olive branch.",
+    "explanation": "In German nationalist allegory, the crown of oak leaves stands for heroism, while the olive branch twined around the sword symbolizes willingness to make peace (alongside readiness to fight).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  }
+]

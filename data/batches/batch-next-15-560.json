@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_gt_quant_560_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): The sum of the exterior angles of any convex polygon, taken one at each vertex in order, is always $360^\\circ$ regardless of the number of sides.\nReason (R): For a regular $n$-sided polygon, each interior angle is $\\frac{(n - 2)\\times 180^\\circ}{n}$, so each exterior angle is $\\frac{360^\\circ}{n}$, and summing $n$ such exterior angles gives $360^\\circ$.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $180^\\circ - \\frac{(n-2)\\times 180^\\circ}{n} = \\frac{360^\\circ}{n}$ and multiply by $n$.",
+    "explanation": "Each exterior angle of a regular $n$-gon is $\\frac{360^\\circ}{n}$, so their sum is $n \\times \\frac{360^\\circ}{n} = 360^\\circ$ (and the same $360^\\circ$ total turn holds for any convex polygon). Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_modern_history_560_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the Quit India Movement (1942):\nStatement I: The Quit India Resolution was ratified by the All India Congress Committee (AICC) at Gowalia Tank Maidan in Bombay on August 8, 1942, where Mahatma Gandhi gave the call of 'Do or Die'.\nStatement II: The All-India Muslim League under Muhammad Ali Jinnah actively joined and supported the Quit India Movement.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the stance of the Muslim League toward the 1942 Quit India Movement.",
+    "explanation": "Statement I is correct. Statement II is incorrect: the Muslim League (along with the Hindu Mahasabha and CPI) did NOT support the Quit India Movement; Jinnah opposed it and demanded the creation of Pakistan before British withdrawal.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_contemp_world_560_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of major Cold War and post-Cold War milestones:\nRow | Event / Milestone | Year\n1 | Fall of the Berlin Wall | 1989\n2 | Dissolution of the Soviet Union (USSR) | 1991\n3 | Signing of the Maastricht Treaty (establishing the EU) | 1992\n4 | Cuban Missile Crisis | 1971\n\nWhich row in the table states an incorrect year?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the exact year of the US–USSR nuclear standoff during the Kennedy–Khrushchev era.",
+    "explanation": "Row 4 is incorrect: the Cuban Missile Crisis occurred in **October 1962**, not 1971. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_sci_tech_560_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following technological case and answer the question:\nUnlike classical binary digits that exist strictly as $0$ or $1$, the fundamental unit of information in a quantum computer can exist in a coherent superposition $\\alpha|0\\rangle + \\beta|1\\rangle$ (with $|\\alpha|^2 + |\\beta|^2 = 1$), and multiple such units can become quantum-mechanically entangled.\n\nWhat is this fundamental unit of quantum information called?",
+    "options": [
+      "Byte",
+      "Qubit (Quantum bit)",
+      "Transistor",
+      "Photonics node"
+    ],
+    "correctIndex": 1,
+    "hint": "Identify the quantum analogue of a classical bit.",
+    "explanation": "A **qubit** (quantum bit) is the basic unit of quantum information, capable of existing in a linear superposition of $|0\\rangle$ and $|1\\rangle$ states and exhibiting entanglement.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_polity_const_560_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding constitutional amendments under Article 368:\nStatement I: A Constitution Amendment Bill can be initiated only in either House of Parliament and cannot be introduced in a State Legislature.\nStatement II: In case of a deadlock between the Lok Sabha and the Rajya Sabha over a Constitution Amendment Bill, the President can summon a joint sitting of both Houses under Article 108.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether Article 108 (joint sitting) applies to Constitution Amendment Bills.",
+    "explanation": "Statement I is correct. Statement II is incorrect: each House of Parliament must pass a Constitution Amendment Bill separately by the requisite special majority—there is NO provision for a joint sitting in case of disagreement.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse_12_chem_alcohols_560_06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of chemical tests and reactions for alcohols, phenols, and ethers:\nRow | Substrate / Test | Observation / Major Products\n1 | Lucas test ($3^\\circ$ vs $1^\\circ$ alcohol) | Conc. $\\text{HCl} + \\text{anhydrous ZnCl}_2$: $3^\\circ$ alcohol gives immediate turbidity\n2 | Phenol $+$ neutral $\\text{FeCl}_3$ | Violet / purple colouration\n3 | Phenol $+$ $\\text{Br}_2(\\text{aq})$ | White precipitate of $2,4,6$-tribromophenol\n4 | Anisole ($\\text{C}_6\\text{H}_5\\text{OCH}_3$) $+$ $\\text{HI}$ | Gives iodobenzene ($\\text{C}_6\\text{H}_5\\text{I}$) and methanol ($\\text{CH}_3\\text{OH}$)\n\nWhich row in the table states an incorrect reaction outcome?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Compare the strength of the $\\text{C}_{sp^2}-\\text{O}$ aryl bond vs the $\\text{CH}_3-\\text{O}$ bond in anisole.",
+    "explanation": "Row 4 is incorrect: in anisole, the $\\text{C}_{\\text{aryl}}-\\text{O}$ bond has partial double-bond character due to resonance, so $\\text{HI}$ cleaves the $\\text{O}-\\text{CH}_3$ bond to form **phenol ($\\text{C}_6\\text{H}_5\\text{OH}$) and iodomethane ($\\text{CH}_3\\text{I}$)**, not iodobenzene and methanol. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_chem_aldehydes_560_07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Methanal ($\\text{HCHO}$) and benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$) undergo the Cannizzaro reaction when heated with concentrated alkali, whereas ethanal ($\\text{CH}_3\\text{CHO}$) undergoes the aldol reaction.\nReason (R): The Cannizzaro reaction (self-oxidation and reduction) is shown by aldehydes that lack an $\\alpha$-hydrogen atom, whereas aldehydes possessing at least one $\\alpha$-hydrogen undergo aldol condensation.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check for the presence or absence of $\\alpha$-hydrogens in $\\text{HCHO}$, $\\text{C}_6\\text{H}_5\\text{CHO}$, and $\\text{CH}_3\\text{CHO}$.",
+    "explanation": "$\\text{HCHO}$ and $\\text{C}_6\\text{H}_5\\text{CHO}$ have no $\\alpha$-hydrogen atoms, so they undergo disproportionation (Cannizzaro reaction) in concentrated alkali, whereas $\\text{CH}_3\\text{CHO}$ has three $\\alpha$-hydrogens and undergoes aldol reaction. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_chem_amines_560_08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "$9.3\\text{ g}$ of aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$, molar mass $= 93\\text{ g mol}^{-1}$) is diazotized with $\\text{NaNO}_2 / \\text{HCl}$ at $273\\text{–}278\\text{ K}$ and coupled with excess phenol in alkaline medium to yield *p*-hydroxyazobenzene ($\\text{C}_{12}\\text{H}_{10}\\text{N}_2\\text{O}$, molar mass $= 198\\text{ g mol}^{-1}$). If the overall yield across the sequence is $80\\%$, what mass of *p*-hydroxyazobenzene is obtained?",
+    "options": [
+      "$19.80\\text{ g}$",
+      "$15.84\\text{ g}$",
+      "$14.85\\text{ g}$",
+      "$7.92\\text{ g}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find moles of aniline $= 9.3/93 = 0.10\\text{ mol}$, multiply by $0.80$, then multiply by $198\\text{ g mol}^{-1}$.",
+    "explanation": "Moles of aniline $= \\frac{9.3}{93} = 0.10\\text{ mol}$. With an $80\\%$ overall yield, moles of *p*-hydroxyazobenzene formed $= 0.80 \\times 0.10 = 0.080\\text{ mol}$, giving mass $= 0.080 \\times 198 = 15.84\\text{ g}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_chem_biomolecules_560_09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement I: $\\alpha$-D-(+)-glucopyranose and $\\beta$-D-(+)-glucopyranose are cyclic hemiacetal anomers of D-glucose that differ in configuration at the $\\text{C}-1$ carbon.\nStatement II: In double-stranded DNA, adenine pairs with uracil through two hydrogen bonds, while guanine pairs with cytosine through three hydrogen bonds.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall which pyrimidine base pairs with adenine in DNA (thymine) versus RNA (uracil).",
+    "explanation": "Statement I is correct. Statement II is incorrect: DNA contains **thymine** ($\\text{T}$), not uracil ($\\text{U}$, which is found in RNA); in DNA, adenine pairs with thymine via two hydrogen bonds.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_chem_kinetics_560_10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Kinetic Law / Equation) with List-II (Mathematical Expression) and select the correct option:\nList-I:\nA. Arrhenius equation\nB. Integrated rate law for a zero-order reaction\nC. Integrated rate law for a first-order reaction\nD. Half-life of a first-order reaction\n\nList-II:\n1. $k = \\frac{2.303}{t}\\log\\frac{[R]_0}{[R]}$\n2. $t_{1/2} = \\frac{0.693}{k}$\n3. $k = A e^{-E_a / (RT)}$\n4. $k = \\frac{[R]_0 - [R]}{t}$",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-3, B-1, C-4, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair the zero-order rate law with $\\frac{[R]_0 - [R]}{t}$ and the Arrhenius equation with $Ae^{-E_a/(RT)}$.",
+    "explanation": "Arrhenius equation is $k = Ae^{-E_a/(RT)}$ (A-3); zero-order integrated rate law is $k = \\frac{[R]_0 - [R]}{t}$ (B-4); first-order integrated rate law is $k = \\frac{2.303}{t}\\log\\frac{[R]_0}{[R]}$ (C-1); first-order half-life is $t_{1/2} = \\frac{0.693}{k}$ (D-2).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_chem_coord_560_11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "For the complex ion $[\\text{Co}(\\text{en})_2\\text{Cl}_2]^+$ (where $\\text{en} = \\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{NH}_2$), determine: (i) the oxidation state of Cobalt, (ii) the coordination number of Cobalt, and (iii) the total number of stereoisomers (geometrical $+$ optical) exhibited by this ion.",
+    "options": [
+      "Oxidation state $+3$; Coordination number $6$; $3$ stereoisomers",
+      "Oxidation state $+3$; Coordination number $6$; $2$ stereoisomers",
+      "Oxidation state $+2$; Coordination number $6$; $3$ stereoisomers",
+      "Oxidation state $+3$; Coordination number $4$; $2$ stereoisomers"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember $\\text{en}$ is a neutral bidentate ligand, and the *cis*-isomer of $[M(\\text{AA})_2 b_2]$ is optically active.",
+    "explanation": "Since $\\text{en}$ is neutral and $\\text{Cl}^-$ has charge $-1$, Cobalt's oxidation state is $+3$. With two bidentate $\\text{en}$ ligands ($2 \\times 2$) and two $\\text{Cl}^-$ ligands, the coordination number is $6$. It forms one optically inactive *trans* isomer and a pair of optically active *cis* enantiomers ($d$ and $l$), giving $3$ stereoisomers in total.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_chem_electrochem_560_12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement I: During the electrolysis of aqueous $\\text{NaCl}$ using inert platinum electrodes, $\\text{H}_2(g)$ is evolved at the cathode rather than metallic $\\text{Na}$ because water has a higher standard reduction potential ($-0.83\\text{ V}$) than $\\text{Na}^+/\\text{Na}$ ($-2.71\\text{ V}$).\nStatement II: Upon dilution of a weak electrolyte solution such as acetic acid ($\\text{CH}_3\\text{COOH}$), both its conductivity ($\\kappa$) and its molar conductivity ($\\Lambda_m$) decrease.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall how $\\Lambda_m$ of a weak electrolyte behaves as concentration approaches zero (dilution increases $\\alpha$).",
+    "explanation": "Statement I is correct. Statement II is incorrect: upon dilution, conductivity ($\\kappa$) decreases because the number of ions per unit volume falls, whereas molar conductivity ($\\Lambda_m$) INCREASES steeply for weak electrolytes due to an increase in the degree of dissociation ($\\alpha$).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_chem_halogens_560_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Reaction / Process) with List-II (Outcome / Reagent) and select the correct option:\nList-I:\nA. Sandmeyer reaction\nB. $\\text{S}_{\\text{N}}2$ reaction of $(R)$-2-bromooctane with $\\text{OH}^-$\nC. Dehydrohalogenation of 2-bromopentane with alc. $\\text{KOH}$\nD. Friedel–Crafts acylation of chlorobenzene\n\nList-II:\n1. Pent-2-ene as the major alkene (Zaitsev product)\n2. Complete inversion of configuration (Walden inversion)\n3. Arenediazonium salt $\\rightarrow$ aryl halide using $\\text{Cu}_2\\text{X}_2 / \\text{HX}$\n4. *p*-chloroacetophenone as the major product",
+    "options": [
+      "A-3, B-2, C-1, D-4",
+      "A-2, B-3, C-1, D-4",
+      "A-3, B-1, C-2, D-4",
+      "A-3, B-2, C-4, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair $\\text{S}_{\\text{N}}2$ with Walden inversion and Zaitsev's rule with pent-2-ene.",
+    "explanation": "Sandmeyer reaction converts arenediazonium salts to aryl halides via $\\text{Cu}_2\\text{X}_2/\\text{HX}$ (A-3); $\\text{S}_{\\text{N}}2$ proceeds with inversion of configuration (B-2); Zaitsev elimination of 2-bromopentane gives pent-2-ene (C-1); Friedel–Crafts acylation of chlorobenzene gives *p*-chloroacetophenone as the major product (D-4).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_chem_solutions_560_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Read the following experimental case and answer the question:\nA $0.1\\text{ M}$ aqueous solution of potassium ferrocyanide, $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$, is $80\\%$ dissociated ($\\alpha = 0.80$) at $298\\text{ K}$.\n\nWhat is the van't Hoff factor ($i$) of this solution?",
+    "options": [
+      "$3.2$",
+      "$4.0$",
+      "$4.2$",
+      "$5.0$"
+    ],
+    "correctIndex": 2,
+    "hint": "Note that $\\text{K}_4[\\text{Fe}(\\text{CN})_6] \\rightarrow 4\\text{K}^+ + [\\text{Fe}(\\text{CN})_6]^{4-}$ gives $n = 5$ ions, and $i = 1 + (n - 1)\\alpha$.",
+    "explanation": "Complete dissociation of $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$ produces $n = 4 + 1 = 5$ ions per formula unit. With $\\alpha = 0.80$, the van't Hoff factor is $i = 1 + (5 - 1)(0.80) = 1 + 3.2 = 4.2$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_chem_df_block_560_15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following inorganic chemistry case and answer the question:\nAcross the lanthanoid series from $\\text{La}$ ($Z = 57$) to $\\text{Lu}$ ($Z = 71$), atomic and ionic radii decrease steadily with increasing atomic number. Consequently, $4d$- and $5d$-series transition elements in the same group (such as $\\text{Zr}$ and $\\text{Hf}$) exhibit nearly identical atomic radii and closely similar chemical properties.\n\nWhat is this phenomenon called, and what is its underlying cause?",
+    "options": [
+      "Lanthanoid contraction; poor shielding of nuclear charge by $4f$ electrons",
+      "Actinoid contraction; strong shielding by $5s$ electrons",
+      "Inert pair effect; high ionization enthalpy of $6s$ electrons",
+      "Jahn–Teller distortion; crystal field splitting of $d$-orbitals"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the shielding ability of diffuse $4f$ orbitals across the lanthanoid series.",
+    "explanation": "The steady decrease in size across the lanthanoids is **lanthanoid contraction**, caused by the imperfect (poor) shielding of the increasing nuclear charge by $4f$ electrons.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

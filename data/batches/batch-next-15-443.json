@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem-chem-cep-443-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "The first four successive ionization enthalpies ($IE_1, IE_2, IE_3, IE_4$) of a Period-3 element $M$ are $577$, $1817$, $2745$, and $11578\\text{ kJ mol}^{-1}$, respectively. How many valence electrons does $M$ possess, and what is the formula of its stable oxide?",
+    "options": [
+      "$3$ valence electrons and $M_2\\text{O}_3$",
+      "$4$ valence electrons and $M\\text{O}_2$",
+      "$2$ valence electrons and $M\\text{O}$",
+      "$1$ valence electron and $M_2\\text{O}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Locate the massive jump in ionization enthalpy ($2745 \\to 11578\\text{ kJ mol}^{-1}$), which corresponds to removing a core electron.",
+    "explanation": "The sharp jump occurs between $IE_3$ ($2745\\text{ kJ mol}^{-1}$) and $IE_4$ ($11578\\text{ kJ mol}^{-1}$), indicating $3$ valence electrons (Group 13, Aluminium) and a stable $+3$ oxidation state. Combining $M^{3+}$ with $\\text{O}^{2-}$ gives oxide formula $M_2\\text{O}_3$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-cc-443-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "On the octahedral crystal-field splitting diagram for the low-spin complex $[\\text{Fe(CN)}_6]^{4-}$ ($\\text{Fe}^{2+}: 3d^6$, $\\Delta_o > P$), what are the Crystal Field Stabilization Energy (CFSE, in units of $\\Delta_o$, neglecting pairing energy $P$) and the number of unpaired electrons?",
+    "options": [
+      "$-2.4\\Delta_o$ and $0$ unpaired electrons",
+      "$-0.4\\Delta_o$ and $4$ unpaired electrons",
+      "$-1.8\\Delta_o$ and $2$ unpaired electrons",
+      "$-2.4\\Delta_o$ and $4$ unpaired electrons"
+    ],
+    "correctIndex": 0,
+    "hint": "Strong-field $\\text{CN}^-$ pairs all $6$ electrons into $t_{2g}^6 e_g^0$, where each $t_{2g}$ electron contributes $-0.4\\Delta_o$.",
+    "explanation": "In $[\\text{Fe(CN)}_6]^{4-}$, $\\text{Fe}^{2+}$ ($3d^6$) adopts the low-spin $t_{2g}^6 e_g^0$ configuration with $0$ unpaired electrons. Its CFSE (excluding $P$) is $6(-0.4\\Delta_o) + 0(0.6\\Delta_o) = -2.4\\Delta_o$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-df-443-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In acidic medium, the manganate ion ($\\text{MnO}_4^{2-}$) is unstable and undergoes disproportionation. What are the two manganese-containing products formed, and in what molar ratio (oxidized product : reduced product) are they produced?",
+    "options": [
+      "$\\text{MnO}_4^-$ and $\\text{MnO}_2$ in a $2 : 1$ ratio",
+      "$\\text{MnO}_4^-$ and $\\text{Mn}^{2+}$ in a $2 : 1$ ratio",
+      "$\\text{MnO}_2$ and $\\text{Mn}^{2+}$ in a $1 : 1$ ratio",
+      "$\\text{MnO}_4^-$ and $\\text{MnO}_2$ in a $1 : 2$ ratio"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance $3\\,\\text{MnO}_4^{2-} + 4\\,\\text{H}^+ \\to ?\\,\\text{MnO}_4^- + ?\\,\\text{MnO}_2 + 2\\,\\text{H}_2\\text{O}$.",
+    "explanation": "In acidic solution, $\\text{MnO}_4^{2-}$ ($+6$) disproportionates according to $3\\,\\text{MnO}_4^{2-} + 4\\,\\text{H}^+ \\to 2\\,\\text{MnO}_4^- (+7) + \\text{MnO}_2 (+4) + 2\\,\\text{H}_2\\text{O}$, yielding $\\text{MnO}_4^-$ and $\\text{MnO}_2$ in a $2 : 1$ molar ratio.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-eq-443-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** For the gas-phase equilibrium $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, $K_p = K_c(RT)^{-2}$ because $\\Delta n_g = 2 - 4 = -2$.\n**Statement II:** Adding an inert gas such as argon at constant volume to an equilibrium mixture shifts the equilibrium toward the side with more moles of gas.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check if adding an inert gas at *constant volume* alters the partial pressures or molar concentrations of the reactants and products.",
+    "explanation": "Using $K_p = K_c(RT)^{\\Delta n_g}$ with $\\Delta n_g = 2 - (1 + 3) = -2$ gives $K_p = K_c(RT)^{-2}$ (Statement I is true). Adding an inert gas at constant volume leaves all reactant/product partial pressures and concentrations unchanged, so the equilibrium does **not** shift (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-hc-443-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Terminal alkynes such as $1$-butyne react with ammoniacal silver nitrate (Tollens' reagent) to form a white precipitate of silver alkynide, whereas internal alkynes such as $2$-butyne do not.\n**Statement II:** The Wurtz reaction of a mixture of ethyl bromide and $n$-propyl bromide with sodium in dry ether produces exclusively pure $n$-pentane in $100\\%$ yield.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall why Wurtz coupling of two different alkyl halides ($R\\text{--X} + R'\\text{--X}$) is unsuitable for preparing unsymmetrical alkanes.",
+    "explanation": "Terminal alkynes possess an acidic $sp\\text{ C--H}$ proton that precipitates with ammoniacal $\\text{AgNO}_3$, unlike internal alkynes (Statement I is true). Wurtz coupling of two different alkyl halides produces a mixture of three alkanes ($n$-butane, $n$-pentane, and $n$-hexane) rather than pure $n$-pentane (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-och-443-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "When $\\text{CH}_3\\text{Br}$, $\\text{CH}_3\\text{CH}_2\\text{Br}$, $(\\text{CH}_3)_2\\text{CHBr}$, and $(\\text{CH}_3)_3\\text{CBr}$ are each treated with $\\text{NaI}$ in dry acetone (Finkelstein $\\text{S}_\\text{N}2$ reaction), which substrate reacts fastest, and why does $\\text{NaBr}$ drive the reaction forward?",
+    "options": [
+      "$\\text{CH}_3\\text{Br}$ reacts fastest; $\\text{NaBr}$ is insoluble in dry acetone and precipitates, shifting equilibrium forward",
+      "$(\\text{CH}_3)_3\\text{CBr}$ reacts fastest; $\\text{NaI}$ precipitates in dry acetone",
+      "$\\text{CH}_3\\text{Br}$ reacts slowest; $\\text{NaBr}$ is more soluble in acetone than $\\text{NaI}$",
+      "$(\\text{CH}_3)_2\\text{CHBr}$ reacts fastest; the reaction proceeds via a planar carbocation"
+    ],
+    "correctIndex": 0,
+    "hint": "Finkelstein reaction is an $\\text{S}_\\text{N}2$ halogen exchange favoured by minimal steric hindrance and Le Chatelier precipitation.",
+    "explanation": "Being an $\\text{S}_\\text{N}2$ reaction, reactivity follows $\\text{CH}_3\\text{Br} > 1^\\circ > 2^\\circ > 3^\\circ$, so $\\text{CH}_3\\text{Br}$ reacts fastest. Because $\\text{NaBr}$ is insoluble in dry acetone, it precipitates out and shifts the equilibrium toward alkyl iodide formation.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-onoc-443-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a laboratory functional-group distinction test between phenol ($\\text{C}_6\\text{H}_5\\text{OH}$) and benzoic acid ($\\text{C}_6\\text{H}_5\\text{COOH}$), which reagent produces brisk effervescence of $\\text{CO}_2$ gas **only** with benzoic acid and **not** with phenol?",
+    "options": [
+      "Aqueous $\\text{NaHCO}_3$",
+      "Aqueous $\\text{NaOH}$",
+      "Metallic $\\text{Na}$",
+      "Neutral $\\text{FeCl}_3$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the acid strengths of benzoic acid ($\\text{p}K_a \\approx 4.2$), carbonic acid ($\\text{p}K_a \\approx 6.35$), and phenol ($\\text{p}K_a \\approx 10$).",
+    "explanation": "Benzoic acid is stronger than $\\text{H}_2\\text{CO}_3$ and decomposes aqueous $\\text{NaHCO}_3$ with brisk $\\text{CO}_2$ effervescence, whereas phenol is weaker than $\\text{H}_2\\text{CO}_3$ and does not react with $\\text{NaHCO}_3$. (Both react with $\\text{NaOH}$ and $\\text{Na}$.)",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-pb-443-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Based on the molecular structure of phosphorous acid ($\\text{H}_3\\text{PO}_3$), how many ionizable $\\text{P--OH}$ bonds (basicity) and how many reducing $\\text{P--H}$ bonds are attached to the central phosphorus atom?",
+    "options": [
+      "$2$ $\\text{P--OH}$ bonds (dibasic) and $1$ $\\text{P--H}$ bond",
+      "$3$ $\\text{P--OH}$ bonds (tribasic) and $0$ $\\text{P--H}$ bonds",
+      "$1$ $\\text{P--OH}$ bond (monobasic) and $2$ $\\text{P--H}$ bonds",
+      "$2$ $\\text{P--OH}$ bonds (dibasic) and $2$ $\\text{P--H}$ bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Phosphorus forms one $\\text{P=O}$ bond and three single bonds in $\\text{H}_3\\text{PO}_3$ ($\text{HPO(OH)}_2$).",
+    "explanation": "The structure of $\\text{H}_3\\text{PO}_3$ contains one $\\text{P=O}$ bond, two $\\text{P--OH}$ bonds (making it **dibasic**), and one $\\text{P--H}$ bond (which imparts reducing character).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-pboc-443-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements regarding quantitative nitrogen estimation:\n**Statement I:** In Dumas' method, the organic compound is heated with $\\text{CuO}$ in a $\\text{CO}_2$ atmosphere, converting nitrogen into free $\\text{N}_2(g)$ which is collected over aqueous $\\text{KOH}$ (which absorbs $\\text{CO}_2$).\n**Statement II:** Kjeldahl's method can be applied directly without modification to estimate nitrogen in pyridine, nitrobenzene, and azobenzene.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the three classes of nitrogen compounds that fail standard Kjeldahl digestion.",
+    "explanation": "Dumas' method works for all nitrogenous organic compounds by oxidizing them with $\\text{CuO}$ and measuring $\\text{N}_2$ over $\\text{KOH}$ (Statement I is true). Kjeldahl's method fails for nitro compounds, azo compounds, and heterocyclic rings like pyridine because their nitrogen does not convert to $(\\text{NH}_4)_2\\text{SO}_4$ (Statement II is false).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-re-443-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the Daniell galvanic cell $\\text{Zn}(s) \\mid \\text{Zn}^{2+}(aq) \\parallel \\text{Cu}^{2+}(aq) \\mid \\text{Cu}(s)$, which electrode acts as the **anode**, and in which direction do electrons flow through the external circuit?",
+    "options": [
+      "$\\text{Zn}$ is the anode; electrons flow from $\\text{Zn}$ to $\\text{Cu}$ in the external circuit",
+      "$\\text{Cu}$ is the anode; electrons flow from $\\text{Cu}$ to $\\text{Zn}$ in the external circuit",
+      "$\\text{Zn}$ is the cathode; electrons flow from $\\text{Cu}$ to $\\text{Zn}$ in the external circuit",
+      "$\\text{Cu}$ is the anode; cations flow through the external copper wire"
+    ],
+    "correctIndex": 0,
+    "hint": "Oxidation occurs at the anode (left half-cell in standard cell notation).",
+    "explanation": "Zinc has a lower reduction potential than copper, so $\\text{Zn}(s) \\to \\text{Zn}^{2+}(aq) + 2e^-$ occurs at the **Zn anode** (negative terminal), and released electrons flow through the external wire from **Zn to Cu**.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-sol-443-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "**Case Study:** At $300\\text{ K}$, the vapour pressures of pure benzene and pure toluene are $100\\text{ mmHg}$ and $40\\text{ mmHg}$, respectively. An ideal solution is prepared by mixing $2\\text{ mol}$ of benzene with $3\\text{ mol}$ of toluene. What is the total vapour pressure of this solution?",
+    "options": [
+      "$64\\text{ mmHg}$",
+      "$70\\text{ mmHg}$",
+      "$76\\text{ mmHg}$",
+      "$52\\text{ mmHg}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Raoult's law $P_{\\text{total}} = x_A P_A^\\circ + x_B P_B^\\circ$ with $x_{\\text{benzene}} = 2/5$ and $x_{\\text{toluene}} = 3/5$.",
+    "explanation": "Mole fractions are $x_{\\text{benzene}} = \\frac{2}{5} = 0.4$ and $x_{\\text{toluene}} = \\frac{3}{5} = 0.6$. By Raoult's law, $P_{\\text{total}} = 0.4(100) + 0.6(40) = 40 + 24 = 64\\text{ mmHg}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-sbcc-443-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In a volumetric dilution, $100\\text{ mL}$ of $0.5\\text{ M}$ $\\text{H}_2\\text{SO}_4$ is diluted with distilled water to a final volume of $500\\text{ mL}$. What are the **molarity** and **normality** of the resulting diluted $\\text{H}_2\\text{SO}_4$ solution?",
+    "options": [
+      "$0.1\\text{ M}$ and $0.2\\text{ N}$",
+      "$0.1\\text{ M}$ and $0.1\\text{ N}$",
+      "$0.25\\text{ M}$ and $0.50\\text{ N}$",
+      "$0.2\\text{ M}$ and $0.4\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $M_1 V_1 = M_2 V_2$ and $N = \\text{basicity} \\times M$ (for dibasic $\\text{H}_2\\text{SO}_4$, basicity $= 2$).",
+    "explanation": "By dilution law, $M_2 = \\frac{M_1 V_1}{V_2} = \\frac{0.5 \\times 100}{500} = 0.1\\text{ M}$. Since $\\text{H}_2\\text{SO}_4$ has $n$-factor $= 2$, normality $N_2 = 2 \\times 0.1 = 0.2\\text{ N}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-td-443-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "At $298\\text{ K}$, the standard enthalpies of combustion of graphite ($\\text{C}$), $\\text{H}_2(g)$, and $\\text{CH}_4(g)$ are $-393.5\\text{ kJ mol}^{-1}$, $-285.8\\text{ kJ mol}^{-1}$, and $-890.3\\text{ kJ mol}^{-1}$, respectively. Calculate the standard enthalpy of formation $\\Delta_f H^\\circ$ of $\\text{CH}_4(g)$.",
+    "options": [
+      "$-74.8\\text{ kJ mol}^{-1}$",
+      "$+74.8\\text{ kJ mol}^{-1}$",
+      "$-211.0\\text{ kJ mol}^{-1}$",
+      "$-1855.4\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Combine $\\text{C}(s) + 2\\text{H}_2(g) \\to \\text{CH}_4(g)$ via $\\Delta_f H^\\circ(\\text{CH}_4) = \\Delta_c H^\\circ(\\text{C}) + 2\\Delta_c H^\\circ(\\text{H}_2) - \\Delta_c H^\\circ(\\text{CH}_4)$.",
+    "explanation": "Using Hess's law: $\\Delta_f H^\\circ(\\text{CH}_4) = (-393.5) + 2(-285.8) - (-890.3) = -393.5 - 571.6 + 890.3 = -74.8\\text{ kJ mol}^{-1}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-bt-443-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Using binomial expansion, find the remainder when $7^{103}$ is divided by $25$.",
+    "options": [
+      "$18$",
+      "$7$",
+      "$12$",
+      "$24$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $7^{103} = 7 \\cdot (7^2)^{51} = 7(50 - 1)^{51}$ and expand modulo $25$.",
+    "explanation": "$7^{103} = 7 \\cdot (49)^{51} = 7(50 - 1)^{51}$. Every term in $(50 - 1)^{51}$ except the last term $(-1)^{51} = -1$ is a multiple of $50$ (and hence of $25$). Thus $7^{103} \\equiv 7(-1) = -7 \\equiv 18 \\pmod{25}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-cnqe-443-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2 - 3x + 4 = 0$, find the exact value of:\n$$\\alpha^3 + \\beta^3 + \\frac{1}{\\alpha} + \\frac{1}{\\beta}$$",
+    "options": [
+      "$-\\dfrac{33}{4}$",
+      "$\\dfrac{33}{4}$",
+      "$-\\dfrac{39}{4}$",
+      "$\\dfrac{27}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Vieta's formulas $\\alpha + \\beta = 3$, $\\alpha\\beta = 4$ and $\\alpha^3 + \\beta^3 = (\\alpha+\\beta)^3 - 3\\alpha\\beta(\\alpha+\\beta)$.",
+    "explanation": "With $\\alpha + \\beta = 3$ and $\\alpha\\beta = 4$: $\\alpha^3 + \\beta^3 = 3^3 - 3(4)(3) = 27 - 36 = -9$, and $\\frac{1}{\\alpha} + \\frac{1}{\\beta} = \\frac{\\alpha + \\beta}{\\alpha\\beta} = \\frac{3}{4}$. Adding gives $-9 + \\frac{3}{4} = -\\frac{33}{4}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

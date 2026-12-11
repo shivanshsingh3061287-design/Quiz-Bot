@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-math-ld-456-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Let $f(x) = \\frac{x^2 + 3}{x - 1}$ ($x \\neq 1$), and let $L = \\lim_{x \\to 0} \\frac{\\sin(5x)}{\\tan(3x)}$. What is the value of $3 f'(2) + 3L$?",
+    "options": [
+      "$-4$",
+      "$14$",
+      "$-2$",
+      "$4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate $f(x)$ using the quotient rule to find $f'(2)$, and use $\\lim_{\\theta \\to 0} \\frac{\\sin \\theta}{\\theta} = \\lim_{\\theta \\to 0} \\frac{\\tan \\theta}{\\theta} = 1$.",
+    "explanation": "By the quotient rule, $f'(x) = \\frac{(x - 1)(2x) - (x^2 + 3)(1)}{(x - 1)^2} = \\frac{x^2 - 2x - 3}{(x - 1)^2}$, so $f'(2) = \\frac{4 - 4 - 3}{1} = -3$. For the limit, $L = \\lim_{x \\to 0} \\frac{\\sin(5x)}{5x} \\cdot \\frac{3x}{\\tan(3x)} \\cdot \\frac{5}{3} = \\frac{5}{3}$. Hence $3f'(2) + 3L = 3(-3) + 3\\left(\\frac{5}{3}\\right) = -9 + 5 = -4$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-li-456-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: For $x \\in \\mathbb{R}$, the solution set of $\\frac{3(x - 2)}{5} \\le \\frac{5(2 - x)}{3}$ is $(-\\infty, 2]$.\nStatement II: Multiplying or dividing both sides of a linear inequality by a positive real number preserves the inequality sign, whereas multiplying or dividing by a negative real number reverses it.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply both sides of the inequality by $15$ and solve for $x$.",
+    "explanation": "Multiplying both sides by $15 > 0$ gives $9(x - 2) \\le 25(2 - x) \\implies 9x - 18 \\le 50 - 25x \\implies 34x \\le 68 \\implies x \\le 2$, which is $(-\\infty, 2]$. Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-pnc-456-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match each counting problem in List I with its exact numerical value in List II:\nList I:\n(A) Distinct arrangements of the letters of the word `APPLE`\n(B) Number of ways to choose $3$ students from $7$ students ($^7C_3$)\n(C) Number of $3$-digit even numbers formed from $\\{1, 2, 3, 4, 5\\}$ without repetition\n(D) Value of $^6P_3$\n\nList II:\n(I) $35$\n(II) $60$\n(III) $24$\n(IV) $120$",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+      "(A)-(IV), (B)-(I), (C)-(III), (D)-(II)",
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Account for the repeated letter `P` in `APPLE` ($\\frac{5!}{2!}$) and fix the units digit from $\\{2, 4\\}$ in (C).",
+    "explanation": "For `APPLE`, there are $\\frac{5!}{2!} = 60$ arrangements (II); $^7C_3 = \\frac{7 \\times 6 \\times 5}{6} = 35$ (I); for $3$-digit even numbers from $\\{1,2,3,4,5\\}$ without repetition, the units place has $2$ choices ($2$ or $4$) and the first two places have $4 \\times 3 = 12$ choices, giving $24$ (III); and $^6P_3 = 6 \\times 5 \\times 4 = 120$ (IV).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-prob-456-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: If $E$ and $F$ are two events such that $P(E) = 0.4$, $P(F) = 0.5$, and $P(E \\cap F) = 0.2$, then $P(E \\cup F) = 0.7$ and $P(\\text{neither } E \\text{ nor } F) = 0.3$.\nStatement II: By the addition rule of probability, $P(E \\cup F) = P(E) + P(F) - P(E \\cap F)$, and $P(E' \\cap F') = 1 - P(E \\cup F)$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $P(E \\cup F)$ first and then subtract from $1$.",
+    "explanation": "Applying $P(E \\cup F) = 0.4 + 0.5 - 0.2 = 0.7$, we get $P(E' \\cap F') = 1 - P(E \\cup F) = 1 - 0.7 = 0.3$. Both Statement I and Statement II are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-rf-456-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: The domain of the real function $f(x) = \\sqrt{9 - x^2}$ is $[-3, 3]$, and its range is $[0, 3]$.\nStatement II: For $\\sqrt{9 - x^2}$ to be real-valued, $9 - x^2 \\ge 0$ (giving $-3 \\le x \\le 3$), and the non-negative square root attains its minimum $0$ at $x = \\pm 3$ and maximum $3$ at $x = 0$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Check where $9 - x^2 \\ge 0$ and the extreme values of $\\sqrt{9 - x^2}$ on $[-3, 3]$.",
+    "explanation": "Since $9 - x^2 \\ge 0 \\iff x^2 \\le 9 \\iff x \\in [-3, 3]$, the domain is $[-3, 3]$. As $x$ varies over $[-3, 3]$, $9 - x^2$ spans $[0, 9]$, so $f(x) = \\sqrt{9 - x^2}$ spans $[0, 3]$. Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ss-456-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement I: If the arithmetic mean (AM) and geometric mean (GM) of two positive real numbers are $10$ and $8$, respectively, then the two numbers are $4$ and $16$.\nStatement II: Any two positive real numbers with AM $= A$ and GM $= G$ are the roots of the quadratic equation $x^2 - 2Ax + G^2 = 0$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Form the quadratic $x^2 - (a + b)x + ab = 0$ using $a + b = 2A$ and $ab = G^2$.",
+    "explanation": "Since $a + b = 2(10) = 20$ and $ab = 8^2 = 64$, the numbers satisfy $x^2 - 20x + 64 = 0 \\implies (x - 4)(x - 16) = 0$, giving $4$ and $16$. Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sets-456-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a class survey of $60$ students, $35$ like Mathematics, $28$ like Physics, and $10$ like neither subject. How many students like both Mathematics and Physics, and how many like only Mathematics?",
+    "options": [
+      "$13$ like both and $22$ like only Mathematics",
+      "$13$ like both and $15$ like only Mathematics",
+      "$3$ like both and $32$ like only Mathematics",
+      "$23$ like both and $12$ like only Mathematics"
+    ],
+    "correctIndex": 0,
+    "hint": "First find $n(M \\cup P) = 60 - 10 = 50$, then apply $n(M \\cap P) = n(M) + n(P) - n(M \\cup P)$.",
+    "explanation": "Since $10$ students like neither, $n(M \\cup P) = 60 - 10 = 50$. Thus $n(M \\cap P) = 35 + 28 - 50 = 13$ students like both subjects, and $n(M \\setminus P) = 35 - 13 = 22$ students like only Mathematics.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-stat-456-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements for the dataset $\\{2, 4, 6, 8, 10\\}$:\nStatement I: The mean deviation about the mean is $2.4$, and the variance ($\\sigma^2$) is $8$.\nStatement II: The arithmetic mean is $6$, giving absolute deviations $\\{4, 2, 0, 2, 4\\}$ (average $\\frac{12}{5} = 2.4$) and squared deviations $\\{16, 4, 0, 4, 16\\}$ (average $\\frac{40}{5} = 8$).",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify $\\bar{x} = 6$, $\\text{MD}(\\bar{x}) = \\frac{\\sum |x_i - \\bar{x}|}{5}$, and $\\sigma^2 = \\frac{\\sum (x_i - \\bar{x})^2}{5}$.",
+    "explanation": "The mean is $\\frac{2+4+6+8+10}{5} = 6$. The mean deviation about $6$ is $\\frac{4+2+0+2+4}{5} = 2.4$, and the variance is $\\frac{16+4+0+4+16}{5} = 8$. Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sl-456-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "What are the equation of the straight line passing through $(2, 3)$ and perpendicular to the line $4x - 3y + 7 = 0$, and its $y$-intercept?",
+    "options": [
+      "$3x + 4y - 18 = 0$ and $y$-intercept $= \\frac{9}{2}$",
+      "$3x + 4y - 6 = 0$ and $y$-intercept $= \\frac{3}{2}$",
+      "$4x - 3y + 1 = 0$ and $y$-intercept $= \\frac{1}{3}$",
+      "$3x - 4y + 6 = 0$ and $y$-intercept $= \\frac{3}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the perpendicular slope $m_2 = -\\frac{1}{m_1}$, use point-slope form at $(2, 3)$, and set $x = 0$ for the $y$-intercept.",
+    "explanation": "The line $4x - 3y + 7 = 0$ has slope $m_1 = \\frac{4}{3}$, so a perpendicular line has slope $m_2 = -\\frac{3}{4}$. Passing through $(2, 3)$ gives $y - 3 = -\\frac{3}{4}(x - 2) \\implies 3x + 4y - 18 = 0$. Setting $x = 0$ yields $y$-intercept $= \\frac{18}{4} = \\frac{9}{2}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-tf-456-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A circular arc of length $22\\text{ cm}$ subtends an angle $\\theta$ at the centre of a circle of radius $14\\text{ cm}$. Taking $\\pi = \\frac{22}{7}$, what is the measure of $\\theta$ in radians and in degrees?",
+    "options": [
+      "$\\frac{11}{7}\\text{ rad}$ and $90^\\circ$",
+      "$\\frac{7}{11}\\text{ rad}$ and $45^\\circ$",
+      "$\\frac{11}{7}\\text{ rad}$ and $180^\\circ$",
+      "$\\frac{22}{7}\\text{ rad}$ and $180^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\theta = \\frac{l}{r}$ in radians, then multiply by $\\frac{180^\\circ}{\\pi}$ to convert to degrees.",
+    "explanation": "In radians, $\\theta = \\frac{l}{r} = \\frac{22}{14} = \\frac{11}{7}\\text{ rad}$. Converting to degrees with $\\pi = \\frac{22}{7}$ gives $\\theta = \\frac{11}{7} \\times \\frac{180^\\circ}{22/7} = \\frac{180^\\circ}{2} = 90^\\circ$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-grav-456-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: An artificial satellite of mass $m$ moves in a stable circular orbit around Earth (mass $M$, radius $R$) at an altitude $h = R$ above Earth's surface. In terms of $G, M,$ and $R$, what are the orbital speed $v_o$ and the total mechanical energy $E$ of the satellite-Earth system?",
+    "options": [
+      "$v_o = \\sqrt{\\frac{GM}{2R}}$ and $E = -\\frac{GMm}{4R}$",
+      "$v_o = \\sqrt{\\frac{GM}{R}}$ and $E = -\\frac{GMm}{2R}$",
+      "$v_o = \\sqrt{\\frac{GM}{2R}}$ and $E = -\\frac{GMm}{2R}$",
+      "$v_o = \\sqrt{\\frac{2GM}{R}}$ and $E = -\\frac{GMm}{4R}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice that the orbital radius from Earth's centre is $r = R + h = 2R$.",
+    "explanation": "At height $h = R$, the orbital radius is $r = R + R = 2R$. Thus $v_o = \\sqrt{\\frac{GM}{r}} = \\sqrt{\\frac{GM}{2R}}$, and the total mechanical energy is $E = K + U = \\frac{GMm}{2r} - \\frac{GMm}{r} = -\\frac{GMm}{2r} = -\\frac{GMm}{4R}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-kt-456-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "A rigid, insulated vessel holds $2\\text{ mol}$ of helium gas (a monoatomic ideal gas) at temperature $T = 300\\text{ K}$. According to the law of equipartition of energy, how many degrees of freedom does each helium atom possess, and what is the total internal energy $U$ of the gas in terms of $R$?",
+    "options": [
+      "$3$ degrees of freedom and $U = 900R$",
+      "$5$ degrees of freedom and $U = 1500R$",
+      "$3$ degrees of freedom and $U = 450R$",
+      "$6$ degrees of freedom and $U = 1800R$"
+    ],
+    "correctIndex": 0,
+    "hint": "A monoatomic gas molecule has only $3$ translational degrees of freedom, and $U = n\\left(\\frac{f}{2}RT\\right)$.",
+    "explanation": "Each monoatomic helium atom has $f = 3$ translational degrees of freedom, each contributing $\\frac{1}{2}k_B T$ per atom ($\\frac{1}{2}RT$ per mole). For $n = 2\\text{ mol}$ at $T = 300\\text{ K}$, $U = 2 \\times \\frac{3}{2} R (300) = 900R$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-lom-456-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Two blocks of masses $m_1 = 4\\text{ kg}$ and $m_2 = 6\\text{ kg}$ are connected by a light, inextensible string passing over a smooth, massless pulley. Taking $g = 10\\text{ m s}^{-2}$, what are the magnitude of the acceleration of the blocks and the tension in the string?",
+    "options": [
+      "$2.0\\text{ m s}^{-2}$ and $48\\text{ N}$",
+      "$2.0\\text{ m s}^{-2}$ and $50\\text{ N}$",
+      "$2.5\\text{ m s}^{-2}$ and $48\\text{ N}$",
+      "$1.0\\text{ m s}^{-2}$ and $44\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $a = \\frac{m_2 - m_1}{m_2 + m_1}g$ and $T = m_1(g + a)$.",
+    "explanation": "The common acceleration is $a = \\frac{6 - 4}{6 + 4} \\times 10 = 2.0\\text{ m s}^{-2}$. Substituting into $T - m_1 g = m_1 a$ gives $T = 4(10 + 2) = 48\\text{ N}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mpf-456-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In a hydraulic lift, the smaller input piston has cross-sectional area $A_1 = 10\\text{ cm}^2$ and the larger output piston supporting a car of weight $15000\\text{ N}$ has cross-sectional area $A_2 = 1500\\text{ cm}^2$. Applying Pascal's law, what minimum downward force $F_1$ on the smaller piston is needed to support the car?",
+    "options": [
+      "$100\\text{ N}$",
+      "$150\\text{ N}$",
+      "$1000\\text{ N}$",
+      "$10\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate fluid pressure transmitted to both pistons: $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$.",
+    "explanation": "By Pascal's law, $\\frac{F_1}{A_1} = \\frac{F_2}{A_2} \\implies F_1 = 15000 \\times \\frac{10}{1500} = 100\\text{ N}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mps-456-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match the elastic quantities in List I with their definitions and SI units in List II:\nList I:\n(A) Young's modulus ($Y$)\n(B) Bulk modulus ($B$)\n(C) Poisson's ratio ($\\sigma$)\n(D) Elastic potential energy density ($u$)\n\nList II:\n(I) Ratio of lateral strain to longitudinal strain (dimensionless)\n(II) Ratio of longitudinal stress to longitudinal strain ($\\text{N m}^{-2}$)\n(III) Ratio of hydraulic stress to volumetric strain ($\\text{N m}^{-2}$)\n(IV) $\\frac{1}{2} \\times \\text{stress} \\times \\text{strain}$ ($\\text{J m}^{-3}$)",
+    "options": [
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)",
+      "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall which modulus corresponds to tensile/compressive deformation ($Y$) versus uniform volume compression ($B$).",
+    "explanation": "Young's modulus is longitudinal stress over longitudinal strain (II); Bulk modulus is hydraulic stress over volumetric strain (III); Poisson's ratio is lateral strain over longitudinal strain (I); and elastic energy per unit volume is $\\frac{1}{2} \\times \\text{stress} \\times \\text{strain}$ (IV).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  }
+]

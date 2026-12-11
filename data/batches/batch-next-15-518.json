@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_csat_basic_numeracy_518_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Assertion (A): For any two distinct positive real numbers $a$ and $b$, their arithmetic mean $\\frac{a + b}{2}$ is strictly greater than their geometric mean $\\sqrt{ab}$.\nReason (R): The difference $\\frac{a + b}{2} - \\sqrt{ab} = \\frac{(\\sqrt{a} - \\sqrt{b})^2}{2}$ is strictly positive whenever $a \\neq b$.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is NOT the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Expand $(\\sqrt{a} - \\sqrt{b})^2$ and divide by $2$.",
+    "explanation": "Both A and R are true, and R proves A: since $a \\neq b$ and $a, b > 0$, $(\\sqrt{a} - \\sqrt{b})^2 > 0$, so $\\frac{a + b}{2} - \\sqrt{ab} = \\frac{(\\sqrt{a} - \\sqrt{b})^2}{2} > 0$, which means $\\frac{a + b}{2} > \\sqrt{ab}$.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_csat_logical_reasoning_518_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Syllogistic Premise Pair) with List-II (Necessarily Valid Conclusion):\nList-I:\nA. All A are B; All B are C\nB. No A is B; All C are A\nC. All A are B; Some C are A\nD. No A is B; Some B are C\n\nList-II:\n1. No C is B\n2. Some C are not A\n3. All A are C\n4. Some C are B\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Venn diagrams for each pair of premises.",
+    "explanation": "All A in B and all B in C implies all A are C (A-3); all C in A and A disjoint from B implies no C is B (B-1); some C are A and all A are B implies those C are B (C-4); some B are C and no A is B implies those C (that are B) are not A (D-2).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_medieval_518_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Classical Indian Text) with List-II (Author):\nList-I:\nA. *Ashtadhyayi*\nB. *Arthashastra*\nC. *Mudrarakshasa*\nD. *Harshacharita*\n\nList-II:\n1. Kautilya\n2. Banabhatta\n3. Panini\n4. Vishakhadatta\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-2, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Panini authored the foundational Sanskrit grammar *Ashtadhyayi*, and Banabhatta was Harshavardhana's court poet.",
+    "explanation": "*Ashtadhyayi* was composed by Panini (A-3), *Arthashastra* by Kautilya (B-1), *Mudrarakshasa* by Vishakhadatta (C-4), and *Harshacharita* by Banabhatta (D-2).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_current_events_518_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following table of Government of India initiatives and their primary objectives:\nPair | Initiative | Primary Objective\n1 | PM-KUSUM | Solarization of agricultural pumps and decentralized solar power generation\n2 | National Green Hydrogen Mission | Developing India as a global hub for green hydrogen production and export\n3 | PM Gati Shakti | Integrated multimodal infrastructure planning across central and state agencies\n4 | PM-PRANAM | Providing 100% subsidized imported urea exclusively for marine fisheries\n\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "Only one pair",
+      "Only two pairs",
+      "Only three pairs",
+      "All four pairs"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall that PM-PRANAM aims to incentivize States/UTs to promote alternative fertilizers and balanced fertilizer use.",
+    "explanation": "Pairs 1, 2, and 3 are correctly matched. Pair 4 is incorrect because PM-PRANAM (PM Programme for Restoration, Awareness, Nourishment and Amelioration of Mother Earth) incentivizes States/UTs to reduce excessive chemical fertilizer usage and promote bio-fertilizers/alternative fertilizers.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_geography_env_518_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Consider the following table of major Himalayan mountain passes and their State / Union Territory locations:\nPair | Mountain Pass | State / Union Territory\n1 | Zoji La | Ladakh\n2 | Shipki La | Himachal Pradesh\n3 | Nathu La | Sikkim\n4 | Bomdi La | Uttarakhand\n\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "Only one pair",
+      "Only two pairs",
+      "Only three pairs",
+      "All four pairs"
+    ],
+    "correctIndex": 2,
+    "hint": "Check which northeastern state is home to Bomdi La pass.",
+    "explanation": "Pairs 1 (Zoji La — Ladakh, connecting Srinagar and Leh), 2 (Shipki La — Himachal Pradesh), and 3 (Nathu La — Sikkim) are correctly matched. Pair 4 is incorrect because Bomdi La is located in Arunachal Pradesh, not Uttarakhand.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "neet_ug_phys_kinematics_518_06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of graphical interpretations in one-dimensional kinematics:\nRow | Graph Quantity | Physical Meaning\n1 | Slope of position-time ($x$-$t$) graph | Instantaneous velocity\n2 | Slope of velocity-time ($v$-$t$) graph | Instantaneous acceleration\n3 | Area under velocity-time ($v$-$t$) graph | Displacement over the time interval\n4 | Area under acceleration-time ($a$-$t$) graph | Instantaneous velocity at $t = 0$\n\nWhich row in the table above states an incorrect physical meaning?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Evaluate $\\int_{t_1}^{t_2} a\\,dt$ in terms of velocity.",
+    "explanation": "Row 4 is incorrect: the area under an acceleration-time ($a$-$t$) graph over $[t_1, t_2]$ equals the CHANGE in velocity ($\\Delta v = v_2 - v_1$), not the instantaneous velocity at $t = 0$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phys_laws_motion_518_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Two blocks of masses $m_1 = 4\\text{ kg}$ and $m_2 = 6\\text{ kg}$ are connected by a light inextensible string passing over a frictionless, massless pulley. Taking $g = 10\\text{ m/s}^2$, calculate the magnitude of acceleration $a$ of the blocks and the tension $T$ in the string, respectively.",
+    "options": [
+      "$2\\text{ m/s}^2$ and $48\\text{ N}$",
+      "$2\\text{ m/s}^2$ and $24\\text{ N}$",
+      "$4\\text{ m/s}^2$ and $48\\text{ N}$",
+      "$5\\text{ m/s}^2$ and $50\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $a = \\frac{m_2 - m_1}{m_2 + m_1}g$ and $T = m_1(g + a)$.",
+    "explanation": "$a = \\frac{6 - 4}{6 + 4} \\times 10 = 2\\text{ m/s}^2$. For the lighter $4\\text{ kg}$ block accelerating upward, $T - m_1 g = m_1 a \\implies T = 4(10 + 2) = 48\\text{ N}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phys_magnetism_518_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of magnetic materials and their properties:\nRow | Material Class | Magnetic Susceptibility ($\\chi$) | Relative Permeability ($\\mu_r$) / Temp. Behaviour\n1 | Diamagnetic | Small and negative ($-1 \\le \\chi < 0$) | $0 \\le \\mu_r < 1$\n2 | Paramagnetic | Small and positive ($\\chi > 0$) | $\\mu_r > 1$\n3 | Ferromagnetic | Very large and positive ($\\chi \\gg 1$) | $\\mu_r \\gg 1$\n4 | Paramagnetic | Independent of temperature | $\\mu_r < 1$\n\nWhich row in the table above contains an incorrect entry?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall Curie's law for paramagnetic materials and the relation $\\mu_r = 1 + \\chi$.",
+    "explanation": "Row 4 is incorrect: paramagnetic materials obey Curie's law ($\\chi \\propto 1/T$, so $\\chi$ decreases with rising temperature) and have $\\mu_r = 1 + \\chi > 1$ (not $< 1$). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phys_rigid_body_518_09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of moments of inertia ($I$) of uniform bodies of mass $M$ and radius $R$:\nRow | Body & Axis of Rotation | Moment of Inertia ($I$)\n1 | Thin circular ring about axis $\\perp$ to plane through centre | $MR^2$\n2 | Uniform circular disc about axis $\\perp$ to plane through centre | $\\frac{1}{2}MR^2$\n3 | Solid sphere about any diameter | $\\frac{2}{5}MR^2$\n4 | Hollow spherical shell about any diameter | $\\frac{1}{3}MR^2$\n\nWhich row in the table above lists an incorrect moment of inertia?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the exact coefficient for a thin hollow spherical shell about its diameter.",
+    "explanation": "Row 4 is incorrect: the moment of inertia of a thin hollow spherical shell of mass $M$ and radius $R$ about any diameter is $\\frac{2}{3}MR^2$, not $\\frac{1}{3}MR^2$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phys_osc_waves_518_10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of standing acoustic waves in organ pipes of length $L$ (speed of sound $= v$):\nRow | Pipe & Mode | Frequency | Harmonics Present\n1 | Open pipe (fundamental) | $\\frac{v}{2L}$ | All harmonics ($1, 2, 3, \\dots$)\n2 | Closed pipe (fundamental) | $\\frac{v}{4L}$ | Odd harmonics only ($1, 3, 5, \\dots$)\n3 | Open pipe (2nd harmonic) | $\\frac{v}{L}$ | $2f_1$\n4 | Closed pipe (next allowed mode after $f_1$) | $\\frac{v}{2L}$ | Even harmonic ($2f_1$)\n\nWhich row in the table above states an incorrect standing wave mode?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Remember that a pipe closed at one end supports only odd harmonics ($f_1, 3f_1, 5f_1, \\dots$).",
+    "explanation": "Row 4 is incorrect: in a closed organ pipe, only odd harmonics are allowed, so the first overtone (next allowed mode after $f_1 = \\frac{v}{4L}$) is the 3rd harmonic $3f_1 = \\frac{3v}{4L}$, not $2f_1 = \\frac{v}{2L}$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phys_bulk_matter_518_11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of thermal physics laws and relations:\nRow | Law / Concept | Mathematical Relation / Statement\n1 | Thermal expansion coefficients (isotropic solid) | $\\alpha : \\beta : \\gamma = 1 : 2 : 3$\n2 | Wien's displacement law | $\\lambda_m T = b$ (constant)\n3 | Stefan-Boltzmann law (ideal blackbody) | $E = \\sigma T^4$\n4 | Newton's law of cooling | Rate of cooling $\\propto (T^4 - T_0^4)$ for all $\\Delta T$\n\nWhich row in the table above states an incorrect relation?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Distinguish Newton's law of cooling (linear approximation for small excess temperature) from Stefan's law.",
+    "explanation": "Row 4 is incorrect: Newton's law of cooling states that for small temperature differences between a body and its surroundings, the rate of loss of heat (and cooling) is directly proportional to the temperature difference $(T - T_0)$, not $(T^4 - T_0^4)$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phys_thermo_ktg_518_12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of thermodynamic processes for an ideal gas:\nRow | Process | Constant Quantity | First Law Implication\n1 | Isothermal | Temperature ($T$) | $\\Delta U = 0 \\implies \\Delta Q = \\Delta W$\n2 | Isochoric | Volume ($V$) | $\\Delta W = 0 \\implies \\Delta Q = \\Delta U$\n3 | Adiabatic | Heat exchange ($\\Delta Q = 0$) | $\\Delta U = -\\Delta W$\n4 | Isobaric | Pressure ($P$) | $\\Delta W = 0 \\implies \\Delta Q = nC_V \\Delta T$\n\nWhich row in the table above contains an incorrect First Law implication?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "In an isobaric process, volume changes so $\\Delta W = P\\Delta V = nR\\Delta T \\neq 0$.",
+    "explanation": "Row 4 is incorrect: in an isobaric process, work done is $\\Delta W = P\\Delta V = nR\\Delta T \\neq 0$, and the heat supplied is $\\Delta Q = nC_P\\Delta T$ (not $nC_V\\Delta T$). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phys_units_meas_518_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "A physical quantity $P$ is related to four observables $a, b, c,$ and $d$ as $P = \\frac{a^3 b^2}{\\sqrt{c}\\,d}$. The percentage errors in the measurement of $a, b, c,$ and $d$ are $1\\%, 3\\%, 4\\%,$ and $2\\%$, respectively. Calculate the maximum percentage error in $P$.",
+    "options": [
+      "$9\\%$",
+      "$11\\%$",
+      "$13\\%$",
+      "$15\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "Add the absolute values of the powers multiplied by their respective percentage errors: $3\\%a + 2\\%b + \\frac{1}{2}\\%c + 1\\%d$.",
+    "explanation": "Maximum percentage error in $P$ is $3\\left(\\frac{\\Delta a}{a}\\right) + 2\\left(\\frac{\\Delta b}{b}\\right) + \\frac{1}{2}\\left(\\frac{\\Delta c}{c}\\right) + 1\\left(\\frac{\\Delta d}{d}\\right) = 3(1\\%) + 2(3\\%) + \\frac{1}{2}(4\\%) + 1(2\\%) = 3\\% + 6\\% + 2\\% + 2\\% = 13\\%$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phys_work_energy_518_14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of work and energy principles:\nRow | Concept | Statement / Result\n1 | Centripetal force in uniform circular motion | Work done $= 0$ since $\\vec{F} \\perp d\\vec{r}$\n2 | Conservative force over a closed path | Net work done $= 0$\n3 | Ideal spring stretched by $x$ from equilibrium | Elastic potential energy $= \\frac{1}{2}kx^2$\n4 | Work-Energy Theorem | Work done by conservative forces only equals $\\Delta K$\n\nWhich row in the table above contains an incorrect statement?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check which forces are included in the Work-Energy Theorem ($W_{\\text{net}} = \\Delta K$).",
+    "explanation": "Row 4 is incorrect: the Work-Energy Theorem states that the net work done by ALL forces acting on a body (both conservative and non-conservative) equals the change in its kinetic energy ($\\Delta K$). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "ssc_cgl_eng_voice_narration_518_15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2026-27 SSC",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of Direct-to-Indirect speech conversions:\nRow | Direct Speech | Indirect Speech\n1 | He said, \"I am working hard.\" | He said that he was working hard.\n2 | She said, \"I have finished the report.\" | She said that she had finished the report.\n3 | The teacher said, \"The Earth revolves around the Sun.\" | The teacher said that the Earth revolves around the Sun.\n4 | He asked me, \"Where are you going?\" | He asked me that where was I going.\n\nWhich row in the table above contains a grammatically incorrect indirect speech conversion?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check the conjunction and subject-verb word order used for wh-interrogatives in indirect speech.",
+    "explanation": "Row 4 is grammatically incorrect: in indirect speech for wh-questions, 'that' is never used before the wh-word, and the clause takes assertive (subject + verb) order. The correct form is: \"He asked me where I was going.\" Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  }
+]

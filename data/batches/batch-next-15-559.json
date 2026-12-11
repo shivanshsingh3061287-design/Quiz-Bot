@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_gs1_geo_env_559_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Ocean Current) with List-II (Location & Thermal Nature) and select the correct option:\nList-I:\nA. Kuroshio Current\nB. Benguela Current\nC. Humboldt (Peru) Current\nD. Agulhas Current\n\nList-II:\n1. Cold current along the west coast of South America (South Pacific)\n2. Warm current along the southeast coast of Africa (Indian Ocean)\n3. Warm current flowing northward off the east coast of Japan (North Pacific)\n4. Cold current flowing northward along the southwest coast of Africa (South Atlantic)",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Kuroshio with Japan (warm) and Humboldt with western South America (cold).",
+    "explanation": "Kuroshio is a warm North Pacific current off Japan (A-3); Benguela is a cold South Atlantic current off southwest Africa (B-4); Humboldt/Peru is a cold South Pacific current off South America (C-1); Agulhas is a warm Indian Ocean current off southeast Africa (D-2).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_logic_559_02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement I: In a row of $40$ students facing North, if Priya is $15$th from the left end, then her rank from the right end is $26$th.\nStatement II: If $A$ is taller than $B$, $C$ is shorter than $B$, and $D$ is taller than $A$, then $C$ is the shortest among the four.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{Rank from right} = N - \\text{Rank from left} + 1$ and order the heights $D > A > B > C$.",
+    "explanation": "In Statement I, rank from right $= 40 - 15 + 1 = 26$th (correct). In Statement II, the height order is $D > A > B > C$, making $C$ the shortest (correct).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_economy_559_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Balance of Payments Component) with List-II (Description) and select the correct option:\nList-I:\nA. Current Account\nB. Capital Account\nC. Foreign Direct Investment (FDI)\nD. Foreign Portfolio Investment (FPI)\n\nList-II:\n1. Short-term financial investment in equities/bonds without management control\n2. Records trade in goods, services, and unilateral transfers\n3. Long-term equity investment conferring lasting management interest\n4. Records cross-border capital transfers, external borrowings, and asset transactions",
+    "options": [
+      "A-2, B-4, C-3, D-1",
+      "A-4, B-2, C-3, D-1",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-3, C-4, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish FDI (lasting management interest) from FPI (financial/portfolio investment without control).",
+    "explanation": "Current Account records goods, services, and transfers (A-2); Capital Account records capital flows and borrowings (B-4); FDI involves lasting management interest (C-3); FPI involves financial securities without management control (D-1).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_num_di_559_04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "The monthly target and actual production (in units) of a factory across four months are shown in the table below:\nMonth | Target Production | Actual Production\nJanuary | $400$ | $360$\nFebruary | $500$ | $550$\nMarch | $600$ | $540$\nApril | $500$ | $550$\n\nWhat is the overall percentage achievement of total actual production relative to total target production over the four months?",
+    "options": [
+      "$95\\%$",
+      "$98\\%$",
+      "$100\\%$",
+      "$102\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "Sum all four target values and all four actual values separately.",
+    "explanation": "Total target production $= 400 + 500 + 600 + 500 = 2,000\\text{ units}$. Total actual production $= 360 + 550 + 540 + 550 = 2,000\\text{ units}$. Overall achievement $= \\frac{2000}{2000} \\times 100\\% = 100\\%$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_polity_559_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In India, the Union Council of Ministers is collectively responsible to the Lok Sabha under Article 75(3) of the Constitution.\nReason (R): When the Lok Sabha passes a vote of no-confidence against the Council of Ministers, all ministers—including those who are members of the Rajya Sabha—must resign together.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the principle of 'swimming and sinking together' under collective responsibility.",
+    "explanation": "Collective responsibility to the Lok Sabha (Article 75(3)) means the Council of Ministers acts as a single team and must resign en bloc if it loses the confidence of the Lok Sabha, regardless of whether individual ministers sit in the Lok Sabha or the Rajya Sabha. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cbse_12_bio_ecosystem_559_06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "In a pond ecosystem, producers fix $8,000\\text{ J}$ of energy as Net Primary Productivity ($T_1$). Assuming $10\\%$ energy transfer efficiency across successive trophic levels (Producers $T_1 \\rightarrow$ Zooplankton $T_2 \\rightarrow$ Small Fish $T_3 \\rightarrow$ Large Fish $T_4$), how much energy is available to Large Fish ($T_4$), and how much energy is lost between $T_2$ and $T_3$?",
+    "options": [
+      "Large Fish: $8\\text{ J}$; lost between $T_2$ and $T_3$: $720\\text{ J}$",
+      "Large Fish: $80\\text{ J}$; lost between $T_2$ and $T_3$: $720\\text{ J}$",
+      "Large Fish: $8\\text{ J}$; lost between $T_2$ and $T_3$: $80\\text{ J}$",
+      "Large Fish: $0.8\\text{ J}$; lost between $T_2$ and $T_3$: $720\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $T_2 = 0.1 T_1$, $T_3 = 0.1 T_2$, $T_4 = 0.1 T_3$, and energy lost $= T_2 - T_3$.",
+    "explanation": "Applying the $10\\%$ law: $T_1 = 8,000\\text{ J}$, $T_2 = 800\\text{ J}$, $T_3 = 80\\text{ J}$, and $T_4 = 8\\text{ J}$. Energy lost between $T_2$ and $T_3$ is $800 - 80 = 720\\text{ J}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_bio_evolution_559_07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding comparative anatomy in evolution:\nStatement I: Homologous organs (such as the forelimbs of whales, bats, cheetahs, and humans) share a similar anatomical plan from common ancestry and represent divergent evolution.\nStatement II: Analogous organs (such as the wings of a butterfly and the wings of a bird) share a common embryonic origin and represent divergent evolution.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between divergent evolution (homology) and convergent evolution (analogy).",
+    "explanation": "Statement I is correct. Statement II is incorrect: analogous organs have DIFFERENT anatomical/embryonic origins and evolve similar functions independently, representing **convergent** evolution rather than divergent evolution.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_bio_health_559_08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of human immune organs and lymphocytes:\nRow | Organ / Cell | Claimed Role\n1 | Bone marrow & Thymus | Primary lymphoid organs where immature lymphocytes differentiate\n2 | Spleen & Lymph nodes | Secondary lymphoid organs providing sites for antigen–lymphocyte interaction\n3 | B-lymphocytes | Mediate humoral (antibody-mediated) immunity\n4 | T-lymphocytes | Secrete antibodies directly into blood plasma to mediate humoral immunity\n\nWhich row in the table states an incorrect role?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall which lymphocytes (B-cells vs T-cells) produce antibodies and which mediate cell-mediated immunity.",
+    "explanation": "Row 4 is incorrect: antibodies are secreted by **B-lymphocytes** (plasma cells), whereas T-lymphocytes mediate cell-mediated immunity (CMI) and help B-cells produce antibodies. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_bio_human_repro_559_09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In human gametogenesis, how many functional spermatozoa are produced from $25$ primary spermatocytes, and how many functional ova are produced from $25$ primary oocytes?",
+    "options": [
+      "$100$ spermatozoa and $100$ ova",
+      "$100$ spermatozoa and $25$ ova",
+      "$50$ spermatozoa and $25$ ova",
+      "$25$ spermatozoa and $25$ ova"
+    ],
+    "correctIndex": 1,
+    "hint": "One primary spermatocyte yields $4$ functional spermatozoa, whereas one primary oocyte yields $1$ functional ovum (and polar bodies).",
+    "explanation": "Each primary spermatocyte undergoes meiosis I and II to yield $4$ spermatids/spermatozoa ($25 \\times 4 = 100$). Each primary oocyte undergoes unequal meiotic divisions to form only $1$ functional ovum plus polar bodies ($25 \\times 1 = 25$).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_bio_microbes_559_10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding bioactive microbial products:\nStatement I: Cyclosporin A, produced by the fungus *Trichoderma polysporum*, is used as an immunosuppressive agent in organ-transplant patients.\nStatement II: Statins, produced by the yeast *Monascus purpureus*, act as blood-cholesterol-lowering agents by competitively inhibiting the enzyme responsible for cholesterol synthesis.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify both source organisms and clinical mechanisms from NCERT Class XII Biology.",
+    "explanation": "Both statements are accurate NCERT facts: *Trichoderma polysporum* yields Cyclosporin A (immunosuppressant), and *Monascus purpureus* yields statins (competitive inhibitors of cholesterol synthesis).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_bio_mol_inherit_559_11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following case and answer the question:\nIn a double-stranded DNA molecule, cytosine ($C$) constitutes $22\\%$ of the total nitrogenous bases.\n\nAccording to Chargaff's rules, what are the percentages of guanine ($G$), adenine ($A$), and thymine ($T$), respectively?",
+    "options": [
+      "$G = 22\\%$, $A = 28\\%$, $T = 28\\%$",
+      "$G = 28\\%$, $A = 22\\%$, $T = 22\\%$",
+      "$G = 22\\%$, $A = 56\\%$, $T = 0\\%$",
+      "$G = 22\\%$, $A = 39\\%$, $T = 39\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $G = C$ and $A = T$ with $A + T + G + C = 100\\%$.",
+    "explanation": "By Chargaff's base-pairing rules, $G = C = 22\\%$, so $G + C = 44\\%$. The remaining $100\\% - 44\\% = 56\\%$ is split equally between $A$ and $T$, giving $A = 28\\%$ and $T = 28\\%$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_bio_org_pop_559_12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of population interactions (where $+$ denotes benefit, $-$ denotes harm, and $0$ denotes neutral):\nRow | Interaction | Species A | Species B | Example\n1 | Mutualism | $+$ | $+$ | Lichens (alga and fungus)\n2 | Commensalism | $+$ | $0$ | Orchid growing as an epiphyte on a mango branch\n3 | Parasitism | $+$ | $-$ | *Cuscuta* on hedge plants\n4 | Amensalism | $+$ | $-$ | *Penicillium* inhibiting *Staphylococcus*\n\nWhich row in the table states an incorrect sign pair?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check whether *Penicillium* is benefited ($+$) or unaffected ($0$) in amensalism.",
+    "explanation": "Row 4 is incorrect: in **amensalism**, one species is harmed ($-$) while the other is neither benefited nor harmed ($0$), so the sign pair is $(-, 0)$, not $(+, -)$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_bio_inheritance_559_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Read the following genetic case and answer the question:\nIn a Mendelian dihybrid cross in *Pisum sativum* between pure-breeding round-yellow ($RRYY$) and wrinkled-green ($rryy$) plants, the $F_1$ progeny ($RrYy$) are self-pollinated to obtain $320$ $F_2$ seeds.\n\nFollowing Mendel's Law of Independent Assortment ($9 : 3 : 3 : 1$), how many $F_2$ seeds are expected to be round-green?",
+    "options": [
+      "$20$",
+      "$40$",
+      "$60$",
+      "$180$"
+    ],
+    "correctIndex": 2,
+    "hint": "Multiply the round-green fraction ($\\frac{3}{16}$) by $320$.",
+    "explanation": "In a $9 : 3 : 3 : 1$ dihybrid $F_2$ ratio, round-green ($R\\_yy$) accounts for $\\frac{3}{16}$ of the progeny. Out of $320$ seeds, $\\frac{3}{16} \\times 320 = 60$ seeds are expected to be round-green.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_bio_repro_health_559_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Read the following clinical case and answer the question:\nA woman cannot produce viable ova, but her uterus is healthy for implantation and gestation. Donor ova are fertilized *in vitro* with her husband's sperm and grown up to the $8$-blastomere stage, then transferred directly into her fallopian tube.\n\nWhich Assisted Reproductive Technology (ART) procedure corresponds to transferring an early embryo (up to $8$ blastomeres) into the fallopian tube?",
+    "options": [
+      "GIFT (Gamete Intra Fallopian Transfer)",
+      "ZIFT (Zygote Intra Fallopian Transfer)",
+      "IUT (Intra Uterine Transfer)",
+      "ICSI (Intra Cytoplasmic Sperm Injection)"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish between ZIFT (up to $8$ blastomeres into fallopian tube) and IUT ($> 8$ blastomeres into uterus).",
+    "explanation": "In **ZIFT** (Zygote Intra Fallopian Transfer), the zygote or early embryo with up to $8$ blastomeres is transferred into the fallopian tube, whereas embryos with more than $8$ blastomeres are transferred into the uterus (IUT).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_bio_sex_repro_plants_559_15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of angiosperm reproductive structures and their ploidy levels:\nRow | Structure | Claimed Ploidy\n1 | Microspore / Pollen grain | $n$ (Haploid)\n2 | Nucellus & Integuments | $2n$ (Diploid)\n3 | Zygote | $2n$ (Diploid)\n4 | Primary Endosperm Nucleus (PEN) | $2n$ (Diploid)\n\nWhich row in the table states an incorrect ploidy level?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the result of triple fusion ($n + n + n$) forming the PEN.",
+    "explanation": "Row 4 is incorrect: the Primary Endosperm Nucleus (PEN) is formed by triple fusion (one haploid male gamete fusing with two haploid polar nuclei) and is therefore **triploid ($3n$)**, not diploid ($2n$). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

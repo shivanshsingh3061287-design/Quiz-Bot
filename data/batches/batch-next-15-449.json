@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc-ga-sgca-449-01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "Assertion (A): Among the six principal organs of the United Nations, the International Court of Justice (ICJ) is the only one not headquartered in New York.\nReason (R): The International Court of Justice is located at the Peace Palace in The Hague, Netherlands, whereas the other five principal UN organs are based in New York.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the location of the Peace Palace and the headquarters of the UN's judicial organ.",
+    "explanation": "The International Court of Justice (ICJ) sits at the Peace Palace in The Hague, Netherlands, whereas the UN General Assembly, Security Council, ECOSOC, Trusteeship Council, and Secretariat are all headquartered in New York. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-brds-449-02",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: A delivery rider starts from depot $O$, rides $12\\text{ km}$ North to $A$, turns right and rides $9\\text{ km}$ East to $B$, turns right again and rides $4\\text{ km}$ South to $C$, and finally turns right and rides $3\\text{ km}$ West to $D$. What is the shortest straight-line distance from $O$ to $D$, and in which direction is $D$ with respect to $O$?",
+    "options": [
+      "$10\\text{ km}$, North-East",
+      "$10\\text{ km}$, North-West",
+      "$14\\text{ km}$, North-East",
+      "$8\\text{ km}$, South-East"
+    ],
+    "correctIndex": 0,
+    "hint": "Track the net East-West and North-South displacements from $O(0,0)$ and apply the Pythagorean theorem.",
+    "explanation": "Taking $O$ as $(0, 0)$: $A = (0, 12)$, $B = (9, 12)$, $C = (9, 8)$, and $D = (6, 8)$. Thus $D$ is $6\\text{ km}$ East and $8\\text{ km}$ North of $O$ (North-East direction), at a straight-line distance of $\\sqrt{6^2 + 8^2} = \\sqrt{100} = 10\\text{ km}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-ca-449-03",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match each analogy in List I with the missing term in List II:\nList I:\n(A) $12 : 144 :: 15 : ?$\n(B) $\\text{ACE} : \\text{FHJ} :: \\text{BDG} : ?$\n(C) $7 : 343 :: 9 : ?$\n(D) $\\text{CAT} : 24 :: \\text{DOG} : ?$\n\nList II:\n(I) $\\text{GIL}$\n(II) $225$\n(III) $26$\n(IV) $729$",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+      "(A)-(IV), (B)-(I), (C)-(II), (D)-(III)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify squares, $+5$ letter shifts, cubes, and alphabetical position sums ($A=1, B=2, \\dots$).",
+    "explanation": "In (A), $15^2 = 225$ (II). In (B), shifting each letter of $\\text{BDG}$ forward by $+5$ gives $\\text{GIL}$ (I). In (C), $9^3 = 729$ (IV). In (D), summing alphabetical positions of $\\text{DOG}$ ($4 + 15 + 7$) gives $26$ (III).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-nvsr-449-04",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case Study: A solid wooden cube of edge length $5\\text{ cm}$ is painted red on all six faces and then sliced into $125$ identical smaller cubes of edge length $1\\text{ cm}$ each. How many of these smaller cubes have at least two faces painted red?",
+    "options": [
+      "$44$",
+      "$36$",
+      "$54$",
+      "$48$"
+    ],
+    "correctIndex": 0,
+    "hint": "Add the corner cubes ($3$ faces painted) and the non-corner edge cubes ($2$ faces painted) using $12(n - 2) + 8$.",
+    "explanation": "With $n = 5$, there are $8$ corner cubes having $3$ painted faces and $12(n - 2) = 12(5 - 2) = 36$ edge cubes having $2$ painted faces. Hence the number of smaller cubes with at least two faces painted red is $8 + 36 = 44$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-sc-449-05",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): In the number series $3, 8, 15, 24, 35, ?$, the next term is $48$.\nReason (R): The $n\\text{th}$ term of the series follows $(n + 1)^2 - 1$ for $n = 1, 2, 3, \\dots$ (equivalently, successive differences increase by $+2$: $+5, +7, +9, +11, +13$).",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $35 + 13$ and $(6 + 1)^2 - 1$.",
+    "explanation": "For $n = 6$, $(6 + 1)^2 - 1 = 49 - 1 = 48$, which also matches adding the next odd difference $+13$ to $35$. Both (A) and (R) are true, and (R) correctly explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-gi-svd-449-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match each group of three classes in List I with the correct Venn diagram topology in List II:\nList I:\n(A) Dogs, Pets, Cats\n(B) Squares, Rectangles, Polygons\n(C) Doctors, Engineers, Teachers\n(D) Mothers, Females, Doctors\n\nList II:\n(I) Three concentric circles\n(II) One circle inside another, with a third circle intersecting both\n(III) Two disjoint circles both intersecting a third circle\n(IV) Three pairwise intersecting circles",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Check subset relations (all $X$ are $Y$), mutual exclusion (no $X$ is $Y$), and partial overlaps (some $X$ are $Y$).",
+    "explanation": "Dogs and Cats are disjoint but both partially overlap Pets (III); Squares $\\subset$ Rectangles $\\subset$ Polygons gives concentric circles (I); Doctors, Engineers, and Teachers can all overlap pairwise (IV); and Mothers $\\subset$ Females with Doctors overlapping both gives (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-as-449-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: If $x + \\frac{1}{x} = 4$, then $x^3 + \\frac{1}{x^3} = 52$.\nStatement II: For any non-zero real number $x$, $x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right)$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $x + \\frac{1}{x} = 4$ into the cubic identity $a^3 + b^3 = (a + b)^3 - 3ab(a + b)$.",
+    "explanation": "Using $(x + \\frac{1}{x})^3 = x^3 + \\frac{1}{x^3} + 3(x + \\frac{1}{x})$, we get $x^3 + \\frac{1}{x^3} = 4^3 - 3(4) = 64 - 12 = 52$. Both Statement I and Statement II are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-di-449-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "A company's quarterly sales (in ₹ lakh) for a year were Q1: $120$, Q2: $150$, Q3: $180$, and Q4: $150$. Consider the following two statements:\nStatement I: The average quarterly sales for the year is ₹$150\\text{ lakh}$.\nStatement II: The percentage increase in sales from Q1 to Q3 is $50\\%$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the sum of all four quarters by $4$, and compute $\\frac{\\text{Q3} - \\text{Q1}}{\\text{Q1}} \\times 100\\%$.",
+    "explanation": "The average sales is $\\frac{120 + 150 + 180 + 150}{4} = \\frac{600}{4} = 150$ (₹$150\\text{ lakh}$), so Statement I is true. From Q1 ($120$) to Q3 ($180$), the percentage rise is $\\frac{180 - 120}{120} \\times 100\\% = 50\\%$, so Statement II is also true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-gm-449-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A solid metallic sphere of radius $6\\text{ cm}$ is melted and recast into a right circular cylinder of radius $4\\text{ cm}$. What are the height of the cylinder and its curved surface area?",
+    "options": [
+      "$18\\text{ cm}$ and $144\\pi\\text{ cm}^2$",
+      "$18\\text{ cm}$ and $72\\pi\\text{ cm}^2$",
+      "$12\\text{ cm}$ and $96\\pi\\text{ cm}^2$",
+      "$24\\text{ cm}$ and $192\\pi\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate $\\frac{4}{3}\\pi r^3 = \\pi R^2 h$ to find $h$, then compute $2\\pi R h$.",
+    "explanation": "Equating volumes gives $\\frac{4}{3}\\pi (6)^3 = \\pi (4)^2 h \\implies 288\\pi = 16\\pi h \\implies h = 18\\text{ cm}$. The curved surface area of the cylinder is $2\\pi R h = 2\\pi (4)(18) = 144\\pi\\text{ cm}^2$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-nss-449-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): The $6$-digit number $738A24$ is divisible by $9$ when the digit $A = 3$.\nReason (R): A positive integer is divisible by $9$ if and only if the sum of its digits is divisible by $9$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum the known digits $7 + 3 + 8 + 2 + 4$ and find the single digit $A \\in \\{0, \\dots, 9\\}$ that makes the total a multiple of $9$.",
+    "explanation": "The sum of the digits is $7 + 3 + 8 + A + 2 + 4 = 24 + A$. For $24 + A$ to be divisible by $9$ with $0 \\le A \\le 9$, we must have $24 + A = 27 \\implies A = 3$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-ppl-449-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A trader marks an article $40\\%$ above its cost price of ₹$500$ and then allows a $15\\%$ discount on the marked price. What are the selling price and the overall profit percentage?",
+    "options": [
+      "₹$595$ and $19\\%$",
+      "₹$575$ and $15\\%$",
+      "₹$600$ and $20\\%$",
+      "₹$625$ and $25\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $\\text{MP} = 1.40 \\times 500$, then $\\text{SP} = 0.85 \\times \\text{MP}$.",
+    "explanation": "The marked price is $\\text{MP} = 500 \\times 1.40 = ₹700$. After a $15\\%$ discount, the selling price is $\\text{SP} = 700 \\times 0.85 = ₹595$. The profit is ₹$95$ on ₹$500$, which is $\\frac{95}{500} \\times 100\\% = 19\\%$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-rmp-449-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: If $40\\text{ L}$ of a milk-and-water mixture contains milk and water in the ratio $3 : 1$, adding $10\\text{ L}$ of pure water changes the milk-to-water ratio to $3 : 2$.\nStatement II: The original $40\\text{ L}$ mixture contains $30\\text{ L}$ of milk and $10\\text{ L}$ of water, so adding $10\\text{ L}$ of water gives $30\\text{ L}$ of milk and $20\\text{ L}$ of water.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Split $40\\text{ L}$ in the ratio $3 : 1$ and add $10\\text{ L}$ only to the water part.",
+    "explanation": "In $40\\text{ L}$ with ratio $3:1$, milk $= 30\\text{ L}$ and water $= 10\\text{ L}$. Adding $10\\text{ L}$ of water brings water to $20\\text{ L}$ while milk stays $30\\text{ L}$, giving ratio $30 : 20 = 3 : 2$. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-sci-449-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: On a principal of ₹$10000$ at $10\\%$ per annum for $2$ years, the difference between compound interest (compounded annually) and simple interest is ₹$100$.\nStatement II: For $2$ years at annual interest rate $r\\%$, the difference between compound interest and simple interest on principal $P$ is given by $\\text{CI} - \\text{SI} = P\\left(\\frac{r}{100}\\right)^2$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify $10000 \\times (0.10)^2$.",
+    "explanation": "For $P = ₹10000$ and $r = 10\\%$ over $2$ years, $\\text{SI} = ₹2000$ and $\\text{CI} = ₹2100$, so $\\text{CI} - \\text{SI} = ₹100 = 10000(10/100)^2$. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tw-449-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements:\nStatement I: If $A$ alone can finish a job in $12$ days and $B$ alone can finish it in $18$ days, and they work on alternate days starting with $A$, the job is completed in $14\\frac{1}{3}$ days.\nStatement II: Each $2$-day cycle ($A$ then $B$) completes $\\frac{1}{12} + \\frac{1}{18} = \\frac{5}{36}$ of the job, so $7$ cycles ($14$ days) finish $\\frac{35}{36}$ of the job, leaving $\\frac{1}{36}$ for $A$ to finish in $\\frac{1}{3}$ of a day on Day $15$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Use total work $= \\text{LCM}(12, 18) = 36$ units ($A = 3$ units/day, $B = 2$ units/day).",
+    "explanation": "Taking total work as $36$ units, $A$ does $3$ units/day and $B$ does $2$ units/day, so $1$ cycle ($2$ days) completes $5$ units. After $7$ cycles ($14$ days), $35$ units are done and $1$ unit remains, which $A$ completes in $\\frac{1}{3}$ day. Total time $= 14\\frac{1}{3}$ days. Both statements are true.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tsd-449-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Two trains of lengths $160\\text{ m}$ and $240\\text{ m}$ run on parallel tracks in opposite directions at speeds of $54\\text{ km h}^{-1}$ and $36\\text{ km h}^{-1}$, respectively. How long will they take to completely cross each other?",
+    "options": [
+      "$16\\text{ s}$",
+      "$20\\text{ s}$",
+      "$12\\text{ s}$",
+      "$80\\text{ s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Add the two lengths for total distance, add the two speeds for opposite-direction relative speed, and convert $\\text{km h}^{-1}$ to $\\text{m s}^{-1}$ by multiplying by $\\frac{5}{18}$.",
+    "explanation": "Total distance to cross $= 160 + 240 = 400\\text{ m}$. Relative speed $= 54 + 36 = 90\\text{ km h}^{-1} = 90 \\times \\frac{5}{18} = 25\\text{ m s}^{-1}$. Hence crossing time $= \\frac{400}{25} = 16\\text{ s}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

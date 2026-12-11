@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-bio-mhw-435-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Raw municipal sewage enters the secondary biological treatment stage of a sewage treatment plant with a Biochemical Oxygen Demand (BOD) of $400\\text{ mg L}^{-1}$. After aerobic digestion by microbial flocs in the aeration tank, the BOD drops by $85\\%$. What is the final BOD of the treated effluent, and by how much was the BOD reduced?",
+    "options": [
+      "$60\\text{ mg L}^{-1}$ final BOD; reduced by $340\\text{ mg L}^{-1}$",
+      "$340\\text{ mg L}^{-1}$ final BOD; reduced by $60\\text{ mg L}^{-1}$",
+      "$40\\text{ mg L}^{-1}$ final BOD; reduced by $360\\text{ mg L}^{-1}$",
+      "$85\\text{ mg L}^{-1}$ final BOD; reduced by $315\\text{ mg L}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $85\\%$ of $400$ for the reduction, then subtract from $400$.",
+    "explanation": "BOD reduction $= 0.85 \\times 400 = 340\\text{ mg L}^{-1}$. Therefore, the remaining final BOD of the effluent is $400 - 340 = 60\\text{ mg L}^{-1}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mbi-435-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a schematic transcription unit, the template DNA strand has polarity $3' \\to 5'$ and sequence:\n$$3'\\text{-TAC GGT ATG CCA-}5'$$\nWhat are the polarity and base sequence of the mRNA transcript synthesized by RNA polymerase?",
+    "options": [
+      "$5'\\text{-AUG CCA UAC GGU-}3'$",
+      "$3'\\text{-AUG CCA UAC GGU-}5'$",
+      "$5'\\text{-ATG CCA TAC GGT-}3'$",
+      "$5'\\text{-TAC GGT ATG CCA-}3'$"
+    ],
+    "correctIndex": 0,
+    "hint": "RNA polymerase synthesizes mRNA in the $5' \\to 3'$ direction using complementary base pairing ($\\text{A}\\leftrightarrow\\text{U}$, $\\text{T}\\to\\text{A}$, $\\text{G}\\leftrightarrow\\text{C}$).",
+    "explanation": "Reading the $3' \\to 5'$ template strand `TAC GGT ATG CCA` and pairing $\\text{T}\\to\\text{A}$, $\\text{A}\\to\\text{U}$, $\\text{C}\\to\\text{G}$, $\\text{G}\\to\\text{C}$ yields the $5' \\to 3'$ mRNA transcript `5'-AUG CCA UAC GGU-3'`.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-op-435-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In the Verhulst-Pearl logistic growth model $\\frac{dN}{dt} = rN\\left(\\frac{K - N}{K}\\right)$, the population growth rate becomes zero when $N = K$ (carrying capacity), producing a sigmoid growth curve.\n**Statement II:** In MacArthur's study of resource partitioning among five closely related warbler species on the same tree, the species avoided competition by feeding at identical times and in identical canopy zones.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall how MacArthur's warblers partitioned their foraging habits on the same spruce tree.",
+    "explanation": "At carrying capacity $N = K$, $(K - N)/K = 0$, so $dN/dt = 0$ and the logistic curve is sigmoid (Statement I is true). MacArthur showed that the five warbler species coexisted by **differentiating** their foraging times and feeding zones (resource partitioning), not by using identical zones and times (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-piv-435-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a human pedigree analysis, two phenotypically normal parents have an affected son and two unaffected daughters. Across generations, the trait appears predominantly in males and shows criss-cross transmission from an affected maternal grandfather through a carrier daughter to a grandson. What is the most likely mode of inheritance?",
+    "options": [
+      "X-linked recessive",
+      "Autosomal dominant",
+      "Y-linked (holandric)",
+      "X-linked dominant"
+    ],
+    "correctIndex": 0,
+    "hint": "Unaffected parents having an affected son + skipping generations via carrier females is diagnostic of sex-linked recessive inheritance.",
+    "explanation": "Criss-cross inheritance from affected grandfather $\\to$ unaffected carrier daughter $\\to$ affected grandson, combined with male predominance and unaffected parents producing an affected son, is characteristic of **X-linked recessive** inheritance (such as haemophilia or colour blindness).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-rh-435-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A town with a mid-year population of $200{,}000$ records $4{,}400$ live births and $1{,}400$ deaths in a year (with zero net migration). Calculate the crude birth rate (per $1{,}000$), crude death rate (per $1{,}000$), and the annual natural population growth rate (in $\\%$).",
+    "options": [
+      "$22$ per $1{,}000$, $7$ per $1{,}000$, and $1.5\\%$",
+      "$22$ per $1{,}000$, $7$ per $1{,}000$, and $15\\%$",
+      "$44$ per $1{,}000$, $14$ per $1{,}000$, and $3.0\\%$",
+      "$11$ per $1{,}000$, $3.5$ per $1{,}000$, and $0.75\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{\\text{Births}}{200{,}000} \\times 1000$, $\\frac{\\text{Deaths}}{200{,}000} \\times 1000$, and $\\frac{4400 - 1400}{200{,}000} \\times 100\\%$.",
+    "explanation": "Crude birth rate $= \\frac{4{,}400}{200{,}000} \\times 1{,}000 = 22$ per $1{,}000$. Crude death rate $= \\frac{1{,}400}{200{,}000} \\times 1{,}000 = 7$ per $1{,}000$. Natural growth rate $= \\frac{4{,}400 - 1{,}400}{200{,}000} \\times 100\\% = \\frac{3{,}000}{200{,}000} \\times 100\\% = 1.5\\%$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-srfp-435-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "On a longitudinal section diagram of a mature anatropous angiosperm ovule, identify (i) the small **aperture** left where the integuments do not encircle the nucellus, and (ii) the **stalk** that attaches the ovule to the placenta.",
+    "options": [
+      "Aperture: Micropyle; Stalk: Funicle",
+      "Aperture: Chalaza; Stalk: Hilum",
+      "Aperture: Hilum; Stalk: Nucellus",
+      "Aperture: Micropyle; Stalk: Chalaza"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish the pollen-tube entry pore from the basal pole (chalaza) and attachment stalk.",
+    "explanation": "The integuments encircle the nucellus except at the tip where a small opening called the **micropyle** is organized. The ovule is a small structure attached to the placenta by means of a stalk called the **funicle**.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ape-435-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** Phenol is more acidic than ethanol because the phenoxide ion is stabilized by resonance delocalization over the aromatic ring, whereas in ethoxide ion the $+I$ ethyl group intensifies negative charge on oxygen.\n**Statement II:** In the Lucas test (conc. $\\text{HCl}$ + anhydrous $\\text{ZnCl}_2$), primary alcohols produce immediate turbidity at room temperature, whereas tertiary alcohols show no turbidity at room temperature.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the carbocation stability order ($3^\\circ > 2^\\circ > 1^\\circ$) governing the Lucas test.",
+    "explanation": "Resonance stabilization of phenoxide makes phenol ($\\text{p}K_a \\approx 10$) far more acidic than ethanol ($\\text{p}K_a \\approx 16$) (Statement I is true). In the Lucas test, **$3^\\circ$ alcohols** react fastest to give **immediate turbidity** at room temperature, $2^\\circ$ alcohols take $\\sim 5\\text{ min}$, and $1^\\circ$ alcohols do not produce turbidity at room temperature (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-akc-435-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "In a functional-group identification flowchart, an organic compound $X$ with molecular formula $\\text{C}_3\\text{H}_6\\text{O}$ gives an orange-red precipitate with $2,4$-DNP, does **not** form a silver mirror with Tollens' reagent, and yields a yellow precipitate with $\\text{I}_2/\\text{NaOH}$ (iodoform test). Identify $X$.",
+    "options": [
+      "Propanone ($\\text{CH}_3\\text{COCH}_3$)",
+      "Propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$)",
+      "Propan-1-ol ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{OH}$)",
+      "Propanoic acid ($\\text{CH}_3\\text{CH}_2\\text{COOH}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Positive $2,4$-DNP + negative Tollens' indicates a ketone; positive iodoform confirms a $\\text{CH}_3\\text{CO}-$ group.",
+    "explanation": "A positive $2,4$-DNP test confirms a carbonyl group, and a negative Tollens' test rules out an aldehyde (ruling out propanal). A positive iodoform test confirms a methyl ketone ($\\text{CH}_3\\text{CO}-$), identifying $X$ as **propanone** ($\\text{CH}_3\\text{COCH}_3$).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-am-435-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$, molar mass $= 93\\text{ g mol}^{-1}$) reacts with excess bromine water at room temperature to yield $2,4,6$-tribromoaniline ($\\text{C}_6\\text{H}_2\\text{Br}_3\\text{NH}_2$, molar mass $= 330\\text{ g mol}^{-1}$). If $9.3\\text{ g}$ of aniline reacts with an $80\\%$ yield, what mass of $2,4,6$-tribromoaniline is isolated?",
+    "options": [
+      "$26.4\\text{ g}$",
+      "$33.0\\text{ g}$",
+      "$19.8\\text{ g}$",
+      "$13.2\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find moles of aniline ($9.3 / 93$), multiply by $330\\text{ g mol}^{-1}$ for theoretical yield, then multiply by $0.80$.",
+    "explanation": "Moles of aniline $= \\frac{9.3}{93} = 0.10\\text{ mol}$. With $1:1$ stoichiometry, theoretical mass of $2,4,6$-tribromoaniline $= 0.10 \\times 330 = 33.0\\text{ g}$. At $80\\%$ yield, isolated mass $= 0.80 \\times 33.0 = 26.4\\text{ g}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-biom-435-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A double-stranded DNA segment contains $200$ base pairs ($400$ nucleotides in total). If $30\\%$ of the total bases are Adenine ($\\text{A}$), how many Cytosine ($\\text{C}$) bases are present in this DNA segment according to Chargaff's base-pairing rules?",
+    "options": [
+      "$80$",
+      "$120$",
+      "$60$",
+      "$40$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{A} = \\text{T}$ and $\\text{G} = \\text{C}$ with $\\text{A} + \\text{T} + \\text{G} + \\text{C} = 100\\%$.",
+    "explanation": "By Chargaff's rules, $\\text{A} = \\text{T} = 30\\%$, leaving $\\text{G} + \\text{C} = 100\\% - 60\\% = 40\\%$. Since $\\text{G} = \\text{C}$, Cytosine accounts for $20\\%$ of the $400$ bases, which is $0.20 \\times 400 = 80$ bases.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ck-435-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "The rate constant of a chemical reaction doubles when the temperature is raised from $300\\text{ K}$ to $310\\text{ K}$. Given $R = 8.314\\text{ J K}^{-1}\\text{ mol}^{-1}$ and $\\ln 2 = 0.693$, calculate the activation energy $E_a$ of the reaction.",
+    "options": [
+      "$53.6\\text{ kJ mol}^{-1}$",
+      "$26.8\\text{ kJ mol}^{-1}$",
+      "$107.2\\text{ kJ mol}^{-1}$",
+      "$23.3\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Arrhenius two-temperature equation $\\ln\\left(\\frac{k_2}{k_1}\\right) = \\frac{E_a}{R}\\left(\\frac{T_2 - T_1}{T_1 T_2}\\right)$.",
+    "explanation": "Substituting $k_2/k_1 = 2$, $T_1 = 300\\text{ K}$, $T_2 = 310\\text{ K}$: $0.693 = \\frac{E_a}{8.314}\\left(\\frac{10}{300 \\times 310}\\right) \\implies E_a = 0.693 \\times 8.314 \\times 9{,}300 \\approx 53{,}583\\text{ J mol}^{-1} \\approx 53.6\\text{ kJ mol}^{-1}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-cc-435-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "On a Crystal Field Splitting diagram for an octahedral $d^4$ transition-metal complex, the crystal field splitting energy exceeds the electron pairing energy ($\\Delta_o > P$). What are the resulting crystal-field electronic configuration and the number of unpaired electrons?",
+    "options": [
+      "$t_{2g}^4 e_g^0$ with $2$ unpaired electrons",
+      "$t_{2g}^3 e_g^1$ with $4$ unpaired electrons",
+      "$t_{2g}^2 e_g^2$ with $4$ unpaired electrons",
+      "$t_{2g}^4 e_g^0$ with $0$ unpaired electrons"
+    ],
+    "correctIndex": 0,
+    "hint": "When $\\Delta_o > P$ (strong-field ligand), the fourth electron pairs in a lower-energy $t_{2g}$ orbital.",
+    "explanation": "Because $\\Delta_o > P$, pairing in $t_{2g}$ is energetically favoured over occupying $e_g$. Thus, the $4$ electrons occupy $t_{2g}$ as $t_{2g}^4 e_g^0$ (one paired orbital and two singly occupied orbitals), leaving $2$ unpaired electrons.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ec-435-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Upon diluting an aqueous solution of a weak electrolyte such as $\\text{CH}_3\\text{COOH}$, specific conductivity ($\\kappa$) decreases because the number of ions per unit volume drops, whereas molar conductivity ($\\Lambda_m$) increases steeply due to increased degree of dissociation ($\\alpha$).\n**Statement II:** During discharging of a lead storage battery, $\\text{Pb}$ at the anode and $\\text{PbO}_2$ at the cathode are both converted into $\\text{PbSO}_4(s)$, consuming $\\text{H}_2\\text{SO}_4$ and lowering the electrolyte density.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check both the dilution behaviour of $\\kappa$ vs $\\Lambda_m$ and the net discharge reaction $\\text{Pb} + \\text{PbO}_2 + 2\\text{H}_2\\text{SO}_4 \\to 2\\text{PbSO}_4 + 2\\text{H}_2\\text{O}$.",
+    "explanation": "Dilution lowers ion concentration ($\\kappa$ falls) while increasing $\\alpha$ for weak electrolytes ($\\Lambda_m$ rises steeply) (Statement I is true). During lead-acid battery discharge, $\\text{Pb} + \\text{PbO}_2 + 2\\text{H}_2\\text{SO}_4 \\to 2\\text{PbSO}_4(s) + 2\\text{H}_2\\text{O}$, consuming $\\text{H}_2\\text{SO}_4$ and decreasing electrolyte density (Statement II is true).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-hh-435-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Identify the major organic products $A$ and $B$ in the following two-step reaction sequence starting from $1$-bromopropane:\n$$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{Br} \\xrightarrow{\\text{alc. KOH},\\; \\Delta} A \\xrightarrow{\\text{HBr (no peroxide)}} B$$",
+    "options": [
+      "$A =$ Propene, $B =$ $2$-Bromopropane",
+      "$A =$ Propene, $B =$ $1$-Bromopropane",
+      "$A =$ Propan-1-ol, $B =$ $1$-Bromopropane",
+      "$A =$ Propyne, $B =$ $2,2$-Dibromopropane"
+    ],
+    "correctIndex": 0,
+    "hint": "Alcoholic $\\text{KOH}$ causes $\\beta$-elimination (dehydrohalogenation); $\\text{HBr}$ without peroxide follows Markovnikov's rule.",
+    "explanation": "Heating $1$-bromopropane with alcoholic $\\text{KOH}$ induces $\\beta$-elimination of $\\text{HBr}$ to form propene ($A$). Subsequent addition of $\\text{HBr}$ without peroxide proceeds via Markovnikov's rule (through the $2^\\circ$ propyl carbocation) to give $2$-bromopropane ($B$).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-sol-435-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** By Henry's law ($p = K_H x$), at a given partial pressure, a higher value of Henry's law constant $K_H$ means **lower** gas solubility; since $K_H$ increases with temperature, aquatic species are more comfortable in cold water than in warm water.\n**Statement II:** An aqueous solution of $1\\text{ M}$ glucose boils at a lower temperature than pure water under $1\\text{ atm}$ pressure.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Adding a non-volatile solute like glucose causes boiling-point *elevation*, not depression.",
+    "explanation": "Higher $K_H$ implies lower dissolved gas mole fraction $x = p/K_H$, and since $K_H$ rises with $T$, cold water holds more dissolved $\\text{O}_2$ (Statement I is true). Dissolving non-volatile glucose lowers vapour pressure, causing boiling-point **elevation** above $100^\\circ\\text{C}$ (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

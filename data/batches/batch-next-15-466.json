@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem-chem-ck-466-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "The rate constant of a chemical reaction doubles when the temperature increases from $300\\text{ K}$ to $310\\text{ K}$. Taking $\\ln 2 = 0.693$ and $R = 8.314\\text{ J K}^{-1}\\text{ mol}^{-1}$, what is the activation energy $E_a$ of the reaction (in $\\text{kJ mol}^{-1}$)?",
+    "options": [
+      "$53.6\\text{ kJ mol}^{-1}$",
+      "$26.8\\text{ kJ mol}^{-1}$",
+      "$107.2\\text{ kJ mol}^{-1}$",
+      "$41.4\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the two-temperature Arrhenius equation $\\ln\\left(\\frac{k_2}{k_1}\\right) = \\frac{E_a}{R}\\left(\\frac{T_2 - T_1}{T_1 T_2}\\right)$.",
+    "explanation": "Substituting $\\frac{k_2}{k_1} = 2$, $T_1 = 300\\text{ K}$, and $T_2 = 310\\text{ K}$ gives $0.693 = \\frac{E_a}{8.314}\\left(\\frac{10}{300 \\times 310}\\right)$. Solving yields $E_a = 0.693 \\times 8.314 \\times 9300 \\approx 53583\\text{ J mol}^{-1} \\approx 53.6\\text{ kJ mol}^{-1}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-cep-466-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The first ionization enthalpy of nitrogen ($Z = 7$) is greater than that of oxygen ($Z = 8$), whereas the second ionization enthalpy of oxygen is greater than that of nitrogen.\nReason (R): Neutral nitrogen possesses a stable half-filled $2p^3$ configuration, while after losing one electron $\\text{O}^+$ attains the stable half-filled $2p^3$ configuration compared to $\\text{N}^+$ ($2p^2$).",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $2p$ electron configurations of $\\text{N}, \\text{O}$ (for $IE_1$) and $\\text{N}^+, \\text{O}^+$ (for $IE_2$).",
+    "explanation": "For $IE_1$, half-filled $\\text{N}$ ($2p^3$) is more stable than $\\text{O}$ ($2p^4$), so $IE_1(\\text{N}) > IE_1(\\text{O})$. For $IE_2$, removing an electron from half-filled $\\text{O}^+$ ($2p^3$) requires more energy than from $\\text{N}^+$ ($2p^2$), so $IE_2(\\text{O}) > IE_2(\\text{N})$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-cc-466-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements regarding the coordination compound $[\\text{Co}(\\text{NH}_3)_5\\text{Cl}]\\text{Cl}_2$:\nStatement I: The primary valency (oxidation state) of cobalt is $+3$ and its secondary valency (coordination number) is $6$.\nStatement II: Treating $1\\text{ mol}$ of $[\\text{Co}(\\text{NH}_3)_5\\text{Cl}]\\text{Cl}_2$ with excess aqueous $\\text{AgNO}_3$ immediately precipitates $2\\text{ mol}$ of $\\text{AgCl}$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the ligands inside the coordination bracket for secondary valency and the ionizable $\\text{Cl}^-$ outside the bracket for $\\text{AgCl}$ precipitation.",
+    "explanation": "Cobalt is bonded to $5\\,\\text{NH}_3 + 1\\,\\text{Cl}^-$ inside the coordination sphere (coordination number $6$) with oxidation state $+3$ (balanced by three $\\text{Cl}^-$ total). The two $\\text{Cl}^-$ ions outside the bracket ionize to precipitate $2\\text{ mol}$ of $\\text{AgCl}$. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-dfb-466-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "How many moles of $\\text{FeSO}_4$ are completely oxidized by $1.0\\text{ mol}$ of $\\text{K}_2\\text{Cr}_2\\text{O}_7$ in acidic medium, and how many electrons are accepted by each $\\text{Cr}_2\\text{O}_7^{2-}$ ion?",
+    "options": [
+      "$6.0\\text{ mol}$ of $\\text{FeSO}_4$ and $6$ electrons",
+      "$3.0\\text{ mol}$ of $\\text{FeSO}_4$ and $3$ electrons",
+      "$5.0\\text{ mol}$ of $\\text{FeSO}_4$ and $5$ electrons",
+      "$6.0\\text{ mol}$ of $\\text{FeSO}_4$ and $3$ electrons"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance the half-reaction $\\text{Cr}_2\\text{O}_7^{2-} + 14\\text{H}^+ + ne^- \\to 2\\text{Cr}^{3+} + 7\\text{H}_2\\text{O}$ and compare with $\\text{Fe}^{2+} \\to \\text{Fe}^{3+} + e^-$.",
+    "explanation": "In acidic medium, each $\\text{Cr}_2\\text{O}_7^{2-}$ ($\\text{Cr}$ in $+6$) accepts $6$ electrons to form $2\\text{Cr}^{3+}$. Since each $\\text{Fe}^{2+}$ loses $1$ electron to become $\\text{Fe}^{3+}$, $1.0\\text{ mol}$ of $\\text{K}_2\\text{Cr}_2\\text{O}_7$ oxidizes $6.0\\text{ mol}$ of $\\text{FeSO}_4$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-eq-466-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: An acidic buffer is prepared by dissolving $0.20\\text{ mol}$ of acetic acid ($pK_a = 4.76$) and $0.20\\text{ mol}$ of sodium acetate in $1.0\\text{ L}$ of water. What is the initial $\\text{pH}$ of this buffer, and what does the $\\text{pH}$ become if the sodium acetate concentration is increased to $2.0\\text{ M}$ while keeping acetic acid at $0.20\\text{ M}$?",
+    "options": [
+      "$4.76$ initially, and $5.76$ after increasing sodium acetate",
+      "$4.76$ initially, and $3.76$ after increasing sodium acetate",
+      "$5.76$ initially, and $6.76$ after increasing sodium acetate",
+      "$4.76$ initially, and $4.76$ after increasing sodium acetate"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Henderson-Hasselbalch equation $\\text{pH} = pK_a + \\log_{10}\\left(\\frac{[\\text{Salt}]}{[\\text{Acid}]}\\right)$.",
+    "explanation": "Initially, $[\\text{Salt}] = [\\text{Acid}] = 0.20\\text{ M}$, so $\\text{pH} = 4.76 + \\log_{10}(1) = 4.76$. When $[\\text{Salt}]$ becomes $2.0\\text{ M}$, $\\frac{[\\text{Salt}]}{[\\text{Acid}]} = \\frac{2.0}{0.20} = 10$, giving $\\text{pH} = 4.76 + \\log_{10}(10) = 5.76$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-hc-466-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "When propyne ($\\text{CH}_3-\\text{C}\\equiv\\text{CH}$) is warmed with aqueous $\\text{HgSO}_4$ and dilute $\\text{H}_2\\text{SO}_4$ at $333\\text{ K}$, water adds across the triple bond to give an unstable enol intermediate, which rapidly tautomerizes. What are the enol intermediate and the final stable carbonyl product?",
+    "options": [
+      "Prop-$1$-en-$2$-ol and propanone",
+      "Prop-$1$-en-$1$-ol and propanal",
+      "Prop-$2$-en-$1$-ol and propanal",
+      "Prop-$1$-en-$2$-ol and propanoic acid"
+    ],
+    "correctIndex": 0,
+    "hint": "Hydration of terminal alkynes follows Markovnikov's rule, followed by keto-enol tautomerism.",
+    "explanation": "Water adds to propyne according to Markovnikov's rule in the presence of $\\text{Hg}^{2+}/\\text{H}^+$, forming prop-$1$-en-$2$-ol ($\\text{CH}_3-\\text{C}(\\text{OH})=\\text{CH}_2$), which tautomerizes to the stable ketone propanone ($\\text{CH}_3\\text{COCH}_3$).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-och-466-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "How many structural isomers exist for the molecular formula $\\text{C}_4\\text{H}_9\\text{Cl}$, and how many of these structural isomers contain a chiral carbon centre?",
+    "options": [
+      "$4$ structural isomers and $1$ chiral isomer",
+      "$4$ structural isomers and $2$ chiral isomers",
+      "$5$ structural isomers and $1$ chiral isomer",
+      "$3$ structural isomers and $1$ chiral isomer"
+    ],
+    "correctIndex": 0,
+    "hint": "Draw all butyl and isobutyl/sec-butyl/tert-butyl chlorides and check each for a carbon bonded to four different groups.",
+    "explanation": "The $4$ structural isomers of $\\text{C}_4\\text{H}_9\\text{Cl}$ are $1$-chlorobutane, $2$-chlorobutane, $1$-chloro-$2$-methylpropane, and $2$-chloro-$2$-methylpropane. Only $2$-chlorobutane ($\\text{CH}_3\\text{CH}(\\text{Cl})\\text{CH}_2\\text{CH}_3$) has a chiral carbon ($-\\text{H}, -\\text{Cl}, -\\text{CH}_3, -\\text{C}_2\\text{H}_5$), so $1$ isomer is chiral.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-onoc-466-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Aniline is diazotized with $\\text{NaNO}_2 + \\text{HCl}$ at $273\\text{--}278\\text{ K}$ to form benzenediazonium chloride, which is then coupled with phenol in a mildly alkaline medium ($\\text{pH } 9\\text{--}10$). What are the major azo product formed and its characteristic colour?",
+    "options": [
+      "$p$-Hydroxyazobenzene; orange dye",
+      "$p$-Aminoazobenzene; yellow dye",
+      "Diphenyl ether; colourless liquid",
+      "Phenylhydrazine; pale brown solid"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the electrophilic substitution of benzenediazonium ion at the *para* position of phenoxide.",
+    "explanation": "In mildly alkaline medium, phenol forms the activated phenoxide ion, which couples with benzenediazonium chloride at the *para* position to yield $p$-hydroxyazobenzene, an orange azo dye.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-pbe-466-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: Among Group 15 hydrides ($\\text{NH}_3, \\text{PH}_3, \\text{AsH}_3, \\text{SbH}_3, \\text{BiH}_3$), $\\text{NH}_3$ boils at $238.5\\text{ K}$—significantly higher than $\\text{PH}_3$ ($185.5\\text{ K}$)—while thermal stability decreases monotonically from $\\text{NH}_3$ to $\\text{BiH}_3$. What accounts for these two trends, respectively?",
+    "options": [
+      "Intermolecular hydrogen bonding in $\\text{NH}_3$; decreasing $E-\\text{H}$ bond dissociation enthalpy down the group",
+      "Stronger van der Waals forces in $\\text{NH}_3$; increasing $E-\\text{H}$ bond strength down the group",
+      "Ionic character of $\\text{NH}_3$; higher electronegativity of $\\text{Bi}$ than $\\text{N}$",
+      "Intramolecular hydrogen bonding in $\\text{PH}_3$; decreasing atomic radius down the group"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate $\\text{NH}_3$'s anomalously high boiling point to $\\text{N}-\\text{H}\\cdots\\text{N}$ hydrogen bonding and thermal stability to central-atom size.",
+    "explanation": "Extensive intermolecular hydrogen bonding gives $\\text{NH}_3$ a higher boiling point than $\\text{PH}_3$. As atomic size increases from $\\text{N}$ to $\\text{Bi}$, $E-\\text{H}$ orbital overlap weakens and bond dissociation enthalpy drops, decreasing thermal stability.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-pboc-466-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the electronic effects and reactive intermediates in List I with their descriptions or stability orders in List II:\nList I:\n(A) Inductive effect\n(B) Hyperconjugation\n(C) Alkyl carbocation stability order\n(D) Alkyl carbanion stability order\n\nList II:\n(I) Delocalization of $\\text{C}-\\text{H}$ $\\sigma$-electrons into an adjacent empty $p$- or $\\pi$-orbital (no-bond resonance)\n(II) $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$\n(III) Permanent polarization along a $\\sigma$-bond chain due to electronegativity difference\n(IV) $\\text{CH}_3^- > 1^\\circ > 2^\\circ > 3^\\circ$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Alkyl $+I$ groups stabilize electron-deficient carbocations ($3^\\circ$ most stable) and destabilize electron-rich carbanions ($\\text{CH}_3^-$ most stable).",
+    "explanation": "Inductive effect acts permanently through $\\sigma$-bonds (III); hyperconjugation is $\\sigma$-$\\pi$/$p$ no-bond resonance (I); carbocations follow $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$ (II); and carbanions follow the reverse order $\\text{CH}_3^- > 1^\\circ > 2^\\circ > 3^\\circ$ (IV).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-re-466-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case Study: A Daniell cell $\\text{Zn}(s) \\mid \\text{Zn}^{2+}(0.1\\text{ M}) \\parallel \\text{Cu}^{2+}(1.0\\text{ M}) \\mid \\text{Cu}(s)$ operates at $298\\text{ K}$ with standard cell potential $E^\\circ_{\\text{cell}} = 1.10\\text{ V}$. Taking $\\frac{2.303 RT}{F} = 0.059\\text{ V}$, what is the cell EMF ($E_{\\text{cell}}$)?",
+    "options": [
+      "$1.13\\text{ V}$ ($1.1295\\text{ V}$)",
+      "$1.07\\text{ V}$ ($1.0705\\text{ V}$)",
+      "$1.16\\text{ V}$ ($1.159\\text{ V}$)",
+      "$1.10\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Nernst equation $E_{\\text{cell}} = E^\\circ_{\\text{cell}} - \\frac{0.059}{2}\\log_{10}\\left(\\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]}\\right)$.",
+    "explanation": "For $\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\to \\text{Zn}^{2+}(aq) + \\text{Cu}(s)$, $n = 2$ and $Q = \\frac{0.1}{1.0} = 10^{-1}$. By the Nernst equation, $E_{\\text{cell}} = 1.10 - \\frac{0.059}{2}\\log_{10}(10^{-1}) = 1.10 + 0.0295 = 1.1295\\text{ V} \\approx 1.13\\text{ V}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-sol-466-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): A binary liquid mixture of chloroform ($\\text{CHCl}_3$) and acetone ($\\text{CH}_3\\text{COCH}_3$) shows negative deviation from Raoult's law and forms a maximum-boiling azeotrope.\nReason (R): Chloroform and acetone form intermolecular hydrogen bonds between unlike molecules that are stronger than the average $\\text{A}-\\text{A}$ and $\\text{B}-\\text{B}$ interactions, reducing the escaping tendency and vapour pressure of both components.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Stronger $\\text{A}-\\text{B}$ attractions lower vapour pressure (negative deviation), requiring a higher temperature to boil.",
+    "explanation": "Hydrogen bonding between the $-\\text{H}$ of $\\text{CHCl}_3$ and the carbonyl oxygen of acetone strengthens $\\text{A}-\\text{B}$ attractions, lowering total vapour pressure below Raoult's law prediction and producing a maximum-boiling azeotrope. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-sbcc-466-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "An organic compound containing $\\text{C}$, $\\text{H}$, and $\\text{O}$ has mass composition $40.0\\%$ $\\text{C}$, $6.67\\%$ $\\text{H}$, and $53.33\\%$ $\\text{O}$. If its molar mass is $180\\text{ g mol}^{-1}$, what are its empirical formula and molecular formula?",
+    "options": [
+      "$\\text{CH}_2\\text{O}$ and $\\text{C}_6\\text{H}_{12}\\text{O}_6$",
+      "$\\text{CH}_2\\text{O}$ and $\\text{C}_3\\text{H}_6\\text{O}_3$",
+      "$\\text{C}_2\\text{H}_4\\text{O}_2$ and $\\text{C}_6\\text{H}_{12}\\text{O}_6$",
+      "$\\text{CHO}$ and $\\text{C}_6\\text{H}_6\\text{O}_6$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide each mass percentage by atomic mass ($12, 1, 16$) to find the simplest mole ratio, then divide $180$ by the empirical formula mass.",
+    "explanation": "Dividing by atomic masses gives moles $\\text{C} : \\text{H} : \\text{O} = \\frac{40.0}{12} : \\frac{6.67}{1} : \\frac{53.33}{16} = 3.33 : 6.67 : 3.33 = 1 : 2 : 1$, so the empirical formula is $\\text{CH}_2\\text{O}$ (empirical mass $= 30\\text{ g mol}^{-1}$). Since $n = \\frac{180}{30} = 6$, the molecular formula is $\\text{C}_6\\text{H}_{12}\\text{O}_6$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-chem-td-466-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match the thermodynamic conditions/processes in List I with their defining relations in List II:\nList I:\n(A) Spontaneous process at constant $T$ and $P$\n(B) Equilibrium state at constant $T$ and $P$\n(C) Adiabatic process\n(D) Isochoric process\n\nList II:\n(I) $\\Delta V = 0,\\; w = 0$\n(II) $q = 0,\\; \\Delta U = w$\n(III) $\\Delta G < 0$\n(IV) $\\Delta G = 0$",
+    "options": [
+      "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)",
+      "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(II), (B)-(IV), (C)-(III), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Gibbs free energy criteria for spontaneity and equilibrium, and the definitions of adiabatic ($q=0$) and isochoric ($\\Delta V = 0$).",
+    "explanation": "At constant $T$ and $P$, $\\Delta G < 0$ indicates spontaneity (III) and $\\Delta G = 0$ indicates equilibrium (IV); in an adiabatic process $q = 0 \\implies \\Delta U = w$ (II); and in an isochoric process $\\Delta V = 0 \\implies w = 0$ (I).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-bt-466-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In the binomial expansion of $(1 + x)^{14}$, the coefficients of the $r\\text{th}$ term and the $(r + 4)\\text{th}$ term are equal. What is the value of $r$?",
+    "options": [
+      "$6$",
+      "$5$",
+      "$7$",
+      "$8$"
+    ],
+    "correctIndex": 0,
+    "hint": "The coefficients of $T_r$ and $T_{r+4}$ are $\\binom{14}{r-1}$ and $\\binom{14}{r+3}$; use $\\binom{n}{a} = \\binom{n}{b} \\implies a + b = n$ when $a \\neq b$.",
+    "explanation": "Equating the coefficients gives $\\binom{14}{r-1} = \\binom{14}{r+3}$. Since $r - 1 \\neq r + 3$, we must have $(r - 1) + (r + 3) = 14 \\implies 2r + 2 = 14 \\implies r = 6$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

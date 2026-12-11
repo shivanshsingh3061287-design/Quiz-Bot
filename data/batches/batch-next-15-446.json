@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-bio-ee-446-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a terrestrial ecosystem, the gross primary productivity (GPP) of producers is $12000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$, and plant respiration ($R$) consumes $35\\%$ of GPP. Following Lindeman's $10\\%$ law of energy transfer across trophic levels, how much energy is available to secondary consumers (third trophic level)?",
+    "options": [
+      "$78\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$780\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$120\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$42\\text{ kcal m}^{-2}\\text{ yr}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First calculate net primary productivity $\\text{NPP} = \\text{GPP} - R$, then apply the $10\\%$ transfer twice to reach the third trophic level.",
+    "explanation": "Respiration loss is $R = 0.35 \\times 12000 = 4200\\text{ kcal m}^{-2}\\text{ yr}^{-1}$, so $\\text{NPP} = 12000 - 4200 = 7800\\text{ kcal m}^{-2}\\text{ yr}^{-1}$ (first trophic level). Primary consumers (second trophic level) receive $10\\%$ of $7800 = 780\\text{ kcal m}^{-2}\\text{ yr}^{-1}$, and secondary consumers (third trophic level) receive $10\\%$ of $780 = 78\\text{ kcal m}^{-2}\\text{ yr}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ep-446-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "A patient experiences a sudden fall in glomerular blood pressure and glomerular filtration rate (GFR). Which sequence correctly describes the juxtaglomerular apparatus (JGA)-mediated renin-angiotensin-aldosterone pathway that restores GFR?",
+    "options": [
+      "JG cells release renin $\\rightarrow$ angiotensinogen to angiotensin I $\\rightarrow$ angiotensin II causes vasoconstriction and stimulates adrenal cortex to release aldosterone $\\rightarrow$ $\\text{Na}^+$ and water reabsorption in DCT",
+      "JG cells release aldosterone $\\rightarrow$ angiotensinogen to angiotensin II $\\rightarrow$ renin causes vasodilation of afferent arteriole $\\rightarrow$ increased GFR",
+      "Adrenal cortex releases renin $\\rightarrow$ angiotensin II inhibits $\\text{Na}^+$ reabsorption in PCT $\\rightarrow$ blood pressure rises",
+      "Macula densa releases ANF $\\rightarrow$ angiotensin I converted to renin $\\rightarrow$ vasodilation of efferent arteriole restores GFR"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace the cascade from renin secretion by JG cells to angiotensin II and aldosterone action on the distal convoluted tubule.",
+    "explanation": "A fall in GFR activates JG cells to secrete renin, which converts plasma angiotensinogen into angiotensin I and then angiotensin II. Angiotensin II is a potent vasoconstrictor that raises glomerular blood pressure and stimulates the adrenal cortex to secrete aldosterone, promoting $\\text{Na}^+$ and water reabsorption from the distal parts of the tubule.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ge-446-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement I: In a large randomly mating population in Hardy-Weinberg equilibrium, if the frequency of a recessive autosomal allele ($q$) is $0.3$, the frequency of heterozygous carriers is $0.42$.\nStatement II: Under Hardy-Weinberg equilibrium, $p + q = 1$ and $p^2 + 2pq + q^2 = 1$, where $2pq$ represents the frequency of heterozygotes.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $p = 1 - q$ and substitute into $2pq$.",
+    "explanation": "With $q = 0.3$, the dominant allele frequency is $p = 1 - 0.3 = 0.7$. By the Hardy-Weinberg binomial expansion $p^2 + 2pq + q^2 = 1$, the frequency of heterozygous carriers is $2pq = 2(0.7)(0.3) = 0.42$. Thus both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-hp-446-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding the human cardiac conduction system:\nStatement I: The atrioventricular (AV) node briefly delays the action potential before conducting it through the bundle of His and Purkinje fibres to the ventricular musculature.\nStatement II: This brief delay at the AV node allows the atria to complete their contraction and pump blood into the ventricles before ventricular systole begins.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the physiological purpose of the AV nodal delay during the cardiac cycle.",
+    "explanation": "The AV node slows impulse conduction momentarily so that atrial systole finishes emptying blood into the ventricles prior to the onset of ventricular contraction. Hence both Statement I and Statement II are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-mbi-446-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: A segment of the coding (non-template) DNA strand of a bacterial gene has the sequence $5'\\text{-ATG GCC TAT GGA TGA-3'}$. During transcription, RNA polymerase synthesizes the complementary mRNA from the template strand. What is the resulting mRNA sequence, and how many amino acids will be incorporated into the polypeptide?",
+    "options": [
+      "$5'\\text{-AUG GCC UAU GGA UGA-3'}$ and $4$ amino acids",
+      "$5'\\text{-AUG GCC UAU GGA UGA-3'}$ and $5$ amino acids",
+      "$5'\\text{-UAC CGG AUA CCU ACU-3'}$ and $4$ amino acids",
+      "$5'\\text{-AUG GCC UAU GGA UGA-3'}$ and $3$ amino acids"
+    ],
+    "correctIndex": 0,
+    "hint": "The mRNA matches the coding strand with $\\text{U}$ in place of $\\text{T}$, and stop codons do not code for any amino acid.",
+    "explanation": "Because the coding strand has the same $5' \\to 3'$ polarity and sequence as mRNA (with $\\text{T}$ replaced by $\\text{U}$), the mRNA is $5'\\text{-AUG GCC UAU GGA UGA-3'}$. The first four codons (`AUG`, `GCC`, `UAU`, `GGA`) specify $4$ amino acids, while the fifth codon (`UGA`) is a termination codon.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-php-446-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement I: In $\\text{C}_4$ plants, photorespiration is negligible even under high light intensity and elevated temperature.\nStatement II: The bundle sheath cells of $\\text{C}_4$ plants lack RuBisCO and instead use PEP carboxylase (PEPcase) exclusively to fix $\\text{CO}_2$ into oxaloacetate.",
+    "options": [
+      "Statement I is true, but Statement II is false",
+      "Both Statement I and Statement II are true",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Check which cell type (mesophyll vs. bundle sheath) contains PEPcase and which contains RuBisCO in Kranz anatomy.",
+    "explanation": "$\\text{C}_4$ plants concentrate $\\text{CO}_2$ around RuBisCO inside bundle sheath cells, suppressing photorespiration, so Statement I is true. However, PEPcase is located in mesophyll cells (which lack RuBisCO), whereas bundle sheath cells are rich in RuBisCO and lack PEPcase, making Statement II false.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ppg-446-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Two adjacent plant cells $A$ and $B$ have osmotic potentials $\\Psi_s(A) = -0.8\\text{ MPa}$, pressure potential $\\Psi_p(A) = +0.5\\text{ MPa}$, and $\\Psi_s(B) = -1.2\\text{ MPa}$, pressure potential $\\Psi_p(B) = +0.6\\text{ MPa}$, respectively. What are their water potentials $\\Psi_w(A)$ and $\\Psi_w(B)$, and in which direction will net water flow occur?",
+    "options": [
+      "$\\Psi_w(A) = -0.3\\text{ MPa}$, $\\Psi_w(B) = -0.6\\text{ MPa}$; water moves from $A$ to $B$",
+      "$\\Psi_w(A) = -0.3\\text{ MPa}$, $\\Psi_w(B) = -0.6\\text{ MPa}$; water moves from $B$ to $A$",
+      "$\\Psi_w(A) = -1.3\\text{ MPa}$, $\\Psi_w(B) = -1.8\\text{ MPa}$; water moves from $A$ to $B$",
+      "$\\Psi_w(A) = +0.3\\text{ MPa}$, $\\Psi_w(B) = +0.6\\text{ MPa}$; water moves from $B$ to $A$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\Psi_w = \\Psi_s + \\Psi_p$; water moves from higher (less negative) to lower (more negative) water potential.",
+    "explanation": "For cell $A$, $\\Psi_w(A) = -0.8 + 0.5 = -0.3\\text{ MPa}$. For cell $B$, $\\Psi_w(B) = -1.2 + 0.6 = -0.6\\text{ MPa}$. Since $-0.3\\text{ MPa} > -0.6\\text{ MPa}$, net water movement occurs from cell $A$ to cell $B$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-rep-446-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A diploid female angiosperm ($2n = 24$) forms a normal $7$-celled, $8$-nucleate embryo sac, which undergoes double fertilization with pollen from a tetraploid male plant ($4n = 48$) of the same species. What will be the chromosome numbers in the resulting zygote and primary endosperm nucleus (PEN), respectively?",
+    "options": [
+      "$36$ and $48$",
+      "$24$ and $36$",
+      "$36$ and $60$",
+      "$48$ and $72$"
+    ],
+    "correctIndex": 0,
+    "hint": "The female egg and each polar nucleus carry $n = 12$ chromosomes, while each male gamete from the tetraploid parent carries $24$ chromosomes.",
+    "explanation": "From the diploid female ($2n = 24$), the egg cell has $12$ chromosomes and the two polar nuclei together have $12 + 12 = 24$ chromosomes. From the tetraploid male ($4n = 48$), each male gamete has $24$ chromosomes. Thus the zygote has $12 + 24 = 36$ chromosomes, and the PEN has $24 + 24 = 48$ chromosomes.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-soap-446-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A dicotyledonous tree stem is $5$ years old at its base. Each year, the vascular cambium produces one early wood (spring wood) band of radial thickness $1.8\\text{ mm}$ and one late wood (autumn wood) band of radial thickness $0.7\\text{ mm}$. How many annual rings are present, and what is the total radial thickness of secondary xylem formed over the $5$ years?",
+    "options": [
+      "$5$ annual rings and $12.5\\text{ mm}$",
+      "$10$ annual rings and $12.5\\text{ mm}$",
+      "$5$ annual rings and $9.0\\text{ mm}$",
+      "$5$ annual rings and $5.5\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "One early wood band and one late wood band together constitute a single annual ring.",
+    "explanation": "One concentric band of early wood plus one band of late wood forms $1$ annual ring per year, giving $5$ annual rings in $5$ years. Each annual ring has thickness $1.8 + 0.7 = 2.5\\text{ mm}$, so the total thickness is $5 \\times 2.5 = 12.5\\text{ mm}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-bpc-446-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match the biochemical tests in List I with their characteristic observations in List II:\nList I:\n(A) Starch with $\\text{I}_2$ solution\n(B) Reducing sugar with Fehling's solution\n(C) Peptide bonds in proteins (Biuret test)\n(D) $\\alpha$-Amino acid with Ninhydrin\n\nList II:\n(I) Brick-red precipitate of $\\text{Cu}_2\\text{O}$\n(II) Blue-black complex\n(III) Violet colour with alkaline $\\text{CuSO}_4$\n(IV) Intense purple colour (Ruhemann's purple)",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the standard qualitative tests for polysaccharides, reducing sugars, proteins, and $\\alpha$-amino acids.",
+    "explanation": "Amylose in starch forms a blue-black inclusion complex with $\\text{I}_2$ (II); reducing sugars reduce $\\text{Cu}^{2+}$ in Fehling's reagent to brick-red $\\text{Cu}_2\\text{O}$ (I); peptide linkages give a violet Biuret complex with alkaline $\\text{CuSO}_4$ (III); and $\\alpha$-amino acids react with ninhydrin to produce Ruhemann's purple (IV).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cb-446-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement I: Among $\\text{O}_2^+$, $\\text{O}_2$, $\\text{O}_2^-$, and $\\text{O}_2^{2-}$, the $\\text{O}-\\text{O}$ bond length increases in the order $\\text{O}_2^+ < \\text{O}_2 < \\text{O}_2^- < \\text{O}_2^{2-}$.\nStatement II: According to Molecular Orbital Theory, the bond orders of $\\text{O}_2^+$, $\\text{O}_2$, $\\text{O}_2^-$, and $\\text{O}_2^{2-}$ are $2.5$, $2.0$, $1.5$, and $1.0$, respectively, and bond length varies inversely with bond order.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Each electron added to the antibonding $\\pi^*_{2p}$ orbitals decreases the bond order by $0.5$.",
+    "explanation": "In $\\text{O}_2$ (bond order $2.0$), removing an antibonding $\\pi^*_{2p}$ electron gives $\\text{O}_2^+$ (bond order $2.5$), while adding one or two $\\pi^*_{2p}$ electrons gives $\\text{O}_2^-$ ($1.5$) and $\\text{O}_2^{2-}$ ($1.0$). Because higher bond order corresponds to shorter bond length, both Statement I and Statement II are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ck-446-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements for a first-order reaction:\nStatement I: The time required for $99.9\\%$ completion ($t_{99.9\\%}$) is approximately $10$ times the half-life ($t_{1/2}$) of the reaction.\nStatement II: Using $t = \\frac{2.303}{k}\\log_{10}\\left(\\frac{[R]_0}{[R]}\\right)$, $t_{99.9\\%} = \\frac{2.303}{k}\\log_{10}(1000) = \\frac{6.909}{k}$, whereas $t_{1/2} = \\frac{0.693}{k}$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "For $99.9\\%$ completion, only $0.1\\%$ ($10^{-3}$ of $[R]_0$) remains unreacted.",
+    "explanation": "At $99.9\\%$ completion, $\\frac{[R]_0}{[R]} = \\frac{100}{0.1} = 1000$, so $t_{99.9\\%} = \\frac{2.303}{k}(3) = \\frac{6.909}{k}$. Dividing by $t_{1/2} = \\frac{0.693}{k}$ gives $\\frac{t_{99.9\\%}}{t_{1/2}} = \\frac{6.909}{0.693} \\approx 9.97 \\approx 10$. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ct-446-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: During the isothermal reversible expansion of an ideal gas, the change in internal energy ($\\Delta U$) is zero.\nStatement II: The internal energy of an ideal gas depends solely on its absolute temperature, and $\\Delta T = 0$ in an isothermal process.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Joule's law for an ideal gas: $U = U(T)$ only.",
+    "explanation": "For an ideal gas, intermolecular interactions are absent, so internal energy depends only on temperature. Since temperature remains constant ($\\Delta T = 0$) in an isothermal process, $\\Delta U = nC_V\\Delta T = 0$. Both Statement I and Statement II are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cc-446-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "The octahedral coordination compound $[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]\\text{Cl}$ is isolated in two distinct coloured forms (violet and green), and $1\\text{ mol}$ of either form precipitates $1\\text{ mol}$ of $\\text{AgCl}$ with excess $\\text{AgNO}_3$. Which type of isomerism relates the violet and green forms, and which form possesses a non-zero dipole moment?",
+    "options": [
+      "Geometrical isomerism; the *cis* (violet) isomer has a non-zero dipole moment",
+      "Ionisation isomerism; the *trans* (green) isomer has a non-zero dipole moment",
+      "Geometrical isomerism; the *trans* (green) isomer has a non-zero dipole moment",
+      "Optical isomerism; both isomers have zero dipole moment"
+    ],
+    "correctIndex": 0,
+    "hint": "An octahedral $[\\text{MA}_4\\text{B}_2]^+$ complex exhibits *cis*-*trans* isomerism.",
+    "explanation": "Because both forms yield $1\\text{ mol}$ of $\\text{AgCl}$, both have the same coordination sphere $[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]^+$ of type $\\text{MA}_4\\text{B}_2$, which exhibits geometrical (*cis*-*trans*) isomerism. In the *cis* (violet) isomer, the two $\\text{Cl}^-$ ligands are adjacent ($90^\\circ$), giving a net dipole moment, whereas in the *trans* (green) isomer they are $180^\\circ$ apart.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-honc-446-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In Dow's process, chlorobenzene is heated with aqueous $\\text{NaOH}$ at $623\\text{ K}$ and $300\\text{ atm}$, followed by acidification with dilute $\\text{HCl}$. What is the major organic product, and why are such drastic conditions required compared to chloroethane?",
+    "options": [
+      "Phenol; the $\\text{C}-\\text{Cl}$ bond in chlorobenzene has partial double-bond character due to resonance and involves an $\\text{sp}^2$-hybridized carbon",
+      "Sodium phenoxide; the $\\text{C}-\\text{Cl}$ bond in chlorobenzene is weaker than in chloroethane",
+      "Benzyl alcohol; chlorine withdraws electrons inductively to stabilize the carbocation",
+      "Phenol; chlorobenzene undergoes rapid $\\text{S}_{\\text{N}}1$ hydrolysis at room temperature"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider the resonance effect ($+R$) of the $-\\text{Cl}$ group on the benzene ring and the hybridization of the carbon attached to chlorine.",
+    "explanation": "In chlorobenzene, lone-pair delocalization from $\\text{Cl}$ into the benzene ring imparts partial double-bond character to the $\\text{C}-\\text{Cl}$ bond, and the $\\text{sp}^2$ carbon holds the bond more tightly than the $\\text{sp}^3$ carbon in chloroethane. Consequently, nucleophilic substitution requires $623\\text{ K}$ and $300\\text{ atm}$, yielding sodium phenoxide, which upon acidification gives phenol.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

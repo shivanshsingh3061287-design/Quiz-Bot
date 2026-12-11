@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-chem-eq-501-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "The solubility product of $\\text{AgCl}$ at $298\\text{ K}$ is $K_{sp} = 1.6 \\times 10^{-10}$. What is the molar solubility $s'$ of $\\text{AgCl}$ in an aqueous $0.08\\text{ M NaCl}$ solution (assuming complete dissociation of $\\text{NaCl}$)?",
+    "options": [
+      "$2.0 \\times 10^{-9}\\text{ mol L}^{-1}$",
+      "$1.26 \\times 10^{-5}\\text{ mol L}^{-1}$",
+      "$1.6 \\times 10^{-10}\\text{ mol L}^{-1}$",
+      "$2.0 \\times 10^{-8}\\text{ mol L}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the common-ion effect: $[\\text{Ag}^+] = s'$ and $[\\text{Cl}^-] = 0.08 + s' \\approx 0.08\\text{ M}$ in $K_{sp} = [\\text{Ag}^+][\\text{Cl}^-]$.",
+    "explanation": "In $0.08\\text{ M NaCl}$, $[\\text{Cl}^-] = 0.08 + s' \\approx 0.08\\text{ M}$ (since $s' \\ll 0.08$). Substituting into $K_{sp} = [\\text{Ag}^+][\\text{Cl}^-]$ gives $1.6 \\times 10^{-10} = s'(0.08) \\implies s' = \\frac{1.6 \\times 10^{-10}}{8 \\times 10^{-2}} = 2.0 \\times 10^{-9}\\text{ mol L}^{-1}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-hc-501-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Propene ($\\text{CH}_3\\text{-CH=CH}_2$) is treated with $\\text{HBr}$ under two different conditions:\n- Condition I (in the dark, without peroxides): yields major product X.\n- Condition II (in the presence of benzoyl peroxide): yields major product Y.\nWhich option correctly identifies X and Y along with the governing mechanism?",
+    "options": [
+      "X = $2$-bromopropane (Markovnikov's rule via $2^\\circ$ carbocation); Y = $1$-bromopropane (anti-Markovnikov peroxide effect via $2^\\circ$ free radical)",
+      "X = $1$-bromopropane; Y = $2$-bromopropane",
+      "Both X and Y yield $2$-bromopropane via carbocation intermediates",
+      "Both X and Y yield $1$-bromopropane via free-radical intermediates"
+    ],
+    "correctIndex": 0,
+    "hint": "Peroxide reverses the regioselectivity of $\\text{HBr}$ addition (Kharash effect) via a free-radical chain mechanism.",
+    "explanation": "Without peroxides, ionic addition of $\\text{HBr}$ follows Markovnikov's rule through the more stable $2^\\circ$ carbocation to give $2$-bromopropane (X). In the presence of benzoyl peroxide, $\\text{Br}^\\bullet$ adds to the terminal carbon to form the more stable $2^\\circ$ carbon radical, yielding $1$-bromopropane (Y).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-ocbp-501-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements regarding reactive intermediates:\nStatement I: The tert-butyl carbocation ($(\\text{CH}_3)_3\\text{C}^+$) is more stable than the isopropyl carbocation ($(\\text{CH}_3)_2\\text{CH}^+$) because it is stabilised by $9$ hyperconjugable $\\alpha$-hydrogens (versus $6$) and the $+I$ effect of three methyl groups.\nStatement II: Carbon free radicals and carbanions both follow the exact same stability order ($3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3$).\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that $+I$ alkyl groups stabilise electron-deficient species (carbocations and radicals) but destabilise electron-rich carbanions.",
+    "explanation": "Statement I is correct: hyperconjugation ($9$ vs $6$ $\\alpha$-H) and $+I$ effect make $3^\\circ$ carbocations more stable than $2^\\circ$. Statement II is incorrect because while free radicals follow $3^\\circ > 2^\\circ > 1^\\circ$, carbanions follow the opposite stability order ($\\text{CH}_3^- > 1^\\circ > 2^\\circ > 3^\\circ$) as $+I$ groups intensify negative charge.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-rr-501-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a Daniell cell diagram ($\\text{Zn}(s) \\mid \\text{Zn}^{2+}(aq) \\parallel \\text{Cu}^{2+}(aq) \\mid \\text{Cu}(s)$), electrons flow externally from the $\\text{Zn}$ electrode to the $\\text{Cu}$ electrode. Which statement accurately describes the electrodes, their mass changes, and ion migration in the salt bridge?",
+    "options": [
+      "$\\text{Zn}$ is the anode (its mass decreases as $\\text{Zn} \\to \\text{Zn}^{2+} + 2e^-$); $\\text{Cu}$ is the cathode (its mass increases); salt-bridge cations migrate toward the $\\text{Cu}$ half-cell",
+      "$\\text{Cu}$ is the anode (its mass decreases); $\\text{Zn}$ is the cathode (its mass increases); cations migrate toward the $\\text{Zn}$ half-cell",
+      "$\\text{Zn}$ is the cathode (its mass increases); salt-bridge anions migrate toward the $\\text{Cu}$ half-cell",
+      "Both electrodes lose mass equally and no ions move through the salt bridge"
+    ],
+    "correctIndex": 0,
+    "hint": "Oxidation always occurs at the anode, and cations in the salt bridge move toward the cathode compartment to replace reduced $\\text{Cu}^{2+}$.",
+    "explanation": "At the anode ($\\text{Zn}$), oxidation $\\text{Zn}(s) \\to \\text{Zn}^{2+}(aq) + 2e^-$ dissolves the zinc rod (mass decreases). At the cathode ($\\text{Cu}$), reduction $\\text{Cu}^{2+}(aq) + 2e^- \\to \\text{Cu}(s)$ deposits copper (mass increases). To maintain neutrality, salt-bridge cations migrate toward the cathode ($\\text{Cu}$) compartment.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sbcc-501-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Concentration Term) with List II (Mathematical Definition):\nList I:\nA. Molarity ($M$)\nB. Molality ($m$)\nC. Mole fraction ($x_A$)\nD. Mass percentage ($w/w\\%$)\nList II:\n1. $\\frac{\\text{Moles of solute}}{\\text{Mass of solvent in kg}}$\n2. $\\frac{\\text{Mass of solute}}{\\text{Total mass of solution}} \\times 100$\n3. $\\frac{\\text{Moles of solute}}{\\text{Volume of solution in litres}}$\n4. $\\frac{n_A}{n_A + n_B}$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Molarity uses litres of solution, whereas molality uses kilograms of solvent.",
+    "explanation": "Molarity is moles of solute per litre of solution (A-3); molality is moles of solute per kg of solvent (B-1); mole fraction is component moles divided by total moles (C-4); and mass percentage is solute mass over total solution mass times $100$ (D-2).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sa-501-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What is the de Broglie wavelength $\\lambda$ of a ball of mass $0.1\\text{ kg}$ moving with a velocity of $10\\text{ m s}^{-1}$? (Take $h = 6.626 \\times 10^{-34}\\text{ J s}$).",
+    "options": [
+      "$6.626 \\times 10^{-34}\\text{ m}$",
+      "$6.626 \\times 10^{-33}\\text{ m}$",
+      "$6.626 \\times 10^{-35}\\text{ m}$",
+      "$6.626 \\times 10^{-32}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $\\lambda = \\frac{h}{mv}$.",
+    "explanation": "Using de Broglie's equation $\\lambda = \\frac{h}{mv} = \\frac{6.626 \\times 10^{-34}\\text{ J s}}{0.1\\text{ kg} \\times 10\\text{ m s}^{-1}} = 6.626 \\times 10^{-34}\\text{ m}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-td-501-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Internal energy ($U$) and enthalpy ($H$) are state functions, whereas heat ($q$) and work ($w$) are path functions.\nReason (R): Changes $\\Delta U$ and $\\Delta H$ depend only on the initial and final states of a system, whereas $q$ and $w$ depend on the path followed between those states (even though $q + w = \\Delta U$ is state-dependent).\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "State functions depend solely on initial and final states; path functions depend on how the process is carried out.",
+    "explanation": "$U$ and $H$ are thermodynamic state functions determined exclusively by the state variables, whereas $q$ and $w$ vary with the process path (reversible vs irreversible). Both A and R are true, and R explains A.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-ctp-501-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In Python, executing `t = (1, 2, 3); t[0] = 10` raises a `TypeError`.\nReason (R): Tuples in Python are immutable sequence types, meaning their elements cannot be modified in place after creation.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast mutable lists (`[1, 2, 3]`) with immutable tuples (`(1, 2, 3)`).",
+    "explanation": "Because Python tuples do not support item assignment (immutability), attempting `t[0] = 10` raises `TypeError: 'tuple' object does not support item assignment`. Both A and R are true, and R explains A.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-cso-501-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A computer system has a $512\\text{ KB}$ L2 cache, $4\\text{ GB}$ of RAM, and a $1\\text{ TB}$ SSD. How many bytes are in $1\\text{ KB}$ (binary), and which order correctly ranks these three memory tiers from fastest access speed to slowest access speed?",
+    "options": [
+      "$1\\text{ KB} = 1024\\text{ bytes}$; fastest to slowest: L2 Cache $\\to$ RAM $\\to$ SSD",
+      "$1\\text{ KB} = 1000\\text{ bytes}$; fastest to slowest: RAM $\\to$ L2 Cache $\\to$ SSD",
+      "$1\\text{ KB} = 1024\\text{ bytes}$; fastest to slowest: SSD $\\to$ RAM $\\to$ L2 Cache",
+      "$1\\text{ KB} = 512\\text{ bytes}$; fastest to slowest: L2 Cache $\\to$ SSD $\\to$ RAM"
+    ],
+    "correctIndex": 0,
+    "hint": "Binary kilobyte $= 2^{10}\\text{ bytes}$, and CPU cache sits closest to the processor.",
+    "explanation": "In binary memory sizing, $1\\text{ KB} = 2^{10} = 1024\\text{ bytes}$. In the memory hierarchy, L2 Cache is fastest, followed by primary memory (RAM), and then secondary storage (SSD).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-sle-501-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On an open-licensing diagram, a creator publishes a textbook PDF under the Creative Commons license `CC BY-NC-SA`. What do the three clauses `BY`, `NC`, and `SA` signify?",
+    "options": [
+      "Users must give attribution to the creator (`BY`), may use or adapt it only for non-commercial purposes (`NC`), and must share any adaptations under the identical license (`SA` — ShareAlike)",
+      "Users may sell the textbook commercially without crediting the author",
+      "Users may convert derivative works into proprietary closed-source copyright",
+      "The work is placed into the public domain with zero restrictions (`CC0`)"
+    ],
+    "correctIndex": 0,
+    "hint": "Decode `BY` (Attribution), `NC` (NonCommercial), and `SA` (ShareAlike).",
+    "explanation": "Under `CC BY-NC-SA`, `BY` requires crediting the original author, `NC` prohibits commercial use, and `SA` (ShareAlike) requires derivative works to be licensed under the same terms.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-g-501-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements on English clauses:\nStatement I: Transforming the simple sentence \"He worked hard to pass the exam\" into \"He worked hard so that he might pass the exam\" introduces an adverbial clause of purpose.\nStatement II: In \"The news that he won the scholarship delighted everyone\", the clause \"that he won the scholarship\" is a relative (adjective) clause modifying \"news\".\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Test whether `that` in Statement II can be replaced by `which` (relative pronoun) or if it is a complementiser introducing a noun clause in apposition.",
+    "explanation": "Statement I is correct: `so that he might pass the exam` states purpose (adverbial clause of purpose). Statement II is incorrect because `that he won the scholarship` is a noun clause in apposition to `the news` (it explains the content of the news; `that` cannot be replaced by `which`).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-hs-501-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Read the excerpt from *We're Not Afraid to Die... if We Can All Be Together*:\n\"On January 2, a gigantic wave struck the *Wavewalker* in the southern Indian Ocean, smashing the starboard side and injuring the narrator. Despite broken ribs and flooding, Larry and Herb pumped water continuously, Sue refused to worry her parents with her swollen head injury, and six-year-old Jonathan said, 'We aren't afraid of dying if we can all be together.'\"\nWhat central theme is highlighted by Jonathan's remark and the crew's actions?",
+    "options": [
+      "Courage, optimism, and family solidarity in the face of extreme adversity",
+      "Regret over undertaking sea voyages and distrust among crew members",
+      "Reliance solely on luck without taking practical seamanship measures",
+      "Generational conflict between parents and children"
+    ],
+    "correctIndex": 0,
+    "hint": "Focus on how teamwork and emotional resilience sustain everyone aboard *Wavewalker*.",
+    "explanation": "Jonathan's fearless words, Sue's quiet endurance, and the crew's relentless pumping together demonstrate courage, resilience, optimism, and family unity in life-threatening adversity.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-rcnm-501-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In CBSE Note-Making, a 'Key to Abbreviations' box (listing $4\\text{–}6$ shortened forms used in the notes alongside their full words) is provided alongside or immediately after the notes.\nReason (R): Including a Key to Abbreviations ensures that readers can unambiguously decode every contracted or symbolised term used to keep the notes concise.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Think about why abbreviated notes require a legend/key.",
+    "explanation": "Note-making relies on abbreviations and symbols for brevity, so a Key to Abbreviations is mandatory in CBSE format to ensure clarity and unambiguous decoding. Both A and R are true, and R explains A.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-bt-501-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In Pascal's triangle diagram, each interior entry is the sum of the two entries directly above it, and Row $n$ lists the binomial coefficients $\\binom{n}{0}, \\binom{n}{1}, \\dots, \\binom{n}{n}$. Given Row $4$ is `1, 4, 6, 4, 1`, what are the entries of Row $5$, and what is their sum?",
+    "options": [
+      "`1, 5, 10, 10, 5, 1` with sum $= 32$",
+      "`1, 5, 10, 5, 1` with sum $= 22$",
+      "`1, 6, 15, 20, 15, 6, 1` with sum $= 64$",
+      "`1, 5, 12, 12, 5, 1` with sum $= 36$"
+    ],
+    "correctIndex": 0,
+    "hint": "Add adjacent pairs from Row $4$ (`1+4`, `4+6`, `6+4`, `4+1`) with `1` at both ends, and recall $\\sum \\binom{n}{r} = 2^n$.",
+    "explanation": "Adding adjacent entries of Row $4$ gives Row $5$: `1, 1+4, 4+6, 6+4, 4+1, 1` = `1, 5, 10, 10, 5, 1`. Their sum is $1 + 5 + 10 + 10 + 5 + 1 = 32 = 2^5$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cnqe-501-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "What is the value of $i^{2025} + i^{2026} + i^{2027} + i^{2028}$, and what is the modulus $|z|$ of the complex number $z = \\frac{1 + 2i}{1 - i}$?",
+    "options": [
+      "Sum $= 0$ and $|z| = \\sqrt{\\frac{5}{2}}$",
+      "Sum $= 1$ and $|z| = \\frac{5}{2}$",
+      "Sum $= 0$ and $|z| = \\sqrt{10}$",
+      "Sum $= -1$ and $|z| = \\sqrt{\\frac{5}{2}}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Factor $i^{2025}$ out of the sum, and use $\\left|\\frac{z_1}{z_2}\\right| = \\frac{|z_1|}{|z_2|}$.",
+    "explanation": "Factoring gives $i^{2025}(1 + i + i^2 + i^3) = i^{2025}(1 + i - 1 - i) = 0$. For $z = \\frac{1 + 2i}{1 - i}$, $|z| = \\frac{|1 + 2i|}{|1 - i|} = \\frac{\\sqrt{1^2 + 2^2}}{\\sqrt{1^2 + (-1)^2}} = \\frac{\\sqrt{5}}{\\sqrt{2}} = \\sqrt{\\frac{5}{2}}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  }
+]

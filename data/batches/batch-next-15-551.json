@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_gs1_ancient_551_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of Indian temples, their architectural styles, and patrons:\nRow | Temple | Architectural Style | Dynasty / Patron\n1 | Kandariya Mahadeva Temple, Khajuraho | Nagara | Chandela\n2 | Brihadisvara Temple, Thanjavur | Dravida | Chola\n3 | Hoysaleswara Temple, Halebidu | Vesara | Hoysala\n4 | Sun Temple, Konark | Dravida | Eastern Ganga\n\nWhich row in the table states an incorrect architectural style?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the regional sub-style (Kalinga / Nagara vs Dravida) of Odisha temples such as Konark.",
+    "explanation": "Row 4 is incorrect: the Sun Temple at Konark (built by Narasimhadeva I of the Eastern Ganga dynasty) is a masterpiece of the Kalinga school, which is a regional sub-style of **Nagara** architecture, not Dravida. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_microecon_551_02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In the short run, whenever Marginal Product ($MP$) is greater than Average Product ($AP$), Average Product ($AP$) is rising.\nReason (R): When the additional output produced by an extra unit of variable input ($MP$) exceeds the existing average output per unit ($AP$), it pulls the average upward.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Think of the standard mathematical relationship between any marginal value and its corresponding average value.",
+    "explanation": "Mathematically, $\\frac{d(AP)}{dL} = \\frac{MP - AP}{L}$, so $AP$ rises whenever $MP > AP$ and reaches its maximum when $MP = AP$. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_current_551_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (International Grouping) with List-II (Key Feature) and select the correct option:\nList-I:\nA. QUAD\nB. BRICS\nC. SCO (Shanghai Cooperation Organisation)\nD. BIMSTEC\n\nList-II:\n1. Eurasian political, economic, and security grouping (India became a full member in 2017)\n2. Bay of Bengal regional grouping bridging South Asia and Southeast Asia\n3. Strategic dialogue comprising Australia, India, Japan, and the United States\n4. Grouping of major emerging economies that expanded in 2024 to include Egypt, Ethiopia, Iran, and the UAE",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair QUAD with the four Indo-Pacific democracies and BIMSTEC with the Bay of Bengal region.",
+    "explanation": "QUAD consists of Australia, India, Japan, and the US (A-3); BRICS expanded in 2024 (B-4); SCO is a Eurasian grouping India joined as a full member in 2017 (C-1); BIMSTEC links Bay of Bengal countries across South and Southeast Asia (D-2).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_macroecon_551_04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given the following national income data (in Rs. crore): $\\text{GDP}_{\\text{MP}} = 5,000$, Depreciation $= 400$, Net Factor Income from Abroad ($\\text{NFIA}$) $= -100$, and Net Indirect Taxes ($\\text{NIT}$) $= 300$. Calculate $\\text{NDP}_{\\text{MP}}$ and National Income ($\\text{NNP}_{\\text{FC}}$).",
+    "options": [
+      "$\\text{NDP}_{\\text{MP}} = \\text{Rs. } 4,600\\text{ crore}$, $\\text{NNP}_{\\text{FC}} = \\text{Rs. } 4,400\\text{ crore}$",
+      "$\\text{NDP}_{\\text{MP}} = \\text{Rs. } 4,600\\text{ crore}$, $\\text{NNP}_{\\text{FC}} = \\text{Rs. } 4,200\\text{ crore}$",
+      "$\\text{NDP}_{\\text{MP}} = \\text{Rs. } 5,400\\text{ crore}$, $\\text{NNP}_{\\text{FC}} = \\text{Rs. } 5,000\\text{ crore}$",
+      "$\\text{NDP}_{\\text{MP}} = \\text{Rs. } 4,600\\text{ crore}$, $\\text{NNP}_{\\text{FC}} = \\text{Rs. } 4,800\\text{ crore}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\text{NDP}_{\\text{MP}} = \\text{GDP}_{\\text{MP}} - \\text{Depreciation}$ and $\\text{NNP}_{\\text{FC}} = \\text{NDP}_{\\text{MP}} + \\text{NFIA} - \\text{NIT}$.",
+    "explanation": "$\\text{NDP}_{\\text{MP}} = 5,000 - 400 = \\text{Rs. } 4,600\\text{ crore}$. Adding $\\text{NFIA}$ ($-100$) and subtracting $\\text{NIT}$ ($300$) gives $\\text{NNP}_{\\text{FC}} = 4,600 - 100 - 300 = \\text{Rs. } 4,200\\text{ crore}$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_geo_env_551_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Coral bleaching occurs when corals expel their symbiotic photosynthetic algae (*zooxanthellae*) under thermal or environmental stress, turning the coral white.\nReason (R): *Zooxanthellae* supply corals with the majority of their energy through photosynthesis and give coral tissues their characteristic colours, so prolonged bleaching can lead to coral mortality.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect the loss of *zooxanthellae* with both the loss of colour and the loss of nutrients.",
+    "explanation": "Because *zooxanthellae* provide both pigment and essential photosynthetic nutrients to the coral host, their expulsion during thermal stress leaves the white calcium carbonate skeleton visible and starves the coral. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cbse_10_sst_forest_551_06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of forest categories and conservation movements in India:\nRow | Category / Movement | Key Feature\n1 | Reserved Forests | More than half of total forest land; regarded as most valuable for conservation\n2 | Protected Forests | Nearly one-third of total forest area; protected from further depletion\n3 | Chipko Movement | Community resistance to deforestation and promotion of afforestation in the Himalayas\n4 | Beej Bachao Andolan | Launched in Kerala to promote synthetic chemical fertilizers in rice cultivation\n\nWhich row in the table contains an incorrect statement?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the region and ecological objective of the Beej Bachao Andolan.",
+    "explanation": "Row 4 is incorrect: Beej Bachao Andolan took place in Tehri and Navdanya (Uttarakhand) to preserve indigenous seed diversity and demonstrate adequate crop production WITHOUT synthetic chemicals. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_gender_caste_551_07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of constitutional and legal provisions in India:\nRow | Provision / Law | Key Fact\n1 | Secular State (Articles 25–28) | India has no official state religion and guarantees religious freedom\n2 | Equal Remuneration Act, 1976 | Mandates equal wages for equal work regardless of gender\n3 | Panchayati Raj & Municipalities | At least one-third of seats are reserved for women in local bodies\n4 | Lok Sabha (as enacted in 1950) | Reserved $50\\%$ of all Lok Sabha seats for women from 1950 onwards\n\nWhich row in the table states an incorrect fact?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check whether the 1950 Constitution reserved $50\\%$ of Lok Sabha seats for women.",
+    "explanation": "Row 4 is incorrect: the Constitution of 1950 did not reserve $50\\%$ of Lok Sabha seats for women (the 106th Constitutional Amendment Act, 2023 provides $33\\%$ reservation, to be implemented after delimitation). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_globalisation_551_08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of terms related to globalisation and international trade:\nRow | Term | Definition / Role\n1 | Multinational Corporation (MNC) | A company that owns or controls production in more than one nation\n2 | Foreign Investment | Investment made by MNCs to acquire assets such as land, buildings, and machinery\n3 | Trade Barrier | Government restriction (such as import tax or quota) used to regulate foreign trade\n4 | World Trade Organisation (WTO) | International agency created to ban all cross-border trade and enforce tariffs\n\nWhich row in the table states an incorrect definition?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the stated mission of the World Trade Organisation (WTO).",
+    "explanation": "Row 4 is incorrect: the WTO aims to liberalise international trade by encouraging countries to remove trade barriers, not ban trade. Rows 1, 2, and 3 are accurate.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_manuf_ind_551_09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of major Indian manufacturing sectors and their locational factors:\nRow | Industry / Region | Claimed Locational Fact\n1 | Chotanagpur Plateau | High concentration of iron and steel plants due to low-cost iron ore and nearby coal\n2 | Cotton Textiles | Early concentration in Maharashtra and Gujarat due to raw cotton, moist climate, and ports\n3 | Information Technology | Bengaluru is a major Software Technology Park hub\n4 | Aluminium Smelting | Located exclusively in Rajasthan due to abundant desert sand\n\nWhich row in the table states an incorrect fact?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the ore (bauxite) and cheap electricity requirements of aluminium smelting in states like Odisha and Chhattisgarh.",
+    "explanation": "Row 4 is incorrect: aluminium smelting relies on bauxite ore and regular, cheap electricity, with major plants located in Odisha, West Bengal, Kerala, Uttar Pradesh, Chhattisgarh, Maharashtra, and Tamil Nadu—not exclusively in Rajasthan. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_minerals_551_10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A coal-based thermal power plant consumes $4,000\\text{ tonnes}$ of coal per day, with each tonne generating $2,500\\text{ kWh}$ of electrical energy. Separately, a solar park of $500\\text{ MW}$ rated capacity operates at an average output of $40\\%$ of its rated capacity for $10\\text{ hours}$ per day. How much electrical energy (in $\\text{MWh}$) is generated per day by the thermal plant and by the solar park, respectively?",
+    "options": [
+      "Thermal: $10,000\\text{ MWh}$; Solar: $2,000\\text{ MWh}$",
+      "Thermal: $1,000\\text{ MWh}$; Solar: $2,000\\text{ MWh}$",
+      "Thermal: $10,000\\text{ MWh}$; Solar: $5,000\\text{ MWh}$",
+      "Thermal: $2,500\\text{ MWh}$; Solar: $2,000\\text{ MWh}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember $1\\text{ MWh} = 1,000\\text{ kWh}$, and compute solar energy as $(\\text{average MW}) \\times \\text{hours}$.",
+    "explanation": "Thermal plant daily output $= 4,000 \\times 2,500\\text{ kWh} = 10,000,000\\text{ kWh} = 10,000\\text{ MWh}$. Solar park average power $= 0.40 \\times 500 = 200\\text{ MW}$, so over $10\\text{ hours}$ it generates $200 \\times 10 = 2,000\\text{ MWh}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_money_credit_551_11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table comparing Formal and Informal credit sectors in India:\nRow | Feature | Formal Sector (Banks, Cooperatives) | Informal Sector (Moneylenders, Traders)\n1 | Supervision | Supervised by the Reserve Bank of India (RBI) | No organisation supervises lending activities\n2 | Interest Rates | Relatively low and regulated | Generally very high\n3 | Collateral | Usually requires collateral and documentation | Often lends without collateral on personal acquaintance\n4 | Objective & Regulation | Maximizing personal profit through debt traps | Social welfare and cheap credit regulated by RBI\n\nWhich row in the table contains an incorrect comparison?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check which sector is regulated by the RBI versus which sector charges high rates that can lead to debt traps.",
+    "explanation": "Row 4 is incorrect: it reverses the roles—informal lenders often charge exorbitant rates that can push borrowers into debt traps, whereas formal-sector institutions (supervised by the RBI) provide regulated, affordable credit. Rows 1, 2, and 3 are accurate.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_nat_europe_551_12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of major events in 19th-century European nationalism:\nRow | Event / Process | Historical Detail\n1 | Napoleonic Code (1804) | Abolished privileges based on birth and established equality before the law\n2 | Unification of Italy | Led by Mazzini, Cavour, and Garibaldi; Victor Emmanuel II proclaimed King in 1861\n3 | Unification of Germany | Engineered by Otto von Bismarck; Prussian King William I proclaimed German Emperor in 1871\n4 | Congress of Vienna (1815) | Hosted by Giuseppe Garibaldi to establish democratic republics across Europe\n\nWhich row in the table contains an incorrect historical statement?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall who hosted the Congress of Vienna (1815) and its conservative aim.",
+    "explanation": "Row 4 is incorrect: the Congress of Vienna (1815) was hosted by Austrian Chancellor Duke Metternich with the goal of restoring conservative monarchies overthrown by Napoleon, not establishing democratic republics under Garibaldi. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_nat_india_551_13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in India",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of milestones in the Indian National Movement:\nRow | Event | Year | Key Significance\n1 | Champaran Satyagraha | 1917 | Gandhi's struggle against the oppressive indigo plantation system in Bihar\n2 | Jallianwala Bagh Massacre | 1919 | Firing on a peaceful crowd in Amritsar ordered by General Dyer\n3 | Dandi March | 1930 | Launched the Civil Disobedience Movement by breaking the salt law\n4 | Poona Pact | 1932 | Signed between Mahatma Gandhi and Muhammad Ali Jinnah for separate Muslim electorates\n\nWhich row in the table states an incorrect historical fact?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall who signed the Poona Pact (1932) with Mahatma Gandhi and what it provided for the Depressed Classes.",
+    "explanation": "Row 4 is incorrect: the Poona Pact (September 1932) was signed between Mahatma Gandhi and Dr. B. R. Ambedkar, giving the Depressed Classes (Scheduled Castes) reserved seats in provincial and central legislative councils to be voted in by the general electorate. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_outcomes_dem_551_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Outcomes of Democracy",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a country with a national income of $\\text{Rs. } 1,000\\text{ crore}$ and a population of $100\\text{ citizens}$, the richest $20\\%$ of citizens receive $50\\%$ of the total national income, while the poorest $20\\%$ receive $5\\%$ of the total national income. What is the average per capita income of a citizen in the richest $20\\%$, and how many times larger is it than the average per capita income of a citizen in the poorest $20\\%$?",
+    "options": [
+      "$\\text{Rs. } 25\\text{ crore}$; $5$ times",
+      "$\\text{Rs. } 25\\text{ crore}$; $10$ times",
+      "$\\text{Rs. } 50\\text{ crore}$; $10$ times",
+      "$\\text{Rs. } 10\\text{ crore}$; $10$ times"
+    ],
+    "correctIndex": 1,
+    "hint": "Each $20\\%$ group has $20$ citizens; divide each group's total income share by $20$, then take the ratio.",
+    "explanation": "Each $20\\%$ group has $20$ citizens. The richest $20\\%$ share $0.50 \\times 1,000 = \\text{Rs. } 500\\text{ crore}$, giving $\\frac{500}{20} = \\text{Rs. } 25\\text{ crore}$ per citizen. The poorest $20\\%$ share $0.05 \\times 1,000 = \\text{Rs. } 50\\text{ crore}$, giving $\\frac{50}{20} = \\text{Rs. } 2.5\\text{ crore}$ per citizen. The ratio is $\\frac{25}{2.5} = 10$ times.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_sst_pol_parties_551_15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Political Parties",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table regarding political parties and electoral rules in India:\nRow | Topic | Constitutional / Statutory Rule\n1 | State Party (Assembly criterion) | At least $6\\%$ of total valid votes in a State Assembly election AND at least $2$ seats\n2 | National Party (Lok Sabha criterion) | At least $6\\%$ of total valid votes in Lok Sabha or Assembly elections in $4$ States AND at least $4$ Lok Sabha seats\n3 | Party System in India | Multi-party system allowing coalition governments\n4 | Anti-Defection Law | Allows any individual MP or MLA to switch parties at any time without losing their seat\n\nWhich row in the table states an incorrect rule?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the purpose of the Anti-Defection Law (Tenth Schedule) in curbing party-hopping.",
+    "explanation": "Row 4 is incorrect: under the Anti-Defection Law (Tenth Schedule), an elected MP or MLA who voluntarily gives up membership of their party or votes against the party whip is disqualified from their legislative seat. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  }
+]

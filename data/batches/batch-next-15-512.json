@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_gs1_polity_512_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Constitutional Amendment Act) with List-II (Key Provision):\nList-I:\nA. 42nd Amendment Act, 1976\nB. 44th Amendment Act, 1978\nC. 73rd Amendment Act, 1992\nD. 86th Amendment Act, 2002\n\nList-II:\n1. Converted Right to Property into a legal right under Article 300A\n2. Inserted Article 21A (Right to Education)\n3. Added Part IV-A (Fundamental Duties)\n4. Granted constitutional status to Panchayati Raj Institutions (Part IX)\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that the 42nd Amendment added Fundamental Duties on the Swaran Singh Committee's recommendation, and the 44th Amendment moved Right to Property to Article 300A.",
+    "explanation": "42nd Amendment (1976) added Fundamental Duties in Part IV-A (A-3); 44th Amendment (1978) removed Right to Property from Fundamental Rights and placed it under Article 300A (B-1); 73rd Amendment (1992) added Part IX for Panchayats (C-4); 86th Amendment (2002) inserted Article 21A (D-2).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_modern_history_512_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "Consider the following table of Indian National Congress (INC) sessions, their Presidents, and landmark outcomes:\nPair | INC Session (Year) | President | Landmark Outcome\n1 | Surat (1907) | Rash Behari Ghosh | Split between Moderates and Extremists\n2 | Lucknow (1916) | Ambica Charan Mazumdar | Lucknow Pact between INC and Muslim League\n3 | Lahore (1929) | Jawaharlal Nehru | Purna Swaraj resolution adopted\n4 | Karachi (1931) | Subhas Chandra Bose | Resolution on Fundamental Rights and Economic Policy\n\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "Only one pair",
+      "Only two pairs",
+      "Only three pairs",
+      "All four pairs"
+    ],
+    "correctIndex": 2,
+    "hint": "Check who presided over the historic 1931 Karachi Session of the Indian National Congress.",
+    "explanation": "Pairs 1, 2, and 3 are correctly matched. Pair 4 is incorrect because the 1931 Karachi Session of the INC was presided over by Sardar Vallabhbhai Patel, not Subhas Chandra Bose (who presided over the Haripura 1938 and Tripuri 1939 sessions).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_sci_tech_512_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Read the following passage and answer the question:\nA biotechnology research group is developing a vaccine platform that delivers synthetic messenger RNA (mRNA) encoding a viral surface protein encapsulated in lipid nanoparticles (LNPs). Unlike live-attenuated vaccines, the synthetic mRNA does not enter the host cell nucleus and is broken down by cellular enzymes shortly after protein synthesis.\n\nBased on the passage and biological principles, which statement is correct?",
+    "options": [
+      "mRNA vaccines integrate into nuclear DNA and permanently alter the host genome.",
+      "Host ribosomes in the cytoplasm translate the delivered mRNA into viral antigen protein to stimulate immunity.",
+      "Lipid nanoparticles act as broad-spectrum antibiotics that directly lyse viral particles.",
+      "mRNA vaccines contain weakened live viruses capable of replicating inside host cells."
+    ],
+    "correctIndex": 1,
+    "hint": "Recall where mRNA translation occurs in eukaryotic cells and what role LNPs play.",
+    "explanation": "In mRNA vaccines, lipid nanoparticles protect the mRNA and facilitate its entry into the cytoplasm, where host ribosomes translate the mRNA into the target viral antigen protein, eliciting an adaptive immune response without entering the nucleus or using live virus.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_csat_basic_numeracy_512_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 110,
+    "question": "Read the following data carefully:\nA cistern has two inlet pipes A and B, and one outlet pipe C. Pipe A alone fills the empty cistern in 12 hours, Pipe B alone fills it in 15 hours, and Pipe C alone empties the full cistern in 20 hours. All three pipes are opened together when the cistern is empty. After 5 hours, Pipe C is closed while A and B remain open.\n\nIn how many total hours from the start will the cistern be completely filled?",
+    "options": [
+      "7 hours 20 minutes",
+      "8 hours 20 minutes",
+      "8 hours 40 minutes",
+      "9 hours 10 minutes"
+    ],
+    "correctIndex": 1,
+    "hint": "Assume total capacity = LCM(12, 15, 20) = 60 units, compute the work done in the first 5 hours, then divide the remaining capacity by (A + B).",
+    "explanation": "Taking cistern capacity = 60 units: A fills 5 units/hr, B fills 4 units/hr, and C empties 3 units/hr. In the first 5 hours with all three open, net rate = 5 + 4 - 3 = 6 units/hr, filling 5 * 6 = 30 units. Remaining = 30 units. With C closed, A + B fill at 5 + 4 = 9 units/hr, taking 30/9 = 10/3 hours = 3 hours 20 minutes. Total time = 5 + 3 hours 20 minutes = 8 hours 20 minutes.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_csat_logical_reasoning_512_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 100,
+    "question": "Match List-I (Logical Fallacy) with List-II (Illustrative Statement):\nList-I:\nA. Post hoc ergo propter hoc\nB. Ad hominem\nC. Straw man\nD. Circular reasoning\n\nList-II:\n1. \"My opponent wants to regulate industrial emissions, which means she wants to shut down every factory.\"\n2. \"Umbrella sales rose last month and traffic accidents also rose; therefore, umbrellas cause accidents.\"\n3. \"This rule is fair because it treats citizens justly, and it is just because it is fair.\"\n4. \"His fiscal proposal must be wrong because he failed a college math exam.\"\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-4, C-1, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "'Post hoc' infers causation from mere correlation/sequence, 'ad hominem' attacks the person, and 'straw man' distorts the opponent's position.",
+    "explanation": "A matches 2 (inferring causation from co-occurrence), B matches 4 (attacking personal background instead of the argument), C matches 1 (exaggerating/distorting the opponent's stance), and D matches 3 (using the conclusion to support itself).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "jee_main_math_binomial_512_06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Consider the following table of binomial expansions and their properties:\nRow | Expansion | Stated Property\n1 | $(1 + x)^8$ | Sum of all binomial coefficients is $256$\n2 | $\\left(x + \\frac{1}{x}\\right)^6$ | Term independent of $x$ is $20$\n3 | $(2x - 3)^4$ | Sum of all coefficients (putting $x = 1$) is $1$\n4 | $(1 + 2x)^5$ | Coefficient of $x^3$ is $40$\n\nWhich row in the table above states an incorrect value?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Calculate $\\binom{5}{3} \\cdot 2^3$ for the $x^3$ term in $(1 + 2x)^5$.",
+    "explanation": "In Row 4, the coefficient of $x^3$ in $(1 + 2x)^5$ is $\\binom{5}{3} 2^3 = 10 \\times 8 = 80$, not $40$. Rows 1 ($2^8 = 256$), 2 ($\\binom{6}{3} = 20$), and 3 ($(2-3)^4 = 1$) are all correct.",
+    "source": "PYQ-Pattern (JEE Main)"
+  },
+  {
+    "id": "jee_main_math_complex_512_07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Let $z = \\frac{1 + i\\sqrt{3}}{1 - i\\sqrt{3}}$. Calculate the modulus $|z|$ and the principal argument $\\text{Arg}(z) \\in (-\\pi, \\pi]$, respectively.",
+    "options": [
+      "$1$ and $\\frac{2\\pi}{3}$",
+      "$1$ and $\\frac{\\pi}{3}$",
+      "$2$ and $\\frac{2\\pi}{3}$",
+      "$1$ and $-\\frac{2\\pi}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $1 + i\\sqrt{3} = 2e^{i\\pi/3}$ and $1 - i\\sqrt{3} = 2e^{-i\\pi/3}$, then divide.",
+    "explanation": "Since $1 + i\\sqrt{3} = 2e^{i\\pi/3}$ and $1 - i\\sqrt{3} = 2e^{-i\\pi/3}$, we have $z = \\frac{2e^{i\\pi/3}}{2e^{-i\\pi/3}} = e^{i 2\\pi/3}$. Thus $|z| = 1$ and $\\text{Arg}(z) = \\frac{2\\pi}{3}$.",
+    "source": "PYQ-Pattern (JEE Main)"
+  },
+  {
+    "id": "jee_main_math_coord_geom_512_08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following table of conic sections and their geometric parameters:\nRow | Conic | Equation | Stated Parameters\n1 | Parabola | $y^2 = 12x$ | $e = 1$, Latus rectum $= 12$\n2 | Ellipse | $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ | $e = \\frac{4}{5}$, Latus rectum $= \\frac{18}{5}$\n3 | Hyperbola | $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ | $e = \\frac{5}{4}$, Latus rectum $= \\frac{9}{2}$\n4 | Circle | $x^2 + y^2 - 6x + 8y = 0$ | Centre $(3, -4)$, Radius $= 25$\n\nWhich row in the table above contains an incorrect parameter?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Use $r = \\sqrt{g^2 + f^2 - c}$ for the circle $x^2 + y^2 + 2gx + 2fy + c = 0$.",
+    "explanation": "For the circle $x^2 + y^2 - 6x + 8y = 0$, $g = -3$, $f = 4$, and $c = 0$, so the centre is $(3, -4)$ and the radius is $\\sqrt{(-3)^2 + 4^2 - 0} = \\sqrt{25} = 5$, not $25$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (JEE Main)"
+  },
+  {
+    "id": "jee_main_math_def_int_512_09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Evaluate the definite integral $I = \\int_0^{\\pi/2} \\frac{\\sin^3 x}{\\sin^3 x + \\cos^3 x}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{1}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the property $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ and add the two expressions for $I$.",
+    "explanation": "Replacing $x$ by $\\frac{\\pi}{2} - x$ gives $I = \\int_0^{\\pi/2} \\frac{\\cos^3 x}{\\cos^3 x + \\sin^3 x}\\,dx$. Adding both integrals yields $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2}$, hence $I = \\frac{\\pi}{4}$.",
+    "source": "PYQ-Pattern (JEE Main)"
+  },
+  {
+    "id": "jee_main_math_diff_eq_512_10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following table of differential equations with their order and degree:\nRow | Differential Equation | Order | Degree\n1 | $\\frac{d^2 y}{dx^2} + 3\\left(\\frac{dy}{dx}\\right)^2 = x^2$ | $2$ | $1$\n2 | $\\left(\\frac{d^3 y}{dx^3}\\right)^2 + y\\frac{dy}{dx} = 0$ | $3$ | $2$\n3 | $\\frac{dy}{dx} + \\sin\\left(\\frac{dy}{dx}\\right) = 0$ | $1$ | $1$\n4 | $\\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2} = x\\frac{d^2 y}{dx^2}$ | $2$ | $2$\n\nWhich row in the table above lists an incorrect order or degree?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 2,
+    "hint": "Degree is defined only when the differential equation can be expressed as a polynomial in its derivatives.",
+    "explanation": "In Row 3, the equation $\\frac{dy}{dx} + \\sin\\left(\\frac{dy}{dx}\\right) = 0$ contains a transcendental function of the derivative $\\frac{dy}{dx}$ and cannot be written as a polynomial in derivatives; hence its degree is not defined (not $1$). Rows 1, 2, and 4 (after squaring) are correct.",
+    "source": "PYQ-Pattern (JEE Main)"
+  },
+  {
+    "id": "jee_main_math_integral_calc_512_11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Read the following problem:\nTo find the area $A$ bounded by the curve $y = x e^{-x^2}$, the $x$-axis, and the vertical lines $x = 0$ and $x = 1$, a student sets up the integral $A = \\int_0^1 x e^{-x^2}\\,dx$ and applies the substitution $u = x^2$.\n\nWhat is the exact value of the area $A$?",
+    "options": [
+      "$\\frac{1}{2}(1 - e^{-1})$",
+      "$1 - e^{-1}$",
+      "$\\frac{1}{2}(1 + e^{-1})$",
+      "$e^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $u = x^2$, $du = 2x\\,dx$, and update the limits from $x \\in [0, 1]$ to $u \\in [0, 1]$.",
+    "explanation": "With $u = x^2$, $x\\,dx = \\frac{1}{2}\\,du$ and the limits remain $0$ to $1$. Thus $A = \\frac{1}{2}\\int_0^1 e^{-u}\\,du = \\frac{1}{2}\\left[-e^{-u}\\right]_0^1 = \\frac{1}{2}(1 - e^{-1})$.",
+    "source": "PYQ-Pattern (JEE Main)"
+  },
+  {
+    "id": "jee_main_math_limits_512_12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Calculate the value of the limit $\\lim_{x \\to 0} \\frac{e^{2x} - 1 - 2x}{x^2}$.",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the Maclaurin expansion $e^{2x} = 1 + 2x + \\frac{(2x)^2}{2!} + \\cdots$ or apply L'Hôpital's rule twice.",
+    "explanation": "Using $e^{2x} = 1 + 2x + 2x^2 + O(x^3)$, the numerator becomes $2x^2 + O(x^3)$. Dividing by $x^2$ and taking $x \\to 0$ gives $2$.",
+    "source": "PYQ-Pattern (JEE Main)"
+  },
+  {
+    "id": "jee_main_math_matrices_512_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Let $A$ be a $3 \\times 3$ invertible matrix such that $|A| = 4$. Calculate the value of $|\\text{adj}(2A)|$.",
+    "options": [
+      "$64$",
+      "$256$",
+      "$512$",
+      "$1024$"
+    ],
+    "correctIndex": 3,
+    "hint": "For an $n \\times n$ matrix, $|kA| = k^n |A|$ and $|\\text{adj}(M)| = |M|^{n-1}$.",
+    "explanation": "Here $n = 3$, so $|2A| = 2^3 |A| = 8 \\times 4 = 32$. Then $|\\text{adj}(2A)| = |2A|^{3-1} = 32^2 = 1024$.",
+    "source": "PYQ-Pattern (JEE Main)"
+  },
+  {
+    "id": "jee_main_math_pnc_512_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following table of combinatorial counting problems and their answers:\nRow | Counting Problem | Stated Answer\n1 | 4-digit numbers using $\\{1, 2, 3, 4, 5\\}$ without repetition | $120$\n2 | Number of diagonals in a regular octagon | $20$\n3 | Distinct arrangements of the letters of MISSISSIPPI | $34650$\n4 | Ways 6 people can sit around a circular table | $720$\n\nWhich row in the table above lists an incorrect count?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the formula for circular permutations of $n$ distinct objects.",
+    "explanation": "In Row 4, the number of circular permutations of $6$ distinct people around a circular table is $(6 - 1)! = 5! = 120$, not $6! = 720$. Rows 1 ($5 \\times 4 \\times 3 \\times 2 = 120$), 2 ($\\binom{8}{2} - 8 = 20$), and 3 ($\\frac{11!}{4!4!2!} = 34650$) are correct.",
+    "source": "PYQ-Pattern (JEE Main)"
+  },
+  {
+    "id": "jee_main_math_quad_num_512_15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following table of quadratic equations and their root properties:\nRow | Equation | Sum of Roots | Product of Roots | Nature of Roots\n1 | $x^2 - 5x + 6 = 0$ | $5$ | $6$ | Real and distinct\n2 | $2x^2 - 4x + 2 = 0$ | $2$ | $1$ | Real and equal\n3 | $x^2 + 2x + 5 = 0$ | $-2$ | $5$ | Non-real complex conjugates\n4 | $3x^2 - 6x + 4 = 0$ | $2$ | $\\frac{4}{3}$ | Real and distinct\n\nWhich row in the table above states an incorrect nature of roots?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check the discriminant $\\Delta = b^2 - 4ac$ for each quadratic equation.",
+    "explanation": "In Row 4, the discriminant of $3x^2 - 6x + 4 = 0$ is $\\Delta = (-6)^2 - 4(3)(4) = 36 - 48 = -12 < 0$, so its roots are non-real complex conjugates, not real and distinct. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (JEE Main)"
+  }
+]

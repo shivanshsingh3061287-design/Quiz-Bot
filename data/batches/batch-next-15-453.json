@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-sst-od-453-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Outcomes of Democracy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "In a public opinion survey of $400$ citizens in a democratic country, $75\\%$ agree that democracy is better than any other form of government, and among those who agree, $60\\%$ also believe that their vote makes a difference. How many surveyed citizens hold both views, and what percentage of all $400$ respondents do they represent?",
+    "options": [
+      "$180$ citizens and $45\\%$",
+      "$240$ citizens and $60\\%$",
+      "$150$ citizens and $37.5\\%$",
+      "$300$ citizens and $75\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "First calculate $75\\%$ of $400$, then take $60\\%$ of that subset and express it as a percentage of $400$.",
+    "explanation": "The number of citizens agreeing that democracy is preferable is $0.75 \\times 400 = 300$. Of these, $60\\%$ believe their vote matters: $0.60 \\times 300 = 180$ citizens, which represents $\\frac{180}{400} \\times 100\\% = 45\\%$ of the total sample.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-pp-453-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Political Parties",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding political parties in India:\nStatement I: According to the Election Commission of India, a party can be recognised as a National Party if it secures at least $6\\%$ of total valid votes in Lok Sabha or Assembly elections in four states and wins at least $4$ seats in the Lok Sabha.\nStatement II: The anti-defection law (Tenth Schedule of the Constitution) disqualifies an elected MP or MLA from the legislature if they change parties after being elected, helping curb political defections.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Election Commission's vote-share and seat thresholds for National Party status and the purpose of the Tenth Schedule.",
+    "explanation": "Securing $6\\%$ of valid votes in four states plus $4$ Lok Sabha seats is one of the ECI's criteria for National Party recognition, and the Tenth Schedule (anti-defection law) penalizes post-election party-switching with loss of legislative seat. Both statements are true.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-psf-453-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Power Sharing & Federalism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "In a country where $60\\%$ of the population belongs to Linguistic Group $X$ and $40\\%$ belongs to Linguistic Group $Y$, a power-sharing constitution establishes a $100$-seat central legislature with equal representation for both groups, alongside a $50$-seat regional council where seats are allocated strictly in proportion to population. How many seats does Group $Y$ hold in the central legislature and in the regional council, respectively?",
+    "options": [
+      "$50$ seats and $20$ seats",
+      "$40$ seats and $20$ seats",
+      "$50$ seats and $25$ seats",
+      "$40$ seats and $30$ seats"
+    ],
+    "correctIndex": 0,
+    "hint": "Equal representation splits $100$ seats evenly ($50$ each), while proportional representation gives Group $Y$ $40\\%$ of $50$ seats.",
+    "explanation": "Under equal representation in the $100$-seat central legislature, Group $Y$ receives $\\frac{100}{2} = 50$ seats. In the $50$-seat regional council with proportional allocation, Group $Y$ ($40\\%$ of population) receives $0.40 \\times 50 = 20$ seats.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-pcmw-453-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Print Culture and the Modern World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Before the invention of movable-type printing, a skilled scribe could copy $4$ manuscript pages per day. If Gutenberg's printing press produced $250$ single-sided pages per hour during an $8$-hour workday, how many days would a single scribe take to match one workday's output of Gutenberg's press?",
+    "options": [
+      "$500$ days",
+      "$250$ days",
+      "$1000$ days",
+      "$200$ days"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $250$ pages/hour by $8$ hours to find the press's daily output, then divide by $4$ pages/day.",
+    "explanation": "In one $8$-hour workday, Gutenberg's press printed $250 \\times 8 = 2000$ pages. At $4$ pages per day, a single scribe would need $\\frac{2000}{4} = 500$ days to copy the same number of pages.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ra-453-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Resources & Agriculture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A farmer owns $8\\text{ hectares}$ of irrigated land. In the Kharif season, the farmer cultivates rice on all $8\\text{ hectares}$ (yield $4\\text{ tonnes/hectare}$), and in the Rabi season, cultivates wheat on $6\\text{ hectares}$ (yield $3.5\\text{ tonnes/hectare}$). What are the gross cropped area for the year and the total foodgrain production?",
+    "options": [
+      "$14\\text{ hectares}$ and $53\\text{ tonnes}$",
+      "$8\\text{ hectares}$ and $53\\text{ tonnes}$",
+      "$14\\text{ hectares}$ and $49\\text{ tonnes}$",
+      "$12\\text{ hectares}$ and $56\\text{ tonnes}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Gross cropped area equals net sown area plus area sown more than once ($8 + 6$).",
+    "explanation": "Gross cropped area is $8 + 6 = 14\\text{ hectares}$ (since $6\\text{ hectares}$ are sown twice). Total foodgrain production is $(8 \\times 4) + (6 \\times 3.5) = 32 + 21 = 53\\text{ tonnes}$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mgw-453-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "The Making of a Global World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Case Study: In the mid-nineteenth century, industrialists and urban dwellers in Britain opposed the Corn Laws, which restricted the import of corn. Once the British government abolished the Corn Laws, food could be imported into Britain more cheaply than it could be produced domestically. What was the major consequence of this policy change?",
+    "options": [
+      "Vast areas of British farmland were left uncultivated, displaced workers migrated to cities or overseas, and countries like Russia, America, and Australia expanded agriculture to supply Britain",
+      "British domestic wheat prices doubled, forcing factories to shut down across London and Manchester",
+      "Britain banned all railway and port construction in its colonies to protect local landlords",
+      "Global food trade collapsed completely until the end of the nineteenth century"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how the repeal of the Corn Laws reshaped both British domestic farming and global food-exporting regions.",
+    "explanation": "After the Corn Laws were scrapped, British agriculture could not compete with cheap imports; land was left uncultivated, unemployed farm workers migrated to towns or abroad, and Eastern Europe, Russia, the USA, and Australia cleared land and built railways/ports to meet British food demand.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-wr-453-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Water Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A household in semi-arid Rajasthan has a flat rooftop of area $150\\text{ m}^2$ connected to an underground *tanka* for rainwater harvesting. During a monsoon spell, the rooftop receives $40\\text{ cm}$ ($0.4\\text{ m}$) of rainfall, and $80\\%$ of this water is collected in the *tanka*. Taking $1\\text{ m}^3 = 1000\\text{ litres}$, how many litres of rainwater are harvested?",
+    "options": [
+      "$48000\\text{ litres}$",
+      "$60000\\text{ litres}$",
+      "$4800\\text{ litres}$",
+      "$32000\\text{ litres}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute total rainfall volume ($\\text{area} \\times \\text{depth}$), multiply by $0.80$, and convert $\\text{m}^3$ to litres.",
+    "explanation": "The total rainwater volume on the roof is $150 \\times 0.4 = 60\\text{ m}^3$. Collecting $80\\%$ yields $0.80 \\times 60 = 48\\text{ m}^3$, which equals $48 \\times 1000 = 48000\\text{ litres}$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-afp-453-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "A student examines an unlabelled transverse section (T.S.) of a plant organ under a microscope and observes: (1) conjoint, collateral, closed vascular bundles lacking cambium, (2) vascular bundles scattered in the parenchymatous ground tissue with smaller peripheral bundles, and (3) water-containing cavities inside the vascular bundles. Which organ is this?",
+    "options": [
+      "Monocotyledonous stem",
+      "Dicotyledonous stem",
+      "Monocotyledonous root",
+      "Dicotyledonous root"
+    ],
+    "correctIndex": 0,
+    "hint": "Scattered, closed vascular bundles with water-containing cavities are diagnostic of a specific stem type.",
+    "explanation": "A monocotyledonous stem is characterized by numerous scattered, conjoint, closed vascular bundles surrounded by sclerenchymatous bundle sheaths, smaller peripheral bundles, and water-containing cavities within the vascular bundles.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-ak-453-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A marine zoologist studies four invertebrates: *Sycon* (Porifera), *Ascaris* (Aschelminthes), *Pheretima* (Annelida), and *Apis* (Arthropoda). How many of these four organisms possess a true coelom (eucoelomate) and how many exhibit the organ-system level of body organization, respectively?",
+    "options": [
+      "$2$ and $3$",
+      "$3$ and $3$",
+      "$2$ and $4$",
+      "$1$ and $3$"
+    ],
+    "correctIndex": 0,
+    "hint": "*Sycon* has cellular level (acoelomate), *Ascaris* is pseudocoelomate, while annelids and arthropods are true coelomates.",
+    "explanation": "Among the four, *Pheretima* and *Apis* ($2$ organisms) are true coelomates (*Ascaris* is pseudocoelomate; *Sycon* is acoelomate). *Ascaris*, *Pheretima*, and *Apis* ($3$ organisms) exhibit the organ-system level of organization, whereas *Sycon* shows the cellular level.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-bc-453-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the microbial groups in List I with their distinguishing structural or ecological features in List II:\nList I:\n(A) Archaebacteria (Halophiles)\n(B) Diatoms (Chrysophytes)\n(C) Dinoflagellates (*Gonyaulax*)\n(D) Euglenoids (*Euglena*)\n\nList II:\n(I) Indestructible siliceous cell walls forming two overlapping soap-box shells\n(II) Protein-rich flexible pellicle in place of a cell wall\n(III) Specialized cell wall structure adapted to extreme saline habitats\n(IV) Stiff cellulose plates on the outer surface; rapid multiplication causes red tides",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the cell wall adaptations of halophiles, chrysophytes, dinoflagellates, and euglenoids.",
+    "explanation": "Halophilic archaebacteria thrive in extreme salt due to specialized cell wall structure (III); diatoms have two overlapping silica shells (I); *Gonyaulax* has stiff cellulose plates and causes red tides (IV); and *Euglena* possesses a flexible proteinaceous pellicle (II).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-bio-453-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A double-stranded B-DNA segment contains $200$ base pairs, of which $30\\%$ of the total nitrogenous bases are Adenine ($\\text{A}$). Applying Chargaff's base-pairing rules, how many Cytosine ($\\text{C}$) bases and how many total hydrogen bonds between complementary bases are present in this DNA segment?",
+    "options": [
+      "$80$ Cytosine bases and $480$ hydrogen bonds",
+      "$80$ Cytosine bases and $520$ hydrogen bonds",
+      "$120$ Cytosine bases and $480$ hydrogen bonds",
+      "$40$ Cytosine bases and $440$ hydrogen bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Total bases $= 400$; $\\text{A} = \\text{T}$ with $2$ H-bonds per $\\text{A=T}$ pair, and $\\text{G} = \\text{C}$ with $3$ H-bonds per $\\text{G}\\equiv\\text{C}$ pair.",
+    "explanation": "With $200$ base pairs, there are $400$ bases total. Adenine $= 30\\%$ of $400 = 120$, so Thymine $= 120$ ($120$ $\\text{A=T}$ pairs). The remaining $400 - 240 = 160$ bases are split equally: $\\text{C} = 80$ and $\\text{G} = 80$ ($80$ $\\text{G}\\equiv\\text{C}$ pairs). Total hydrogen bonds $= 120(2) + 80(3) = 240 + 240 = 480$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-bfc-453-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Body Fluids and Circulation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In a standard surface electrocardiogram (ECG) of a human heart, a clinician inspects the P-wave and the QRS complex. Which electrical events in the cardiac cycle do the P-wave and the QRS complex represent, respectively?",
+    "options": [
+      "Depolarisation of the atria and depolarisation of the ventricles",
+      "Repolarisation of the atria and depolarisation of the ventricles",
+      "Depolarisation of the ventricles and repolarisation of the ventricles",
+      "Depolarisation of the atria and repolarisation of the ventricles"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the sequence P $\\to$ QRS $\\to$ T in a standard ECG.",
+    "explanation": "In a standard ECG, the P-wave represents electrical excitation (depolarisation) of the atria, leading to atrial contraction; the QRS complex represents depolarisation of the ventricles, initiating ventricular contraction; and the T-wave represents ventricular repolarisation.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-beg-453-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Breathing and Exchange of Gases",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement I: High $p\\text{CO}_2$, elevated $\\text{H}^+$ concentration (low pH), and higher temperature in metabolically active tissues shift the oxygen-haemoglobin dissociation curve to the right.\nStatement II: A rightward shift of the oxygen-haemoglobin dissociation curve decreases the affinity of haemoglobin for $\\text{O}_2$, thereby promoting dissociation and delivery of $\\text{O}_2$ to the tissues.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Bohr effect and the tissue conditions favouring oxyhaemoglobin dissociation.",
+    "explanation": "In active tissues, high $p\\text{CO}_2$, high $\\text{H}^+$, and elevated temperature shift the sigmoidal $\\text{O}_2$-haemoglobin dissociation curve rightward, lowering haemoglobin's $\\text{O}_2$ affinity and facilitating oxygen unloading. Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-cccd-453-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Cell Cycle & Cell Division",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Prophase I of meiosis:\nStatement I: Crossing over between non-sister chromatids of homologous chromosomes occurs during the pachytene stage, catalyzed by the enzyme recombinase.\nStatement II: Terminalisation of chiasmata—the X-shaped structures visible at the sites of crossing over—is completed during the diakinesis stage.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace the five substages of Prophase I: Leptotene $\\to$ Zygotene $\\to$ Pachytene $\\to$ Diplotene $\\to$ Diakinesis.",
+    "explanation": "Recombination (crossing over) occurs in pachytene via recombinase, chiasmata become visible in diplotene, and terminalisation of chiasmata takes place in diakinesis. Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-cul-453-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Under an electron microscope, a eukaryotic organelle appears as a stack of flat, disc-shaped cisternae arranged concentrically near the nucleus, with a distinct convex *cis* (forming) face and a concave *trans* (maturing) face. Which organelle is this, and what is its primary function?",
+    "options": [
+      "Golgi apparatus; packaging, modification, and synthesis of glycoproteins and glycolipids",
+      "Smooth endoplasmic reticulum; oxidative phosphorylation and ATP synthesis",
+      "Peroxisome; ribosomal RNA transcription and subunit assembly",
+      "Centrosome; packaging of secretory proteins into zymogen granules"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the organelle with *cis* and *trans* faces that receives vesicles from the endoplasmic reticulum.",
+    "explanation": "The Golgi apparatus consists of stacked cisternae with a convex *cis* face receiving materials from the ER and a concave *trans* face releasing modified vesicles. It is the principal site for packaging and formation of glycoproteins and glycolipids.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  }
+]

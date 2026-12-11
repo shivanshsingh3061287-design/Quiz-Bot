@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem-phy-dnan-445-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Monochromatic light of wavelength $310\\text{ nm}$ is incident on a metal surface of work function $2.50\\text{ eV}$. Taking $hc = 1240\\text{ eV}\\cdot\\text{nm}$, what are the maximum kinetic energy of the emitted photoelectrons and the stopping potential?",
+    "options": [
+      "$1.50\\text{ eV}$ and $1.50\\text{ V}$",
+      "$2.50\\text{ eV}$ and $2.50\\text{ V}$",
+      "$4.00\\text{ eV}$ and $4.00\\text{ V}$",
+      "$6.50\\text{ eV}$ and $6.50\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the incident photon energy $E = \\frac{hc}{\\lambda}$ in $\\text{eV}$ and apply Einstein's photoelectric equation $K_{\\max} = E - \\phi_0$.",
+    "explanation": "The energy of each incident photon is $E = \\frac{hc}{\\lambda} = \\frac{1240\\text{ eV}\\cdot\\text{nm}}{310\\text{ nm}} = 4.00\\text{ eV}$. By Einstein's photoelectric equation, $K_{\\max} = E - \\phi_0 = 4.00 - 2.50 = 1.50\\text{ eV}$, and the corresponding stopping potential is $V_0 = \\frac{K_{\\max}}{e} = 1.50\\text{ V}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-emw-445-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements about a plane electromagnetic wave propagating in vacuum:\nStatement I: If the wave propagates along the $+z$-direction and the electric field vector at an instant points along the $+x$-direction, the magnetic field vector at that instant points along the $+y$-direction.\nStatement II: The ratio of the electric field amplitude $E_0$ to the magnetic field amplitude $B_0$ equals $c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$, and the average energy density is shared equally between the electric and magnetic fields.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "The direction of propagation of an electromagnetic wave is given by $\\vec{E} \\times \\vec{B}$.",
+    "explanation": "Since $\\hat{i} \\times \\hat{j} = \\hat{k}$, an electric field along $+x$ and a magnetic field along $+y$ produce propagation along $+z$, making Statement I true. In vacuum, $\\frac{E_0}{B_0} = c = \\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}}$ and $\\langle u_E \\rangle = \\langle u_B \\rangle = \\frac{1}{4}\\varepsilon_0 E_0^2$, so Statement II is also true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-ed-445-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "In a Zener-regulated DC power supply, a Zener diode of breakdown voltage $V_Z = 6.0\\text{ V}$ is connected in parallel with a load resistor $R_L = 1.2\\text{ k}\\Omega$ and in series with a resistor $R_S = 200\\,\\Omega$ across a $10.0\\text{ V}$ DC input source. What is the current flowing through the Zener diode?",
+    "options": [
+      "$15\\text{ mA}$",
+      "$20\\text{ mA}$",
+      "$5\\text{ mA}$",
+      "$25\\text{ mA}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the total current through $R_S$ using $V_{\\text{in}} - V_Z$ and subtract the load current $I_L = \\frac{V_Z}{R_L}$.",
+    "explanation": "With the Zener in breakdown at $V_Z = 6.0\\text{ V}$, the voltage drop across $R_S$ is $10.0 - 6.0 = 4.0\\text{ V}$, giving total series current $I_S = \\frac{4.0\\text{ V}}{200\\,\\Omega} = 20\\text{ mA}$. The load current is $I_L = \\frac{6.0\\text{ V}}{1200\\,\\Omega} = 5\\text{ mA}$. Hence the Zener current is $I_Z = I_S - I_L = 20 - 5 = 15\\text{ mA}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-es-445-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Consider the following two statements:\nStatement I: When a point charge $+q$ is placed off-center inside the hollow cavity of an isolated, initially neutral conducting spherical shell, the induced charge $+q$ on the outer surface of the shell is uniformly distributed.\nStatement II: Because the electric field inside the conducting material is zero in electrostatic equilibrium, the outer surface is shielded from the off-center cavity charge and remains an equipotential spherical surface.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall electrostatic shielding: the non-uniform charge $-q$ on the inner cavity wall completely cancels the field of $+q$ inside the conductor and outside.",
+    "explanation": "The charge $-q$ induced on the inner wall distributes non-uniformly so that the net field of $+q$ and $-q_{\\text{inner}}$ is zero inside the conducting shell and outside it. Consequently, the induced charge $+q$ on the outer spherical surface experiences no asymmetric field and spreads uniformly, making both Statement I and Statement II true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-emi-445-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "A series $LCR$ circuit with $R = 30\\,\\Omega$, $L = 0.3\\text{ H}$, and $C = 50\\,\\mu\\text{F}$ is driven by an AC source of $V_{\\text{rms}} = 200\\text{ V}$ at angular frequency $\\omega = 200\\text{ rad s}^{-1}$. What are the circuit impedance and the average power dissipated?",
+    "options": [
+      "$50\\,\\Omega$ and $480\\text{ W}$",
+      "$50\\,\\Omega$ and $800\\text{ W}$",
+      "$70\\,\\Omega$ and $320\\text{ W}$",
+      "$40\\,\\Omega$ and $480\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $X_L = \\omega L$, $X_C = \\frac{1}{\\omega C}$, impedance $Z = \\sqrt{R^2 + (X_C - X_L)^2}$, and average power $P = I_{\\text{rms}}^2 R$.",
+    "explanation": "We have $X_L = 200 \\times 0.3 = 60\\,\\Omega$ and $X_C = \\frac{1}{200 \\times 50 \\times 10^{-6}} = 100\\,\\Omega$. Thus $Z = \\sqrt{30^2 + (100 - 60)^2} = \\sqrt{900 + 1600} = 50\\,\\Omega$. The RMS current is $I_{\\text{rms}} = \\frac{200}{50} = 4\\text{ A}$, so the average power dissipated is $P = I_{\\text{rms}}^2 R = 4^2 \\times 30 = 480\\text{ W}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-kin-445-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A swimmer capable of swimming at $5\\text{ m s}^{-1}$ in still water wishes to cross a $120\\text{ m}$ wide river flowing at $3\\text{ m s}^{-1}$ to reach a point directly opposite the starting point on the other bank. At what angle $\\theta$ upstream (measured from the line perpendicular to the bank) must the swimmer head, and how long does the crossing take?",
+    "options": [
+      "$37^\\circ$ and $30\\text{ s}$",
+      "$53^\\circ$ and $40\\text{ s}$",
+      "$37^\\circ$ and $24\\text{ s}$",
+      "$30^\\circ$ and $30\\text{ s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate the upstream component $v_s \\sin\\theta$ to the river speed $v_r$ so that the net velocity is perpendicular to the banks.",
+    "explanation": "For zero downstream drift, $v_s \\sin\\theta = v_r \\implies 5\\sin\\theta = 3 \\implies \\sin\\theta = \\frac{3}{5}$, so $\\theta = 37^\\circ$. The velocity component across the river is $v_\\perp = v_s \\cos\\theta = 5 \\times \\frac{4}{5} = 4\\text{ m s}^{-1}$, giving crossing time $t = \\frac{120}{4} = 30\\text{ s}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-mem-445-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A doubly ionized helium nucleus ($q = 3.2 \\times 10^{-19}\\text{ C}$, $m = 6.4 \\times 10^{-27}\\text{ kg}$) enters a uniform magnetic field $B = 0.50\\text{ T}$ perpendicular to its velocity $v = 4.0 \\times 10^6\\text{ m s}^{-1}$. What are the magnetic force acting on it and the radius of its circular trajectory?",
+    "options": [
+      "$6.4 \\times 10^{-13}\\text{ N}$ and $0.16\\text{ m}$",
+      "$3.2 \\times 10^{-13}\\text{ N}$ and $0.08\\text{ m}$",
+      "$6.4 \\times 10^{-13}\\text{ N}$ and $0.32\\text{ m}$",
+      "$1.28 \\times 10^{-12}\\text{ N}$ and $0.16\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $F = qvB$ and $r = \\frac{mv}{qB}$ for motion perpendicular to a uniform magnetic field.",
+    "explanation": "The magnetic force is $F = qvB = (3.2 \\times 10^{-19})(4.0 \\times 10^6)(0.50) = 6.4 \\times 10^{-13}\\text{ N}$. The radius of the circular orbit is $r = \\frac{mv}{qB} = \\frac{(6.4 \\times 10^{-27})(4.0 \\times 10^6)}{(3.2 \\times 10^{-19})(0.50)} = \\frac{25.6 \\times 10^{-21}}{1.6 \\times 10^{-19}} = 0.16\\text{ m}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-opt-445-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): In Young's double-slit experiment, when the entire apparatus is immersed in water (refractive index $\\mu = \\frac{4}{3}$), the angular fringe width decreases to $\\frac{3}{4}$ of its value in air.\nReason (R): In water, the wavelength of light decreases to $\\lambda' = \\frac{\\lambda}{\\mu}$ while the slit separation $d$ remains unchanged, and the angular fringe width is $\\theta = \\frac{\\lambda'}{d}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check how the angular fringe width $\\theta = \\frac{\\lambda}{d}$ depends on the medium's refractive index $\\mu$.",
+    "explanation": "In a medium of refractive index $\\mu = \\frac{4}{3}$, the wavelength becomes $\\lambda' = \\frac{\\lambda}{\\mu} = \\frac{3}{4}\\lambda$, while the slit separation $d$ does not change. Since angular fringe width is $\\theta' = \\frac{\\lambda'}{d} = \\frac{3}{4}\\theta$, both (A) and (R) are true and (R) correctly explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-ow-445-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A string of length $L = 1.0\\text{ m}$ and linear mass density $\\mu = 4.0 \\times 10^{-3}\\text{ kg m}^{-1}$ is fixed at both ends under a tension $T = 160\\text{ N}$. What are its fundamental frequency and third harmonic frequency?",
+    "options": [
+      "$100\\text{ Hz}$ and $300\\text{ Hz}$",
+      "$200\\text{ Hz}$ and $600\\text{ Hz}$",
+      "$50\\text{ Hz}$ and $150\\text{ Hz}$",
+      "$100\\text{ Hz}$ and $400\\text{ Hz}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First compute the transverse wave speed $v = \\sqrt{\\frac{T}{\\mu}}$, then use $f_n = \\frac{nv}{2L}$.",
+    "explanation": "The wave speed on the string is $v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{160}{4.0 \\times 10^{-3}}} = \\sqrt{40000} = 200\\text{ m s}^{-1}$. The fundamental frequency is $f_1 = \\frac{v}{2L} = \\frac{200}{2(1.0)} = 100\\text{ Hz}$, and the third harmonic frequency is $f_3 = 3f_1 = 300\\text{ Hz}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-psl-445-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A large open cylindrical tank rests on level ground and is filled with water to a total height $H = 5.0\\text{ m}$. A small orifice is made in the side wall at a depth $h = 1.8\\text{ m}$ below the free surface. Taking $g = 10\\text{ m s}^{-2}$, what are the efflux speed of water and the horizontal range of the jet on the ground?",
+    "options": [
+      "$6.0\\text{ m s}^{-1}$ and $4.8\\text{ m}$",
+      "$6.0\\text{ m s}^{-1}$ and $3.6\\text{ m}$",
+      "$8.0\\text{ m s}^{-1}$ and $4.8\\text{ m}$",
+      "$6.0\\text{ m s}^{-1}$ and $2.4\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Torricelli's theorem $v = \\sqrt{2gh}$ for the horizontal exit speed and $t = \\sqrt{\\frac{2(H - h)}{g}}$ for the time of fall.",
+    "explanation": "By Torricelli's theorem, the efflux speed is $v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 1.8} = \\sqrt{36} = 6.0\\text{ m s}^{-1}$. The water jet falls through a vertical distance $H - h = 5.0 - 1.8 = 3.2\\text{ m}$ in time $t = \\sqrt{\\frac{2 \\times 3.2}{10}} = 0.8\\text{ s}$, yielding horizontal range $R = vt = 6.0 \\times 0.8 = 4.8\\text{ m}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-wep-445-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): The net work done by all forces (both conservative and non-conservative) acting on a particle equals the change in its kinetic energy, regardless of whether the trajectory is straight or curved.\nReason (R): The work-energy theorem states that $W_{\\text{net}} = \\int \\vec{F}_{\\text{net}} \\cdot d\\vec{r} = \\Delta K$, whereas $\\Delta U = -W_{\\text{conservative}}$ applies exclusively to conservative forces.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the general validity of the work-energy theorem from Newton's second law.",
+    "explanation": "Integrating $\\vec{F}_{\\text{net}} = m\\frac{d\\vec{v}}{dt}$ along any path gives $W_{\\text{net}} = \\Delta K$ for all forces combined, conservative or non-conservative. Thus both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-bhw-445-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In a clinical setting, Patient X receives a tetanus toxoid vaccine to stimulate antibody production, while Patient Y bitten by a venomous snake is administered preformed antivenom antibodies. How are the immunities acquired by Patient X and Patient Y classified, respectively?",
+    "options": [
+      "Artificial active immunity and artificial passive immunity",
+      "Natural active immunity and artificial passive immunity",
+      "Artificial passive immunity and artificial active immunity",
+      "Natural passive immunity and artificial active immunity"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish between exposure to an antigen (active) and direct transfer of ready-made antibodies (passive).",
+    "explanation": "Tetanus toxoid introduces an inactivated toxin (antigen) artificially, prompting the host immune system to synthesize its own antibodies (artificial active immunity). Snake antivenom supplies preformed antibodies directly for immediate neutralization (artificial passive immunity).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-biotech-445-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A $4.0\\text{ kb}$ linear human gene lacking BamHI sites is cloned into the unique EcoRI site of a $3.0\\text{ kb}$ circular plasmid vector that contains two BamHI restriction sites separated by $1.0\\text{ kb}$. If the resulting recombinant plasmid is completely digested with BamHI, how many DNA fragments are produced and what is the sum of their lengths?",
+    "options": [
+      "$2$ fragments with a total length of $7.0\\text{ kb}$",
+      "$3$ fragments with a total length of $7.0\\text{ kb}$",
+      "$2$ fragments with a total length of $6.0\\text{ kb}$",
+      "$1$ fragment with a total length of $7.0\\text{ kb}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Cutting a circular DNA molecule at $n$ restriction sites produces $n$ linear fragments whose lengths sum to the plasmid size.",
+    "explanation": "The recombinant plasmid is a circular DNA molecule of size $4.0 + 3.0 = 7.0\\text{ kb}$. Because it contains exactly $2$ BamHI sites (both on the vector), complete digestion with BamHI yields $2$ linear fragments ($1.0\\text{ kb}$ and $6.0\\text{ kb}$) whose total length is $7.0\\text{ kb}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-csf-445-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): During the S phase of the eukaryotic cell cycle, the DNA content of a diploid cell doubles from $2\\text{C}$ to $4\\text{C}$, while the chromosome number remains $2n$.\nReason (R): After DNA replication in S phase, each chromosome consists of two sister chromatids held together at a single centromere, so the number of centromeres does not double.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Chromosome number is counted by the number of centromeres, whereas DNA content ($\\text{C}$) doubles upon replication.",
+    "explanation": "In S phase, DNA replication doubles the DNA mass ($2\\text{C} \\to 4\\text{C}$), but the duplicated DNA remains attached as sister chromatids sharing one centromere per chromosome. Thus the chromosome count stays $2n$, and (R) is the correct explanation of (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-dlw-445-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "A botanist examines a vascular plant specimen that possesses true roots, stems, and leaves, bears sporangia on leaf-like sporophylls organized into compact strobili, and does not produce seeds. To which plant division does this specimen belong?",
+    "options": [
+      "Pteridophyta",
+      "Bryophyta",
+      "Gymnospermae",
+      "Angiospermae"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the seedless vascular plants in which the sporophyte is differentiated into true roots, stem, and leaves.",
+    "explanation": "Pteridophytes (such as *Selaginella* and *Equisetum*) are the earliest terrestrial vascular plants with true roots, stems, and leaves, bearing sporangia on sporophylls that may form compact cones or strobili, and reproducing via spores without producing seeds.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

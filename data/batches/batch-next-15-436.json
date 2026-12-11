@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-chem-df-436-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Calculate the spin-only magnetic moments $\\mu = \\sqrt{n(n+2)}\\text{ BM}$ of aqueous $\\text{Mn}^{2+}$ ($Z = 25$) and $\\text{Cr}^{3+}$ ($Z = 24$) ions, respectively.",
+    "options": [
+      "$5.92\\text{ BM}$ and $3.87\\text{ BM}$",
+      "$4.90\\text{ BM}$ and $3.87\\text{ BM}$",
+      "$5.92\\text{ BM}$ and $2.83\\text{ BM}$",
+      "$3.87\\text{ BM}$ and $5.92\\text{ BM}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the number of unpaired $3d$ electrons ($n = 5$ for $\\text{Mn}^{2+}$ and $n = 3$ for $\\text{Cr}^{3+}$).",
+    "explanation": "$\\text{Mn}^{2+}$ has configuration $[\\text{Ar}]\\,3d^5$ ($n = 5$), so $\\mu = \\sqrt{5(5+2)} = \\sqrt{35} \\approx 5.92\\text{ BM}$. $\\text{Cr}^{3+}$ has configuration $[\\text{Ar}]\\,3d^3$ ($n = 3$), so $\\mu = \\sqrt{3(3+2)} = \\sqrt{15} \\approx 3.87\\text{ BM}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-dsn-436-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Trace the state of an initially empty LIFO stack `S` after executing the operations: `push(10)`, `push(20)`, `pop()`, `push(30)`, `push(40)`, `pop()`, `push(50)`. What is the resulting stack (bottom to top), and which element is returned by `peek()`?",
+    "options": [
+      "`[10, 30, 50]` and `50`",
+      "`[50, 30, 10]` and `10`",
+      "`[10, 20, 50]` and `50`",
+      "`[10, 30, 40]` and `40`"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that `pop()` removes the most recently pushed (top) element.",
+    "explanation": "Step-by-step trace: `[] -> [10] -> [10, 20] -> [10] -> [10, 30] -> [10, 30, 40] -> [10, 30] -> [10, 30, 50]`. Thus the stack from bottom to top is `[10, 30, 50]`, and `peek()` returns the top element `50`.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-dbms-436-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A table `EMPLOYEE(EmpID, Dept, Salary)` contains five rows: `(101, 'IT', 60000)`, `(102, 'HR', 45000)`, `(103, 'IT', 70000)`, `(104, 'HR', 55000)`, `(105, 'IT', 50000)`. What output is returned by the SQL query?\n```sql\nSELECT Dept, AVG(Salary) FROM EMPLOYEE GROUP BY Dept HAVING COUNT(*) > 2;\n```",
+    "options": [
+      "`IT | 60000`",
+      "`IT | 60000` and `HR | 50000`",
+      "`HR | 50000`",
+      "`IT | 180000`"
+    ],
+    "correctIndex": 0,
+    "hint": "Group by `Dept`, keep only groups with more than $2$ rows (`HAVING COUNT(*) > 2`), then compute `AVG(Salary)`.",
+    "explanation": "Grouping by `Dept` gives `IT` ($3$ rows, total $180000$, average $60000$) and `HR` ($2$ rows, total $100000$, average $50000$). The `HAVING COUNT(*) > 2` filter retains only `IT`, returning `IT | 60000`.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-efh-436-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements regarding Python exception and file handling:\n**Statement I:** In a `try ... except ... else ... finally` block, the `else` suite executes only when no exception occurs in the `try` block, whereas the `finally` suite executes unconditionally whether an exception occurs or not.\n**Statement II:** Opening a non-existent file in `\"r\"` (read) mode automatically creates a new empty file without raising an exception.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall which exception Python raises when `open(\"missing.txt\", \"r\")` is called.",
+    "explanation": "`else` runs only if `try` completes without raising an exception, and `finally` always runs for cleanup (Statement I is true). Opening a non-existent file in `\"r\"` mode raises `FileNotFoundError`; only write/append modes (`\"w\"`, `\"a\"`) create missing files (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-flam-436-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R) based on Anees Jung's *Lost Spring*:\n**Assertion (A):** Although Saheb-e-Alam earns ₹$800$ and all his meals at the tea stall, he loses his carefree look and is no longer his own master.\n**Reason (R):** The steel canister he carries for the tea-stall owner feels heavier than the plastic rag-picking bag because the canister belongs to his employer, whereas the plastic bag was his own.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Anees Jung's closing reflection on Saheb's steel canister vs plastic bag.",
+    "explanation": "Saheb trades his freedom for steady wages and meals at the tea stall; the steel canister symbolizes wage-bondage under a master, unlike his own rag-picking bag. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-rccw-436-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Case Study:** As Cultural Secretary of your school, you are drafting a formal **Notice** announcing an Inter-House Debate Competition. Which set of format elements is mandatory as per standard CBSE writing guidelines?",
+    "options": [
+      "Issuing institution's name, `NOTICE` heading, Date, Catchy Title, Event details (date, time, venue, eligibility), and Signatory's name & designation inside a box",
+      "Sender's residential address, `Dear Friends` salutation, personal anecdotes, and `Yours lovingly`",
+      "Newspaper editor's address, `Sir/Madam` salutation, and `Yours truly`",
+      "Only the event title and the Principal's phone number without an enclosing box"
+    ],
+    "correctIndex": 0,
+    "hint": "Notices are brief, formal public announcements enclosed in a box.",
+    "explanation": "A standard CBSE Notice must be enclosed in a box and include the issuing organization, the word `NOTICE`, date of issue, a clear heading, all 5W event details (what, when, where, who), and the issuer's name and designation.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-vis-436-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (*Vistas* Text) with Column II (Central Character / Theme):\n**Column I**\nA. *The Tiger King*\nB. *The Enemy*\nC. *On the Face of It*\nD. *Journey to the End of the Earth*\n\n**Column II**\n(i) Mr. Lamb's mentorship helping Derry overcome alienation\n(ii) Maharaja's futile attempt to defy the prophecy of the 100th tiger\n(iii) *Students on Ice* expedition to Antarctica revealing climate history\n(iv) Dr. Sadao Hoki's dilemma between patriotism and medical ethics",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Associate Dr. Sadao with *The Enemy* and Mr. Lamb with *On the Face of It*.",
+    "explanation": "*The Tiger King* centres on the Maharaja and the 100th tiger [A-(ii)]; *The Enemy* on Dr. Sadao's ethical dilemma [B-(iv)]; *On the Face of It* on Mr. Lamb and Derry [C-(i)]; and *Journey to the End of the Earth* on the Antarctica expedition [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aod-436-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A spherical balloon is being inflated so that its radius increases at a constant rate of $0.5\\text{ cm s}^{-1}$. At the instant when its radius is $r = 7\\text{ cm}$, at what rate is the volume $V = \\dfrac{4}{3}\\pi r^3$ increasing? (Take $\\pi = \\dfrac{22}{7}$)",
+    "options": [
+      "$308\\text{ cm}^3\\text{ s}^{-1}$",
+      "$154\\text{ cm}^3\\text{ s}^{-1}$",
+      "$616\\text{ cm}^3\\text{ s}^{-1}$",
+      "$44\\text{ cm}^3\\text{ s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate $V = \\frac{4}{3}\\pi r^3$ with respect to $t$: $\\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt}$.",
+    "explanation": "Differentiating with respect to $t$: $\\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt} = 4 \\times \\frac{22}{7} \\times 7^2 \\times 0.5 = 4 \\times 22 \\times 7 \\times 0.5 = 308\\text{ cm}^3\\text{ s}^{-1}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aoi-436-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Find the area of the region bounded by the parabola $y = x^2$, the $x$-axis, and the vertical lines $x = 1$ and $x = 3$.",
+    "options": [
+      "$\\dfrac{26}{3}\\text{ sq. units}$",
+      "$\\dfrac{28}{3}\\text{ sq. units}$",
+      "$9\\text{ sq. units}$",
+      "$\\dfrac{20}{3}\\text{ sq. units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $\\int_1^3 x^2\\,dx$.",
+    "explanation": "The required area is $A = \\int_1^3 x^2\\,dx = \\left[\\frac{x^3}{3}\\right]_1^3 = \\frac{27 - 1}{3} = \\frac{26}{3}\\text{ sq. units}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-cd-436-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "For what value of the constant $k$ does the piecewise function\n$$f(x) = \\begin{cases} kx + 1, & x \\le 5 \\\\ 3x - 5, & x > 5 \\end{cases}$$\nhave a continuous graph at $x = 5$ (no jump discontinuity)?",
+    "options": [
+      "$\\dfrac{9}{5}$",
+      "$\\dfrac{11}{5}$",
+      "$2$",
+      "$\\dfrac{5}{9}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate the left-hand limit ($5k + 1$) and right-hand limit ($3(5) - 5$).",
+    "explanation": "For continuity at $x = 5$, $\\lim_{x \\to 5^-} f(x) = \\lim_{x \\to 5^+} f(x) = f(5)$, so $5k + 1 = 3(5) - 5 = 10 \\implies 5k = 9 \\implies k = \\frac{9}{5}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-det-436-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** Three points $A(x_1, y_1)$, $B(x_2, y_2)$, and $C(x_3, y_3)$ in the Cartesian plane are collinear if and only if $\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} = 0$.\n**Reason (R):** The area of $\\triangle ABC$ is $\\dfrac{1}{2}\\left|\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix}\\right|$, and three points are collinear precisely when the triangle they form has zero area.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect collinearity of three points with $\\text{Area}(\\triangle ABC) = 0$.",
+    "explanation": "Three points lie on a single straight line if and only if the area of the triangle they form is $0$. Setting the determinant area formula to $0$ gives the exact collinearity condition. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-de-436-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A curve passes through the point $(1, 1)$ and at every point $(x, y)$ ($x > 0, y > 0$) its tangent slope satisfies $\\dfrac{dy}{dx} = \\dfrac{2y}{x}$. Find the equation of this curve.",
+    "options": [
+      "$y = x^2$",
+      "$y = 2x^2 - 1$",
+      "$y^2 = x$",
+      "$y = e^{2(x - 1)}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Separate variables as $\\frac{dy}{y} = \\frac{2\\,dx}{x}$, integrate, and apply $y(1) = 1$.",
+    "explanation": "Separating variables: $\\int \\frac{dy}{y} = 2\\int \\frac{dx}{x} \\implies \\ln y = 2\\ln x + \\ln C \\implies y = Cx^2$. Substituting $(1, 1)$ gives $1 = C(1)^2 \\implies C = 1$, so the curve is $y = x^2$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-int-436-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Evaluate the sum of the two definite integrals:\n$$I = \\int_0^1 \\frac{dx}{1 + x^2} + \\int_0^1 x\\,e^{x^2}\\,dx$$",
+    "options": [
+      "$\\dfrac{\\pi}{4} + \\dfrac{e - 1}{2}$",
+      "$\\dfrac{\\pi}{2} + \\dfrac{e - 1}{2}$",
+      "$\\dfrac{\\pi}{4} + e - 1$",
+      "$\\dfrac{\\pi}{4} + \\dfrac{e}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\int \\frac{dx}{1+x^2} = \\tan^{-1} x$ for the first integral and substitute $u = x^2$ in the second.",
+    "explanation": "The first integral is $[\\tan^{-1} x]_0^1 = \\frac{\\pi}{4}$. For the second, let $u = x^2$ ($du = 2x\\,dx$), giving $\\frac{1}{2}\\int_0^1 e^u\\,du = \\frac{e - 1}{2}$. Hence $I = \\frac{\\pi}{4} + \\frac{e - 1}{2}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-itf-436-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Using the principal-value identity for inverse trigonometric functions, evaluate:\n$$\\cos\\left(\\sin^{-1}\\left(\\frac{3}{5}\\right) + \\cos^{-1}\\left(\\frac{3}{5}\\right)\\right)$$",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\dfrac{24}{25}$",
+      "$\\dfrac{7}{25}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}$ for all $x \\in [-1, 1]$.",
+    "explanation": "Since $\\frac{3}{5} \\in [-1, 1]$, $\\sin^{-1}\\left(\\frac{3}{5}\\right) + \\cos^{-1}\\left(\\frac{3}{5}\\right) = \\frac{\\pi}{2}$. Therefore, $\\cos\\left(\\frac{\\pi}{2}\\right) = 0$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-lpp-436-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "The corner points of a bounded feasible region in a Linear Programming Problem are $O(0, 0)$, $A(4, 0)$, $B(3, 4)$, and $C(0, 5)$. What is the maximum value of the objective function $Z = 5x + 3y$, and at which corner point does it occur?",
+    "options": [
+      "$27$ at $(3, 4)$",
+      "$20$ at $(4, 0)$",
+      "$15$ at $(0, 5)$",
+      "$35$ at $(4, 5)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $Z = 5x + 3y$ at each of the four corner points.",
+    "explanation": "Evaluating $Z = 5x + 3y$ at the vertices: $Z(0,0) = 0$, $Z(4,0) = 20$, $Z(3,4) = 15 + 12 = 27$, and $Z(0,5) = 15$. Thus, the maximum value is $27$ at $B(3, 4)$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

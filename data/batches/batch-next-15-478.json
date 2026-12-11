@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-chem-hc-478-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Complete combustion of $0.25\\text{ mol}$ of an acyclic hydrocarbon $\\text{C}_x\\text{H}_y$ consumes $1.50\\text{ mol}$ of $\\text{O}_2$ and produces $1.00\\text{ mol}$ of $\\text{CO}_2$ and $1.00\\text{ mol}$ of $\\text{H}_2\\text{O}$. What is the molecular formula of the hydrocarbon, and how many acyclic structural isomers (excluding stereoisomers) does it have?",
+    "options": [
+      "$\\text{C}_4\\text{H}_8$ with $3$ acyclic structural isomers",
+      "$\\text{C}_4\\text{H}_8$ with $4$ acyclic structural isomers",
+      "$\\text{C}_4\\text{H}_{10}$ with $2$ acyclic structural isomers",
+      "$\\text{C}_3\\text{H}_6$ with $1$ acyclic structural isomer"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the moles of $\\text{CO}_2$ and $\\text{H}_2\\text{O}$ by $0.25\\text{ mol}$ to find $x$ and $y$, then list all open-chain alkenes with that formula.",
+    "explanation": "Per mole of $\\text{C}_x\\text{H}_y$, combustion yields $\\frac{1.00}{0.25} = 4\\text{ mol } \\text{CO}_2$ ($x = 4$) and $\\frac{1.00}{0.25} = 4\\text{ mol } \\text{H}_2\\text{O}$ ($y = 8$), giving the formula $\\text{C}_4\\text{H}_8$ (which requires $4 + \\frac{8}{4} = 6\\text{ mol } \\text{O}_2$ per mole, or $1.50\\text{ mol}$ for $0.25\\text{ mol}$). The three acyclic structural isomers of $\\text{C}_4\\text{H}_8$ are but-1-ene, but-2-ene, and 2-methylpropene.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-ocbp-478-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a curved-arrow reaction mechanism diagram, a nucleophile $\\text{HO}^-$ approaches the electrophilic carbon of $\\text{CH}_3\\text{Br}$ with one full-headed curved arrow pointing from an oxygen lone pair to the carbon atom, and a second full-headed curved arrow pointing from the $\\text{C}-\\text{Br}$ bond to the $\\text{Br}$ atom. What do these full-headed curved arrows represent?",
+    "options": [
+      "Movement of a pair of electrons, forming a $\\text{C}-\\text{O}$ bond and breaking the $\\text{C}-\\text{Br}$ bond heterolytically",
+      "Movement of single unpaired electrons (homolytic cleavage) to form free radicals",
+      "Movement of positively charged nuclei from $\\text{HO}^-$ toward $\\text{CH}_3\\text{Br}$",
+      "Resonance delocalisation within a single molecule without bond cleavage"
+    ],
+    "correctIndex": 0,
+    "hint": "A double-barbed (full-headed) curved arrow always tracks the shift of an electron pair from an electron-rich site to an electron-deficient site.",
+    "explanation": "Full-headed curved arrows represent the movement of a pair of electrons. The arrow from the lone pair on $\\text{HO}^-$ to carbon shows $\\text{C}-\\text{O}$ bond formation, while the arrow from the $\\text{C}-\\text{Br}$ bond to $\\text{Br}$ shows heterolytic cleavage, leaving $\\text{Br}^-$ with both bonding electrons.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-rr-478-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "How many moles of $\\text{KMnO}_4$ are required to completely oxidise $1\\text{ mol}$ of ferrous oxalate ($\\text{FeC}_2\\text{O}_4$) into $\\text{Fe}^{3+}$ and $\\text{CO}_2$ in acidic medium?",
+    "options": [
+      "$0.6\\text{ mol}$",
+      "$0.4\\text{ mol}$",
+      "$0.2\\text{ mol}$",
+      "$1.0\\text{ mol}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Both $\\text{Fe}^{2+}$ and $\\text{C}_2\\text{O}_4^{2-}$ are oxidised; sum their electron losses to find the total $n$-factor of $\\text{FeC}_2\\text{O}_4$.",
+    "explanation": "In $\\text{FeC}_2\\text{O}_4$, $\\text{Fe}^{2+} \\rightarrow \\text{Fe}^{3+} + 1e^-$ and $\\text{C}_2\\text{O}_4^{2-} \\rightarrow 2\\text{CO}_2 + 2e^-$, so $1\\text{ mol}$ of $\\text{FeC}_2\\text{O}_4$ loses $1 + 2 = 3\\text{ mol}$ of electrons. In acidic medium, $\\text{MnO}_4^-$ gains $5e^-$ to form $\\text{Mn}^{2+}$. Equating equivalents: $n_{\\text{KMnO}_4} \\times 5 = 1 \\times 3 \\implies n_{\\text{KMnO}_4} = \\frac{3}{5} = 0.6\\text{ mol}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sbcc-478-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A particulate reaction diagram shows a closed vessel initially containing $6$ molecules of $\\text{H}_2$ and $4$ molecules of $\\text{O}_2$, which react completely according to $2\\text{H}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{H}_2\\text{O}(g)$. After completion of the reaction, which species and exact molecule counts are present in the product diagram?",
+    "options": [
+      "$6$ molecules of $\\text{H}_2\\text{O}$ and $1$ unreacted molecule of $\\text{O}_2$",
+      "$8$ molecules of $\\text{H}_2\\text{O}$ and $2$ unreacted molecules of $\\text{H}_2$",
+      "$4$ molecules of $\\text{H}_2\\text{O}$ and $2$ unreacted molecules of $\\text{H}_2$",
+      "$6$ molecules of $\\text{H}_2\\text{O}$ and $0$ unreacted molecules"
+    ],
+    "correctIndex": 0,
+    "hint": "Determine the limiting reagent: every $2$ molecules of $\\text{H}_2$ require $1$ molecule of $\\text{O}_2$.",
+    "explanation": "From the stoichiometry $2\\text{H}_2 + \\text{O}_2 \\rightarrow 2\\text{H}_2\\text{O}$, $6$ molecules of $\\text{H}_2$ require $\\frac{6}{2} = 3$ molecules of $\\text{O}_2$. Since $4$ molecules of $\\text{O}_2$ are available, $\\text{H}_2$ is the limiting reagent. All $6$ molecules of $\\text{H}_2$ are consumed to form $6$ molecules of $\\text{H}_2\\text{O}$, leaving $4 - 3 = 1$ molecule of $\\text{O}_2$ unreacted.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sa-478-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Using Bohr's energy expression $E_n = -13.6\\,\\frac{Z^2}{n^2}\\text{ eV}$, what is the energy $\\Delta E_{\\text{H}}$ of the photon emitted when an electron in a hydrogen atom ($Z = 1$) transitions from $n = 4$ to $n = 2$, and what is the ratio $\\frac{\\Delta E_{\\text{He}^+}}{\\Delta E_{\\text{H}}}$ for the same $n = 4 \\rightarrow 2$ transition in $\\text{He}^+$ ($Z = 2$)?",
+    "options": [
+      "$2.55\\text{ eV}$ and $4 : 1$",
+      "$3.40\\text{ eV}$ and $2 : 1$",
+      "$2.55\\text{ eV}$ and $2 : 1$",
+      "$1.89\\text{ eV}$ and $4 : 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\Delta E = 13.6\\,Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$ and note how $\\Delta E$ scales with $Z^2$.",
+    "explanation": "For $\\text{H}$ ($Z = 1$), $\\Delta E_{\\text{H}} = 13.6\\left(\\frac{1}{2^2} - \\frac{1}{4^2}\\right) = 13.6\\left(\\frac{1}{4} - \\frac{1}{16}\\right) = 13.6 \\times \\frac{3}{16} = 2.55\\text{ eV}$. Since $\\Delta E \\propto Z^2$ for the same $n_2 \\rightarrow n_1$ transition, $\\frac{\\Delta E_{\\text{He}^+}}{\\Delta E_{\\text{H}}} = \\frac{2^2}{1^2} = 4 : 1$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-td-478-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "For the reaction $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$ at $300\\text{ K}$, $\\Delta U = -87.4\\text{ kJ mol}^{-1}$ and $\\Delta S^\\circ = -198.7\\text{ J K}^{-1}\\text{ mol}^{-1}$. Taking $R = 8.3\\text{ J K}^{-1}\\text{ mol}^{-1}$, what are the values of $\\Delta H$ and $\\Delta G^\\circ$ (rounded to one decimal place)?",
+    "options": [
+      "$\\Delta H = -92.4\\text{ kJ mol}^{-1}$ and $\\Delta G^\\circ = -32.8\\text{ kJ mol}^{-1}$",
+      "$\\Delta H = -82.4\\text{ kJ mol}^{-1}$ and $\\Delta G^\\circ = -22.8\\text{ kJ mol}^{-1}$",
+      "$\\Delta H = -92.4\\text{ kJ mol}^{-1}$ and $\\Delta G^\\circ = -152.0\\text{ kJ mol}^{-1}$",
+      "$\\Delta H = -87.4\\text{ kJ mol}^{-1}$ and $\\Delta G^\\circ = -32.8\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\Delta H = \\Delta U + \\Delta n_g RT$ with $\\Delta n_g = 2 - 4 = -2$, and then $\\Delta G^\\circ = \\Delta H - T\\Delta S^\\circ$ in consistent units ($\\text{kJ mol}^{-1}$).",
+    "explanation": "Here $\\Delta n_g = 2 - (1 + 3) = -2$. Thus $\\Delta n_g RT = -2 \\times 8.3 \\times 300 = -4980\\text{ J mol}^{-1} = -4.98\\text{ kJ mol}^{-1}$, giving $\\Delta H = -87.4 - 4.98 = -92.38 \\approx -92.4\\text{ kJ mol}^{-1}$. Next, $T\\Delta S^\\circ = 300 \\times (-0.1987) = -59.61\\text{ kJ mol}^{-1}$, so $\\Delta G^\\circ = -92.38 - (-59.61) = -32.77 \\approx -32.8\\text{ kJ mol}^{-1}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-ctp-478-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A program flowchart initializes `res = []` and iterates `i` through `[1, 2, 3, 4]`: if `i % 2 == 0`, it executes `res.append(i ** 2)`; otherwise, it executes `res.insert(0, i)`. What is the final state of `res` when the flowchart terminates?",
+    "options": [
+      "`[3, 1, 4, 16]`",
+      "`[1, 4, 3, 16]`",
+      "`[16, 4, 1, 3]`",
+      "`[3, 1, 2, 4]`"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace each iteration carefully: `insert(0, i)` places odd numbers at the front, while `append(i ** 2)` places squares of even numbers at the end.",
+    "explanation": "Tracing the loop: for `i = 1` (odd), `res.insert(0, 1)` gives `[1]`; for `i = 2` (even), `res.append(4)` gives `[1, 4]`; for `i = 3` (odd), `res.insert(0, 3)` gives `[3, 1, 4]`; for `i = 4` (even), `res.append(16)` gives `[3, 1, 4, 16]`.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-cso-478-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): According to De Morgan's theorem, the Boolean expression $\\overline{A \\cdot B}$ is logically equivalent to $\\overline{A} + \\overline{B}$ for all binary inputs $A, B \\in \\{0, 1\\}$.\nReason (R): A two-input NAND gate produces an output of $1$ if and only if both inputs $A$ and $B$ are $0$.\nChoose the correct option:",
+    "options": [
+      "A is true, but R is false.",
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Check the truth table of a 2-input NAND gate for inputs $(0,1)$ and $(1,0)$.",
+    "explanation": "Assertion (A) is true: $\\overline{A \\cdot B} = \\overline{A} + \\overline{B}$ is one of De Morgan's laws. Reason (R) is false because a two-input NAND gate outputs $1$ whenever at least one input is $0$ (i.e., for $(0,0)$, $(0,1)$, and $(1,0)$), and outputs $0$ only when both inputs are $1$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-sle-478-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "To improve account security, a student replaces a $4$-digit numeric PIN (digits $0\\text{–}9$) with a $6$-character alphanumeric password using $26$ lowercase letters and $10$ digits ($36$ possible characters, repetition allowed). If an automated brute-force tool tests $10^6$ combinations per second, what is the worst-case time required to test all $4$-digit PINs versus all $6$-character passwords (to the nearest whole second)?",
+    "options": [
+      "$0.01\\text{ s}$ for the PIN vs $2177\\text{ s}$ for the $6$-character password",
+      "$0.10\\text{ s}$ for the PIN vs $218\\text{ s}$ for the $6$-character password",
+      "$0.01\\text{ s}$ for the PIN vs $60\\text{ s}$ for the $6$-character password",
+      "$1.00\\text{ s}$ for the PIN vs $21768\\text{ s}$ for the $6$-character password"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute total combinations as $10^4$ and $36^6$, then divide each by $10^6\\text{ s}^{-1}$.",
+    "explanation": "For the $4$-digit PIN, there are $10^4 = 10{,}000$ combinations, taking $\\frac{10{,}000}{10^6} = 0.01\\text{ s}$. For the $6$-character alphanumeric password, there are $36^6 = (46{,}656)^2 = 2{,}176{,}782{,}336$ combinations, taking $\\frac{2{,}176{,}782{,}336}{10^6} \\approx 2176.78\\text{ s} \\approx 2177\\text{ s}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-g-478-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In the sentence \"Had she informed me earlier, I would have attended the seminar,\" the opening clause is an inverted third-conditional clause expressing an unreal past condition.\nReason (R): Third-conditional sentences use the past perfect in the condition clause and 'would have + past participle' in the main clause to refer to hypothetical past situations.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "'Had she informed' is the inverted form of 'If she had informed'.",
+    "explanation": "\"Had she informed me earlier\" is an inverted form of \"If she had informed me earlier\" (past perfect), paired with \"would have attended\" in the main clause. Both Assertion (A) and Reason (R) are true, and R correctly explains the grammatical structure in A.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-hs-478-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Chapters/Poems from *Hornbill* and *Snapshots*) with List II (Authors/Poets):\nList I:\nA. *The Portrait of a Lady*\nB. *Discovering Tut: the Saga Continues*\nC. *The Laburnum Top*\nD. *The Address*\nList II:\n1. A.R. Williams\n2. Marga Minco\n3. Khushwant Singh\n4. Ted Hughes",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that Ted Hughes wrote *The Laburnum Top* and Khushwant Singh wrote *The Portrait of a Lady*.",
+    "explanation": "*The Portrait of a Lady* is written by Khushwant Singh (A-3); *Discovering Tut: the Saga Continues* is written by A.R. Williams (B-1); *The Laburnum Top* is a poem by Ted Hughes (C-4); and *The Address* is a short story by Marga Minco (D-2).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-rcnm-478-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Read the excerpt and a student's note-making draft:\nExcerpt: \"Urban heat islands occur when dense concrete and asphalt absorb solar radiation during the day and release it slowly at night, raising city temperatures by 2–5°C above surrounding rural areas. Expanding urban tree canopies and reflective cool roofs can lower peak surface temperatures by up to 10°C and cut summer cooling energy demand by 15%.\"\nStudent's Notes:\n1. Urban Heat Island (UHI)\n   1.1 Cause: dense concrete & asphalt absorb & slowly release solar rad.\n   1.2 Impact: city temp. 2–5°C > rural areas\n2. Mitigation\n   2.1 Urban tree canopies & cool roofs -> lower peak surf. temp. (up to 10°C)\n   2.2 Cuts summer cooling energy demand by 15%\nWhich evaluation of this note-making draft is most accurate according to CBSE conventions?",
+    "options": [
+      "It follows standard conventions: it uses numbered headings/sub-headings, concise phrases rather than full sentences, and recognisable abbreviations (`rad.`, `temp.`, `surf.`)",
+      "It is invalid because note-making must always be written in complete grammatical sentences without abbreviations",
+      "It is invalid because quantitative data such as 2–5°C and 15% must be omitted from notes",
+      "It is invalid because every note-making draft requires at least five main headings regardless of passage length"
+    ],
+    "correctIndex": 0,
+    "hint": "Effective CBSE notes use hierarchical numbering, short phrases, symbols, and standard/self-evident abbreviations.",
+    "explanation": "Standard CBSE note-making conventions require hierarchical indentation/numbering (1, 1.1, 1.2), concise phrases instead of full sentences, and standard abbreviations/symbols (`&`, `>`, `->`, `rad.`, `temp.`, `surf.`). Preserving key factual data (2–5°C, 15%) is essential for accuracy.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-bt-478-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "What is the term independent of $x$ in the binomial expansion of $\\left(2x^2 - \\frac{1}{x}\\right)^9$?",
+    "options": [
+      "$672$",
+      "$-672$",
+      "$5376$",
+      "$336$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write the general term $T_{r+1} = \\binom{9}{r}(2x^2)^{9-r}\\left(-\\frac{1}{x}\\right)^r$ and set the exponent of $x$ equal to $0$.",
+    "explanation": "The general term is $T_{r+1} = \\binom{9}{r}(2x^2)^{9-r}\\left(-\\frac{1}{x}\\right)^r = \\binom{9}{r}2^{9-r}(-1)^r x^{18-3r}$. Setting $18 - 3r = 0$ gives $r = 6$. Therefore, the term independent of $x$ is $T_7 = \\binom{9}{6} 2^{9-6} (-1)^6 = \\frac{9 \\times 8 \\times 7}{6} \\times 8 \\times 1 = 84 \\times 8 = 672$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cnqe-478-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: For the complex number $z = 3 - 4i$, its multiplicative inverse is $z^{-1} = \\frac{3}{25} + \\frac{4}{25}i$.\nStatement II: For every complex number $z$, $|z|^2 = z \\cdot \\overline{z}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Use $z^{-1} = \\frac{\\overline{z}}{|z|^2}$ and verify $(x+iy)(x-iy) = x^2+y^2$.",
+    "explanation": "For $z = 3 - 4i$, $\\overline{z} = 3 + 4i$ and $|z|^2 = 3^2 + (-4)^2 = 25$, so $z^{-1} = \\frac{\\overline{z}}{|z|^2} = \\frac{3}{25} + \\frac{4}{25}i$, making Statement I correct. Statement II is also a fundamental identity: for $z = x + iy$, $z \\cdot \\overline{z} = (x + iy)(x - iy) = x^2 + y^2 = |z|^2$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cs-478-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A parabolic reflector dish shown in a cross-sectional diagram has its vertex at the origin $(0, 0)$ and opens upward along the positive $y$-axis ($x^2 = 4ay$). If the dish is $20\\text{ cm}$ wide across its top rim and $5\\text{ cm}$ deep at the centre, how far from the vertex is the focus located?",
+    "options": [
+      "$5\\text{ cm}$ from the vertex",
+      "$10\\text{ cm}$ from the vertex",
+      "$2.5\\text{ cm}$ from the vertex",
+      "$20\\text{ cm}$ from the vertex"
+    ],
+    "correctIndex": 0,
+    "hint": "Since the dish is symmetric about the $y$-axis with width $20\\text{ cm}$ and depth $5\\text{ cm}$, the rim passes through $(10, 5)$.",
+    "explanation": "The top rim of width $20\\text{ cm}$ and depth $5\\text{ cm}$ passes through $(10, 5)$ and $(-10, 5)$. Substituting $(10, 5)$ into $x^2 = 4ay$ gives $10^2 = 4a(5) \\implies 100 = 20a \\implies a = 5\\text{ cm}$. Hence, the focus $(0, a)$ is $5\\text{ cm}$ from the vertex.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  }
+]

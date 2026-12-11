@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9-exp-we-439-01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "**Case Study:** An electric water pump rated at $1.5\\text{ kW}$ ($1500\\text{ W}$) operates continuously for $20\\text{ minutes}$ to fill an overhead tank. How much electrical energy does the pump consume in $\\text{kWh}$ and in $\\text{kJ}$?",
+    "options": [
+      "$0.5\\text{ kWh}$ and $1800\\text{ kJ}$",
+      "$3.0\\text{ kWh}$ and $1800\\text{ kJ}$",
+      "$0.5\\text{ kWh}$ and $30\\text{ kJ}$",
+      "$1.5\\text{ kWh}$ and $5400\\text{ kJ}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $20\\text{ min}$ to hours ($1/3\\text{ h}$) for $\\text{kWh}$ and to seconds ($1200\\text{ s}$) for Joules.",
+    "explanation": "Time $t = 20\\text{ min} = \\frac{1}{3}\\text{ h} = 1200\\text{ s}$. Energy in $\\text{kWh} = 1.5\\text{ kW} \\times \\frac{1}{3}\\text{ h} = 0.5\\text{ kWh}$. Energy in $\\text{kJ} = 1500\\text{ W} \\times 1200\\text{ s} = 1{,}800{,}000\\text{ J} = 1800\\text{ kJ}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-cir-439-02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "**Case Study:** Three friends Ankur, Syed, and David sit at equal distances along the circular boundary of a park of radius $20\\text{ m}$, forming an equilateral triangle $ASD$ inscribed in the circle. What is the distance between any two friends (the side length of $\\triangle ASD$)?",
+    "options": [
+      "$20\\sqrt{3}\\text{ m}$",
+      "$20\\text{ m}$",
+      "$10\\sqrt{3}\\text{ m}$",
+      "$40\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For an equilateral triangle inscribed in a circle of radius $R$, each side subtends $120^\\circ$ at the centre, or $a = \\sqrt{3}R$.",
+    "explanation": "In an equilateral triangle inscribed in a circle of radius $R = 20\\text{ m}$, the circumcentre $O$ coincides with the centroid, so the altitude is $h = \\frac{3}{2}R = 30\\text{ m}$, and the side length is $a = \\frac{2}{\\sqrt{3}}h = \\sqrt{3}R = 20\\sqrt{3}\\text{ m}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-cg-439-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match Column I (Point in Cartesian Plane) with Column II (Quadrant / Axis):\n**Column I**\nA. $(4, -5)$\nB. $(-3, 7)$\nC. $(-2, -6)$\nD. $(0, 9)$\n\n**Column II**\n(i) Quadrant III\n(ii) Quadrant IV\n(iii) Positive $y$-axis\n(iv) Quadrant II",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Check signs: I $(+,+)$, II $(-,+)$, III $(-,-)$, IV $(+,-)$, and $(0, y)$ lies on the $y$-axis.",
+    "explanation": "$(4, -5)$ is $(+,-)$ in Quadrant IV [A-(ii)]; $(-3, 7)$ is $(-,+)$ in Quadrant II [B-(iv)]; $(-2, -6)$ is $(-,-)$ in Quadrant III [C-(i)]; and $(0, 9)$ has $x=0, y>0$ on the positive $y$-axis [D-(iii)].",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-hf-439-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "**Case Study:** A triangular park $ABC$ has sides $120\\text{ m}$, $80\\text{ m}$, and $50\\text{ m}$. A gardener plans to fence its entire boundary while leaving a $3\\text{ m}$ wide gap for a gate on one side. What total length of fencing wire is needed, and what is the semi-perimeter $s$ used in Heron's formula for the park's area?",
+    "options": [
+      "$247\\text{ m}$ fencing and $s = 125\\text{ m}$",
+      "$250\\text{ m}$ fencing and $s = 125\\text{ m}$",
+      "$247\\text{ m}$ fencing and $s = 250\\text{ m}$",
+      "$244\\text{ m}$ fencing and $s = 122\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Perimeter $= 120 + 80 + 50$; subtract $3\\text{ m}$ for the gate, and take half the perimeter for $s$.",
+    "explanation": "The perimeter of $\\triangle ABC$ is $120 + 80 + 50 = 250\\text{ m}$. Leaving $3\\text{ m}$ for the gate requires $250 - 3 = 247\\text{ m}$ of fencing. The semi-perimeter for Heron's formula is $s = \\frac{250}{2} = 125\\text{ m}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-le2v-439-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** The ordered pair $(2, 1)$ is a solution of the linear equation $3x + 2y = 8$.\n**Reason (R):** Substituting $x = 2$ and $y = 1$ into the left-hand side of $3x + 2y = 8$ yields $8$, which equals the right-hand side.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $3(2) + 2(1)$.",
+    "explanation": "Substituting $x = 2, y = 1$ gives $3(2) + 2(1) = 6 + 2 = 8 = \\text{RHS}$, verifying $(2, 1)$ is a solution. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-la-439-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Case Study:** Two straight roads $AB$ and $CD$ intersect at a junction $O$. If $\\angle AOC = 42^\\circ$, what are the measures of its vertically opposite angle $\\angle BOD$ and its adjacent linear-pair angle $\\angle AOD$?",
+    "options": [
+      "$\\angle BOD = 42^\\circ$ and $\\angle AOD = 138^\\circ$",
+      "$\\angle BOD = 138^\\circ$ and $\\angle AOD = 42^\\circ$",
+      "$\\angle BOD = 48^\\circ$ and $\\angle AOD = 132^\\circ$",
+      "$\\angle BOD = 42^\\circ$ and $\\angle AOD = 48^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Vertically opposite angles are equal; linear pair angles sum to $180^\\circ$.",
+    "explanation": "Since vertically opposite angles are equal, $\\angle BOD = \\angle AOC = 42^\\circ$. Since $\\angle AOC$ and $\\angle AOD$ form a linear pair on line $CD$, $\\angle AOD = 180^\\circ - 42^\\circ = 138^\\circ$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-nps-439-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (Number Sequence) with Column II ($n$-th Term / Generating Rule for $n \\ge 1$):\n**Column I**\nA. $1, 4, 9, 16, 25, \\dots$\nB. $1, 8, 27, 64, 125, \\dots$\nC. $1, 1, 2, 3, 5, 8, 13, \\dots$\nD. $2, 4, 8, 16, 32, \\dots$\n\n**Column II**\n(i) Fibonacci sequence ($F_n = F_{n-1} + F_{n-2}$)\n(ii) $n^2$ (Square numbers)\n(iii) $2^n$ (Powers of $2$)\n(iv) $n^3$ (Cube numbers)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish $n^2$, $n^3$, $2^n$, and the recursive Fibonacci pattern.",
+    "explanation": "$1, 4, 9, 16, 25$ are squares $n^2$ [A-(ii)]; $1, 8, 27, 64, 125$ are cubes $n^3$ [B-(iv)]; $1, 1, 2, 3, 5, 8, 13$ is the Fibonacci sequence [C-(i)]; and $2, 4, 8, 16, 32$ are powers of $2$, $2^n$ [D-(iii)].",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-ns-439-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "**Case Study:** Express the non-terminating recurring decimal $0.\\overline{27} = 0.272727\\dots$ in the simplified rational form $\\dfrac{p}{q}$, where $p$ and $q$ are coprime integers ($q \\neq 0$).",
+    "options": [
+      "$\\dfrac{3}{11}$",
+      "$\\dfrac{27}{100}$",
+      "$\\dfrac{3}{10}$",
+      "$\\dfrac{7}{25}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let $x = 0.2727\\dots$, multiply by $100$ to get $100x = 27.2727\\dots$, and subtract.",
+    "explanation": "Let $x = 0.2727\\dots$; then $100x = 27.2727\\dots$. Subtracting gives $99x = 27 \\implies x = \\frac{27}{99} = \\frac{3}{11}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-pgr-439-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** The sum of all interior angles of a convex hexagon ($n = 6$) is $720^\\circ$.\n**Reason (R):** Any convex $n$-sided polygon can be divided from a single vertex into $(n - 2)$ non-overlapping triangles, each having an angle sum of $180^\\circ$, giving total interior angle sum $(n - 2) \\times 180^\\circ$.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $(6 - 2) \\times 180^\\circ$.",
+    "explanation": "Triangulating a convex $n$-gon yields $(n - 2)$ triangles, so the interior angle sum is $(n - 2) \\times 180^\\circ$. For $n = 6$, $(6 - 2) \\times 180^\\circ = 720^\\circ$. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-poly-439-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\n**Statement I:** The degree of the polynomial $p(x) = 4x^3 - 7x^2 + 5x - 9$ is $3$, and the coefficient of $x^2$ is $-7$.\n**Statement II:** Every non-zero constant polynomial (such as $q(x) = 5$) has degree $1$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Write $q(x) = 5$ as $5x^0$ to check its degree.",
+    "explanation": "In $p(x) = 4x^3 - 7x^2 + 5x - 9$, the highest power of $x$ is $3$ and the coefficient of $x^2$ is $-7$ (Statement I is true). Any non-zero constant $c = c x^0$ has degree **$0$**, not $1$ (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-quad-439-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** Every square is a rhombus, but every rhombus is not necessarily a square.\n**Reason (R):** Both a square and a rhombus have all four sides equal in length, but a square additionally requires all four interior angles to be $90^\\circ$, which a general rhombus need not satisfy.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the defining side and angle properties of a square vs a rhombus.",
+    "explanation": "A rhombus is a parallelogram with four equal sides; a square is a rhombus with four $90^\\circ$ angles. Hence every square is a rhombus, though a slanted rhombus is not a square. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-stat-439-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Case Study:** The marks (out of $50$) scored by $8$ students in a mathematics quiz are $32, 41, 28, 45, 36, 41, 29, 41$. What are the **range** and the **mode** of these scores?",
+    "options": [
+      "Range $17$ and Mode $41$",
+      "Range $13$ and Mode $41$",
+      "Range $17$ and Mode $36.6$",
+      "Range $45$ and Mode $28$"
+    ],
+    "correctIndex": 0,
+    "hint": "Range $= \\text{Max} - \\text{Min}$, and Mode is the most frequently occurring observation.",
+    "explanation": "Maximum score $= 45$ and minimum score $= 28$, so Range $= 45 - 28 = 17$. The score $41$ appears $3$ times (more than any other value), so Mode $= 41$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-sav-439-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** A right circular cone of base radius $7\\text{ cm}$ and slant height $25\\text{ cm}$ has a vertical height of $24\\text{ cm}$ and a curved surface area of $550\\text{ cm}^2$ (taking $\\pi = \\dfrac{22}{7}$).\n**Reason (R):** For a right circular cone, slant height satisfies $l^2 = r^2 + h^2$ and curved surface area is $\\pi r l$.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $7^2 + 24^2 = 25^2$ and $\\frac{22}{7} \\times 7 \\times 25$.",
+    "explanation": "From $l^2 = r^2 + h^2$, $h = \\sqrt{25^2 - 7^2} = \\sqrt{625 - 49} = \\sqrt{576} = 24\\text{ cm}$. Curved surface area $= \\pi r l = \\frac{22}{7} \\times 7 \\times 25 = 550\\text{ cm}^2$. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-tri-439-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match Column I (Triangle Congruence Criterion) with Column II (Required Equal Parts):\n**Column I**\nA. SAS criterion\nB. ASA criterion\nC. SSS criterion\nD. RHS criterion\n\n**Column II**\n(i) All three sides of one triangle equal the three sides of the other\n(ii) Two sides and the included angle of one triangle equal those of the other\n(iii) Right angle, hypotenuse, and one side of two right triangles are equal\n(iv) Two angles and the included side of one triangle equal those of the other",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Notice the middle letter in SAS (included Angle) and ASA (included Side).",
+    "explanation": "SAS requires two sides and the included angle [A-(ii)]; ASA requires two angles and the included side [B-(iv)]; SSS requires three pairs of equal sides [C-(i)]; and RHS requires right angle, hypotenuse, and one leg [D-(iii)].",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-hin-ap-439-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Hindi (Sparsh / Ganga)",
+    "chapter": "अपठित गद्यांश एवं पद्यांश",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "स्तंभ I (अपठित बोध कौशल) को स्तंभ II (सटीक अर्थ / उद्देश्य) से सुमेलित कीजिए:\n**स्तंभ I**\nA. केंद्रीय भाव / शीर्षक\nB. संदर्भानुसार शब्दार्थ\nC. सार-लेखन\nD. तार्किक निष्कर्ष\n\n**स्तंभ II**\n(i) गद्यांश के मुख्य बिंदुओं को संक्षेप में अपनी भाषा में प्रस्तुत करना\n(ii) संपूर्ण अनुच्छेद का मूल विचार जो संक्षिप्त एवं सार्थक हो\n(iii) अनुच्छेद में दिए गए तथ्यों से स्वाभाविक रूप से निकलने वाला परिणाम\n(iv) गद्यांश के प्रसंग के अनुसार किसी कठिन शब्द का अर्थ समझना",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "शीर्षक मूल विचार को, सार संक्षिप्त लेखन को और संदर्भ शब्द के प्रसंगगत अर्थ को दर्शाता है।",
+    "explanation": "केंद्रीय भाव संपूर्ण अनुच्छेद का संक्षिप्त मूल विचार है [A-(ii)]; संदर्भानुसार शब्दार्थ प्रसंग से अर्थ ग्रहण करना है [B-(iv)]; सार-लेखन मुख्य बिंदुओं की संक्षिप्त प्रस्तुति है [C-(i)]; और तार्किक निष्कर्ष दिए गए तथ्यों का परिणाम है [D-(iii)]।",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

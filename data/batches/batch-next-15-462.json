@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse9-exp-tis-462-01",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): Aquatic plants such as water hyacinth (*Eichhornia*) float on water because their parenchyma tissue contains large air cavities.\nReason (R): This specialized parenchyma tissue, called aerenchyma, provides buoyancy to aquatic plants, whereas chlorenchyma contains chlorophyll to perform photosynthesis.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the two functional modifications of simple permanent parenchyma: aerenchyma and chlorenchyma.",
+    "explanation": "In aquatic plants, large air cavities within parenchyma (aerenchyma) trap air and provide buoyancy for floating. Chlorenchyma is chloroplast-rich parenchyma for photosynthesis. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-we-462-02",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Work and Energy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements:\nStatement I: If the speed of a moving body is tripled while its mass remains constant, its kinetic energy becomes $9$ times its initial kinetic energy.\nStatement II: Kinetic energy is $K = \\frac{1}{2}mv^2$, so at constant mass $K \\propto v^2$, meaning tripling $v$ multiplies $K$ by $3^2 = 9$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $v' = 3v$ into $K' = \\frac{1}{2}m(v')^2$.",
+    "explanation": "Since $K = \\frac{1}{2}mv^2$, replacing $v$ with $3v$ gives $K' = \\frac{1}{2}m(3v)^2 = 9\\left(\\frac{1}{2}mv^2\\right) = 9K$. Both statements are true.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-cir-462-03",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Circles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements:\nStatement I: In a cyclic quadrilateral $ABCD$, if $\\angle A = 75^\\circ$ and $\\angle B = 110^\\circ$, then $\\angle C = 105^\\circ$ and $\\angle D = 70^\\circ$.\nStatement II: The sum of either pair of opposite angles of a cyclic quadrilateral is $180^\\circ$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\angle A + \\angle C = 180^\\circ$ and $\\angle B + \\angle D = 180^\\circ$.",
+    "explanation": "In a cyclic quadrilateral, opposite angles are supplementary: $\\angle C = 180^\\circ - 75^\\circ = 105^\\circ$ and $\\angle D = 180^\\circ - 110^\\circ = 70^\\circ$. Both statements are true.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-cg-462-04",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): The point $P(-4, 7)$ lies in Quadrant II of the Cartesian plane, and its perpendicular distance from the $x$-axis is $7$ units.\nReason (R): Points with negative abscissa ($x < 0$) and positive ordinate ($y > 0$) lie in Quadrant II, and the perpendicular distance of $(x, y)$ from the $x$-axis is $|y|$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the sign convention $(-, +)$ for Quadrant II and recall that distance from the $x$-axis is given by the $y$-coordinate.",
+    "explanation": "Since $x = -4 < 0$ and $y = 7 > 0$, $P(-4, 7)$ lies in Quadrant II, and its perpendicular distance from the $x$-axis is $|7| = 7$ units. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-hf-462-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Heron's Formula",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement I: A triangle with sides $13\\text{ cm}$, $14\\text{ cm}$, and $15\\text{ cm}$ has an area of $84\\text{ cm}^2$, and the altitude corresponding to the $14\\text{ cm}$ side is $12\\text{ cm}$.\nStatement II: With semi-perimeter $s = \\frac{13 + 14 + 15}{2} = 21\\text{ cm}$, Heron's formula gives $\\text{Area} = \\sqrt{21 \\times 8 \\times 7 \\times 6} = 84\\text{ cm}^2$, and $\\frac{1}{2}(14)h = 84 \\implies h = 12\\text{ cm}$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Factor $21 \\times 8 \\times 7 \\times 6 = 7^2 \\times 3^2 \\times 4^2$.",
+    "explanation": "For sides $13, 14, 15$, $s = 21\\text{ cm}$, so $\\text{Area} = \\sqrt{21(8)(7)(6)} = 7 \\times 3 \\times 4 = 84\\text{ cm}^2$. Setting $\\frac{1}{2}(14)h = 84$ gives altitude $h = 12\\text{ cm}$. Both statements are true.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-letv-462-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Linear Equations in Two Variables",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case Study: A city taxi charges ₹$20$ for the first kilometre and ₹$12$ per kilometre for the subsequent distance. Taking total distance covered as $x\\text{ km}$ ($x \\ge 1$) and total fare as ₹$y$, what are the linear equation relating $x$ and $y$ and the fare for a $9\\text{ km}$ trip?",
+    "options": [
+      "$12x - y + 8 = 0$ and ₹$116$",
+      "$12x - y + 20 = 0$ and ₹$128$",
+      "$20x - y + 12 = 0$ and ₹$192$",
+      "$12x + y - 8 = 0$ and ₹$100$"
+    ],
+    "correctIndex": 0,
+    "hint": "Model $y = 20 + 12(x - 1)$ and substitute $x = 9$.",
+    "explanation": "The fare for the first kilometre is ₹$20$ and for the remaining $(x - 1)\\text{ km}$ is $12(x - 1)$, giving $y = 20 + 12(x - 1) = 12x + 8$, or $12x - y + 8 = 0$. For $x = 9$, $y = 12(9) + 8 = ₹116$.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-la-462-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Lines and Angles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: If a transversal intersects two parallel lines such that a pair of interior angles on the same side of the transversal are in the ratio $2 : 3$, then the two angles measure $72^\\circ$ and $108^\\circ$.\nStatement II: When two parallel lines are cut by a transversal, each pair of consecutive interior angles is supplementary (sum equals $180^\\circ$).",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $2k + 3k = 180^\\circ$.",
+    "explanation": "Since co-interior angles are supplementary, $2k + 3k = 180^\\circ \\implies 5k = 180^\\circ \\implies k = 36^\\circ$, giving $2k = 72^\\circ$ and $3k = 108^\\circ$. Both statements are true.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-nps-462-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Patterns & Sequences",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements:\nStatement I: The sum of the first $15$ odd natural numbers ($1 + 3 + 5 + \\cdots + 29$) is $225$.\nStatement II: The sum of the first $n$ consecutive odd natural numbers starting from $1$ is always equal to $n^2$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $n^2$ for $n = 15$.",
+    "explanation": "Using the identity $1 + 3 + 5 + \\cdots + (2n - 1) = n^2$ with $n = 15$ gives $15^2 = 225$. Both Statement I and Statement II are true.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-ns-462-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Number Systems",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match each real number or expression in List I with its simplified value or classification in List II:\nList I:\n(A) $0.\\overline{3}$ in $\\frac{p}{q}$ form\n(B) $\\frac{1}{\\sqrt{5} - \\sqrt{3}}$ after rationalising the denominator\n(C) $(64)^{2/3}$\n(D) $\\sqrt{2} + \\sqrt{3}$\n\nList II:\n(I) $\\frac{\\sqrt{5} + \\sqrt{3}}{2}$\n(II) $16$\n(III) $\\frac{1}{3}$\n(IV) Irrational number",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply numerator and denominator of (B) by $\\sqrt{5} + \\sqrt{3}$, and write $64 = 4^3$ in (C).",
+    "explanation": "$0.\\overline{3} = \\frac{3}{9} = \\frac{1}{3}$ (III); $\\frac{1}{\\sqrt{5}-\\sqrt{3}} \\cdot \\frac{\\sqrt{5}+\\sqrt{3}}{\\sqrt{5}+\\sqrt{3}} = \\frac{\\sqrt{5}+\\sqrt{3}}{2}$ (I); $(4^3)^{2/3} = 4^2 = 16$ (II); and $\\sqrt{2} + \\sqrt{3}$ is irrational (IV).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-pgr-462-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polygons & Geometric Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: An architect designs a courtyard in the shape of a regular polygon in which each interior angle measures $150^\\circ$. How many sides does this polygon have, and what is the sum of all its exterior angles?",
+    "options": [
+      "$12$ sides and $360^\\circ$",
+      "$10$ sides and $360^\\circ$",
+      "$12$ sides and $1800^\\circ$",
+      "$15$ sides and $360^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find each exterior angle via $180^\\circ - 150^\\circ = 30^\\circ$, then divide $360^\\circ$ by $30^\\circ$.",
+    "explanation": "Each exterior angle is $180^\\circ - 150^\\circ = 30^\\circ$. Since the sum of exterior angles of any convex polygon is $360^\\circ$, the number of sides is $\\frac{360^\\circ}{30^\\circ} = 12$.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-poly-462-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Polynomials",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match each polynomial expression or identity evaluation in List I with its result in List II:\nList I:\n(A) Factorisation of $8x^3 + 27y^3$\n(B) Factorisation of $x^2 - 9y^2$\n(C) Remainder when $x^3 - 3x^2 + 4x - 5$ is divided by $(x - 2)$\n(D) Value of $103 \\times 97$ using $(a + b)(a - b)$\n\nList II:\n(I) $(x - 3y)(x + 3y)$\n(II) $9991$\n(III) $(2x + 3y)(4x^2 - 6xy + 9y^2)$\n(IV) $-1$",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $a^3 + b^3 = (a + b)(a^2 - ab + b^2)$, the Remainder Theorem $p(2)$, and $100^2 - 3^2$.",
+    "explanation": "$8x^3 + 27y^3 = (2x + 3y)(4x^2 - 6xy + 9y^2)$ (III); $x^2 - 9y^2 = (x - 3y)(x + 3y)$ (I); $p(2) = 8 - 12 + 8 - 5 = -1$ (IV); and $(100 + 3)(100 - 3) = 10000 - 9 = 9991$ (II).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-quad-462-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Quadrilaterals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case Study: In $\\triangle ABC$ with sides $AB = 10\\text{ cm}$, $BC = 12\\text{ cm}$, and $CA = 14\\text{ cm}$, the midpoints of $BC$, $CA$, and $AB$ are $D$, $E$, and $F$, respectively. What are the perimeter of $\\triangle DEF$ and the geometric classification of quadrilateral $AFDE$?",
+    "options": [
+      "$18\\text{ cm}$ and a parallelogram",
+      "$36\\text{ cm}$ and a parallelogram",
+      "$18\\text{ cm}$ and a trapezium",
+      "$12\\text{ cm}$ and a rhombus"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the Midpoint Theorem to each side of $\\triangle DEF$.",
+    "explanation": "By the Midpoint Theorem, $DE = \\frac{1}{2}AB = 5\\text{ cm}$, $EF = \\frac{1}{2}BC = 6\\text{ cm}$, and $FD = \\frac{1}{2}CA = 7\\text{ cm}$, so the perimeter of $\\triangle DEF$ is $5 + 6 + 7 = 18\\text{ cm}$. Since $DE \\parallel AF$ and $FD \\parallel AE$, $AFDE$ is a parallelogram.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-stat-462-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): When drawing a histogram for grouped data with unequal class widths, the heights of the bars must be adjusted proportional to $\\frac{\\text{frequency}}{\\text{class width}} \\times \\text{minimum class width}$ rather than plotting raw frequencies.\nReason (R): In a histogram, it is the area of each rectangle—not merely its height—that represents the class frequency, so unadjusted heights on wider intervals would visually exaggerate their frequencies.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why area proportionality requires frequency density adjustment when class widths vary.",
+    "explanation": "Because rectangle area ($\\text{width} \\times \\text{height}$) represents frequency in a histogram, unequal class widths require scaling the height inversely with class width. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-sav-462-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each 3D solid in List I with its standard formula in List II (radius $r$, vertical height $h$, slant height $l$):\nList I:\n(A) Curved surface area of a right circular cone\n(B) Total surface area of a solid hemisphere\n(C) Volume of a right circular cone\n(D) Volume of a sphere\n\nList II:\n(I) $\\frac{1}{3}\\pi r^2 h$\n(II) $3\\pi r^2$\n(III) $\\pi r l$\n(IV) $\\frac{4}{3}\\pi r^3$",
+    "options": [
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(II), (C)-(IV), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember to include the flat circular base ($\\pi r^2$) in the total surface area of a solid hemisphere ($2\\pi r^2 + \\pi r^2$).",
+    "explanation": "Cone CSA $= \\pi r l$ (III); solid hemisphere TSA $= 2\\pi r^2 + \\pi r^2 = 3\\pi r^2$ (II); cone volume $= \\frac{1}{3}\\pi r^2 h$ (I); and sphere volume $= \\frac{4}{3}\\pi r^3$ (IV).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-gm-tri-462-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Ganita Manjari",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements:\nStatement I: In an isosceles triangle $ABC$ with $AB = AC$, if the vertex angle $\\angle A = 50^\\circ$, then $\\angle B = \\angle C = 65^\\circ$.\nStatement II: Angles opposite to equal sides of a triangle are equal, and the sum of the interior angles of a triangle is $180^\\circ$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $\\angle B = \\angle C = x$ and solve $50^\\circ + 2x = 180^\\circ$.",
+    "explanation": "Since $AB = AC$, $\\angle B = \\angle C$. By the angle sum property, $50^\\circ + 2\\angle B = 180^\\circ \\implies \\angle B = \\angle C = 65^\\circ$. Both statements are true.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  }
+]

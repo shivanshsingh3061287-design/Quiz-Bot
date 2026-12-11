@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-math-stat-429-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\n**Statement I:** For a moderately skewed frequency distribution, the empirical relationship among the three measures of central tendency is $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$.\n**Statement II:** For grouped data, the modal class is always the class interval having the lowest frequency.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the definition of the modal class in a grouped frequency distribution.",
+    "explanation": "The empirical formula $3\\,\\text{Median} = \\text{Mode} + 2\\,\\text{Mean}$ connects mean, median, and mode (Statement I is true). The modal class of grouped data is the class interval with the **maximum** (highest) frequency, not the lowest (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sav-429-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** If a solid right circular cone and a solid right circular cylinder have the same base radius $r$ and the same height $h$, the ratio of the volume of the cone to that of the cylinder is $1 : 3$.\n**Statement II:** When a solid sphere of radius $r$ is cut into two equal solid hemispheres, the sum of the total surface areas of the two hemispheres equals $4\\pi r^2$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Each solid hemisphere has a curved surface ($2\\pi r^2$) plus a flat circular base ($\\pi r^2$).",
+    "explanation": "Volume ratio $= \\frac{\\frac{1}{3}\\pi r^2 h}{\\pi r^2 h} = 1 : 3$ (Statement I is true). Cutting a sphere into two solid hemispheres exposes two new circular faces of area $\\pi r^2$ each, so each hemisphere has TSA $= 3\\pi r^2$ and both together have $6\\pi r^2$, not $4\\pi r^2$ (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-tri-429-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "**Case Study:** In $\\triangle ABC$, a line segment $DE$ is drawn parallel to $BC$ intersecting $AB$ at $D$ and $AC$ at $E$. If $AD = 4\\text{ cm}$, $DB = 6\\text{ cm}$, and $BC = 15\\text{ cm}$, what is the length of $DE$ and what is the ratio $\\text{Area}(\\triangle ADE) : \\text{Area}(\\triangle ABC)$?",
+    "options": [
+      "$DE = 6\\text{ cm}$ and ratio $4 : 25$",
+      "$DE = 10\\text{ cm}$ and ratio $2 : 5$",
+      "$DE = 6\\text{ cm}$ and ratio $2 : 5$",
+      "$DE = 9\\text{ cm}$ and ratio $9 : 25$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\triangle ADE \\sim \\triangle ABC$ with $AB = AD + DB = 10\\text{ cm}$, and recall that the ratio of areas of similar triangles equals the square of the ratio of corresponding sides.",
+    "explanation": "Since $DE \\parallel BC$, $\\triangle ADE \\sim \\triangle ABC$ (AA similarity), and $AB = 4 + 6 = 10\\text{ cm}$. Thus $\\frac{DE}{15} = \\frac{AD}{AB} = \\frac{4}{10} \\implies DE = 6\\text{ cm}$. The area ratio is $\\left(\\frac{AD}{AB}\\right)^2 = \\left(\\frac{2}{5}\\right)^2 = \\frac{4}{25}$, i.e., $4 : 25$.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-cre-429-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** In the reaction $\\text{MnO}_2 + 4\\text{HCl} \\to \\text{MnCl}_2 + 2\\text{H}_2\\text{O} + \\text{Cl}_2$, $\\text{MnO}_2$ is reduced to $\\text{MnCl}_2$ while $\\text{HCl}$ is oxidized to $\\text{Cl}_2$.\n**Statement II:** Thermal decomposition of ferrous sulphate crystals ($\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$) is an exothermic combination reaction producing $\\text{Fe}_2\\text{O}_3$, $\\text{SO}_2$, and $\\text{SO}_3$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether heating $\\text{FeSO}_4$ is a decomposition reaction (absorbing heat) or a combination reaction.",
+    "explanation": "In $\\text{MnO}_2 + 4\\text{HCl} \\to \\text{MnCl}_2 + 2\\text{H}_2\\text{O} + \\text{Cl}_2$, $\\text{Mn}$ goes from $+4$ to $+2$ (reduced) and $\\text{Cl}$ goes from $-1$ to $0$ (oxidized) (Statement I is true). Heating $\\text{FeSO}_4$ absorbs heat to break a single compound into $\\text{Fe}_2\\text{O}_3, \\text{SO}_2,$ and $\\text{SO}_3$, making it an **endothermic decomposition** reaction, not an exothermic combination reaction (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-lrr-429-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A $2\\text{ cm}$ tall object is placed $30\\text{ cm}$ in front of a concave mirror of focal length $15\\text{ cm}$ ($u = -30\\text{ cm}$, $f = -15\\text{ cm}$). Using the mirror formula, find the image position $v$ and the image height $h_i$.",
+    "options": [
+      "$v = -30\\text{ cm}$ and $h_i = -2\\text{ cm}$",
+      "$v = +30\\text{ cm}$ and $h_i = +2\\text{ cm}$",
+      "$v = -10\\text{ cm}$ and $h_i = -0.67\\text{ cm}$",
+      "$v = -30\\text{ cm}$ and $h_i = +2\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$ and $m = \\frac{h_i}{h_o} = -\\frac{v}{u}$.",
+    "explanation": "From $\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = \\frac{1}{-15} - \\frac{1}{-30} = -\\frac{1}{30}$, we get $v = -30\\text{ cm}$ (object is at $C = 2f$). Magnification $m = -\\frac{-30}{-30} = -1$, so $h_i = (-1)(2\\text{ cm}) = -2\\text{ cm}$ (real, inverted, same size).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ds-429-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Looking at India's sectoral GDP vs employment distribution data, although the Tertiary (Service) sector contributes the largest share to India's GDP, which sector continues to employ the largest share of India's workforce (often marked by disguised unemployment)?",
+    "options": [
+      "Primary sector",
+      "Secondary sector",
+      "Tertiary sector",
+      "Quaternary IT sector"
+    ],
+    "correctIndex": 0,
+    "hint": "Over $40\\%$ of India's workforce remains engaged in agriculture and allied activities.",
+    "explanation": "Even though the Tertiary sector has become the largest contributor to India's GDP, a disproportionate share of the workforce is still employed in the **Primary sector** (agriculture and allied activities), leading to disguised unemployment (underemployment).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-fwr-429-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Reserved Forests and Protected Forests together constitute India's *Permanent Forest Estates*, maintained for timber production and protective conservation.\n**Statement II:** Project Tiger (1973) was restricted solely to Kaziranga National Park and prohibits local community initiatives such as Joint Forest Management (JFM).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the nationwide scope of Project Tiger and community participation under JFM (started formally in Odisha, 1988).",
+    "explanation": "Reserved and Protected Forests are jointly termed Permanent Forest Estates (Statement I is true). Project Tiger (1973) spans tiger reserves across India (Corbett, Sundarbans, Bandhavgarh, Sariska, Manas, Periyar, etc.), and Joint Forest Management (JFM) actively partners with local village communities to protect and restore degraded forests (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-grc-429-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** India is a secular state with no official state religion; the Constitution guarantees freedom to profess, practice, and propagate any religion and prohibits discrimination on grounds of religion.\n**Statement II:** The Equal Remuneration Act, 1976 legally permits employers to pay women workers $20\\%$ less than men for identical work.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Consider the very name and purpose of the Equal Remuneration Act, 1976.",
+    "explanation": "Constitutional secularism ensures religious freedom and non-discrimination (Statement I is true). The Equal Remuneration Act, 1976 explicitly mandates **equal wages for equal work** for both men and women (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-gie-429-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In a global garment supply chain, an Indian manufacturer produces $1{,}000$ shirts at a cost of ₹$300$ per shirt and sells them to a foreign MNC at ₹$400$ per shirt. The MNC incurs ₹$200$ per shirt on shipping and marketing, and retails each shirt abroad for ₹$2{,}000$. What is the Indian manufacturer's total profit, and what percentage of the ₹$2{,}000$ retail price does the MNC retain as net profit per shirt?",
+    "options": [
+      "₹$1{,}00{,}000$ and $70\\%$",
+      "₹$4{,}00{,}000$ and $70\\%$",
+      "₹$1{,}00{,}000$ and $80\\%$",
+      "₹$3{,}00{,}000$ and $60\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Indian profit $= 1000 \\times (400 - 300)$; MNC net profit per shirt $= 2000 - (400 + 200)$.",
+    "explanation": "Indian manufacturer's total profit $= 1{,}000 \\times (400 - 300) = ₹\\,1{,}00{,}000$. The MNC's total cost per shirt is $400 + 200 = ₹\\,600$, leaving net profit $= 2{,}000 - 600 = ₹\\,1{,}400$, which is $\\frac{1{,}400}{2{,}000} \\times 100\\% = 70\\%$ of the retail price.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mi-429-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** The Chotanagpur plateau region has the highest concentration of iron and steel industries in India due to low-cost iron ore, proximity to high-grade raw materials, cheap labour, and a large domestic market.\n**Statement II:** The Information Technology (IT) and Electronics industry is a heavy mineral-based industry that must always be located beside coal mines.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall why Bengaluru, Hyderabad, Pune, and Noida—rather than coal belts—are major IT/Electronics hubs.",
+    "explanation": "Chotanagpur plateau's raw-material proximity and labour make it India's iron-and-steel hub (Statement I is true). IT and Electronics are footloose, knowledge-based light industries dependent on skilled human capital and telecom infrastructure rather than coal mines (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mer-429-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (Indian Mineral / Energy Site) with Column II (Resource / Distinction):\n**Column I**\nA. Kudremukh (Karnataka)\nB. Khetri (Rajasthan)\nC. Panchpatmali / Koraput (Odisha)\nD. Mumbai High\n\n**Column II**\n(i) Major bauxite deposits\n(ii) High-grade iron ore deposits ($100\\%$ export unit)\n(iii) Largest offshore petroleum & natural gas field\n(iv) Famous copper mines",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Odisha is India's largest bauxite producer; Khetri is famous for copper.",
+    "explanation": "Kudremukh (Western Ghats, Karnataka) is famous for iron ore [A-(ii)]; Khetri (Rajasthan) for copper [B-(iv)]; Panchpatmali in Koraput (Odisha) for bauxite [C-(i)]; and Mumbai High for offshore petroleum [D-(iii)].",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mc-429-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In India's credit system, why does the Reserve Bank of India (RBI) supervise formal-sector lenders (commercial banks and cooperatives) while informal moneylenders remain outside its supervision?",
+    "options": [
+      "RBI monitors banks to ensure they maintain minimum cash reserves and lend to small cultivators and small borrowers—not just big businesses—at fair interest rates, whereas informal lenders are unregulated",
+      "Because commercial banks are forbidden from charging any interest on loans, whereas moneylenders are regulated by the Ministry of Finance",
+      "To stop rural households from depositing savings in commercial banks",
+      "Because cooperative societies never accept collateral or documentation"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the two supervisory roles of the RBI over formal credit institutions.",
+    "explanation": "The RBI monitors banks to verify they maintain minimum cash balances and extend affordable credit to small farmers, small-scale industries, and small borrowers—not only profit-making large firms. Informal lenders have no such regulatory oversight and often charge very high interest rates.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ne-429-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** Formed in 1834 at Prussia's initiative, the *Zollverein* customs union abolished tariff barriers and reduced the number of German currencies from over thirty to two, strengthening economic nationalism.\n**Statement II:** At the Congress of Vienna (1815), hosted by Austrian Chancellor Duke Metternich, the European powers dismantled all conservative monarchies and introduced universal adult suffrage.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the conservative objective of the Treaty of Vienna (1815).",
+    "explanation": "The *Zollverein* unified German states economically by removing internal tariffs and standardizing currencies (Statement I is true). The Congress of Vienna (1815) sought to **restore conservative monarchies** overthrown by Napoleon (such as the Bourbon dynasty in France) and create a conservative order, not universal suffrage (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ni-429-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in India",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** Mahatma Gandhi called off the Non-Cooperation Movement in February 1922 following the violent Chauri Chaura incident in Gorakhpur.\n**Statement II:** Under the Poona Pact (September 1932) between Mahatma Gandhi and Dr. B.R. Ambedkar, completely separate electorates were created for the Depressed Classes.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Did the Poona Pact grant *separate electorates* or *reserved seats* within the general electorate?",
+    "explanation": "Gandhiji halted the Non-Cooperation Movement after Chauri Chaura because he felt satyagrahis needed proper training in non-violence (Statement I is true). Under the Poona Pact (1932), Dr. Ambedkar accepted **reserved seats** for the Depressed Classes in provincial and central legislative councils, voted in by the **general electorate**—giving up separate electorates (Statement II is false).",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-od-429-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Outcomes of Democracy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "When comparing democratic and non-democratic governments on a governance evaluation matrix, why is a democratic government considered a **legitimate** government even though its decision-making may take longer?",
+    "options": [
+      "Because it is the people's own government, chosen through regular, free, and fair elections with transparent and accountable procedures",
+      "Because democracies always achieve higher economic growth rates than every non-democratic regime",
+      "Because elected representatives cannot be removed by voters",
+      "Because democracies eliminate poverty and economic inequality overnight"
+    ],
+    "correctIndex": 0,
+    "hint": "Focus on popular consent, elections, and procedural accountability.",
+    "explanation": "A democratic government may be slow or less efficient at times, but it is **legitimate** because it is the people's own government, formed through free and fair elections and bound by transparent, accountable procedures.",
+    "source": "CBSE Class 10 Pattern (Original PYQ-Pattern)"
+  }
+]

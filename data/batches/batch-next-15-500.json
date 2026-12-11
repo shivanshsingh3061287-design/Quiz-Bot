@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-bio-cccd-500-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Cell Cycle & Cell Division",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A diploid plant root-tip cell has $2n = 14$ chromosomes and DNA content $2C = 16\\text{ pg}$ in $G_1$ phase. Suppose $1$ such somatic cell undergoes $3$ successive mitotic divisions, and $1$ diploid meiocyte ($2n = 14$, $2C = 16\\text{ pg}$) undergoes complete meiosis (Meiosis I and Meiosis II). What are the total number of mitotic daughter cells formed, and the chromosome number and DNA content in each haploid cell after Meiosis II?",
+    "options": [
+      "$8$ mitotic daughter cells; $7$ chromosomes and $8\\text{ pg}$ DNA per meiotic daughter cell",
+      "$6$ mitotic daughter cells; $7$ chromosomes and $16\\text{ pg}$ DNA per meiotic daughter cell",
+      "$8$ mitotic daughter cells; $14$ chromosomes and $8\\text{ pg}$ DNA per meiotic daughter cell",
+      "$16$ mitotic daughter cells; $7$ chromosomes and $4\\text{ pg}$ DNA per meiotic daughter cell"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $2^n$ for $n = 3$ mitotic divisions; in meiosis, DNA replicates once ($2C \\to 4C$) before two divisions ($4C \\to 2C \\to 1C$).",
+    "explanation": "Three successive mitotic divisions of $1$ cell yield $2^3 = 8$ daughter cells. In meiosis, $2C = 16\\text{ pg}$ replicates to $4C = 32\\text{ pg}$ in S phase; Meiosis I halves chromosomes ($14 \\to 7$) and DNA ($32 \\to 16\\text{ pg}$); and Meiosis II separates sister chromatids, leaving $n = 7$ chromosomes and $1C = 8\\text{ pg}$ DNA in each of the $4$ haploid cells.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-cul-500-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A cell biologist studies three eukaryotic organelles:\n- Organelle X: Bounded by a single membrane (tonoplast), occupies up to $90\\%$ of the volume of a mature plant cell, and stores water, sap, and excretory products.\n- Organelle Y: Contains hydrolytic enzymes (lipases, proteases, carbohydrases) active at acidic pH, packaged by the Golgi apparatus.\n- Organelle Z: Double-membrane bound, contains $70\\text{S}$ ribosomes and circular DNA, and is the site of aerobic respiration.\nWhich option correctly identifies X, Y, and Z?",
+    "options": [
+      "X = Vacuole, Y = Lysosome, Z = Mitochondrion",
+      "X = Peroxisome, Y = Golgi apparatus, Z = Chloroplast",
+      "X = Vacuole, Y = Endoplasmic reticulum, Z = Nucleus",
+      "X = Lysosome, Y = Vacuole, Z = Mitochondrion"
+    ],
+    "correctIndex": 0,
+    "hint": "Tonoplast belongs to the plant vacuole, and acid hydrolases belong to lysosomes.",
+    "explanation": "The plant vacuole (X) is bounded by the tonoplast and can occupy up to $90\\%$ of cell volume. Lysosomes (Y) are membrane-bound vesicular structures rich in hydrolytic enzymes active at acidic pH. Mitochondria (Z) are double-membrane organelles with $70\\text{S}$ ribosomes and circular DNA.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-cci-500-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Chemical Coordination and Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding pancreatic hormones:\nStatement I: Insulin (secreted by $\\beta$-cells) is a hypoglycaemic hormone that promotes cellular glucose uptake and glycogenesis, whereas glucagon (secreted by $\\alpha$-cells) is a hyperglycaemic hormone that stimulates glycogenolysis and gluconeogenesis.\nStatement II: Prolonged hyperglycaemia leads to Diabetes mellitus, which is associated with loss of glucose through urine and formation of harmful ketone bodies.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the antagonistic roles of insulin and glucagon in blood glucose homeostasis.",
+    "explanation": "Insulin lowers blood glucose (hypoglycaemic) while glucagon raises it (hyperglycaemic) (Statement I). Chronic hyperglycaemia causes Diabetes mellitus, marked by glucosuria and ketonuria (Statement II). Both statements are correct.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-epe-500-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Excretory Products and their Elimination",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Excretory Structure / Disorder) with List II (Organism / Clinical Feature):\nList I:\nA. Protonephridia (Flame cells)\nB. Malpighian tubules\nC. Antennal (green) glands\nD. Glomerulonephritis\nList II:\n1. Most insects including cockroaches\n2. Inflammation of glomeruli of the kidney\n3. Platyhelminthes (*Planaria*), rotifers, and *Amphioxus*\n4. Crustaceans such as prawns",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Flame cells occur in flatworms, Malpighian tubules in insects, and green glands in crustaceans.",
+    "explanation": "Protonephridia/flame cells are excretory in Platyhelminthes (A-3); Malpighian tubules in insects (B-1); antennal/green glands in crustaceans like prawns (C-4); and glomerulonephritis is inflammation of kidney glomeruli (D-2).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-lm-500-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Locomotion and Movement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In an adult human rib cage, there are $12$ pairs of ribs: $7$ pairs of true ribs, $3$ pairs of vertebrochondral (false) ribs, and $2$ pairs of floating ribs. How many individual rib bones are true ribs (attached directly to the sternum) and how many individual rib bones are floating ribs (not connected ventrally)?",
+    "options": [
+      "$14$ true rib bones and $4$ floating rib bones",
+      "$7$ true rib bones and $2$ floating rib bones",
+      "$10$ true rib bones and $4$ floating rib bones",
+      "$14$ true rib bones and $6$ floating rib bones"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply the number of pairs by $2$ to get individual rib bones.",
+    "explanation": "There are $7$ pairs of true ribs ($7 \\times 2 = 14$ individual bones) attached directly to the sternum via hyaline cartilage, and $2$ pairs of floating ribs ($2 \\times 2 = 4$ individual bones) that are not connected ventrally.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-mfp-500-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A pea flower (*Pisum sativum*, family Fabaceae) has a papilionaceous corolla ($C_{1+2+(2)}$) and diadelphous stamens ($A_{(9)+1}$). How many total petals and how many total stamens are present in $15$ such pea flowers?",
+    "options": [
+      "$75$ petals and $150$ stamens",
+      "$60$ petals and $150$ stamens",
+      "$75$ petals and $135$ stamens",
+      "$45$ petals and $150$ stamens"
+    ],
+    "correctIndex": 0,
+    "hint": "Each flower has $1 + 2 + 2 = 5$ petals and $9 + 1 = 10$ stamens; multiply each by $15$.",
+    "explanation": "Each pea flower contains $1 + 2 + 2 = 5$ petals (standard, wings, keel) and $9 + 1 = 10$ stamens. Across $15$ flowers, there are $15 \\times 5 = 75$ petals and $15 \\times 10 = 150$ stamens.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-ncc-500-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Neural Control and Coordination",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "To maintain the resting membrane potential of an axon, the $\\text{Na}^+/\\text{K}^+$ pump actively transports $3\\text{ Na}^+$ ions outward for every $2\\text{ K}^+$ ions pumped inward per ATP molecule hydrolysed. If the pump hydrolyses $400$ ATP molecules, how many $\\text{Na}^+$ ions are exported, how many $\\text{K}^+$ ions are imported, and what is the net positive charge moved outward?",
+    "options": [
+      "$1200\\text{ Na}^+$ exported, $800\\text{ K}^+$ imported, net $+400e$ outward",
+      "$800\\text{ Na}^+$ exported, $1200\\text{ K}^+$ imported, net $-400e$ outward",
+      "$1200\\text{ Na}^+$ exported, $800\\text{ K}^+$ imported, net $+2000e$ outward",
+      "$1200\\text{ Na}^+$ exported, $1200\\text{ K}^+$ imported, net $0$ outward"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $400$ by $3$ for $\\text{Na}^+$ and by $2$ for $\\text{K}^+$, then take the difference.",
+    "explanation": "Hydrolysing $400$ ATP molecules exports $400 \\times 3 = 1200\\text{ Na}^+$ ions and imports $400 \\times 2 = 800\\text{ K}^+$ ions, resulting in a net outward transfer of $1200 - 800 = +400e$ positive charges.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-php-500-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In the Z-scheme diagram of non-cyclic photophosphorylation in chloroplast thylakoids, water splitting occurs on the lumen side of the thylakoid membrane (PS II), while $\\text{NADP}^+$ reduction occurs on the stromal side (PS I). How does this spatial arrangement establish the proton gradient for chemiosmotic ATP synthesis?",
+    "options": [
+      "$\\text{H}^+$ accumulates inside the thylakoid lumen (from water photolysis and plastoquinone-mediated proton translocation) while $\\text{H}^+$ is consumed in the stroma for $\\text{NADPH}$ formation, lowering lumen pH",
+      "$\\text{H}^+$ accumulates in the stroma while the thylakoid lumen becomes strongly alkaline",
+      "Protons are pumped out of the lumen into the stroma by Cytochrome $b_6f$",
+      "ATP synthase pumps $\\text{H}^+$ from the stroma into the lumen to synthesise ATP"
+    ],
+    "correctIndex": 0,
+    "hint": "Protons build up inside the thylakoid lumen and flow back into the stroma through $\\text{CF}_0$-$\\text{CF}_1$ ATP synthase.",
+    "explanation": "Photolysis of water releases $\\text{H}^+$ into the lumen, plastoquinone/cytochrome $b_6f$ translocates additional $\\text{H}^+$ from the stroma into the lumen, and $\\text{NADP}^+$ reductase removes stromal $\\text{H}^+$ to form $\\text{NADPH}$. This creates a steep proton gradient (low pH in the lumen) that drives ATP synthesis as $\\text{H}^+$ exits through ATP synthase.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-pgd-500-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Growth and Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A root tip elongates at a constant arithmetic growth rate of $r = 2.5\\text{ mm day}^{-1}$ following $L_t = L_0 + rt$. If its initial length at $t = 0$ is $L_0 = 10\\text{ mm}$, what will its length $L_t$ be after $12\\text{ days}$?",
+    "options": [
+      "$40\\text{ mm}$",
+      "$30\\text{ mm}$",
+      "$50\\text{ mm}$",
+      "$32.5\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $L_0 = 10$, $r = 2.5$, and $t = 12$ into $L_t = L_0 + rt$.",
+    "explanation": "Using the arithmetic growth equation $L_t = L_0 + rt$, after $12$ days $L_{12} = 10 + (2.5 \\times 12) = 10 + 30 = 40\\text{ mm}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-pk-500-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a life-cycle diagram of a moss such as *Funaria*, a haploid spore germinates into a creeping, green, branched filamentous stage P, which produces lateral buds that develop into the upright leafy stage Q bearing antheridia and archegonia. What are P and Q, and what is the ploidy of the spore mother cells inside the capsule?",
+    "options": [
+      "P = Protonema ($n$), Q = Leafy gametophyte ($n$); spore mother cells inside the capsule are diploid ($2n$)",
+      "P = Prothallus ($2n$), Q = Sporophyte ($n$); spore mother cells are haploid ($n$)",
+      "P = Protonema ($2n$), Q = Leafy sporophyte ($2n$); spore mother cells are triploid ($3n$)",
+      "P = Gemma cup ($n$), Q = Thallus ($2n$); spore mother cells are haploid ($n$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Both protonema and leafy stage are parts of the haploid gametophyte; the capsule is part of the diploid sporophyte.",
+    "explanation": "In mosses (*Funaria*), the predominant gametophyte has two stages: the creeping filamentous protonema (P, haploid $n$) and the upright leafy stage (Q, haploid $n$). After fertilisation, the diploid sporophyte (foot, seta, capsule) develops, and diploid ($2n$) spore mother cells in the capsule undergo meiosis to form haploid spores.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-rp-500-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Respiration in Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A biochemist tracks $1\\text{ molecule of glucose}$ through glycolysis, the link reaction ($2\\text{ pyruvate} \\to 2\\text{ acetyl-CoA}$), and $2$ turns of the Krebs (TCA) cycle—prior to the electron transport system. How many net ATP (by substrate-level phosphorylation), $\\text{NADH} + \\text{H}^+$, and $\\text{FADH}_2$ molecules are produced in total?",
+    "options": [
+      "$4\\text{ ATP}$ (substrate-level), $10\\text{ NADH} + \\text{H}^+$, and $2\\text{ FADH}_2$",
+      "$2\\text{ ATP}$ (substrate-level), $8\\text{ NADH} + \\text{H}^+$, and $4\\text{ FADH}_2$",
+      "$4\\text{ ATP}$ (substrate-level), $6\\text{ NADH} + \\text{H}^+$, and $2\\text{ FADH}_2$",
+      "$38\\text{ ATP}$ (substrate-level), $10\\text{ NADH} + \\text{H}^+$, and $2\\text{ FADH}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum yields from glycolysis ($2\\text{ ATP} + 2\\text{ NADH}$), link reaction ($2\\text{ NADH}$), and $2$ Krebs turns ($2\\text{ GTP/ATP} + 6\\text{ NADH} + 2\\text{ FADH}_2$).",
+    "explanation": "Substrate-level phosphorylation yields $2\\text{ ATP}$ in glycolysis plus $2\\text{ GTP/ATP}$ in $2$ turns of the Krebs cycle $= 4\\text{ ATP}$. Reduced coenzymes total $2 + 2 + 6 = 10\\text{ NADH} + \\text{H}^+$ and $2\\text{ FADH}_2$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-soa-500-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a histology diagram of the inner lining of human bronchioles and fallopian tubes, columnar or cuboidal epithelial cells bear hair-like projections on their free apical surface. How is this epithelium classified, and what is its main function?",
+    "options": [
+      "Ciliated epithelium; moves particles or mucus in a specific direction over the epithelium",
+      "Stratified squamous epithelium; protects against mechanical abrasion",
+      "Glandular epithelium; secretes hormones directly into blood",
+      "Simple squamous epithelium; forms a thin diffusion boundary in alveoli"
+    ],
+    "correctIndex": 0,
+    "hint": "Cilia on the free surface propel mucus in bronchioles and ova in fallopian tubes.",
+    "explanation": "If columnar or cuboidal cells bear cilia on their free surface, they form ciliated epithelium, whose function is to move particles or mucus in a specific direction—such as in hollow organs like bronchioles and fallopian tubes.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-tlw-500-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the $7$ obligate taxonomic categories from Kingdom down to Species, *Mangifera indica* (Order Sapindales) and *Pisum sativum* (Order Fabales) belong to different Orders within the same Class (Dicotyledonae). How many of the $7$ obligate categories do they share in common, and how many differ?",
+    "options": [
+      "$3$ shared categories (Kingdom, Division, Class) and $4$ differing categories",
+      "$4$ shared categories and $3$ differing categories",
+      "$2$ shared categories and $5$ differing categories",
+      "$5$ shared categories and $2$ differing categories"
+    ],
+    "correctIndex": 0,
+    "hint": "Write the $7$ levels in order: Kingdom, Division, Class, Order, Family, Genus, Species.",
+    "explanation": "Because both plants belong to the same Class (Dicotyledonae), they also share Division (Angiospermae) and Kingdom (Plantae)—a total of $3$ shared categories. Below Class, they differ at Order, Family, Genus, and Species ($4$ differing categories).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-cbms-500-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The $\\text{H–O–H}$ bond angle in $\\text{H}_2\\text{O}$ ($104.5^\\circ$) is smaller than the ideal tetrahedral angle ($109.5^\\circ$) and also smaller than the $\\text{H–N–H}$ bond angle in $\\text{NH}_3$ ($107^\\circ$).\nReason (R): The central oxygen atom in $\\text{H}_2\\text{O}$ carries two lone pairs (versus one lone pair in $\\text{NH}_3$), and repulsive interactions follow the order $\\text{lp–lp} > \\text{lp–bp} > \\text{bp–bp}$.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Apply VSEPR theory to $sp^3$-hybridised $\\text{NH}_3$ ($1$ lone pair) and $\\text{H}_2\\text{O}$ ($2$ lone pairs).",
+    "explanation": "Both $\\text{NH}_3$ and $\\text{H}_2\\text{O}$ have $sp^3$ hybridisation (ideal $109.5^\\circ$). Because lone pairs exert stronger repulsion than bond pairs ($\\text{lp–lp} > \\text{lp–bp} > \\text{bp–bp}$), two lone pairs in $\\text{H}_2\\text{O}$ compress the bond angle more ($104.5^\\circ$) than one lone pair in $\\text{NH}_3$ ($107^\\circ$). Both A and R are true, and R explains A.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-cep-500-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What are the IUPAC systematic name and symbol for the element with atomic number $Z = 114$, and which period and group of the modern periodic table does it belong to?",
+    "options": [
+      "Ununquadium ($\\text{Uuq}$); Period $7$, Group $14$",
+      "Unnilquadium ($\\text{Unq}$); Period $7$, Group $14$",
+      "Ununquadium ($\\text{Uuq}$); Period $6$, Group $14$",
+      "Ununpentium ($\\text{Uup}$); Period $7$, Group $15$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use IUPAC roots $1 = \\text{un}$, $4 = \\text{quad}$, and note that $Z = 118$ is Period $7$, Group $18$.",
+    "explanation": "For $Z = 114$, the IUPAC numerical roots are $1$ (`un`), $1$ (`un`), $4$ (`quad`) + `-ium` = Ununquadium, with symbol $\\text{Uuq}$. Since $Z = 118$ is the noble gas in Period $7$, Group $18$, $Z = 114$ lies $4$ groups to the left in Period $7$, Group $14$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  }
+]

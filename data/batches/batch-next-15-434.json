@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-phy-msl-434-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A car travels along a straight road, covering the first half of the total **distance** at $40\\text{ km h}^{-1}$ and the second half of the distance at $60\\text{ km h}^{-1}$. What is its average speed? Also, what would the average speed be if the car instead travelled for equal **time** intervals at $40\\text{ km h}^{-1}$ and $60\\text{ km h}^{-1}$?",
+    "options": [
+      "$48\\text{ km h}^{-1}$ and $50\\text{ km h}^{-1}$",
+      "$50\\text{ km h}^{-1}$ and $48\\text{ km h}^{-1}$",
+      "$48\\text{ km h}^{-1}$ and $48\\text{ km h}^{-1}$",
+      "$50\\text{ km h}^{-1}$ and $50\\text{ km h}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equal distances give the harmonic mean $\\frac{2v_1 v_2}{v_1 + v_2}$; equal times give the arithmetic mean $\\frac{v_1 + v_2}{2}$.",
+    "explanation": "For equal distances, $v_{\\text{avg}} = \\frac{2(40)(60)}{40 + 60} = \\frac{4800}{100} = 48\\text{ km h}^{-1}$. For equal time intervals, $v_{\\text{avg}} = \\frac{40 + 60}{2} = 50\\text{ km h}^{-1}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-osc-434-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** For a particle executing SHM with amplitude $A$ and total mechanical energy $E = \\frac{1}{2}kA^2$, its kinetic energy equals its potential energy ($K = U = \\frac{E}{2}$) at displacement $x = \\pm \\dfrac{A}{\\sqrt{2}}$.\n**Statement II:** When a simple pendulum clock is taken to a high mountain where $g$ decreases, its time period $T = 2\\pi\\sqrt{\\frac{L}{g}}$ decreases and the clock runs fast.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check how $T = 2\\pi\\sqrt{L/g}$ changes when $g$ decreases.",
+    "explanation": "Setting $\\frac{1}{2}kx^2 = \\frac{1}{2}\\left(\\frac{1}{2}kA^2\\right)$ gives $x = \\pm\\frac{A}{\\sqrt{2}}$ (Statement I is true). When $g$ decreases on a mountain, $T = 2\\pi\\sqrt{L/g}$ **increases**, so each oscillation takes longer and the clock runs **slow** (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-rot-434-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Uniform Rigid Body of mass $M$, radius $R$) with Column II (Moment of Inertia $I$):\n**Column I**\nA. Thin circular ring about its central perpendicular axis\nB. Uniform circular disc about its central perpendicular axis\nC. Solid sphere about any diameter\nD. Thin hollow spherical shell about any diameter\n\n**Column II**\n(i) $\\dfrac{2}{5}MR^2$\n(ii) $MR^2$\n(iii) $\\dfrac{2}{3}MR^2$\n(iv) $\\dfrac{1}{2}MR^2$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Hollow shapes have larger moments of inertia than solid shapes of the same mass and radius.",
+    "explanation": "Ring: $MR^2$ [A-(ii)]; Disc: $\\frac{1}{2}MR^2$ [B-(iv)]; Solid sphere: $\\frac{2}{5}MR^2$ [C-(i)]; Hollow spherical shell: $\\frac{2}{3}MR^2$ [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-tpm-434-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** By Wien's displacement law, the wavelength $\\lambda_m$ corresponding to maximum spectral emission of a blackbody is inversely proportional to its absolute temperature $T$ ($\\lambda_m T = \\text{constant}$).\n**Statement II:** Pure water undergoes normal thermal contraction when cooled from $4^\\circ\\text{C}$ to $0^\\circ\\text{C}$, reaching its minimum density at $4^\\circ\\text{C}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the anomalous expansion of water between $4^\\circ\\text{C}$ and $0^\\circ\\text{C}$.",
+    "explanation": "Wien's displacement law states $\\lambda_m T = 2.9 \\times 10^{-3}\\text{ m K}$ (Statement I is true). Water exhibits **anomalous expansion** when cooled from $4^\\circ\\text{C}$ to $0^\\circ\\text{C}$, reaching its **maximum** density at $4^\\circ\\text{C}$ (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-td-434-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** A reversible Carnot engine operating between a source at $T_1\\text{ K}$ and a sink at $T_2\\text{ K}$ has efficiency $\\eta = 1 - \\dfrac{T_2}{T_1}$, which depends only on the reservoir temperatures and is independent of the working substance.\n**Statement II:** According to the Clausius statement of the Second Law of Thermodynamics, heat can flow spontaneously from a colder body to a hotter body without any external work.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the Clausius statement regarding refrigerators/heat pumps.",
+    "explanation": "Carnot's theorem shows $\\eta_{\\max} = 1 - T_2/T_1$ regardless of the working substance (Statement I is true). The Clausius statement asserts that it is **impossible** for a self-acting machine, unaided by external agency, to transfer heat from a colder body to a hotter body (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-um-434-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Physical Constant / Quantity) with Column II (Dimensional Formula):\n**Column I**\nA. Planck's constant ($h$)\nB. Universal gravitational constant ($G$)\nC. Coefficient of viscosity ($\\eta$)\nD. Surface tension ($T$)\n\n**Column II**\n(i) $[M L^{-1} T^{-1}]$\n(ii) $[M L^2 T^{-1}]$\n(iii) $[M L^0 T^{-2}]$\n(iv) $[M^{-1} L^3 T^{-2}]$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Derive from $h = E/\\nu$, $G = Fr^2/(m_1m_2)$, $\\eta = F/(A\\,dv/dx)$, and $T = F/l$.",
+    "explanation": "$[h] = [ML^2T^{-2}]/[T^{-1}] = [ML^2T^{-1}]$ [A-(ii)]; $[G] = [MLT^{-2}][L^2]/[M^2] = [M^{-1}L^3T^{-2}]$ [B-(iv)]; $[\\eta] = [MLT^{-2}]/([L^2][T^{-1}]) = [ML^{-1}T^{-1}]$ [C-(i)]; $[T] = [MLT^{-2}]/[L] = [ML^0T^{-2}]$ [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wav-434-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements:\n**Statement I:** In a standing wave on a stretched string, all particles within a single loop (between two adjacent nodes) vibrate in phase with one another, whereas particles in adjacent loops differ in phase by $\\pi$ radians.\n**Statement II:** Standing waves continuously transport net mechanical energy along the string at speed $v = \\sqrt{T/\\mu}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Nodes have permanently zero displacement—can energy flow past a stationary node?",
+    "explanation": "In a standing wave $y(x,t) = 2A\\sin(kx)\\cos(\\omega t)$, $\\sin(kx)$ keeps the same sign within one loop and flips sign across each node ($\\pi$ phase difference) (Statement I is true). Standing waves do **not** transfer net energy across nodes; energy remains localized in each segment (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wep-434-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A small block of mass $m$ slides from rest down a frictionless track from a height $H$ above the bottom of a vertical circular loop-the-loop of radius $R = 2.0\\text{ m}$. What minimum height $H$ is required so that the block just completes the vertical loop without losing contact at the top?",
+    "options": [
+      "$5.0\\text{ m}$",
+      "$4.0\\text{ m}$",
+      "$2.0\\text{ m}$",
+      "$10.0\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The minimum speed at the bottom of the vertical circle to complete the loop is $v_{\\text{bottom}} = \\sqrt{5gR}$.",
+    "explanation": "To just complete a vertical circle of radius $R$, the speed at the bottom must be $v = \\sqrt{5gR}$. By conservation of mechanical energy, $mgH = \\frac{1}{2}m(5gR) \\implies H = \\frac{5}{2}R = 2.5 \\times 2.0 = 5.0\\text{ m}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bc-434-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Using the species-area relationship $S = CA^Z$ (where $S$ is species richness and $A$ is area), suppose a region has slope $Z = 0.25$ and an area of $100\\text{ km}^2$ supports $200$ plant species. If the surveyed area is expanded $16$-fold to $1{,}600\\text{ km}^2$ (with the same $C$ and $Z$), how many plant species are predicted?",
+    "options": [
+      "$400$ species",
+      "$800$ species",
+      "$3200$ species",
+      "$250$ species"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{S_2}{S_1} = \\left(\\frac{A_2}{A_1}\\right)^Z = 16^{0.25} = 16^{1/4}$.",
+    "explanation": "From $S = CA^Z$, $\\frac{S_2}{S_1} = \\left(\\frac{1600}{100}\\right)^{0.25} = 16^{1/4} = 2$. Therefore, $S_2 = 200 \\times 2 = 400$ species.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-ba-434-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** In *Bt* cotton, *cryIAc* and *cryIIAb* genes from *Bacillus thuringiensis* encode inactive protoxins that dissolve and become activated in the alkaline $\\text{pH}$ of the insect midgut, creating pores in epithelial cells and killing cotton bollworms.\n**Statement II:** RNA interference (RNAi) protects tobacco plants against the nematode *Meloidogyne incognita* by over-expressing the nematode's mRNA to boost parasite protein synthesis.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall that RNAi *silences* specific target mRNA via complementary dsRNA.",
+    "explanation": "Alkaline insect gut $\\text{pH}$ solubilizes and activates the *Bt* protoxin, lysing midgut cells (Statement I is true). RNAi works by introducing complementary dsRNA that triggers **silencing** (degradation/translation block) of the parasite's specific mRNA, not over-expression (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bpp-434-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match Column I (Recombinant DNA Tool / Reagent) with Column II (Role):\n**Column I**\nA. Restriction endonuclease (*EcoRI*)\nB. DNA ligase\nC. *Taq* polymerase\nD. Ethidium bromide + UV light\n\n**Column II**\n(i) Thermostable DNA polymerase used in PCR\n(ii) Cleaves DNA at specific palindromic sites ($5'\\text{-GAATTC-}3'$)\n(iii) Stains separated DNA bands bright orange on agarose gel\n(iv) Joins DNA fragments by forming phosphodiester bonds",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Associate *Taq* with *Thermus aquaticus* (heat-stable PCR enzyme) and EtBr with gel visualization.",
+    "explanation": "*EcoRI* cuts at $5'\\text{-GAATTC-}3'$ [A-(ii)]; DNA ligase seals phosphodiester bonds [B-(iv)]; *Taq* polymerase survives PCR denaturation [C-(i)]; and ethidium bromide visualizes DNA under UV light [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-eco-434-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match Column I (Ecosystem Productivity / Decomposition Term) with Column II (Definition):\n**Column I**\nA. Gross Primary Productivity (GPP)\nB. Net Primary Productivity (NPP)\nC. Humification\nD. Mineralisation\n\n**Column II**\n(i) Accumulation of dark amorphous humus resistant to rapid microbial decay\n(ii) Total rate of organic matter production during photosynthesis\n(iii) Release of inorganic nutrients from humus by microbial action\n(iv) $\\text{GPP} - R$ (available biomass for heterotrophs)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Remember $\\text{NPP} = \\text{GPP} - R$, and humification precedes mineralisation.",
+    "explanation": "GPP is total photosynthetic production [A-(ii)]; NPP $= \\text{GPP} - R$ [B-(iv)]; humification forms dark, slowly decomposing humus [C-(i)]; and mineralisation degrades humus to release inorganic nutrients [D-(iii)].",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-evo-434-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Genetic drift refers to random fluctuations in allele frequencies in small populations by chance alone, as illustrated by the founder effect and population bottlenecks.\n**Statement II:** According to the Hardy-Weinberg principle, gene migration, genetic drift, mutation, genetic recombination, and natural selection have no impact on allele frequencies.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the five factors that *disturb* Hardy-Weinberg equilibrium.",
+    "explanation": "Genetic drift alters allele frequencies randomly in small populations (Statement I is true). Those five factors—gene flow, genetic drift, mutation, recombination, and natural selection—are specifically known to **disrupt** Hardy-Weinberg equilibrium and drive evolution (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hhd-434-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** Active immunity is slow and develops when a host's own immune system produces antibodies in response to an antigen (via natural infection or vaccination), generating immunological memory.\n**Statement II:** Colostrum (rich in $\\text{IgA}$) and anti-tetanus serum (ATS) confer active immunity by stimulating the recipient's B-cells to manufacture antibodies.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish active immunity (host makes antibodies) from passive immunity (ready-made antibodies transferred).",
+    "explanation": "Active immunity involves host antibody synthesis and memory cell formation (Statement I is true). Colostrum and ATS supply **pre-formed (ready-made) antibodies** directly, conferring **passive immunity**, not active immunity (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hr-434-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "On the hormonal and ovarian-uterine diagram of a standard $28$-day human menstrual cycle, which sharp hormonal surge triggers **ovulation** around Day $14$, and which hormone secreted by the **corpus luteum** maintains the thickened endometrium during the luteal phase?",
+    "options": [
+      "LH surge triggers ovulation; progesterone from the corpus luteum maintains the endometrium",
+      "FSH surge triggers ovulation; oxytocin from the corpus luteum maintains the endometrium",
+      "Progesterone surge triggers ovulation; hCG from the Graafian follicle maintains the endometrium",
+      "Estrogen drop triggers ovulation; prolactin maintains the endometrium"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the mid-cycle pituitary hormone peak and the luteal-phase steroid hormone.",
+    "explanation": "Rapid secretion of LH leading to its maximum level during mid-cycle (**LH surge**) induces rupture of the Graafian follicle and release of the ovum (ovulation). The remaining follicular cells form the **corpus luteum**, which secretes **progesterone** essential for maintaining the endometrium.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  }
+]

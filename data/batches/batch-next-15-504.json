@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-bio-evo-504-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a large randomly mating population in Hardy-Weinberg equilibrium ($p + q = 1$ and $p^2 + 2pq + q^2 = 1$), the frequency of individuals expressing the homozygous recessive phenotype ($aa$) is $0.09$ ($9\\%$). What are the frequencies of the recessive allele ($q$), the dominant allele ($p$), and heterozygous carriers ($2pq$)?",
+    "options": [
+      "$q = 0.3$, $p = 0.7$, and $2pq = 0.42$ ($42\\%$)",
+      "$q = 0.09$, $p = 0.91$, and $2pq = 0.1638$ ($16.4\\%$)",
+      "$q = 0.3$, $p = 0.7$, and $2pq = 0.21$ ($21\\%$)",
+      "$q = 0.7$, $p = 0.3$, and $2pq = 0.49$ ($49\\%$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Take $q = \\sqrt{q^2} = \\sqrt{0.09}$, find $p = 1 - q$, then compute $2pq$.",
+    "explanation": "Given $q^2 = 0.09$, the recessive allele frequency is $q = \\sqrt{0.09} = 0.3$, and the dominant allele frequency is $p = 1 - 0.3 = 0.7$. Heterozygous carrier frequency is $2pq = 2(0.7)(0.3) = 0.42$ ($42\\%$).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hhd-504-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A patient presents with sustained high fever ($39^\\circ\\text{–}40^\\circ\\text{C}$), weakness, stomach pain, constipation, headache, and loss of appetite, and the infection is confirmed using the Widal test. Which pathogen causes this disease, and how is it transmitted?",
+    "options": [
+      "*Salmonella typhi*; transmitted through contaminated food and water",
+      "*Streptococcus pneumoniae*; transmitted by inhaling droplets or aerosols",
+      "*Plasmodium vivax*; transmitted by the bite of a female *Anopheles* mosquito",
+      "*Entamoeba histolytica*; transmitted by houseflies as mechanical carriers"
+    ],
+    "correctIndex": 0,
+    "hint": "The Widal test is the standard diagnostic test for typhoid fever.",
+    "explanation": "Sustained high fever, stomach pain, constipation, and a positive Widal test are characteristic of typhoid fever, caused by the bacterium *Salmonella typhi*, which enters the small intestine via contaminated food and water.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hr-504-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In human gametogenesis, each primary spermatocyte ($2n$) produces $4$ haploid spermatozoa ($n$), whereas each primary oocyte ($2n$) produces only $1$ functional haploid ovum ($n$) along with polar bodies. How many primary spermatocytes and how many primary oocytes are needed to produce $200$ spermatozoa and $200$ ova, respectively?",
+    "options": [
+      "$50$ primary spermatocytes and $200$ primary oocytes",
+      "$200$ primary spermatocytes and $50$ primary oocytes",
+      "$100$ primary spermatocytes and $200$ primary oocytes",
+      "$50$ primary spermatocytes and $50$ primary oocytes"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $200$ by $4$ for spermatozoa and by $1$ for ova.",
+    "explanation": "Because $1$ primary spermatocyte yields $4$ spermatozoa, $200$ spermatozoa require $\\frac{200}{4} = 50$ primary spermatocytes. Because $1$ primary oocyte yields only $1$ functional ovum, $200$ ova require $200$ primary oocytes.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mhw-504-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In a schematic diagram of a typical biogas plant, cattle dung slurry is fed into an underground concrete digester tank ($10\\text{–}15\\text{ ft}$ deep) where anaerobic microbes digest cellulosic material. Which group of bacteria dominates inside the digester, and what is the major combustible gas collected in the floating gas holder?",
+    "options": [
+      "Methanogens (e.g., *Methanobacterium*); the major combustible gas is methane ($\\text{CH}_4$), mixed with $\\text{CO}_2$ and $\\text{H}_2$",
+      "*Lactobacillus* species; the major combustible gas is nitrogen ($\\text{N}_2$)",
+      "*Rhizobium* species; the major combustible gas is oxygen ($\\text{O}_2$)",
+      "*Saccharomyces cerevisiae*; the major combustible gas is carbon monoxide ($\\text{CO}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "These anaerobic bacteria are also present in the rumen of cattle.",
+    "explanation": "Methanogens such as *Methanobacterium* grow anaerobically on cellulosic material in cattle dung and produce large amounts of methane ($\\text{CH}_4$) along with $\\text{CO}_2$ and $\\text{H}_2$ in the biogas plant.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mbi-504-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Enzyme / Complex) with List II (Function in DNA Replication / Protein Synthesis):\nList I:\nA. DNA ligase\nB. RNA polymerase II (eukaryotes)\nC. Aminoacyl-tRNA synthetase\nD. Spliceosome\nList II:\n1. Transcribes precursor of mRNA (hnRNA)\n2. Removes introns and joins exons during hnRNA processing\n3. Joins Okazaki fragments on the lagging strand\n4. Charges tRNA with its specific amino acid using ATP",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "RNA polymerase II synthesises hnRNA, and spliceosomes remove introns.",
+    "explanation": "DNA ligase seals nicks between Okazaki fragments (A-3); RNA polymerase II transcribes hnRNA (B-1); aminoacyl-tRNA synthetase activates and charges tRNA (C-4); and spliceosomes carry out intron splicing (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-op-504-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Three human age-pyramid diagrams plot pre-reproductive (bottom), reproductive (middle), and post-reproductive (top) age groups: Pyramid A has a very broad base tapering sharply upward; Pyramid B has nearly equal pre-reproductive and reproductive bars; and Pyramid C has a narrow base smaller than the reproductive middle bar. Which option correctly identifies A, B, and C?",
+    "options": [
+      "A = Expanding population, B = Stable population, C = Declining population",
+      "A = Declining population, B = Stable population, C = Expanding population",
+      "A = Stable population, B = Expanding population, C = Declining population",
+      "A = Expanding population, B = Declining population, C = Stable population"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the size of the pre-reproductive base relative to the reproductive cohort.",
+    "explanation": "A broad pre-reproductive base indicates a growing/expanding population (A); equal pre-reproductive and reproductive cohorts indicate a stable population (B); and a smaller pre-reproductive base indicates a declining population (C).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-piv-504-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a Mendelian dihybrid cross between two heterozygous round-yellow pea plants ($RrYy \\times RrYy$), a total of $1600$ $F_2$ progeny are obtained. According to the Law of Independent Assortment ($9 : 3 : 3 : 1$), how many $F_2$ plants are expected to have wrinkled-yellow seeds ($rrY\\_$)?",
+    "options": [
+      "$300$",
+      "$900$",
+      "$100$",
+      "$400$"
+    ],
+    "correctIndex": 0,
+    "hint": "The $9 : 3 : 3 : 1$ ratio allocates $\\frac{3}{16}$ to each recombinant phenotype (round-green and wrinkled-yellow).",
+    "explanation": "In a dihybrid $F_2$ generation, the wrinkled-yellow phenotype ($rrY\\_$) occurs in $\\frac{3}{16}$ of the progeny. For $1600$ plants, the expected count is $\\frac{3}{16} \\times 1600 = 300$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-rh-504-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In a surgical contraception diagram, Procedure X shows a small part of the vas deferens removed or tied up through a scrotal incision, while Procedure Y shows a small part of the fallopian tube removed or tied up through the abdomen or vagina. What are X and Y, and how do they affect gamete transport versus gamete production?",
+    "options": [
+      "X = Vasectomy, Y = Tubectomy; both block gamete transport without halting gametogenesis in the testes or ovaries",
+      "X = Tubectomy, Y = Vasectomy; both permanently stop testosterone and oestrogen secretion",
+      "X = Vasectomy, Y = Tubectomy; both destroy seminiferous tubules and ovarian follicles",
+      "X = Amniocentesis, Y = IUD insertion; both act as hormonal contraceptives"
+    ],
+    "correctIndex": 0,
+    "hint": "Terminal surgical methods cut/tie the ducts carrying gametes while leaving the gonads intact.",
+    "explanation": "Vasectomy (X, in males) and tubectomy (Y, in females) are terminal sterilisation methods that block gamete transport and prevent conception, while gametogenesis and hormone secretion by the testes and ovaries continue normally.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-srfp-504-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A typical mature angiosperm embryo sac is $7$-celled and $8$-nucleate. Across $25$ such mature embryo sacs, how many total cells and how many total nuclei are present?",
+    "options": [
+      "$175$ cells and $200$ nuclei",
+      "$200$ cells and $175$ nuclei",
+      "$175$ cells and $175$ nuclei",
+      "$200$ cells and $200$ nuclei"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $25$ by $7$ for cells and by $8$ for nuclei.",
+    "explanation": "Each mature embryo sac contains $7$ cells ($3$ antipodals, $2$ synergids, $1$ egg, and $1$ central cell) and $8$ nuclei (the central cell has $2$ polar nuclei). For $25$ embryo sacs, there are $25 \\times 7 = 175$ cells and $25 \\times 8 = 200$ nuclei.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ape-504-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a reaction-pathway diagram for synthesising tert-butyl methyl ether ($(\\text{CH}_3)_3\\text{C-O-CH}_3$) via Williamson ether synthesis, Route 1 reacts $(\\text{CH}_3)_3\\text{C-O}^-\\text{Na}^+$ with $\\text{CH}_3\\text{Br}$, whereas Route 2 reacts $\\text{CH}_3\\text{O}^-\\text{Na}^+$ with $(\\text{CH}_3)_3\\text{C-Br}$. Which route succeeds in forming the ether and why?",
+    "options": [
+      "Route 1 yields tert-butyl methyl ether via $\\text{S}_\\text{N}2$ substitution on $1^\\circ$ $\\text{CH}_3\\text{Br}$; Route 2 undergoes elimination to form $2$-methylpropene instead of ether",
+      "Route 2 yields tert-butyl methyl ether via $\\text{S}_\\text{N}2$ substitution on $3^\\circ$ halide; Route 1 gives elimination",
+      "Both Route 1 and Route 2 yield tert-butyl methyl ether in $100\\%$ yield",
+      "Neither route works because alkoxides do not react with alkyl halides"
+    ],
+    "correctIndex": 0,
+    "hint": "Williamson ether synthesis proceeds by $\\text{S}_\\text{N}2$, which requires a primary ($1^\\circ$ or methyl) alkyl halide; $3^\\circ$ halides undergo E2 elimination with strong bases like alkoxides.",
+    "explanation": "Because alkoxides are strong bases as well as nucleophiles, reacting $\\text{CH}_3\\text{O}^-$ with a $3^\\circ$ alkyl halide ($(\\text{CH}_3)_3\\text{C-Br}$) exclusively favours elimination to $2$-methylpropene (Route 2). Using the hindered $3^\\circ$ alkoxide $(\\text{CH}_3)_3\\text{C-O}^-$ with unhindered $\\text{CH}_3\\text{Br}$ (Route 1) cleanly undergoes $\\text{S}_\\text{N}2$ to form tert-butyl methyl ether.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-akc-504-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "When $11.6\\text{ g}$ of propanone ($\\text{CH}_3\\text{COCH}_3$, molar mass $= 58\\text{ g mol}^{-1}$) is treated with excess $\\text{I}_2$ and aqueous $\\text{NaOH}$ in an iodoform reaction, yellow crystals of iodoform ($\\text{CHI}_3$, molar mass $= 394\\text{ g mol}^{-1}$) are obtained. Assuming a $75\\%$ yield, what mass of iodoform is formed?",
+    "options": [
+      "$59.1\\text{ g}$",
+      "$78.8\\text{ g}$",
+      "$39.4\\text{ g}$",
+      "$29.55\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$1\\text{ mol}$ of propanone gives $1\\text{ mol}$ of $\\text{CHI}_3$; multiply theoretical mass by $0.75$.",
+    "explanation": "Moles of propanone $= \\frac{11.6}{58} = 0.2\\text{ mol}$, which theoretically yields $0.2\\text{ mol}$ of $\\text{CHI}_3 = 0.2 \\times 394 = 78.8\\text{ g}$. At $75\\%$ yield, the actual mass of iodoform obtained is $78.8 \\times 0.75 = 59.1\\text{ g}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-am-504-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A bar chart comparing the basicity ($\\text{p}K_b$) of methylamines in aqueous solution shows $(\\text{CH}_3)_2\\text{NH}$ ($2^\\circ$) as the strongest base ($\\text{p}K_b = 3.27$), followed by $\\text{CH}_3\\text{NH}_2$ ($1^\\circ$, $3.38$), $(\\text{CH}_3)_3\\text{N}$ ($3^\\circ$, $4.22$), and $\\text{NH}_3$ ($4.75$). Why is $2^\\circ$ dimethylamine more basic than $3^\\circ$ trimethylamine in water (unlike in the gas phase)?",
+    "options": [
+      "Aqueous basicity depends on a balance of $+I$ inductive effect, hydration (solvation) of the conjugate ammonium ion via H-bonding, and steric hindrance—yielding $2^\\circ > 1^\\circ > 3^\\circ$ for methylamines",
+      "Trimethylamine cannot accept a proton in water due to absence of a lone pair on nitrogen",
+      "The $+I$ effect is strongest in $\\text{CH}_3\\text{NH}_2$ and weakest in $(\\text{CH}_3)_3\\text{N}$",
+      "$(\\text{CH}_3)_3\\text{NH}^+$ forms four hydrogen bonds with water whereas $(\\text{CH}_3)_2\\text{NH}_2^+$ forms none"
+    ],
+    "correctIndex": 0,
+    "hint": "In water, $3^\\circ$ ammonium ions have only one $\\text{N–H}$ bond for hydrogen bonding and suffer greater steric hindrance to solvation.",
+    "explanation": "In the gas phase, only the $+I$ effect matters ($3^\\circ > 2^\\circ > 1^\\circ$). In aqueous solution, however, stability of the substituted ammonium cation also depends on hydration by water via hydrogen bonding and steric hindrance to solvation. Balancing these opposing factors makes $2^\\circ$ dimethylamine the strongest base among methylamines in water ($2^\\circ > 1^\\circ > 3^\\circ > \\text{NH}_3$).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-bm-504-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A double-stranded DNA segment contains $1200$ nucleotides in total, of which $360$ contain Guanine ($\\text{G}$). How many Adenine ($\\text{A}$) nucleotides are present, and how many hydrogen bonds hold the two strands together (given $\\text{A=T}$ has $2$ H-bonds and $\\text{G}\\equiv\\text{C}$ has $3$ H-bonds)?",
+    "options": [
+      "$240$ Adenine nucleotides and $1560$ hydrogen bonds",
+      "$240$ Adenine nucleotides and $1440$ hydrogen bonds",
+      "$480$ Adenine nucleotides and $1560$ hydrogen bonds",
+      "$360$ Adenine nucleotides and $1680$ hydrogen bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{G} = \\text{C} = 360$, find $\\text{A} = \\text{T} = \\frac{1200 - 720}{2}$, then compute $3(\\text{G–C pairs}) + 2(\\text{A–T pairs})$.",
+    "explanation": "With $\\text{G} = 360$, Chargaff's rule gives $\\text{C} = 360$ ($360$ $\\text{G}\\equiv\\text{C}$ pairs). The remaining $1200 - 720 = 480$ nucleotides are split equally between $\\text{A}$ and $\\text{T}$, giving $240$ Adenine nucleotides ($240$ $\\text{A=T}$ pairs). Total hydrogen bonds $= 360(3) + 240(2) = 1080 + 480 = 1560$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ck-504-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The molecularity of a reaction can never be zero or fractional, whereas the order of a reaction can be zero, fractional, or an integer.\nReason (R): Molecularity is the number of reacting species colliding simultaneously in an elementary step (a positive integer $1, 2,$ or $3$), whereas order is an experimentally determined sum of concentration exponents in the rate law.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast theoretical elementary-step collision counts (molecularity) with empirical rate laws (order).",
+    "explanation": "Molecularity applies only to elementary reactions and counts colliding species, so it must be a positive integer ($1, 2,$ or $3$). Order is determined experimentally from the rate law and can be zero, fractional, or integer. Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-cc-504-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a 3D octahedral isomerism diagram of $[\\text{Co(en)}_2\\text{Cl}_2]^+$ (`en` $= \\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{NH}_2$), the *trans*-isomer places the two $\\text{Cl}^-$ ligands at $180^\\circ$ (possessing a plane of symmetry), while the *cis*-isomer places them at $90^\\circ$. Which isomer is optically active, and how many total stereoisomers exist for $[\\text{Co(en)}_2\\text{Cl}_2]^+$?",
+    "options": [
+      "The *cis*-isomer is optically active ($d$ and $l$ enantiomers); there are $3$ stereoisomers in total",
+      "The *trans*-isomer is optically active; there are $3$ stereoisomers in total",
+      "Both *cis* and *trans* isomers are optically active; there are $4$ stereoisomers in total",
+      "Neither isomer is optically active; there are $2$ stereoisomers in total"
+    ],
+    "correctIndex": 0,
+    "hint": "A complex with a plane of symmetry is achiral (optically inactive), whereas a chiral *cis*-isomer forms a non-superimposable mirror-image pair.",
+    "explanation": "The *trans*-isomer of $[\\text{Co(en)}_2\\text{Cl}_2]^+$ has a plane of symmetry and is optically inactive ($1$ form). The *cis*-isomer lacks symmetry elements and exists as a pair of optically active $d$ and $l$ enantiomers ($2$ forms), giving $1 + 2 = 3$ stereoisomers in total.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]

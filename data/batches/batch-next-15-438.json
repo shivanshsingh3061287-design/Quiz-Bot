@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-phy-nuc-438-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements:\n**Statement I:** Nuclear density is nearly constant ($\\sim 2.3 \\times 10^{17}\\text{ kg m}^{-3}$) for all nuclei and independent of mass number $A$, because nuclear radius scales as $R = R_0 A^{1/3}$ so nuclear volume is directly proportional to $A$.\n**Statement II:** In nuclear fission of ${}_{92}^{235}\\text{U}$, energy is released because the binding energy per nucleon of the heavy parent nucleus ($\\sim 7.6\\text{ MeV}$) is greater than that of the lighter daughter nuclei ($\\sim 8.5\\text{ MeV}$).\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare $7.6\\text{ MeV}$ vs $8.5\\text{ MeV}$: energy is released when products are *more* tightly bound.",
+    "explanation": "Since $V = \\frac{4}{3}\\pi R_0^3 A$, nuclear density $M/V$ is independent of $A$ (Statement I is true). During fission of ${}^{235}\\text{U}$, the daughter nuclei have a **higher** binding energy per nucleon ($\\sim 8.5\\text{ MeV}$) than ${}^{235}\\text{U}$ ($\\sim 7.6\\text{ MeV}$), releasing the difference as energy (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ro-438-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A point light source is embedded at the bottom face of a transparent slab of thickness $h = 4.0\\text{ cm}$ and refractive index $n = \\dfrac{5}{3}$ surrounded by air. What are $\\sin\\theta_c$ (where $\\theta_c$ is the critical angle at the slab-air interface) and the area of the circular patch on the top face through which light emerges into air?",
+    "options": [
+      "$\\sin\\theta_c = \\dfrac{3}{5}$ and $9\\pi\\text{ cm}^2$",
+      "$\\sin\\theta_c = \\dfrac{3}{5}$ and $16\\pi\\text{ cm}^2$",
+      "$\\sin\\theta_c = \\dfrac{4}{5}$ and $9\\pi\\text{ cm}^2$",
+      "$\\sin\\theta_c = \\dfrac{3}{5}$ and $6\\pi\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\sin\\theta_c = \\frac{1}{n}$, find $\\tan\\theta_c = \\frac{3}{4}$, then radius $R = h\\tan\\theta_c$ and Area $= \\pi R^2$.",
+    "explanation": "Critical angle satisfies $\\sin\\theta_c = \\frac{1}{n} = \\frac{3}{5}$, so $\\cos\\theta_c = \\frac{4}{5}$ and $\\tan\\theta_c = \\frac{3}{4}$. The emerging cone has radius $R = h\\tan\\theta_c = 4.0 \\times \\frac{3}{4} = 3.0\\text{ cm}$, giving circular area $= \\pi R^2 = 9\\pi\\text{ cm}^2$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-semi-438-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** At $0\\text{ K}$, an intrinsic semiconductor (such as pure silicon) behaves as a perfect insulator because all valence electrons are bound in covalent bonds and no free carriers occupy the conduction band.\n**Statement II:** Doping pure silicon with a pentavalent impurity like phosphorus produces a $p$-type semiconductor in which holes are the majority carriers.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "A pentavalent donor atom has $5$ valence electrons—one extra electron beyond the $4$ covalent bonds.",
+    "explanation": "At $0\\text{ K}$, zero thermal excitation leaves the conduction band empty, so pure Si is an insulator (Statement I is true). Pentavalent doping donates extra electrons, forming an **$n$-type** semiconductor with electrons as majority carriers (Statement II is false).",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-wo-438-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "**Case Study:** In a Young's double-slit experiment, two slits separated by $d = 1.0\\text{ mm}$ are illuminated by monochromatic light of wavelength $\\lambda = 600\\text{ nm}$, and the interference pattern is observed on a screen at distance $D = 1.5\\text{ m}$. What is the fringe width $\\beta$, and how far is the $3$rd bright fringe from the central maximum?",
+    "options": [
+      "$\\beta = 0.90\\text{ mm}$ and $2.70\\text{ mm}$",
+      "$\\beta = 0.45\\text{ mm}$ and $1.35\\text{ mm}$",
+      "$\\beta = 0.90\\text{ mm}$ and $2.25\\text{ mm}$",
+      "$\\beta = 1.80\\text{ mm}$ and $5.40\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\beta = \\frac{\\lambda D}{d}$ and $y_n = n\\beta$ for the $n$-th bright fringe.",
+    "explanation": "Fringe width $\\beta = \\frac{(600 \\times 10^{-9}\\text{ m})(1.5\\text{ m})}{1.0 \\times 10^{-3}\\text{ m}} = 9.0 \\times 10^{-4}\\text{ m} = 0.90\\text{ mm}$. The $3$rd bright fringe lies at $y_3 = 3\\beta = 3 \\times 0.90 = 2.70\\text{ mm}$.",
+    "source": "CBSE Class 12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-am-438-05",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** In any chemical reaction carried out in a sealed container, the total mass of the products equals the total mass of the reactants.\n**Reason (R):** According to Dalton's atomic theory and the Law of Conservation of Mass, atoms are neither created nor destroyed in a chemical reaction, only rearranged.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect conservation of total mass with the indestructibility of atoms in chemical reactions.",
+    "explanation": "Because chemical reactions only rearrange existing atoms without creating or destroying matter, total mass remains conserved in a closed system. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-flm-438-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "**Case Study:** A cricket fielder catches a fast ball of mass $0.15\\text{ kg}$ moving horizontally at $20\\text{ m s}^{-1}$ and brings it to rest in $0.10\\text{ s}$ by pulling his hands backward. What is the magnitude of the average force exerted by his hands, and what would the force have been if he had stopped the ball abruptly in $0.02\\text{ s}$?",
+    "options": [
+      "$30\\text{ N}$ (vs $150\\text{ N}$)",
+      "$15\\text{ N}$ (vs $75\\text{ N}$)",
+      "$30\\text{ N}$ (vs $60\\text{ N}$)",
+      "$300\\text{ N}$ (vs $150\\text{ N}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $F = \\frac{|\\Delta p|}{\\Delta t} = \\frac{m v}{\\Delta t}$.",
+    "explanation": "Change in momentum $|\\Delta p| = 0.15 \\times 20 = 3.0\\text{ kg m s}^{-1}$. Over $\\Delta t = 0.10\\text{ s}$, $F = \\frac{3.0}{0.10} = 30\\text{ N}$. Over $\\Delta t = 0.02\\text{ s}$, $F = \\frac{3.0}{0.02} = 150\\text{ N}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-fwsm-438-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Lever Class / Quantity) with Column II (Arrangement / Formula):\n**Column I**\nA. Class I lever\nB. Class II lever\nC. Class III lever\nD. Mechanical Advantage (MA)\n\n**Column II**\n(i) Effort ($E$) between Fulcrum ($F$) and Load ($L$) — e.g., tongs ($\text{MA} < 1$)\n(ii) Fulcrum ($F$) between Load ($L$) and Effort ($E$) — e.g., scissors\n(iii) $\\dfrac{\\text{Load }(L)}{\\text{Effort }(E)}$\n(iv) Load ($L$) between Fulcrum ($F$) and Effort ($E$) — e.g., nutcracker ($\text{MA} > 1$)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the mnemonic FLE (1-2-3) for which element sits in the middle: F in Class I, L in Class II, E in Class III.",
+    "explanation": "Class I has Fulcrum in the middle [A-(ii)]; Class II has Load in the middle [B-(iv)]; Class III has Effort in the middle [C-(i)]; and Mechanical Advantage is $L/E$ [D-(iii)].",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-grav-438-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "**Case Study:** A solid metal block of mass $4.0\\text{ kg}$ and volume $500\\text{ cm}^3$ ($5 \\times 10^{-4}\\text{ m}^3$) is completely submerged in water ($\\rho_w = 1000\\text{ kg m}^{-3}$, $g = 10\\text{ m s}^{-2}$). What is the density of the block, and what upward buoyant force acts on it?",
+    "options": [
+      "$8000\\text{ kg m}^{-3}$ and $5.0\\text{ N}$",
+      "$8000\\text{ kg m}^{-3}$ and $40.0\\text{ N}$",
+      "$2000\\text{ kg m}^{-3}$ and $5.0\\text{ N}$",
+      "$800\\text{ kg m}^{-3}$ and $5.0\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\rho = m/V$ for density and Archimedes' principle $F_B = \\rho_w V g$ for buoyant force.",
+    "explanation": "Density of the block $= \\frac{4.0\\text{ kg}}{5 \\times 10^{-4}\\text{ m}^3} = 8000\\text{ kg m}^{-3}$. Buoyant force $= \\rho_w V g = 1000 \\times (5 \\times 10^{-4}) \\times 10 = 5.0\\text{ N}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ifr-438-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** *Apis mellifera* (the Italian bee) is widely preferred for commercial honey production in India.\n**Reason (R):** *Apis mellifera* has high honey collection capacity, stings somewhat less, stays in a given beehive for long periods, and breeds very well.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT traits that make *Apis mellifera* ideal for commercial apiculture.",
+    "explanation": "The Italian bee (*Apis mellifera*) combines high honey yield, gentle temperament, strong hive retention, and rapid breeding—making it the preferred commercial bee species. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mpn-438-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements:\n**Statement I:** Particles of matter have spaces between them, are continuously moving, and attract each other, with inter-particle attraction strongest in solids and weakest in gases.\n**Statement II:** Increasing the exposed surface area of a liquid slows down its rate of evaporation.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Think about why spreading wet clothes out makes them dry faster.",
+    "explanation": "Matter consists of constantly moving, mutually attracting particles with intermolecular spaces (Statement I is true). Evaporation is a surface phenomenon, so increasing exposed surface area **increases** the rate of evaporation (Statement II is false).",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mot-438-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** The slope of a velocity-time ($v\\text{-}t$) graph gives the acceleration of a moving body, and a straight line inclined to the time axis represents uniform acceleration.\n**Reason (R):** Acceleration is defined as the rate of change of velocity ($a = \\frac{\\Delta v}{\\Delta t}$), which equals the slope of the $v\\text{-}t$ graph.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate $\\frac{\\Delta v}{\\Delta t}$ to the geometric slope of the $v\\text{-}t$ graph.",
+    "explanation": "Because the vertical-to-horizontal ratio on a $v\\text{-}t$ graph is $\\frac{\\Delta v}{\\Delta t} = a$, the slope directly measures acceleration, and a constant slope (straight inclined line) indicates uniform acceleration. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-snd-438-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "**Case Study:** A ship's SONAR transmits an ultrasound pulse straight downward to the seabed, and the reflected echo is detected $3.4\\text{ s}$ later. If the speed of sound in seawater is $1530\\text{ m s}^{-1}$, what is the depth of the seabed beneath the ship?",
+    "options": [
+      "$2601\\text{ m}$",
+      "$5202\\text{ m}$",
+      "$1300.5\\text{ m}$",
+      "$1530\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The pulse travels down to the seabed and back up, covering distance $2d = v \\times t$.",
+    "explanation": "Total round-trip distance $2d = v \\times t = 1530 \\times 3.4 = 5202\\text{ m}$. Dividing by $2$ gives the seabed depth $d = \\frac{5202}{2} = 2601\\text{ m}$.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-sa-438-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R):\n**Assertion (A):** Isobars such as ${}_{18}^{40}\\text{Ar}$ and ${}_{20}^{40}\\text{Ca}$ have the same mass number ($40$) but different chemical properties.\n**Reason (R):** Chemical properties of an element are governed by its atomic number (number of protons/electrons), which differs between isobars even though their total nucleon count is the same.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Isobars have different $Z$ (atomic number) and the same $A$ (mass number).",
+    "explanation": "Because isobars belong to different elements with different atomic numbers ($18$ vs $20$) and valence electron configurations, they exhibit different chemical properties despite having the same mass number ($40$). Both A and R are true, and R explains A.",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ful-438-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match Column I (Cell Organelle) with Column II (Primary Function):\n**Column I**\nA. Mitochondria\nB. Lysosomes\nC. Golgi apparatus\nD. Ribosomes\n\n**Column II**\n(i) Packaging, modification, and dispatch of ER products\n(ii) Powerhouse of the cell; synthesizes ATP\n(iii) Site of protein synthesis\n(iv) \"Suicide bags\" containing digestive enzymes",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Match ATP synthesis to mitochondria and cellular waste digestion to lysosomes.",
+    "explanation": "Mitochondria generate ATP [A-(ii)]; lysosomes contain hydrolytic enzymes [B-(iv)]; Golgi apparatus packages and dispatches ER products [C-(i)]; and ribosomes synthesize proteins [D-(iii)].",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-tis-438-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Tissues",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match Column I (Animal Tissue) with Column II (Structure / Function):\n**Column I**\nA. Squamous epithelium\nB. Adipose tissue\nC. Tendon\nD. Ligament\n\n**Column II**\n(i) Fibrous connective tissue joining skeletal muscle to bone\n(ii) Thin flat cells lining alveoli and blood vessels for diffusion\n(iii) Elastic connective tissue joining bone to bone\n(iv) Fat-storing connective tissue acting as thermal insulator",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish Tendon (muscle-to-bone) from Ligament (bone-to-bone).",
+    "explanation": "Squamous epithelium lines surfaces for diffusion [A-(ii)]; adipose tissue stores fat [B-(iv)]; tendons connect muscle to bone [C-(i)]; and ligaments connect bone to bone [D-(iii)].",
+    "source": "CBSE Class 9 Pattern (Original PYQ-Pattern)"
+  }
+]

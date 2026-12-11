@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_csat_basic_numeracy_509_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "The table below shows the quarterly production (in units) of three factories A, B, and C:\nFactory | Q1 | Q2 | Q3 | Q4\nA | 120 | 140 | 130 | 150\nB | 100 | 110 | 125 | 145\nC | 90 | 115 | 135 | 140\n\nWhat is the difference between the total annual production of Factory A and Factory C?",
+    "options": [
+      "40 units",
+      "50 units",
+      "60 units",
+      "70 units"
+    ],
+    "correctIndex": 2,
+    "hint": "Sum all four quarters for Factory A and Factory C separately, then subtract.",
+    "explanation": "Total annual production of Factory A = 120 + 140 + 130 + 150 = 540 units. Total annual production of Factory C = 90 + 115 + 135 + 140 = 480 units. Difference = 540 - 480 = 60 units.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_csat_logical_reasoning_509_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Consider the following table of scheduling constraints for four committee members (P, Q, R, S) across four time slots (9 AM, 10 AM, 11 AM, 12 PM), where each member takes exactly one distinct slot:\nMember | Constraint\nP | Later than Q\nQ | Immediately after S\nR | Not at 12 PM\nS | Either 9 AM or 11 AM\n\nWhich member is scheduled at 12 PM?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "correctIndex": 0,
+    "hint": "Test the two possible slots for S (9 AM or 11 AM) and check if P can still be scheduled later than Q.",
+    "explanation": "If S is at 11 AM, then Q (immediately after S) must be at 12 PM, leaving no slot after Q for P. Hence S must be at 9 AM and Q at 10 AM. The remaining slots (11 AM and 12 PM) go to R and P. Since R cannot be at 12 PM, R takes 11 AM and P takes 12 PM (which is later than Q at 10 AM).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_medieval_509_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 100,
+    "question": "Consider the following table regarding classical Indian texts and their primary subject matter:\nPair | Text | Subject / Field\n1 | Sulvasutras | Geometry and altar construction\n2 | Charaka Samhita | Ayurveda and internal medicine\n3 | Lilavati | Astronomy and planetary tables\n4 | Natyashastra | Dramaturgy, music, and aesthetics\n\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "Only one pair",
+      "Only two pairs",
+      "Only three pairs",
+      "All four pairs"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether Bhaskara II's Lilavati deals with arithmetic/mathematics or planetary astronomy.",
+    "explanation": "Pairs 1, 2, and 4 are correctly matched: the Sulvasutras deal with geometric principles for Vedic fire altars, Charaka Samhita is a foundational text of Ayurveda, and Bharata Muni's Natyashastra covers dramaturgy, music, and aesthetics. Pair 3 is incorrect because Bhaskara II's Lilavati is a treatise on arithmetic and mathematics (whereas Goladhyaya and Grahaganita in Siddhanta Shiromani cover astronomy).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_current_events_509_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Consider the following table of international groupings and their headquarters/secretariat locations:\nPair | Grouping | Headquarters / Secretariat\n1 | ASEAN | Jakarta, Indonesia\n2 | BIMSTEC | Dhaka, Bangladesh\n3 | Shanghai Cooperation Organisation (SCO) | Beijing, China\n4 | International Solar Alliance (ISA) | Gurugram, India\n\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "Only one pair",
+      "Only two pairs",
+      "Only three pairs",
+      "All four pairs"
+    ],
+    "correctIndex": 3,
+    "hint": "Verify the permanent Secretariat locations (note that SCO's Secretariat is distinct from its RATS office in Tashkent).",
+    "explanation": "All four pairs are correctly matched: ASEAN's Secretariat is in Jakarta (Indonesia), BIMSTEC's permanent Secretariat is in Dhaka (Bangladesh), SCO's permanent Secretariat is in Beijing (China), and the International Solar Alliance (ISA) is headquartered in Gurugram (India).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_geography_env_509_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "Consider the following table of Biosphere Reserves in India and their respective states:\nPair | Biosphere Reserve | State(s)\n1 | Nokrek | Meghalaya\n2 | Similipal | Odisha\n3 | Dibru-Saikhowa | Arunachal Pradesh\n4 | Agasthyamalai | Kerala and Tamil Nadu\n\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "Only one pair",
+      "Only two pairs",
+      "Only three pairs",
+      "All four pairs"
+    ],
+    "correctIndex": 2,
+    "hint": "Check which northeastern state hosts the Dibru-Saikhowa Biosphere Reserve.",
+    "explanation": "Pairs 1, 2, and 4 are correctly matched: Nokrek is in Meghalaya, Similipal is in Odisha, and Agasthyamalai spans Kerala and Tamil Nadu. Pair 3 is incorrect because Dibru-Saikhowa Biosphere Reserve is located in Assam (Dibrugarh and Tinsukia districts), not Arunachal Pradesh.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_contemp_world_509_06",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of international organisations or treaties and their effective/founding years:\nEntry | Organisation / Treaty | Year\nA | European Union (Maastricht Treaty effective) | 1993\nB | World Trade Organization (WTO) | 1995\nC | ASEAN (Bangkok Declaration) | 1967\nD | Kyoto Protocol (entered into force) | 1997\n\nWhich entry in the table above contains an incorrect year?",
+    "options": [
+      "Entry A",
+      "Entry B",
+      "Entry C",
+      "Entry D"
+    ],
+    "correctIndex": 3,
+    "hint": "Distinguish between the year the Kyoto Protocol was adopted and the year it actually entered into force.",
+    "explanation": "Entry D is incorrect: the Kyoto Protocol was adopted in December 1997, but it entered into force on 16 February 2005. Entries A (1993), B (1995), and C (1967) are accurate.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_indian_const_509_07",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In the Lok Sabha with a total membership of 543, a Constitution Amendment Bill under Article 368 requires a majority of the total membership of the House and a majority of not less than two-thirds of the members present and voting. If 450 members are present and 420 members vote (with 30 abstaining), calculate the minimum number of affirmative votes required to pass the bill in that sitting.",
+    "options": [
+      "272",
+      "280",
+      "300",
+      "362"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute both thresholds—half of total membership (+1) and two-thirds of members present and voting—and take the larger requirement.",
+    "explanation": "Under Article 368, both conditions must be met: (1) Majority of total membership of 543 is 272; (2) Two-thirds of members present and voting (420) is (2/3) * 420 = 280 (abstentions are excluded from 'present and voting'). Since both conditions must hold, the minimum affirmative votes required is max(272, 280) = 280.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_ied_509_08",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of milestones in Indian economic policy:\nPair | Policy / Milestone | Year\n1 | Industrial Policy Resolution (Second) | 1956\n2 | MRTP Act enacted | 1969\n3 | New Economic Policy (LPG Reforms) | 1991\n4 | Goods and Services Tax (GST) implemented | 2016\n\nWhich pair in the table above is incorrectly matched?",
+    "options": [
+      "Pair 1",
+      "Pair 2",
+      "Pair 3",
+      "Pair 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Distinguish between the year the GST Constitutional Amendment Act was passed and the year GST was rolled out.",
+    "explanation": "Pair 4 is incorrectly matched: while the 101st Constitutional Amendment Act was passed in 2016, the Goods and Services Tax (GST) was implemented across India on 1 July 2017. Pairs 1 (1956), 2 (1969), and 3 (1991) are correct.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_micro_509_09",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A competitive firm's total cost function is $TC(Q) = 100 + 20Q + 2Q^2$, where $Q$ is output in units. If the market price is $P = 60$, calculate the firm's profit-maximizing output $Q^*$ and maximum profit $\\pi$.",
+    "options": [
+      "Q* = 10, Profit = 100",
+      "Q* = 10, Profit = 200",
+      "Q* = 15, Profit = 150",
+      "Q* = 8, Profit = 92"
+    ],
+    "correctIndex": 0,
+    "hint": "Set price equal to marginal cost ($P = MC = d(TC)/dQ$) to find $Q^*$, then compute $TR - TC$.",
+    "explanation": "Marginal cost is $MC(Q) = d(TC)/dQ = 20 + 4Q$. Setting $P = MC$ gives $60 = 20 + 4Q$, so $4Q = 40$ and $Q^* = 10$. At $Q^* = 10$, $TR = 60 \\times 10 = 600$ and $TC = 100 + 20(10) + 2(10)^2 = 500$. Hence maximum profit $\\pi = 600 - 500 = 100$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_macro_509_10",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of national income aggregates (in ₹ crore) for an economy:\nItem | Amount (₹ crore)\nGDP at Market Price ($GDP_{MP}$) | 5000\nDepreciation (Consumption of Fixed Capital) | 400\nNet Factor Income from Abroad ($NFIA$) | -150\nNet Indirect Taxes ($NIT$) | 350\n\nUsing the table above, calculate the National Income ($NNP_{FC}$).",
+    "options": [
+      "₹ 4100 crore",
+      "₹ 4400 crore",
+      "₹ 4800 crore",
+      "₹ 4900 crore"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert Gross to Net (subtract Depreciation), Domestic to National (add NFIA), and Market Price to Factor Cost (subtract NIT).",
+    "explanation": "National Income is $NNP_{FC} = GDP_{MP} - \\text{Depreciation} + NFIA - NIT = 5000 - 400 + (-150) - 350 = 4100$ ₹ crore.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_post_indep_509_11",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of commissions in post-independence India and their primary mandate:\nPair | Commission | Primary Mandate / Outcome\n1 | States Reorganisation Commission (1953) | Recommended reorganisation of states on a linguistic basis\n2 | Shah Commission (1977) | Inquiry into excesses committed during the 1975–77 Emergency\n3 | Mandal Commission (1979) | Identified SEBCs and recommended 27% reservation for OBCs\n4 | Sarkaria Commission (1983) | Recommended abolition of the Planning Commission\n\nWhich pair in the table above is incorrectly matched?",
+    "options": [
+      "Pair 1",
+      "Pair 2",
+      "Pair 3",
+      "Pair 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the core constitutional domain examined by the Justice R.S. Sarkaria Commission.",
+    "explanation": "Pair 4 is incorrect: the Sarkaria Commission (1983) was constituted to examine and review the working of Centre-State relations in India, not to recommend the abolition of the Planning Commission. Pairs 1, 2, and 3 are accurately matched.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cuet_ug_eng_rc_inference_509_12",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following table summarizing four arguments from a passage on urban transit policy:\nArgument | Premise | Proposed Inference\nI | Bus rapid transit (BRT) costs 1/10th of metro rail per km | BRT should replace all existing metro lines immediately\nII | Peak-hour congestion rises when private car lanes expand | Expanding highways induces additional private vehicle demand\nIII | Subsidized off-peak fares shifted 18% of riders out of rush hour | Dynamic pricing can help flatten peak transit crowding\nIV | Cycling lanes saw low use in cities lacking safe intersections | Network continuity influences commuter adoption\n\nWhich argument draws an inference that commits an unwarranted overgeneralization beyond its premise?",
+    "options": [
+      "Argument I",
+      "Argument II",
+      "Argument III",
+      "Argument IV"
+    ],
+    "correctIndex": 0,
+    "hint": "Look for the inference that leaps from a single cost metric to an extreme universal policy action.",
+    "explanation": "Argument I leaps from a single construction-cost comparison (1/10th per km) to the sweeping claim that BRT should replace all existing metro lines immediately, ignoring passenger capacity, sunk capital, and corridor demand. Arguments II, III, and IV draw measured inferences supported by their premises.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cuet_ug_eng_verbal_rearrange_509_13",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Verbal Ability & Rearrangement",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of jumbled sentence fragments labelled P, Q, R, and S:\nLabel | Fragment\nP | that the most enduring scientific breakthroughs often emerge\nQ | History of physics repeatedly demonstrates\nR | when anomalous experimental data challenge\nS | long-standing theoretical consensus\n\nWhich sequence arranges the fragments into a grammatically coherent sentence?",
+    "options": [
+      "Q-P-R-S",
+      "P-Q-R-S",
+      "Q-R-P-S",
+      "R-S-Q-P"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the main clause subject-verb pair first ('History of physics repeatedly demonstrates'), then attach the 'that'-clause.",
+    "explanation": "Q provides the main subject and transitive verb ('History of physics repeatedly demonstrates'), followed by the noun clause P ('that the most enduring scientific breakthroughs often emerge'), the adverbial time clause R ('when anomalous experimental data challenge'), and its object S ('long-standing theoretical consensus'). Thus Q-P-R-S is correct.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cuet_ug_eng_vocab_syn_ant_509_14",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Vocabulary, Synonyms & Antonyms",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following table of words and their proposed antonyms:\nRow | Word | Proposed Antonym\n1 | Ephemeral | Transient\n2 | Pragmatic | Idealistic\n3 | Candour | Duplicity\n4 | Mitigate | Aggravate\n\nWhich row pairs a word with its synonym rather than its antonym?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 0,
+    "hint": "Both 'ephemeral' and 'transient' describe something that lasts for only a brief time.",
+    "explanation": "In Row 1, 'ephemeral' and 'transient' are synonyms meaning short-lived or temporary (antonyms would be 'permanent' or 'enduring'). Rows 2, 3, and 4 present valid antonym pairs.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cuet_ug_gt_gk_current_affairs_509_15",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "General Knowledge & Current Affairs",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of Indian constitutional bodies and their respective Articles in the Constitution of India:\nRow | Constitutional Body | Article\n1 | Election Commission of India | Article 324\n2 | Finance Commission | Article 280\n3 | Comptroller and Auditor General (CAG) | Article 148\n4 | Union Public Service Commission (UPSC) | Article 356\n\nWhich row in the table above is incorrectly matched?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Article 356 deals with failure of constitutional machinery in States (President's Rule), not public service commissions.",
+    "explanation": "Row 4 is incorrectly matched: the Union Public Service Commission (UPSC) and State Public Service Commissions are provided under Article 315, whereas Article 356 deals with President's Rule in States. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  }
+]

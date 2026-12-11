@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-math-itf-483-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On the principal-value graph of $y = \\cos^{-1} x$ (domain $[-1, 1]$, range $[0, \\pi]$), a point $P$ has $x$-coordinate $-\\frac{\\sqrt{3}}{2}$. What is the $y$-coordinate of $P$, and what is the value of $\\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right)$?",
+    "options": [
+      "$y = \\frac{5\\pi}{6}$ and $\\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right) = \\frac{5\\pi}{6}$",
+      "$y = -\\frac{\\pi}{6}$ and $\\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right) = \\frac{7\\pi}{6}$",
+      "$y = \\frac{2\\pi}{3}$ and $\\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right) = \\frac{2\\pi}{3}$",
+      "$y = \\frac{5\\pi}{6}$ and $\\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right) = \\frac{7\\pi}{6}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The principal value of $\\cos^{-1} x$ must lie in $[0, \\pi]$, and $\\cos^{-1}(-x) = \\pi - \\cos^{-1}(x)$.",
+    "explanation": "For $x = -\\frac{\\sqrt{3}}{2}$, $y = \\cos^{-1}\\left(-\\frac{\\sqrt{3}}{2}\\right) = \\pi - \\frac{\\pi}{6} = \\frac{5\\pi}{6} \\in [0, \\pi]$. Similarly, $\\cos\\frac{7\\pi}{6} = -\\frac{\\sqrt{3}}{2}$, so $\\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right) = \\cos^{-1}\\left(-\\frac{\\sqrt{3}}{2}\\right) = \\frac{5\\pi}{6}$ (not $\\frac{7\\pi}{6}$, which lies outside $[0, \\pi]$).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-lpp-483-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Linear Programming Concept) with List II (Definition / Property):\nList I:\nA. Feasible region\nB. Objective function\nC. Corner point theorem\nD. Unbounded feasible region\nList II:\n1. Linear function $Z = ax + by$ to be maximised or minimised\n2. May or may not have an optimal value; requires testing the open half-plane $ax + by > M$ (or $< m$)\n3. Common region satisfying all constraints including $x \\ge 0, y \\ge 0$\n4. Optimal value over a bounded feasible region always occurs at a vertex",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Match each LPP term to its standard graphical/algebraic role.",
+    "explanation": "The feasible region is the common region satisfying all constraints (A-3); the objective function is $Z = ax + by$ (B-1); the corner point theorem guarantees optima at vertices for bounded regions (C-4); and unbounded regions require testing the open half-plane to confirm optimality (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-mat-483-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a matrix-chain block diagram, matrix $A$ has order $2 \\times 3$, matrix $B$ has order $3 \\times 4$, and matrix $C$ has order $4 \\times 2$. Which statement about the products $(AB)C$ and $C^T B^T$ is correct?",
+    "options": [
+      "Both $(AB)C$ and $C^T B^T$ are defined, with orders $2 \\times 2$ and $2 \\times 3$, respectively",
+      "$(AB)C$ has order $3 \\times 2$, and $C^T B^T$ is undefined",
+      "Both $(AB)C$ and $C^T B^T$ have order $2 \\times 4$",
+      "$(AB)C$ is undefined, while $C^T B^T$ has order $4 \\times 3$"
+    ],
+    "correctIndex": 0,
+    "hint": "For $X_{m \\times n} Y_{n \\times p}$, the inner dimensions must match and the product has order $m \\times p$; taking transpose swaps rows and columns.",
+    "explanation": "Since $A$ is $2 \\times 3$ and $B$ is $3 \\times 4$, $AB$ is $2 \\times 4$. Multiplying by $C$ ($4 \\times 2$) gives $(AB)C$ of order $2 \\times 2$. Meanwhile, $C^T$ is $2 \\times 4$ and $B^T$ is $4 \\times 3$, so $C^T B^T$ is defined with order $2 \\times 3$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-prob-483-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Bag I contains $3$ red and $4$ black balls, while Bag II contains $5$ red and $6$ black balls. One bag is chosen at random (each equally likely) and one ball is drawn from it, which turns out to be red. Using Bayes' theorem, what is the probability that the ball was drawn from Bag II?",
+    "options": [
+      "$\\frac{35}{68}$",
+      "$\\frac{33}{68}$",
+      "$\\frac{5}{11}$",
+      "$\\frac{35}{77}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $P(E_2 \\mid R) = \\frac{P(E_2)P(R \\mid E_2)}{P(E_1)P(R \\mid E_1) + P(E_2)P(R \\mid E_2)}$ with $P(R \\mid E_1) = \\frac{3}{7}$ and $P(R \\mid E_2) = \\frac{5}{11}$.",
+    "explanation": "Let $E_1$ and $E_2$ be the events of choosing Bag I and Bag II, so $P(E_1) = P(E_2) = \\frac{1}{2}$. Then $P(R \\mid E_1) = \\frac{3}{7}$ and $P(R \\mid E_2) = \\frac{5}{11}$. By Bayes' theorem, $P(E_2 \\mid R) = \\frac{\\frac{1}{2} \\cdot \\frac{5}{11}}{\\frac{1}{2} \\cdot \\frac{3}{7} + \\frac{1}{2} \\cdot \\frac{5}{11}} = \\frac{5/11}{3/7 + 5/11} = \\frac{35}{33 + 35} = \\frac{35}{68}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-rf-483-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Let $A = \\{1, 2, 3, 4\\}$ and $B = \\{a, b, c\\}$. How many total functions can be defined from $A$ to $B$, and how many of these are onto (surjective) functions?",
+    "options": [
+      "$81$ total functions and $36$ onto functions",
+      "$64$ total functions and $24$ onto functions",
+      "$81$ total functions and $48$ onto functions",
+      "$12$ total functions and $6$ onto functions"
+    ],
+    "correctIndex": 0,
+    "hint": "Total functions $= 3^4$; for onto functions, subtract functions whose range misses at least one element of $B$ using inclusion-exclusion.",
+    "explanation": "Each of the $4$ elements of $A$ has $3$ choices in $B$, giving $3^4 = 81$ total functions. By inclusion-exclusion, the number of onto functions onto the $3$-element set $B$ is $3^4 - \\binom{3}{1}2^4 + \\binom{3}{2}1^4 = 81 - 48 + 3 = 36$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-3d-483-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a 3D coordinate diagram, two skew lines are given by $L_1: \\vec{r} = (\\hat{i} + 2\\hat{j} + \\hat{k}) + \\lambda(\\hat{i} - \\hat{j} + \\hat{k})$ and $L_2: \\vec{r} = (2\\hat{i} - \\hat{j} - \\hat{k}) + \\mu(2\\hat{i} + \\hat{j} + 2\\hat{k})$. What is the shortest distance between $L_1$ and $L_2$?",
+    "options": [
+      "$\\frac{3\\sqrt{2}}{2}\\text{ units}$",
+      "$3\\sqrt{2}\\text{ units}$",
+      "$\\frac{9}{\\sqrt{2}}\\text{ units}$",
+      "$\\frac{\\sqrt{2}}{2}\\text{ units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|}$.",
+    "explanation": "Here $\\vec{a}_2 - \\vec{a}_1 = \\hat{i} - 3\\hat{j} - 2\\hat{k}$ and $\\vec{b}_1 \\times \\vec{b}_2 = (\\hat{i} - \\hat{j} + \\hat{k}) \\times (2\\hat{i} + \\hat{j} + 2\\hat{k}) = -3\\hat{i} + 3\\hat{k}$, with $|\\vec{b}_1 \\times \\vec{b}_2| = \\sqrt{(-3)^2 + 3^2} = 3\\sqrt{2}$. The dot product is $(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2) = 1(-3) + (-3)(0) + (-2)(3) = -9$. Thus, $d = \\frac{|-9|}{3\\sqrt{2}} = \\frac{3}{\\sqrt{2}} = \\frac{3\\sqrt{2}}{2}\\text{ units}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-vec-483-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A vector diagram shows a parallelogram whose adjacent sides are $\\vec{a} = 3\\hat{i} + \\hat{j} + 4\\hat{k}$ and $\\vec{b} = \\hat{i} - \\hat{j} + \\hat{k}$. What is the area of the parallelogram, and what is a unit vector perpendicular to its plane?",
+    "options": [
+      "Area $= \\sqrt{42}\\text{ sq. units}$; unit vector $= \\frac{5\\hat{i} + \\hat{j} - 4\\hat{k}}{\\sqrt{42}}$",
+      "Area $= \\frac{\\sqrt{42}}{2}\\text{ sq. units}$; unit vector $= \\frac{5\\hat{i} - \\hat{j} - 4\\hat{k}}{\\sqrt{42}}$",
+      "Area $= \\sqrt{26}\\text{ sq. units}$; unit vector $= \\frac{3\\hat{i} + \\hat{j} + 4\\hat{k}}{\\sqrt{26}}$",
+      "Area $= 6\\text{ sq. units}$; unit vector $= \\frac{5\\hat{i} + \\hat{j} - 4\\hat{k}}{6}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\vec{a} \\times \\vec{b}$; its magnitude is the parallelogram's area and $\\frac{\\vec{a} \\times \\vec{b}}{|\\vec{a} \\times \\vec{b}|}$ is a unit normal.",
+    "explanation": "Computing the cross product: $\\vec{a} \\times \\vec{b} = (1 - (-4))\\hat{i} - (3 - 4)\\hat{j} + (-3 - 1)\\hat{k} = 5\\hat{i} + \\hat{j} - 4\\hat{k}$. Its magnitude (area of the parallelogram) is $\\sqrt{5^2 + 1^2 + (-4)^2} = \\sqrt{42}\\text{ sq. units}$, and the unit vector perpendicular to the plane is $\\frac{5\\hat{i} + \\hat{j} - 4\\hat{k}}{\\sqrt{42}}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ac-483-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A series $LCR$ circuit with $R = 40\\text{ }\\Omega$, $L = 0.2\\text{ H}$, and $C = 20\\text{ }\\mu\\text{F}$ is connected to a variable-frequency $200\\text{ V}$ (rms) AC source. What are the resonant angular frequency $\\omega_r$ and the rms current in the circuit at resonance?",
+    "options": [
+      "$\\omega_r = 500\\text{ rad s}^{-1}$ and $I_{\\text{rms}} = 5\\text{ A}$",
+      "$\\omega_r = 250\\text{ rad s}^{-1}$ and $I_{\\text{rms}} = 5\\text{ A}$",
+      "$\\omega_r = 500\\text{ rad s}^{-1}$ and $I_{\\text{rms}} = 10\\text{ A}$",
+      "$\\omega_r = 1000\\text{ rad s}^{-1}$ and $I_{\\text{rms}} = 4\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\omega_r = \\frac{1}{\\sqrt{LC}}$ and note that at resonance, impedance $Z = R$.",
+    "explanation": "At resonance, $\\omega_r = \\frac{1}{\\sqrt{LC}} = \\frac{1}{\\sqrt{0.2 \\times 20 \\times 10^{-6}}} = \\frac{1}{\\sqrt{4 \\times 10^{-6}}} = \\frac{1}{2 \\times 10^{-3}} = 500\\text{ rad s}^{-1}$. Since $X_L = X_C$, the impedance equals $R = 40\\text{ }\\Omega$, so $I_{\\text{rms}} = \\frac{V_{\\text{rms}}}{R} = \\frac{200}{40} = 5\\text{ A}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-at-483-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Hydrogen Spectral Series) with List II (Spectral Region and Lower Energy Level $n_1$):\nList I:\nA. Lyman series\nB. Balmer series\nC. Paschen series\nD. Brackett series\nList II:\n1. Visible region ($n_1 = 2$)\n2. Infrared region ($n_1 = 4$)\n3. Ultraviolet region ($n_1 = 1$)\n4. Infrared region ($n_1 = 3$)",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Transitions ending at $n_1 = 1$ emit UV photons (Lyman), and those ending at $n_1 = 2$ emit visible photons (Balmer).",
+    "explanation": "Lyman series corresponds to $n_1 = 1$ in the ultraviolet region (A-3); Balmer series corresponds to $n_1 = 2$ in the visible region (B-1); Paschen series corresponds to $n_1 = 3$ in the infrared region (C-4); and Brackett series corresponds to $n_1 = 4$ in the infrared region (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ce-483-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A cell of emf $\\mathcal{E} = 2.0\\text{ V}$ and internal resistance $r = 0.5\\text{ }\\Omega$ is connected across an external resistor $R = 3.5\\text{ }\\Omega$, with an ammeter in series and an ideal voltmeter across the cell terminals. What are the ammeter reading $I$ and the voltmeter reading $V$?",
+    "options": [
+      "$I = 0.5\\text{ A}$ and $V = 1.75\\text{ V}$",
+      "$I = 0.5\\text{ A}$ and $V = 2.00\\text{ V}$",
+      "$I = 0.57\\text{ A}$ and $V = 1.75\\text{ V}$",
+      "$I = 4.0\\text{ A}$ and $V = 1.50\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $I = \\frac{\\mathcal{E}}{R + r}$ and $V = \\mathcal{E} - Ir$.",
+    "explanation": "The circuit current is $I = \\frac{\\mathcal{E}}{R + r} = \\frac{2.0}{3.5 + 0.5} = \\frac{2.0}{4.0} = 0.5\\text{ A}$. The terminal potential difference across the cell is $V = \\mathcal{E} - Ir = 2.0 - (0.5)(0.5) = 1.75\\text{ V}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-dnrm-483-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Monochromatic light of photon energy $4.5\\text{ eV}$ is incident on a metal surface whose work function is $\\phi_0 = 2.5\\text{ eV}$. What are the maximum kinetic energy $K_{\\max}$ of the emitted photoelectrons and the stopping potential $V_0$?",
+    "options": [
+      "$K_{\\max} = 2.0\\text{ eV}$ and $V_0 = 2.0\\text{ V}$",
+      "$K_{\\max} = 7.0\\text{ eV}$ and $V_0 = 7.0\\text{ V}$",
+      "$K_{\\max} = 2.0\\text{ eV}$ and $V_0 = 4.5\\text{ V}$",
+      "$K_{\\max} = 1.8\\text{ eV}$ and $V_0 = 2.5\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Einstein's photoelectric equation $K_{\\max} = h\\nu - \\phi_0$ and $K_{\\max} = eV_0$.",
+    "explanation": "By Einstein's photoelectric equation, $K_{\\max} = h\\nu - \\phi_0 = 4.5\\text{ eV} - 2.5\\text{ eV} = 2.0\\text{ eV}$. Since $K_{\\max} = eV_0$, the stopping potential is $V_0 = 2.0\\text{ V}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ecf-483-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A schematic diagram shows a closed Gaussian surface $S$ enclosing three point charges $+2q$, $-q$, and $+3q$, while a fourth charge $+4q$ lies outside $S$. According to Gauss's law, what is the net outward electric flux $\\Phi_E$ through $S$, and which charges contribute to the electric field $\\vec{E}$ at points on $S$?",
+    "options": [
+      "$\\Phi_E = \\frac{4q}{\\varepsilon_0}$; $\\vec{E}$ on $S$ is produced by all charges (both inside and outside $S$)",
+      "$\\Phi_E = \\frac{8q}{\\varepsilon_0}$; $\\vec{E}$ on $S$ is produced only by charges inside $S$",
+      "$\\Phi_E = \\frac{4q}{\\varepsilon_0}$; $\\vec{E}$ on $S$ is produced only by charges inside $S$",
+      "$\\Phi_E = 0$; $\\vec{E}$ on $S$ is produced only by the $+4q$ charge outside $S$"
+    ],
+    "correctIndex": 0,
+    "hint": "The net flux depends only on $q_{\\text{enclosed}}$, whereas the field $\\vec{E}$ at any point obeys superposition of all charges.",
+    "explanation": "By Gauss's law, $\\Phi_E = \\frac{q_{\\text{enclosed}}}{\\varepsilon_0} = \\frac{2q - q + 3q}{\\varepsilon_0} = \\frac{4q}{\\varepsilon_0}$; the exterior charge $+4q$ contributes zero net flux through $S$. However, the electric field $\\vec{E}$ at points on $S$ is the resultant field due to all charges present, both inside and outside $S$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emi-483-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: Lenz's law states that the polarity of induced emf is such that it tends to produce a current which opposes the change in magnetic flux that produced it.\nStatement II: Lenz's law is a direct consequence of the law of conservation of energy.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Think about what would happen if induced current aided the flux change instead of opposing it.",
+    "explanation": "Statement I accurately states Lenz's law. Statement II is also correct: mechanical work must be done against the opposing magnetic force to maintain the flux change, and that work is converted into electrical energy, upholding conservation of energy.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emw-483-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a 3D diagram of a plane electromagnetic wave propagating in vacuum, at a given instant the electric field vector $\\vec{E}$ points along the $+y$-axis and the magnetic field vector $\\vec{B}$ points along the $+z$-axis. In which direction is the wave propagating, and what is the ratio of the field amplitudes $E_0 / B_0$?",
+    "options": [
+      "Along the $+x$-axis, with $E_0 / B_0 = c$",
+      "Along the $-x$-axis, with $E_0 / B_0 = c$",
+      "Along the $+x$-axis, with $E_0 / B_0 = 1/c$",
+      "Along the $+y$-axis, with $E_0 / B_0 = c^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "The direction of propagation is given by $\\vec{E} \\times \\vec{B}$ (right-hand rule).",
+    "explanation": "The propagation direction of an electromagnetic wave is along $\\vec{E} \\times \\vec{B}$. Since $\\hat{j} \\times \\hat{k} = \\hat{i}$, the wave propagates along the $+x$-axis. In vacuum, the electric and magnetic field amplitudes satisfy $E_0 / B_0 = c$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-epc-483-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\nStatement I: When a dielectric slab of dielectric constant $K > 1$ is inserted to completely fill the space between the plates of a parallel-plate capacitor while the battery remains connected, both the capacitance $C$ and the charge $Q$ increase by a factor of $K$, while the potential difference $V$ remains constant.\nStatement II: In this battery-connected process, the electrostatic energy stored in the capacitor decreases by a factor of $K$.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "With $V$ held constant by the battery, use $U = \\frac{1}{2}CV^2$ to see how stored energy changes when $C$ increases to $KC$.",
+    "explanation": "With the battery connected, $V$ stays constant while $C$ increases to $KC$, so $Q = CV$ increases to $KQ$ (Statement I is correct). However, the stored energy $U = \\frac{1}{2}CV^2$ becomes $U' = \\frac{1}{2}(KC)V^2 = KU$, so it increases by a factor of $K$ rather than decreasing (Statement II is incorrect).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]

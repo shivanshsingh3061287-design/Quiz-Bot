@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-chem-sol-459-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "At $300\\text{ K}$, $18\\text{ g}$ of glucose ($M = 180\\text{ g mol}^{-1}$) is dissolved in water to make $1.0\\text{ L}$ of solution. Taking $R = 0.082\\text{ L atm K}^{-1}\\text{ mol}^{-1}$, what is the osmotic pressure of this glucose solution, and by what factor would the osmotic pressure increase for an equimolar ($0.10\\text{ M}$) aqueous $\\text{K}_2\\text{SO}_4$ solution assuming $100\\%$ dissociation?",
+    "options": [
+      "$2.46\\text{ atm}$ and $3$ times",
+      "$2.46\\text{ atm}$ and $2$ times",
+      "$4.92\\text{ atm}$ and $3$ times",
+      "$1.23\\text{ atm}$ and $4$ times"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\Pi = iCRT$, with $i = 1$ for glucose and $i = 3$ for completely dissociated $\\text{K}_2\\text{SO}_4$.",
+    "explanation": "The molarity of glucose is $C = \\frac{18/180}{1.0} = 0.10\\text{ M}$, so $\\Pi_{\\text{glucose}} = 0.10 \\times 0.082 \\times 300 = 2.46\\text{ atm}$. Since $\\text{K}_2\\text{SO}_4 \\to 2\\text{K}^+ + \\text{SO}_4^{2-}$ gives $i = 3$ ions at complete dissociation, an equimolar $\\text{K}_2\\text{SO}_4$ solution has $3$ times the osmotic pressure.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-df-459-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Match the $d$- and $f$-block phenomena in List I with their explanations or observations in List II:\nList I:\n(A) Lanthanoid contraction\n(B) Greater stability of $\\text{Cu}^{2+}(aq)$ over $\\text{Cu}^+(aq)$\n(C) Reaction of $\\text{MnO}_4^-$ with $\\text{Fe}^{2+}$ in acidic medium\n(D) Reaction of $\\text{Cr}_2\\text{O}_7^{2-}$ with $\\text{I}^-$ in acidic medium\n\nList II:\n(I) Purple $\\text{MnO}_4^-$ is reduced to nearly colourless $\\text{Mn}^{2+}$\n(II) Poor shielding by $4f$ electrons causes a steady decrease in atomic/ionic radii across lanthanoids\n(III) High negative hydration enthalpy of $\\text{Cu}^{2+}(aq)$ compensates for its second ionization enthalpy\n(IV) Orange $\\text{Cr}_2\\text{O}_7^{2-}$ is reduced to green $\\text{Cr}^{3+}$ while $\\text{I}^-$ is oxidized to $\\text{I}_2$",
+    "options": [
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the cause of lanthanoid contraction and the characteristic redox colour changes of $\\text{MnO}_4^-$ and $\\text{Cr}_2\\text{O}_7^{2-}$.",
+    "explanation": "Lanthanoid contraction stems from poor $4f$ shielding (II); $\\text{Cu}^{2+}(aq)$ is stabilized by its large hydration enthalpy (III); acidic $\\text{MnO}_4^-$ reduces to $\\text{Mn}^{2+}$ (I); and acidic $\\text{Cr}_2\\text{O}_7^{2-}$ reduces to $\\text{Cr}^{3+}$ while oxidizing $\\text{I}^-$ to $\\text{I}_2$ (IV).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-dsn-459-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Trace the stack-based evaluation of the postfix expression `6 3 + 2 * 8 4 / -`. What are the final value left on the stack and the maximum number of elements held in the stack at any point during evaluation?",
+    "options": [
+      "Final value $= 16$ and maximum stack size $= 3$",
+      "Final value $= 16$ and maximum stack size $= 2$",
+      "Final value $= 14$ and maximum stack size $= 3$",
+      "Final value $= 18$ and maximum stack size $= 4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Push operands onto the stack and pop two operands whenever an operator is encountered, tracking the stack length at each step.",
+    "explanation": "Tracing the stack: `6` $\\to$ `[6]`; `3` $\\to$ `[6,3]`; `+` $\\to$ `[9]`; `2` $\\to$ `[9,2]`; `*` $\\to$ `[18]`; `8` $\\to$ `[18,8]`; `4` $\\to$ `[18,8,4]` (peak size $3$); `/` $\\to$ `[18,2]`; `-` $\\to$ `[16]`. Thus the final result is $16$ and the maximum stack size is $3$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-sql-459-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A table `ORDERS(OrderID, CustID, Amount, City)` contains $6$ rows: `(101,'C1',500,'Delhi')`, `(102,'C2',1200,'Mumbai')`, `(103,'C1',700,'Delhi')`, `(104,'C3',300,'Delhi')`, `(105,'C2',800,'Mumbai')`, and `(106,'C4',NULL,'Chennai')`. What is returned by `SELECT COUNT(*), COUNT(Amount), SUM(Amount) FROM ORDERS;` and which city is returned by `SELECT City, SUM(Amount) FROM ORDERS GROUP BY City HAVING SUM(Amount) > 1600;`?",
+    "options": [
+      "`6, 5, 3500` and `Mumbai` ($2000$)",
+      "`6, 6, 3500` and `Mumbai` ($2000$)",
+      "`5, 5, 3500` and `Delhi` ($1500$)",
+      "`6, 5, 3500` and both `Delhi` and `Mumbai`"
+    ],
+    "correctIndex": 0,
+    "hint": "`COUNT(*)` counts all rows including `NULL`s, whereas `COUNT(column)` and `SUM(column)` ignore `NULL` values.",
+    "explanation": "`COUNT(*)` counts all $6$ rows, `COUNT(Amount)` counts the $5$ non-NULL amounts, and `SUM(Amount)` totals $500+1200+700+300+800 = 3500$. Grouping by `City` gives Delhi $= 1500$, Mumbai $= 2000$, Chennai $= \\text{NULL}$; only `Mumbai` satisfies `HAVING SUM(Amount) > 1600`.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-efh-459-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Case Study: A text file `notes.txt` contains `\"Hello\\nWorld\\nPython\"`. A script runs `with open(\"notes.txt\", \"r\") as f: data = f.readlines(); print(len(data), type(data).__name__)`. What is printed, and what is the advantage of the `with` statement?",
+    "options": [
+      "`3 list`; `with` automatically closes the file even if an exception occurs",
+      "`3 str`; `with` prevents reading newline characters",
+      "`18 list`; `with` opens the file in binary mode by default",
+      "`2 list`; `with` flushes output only on manual `close()`"
+    ],
+    "correctIndex": 0,
+    "hint": "`readlines()` returns a list of lines, and `with` acts as a context manager for safe resource cleanup.",
+    "explanation": "`f.readlines()` reads all lines into a Python `list` (`['Hello\\n', 'World\\n', 'Python']`) of length $3$, printing `3 list`. The `with` context manager guarantees `f.close()` is called automatically upon exiting the block, even if an error occurs.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-fpp-459-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Case Extract (*Keeping Quiet* by Pablo Neruda): \"Perhaps the Earth can teach us / as when everything seems dead / and later proves to be alive. / Now I'll count up to twelve / and you keep quiet and I will go.\"\nWhat core philosophical insight does Neruda convey through the Earth metaphor?",
+    "options": [
+      "Apparent stillness is not death or total inactivity, but a phase of quiet renewal that nurtures life and self-reflection",
+      "Humanity should abandon all productive work permanently and cease every form of activity",
+      "Nature is indifferent to human destruction and never regenerates after winter",
+      "Counting to twelve is a religious ritual intended to halt industrial progress forever"
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast \"total inactivity\" with quiet introspection and seasonal renewal in nature.",
+    "explanation": "Neruda uses the Earth's seasonal dormancy—appearing lifeless in winter yet bursting with life in spring—to show that brief, peaceful stillness fosters renewal and mutual understanding rather than death or stagnation.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-rccw-459-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding CBSE Class 12 formal writing formats:\nStatement I: In a formal Letter to the Editor, the sender's address, date, receiver's address, subject, and salutation precede the body, and the tone remains courteous, objective, and focused on public concern.\nStatement II: A formal institutional Notice must be enclosed in a box, display the issuing authority, the heading `NOTICE`, the date, a concise title, and key details (event, date, time, venue) within about $50$ words.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the standard CBSE layout and word-limit conventions for Letters to the Editor and Notices.",
+    "explanation": "Both formats follow standard CBSE Class 12 writing conventions: a formal Letter to the Editor uses proper formal sequencing and an objective tone, while a Notice is boxed with issuing body, `NOTICE`, date, heading, and essential event details in $\\approx 50$ words.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-vis-459-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding NCERT Class 12 *Vistas*:\nStatement I: In Pearl S. Buck's *The Enemy*, Dr. Sadao Hoki operates on the wounded American POW despite wartime hostility because his medical ethics and basic humanity transcend national prejudice.\nStatement II: In Susan Hill's *On the Face of It*, Mr. Lamb encourages Derry to look beyond his facial burn scars and engage with the world without bitterness or fear.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the central moral dilemmas and character arcs in *The Enemy* and *On the Face of It*.",
+    "explanation": "Dr. Sadao honours his Hippocratic duty over wartime hatred in *The Enemy*, and Mr. Lamb helps Derry overcome self-pity and isolation in *On the Face of It*. Both statements are true.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aod-459-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Case Study: A firm can sell $x$ units of a gadget at a unit price $p(x) = 100 - 2x$ (in ₹), while its total production cost is $C(x) = 20x + 150$ (in ₹). What production level $x$ maximizes the total profit $P(x) = x p(x) - C(x)$, and what is the maximum profit?",
+    "options": [
+      "$x = 20$ units and maximum profit $= ₹650$",
+      "$x = 25$ units and maximum profit $= ₹600$",
+      "$x = 20$ units and maximum profit $= ₹800$",
+      "$x = 15$ units and maximum profit $= ₹550$"
+    ],
+    "correctIndex": 0,
+    "hint": "Form $P(x) = -2x^2 + 80x - 150$, set $P'(x) = 0$, and check $P''(x) < 0$.",
+    "explanation": "Profit is $P(x) = x(100 - 2x) - (20x + 150) = -2x^2 + 80x - 150$. Setting $P'(x) = -4x + 80 = 0$ gives $x = 20$, and $P''(20) = -4 < 0$ confirms a maximum. The maximum profit is $P(20) = -2(400) + 80(20) - 150 = ₹650$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aoi-459-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "What are the area of the region bounded by the parabola $y^2 = 4x$ and the line $x = 4$ in the first quadrant, and the total area enclosed by $y^2 = 4x$ and $x = 4$ across both quadrants?",
+    "options": [
+      "$\\frac{32}{3}$ sq. units and $\\frac{64}{3}$ sq. units",
+      "$\\frac{16}{3}$ sq. units and $\\frac{32}{3}$ sq. units",
+      "$\\frac{32}{3}$ sq. units and $\\frac{32}{3}$ sq. units",
+      "$\\frac{64}{3}$ sq. units and $\\frac{128}{3}$ sq. units"
+    ],
+    "correctIndex": 0,
+    "hint": "Integrate $\\int_0^4 2\\sqrt{x}\\,dx$ for the first quadrant and double it by symmetry about the $x$-axis.",
+    "explanation": "In the first quadrant, $y = 2\\sqrt{x}$, so the area is $\\int_0^4 2x^{1/2}\\,dx = 2\\left[\\frac{2}{3}x^{3/2}\\right]_0^4 = \\frac{4}{3}(8) = \\frac{32}{3}$ sq. units. By symmetry about the $x$-axis, the total enclosed area is $2 \\times \\frac{32}{3} = \\frac{64}{3}$ sq. units.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-cd-459-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match each function $y = f(x)$ in List I with its derivative $\\frac{dy}{dx}$ in List II:\nList I:\n(A) $y = \\sin(x^2)$\n(B) $y = e^{\\tan x}$\n(C) $y = \\log_e(\\cos x)$\n(D) $y = x^x$ ($x > 0$)\n\nList II:\n(I) $-\\tan x$\n(II) $2x\\cos(x^2)$\n(III) $x^x(1 + \\log_e x)$\n(IV) $e^{\\tan x}\\sec^2 x$",
+    "options": [
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)",
+      "(A)-(II), (B)-(IV), (C)-(III), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the chain rule for (A)–(C) and logarithmic differentiation ($\\ln y = x\\ln x$) for (D).",
+    "explanation": "$\\frac{d}{dx}\\sin(x^2) = 2x\\cos(x^2)$ (II); $\\frac{d}{dx}e^{\\tan x} = e^{\\tan x}\\sec^2 x$ (IV); $\\frac{d}{dx}\\ln(\\cos x) = \\frac{-\\sin x}{\\cos x} = -\\tan x$ (I); and for $y = x^x$, $\\frac{y'}{y} = 1 + \\ln x \\implies y' = x^x(1 + \\ln x)$ (III).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-det-459-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): If $A$ is a square matrix of order $3$ with $|A| = 5$, then $|\\text{adj } A| = 25$.\nReason (R): For any square matrix $A$ of order $n$, the determinant of its adjoint satisfies $|\\text{adj } A| = |A|^{n - 1}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $n = 3$ and $|A| = 5$ into $|\\text{adj } A| = |A|^{n - 1}$.",
+    "explanation": "Using $|\\text{adj } A| = |A|^{n - 1}$ with $n = 3$ and $|A| = 5$ gives $|\\text{adj } A| = 5^{3 - 1} = 5^2 = 25$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-de-459-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "What are the order and degree of the differential equation $\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + y = 0$, and what is the general solution of $\\frac{dy}{dx} = \\frac{1 + y^2}{1 + x^2}$?",
+    "options": [
+      "Order $2$, degree $3$; general solution $\\tan^{-1} y = \\tan^{-1} x + C$",
+      "Order $2$, degree $4$; general solution $\\tan^{-1} y = \\tan^{-1} x + C$",
+      "Order $3$, degree $2$; general solution $\\ln(1 + y^2) = \\ln(1 + x^2) + C$",
+      "Order $2$, degree $3$; general solution $y = x + C$"
+    ],
+    "correctIndex": 0,
+    "hint": "Order is the highest derivative order; degree is its highest power. Separate variables in the second equation.",
+    "explanation": "The highest-order derivative in the first equation is $\\frac{d^2y}{dx^2}$ (order $2$) with exponent $3$ (degree $3$). Separating variables in $\\frac{dy}{1 + y^2} = \\frac{dx}{1 + x^2}$ and integrating gives $\\tan^{-1} y = \\tan^{-1} x + C$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-int-459-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement I: $\\int_{-1}^{1} x^3 \\cos^4 x \\, dx = 0$.\nStatement II: For any continuous odd function $f(x)$ on $[-a, a]$, $\\int_{-a}^{a} f(x)\\,dx = 0$, and $f(x) = x^3 \\cos^4 x$ satisfies $f(-x) = (-x)^3 \\cos^4(-x) = -f(x)$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Check whether $f(x) = x^3 \\cos^4 x$ is even or odd on the symmetric interval $[-1, 1]$.",
+    "explanation": "Since $(-x)^3 = -x^3$ and $\\cos(-x) = \\cos x$, we have $f(-x) = -x^3 \\cos^4 x = -f(x)$, proving $f$ is an odd continuous function on $[-1, 1]$. Hence its definite integral is $0$, and both statements are true.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-itf-459-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Inverse Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Using the principal value branches $\\sin^{-1} x \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$ and $\\cos^{-1} x \\in [0, \\pi]$, what is the exact value of $\\sin^{-1}\\left(\\sin \\frac{2\\pi}{3}\\right) + \\cos^{-1}\\left(\\cos \\frac{7\\pi}{6}\\right)$?",
+    "options": [
+      "$\\frac{7\\pi}{6}$",
+      "$\\frac{11\\pi}{6}$",
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $\\sin\\frac{2\\pi}{3} = \\sin\\frac{\\pi}{3}$ and $\\cos\\frac{7\\pi}{6} = \\cos\\frac{5\\pi}{6}$ so both angles lie inside their principal value branches.",
+    "explanation": "Because $\\sin\\frac{2\\pi}{3} = \\sin\\left(\\pi - \\frac{\\pi}{3}\\right) = \\sin\\frac{\\pi}{3}$ with $\\frac{\\pi}{3} \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, $\\sin^{-1}\\left(\\sin\\frac{2\\pi}{3}\\right) = \\frac{\\pi}{3}$. Similarly, $\\cos\\frac{7\\pi}{6} = \\cos\\left(2\\pi - \\frac{5\\pi}{6}\\right) = \\cos\\frac{5\\pi}{6}$ with $\\frac{5\\pi}{6} \\in [0, \\pi]$, so $\\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right) = \\frac{5\\pi}{6}$. Their sum is $\\frac{\\pi}{3} + \\frac{5\\pi}{6} = \\frac{7\\pi}{6}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-phy-kin-494-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A ball is thrown vertically upward from the ground with an initial speed $u = 30\\text{ m s}^{-1}$ (take $g = 10\\text{ m s}^{-2}$ and neglect air resistance). What is the maximum height $H$ reached, and what is the speed of the ball at $t = 4\\text{ s}$?",
+    "options": [
+      "$H = 45\\text{ m}$ and speed $= 10\\text{ m s}^{-1}$",
+      "$H = 90\\text{ m}$ and speed $= 10\\text{ m s}^{-1}$",
+      "$H = 45\\text{ m}$ and speed $= 20\\text{ m s}^{-1}$",
+      "$H = 30\\text{ m}$ and speed $= 0\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $H = \\frac{u^2}{2g}$ and $v = u - gt$ (speed is $|v|$).",
+    "explanation": "Maximum height is $H = \\frac{u^2}{2g} = \\frac{30^2}{2 \\times 10} = 45\\text{ m}$. At $t = 4\\text{ s}$, velocity is $v = 30 - 10(4) = -10\\text{ m s}^{-1}$ (downward), so the speed is $|v| = 10\\text{ m s}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-lom-494-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Two blocks of masses $m_1 = 2\\text{ kg}$ and $m_2 = 3\\text{ kg}$ are connected by a light inextensible string passing over a smooth, frictionless pulley and released from rest (take $g = 10\\text{ m s}^{-2}$). What are the magnitude of the common acceleration $a$ of the blocks and the tension $T$ in the string?",
+    "options": [
+      "$a = 2\\text{ m s}^{-2}$ and $T = 24\\text{ N}$",
+      "$a = 2\\text{ m s}^{-2}$ and $T = 25\\text{ N}$",
+      "$a = 5\\text{ m s}^{-2}$ and $T = 30\\text{ N}$",
+      "$a = 4\\text{ m s}^{-2}$ and $T = 12\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For an Atwood machine, $a = \\frac{m_2 - m_1}{m_2 + m_1}g$ and $T = \\frac{2m_1 m_2}{m_1 + m_2}g$.",
+    "explanation": "Common acceleration $a = \\frac{3 - 2}{3 + 2} \\times 10 = 2\\text{ m s}^{-2}$. String tension $T = m_1(g + a) = 2(10 + 2) = 24\\text{ N}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mecm-494-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In an ammeter-conversion circuit diagram, a moving-coil galvanometer of resistance $G = 99\\text{ }\\Omega$ gives full-scale deflection at a current $I_g = 1\\text{ mA}$. To convert it into an ammeter of range $0\\text{–}100\\text{ mA}$, what shunt resistance $S$ must be connected, and in what configuration?",
+    "options": [
+      "$1\\text{ }\\Omega$ in parallel",
+      "$99\\text{ }\\Omega$ in parallel",
+      "$1\\text{ }\\Omega$ in series",
+      "$9900\\text{ }\\Omega$ in series"
+    ],
+    "correctIndex": 0,
+    "hint": "An ammeter requires a low-resistance shunt in parallel satisfying $I_g G = (I - I_g)S$.",
+    "explanation": "Connecting a shunt $S$ in parallel gives $S = \\frac{I_g G}{I - I_g} = \\frac{1\\text{ mA} \\times 99\\text{ }\\Omega}{100\\text{ mA} - 1\\text{ mA}} = \\frac{99}{99} = 1\\text{ }\\Omega$ in parallel.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mspr-494-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A diagram shows a uniform thin circular disc of mass $M$ and radius $R$, whose moment of inertia about an axis through its centre perpendicular to its plane is $\\frac{1}{2}MR^2$. Using the perpendicular and parallel axis theorems, what is its moment of inertia about a tangent lying in the plane of the disc?",
+    "options": [
+      "$\\frac{5}{4}MR^2$",
+      "$\\frac{3}{2}MR^2$",
+      "$\\frac{3}{4}MR^2$",
+      "$\\frac{1}{2}MR^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "First find $I_{\\text{diameter}} = \\frac{1}{2} I_z = \\frac{1}{4}MR^2$, then shift by $R$ using $I = I_{\\text{cm}} + MR^2$.",
+    "explanation": "By the perpendicular axis theorem and symmetry, $I_{\\text{diameter}} = \\frac{1}{2} I_z = \\frac{1}{4}MR^2$. By the parallel axis theorem, shifting to a coplanar tangent at distance $R$ gives $I_{\\text{tangent}} = \\frac{1}{4}MR^2 + MR^2 = \\frac{5}{4}MR^2$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ow-494-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Two tuning forks $A$ and $B$ sounded together produce $4\\text{ beats per second}$. Tuning fork $A$ has a frequency of $256\\text{ Hz}$. When the prongs of fork $B$ are lightly loaded with wax, the beat frequency decreases to $2\\text{ beats per second}$. What was the original frequency of fork $B$ before waxing?",
+    "options": [
+      "$260\\text{ Hz}$",
+      "$252\\text{ Hz}$",
+      "$258\\text{ Hz}$",
+      "$254\\text{ Hz}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Waxing increases mass and lowers the frequency of fork $B$; check which of $260\\text{ Hz}$ or $252\\text{ Hz}$ moves closer to $256\\text{ Hz}$ when lowered.",
+    "explanation": "Initially $f_B = 256 \\pm 4$, so $f_B$ is either $260\\text{ Hz}$ or $252\\text{ Hz}$. Loading $B$ with wax decreases $f_B$. Since the beat frequency drops from $4$ to $2$, $f_B$ must have moved closer to $256\\text{ Hz}$ as it decreased, which is only possible if original $f_B = 260\\text{ Hz}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-pbm-494-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a capillary rise diagram, pure water ($\\theta \\approx 0^\\circ$) rises to a height $h = 4\\text{ cm}$ in a clean glass capillary tube of internal radius $r$. If a second clean glass capillary tube of internal radius $r/2$ is dipped into the same water, to what height will the water rise?",
+    "options": [
+      "$8\\text{ cm}$",
+      "$2\\text{ cm}$",
+      "$16\\text{ cm}$",
+      "$4\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Capillary rise is given by $h = \\frac{2T\\cos\\theta}{\\rho g r}$, so $h \\propto \\frac{1}{r}$.",
+    "explanation": "Since $h = \\frac{2T\\cos\\theta}{\\rho g r}$ is inversely proportional to the capillary radius $r$, halving the radius to $r/2$ doubles the capillary rise height to $2 \\times 4 = 8\\text{ cm}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-tkt-494-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "During an isothermal expansion of $2\\text{ mol}$ of an ideal gas at constant temperature $T = 300\\text{ K}$, the gas absorbs $Q = 3450\\text{ J}$ of heat from a reservoir. What are the change in internal energy ($\\Delta U$) of the gas and the work done ($W$) by the gas?",
+    "options": [
+      "$\\Delta U = 0\\text{ J}$ and $W = 3450\\text{ J}$",
+      "$\\Delta U = 3450\\text{ J}$ and $W = 0\\text{ J}$",
+      "$\\Delta U = 1725\\text{ J}$ and $W = 1725\\text{ J}$",
+      "$\\Delta U = -3450\\text{ J}$ and $W = 6900\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For an ideal gas, internal energy depends solely on temperature ($\\Delta T = 0 \\implies \\Delta U = 0$).",
+    "explanation": "In an isothermal process of an ideal gas, $\\Delta T = 0$, so $\\Delta U = 0\\text{ J}$. By the First Law of Thermodynamics, $Q = \\Delta U + W \\implies W = Q = 3450\\text{ J}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-um-494-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "The kinetic energy of a particle is given by $K = \\frac{1}{2}mv^2$. If the maximum percentage errors in measuring mass $m$ and speed $v$ are $2\\%$ and $3\\%$, respectively, what is the maximum percentage error in $K$?",
+    "options": [
+      "$8\\%$",
+      "$5\\%$",
+      "$11\\%$",
+      "$6\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{\\Delta K}{K}\\% = \\frac{\\Delta m}{m}\\% + 2\\frac{\\Delta v}{v}\\%$.",
+    "explanation": "Propagating relative errors in $K = \\frac{1}{2}mv^2$: maximum percentage error $= \\%\\Delta m + 2(\\%\\Delta v) = 2\\% + 2(3\\%) = 8\\%$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-wep-494-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A ball of mass $m = 2\\text{ kg}$ moving at $u_1 = 6\\text{ m s}^{-1}$ undergoes a head-on elastic collision with a stationary identical ball of mass $m = 2\\text{ kg}$. What are the velocities $v_1$ and $v_2$ of the two balls after the collision, and what percentage of the initial kinetic energy is transferred to the second ball?",
+    "options": [
+      "$v_1 = 0\\text{ m s}^{-1}$, $v_2 = 6\\text{ m s}^{-1}$; $100\\%$ of initial kinetic energy is transferred",
+      "$v_1 = 3\\text{ m s}^{-1}$, $v_2 = 3\\text{ m s}^{-1}$; $50\\%$ of initial kinetic energy is transferred",
+      "$v_1 = -6\\text{ m s}^{-1}$, $v_2 = 6\\text{ m s}^{-1}$; $50\\%$ of initial kinetic energy is transferred",
+      "$v_1 = 2\\text{ m s}^{-1}$, $v_2 = 4\\text{ m s}^{-1}$; $75\\%$ of initial kinetic energy is transferred"
+    ],
+    "correctIndex": 0,
+    "hint": "In a 1D elastic collision between two equal masses, the colliding bodies exchange velocities.",
+    "explanation": "In a head-on elastic collision of equal masses ($m_1 = m_2$), velocities are completely exchanged: the first ball stops ($v_1 = 0$) and the second ball moves forward with $v_2 = 6\\text{ m s}^{-1}$, receiving $100\\%$ of the initial kinetic energy.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-apdi-494-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The passive voice form of the imperative sentence `Open the door.` is `Let the door be opened.`\nReason (R): Transitive imperative sentences expressing a command are standardly converted to passive voice using the structure `Let + object + be + past participle (V3)`.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Check the passive transformation rule for imperative commands with a direct object.",
+    "explanation": "For an imperative command with an object (`Open the door`), the standard passive form is `Let the door be opened` (`Let + object + be + V3`). Both A and R are true, and R explains A.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-essi-494-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Common Grammar Rule) with List II (Correct Usage):\nList I:\nA. Preposition after `prefer`\nB. Avoiding double comparatives\nC. Uncountable noun usage (`advice`)\nD. Unreal present/future subjunctive condition\nList II:\n1. `She is wiser than her sister.`\n2. `If I were a bird, I would fly.`\n3. `I prefer tea to coffee.`\n4. `He gave me two pieces of advice.`",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "`Prefer` takes `to` (not `than`), and `advice` is uncountable.",
+    "explanation": "`Prefer` takes `to` (A-3); `wiser` avoids `more wiser` (B-1); uncountable `advice` uses `pieces of advice` (C-4); and unreal conditions use `If I were... would` (D-2).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-iowc-494-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Read the short cloze passage:\n\"Despite facing severe financial constraints, the young entrepreneur refused to ______ (1) on her dream. With ______ (2) determination, she turned her small workshop into a thriving enterprise.\"\nWhich pair of words best fits blanks (1) and (2)?",
+    "options": [
+      "(1) `give up`, (2) `unwavering`",
+      "(1) `give in`, (2) `fragile`",
+      "(1) `put off`, (2) `hesitant`",
+      "(1) `break out`, (2) `apathetic`"
+    ],
+    "correctIndex": 0,
+    "hint": "Look for the phrasal verb that collocates with `on her dream` and a positive adjective for `determination`.",
+    "explanation": "`Give up on` means to abandon hope in something, and `unwavering determination` conveys firm resolve that matches turning a small workshop into a thriving enterprise.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gs-494-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Deficiency of Vitamin C (ascorbic acid) causes scurvy, characterised by bleeding gums and slow wound healing.\nReason (R): Vitamin C is required for the synthesis and maintenance of collagen, an essential structural protein in connective tissues and blood vessel walls.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Connect ascorbic acid's biochemical role in collagen hydroxylation to gum bleeding and tissue repair.",
+    "explanation": "Vitamin C is a cofactor in collagen synthesis; its deficiency weakens capillaries and connective tissues, causing bleeding gums and poor wound healing (scurvy). Both A and R are true, and R explains A.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ge-494-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (National Park) with List II (State):\nList I:\nA. Kaziranga National Park\nB. Jim Corbett National Park\nC. Gir National Park\nD. Periyar National Park\nList II:\n1. Uttarakhand\n2. Kerala\n3. Assam\n4. Gujarat",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Kaziranga (one-horned rhino) is in Assam, and Gir (Asiatic lion) is in Gujarat.",
+    "explanation": "Kaziranga is in Assam (A-3); Jim Corbett is in Uttarakhand (B-1); Gir is in Gujarat (C-4); and Periyar is in Kerala (D-2).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-hc-494-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding the Indus Valley Civilisation:\nStatement I: The Harappan site of Lothal (in Gujarat) is renowned for its brick-built tidal dockyard, indicating active maritime trade.\nStatement II: The Great Bath, a prominent public tank lined with baked bricks and bitumen, was excavated at Kalibangan.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall which major Harappan city (in Sindh) houses the Great Bath.",
+    "explanation": "Statement I is correct: Lothal featured a large brick-built dockyard. Statement II is incorrect because the Great Bath was excavated at Mohenjo-daro, whereas Kalibangan is known for ploughed fields and fire altars.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

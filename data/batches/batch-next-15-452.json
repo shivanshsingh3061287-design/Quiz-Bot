@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse10-math-sat-452-01",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Two poles of equal height stand vertically on opposite sides of a $100\\text{ m}$ wide road. From a point on the road between them, the angles of elevation of the tops of the poles are $60^\\circ$ and $30^\\circ$. What are the height of each pole and the distance of the point from the closer pole?",
+    "options": [
+      "$25\\sqrt{3}\\text{ m}$ and $25\\text{ m}$",
+      "$25\\sqrt{3}\\text{ m}$ and $75\\text{ m}$",
+      "$50\\sqrt{3}\\text{ m}$ and $25\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$ and $40\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let $x$ be the distance from the closer pole ($60^\\circ$ elevation) and $100 - x$ from the farther pole ($30^\\circ$), then equate $h = x\\tan 60^\\circ = (100 - x)\\tan 30^\\circ$.",
+    "explanation": "Let the pole height be $h$ and the distance from the closer pole be $x$. Then $h = x\\sqrt{3}$ and $h = \\frac{100 - x}{\\sqrt{3}}$. Equating gives $3x = 100 - x \\implies 4x = 100 \\implies x = 25\\text{ m}$, and $h = 25\\sqrt{3}\\text{ m}$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-stat-452-02",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A grouped frequency table of daily wages (in ₹) of $50$ factory workers shows class intervals $100\\text{--}120$, $120\\text{--}140$, $140\\text{--}160$, $160\\text{--}180$, and $180\\text{--}200$ with respective frequencies $6, 12, 20, 8,$ and $4$. What are the modal class and the exact mode of the wages?",
+    "options": [
+      "Modal class $140\\text{--}160$ and Mode $= ₹148$",
+      "Modal class $140\\text{--}160$ and Mode $= ₹152$",
+      "Modal class $120\\text{--}140$ and Mode $= ₹136$",
+      "Modal class $140\\text{--}160$ and Mode $= ₹144$"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the class with the highest frequency ($20$) and apply $\\text{Mode} = l + \\left(\\frac{f_1 - f_0}{2f_1 - f_0 - f_2}\\right)h$.",
+    "explanation": "The highest frequency is $20$, so the modal class is $140\\text{--}160$ with $l = 140$, $h = 20$, $f_1 = 20$, $f_0 = 12$, and $f_2 = 8$. Thus $\\text{Mode} = 140 + \\left(\\frac{20 - 12}{40 - 12 - 8}\\right) \\times 20 = 140 + \\frac{8}{20} \\times 20 = ₹148$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-sav-452-03",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A solid wooden toy consists of a right circular cone mounted on a hemisphere of the same base radius $r = 7\\text{ cm}$. If the vertical height of the conical part is $24\\text{ cm}$, what is the total surface area of the toy? (Take $\\pi = \\frac{22}{7}$)",
+    "options": [
+      "$858\\text{ cm}^2$",
+      "$550\\text{ cm}^2$",
+      "$704\\text{ cm}^2$",
+      "$1012\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the slant height $l = \\sqrt{r^2 + h^2}$ of the cone and add the curved surface areas $\\pi r l + 2\\pi r^2$.",
+    "explanation": "The slant height of the cone is $l = \\sqrt{7^2 + 24^2} = \\sqrt{625} = 25\\text{ cm}$. The total surface area of the toy is $\\pi r l + 2\\pi r^2 = \\pi r(l + 2r) = \\frac{22}{7} \\times 7 \\times (25 + 14) = 22 \\times 39 = 858\\text{ cm}^2$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-math-tri-452-04",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement I: In $\\triangle ABC$, if $DE \\parallel BC$ with $D$ on $AB$ and $E$ on $AC$ such that $AD = 3\\text{ cm}$, $DB = 6\\text{ cm}$, and $AE = 4\\text{ cm}$, then $EC = 8\\text{ cm}$.\nStatement II: By the Basic Proportionality Theorem (Thales' Theorem), a line drawn parallel to one side of a triangle intersecting the other two sides divides those sides in the same ratio ($\\frac{AD}{DB} = \\frac{AE}{EC}$).",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute the given segment lengths into $\\frac{AD}{DB} = \\frac{AE}{EC}$.",
+    "explanation": "Since $DE \\parallel BC$, the Basic Proportionality Theorem gives $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies \\frac{3}{6} = \\frac{4}{EC} \\implies EC = 8\\text{ cm}$. Both Statement I and Statement II are true.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-cre-452-05",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Case Study: A student strongly heats pale green crystals of ferrous sulphate ($\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$) in a dry boiling tube. After losing water of crystallization, the anhydrous salt decomposes to leave a reddish-brown solid residue and evolves two gases with the pungent smell of burning sulphur. What are the solid residue and the two gases?",
+    "options": [
+      "Ferric oxide ($\\text{Fe}_2\\text{O}_3$), and $\\text{SO}_2$ and $\\text{SO}_3$",
+      "Ferrous oxide ($\\text{FeO}$), and $\\text{SO}_2$ and $\\text{O}_2$",
+      "Ferric oxide ($\\text{Fe}_2\\text{O}_3$), and $\\text{H}_2\\text{S}$ and $\\text{SO}_2$",
+      "Ferroso-ferric oxide ($\\text{Fe}_3\\text{O}_4$), and $\\text{SO}_3$ and $\\text{O}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance the thermal decomposition equation: $2\\text{FeSO}_4(s) \\xrightarrow{\\Delta} \\text{Fe}_2\\text{O}_3(s) + \\dots$",
+    "explanation": "On strong heating, anhydrous ferrous sulphate undergoes thermal decomposition: $2\\text{FeSO}_4(s) \\xrightarrow{\\Delta} \\text{Fe}_2\\text{O}_3(s) + \\text{SO}_2(g) + \\text{SO}_3(g)$, leaving reddish-brown ferric oxide ($\text{Fe}_2\\text{O}_3$) and releasing sulphur dioxide and sulphur trioxide gases.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sci-lrr-452-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements:\nStatement I: A convex lens of focal length $+20\\text{ cm}$ placed in contact with a concave lens of focal length $-25\\text{ cm}$ behaves as a converging lens system of net power $+1.0\\text{ D}$.\nStatement II: The net power of thin lenses in contact is $P = P_1 + P_2 = \\frac{1}{f_1(\\text{m})} + \\frac{1}{f_2(\\text{m})}$, which evaluates here to $+5.0\\text{ D} + (-4.0\\text{ D}) = +1.0\\text{ D}$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert focal lengths to metres ($+0.20\\text{ m}$ and $-0.25\\text{ m}$) before computing $P = \\frac{1}{f}$.",
+    "explanation": "The powers are $P_1 = \\frac{1}{+0.20} = +5.0\\text{ D}$ and $P_2 = \\frac{1}{-0.25} = -4.0\\text{ D}$. Adding them gives $P = +5.0 - 4.0 = +1.0\\text{ D}$ (positive, hence converging). Both statements are true.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ds-452-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A district economic survey reveals that $60\\%$ of the workforce is engaged in the Primary (agricultural) sector yet generates only $18\\%$ of the district's GDP, whereas the Tertiary sector employs $25\\%$ of workers and contributes $60\\%$ of GDP. What employment phenomenon does this imbalance highlight, and which intervention best addresses it?",
+    "options": [
+      "Disguised unemployment (underemployment) in agriculture; creating non-farm rural jobs in agro-processing, storage, and services",
+      "Structural surplus in services; shifting tertiary workers back into subsistence farming",
+      "Cyclical unemployment in manufacturing; banning mechanized farm equipment",
+      "Zero marginal productivity in the tertiary sector; reducing school and hospital staffing"
+    ],
+    "correctIndex": 0,
+    "hint": "When a high share of workers produces a disproportionately small share of output, many workers are underemployed.",
+    "explanation": "A $60\\%$ workforce share producing only $18\\%$ of output indicates disguised unemployment (underemployment) in agriculture. Developing rural infrastructure, cold storage, agro-industries, and local services absorbs surplus labour productively.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-fwr-452-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): In India, Joint Forest Management (JFM) programmes—formally launched in Odisha in 1988—have helped regenerate degraded forest lands.\nReason (R): Under JFM, local village institutions are involved in protecting and managing degraded forests in return for intermediary benefits like non-timber forest produce and a share in harvested timber.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the community-state partnership model introduced in Odisha in 1988.",
+    "explanation": "Joint Forest Management empowers village-level committees to protect degraded forests alongside the Forest Department while sharing non-timber produce and timber revenues. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-grc-452-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In a rural block, a Gram Panchayat has $21$ seats, a Block Samiti has $36$ seats, and a Zila Parishad has $48$ seats. Under the constitutional mandate reserving at least one-third ($\\frac{1}{3}$) of seats for women in local government bodies, what is the minimum total number of seats reserved for women across these three bodies combined?",
+    "options": [
+      "$35$",
+      "$32$",
+      "$36$",
+      "$28$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{1}{3}$ of each body's seats ($21$, $36$, and $48$) and sum them.",
+    "explanation": "One-third of the seats in each body is $\\frac{21}{3} = 7$, $\\frac{36}{3} = 12$, and $\\frac{48}{3} = 16$. Summing gives $7 + 12 + 16 = 35$ seats reserved for women.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-gie-452-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match the globalisation terms in List I with their descriptions in List II:\nList I:\n(A) World Trade Organization (WTO)\n(B) Multinational Corporation (MNC)\n(C) Special Economic Zone (SEZ)\n(D) Trade Barrier\n\nList II:\n(I) Industrial zone offering world-class facilities and tax exemptions to attract foreign investment\n(II) Company owning or controlling production across more than one country\n(III) International organisation aiming to liberalise global trade\n(IV) Government restriction (such as an import tax) used to regulate foreign trade",
+    "options": [
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(II), (C)-(IV), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Match each global trade institution or policy instrument to its standard NCERT definition.",
+    "explanation": "The WTO promotes global trade liberalisation (III); an MNC operates production in multiple nations (II); an SEZ offers tax holidays and infrastructure for foreign investors (I); and a trade barrier regulates imports/exports via tariffs or quotas (IV).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mi-452-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "An integrated iron and steel plant uses iron ore, coking coal, and limestone in the approximate ratio $4 : 2 : 1$ by weight. If a batch uses $2000\\text{ tonnes}$ of iron ore, $1000\\text{ tonnes}$ of coking coal, and $500\\text{ tonnes}$ of limestone, what is the total weight of these raw materials, and why are such plants concentrated near the Chhotanagpur Plateau?",
+    "options": [
+      "$3500\\text{ tonnes}$; iron and steel is a heavy, weight-losing industry so proximity to raw materials minimizes transport cost",
+      "$3500\\text{ tonnes}$; finished steel is bulkier and heavier than the raw ores used to make it",
+      "$3000\\text{ tonnes}$; coastal ports are absent anywhere in eastern India",
+      "$4000\\text{ tonnes}$; limestone is the heaviest and rarest input in steelmaking"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum the three raw material weights and recall why heavy weight-losing industries locate near mineral belts.",
+    "explanation": "The total weight of raw materials is $2000 + 1000 + 500 = 3500\\text{ tonnes}$. Because iron ore, coking coal, and limestone are bulky and weight-losing inputs, locating integrated steel plants on the Chhotanagpur Plateau (rich in iron ore and coal) drastically reduces freight costs.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mer-452-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "On a resource map of India, the Odisha-Jharkhand iron-ore belt (Badampahar and Gua-Noamundi mines) lies adjacent to the Damodar Valley coalfields, while Tamil Nadu's Nagercoil-to-Madurai corridor hosts a major renewable energy cluster. Which iron ore type predominates in Odisha-Jharkhand, and which renewable energy source is harnessed in the Nagercoil-Madurai belt?",
+    "options": [
+      "Hematite iron ore and wind energy",
+      "Magnetite iron ore and geothermal energy",
+      "Limonite iron ore and tidal energy",
+      "Siderite iron ore and nuclear energy"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the most important industrial iron ore in eastern India and the largest wind farm cluster in Tamil Nadu.",
+    "explanation": "High-grade hematite ore is predominantly mined in the Odisha-Jharkhand belt (Badampahar, Gua, Noamundi), while the Nagercoil-to-Madurai corridor in Tamil Nadu is India's largest wind energy cluster.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-mc-452-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "A commercial bank receives ₹$50000$ in fresh cash deposits. It holds $15\\%$ as cash reserve for daily withdrawals and lends the remaining $85\\%$ to a small enterprise at $10\\%$ simple interest per annum for $2$ years. What are the cash reserve held by the bank and the total simple interest payable by the borrower?",
+    "options": [
+      "₹$7500$ reserve and ₹$8500$ interest",
+      "₹$7500$ reserve and ₹$4250$ interest",
+      "₹$15000$ reserve and ₹$8500$ interest",
+      "₹$7500$ reserve and ₹$10000$ interest"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $15\\%$ of ₹$50000$ for the reserve, and apply $\\text{SI} = \\frac{P \\times R \\times T}{100}$ on the $85\\%$ loan principal.",
+    "explanation": "The cash reserve is $15\\%$ of ₹$50000 = ₹7500$, leaving a loan principal of $50000 - 7500 = ₹42500$. At $10\\%$ per annum for $2$ years, the simple interest is $\\frac{42500 \\times 10 \\times 2}{100} = ₹8500$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ne-452-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "In Frédéric Sorrieu's 1848 print *The Dream of Worldwide Democratic and Social Republics*, citizens of Europe and America march past the Statue of Liberty while shattered symbols of absolutism lie on the ground. What do the torch in one hand and the charter in the other hand of the Statue of Liberty represent?",
+    "options": [
+      "The torch of Enlightenment and the Charter of the Rights of Man",
+      "The flame of industrial revolution and the Treaty of Vienna",
+      "The sword of monarchy and the Napoleonic Civil Code",
+      "The beacon of colonialism and the Zollverein customs agreement"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the two allegorical attributes held by the female figure of Liberty in Sorrieu's first print.",
+    "explanation": "In Sorrieu's 1848 utopian vision, Liberty is personified as a female figure holding the torch of Enlightenment in one hand and the Charter of the Rights of Man in the other.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-sst-ni-452-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in India",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "During the Salt March (Dandi March) in 1930, Mahatma Gandhi set out from Sabarmati Ashram accompanied by $78$ trusted volunteers, walking roughly $240\\text{ miles}$ over $24$ days to reach Dandi on $6\\text{ April } 1930$. Including Gandhi, how many marchers began the journey, and what was their average distance covered per day?",
+    "options": [
+      "$79$ marchers and $10\\text{ miles/day}$",
+      "$78$ marchers and $10\\text{ miles/day}$",
+      "$79$ marchers and $12\\text{ miles/day}$",
+      "$80$ marchers and $10\\text{ miles/day}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Add Gandhi to the $78$ volunteers and divide $240\\text{ miles}$ by $24\\text{ days}$.",
+    "explanation": "Mahatma Gandhi plus his $78$ volunteers made $79$ marchers starting from Sabarmati Ashram. Covering $240\\text{ miles}$ in $24$ days gives an average of $\\frac{240}{24} = 10\\text{ miles/day}$.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-phy-mps-480-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Elastic Property) with List II (Definition / Expression):\nList I:\nA. Young's modulus ($Y$)\nB. Bulk modulus ($B$)\nC. Shear modulus ($G$)\nD. Elastic potential energy density ($u$)\nList II:\n1. Ratio of hydraulic stress to volumetric strain\n2. $\\frac{1}{2} \\times \\text{stress} \\times \\text{strain}$\n3. Ratio of tensile stress to longitudinal strain\n4. Ratio of shearing stress to shearing strain",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Match each modulus to its corresponding type of stress and strain.",
+    "explanation": "Young's modulus ($Y$) is tensile/compressive stress over longitudinal strain (A-3); Bulk modulus ($B$) is hydraulic stress over volumetric strain (B-1); Shear modulus ($G$) is shearing stress over shearing strain (C-4); and elastic potential energy per unit volume is $u = \\frac{1}{2} \\times \\text{stress} \\times \\text{strain}$ (D-2).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mip-480-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A projectile is launched from level ground with an initial speed $u = 40\\text{ m s}^{-1}$ at an angle $\\theta = 30^\\circ$ above the horizontal (take $g = 10\\text{ m s}^{-2}$ and neglect air resistance). What are its maximum height $H$, horizontal range $R$, and speed $v_{\\text{top}}$ at the highest point of its trajectory?",
+    "options": [
+      "$H = 20\\text{ m}$, $R = 80\\sqrt{3}\\text{ m}$, $v_{\\text{top}} = 20\\sqrt{3}\\text{ m s}^{-1}$",
+      "$H = 40\\text{ m}$, $R = 160\\sqrt{3}\\text{ m}$, $v_{\\text{top}} = 20\\text{ m s}^{-1}$",
+      "$H = 20\\text{ m}$, $R = 80\\text{ m}$, $v_{\\text{top}} = 0\\text{ m s}^{-1}$",
+      "$H = 60\\text{ m}$, $R = 80\\sqrt{3}\\text{ m}$, $v_{\\text{top}} = 40\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $H = \\frac{u^2 \\sin^2\\theta}{2g}$, $R = \\frac{u^2 \\sin(2\\theta)}{g}$, and note that only the horizontal velocity component $u\\cos\\theta$ remains at the top.",
+    "explanation": "Maximum height $H = \\frac{40^2 \\sin^2 30^\\circ}{2 \\times 10} = \\frac{1600 \\times 0.25}{20} = 20\\text{ m}$. Horizontal range $R = \\frac{40^2 \\sin 60^\\circ}{10} = 160 \\times \\frac{\\sqrt{3}}{2} = 80\\sqrt{3}\\text{ m}$. At the highest point, vertical velocity is zero, so $v_{\\text{top}} = u\\cos 30^\\circ = 40 \\times \\frac{\\sqrt{3}}{2} = 20\\sqrt{3}\\text{ m s}^{-1}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-msl-480-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A particle starts from rest at $t = 0$ and moves along a straight line with uniform acceleration $a = 4\\text{ m s}^{-2}$. What is the ratio of the distance covered by the particle in the $4\\text{th}$ second ($s_4$) to the total distance covered in $4\\text{ seconds}$ ($S_4$)?",
+    "options": [
+      "$\\frac{7}{16}$",
+      "$\\frac{9}{16}$",
+      "$\\frac{7}{8}$",
+      "$\\frac{1}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $s_n = u + \\frac{a}{2}(2n - 1)$ for $n = 4$, and $S_4 = \\frac{1}{2}at^2$ for $t = 4\\text{ s}$.",
+    "explanation": "Starting from rest ($u = 0$), the distance in the $4\\text{th}$ second is $s_4 = \\frac{4}{2}(2(4) - 1) = 2 \\times 7 = 14\\text{ m}$. The total distance in $4\\text{ s}$ is $S_4 = \\frac{1}{2}(4)(4^2) = 32\\text{ m}$. Thus, $\\frac{s_4}{S_4} = \\frac{14}{32} = \\frac{7}{16}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-osc-480-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "An energy-displacement diagram for a particle executing simple harmonic motion (SHM) with amplitude $A$ and total mechanical energy $E$ plots potential energy $U(x)$ and kinetic energy $K(x)$ versus displacement $x$ over $[-A, +A]$. At what magnitude of displacement $|x|$ do the $U(x)$ and $K(x)$ curves intersect ($U = K$), and what is each energy at that point?",
+    "options": [
+      "$|x| = \\frac{A}{\\sqrt{2}}$, where $U = K = \\frac{E}{2}$",
+      "$|x| = \\frac{A}{2}$, where $U = K = \\frac{E}{4}$",
+      "$|x| = \\frac{A}{\\sqrt{2}}$, where $U = K = \\frac{E}{4}$",
+      "$|x| = \\frac{A}{2}$, where $U = K = \\frac{E}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $U(x) = \\frac{1}{2}kx^2$ equal to $\\frac{1}{2}E = \\frac{1}{4}kA^2$.",
+    "explanation": "Since $E = U(x) + K(x) = \\frac{1}{2}kA^2$, when $U(x) = K(x)$ we have $U = K = \\frac{E}{2}$. Setting $\\frac{1}{2}kx^2 = \\frac{1}{2}\\left(\\frac{1}{2}kA^2\\right)$ gives $x^2 = \\frac{A^2}{2}$, or $|x| = \\frac{A}{\\sqrt{2}}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-sprm-480-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A solid cylinder of mass $M = 2\\text{ kg}$ and radius $R = 0.5\\text{ m}$ rolls without slipping down an inclined plane from rest through a vertical height $h = 3\\text{ m}$ (take $g = 10\\text{ m s}^{-2}$). What is the translational speed $v$ of its centre of mass at the bottom of the incline?",
+    "options": [
+      "$2\\sqrt{10}\\text{ m s}^{-1}$",
+      "$\\sqrt{30}\\text{ m s}^{-1}$",
+      "$2\\sqrt{15}\\text{ m s}^{-1}$",
+      "$\\sqrt{20}\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use conservation of mechanical energy: $Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2$, with $I = \\frac{1}{2}MR^2$ and $v = \\omega R$.",
+    "explanation": "For a solid cylinder, $I = \\frac{1}{2}MR^2$ and $\\omega = \\frac{v}{R}$, so $Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}\\left(\\frac{1}{2}MR^2\\right)\\left(\\frac{v}{R}\\right)^2 = \\frac{3}{4}Mv^2$. Solving for $v$ gives $v = \\sqrt{\\frac{4}{3}gh} = \\sqrt{\\frac{4}{3} \\times 10 \\times 3} = \\sqrt{40} = 2\\sqrt{10}\\text{ m s}^{-1}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-tpm-480-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A temperature ($T$) versus heat supplied ($Q$) heating-curve diagram for $1\\text{ kg}$ of $\\text{H}_2\\text{O}$ starting as ice at $0^\\circ\\text{C}$ and ending as steam at $100^\\circ\\text{C}$ shows two horizontal plateaus separated by a sloped segment. Given $L_f = 3.36 \\times 10^5\\text{ J kg}^{-1}$, $c_w = 4200\\text{ J kg}^{-1}\\text{ K}^{-1}$, and $L_v = 2.26 \\times 10^6\\text{ J kg}^{-1}$, which segment requires the largest heat input, and what is the total heat required?",
+    "options": [
+      "Vaporisation plateau at $100^\\circ\\text{C}$; total heat $= 3.016 \\times 10^6\\text{ J}$",
+      "Heating liquid water from $0^\\circ\\text{C}$ to $100^\\circ\\text{C}$; total heat $= 3.016 \\times 10^6\\text{ J}$",
+      "Melting plateau at $0^\\circ\\text{C}$; total heat $= 2.680 \\times 10^6\\text{ J}$",
+      "Vaporisation plateau at $100^\\circ\\text{C}$; total heat $= 2.596 \\times 10^6\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $Q_1 = mL_f$, $Q_2 = mc_w\\Delta T$, and $Q_3 = mL_v$ separately, then sum them.",
+    "explanation": "Melting at $0^\\circ\\text{C}$ requires $Q_1 = 3.36 \\times 10^5\\text{ J}$; heating water from $0^\\circ\\text{C}$ to $100^\\circ\\text{C}$ requires $Q_2 = 1 \\times 4200 \\times 100 = 4.20 \\times 10^5\\text{ J}$; and vaporisation at $100^\\circ\\text{C}$ requires $Q_3 = 22.60 \\times 10^5\\text{ J}$ (largest). Total heat $= (3.36 + 4.20 + 22.60) \\times 10^5 = 30.16 \\times 10^5\\text{ J} = 3.016 \\times 10^6\\text{ J}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-td-480-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "One mole of an ideal monoatomic gas ($C_V = \\frac{3}{2}R$) is expanded isobarically at constant pressure $P_0$ from state $A(P_0, V_0, T_0)$ to state $B(P_0, 3V_0, 3T_0)$. What are the work done $W$ by the gas and the heat absorbed $Q$ during this process in terms of $R$ and $T_0$?",
+    "options": [
+      "$W = 2RT_0$ and $Q = 5RT_0$",
+      "$W = 3RT_0$ and $Q = 5RT_0$",
+      "$W = 2RT_0$ and $Q = 3RT_0$",
+      "$W = RT_0\\ln 3$ and $Q = RT_0\\ln 3$"
+    ],
+    "correctIndex": 0,
+    "hint": "For an isobaric process, $W = P_0\\Delta V = nR\\Delta T$ and $\\Delta U = nC_V\\Delta T$.",
+    "explanation": "Work done is $W = P_0(3V_0 - V_0) = 2P_0V_0 = 2RT_0$. Change in internal energy is $\\Delta U = nC_V\\Delta T = 1 \\times \\frac{3}{2}R(3T_0 - T_0) = 3RT_0$. By the First Law of Thermodynamics, $Q = \\Delta U + W = 3RT_0 + 2RT_0 = 5RT_0$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-um-480-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A physicist models the oscillation time period $T$ of a small liquid drop in terms of its density $\\rho$, radius $r$, and surface tension $S$ (force per unit length) as $T = k\\,\\rho^a r^b S^c$, where $k$ is a dimensionless constant. Using dimensional analysis, what are the values of $a$, $b$, and $c$?",
+    "options": [
+      "$a = \\frac{1}{2},\\; b = \\frac{3}{2},\\; c = -\\frac{1}{2}$",
+      "$a = -\\frac{1}{2},\\; b = \\frac{3}{2},\\; c = \\frac{1}{2}$",
+      "$a = \\frac{1}{2},\\; b = \\frac{1}{2},\\; c = -\\frac{1}{2}$",
+      "$a = 1,\\; b = 3,\\; c = -1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $[\\rho] = [ML^{-3}]$, $[r] = [L]$, $[S] = [MT^{-2}]$ and match powers of $M$, $L$, and $T$ to $[T^1]$.",
+    "explanation": "Equating dimensions: $[M^0 L^0 T^1] = [ML^{-3}]^a [L]^b [MT^{-2}]^c = [M^{a+c} L^{-3a+b} T^{-2c}]$. Comparing exponents gives $-2c = 1 \\implies c = -\\frac{1}{2}$; $a + c = 0 \\implies a = \\frac{1}{2}$; and $-3a + b = 0 \\implies b = \\frac{3}{2}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wav-480-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Wave System) with List II (Speed / Fundamental Frequency Formula):\nList I:\nA. Transverse wave speed on a stretched string (tension $T$, linear mass density $\\mu$)\nB. Speed of sound in an ideal gas (Laplace formula)\nC. Fundamental frequency of a closed organ pipe of length $L$\nD. Fundamental frequency of an open organ pipe of length $L$\nList II:\n1. $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$\n2. $\\nu_1 = \\frac{v}{2L}$\n3. $v = \\sqrt{\\frac{T}{\\mu}}$\n4. $\\nu_1 = \\frac{v}{4L}$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-1, B-3, C-4, D-2",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "A closed pipe has one node and one antinode separated by $\\frac{\\lambda}{4}$, whereas an open pipe has antinodes at both ends separated by $\\frac{\\lambda}{2}$.",
+    "explanation": "Transverse wave speed on a string is $v = \\sqrt{T/\\mu}$ (A-3); Laplace's corrected speed of sound in gas is $v = \\sqrt{\\gamma P/\\rho}$ (B-1); fundamental frequency of a closed pipe is $v/(4L)$ (C-4); and fundamental frequency of an open pipe is $v/(2L)$ (D-2).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wep-480-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A force-displacement ($F$-$x$) graph for a particle moving along the $x$-axis shows $F$ increasing linearly from $0$ at $x = 0$ to $+10\\text{ N}$ at $x = 4\\text{ m}$, remaining constant at $+10\\text{ N}$ from $x = 4\\text{ m}$ to $x = 8\\text{ m}$, and then decreasing linearly to $-5\\text{ N}$ at $x = 11\\text{ m}$ (crossing $F = 0$ at $x = 10\\text{ m}$). What is the net work done by the force from $x = 0$ to $x = 11\\text{ m}$?",
+    "options": [
+      "$67.5\\text{ J}$",
+      "$70.0\\text{ J}$",
+      "$72.5\\text{ J}$",
+      "$57.5\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the signed area under the $F$-$x$ curve: triangles and rectangles above the $x$-axis are positive, and the triangle below is negative.",
+    "explanation": "Net work equals the signed area under the $F$-$x$ graph: $W = \\frac{1}{2}(4)(10) + (8 - 4)(10) + \\frac{1}{2}(10 - 8)(10) - \\frac{1}{2}(11 - 10)(5) = 20 + 40 + 10 - 2.5 = 67.5\\text{ J}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bc-480-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "According to Alexander von Humboldt's species-area relationship $S = C A^Z$, a surveyed region of area $A_1 = 100\\text{ km}^2$ contains $S_1 = 200$ species with regression slope $Z = 0.5$. If the surveyed area is expanded to $A_2 = 1600\\text{ km}^2$ within the same biogeographic region (constant $C$ and $Z$), what is the predicted species richness $S_2$?",
+    "options": [
+      "$800$",
+      "$400$",
+      "$3200$",
+      "$1600$"
+    ],
+    "correctIndex": 0,
+    "hint": "Take the ratio $\\frac{S_2}{S_1} = \\left(\\frac{A_2}{A_1}\\right)^Z$.",
+    "explanation": "Using $S = C A^Z$, we have $\\frac{S_2}{S_1} = \\left(\\frac{A_2}{A_1}\\right)^Z = \\left(\\frac{1600}{100}\\right)^{0.5} = 16^{0.5} = 4$. Therefore, $S_2 = 4 \\times 200 = 800$ species.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-ba-480-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A schematic diagram of human insulin synthesis shows a single-chain precursor (proinsulin) containing A, B, and C polypeptide stretches being converted into mature insulin. Which structural change occurs during maturation, and how did Eli Lilly (1983) produce functional human insulin in *E. coli*?",
+    "options": [
+      "The C-peptide is removed during maturation, leaving A and B chains linked by disulphide bridges; Eli Lilly synthesised DNA sequences for A and B chains separately in *E. coli* and joined them via disulphide bonds",
+      "The A-peptide is removed during maturation, leaving B and C chains linked by peptide bonds; Eli Lilly expressed proinsulin directly in yeast",
+      "All three chains (A, B, and C) remain linked in mature insulin; Eli Lilly cloned the C-peptide into an *Agrobacterium* Ti plasmid",
+      "The B-peptide is excised by restriction enzymes; Eli Lilly used RNA interference to silence the C-peptide gene"
+    ],
+    "correctIndex": 0,
+    "hint": "Mature insulin lacks the C-peptide and consists of two short polypeptide chains (A and B) linked by disulphide bridges.",
+    "explanation": "Proinsulin contains an extra stretch called the C-peptide, which is removed during maturation into functional insulin, leaving chains A and B joined by disulphide bonds. Because bacteria cannot easily process proinsulin, Eli Lilly (1983) prepared two DNA sequences corresponding to A and B chains, introduced them separately into plasmids of *E. coli*, extracted the chains, and combined them by creating disulphide bonds.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bpp-480-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Starting with $1$ double-stranded DNA template molecule in a Polymerase Chain Reaction (PCR), how many double-stranded DNA copies are present at the end of $10$ complete thermal cycles (assuming $100\\%$ amplification efficiency in every cycle)?",
+    "options": [
+      "$1024$",
+      "$512$",
+      "$2048$",
+      "$20$"
+    ],
+    "correctIndex": 0,
+    "hint": "Each PCR cycle doubles the number of DNA copies ($N = N_0 \\times 2^n$).",
+    "explanation": "With $100\\%$ efficiency, each PCR cycle doubles the number of double-stranded DNA molecules. After $n = 10$ cycles starting from $1$ template molecule, the number of copies is $2^{10} = 1024$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-eco-480-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a grassland ecosystem, the Gross Primary Productivity (GPP) of producers is $12{,}000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$ and respiratory losses ($R$) by producers are $2000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$. Assuming Lindeman's $10\\%$ energy transfer law holds at each trophic step, how much energy is available to the secondary consumers (third trophic level)?",
+    "options": [
+      "$100\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$1000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$120\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$10\\text{ kcal m}^{-2}\\text{ yr}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First find Net Primary Productivity ($\\text{NPP} = \\text{GPP} - R$), then apply $10\\%$ twice (producers $\\to$ primary consumers $\\to$ secondary consumers).",
+    "explanation": "Net Primary Productivity is $\\text{NPP} = \\text{GPP} - R = 12{,}000 - 2000 = 10{,}000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$. Primary consumers (2nd trophic level) receive $10\\%$ of $\\text{NPP} = 1000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$, and secondary consumers (3rd trophic level) receive $10\\%$ of $1000 = 100\\text{ kcal m}^{-2}\\text{ yr}^{-1}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-evo-480-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A diagram shows three phenotypic distribution curves for a population undergoing natural selection: Curve X becomes taller and narrower around the original mean; Curve Y shifts the entire peak toward one extreme phenotype; and Curve Z splits the distribution into two distinct peaks at opposite extremes. Which option correctly identifies X, Y, and Z?",
+    "options": [
+      "X = Stabilising selection, Y = Directional selection, Z = Disruptive selection",
+      "X = Directional selection, Y = Stabilising selection, Z = Disruptive selection",
+      "X = Disruptive selection, Y = Directional selection, Z = Stabilising selection",
+      "X = Stabilising selection, Y = Disruptive selection, Z = Directional selection"
+    ],
+    "correctIndex": 0,
+    "hint": "Match a narrower central peak to stabilising, a shifted single peak to directional, and two peripheral peaks to disruptive selection.",
+    "explanation": "In stabilising selection (X), more individuals acquire the mean character value, making the peak higher and narrower. In directional selection (Y), more individuals acquire a value other than the mean, shifting the peak in one direction. In disruptive selection (Z), individuals at both extremes are favoured, producing two peaks.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]

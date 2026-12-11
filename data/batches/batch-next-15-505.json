@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-chem-ec-505-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "How many Faradays of electricity and how many Coulombs of charge are required to deposit $13.5\\text{ g}$ of aluminium from molten $\\text{Al}_2\\text{O}_3$? (Given: Atomic mass of $\\text{Al} = 27\\text{ g mol}^{-1}$, $1\\text{ F} = 96{,}500\\text{ C mol}^{-1}$).",
+    "options": [
+      "$1.5\\text{ F}$ and $144{,}750\\text{ C}$",
+      "$3.0\\text{ F}$ and $289{,}500\\text{ C}$",
+      "$0.5\\text{ F}$ and $48{,}250\\text{ C}$",
+      "$1.0\\text{ F}$ and $96{,}500\\text{ C}$"
+    ],
+    "correctIndex": 0,
+    "hint": "From $\\text{Al}^{3+} + 3e^- \\to \\text{Al}$, $1\\text{ mol}$ ($27\\text{ g}$) of $\\text{Al}$ requires $3\\text{ F}$.",
+    "explanation": "Moles of $\\text{Al}$ $= \\frac{13.5}{27} = 0.5\\text{ mol}$. Since reducing $1\\text{ mol}$ of $\\text{Al}^{3+}$ requires $3\\text{ F}$, $0.5\\text{ mol}$ requires $0.5 \\times 3 = 1.5\\text{ F} = 1.5 \\times 96{,}500 = 144{,}750\\text{ C}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-hh-505-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): *tert*-Butyl bromide undergoes $\\text{S}_\\text{N}1$ hydrolysis in aqueous ethanol much faster than methyl bromide.\nReason (R): The rate-determining step of an $\\text{S}_\\text{N}1$ reaction is carbocation formation, and the $3^\\circ$ *tert*-butyl carbocation is far more stable than the methyl carbocation due to hyperconjugation and $+I$ inductive effects.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Higher carbocation stability lowers the activation energy of the slow step in $\\text{S}_\\text{N}1$.",
+    "explanation": "In $\\text{S}_\\text{N}1$ reactions, the rate depends on the stability of the carbocation formed in the slow ionisation step. Because the $3^\\circ$ *tert*-butyl carbocation is strongly stabilised by $9$ $\\alpha$-hydrogens (hyperconjugation) and $+I$ methyl groups, it forms much faster than the unstable methyl carbocation. Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-sol-505-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: At a given temperature, a $0.1\\text{ M}$ aqueous solution of $\\text{Na}_2\\text{SO}_4$ (assuming complete dissociation, $i = 3$) exerts a higher osmotic pressure than a $0.1\\text{ M}$ aqueous solution of glucose ($i = 1$).\nStatement II: For dilute solutions at temperature $T$, osmotic pressure $\\Pi = iCRT$ is a colligative property proportional to the total molar concentration of solute particles ($iC$).\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the effective particle concentrations $iC$ for $0.1\\text{ M Na}_2\\text{SO}_4$ ($0.3\\text{ M}$) and $0.1\\text{ M}$ glucose ($0.1\\text{ M}$).",
+    "explanation": "Osmotic pressure $\\Pi = iCRT$ depends on the total number of solute particles. Because $\\text{Na}_2\\text{SO}_4$ dissociates into $3$ ions ($2\\text{Na}^+ + \\text{SO}_4^{2-}$, $i = 3$) while glucose does not dissociate ($i = 1$), $0.1\\text{ M Na}_2\\text{SO}_4$ has triple the osmotic pressure of $0.1\\text{ M}$ glucose. Both statements are correct.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-df-505-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a structural-interconversion diagram of chromate ($\\text{CrO}_4^{2-}$, yellow) and dichromate ($\\text{Cr}_2\\text{O}_7^{2-}$, orange), the dichromate ion consists of two $\\text{CrO}_4$ tetrahedra sharing one oxygen atom with a $\\text{Cr–O–Cr}$ angle of $126^\\circ$. Which pH change converts orange $\\text{Cr}_2\\text{O}_7^{2-}$ into yellow $\\text{CrO}_4^{2-}$, and what is the oxidation state of $\\text{Cr}$ in both ions?",
+    "options": [
+      "Adding alkali (raising pH) converts orange $\\text{Cr}_2\\text{O}_7^{2-}$ to yellow $\\text{CrO}_4^{2-}$; oxidation state of $\\text{Cr}$ is $+6$ in both",
+      "Adding acid (lowering pH) converts orange $\\text{Cr}_2\\text{O}_7^{2-}$ to yellow $\\text{CrO}_4^{2-}$; oxidation state changes from $+6$ to $+3$",
+      "Adding alkali converts yellow $\\text{CrO}_4^{2-}$ to orange $\\text{Cr}_2\\text{O}_7^{2-}$; oxidation state is $+7$ in both",
+      "Adding acid converts $\\text{Cr}_2\\text{O}_7^{2-}$ to $\\text{Cr}^{2+}$; oxidation state is $+4$ in $\\text{CrO}_4^{2-}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the equilibrium $\\text{Cr}_2\\text{O}_7^{2-} + 2\\text{OH}^- \\rightleftharpoons 2\\text{CrO}_4^{2-} + \\text{H}_2\\text{O}$.",
+    "explanation": "Chromate and dichromate exist in a pH-dependent equilibrium without any change in oxidation state ($+6$ for $\\text{Cr}$ in both ions). Adding alkali (increasing pH) consumes $\\text{H}^+$ and shifts the equilibrium to form yellow $\\text{CrO}_4^{2-}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-dsn-505-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A developer converts the infix expression `(A + B) * (C - D) / E` into postfix (Reverse Polish) notation using a stack. What is the resulting postfix expression?",
+    "options": [
+      "`A B + C D - * E /`",
+      "`A B + C D * - E /`",
+      "`A B C D + - * E /`",
+      "`A B + C D - / E *`"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert parenthesised sub-expressions first (`A B +` and `C D -`), then apply `*` and `/` from left to right.",
+    "explanation": "Converting `(A + B)` gives `A B +`, and `(C - D)` gives `C D -`. Multiplying them gives `A B + C D - *`, and then dividing by `E` (since `*` and `/` share equal precedence and are left-associative) gives `A B + C D - * E /`.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-dms-505-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a relational schema diagram, table `DEPARTMENT(DeptID PK, DeptName)` has $3$ rows (`D1`, `D2`, `D3`), and table `EMPLOYEE(EmpID PK, EmpName, DeptID FK)` has $5$ rows with `DeptID` values `D1, D1, D2, D3, NULL`. How many rows are returned by `SELECT * FROM EMPLOYEE E INNER JOIN DEPARTMENT D ON E.DeptID = D.DeptID;` versus `SELECT * FROM EMPLOYEE CROSS JOIN DEPARTMENT;`?",
+    "options": [
+      "`INNER JOIN` returns $4$ rows; `CROSS JOIN` returns $15$ rows",
+      "`INNER JOIN` returns $5$ rows; `CROSS JOIN` returns $15$ rows",
+      "`INNER JOIN` returns $3$ rows; `CROSS JOIN` returns $8$ rows",
+      "`INNER JOIN` returns $4$ rows; `CROSS JOIN` returns $12$ rows"
+    ],
+    "correctIndex": 0,
+    "hint": "`NULL` never matches any value in an `INNER JOIN`, whereas `CROSS JOIN` computes the full Cartesian product $5 \\times 3$.",
+    "explanation": "In the `INNER JOIN`, the $4$ employees with non-NULL `DeptID` (`D1, D1, D2, D3`) match one department row each, while the row with `DeptID = NULL` is excluded, yielding $4$ rows. The `CROSS JOIN` forms all pairs, yielding $5 \\times 3 = 15$ rows.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-efh-505-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A text file `notes.txt` contains the exact $20$-character string `\"Python File Handling\"` (with no trailing newline). A Python script runs:\n```python\nwith open(\"notes.txt\", \"r\") as f:\n    f.read(6)\n    pos1 = f.tell()\n    f.seek(12)\n    chunk = f.read(4)\n    pos2 = f.tell()\n```\nWhat are the values of `pos1`, `chunk`, and `pos2`?",
+    "options": [
+      "`pos1 = 6`, `chunk = \"Hand\"`, `pos2 = 16`",
+      "`pos1 = 5`, `chunk = \"Hand\"`, `pos2 = 15`",
+      "`pos1 = 6`, `chunk = \"andl\"`, `pos2 = 16`",
+      "`pos1 = 6`, `chunk = \"Hand\"`, `pos2 = 4`"
+    ],
+    "correctIndex": 0,
+    "hint": "Index $0$ is `'P'`; count carefully to index $12$ and track the file pointer with `tell()`.",
+    "explanation": "Reading $6$ characters (`\"Python\"`) advances the pointer to `pos1 = 6`. `f.seek(12)` moves the pointer to index $12$ (`'H'` in `\"Handling\"`). Reading $4$ characters returns `chunk = \"Hand\"` and moves the pointer to `pos2 = 12 + 4 = 16`.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-fpp-505-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (*Flamingo* Text) with List II (Central Motif / Imagery):\nList I:\nA. *The Rattrap*\nB. *A Thing of Beauty*\nC. *A Roadside Stand*\nD. *Aunt Jennifer's Tigers*\nList II:\n1. An endless fountain of immortal drink pouring from heaven's brink\n2. Fearless, chivalric embroidered tigers contrasting with the oppressed creator\n3. The world as a giant trap baited with riches, shelter, and joys\n4. The pathetic plea of rural folk waiting for city cars to stop and buy produce",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect the peddler's philosophy to *The Rattrap* and the immortal drink to Keats's *A Thing of Beauty*.",
+    "explanation": "*The Rattrap* uses the metaphor of the world as a rattrap (A-3); *A Thing of Beauty* ends with the image of an endless fountain of immortal drink (B-1); *A Roadside Stand* depicts rural vendors hoping for city money (C-4); and *Aunt Jennifer's Tigers* contrasts bold embroidered tigers with Aunt Jennifer's constrained life (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-rccw-505-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In CBSE Class 12 Job Application writing, a formal covering letter is always accompanied by a separate, neatly formatted Bio-Data / Curriculum Vitae (CV).\nReason (R): Separating the persuasive covering letter (expressing interest and suitability) from the structured Bio-Data (personal details, qualifications, experience, and references) keeps both documents concise and easy for recruiters to scan.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the two-part structure of a standard CBSE Class 12 Job Application.",
+    "explanation": "A complete job application comprises a formal covering letter followed by an enclosed Bio-Data/CV so that narrative suitability and structured credentials are presented cleanly. Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-vis-505-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Read the situational summary from *On the Face of It* by Susan Hill:\n\"Derry, a fourteen-year-old boy with an acid-scarred face, sneaks into Mr. Lamb's garden expecting hostility. Instead, Mr. Lamb—an elderly man with a tin leg—welcomes him, keeps his garden gate open, and explains that weeds and flowers are both living plants, and that one's attitude matters far more than physical appearance.\"\nWhat transformation does Mr. Lamb's perspective bring about in Derry by the end of the play?",
+    "options": [
+      "Derry sheds his self-pity and fear of rejection, choosing to return to Mr. Lamb's garden despite his mother's protests",
+      "Derry decides to lock himself in his room forever to avoid people's stares",
+      "Derry steals Mr. Lamb's crab-apples and mocks his tin leg",
+      "Derry persuades Mr. Lamb to build a high wall around the garden"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Derry's final defiant decision when his mother tries to stop him from going back to Mr. Lamb.",
+    "explanation": "Mr. Lamb's warmth and philosophy of embracing life transform Derry: he overcomes his bitterness and withdrawal, stands up to his overprotective mother, and runs back to Mr. Lamb's garden.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aod-505-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "An open-top rectangular tank with a square base of side $x\\text{ m}$ and height $h\\text{ m}$ is to hold a fixed volume $V = 32\\text{ m}^3$. What dimensions $(x, h)$ minimise the total surface area $S = x^2 + 4xh$ of the tank, and what is this minimum surface area?",
+    "options": [
+      "$x = 4\\text{ m}$, $h = 2\\text{ m}$, minimum surface area $= 48\\text{ m}^2$",
+      "$x = 2\\text{ m}$, $h = 8\\text{ m}$, minimum surface area $= 68\\text{ m}^2$",
+      "$x = 4\\text{ m}$, $h = 4\\text{ m}$, minimum surface area $= 64\\text{ m}^2$",
+      "$x = 8\\text{ m}$, $h = 0.5\\text{ m}$, minimum surface area $= 80\\text{ m}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $h = \\frac{32}{x^2}$ into $S(x) = x^2 + 4xh$, set $S'(x) = 0$, and verify $S''(x) > 0$.",
+    "explanation": "From $x^2 h = 32$, $h = \\frac{32}{x^2}$, so $S(x) = x^2 + \\frac{128}{x}$. Setting $S'(x) = 2x - \\frac{128}{x^2} = 0$ gives $x^3 = 64 \\implies x = 4\\text{ m}$ (with $S''(4) = 2 + \\frac{256}{64} = 6 > 0$, confirming a minimum). Then $h = \\frac{32}{16} = 2\\text{ m}$, and $S_{\\min} = 4^2 + 4(4)(2) = 48\\text{ m}^2$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aoi-505-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A coordinate diagram shows the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ centred at the origin. Using definite integration and symmetry across all four quadrants, what is the total area enclosed by the ellipse?",
+    "options": [
+      "$12\\pi\\text{ sq. units}$",
+      "$6\\pi\\text{ sq. units}$",
+      "$24\\pi\\text{ sq. units}$",
+      "$3\\pi\\text{ sq. units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $4 \\int_0^4 \\frac{3}{4}\\sqrt{16 - x^2}\\,dx$.",
+    "explanation": "By symmetry, Total Area $= 4\\int_0^4 \\frac{3}{4}\\sqrt{4^2 - x^2}\\,dx = 3\\left[\\frac{x}{2}\\sqrt{16 - x^2} + \\frac{16}{2}\\sin^{-1}\\left(\\frac{x}{4}\\right)\\right]_0^4 = 3\\left(0 + 8\\cdot\\frac{\\pi}{2}\\right) = 12\\pi\\text{ sq. units}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-cd-505-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "If $y = (\\sin x)^x$ for $0 < x < \\pi$, what is $\\frac{dy}{dx}$?",
+    "options": [
+      "$(\\sin x)^x \\left[\\ln(\\sin x) + x\\cot x\\right]$",
+      "$x(\\sin x)^{x-1}\\cos x$",
+      "$(\\sin x)^x \\left[\\ln(\\cos x) + x\\tan x\\right]$",
+      "$(\\sin x)^x \\left[\\ln(\\sin x) - x\\cot x\\right]$"
+    ],
+    "correctIndex": 0,
+    "hint": "Take the natural logarithm $\\ln y = x\\ln(\\sin x)$ and differentiate both sides implicitly with respect to $x$.",
+    "explanation": "Taking $\\ln y = x\\ln(\\sin x)$ and differentiating w.r.t. $x$ gives $\\frac{1}{y}\\frac{dy}{dx} = \\ln(\\sin x) + x\\cdot\\frac{\\cos x}{\\sin x} = \\ln(\\sin x) + x\\cot x$. Multiplying by $y = (\\sin x)^x$ yields $\\frac{dy}{dx} = (\\sin x)^x \\left[\\ln(\\sin x) + x\\cot x\\right]$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-det-505-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: Three points $(x_1, y_1)$, $(x_2, y_2)$, and $(x_3, y_3)$ are collinear if and only if $\\begin{vmatrix} x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} = 0$.\nStatement II: For any invertible square matrix $A$, $|A^{-1}| = \\frac{1}{|A|}$.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the determinant formula for area of a triangle and $|A A^{-1}| = |I| = 1$.",
+    "explanation": "Collinear points enclose zero triangle area, so the determinant is $0$ (Statement I). From $A A^{-1} = I$, taking determinants gives $|A||A^{-1}| = 1 \\implies |A^{-1}| = \\frac{1}{|A|}$ (Statement II). Both statements are correct.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-de-505-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: The differential equation $\\frac{dy}{dx} + \\frac{2}{x}y = x^2$ ($x > 0$) is a first-order linear differential equation with integrating factor $x^2$.\nStatement II: The order and degree of the differential equation $\\left(\\frac{d^2 y}{dx^2}\\right)^2 + \\cos\\left(\\frac{dy}{dx}\\right) = 0$ are $2$ and $2$, respectively.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Degree is defined only when the differential equation can be expressed as a polynomial in its derivatives.",
+    "explanation": "For Statement I, $\\text{IF} = e^{\\int (2/x)\\,dx} = e^{2\\ln x} = x^2$ (correct). For Statement II, the presence of $\\cos\\left(\\frac{dy}{dx}\\right)$ means the equation is not a polynomial in derivatives, so its degree is not defined (Statement II is incorrect).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]

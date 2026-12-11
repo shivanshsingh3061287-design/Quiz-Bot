@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_csat_numeracy_543_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): If a positive integer $N$ leaves a remainder of $3$ when divided by $12$, then $N$ is necessarily divisible by $3$.\nReason (R): Any integer of the form $12k + 3$ (where $k$ is an integer) can be factored as $3(4k + 1)$, which is an integer multiple of $3$.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $N = 12k + 3$ using the division algorithm and factor out $3$.",
+    "explanation": "By the division algorithm, $N = 12k + 3 = 3(4k + 1)$, which proves that $3$ divides $N$ for every integer $k$. Thus both A and R are true, and R directly explains A.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_gk_543_02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "General Knowledge & Current Affairs",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of international organizations and their headquarters:\nRow | Organization | Headquarters\n1 | World Trade Organization (WTO) | Geneva, Switzerland\n2 | International Court of Justice (ICJ) | The Hague, Netherlands\n3 | UNESCO | Paris, France\n4 | Food and Agriculture Organization (FAO) | Vienna, Austria\n\nWhich row in the table has an incorrect headquarters pairing?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall which Italian city hosts the Food and Agriculture Organization (FAO).",
+    "explanation": "Row 4 is incorrect: the Food and Agriculture Organization (FAO) is headquartered in Rome, Italy, not Vienna, Austria. Rows 1, 2, and 3 are correctly matched.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_logic_543_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Read the following passage and answer the question:\n\"While automated irrigation sensors reduce agricultural water waste by up to $30\\%$, their upfront installation cost remains prohibitive for smallholder farmers without cooperative subsidies or low-interest credit.\"\n\nWhich of the following is the most logical inference from the above passage?",
+    "options": [
+      "Financial support mechanisms such as cooperative subsidies or affordable credit can help accelerate smallholder adoption of automated irrigation sensors",
+      "Automated irrigation sensors eliminate all water consumption in agriculture",
+      "Smallholder farmers never experience water scarcity",
+      "Automated irrigation sensors are ineffective on large commercial farms"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the barrier mentioned in the passage and what directly addresses it.",
+    "explanation": "The passage identifies high upfront cost as the barrier preventing smallholder farmers from adopting water-saving irrigation sensors unless cooperative subsidies or low-interest credit are available. Therefore, providing such financial support can accelerate adoption.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_logic_543_04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Assertion (A): In a standard $12$-hour analog clock, the hour hand and the minute hand coincide exactly $11$ times in every $12$-hour period.\nReason (R): Since the minute hand moves at $6^\\circ/\\text{min}$ and the hour hand at $0.5^\\circ/\\text{min}$, their relative angular speed is $5.5^\\circ/\\text{min}$, so they coincide once every $\\frac{360}{5.5} = 65\\frac{5}{11}\\text{ minutes}$, which divides $720\\text{ minutes}$ ($12\\text{ hours}$) into $11$ equal intervals.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify $720 \\div (360 / 5.5) = 11$.",
+    "explanation": "The relative speed between the minute and hour hands is $6 - 0.5 = 5.5^\\circ/\\text{min}$, so the time between successive coincidences is $\\frac{360}{5.5} = \\frac{720}{11}\\text{ min}$. In $12\\text{ hours}$ ($720\\text{ min}$), there are $720 \\div \\frac{720}{11} = 11$ coincidences. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_543_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Historical Text) with List-II (Subject / Description) and select the correct option:\nList-I:\nA. Arthashastra (Kautilya)\nB. Indica (Megasthenes)\nC. Harshacharita (Banabhatta)\nD. Rajatarangini (Kalhana)\n\nList-II:\n1. History of the kings of Kashmir\n2. Biography of King Harshavardhana\n3. Treatise on statecraft, economy, and administration\n4. Greek ambassador's account of Mauryan India",
+    "options": [
+      "A-3, B-4, C-2, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-2, C-4, D-1",
+      "A-3, B-4, C-1, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Kalhana's Rajatarangini with Kashmir and Megasthenes's Indica with Mauryan India.",
+    "explanation": "Arthashastra (A-3) is Kautilya's treatise on statecraft; Indica (B-4) is Megasthenes's account of Mauryan India; Harshacharita (C-2) is Banabhatta's biography of Harshavardhana; Rajatarangini (D-1) is Kalhana's chronicle of Kashmir's rulers.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "neet_ug_bio_struct_org_543_06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "In an adult cockroach (*Periplaneta americana*), the thorax consists of $3$ segments, each bearing a pair of walking legs. A female cockroach produces $10$ oothecae, each containing $15$ fertilised eggs, and $80\\%$ of these eggs hatch into nymphs. How many walking legs does one adult cockroach have, and how many nymphs hatch in total?",
+    "options": [
+      "$6$ walking legs; $150$ nymphs",
+      "$6$ walking legs; $120$ nymphs",
+      "$8$ walking legs; $120$ nymphs",
+      "$4$ walking legs; $100$ nymphs"
+    ],
+    "correctIndex": 1,
+    "hint": "Calculate $3 \\text{ pairs} = 6$ legs, and $80\\%$ of $(10 \\times 15)$ eggs.",
+    "explanation": "Each of the $3$ thoracic segments (prothorax, mesothorax, metathorax) bears one pair of walking legs, giving $3 \\times 2 = 6$ walking legs. Total eggs $= 10 \\times 15 = 150$, and $80\\%$ hatching yields $0.80 \\times 150 = 120$ nymphs.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_biomolecules_543_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Vitamin) with List-II (Deficiency Disease) and select the correct option:\nList-I:\nA. Vitamin A\nB. Vitamin $\\text{B}_1$ (Thiamine)\nC. Vitamin C (Ascorbic acid)\nD. Vitamin D\n\nList-II:\n1. Scurvy\n2. Rickets\n3. Xerophthalmia / Night blindness\n4. Beri-beri",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-1, C-4, D-2",
+      "A-3, B-4, C-2, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Vitamin C with scurvy and Vitamin D with rickets.",
+    "explanation": "Vitamin A deficiency causes xerophthalmia/night blindness (A-3); Vitamin $\\text{B}_1$ deficiency causes beri-beri (B-4); Vitamin C deficiency causes scurvy (C-1); Vitamin D deficiency causes rickets in children (D-2).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_bonding_543_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): The $\\text{O}_2$ molecule is paramagnetic in nature despite having an even number ($16$) of electrons.\nReason (R): According to Molecular Orbital Theory, the highest occupied molecular orbitals ($\\pi^*_{2p_x}$ and $\\pi^*_{2p_y}$) of $\\text{O}_2$ are degenerate and each contains one unpaired electron with parallel spin.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Hund's rule to the $\\pi^*_{2p_x}, \\pi^*_{2p_y}$ antibonding molecular orbitals of $\\text{O}_2$.",
+    "explanation": "In $\\text{O}_2$ ($16$ electrons), the last two electrons enter the degenerate $\\pi^*_{2p_x}$ and $\\pi^*_{2p_y}$ orbitals singly with parallel spins (Hund's rule), making $\\text{O}_2$ paramagnetic. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_kinetics_543_09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of reaction orders, half-life ($t_{1/2}$) expressions/dependencies, and units of rate constant $k$:\nRow | Order | $t_{1/2}$ Dependence / Formula | Units of $k$\n1 | $0$ | $t_{1/2} \\propto [R]_0^1$ | $\\text{mol L}^{-1}\\text{ s}^{-1}$\n2 | $1$ | $t_{1/2}$ independent of $[R]_0$ | $\\text{s}^{-1}$\n3 | $2$ | $t_{1/2} \\propto [R]_0^{-1}$ | $\\text{L mol}^{-1}\\text{ s}^{-1}$\n4 | $1$ | $t_{1/2} = \\frac{1}{k[R]_0}$ | $\\text{s}^{-1}$\n\nWhich row in the table is incorrect?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the exact half-life formula for a first-order reaction.",
+    "explanation": "Row 4 is incorrect: for a first-order reaction, $t_{1/2} = \\frac{0.693}{k}$ (independent of $[R]_0$), whereas $t_{1/2} = \\frac{1}{k[R]_0}$ is the half-life formula for a second-order reaction. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_thermo_543_10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of thermodynamic processes for an ideal gas:\nRow | Process | Held Constant | Key Consequence\n1 | Isothermal | Temperature ($T$) | $\\Delta U = 0$\n2 | Isochoric | Volume ($V$) | $W = 0$, so $\\Delta U = q_V$\n3 | Isobaric | Pressure ($P$) | $q_P = \\Delta H$\n4 | Adiabatic | Temperature ($T$) | $q = 0$, so $\\Delta U = 0$\n\nWhich row in the table is incorrect?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check which quantity is zero/constant in an adiabatic process.",
+    "explanation": "Row 4 is incorrect: in an adiabatic process, there is no heat exchange ($q = 0$), not constant temperature ($T$). Because $\\Delta U = W$, the temperature generally changes during adiabatic expansion or compression. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_coord_543_11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Read the following case and answer the question:\nIn the octahedral complex $[\\text{Fe}(\\text{CN})_6]^{4-}$, the central ion is $\\text{Fe}^{2+}$ ($Z = 26$, $3d^6$ configuration). Because $\\text{CN}^-$ is a strong-field ligand, the crystal field splitting energy $\\Delta_o$ is greater than the pairing energy $P$ ($\\Delta_o > P$).\n\nWhat are the $d$-orbital configuration, number of unpaired electrons, and Crystal Field Stabilization Energy (CFSE, neglecting $P$) for this complex?",
+    "options": [
+      "$t_{2g}^4 e_g^2$; $4$ unpaired electrons; $\\text{CFSE} = -0.4\\Delta_o$",
+      "$t_{2g}^6 e_g^0$; $0$ unpaired electrons; $\\text{CFSE} = -2.4\\Delta_o$",
+      "$t_{2g}^6 e_g^0$; $0$ unpaired electrons; $\\text{CFSE} = -1.8\\Delta_o$",
+      "$t_{2g}^5 e_g^1$; $2$ unpaired electrons; $\\text{CFSE} = -1.4\\Delta_o$"
+    ],
+    "correctIndex": 1,
+    "hint": "When $\\Delta_o > P$, all $6$ $d$-electrons pair in the lower $t_{2g}$ level; each $t_{2g}$ electron contributes $-0.4\\Delta_o$.",
+    "explanation": "Because $\\Delta_o > P$, $[\\text{Fe}(\\text{CN})_6]^{4-}$ is a low-spin complex with configuration $t_{2g}^6 e_g^0$ and $0$ unpaired electrons (diamagnetic). Its $\\text{CFSE} = 6(-0.4\\Delta_o) + 0(+0.6\\Delta_o) = -2.4\\Delta_o$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_halogens_ox_n_543_12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following case and answer the question:\nPhenol ($\\text{C}_6\\text{H}_5\\text{OH}$) is treated with chloroform ($\\text{CHCl}_3$) in the presence of aqueous $\\text{NaOH}$ at $340\\text{ K}$, forming an intermediate benzal chloride derivative that upon hydrolysis and acidification with dilute $\\text{HCl}$ yields an *ortho*-hydroxy aromatic aldehyde as the major product.\n\nWhat are the name of this reaction and the major product obtained?",
+    "options": [
+      "Reimer–Tiemann reaction; Salicylaldehyde",
+      "Kolbe's reaction; Salicylic acid",
+      "Etard reaction; Benzaldehyde",
+      "Gattermann–Koch reaction; Salicylaldehyde"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the named reaction converting phenol + $\\text{CHCl}_3$ + $\\text{NaOH}$ into 2-hydroxybenzaldehyde.",
+    "explanation": "Treatment of phenol with chloroform and aqueous $\\text{NaOH}$ followed by acidification introduces a $-\\text{CHO}$ group at the *ortho* position, giving salicylaldehyde (2-hydroxybenzaldehyde). This is the Reimer–Tiemann reaction.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_org_hydro_543_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In the Carius method for estimation of bromine, $0.25\\text{ g}$ of an organic compound yielded $0.188\\text{ g}$ of $\\text{AgBr}$ (molar mass of $\\text{AgBr} = 188\\text{ g mol}^{-1}$, atomic mass of $\\text{Br} = 80\\text{ g mol}^{-1}$). What are the mass of bromine in the sample and the percentage of bromine in the compound?",
+    "options": [
+      "$0.040\\text{ g}$; $16\\%$",
+      "$0.080\\text{ g}$; $24\\%$",
+      "$0.080\\text{ g}$; $32\\%$",
+      "$0.160\\text{ g}$; $64\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find moles of $\\text{AgBr} = \\frac{0.188}{188}$, multiply by $80\\text{ g mol}^{-1}$ to get mass of Br, then divide by $0.25\\text{ g}$.",
+    "explanation": "Moles of $\\text{AgBr} = \\frac{0.188}{188} = 0.001\\text{ mol}$, which equals moles of Br. Mass of Br $= 0.001 \\times 80 = 0.080\\text{ g}$. Percentage of Br $= \\frac{0.080}{0.25} \\times 100\\% = 32\\%$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_periodicity_block_543_14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Among the $3d$-series elements, zinc ($Z = 30$) has the lowest enthalpy of atomization and is not regarded as a typical transition element.\nReason (R): Zinc has a completely filled $3d^{10}$ subshell in both its ground state and its common $+2$ oxidation state, leaving no unpaired $d$-electrons to form strong metallic bonds.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate unpaired $d$-electrons to metallic bond strength and the IUPAC definition of transition elements.",
+    "explanation": "Zinc has a $3d^{10}4s^2$ configuration and forms $\\text{Zn}^{2+}$ ($3d^{10}$), so it lacks partially filled $d$-orbitals (hence not a transition element) and lacks unpaired $d$-electrons for strong metallic bonding (giving the lowest enthalpy of atomization in the $3d$ series). Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_redox_echem_543_15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of chemical species and the claimed oxidation state of the specified central atom:\nRow | Species | Central Atom | Claimed Oxidation State\n1 | $\\text{KMnO}_4$ | $\\text{Mn}$ | $+7$\n2 | $\\text{K}_2\\text{Cr}_2\\text{O}_7$ | $\\text{Cr}$ | $+6$\n3 | $\\text{H}_2\\text{SO}_4$ | $\\text{S}$ | $+6$\n4 | $\\text{CrO}_5$ | $\\text{Cr}$ | $+10$\n\nWhich row in the table states an incorrect oxidation state?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Account for the two peroxo ($-\\text{O}-\\text{O}-$) linkages in the butterfly structure of $\\text{CrO}_5$.",
+    "explanation": "Row 4 is incorrect: $\\text{CrO}_5$ contains two peroxo linkages ($4$ oxygen atoms with oxidation state $-1$) and one oxo oxygen ($-2$), giving Cr an oxidation state of $+6$ (not $+10$). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  }
+]

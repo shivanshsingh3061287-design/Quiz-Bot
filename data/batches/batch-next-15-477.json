@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-bio-cul-477-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A spherical prokaryotic cell has a diameter of $2\\text{ }\\mu\\text{m}$, whereas a spherical eukaryotic cell has a diameter of $20\\text{ }\\mu\\text{m}$. How many times greater is the surface-area-to-volume ratio ($\\frac{SA}{V}$) of the prokaryotic cell compared to the eukaryotic cell, and what is the ratio of the volume of the eukaryotic cell to that of the prokaryotic cell?",
+    "options": [
+      "$10$ times greater $\\frac{SA}{V}$ ratio, and $1000 : 1$ volume ratio",
+      "$100$ times greater $\\frac{SA}{V}$ ratio, and $1000 : 1$ volume ratio",
+      "$10$ times greater $\\frac{SA}{V}$ ratio, and $100 : 1$ volume ratio",
+      "$1000$ times greater $\\frac{SA}{V}$ ratio, and $10 : 1$ volume ratio"
+    ],
+    "correctIndex": 0,
+    "hint": "For a sphere of diameter $d = 2r$, $\\frac{SA}{V} = \\frac{4\\pi r^2}{\\frac{4}{3}\\pi r^3} = \\frac{6}{d}$, and $V \\propto d^3$.",
+    "explanation": "For a sphere of diameter $d$, the surface-area-to-volume ratio is $\\frac{SA}{V} = \\frac{6}{d}$. Thus, for the prokaryotic cell ($d_1 = 2\\text{ }\\mu\\text{m}$), $\\frac{SA_1}{V_1} = \\frac{6}{2} = 3\\text{ }\\mu\\text{m}^{-1}$, and for the eukaryotic cell ($d_2 = 20\\text{ }\\mu\\text{m}$), $\\frac{SA_2}{V_2} = \\frac{6}{20} = 0.3\\text{ }\\mu\\text{m}^{-1}$. The prokaryotic $\\frac{SA}{V}$ ratio is $\\frac{3}{0.3} = 10$ times greater. Meanwhile, volume scales as $d^3$, so $\\frac{V_2}{V_1} = \\left(\\frac{20}{2}\\right)^3 = 10^3 = 1000 : 1$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-cci-477-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Chemical Coordination and Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A schematic diagram of hormone action shows Hormone X crossing the target cell plasma membrane and binding to an intracellular nuclear receptor to form a hormone-receptor complex that directly regulates gene expression and mRNA synthesis. Based on this diagram, which pair of hormones acts via this pathway, and which second messenger is bypassed?",
+    "options": [
+      "Cortisol and Estradiol; cyclic AMP (cAMP) is bypassed",
+      "Insulin and Glucagon; $\\text{Ca}^{2+}$ is bypassed",
+      "Epinephrine and FSH; $\\text{IP}_3$ is bypassed",
+      "Oxytocin and Vasopressin; cyclic AMP (cAMP) is bypassed"
+    ],
+    "correctIndex": 0,
+    "hint": "Steroid hormones and iodothyronines are lipid-soluble and bind intracellular receptors, whereas peptide and catecholamine hormones bind membrane-bound receptors.",
+    "explanation": "Steroid hormones (such as cortisol, estradiol, progesterone, and testosterone) and iodothyronines enter the target cell and bind to intracellular receptors (mostly nuclear), regulating gene expression directly without generating second messengers such as cyclic AMP (cAMP), $\\text{IP}_3$, or $\\text{Ca}^{2+}$. Peptide/protein hormones (insulin, glucagon, FSH, oxytocin, vasopressin) and catecholamines (epinephrine) bind membrane-bound receptors and require second messengers.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-epe-477-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Excretory Products and their Elimination",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a labelled diagram of a juxtamedullary nephron, Region P represents the descending limb of the loop of Henle, Region Q represents the ascending limb of the loop of Henle, and Region R represents the collecting duct passing through the inner medulla. Which option correctly describes the permeability of P and Q and the osmolarity of the inner medullary interstitium around R?",
+    "options": [
+      "P is permeable to water; Q is impermeable to water; inner medullary osmolarity reaches $1200\\text{ mOsmol L}^{-1}$",
+      "P is impermeable to water; Q is permeable to water; inner medullary osmolarity reaches $300\\text{ mOsmol L}^{-1}$",
+      "P is permeable to electrolytes; Q is impermeable to electrolytes; inner medullary osmolarity reaches $600\\text{ mOsmol L}^{-1}$",
+      "Both P and Q are freely permeable to water; inner medullary osmolarity reaches $900\\text{ mOsmol L}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The counter-current mechanism establishes a gradient from $300\\text{ mOsmol L}^{-1}$ in the cortex to $1200\\text{ mOsmol L}^{-1}$ in the inner medulla.",
+    "explanation": "The descending limb of the loop of Henle (P) is permeable to water but almost impermeable to electrolytes, concentrating the filtrate as it descends. The ascending limb (Q) is impermeable to water but allows transport of electrolytes actively or passively. The counter-current mechanism maintains an osmolarity gradient increasing from $300\\text{ mOsmol L}^{-1}$ in the cortex to about $1200\\text{ mOsmol L}^{-1}$ in the inner medulla.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-lm-477-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Locomotion and Movement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In an electron micrograph diagram of a skeletal muscle sarcomere during maximal contraction (sliding filament theory), which set of structural changes is observed?",
+    "options": [
+      "Length of A-band remains unchanged, I-band shortens, H-zone narrows or disappears, and Z-lines move closer together",
+      "Length of A-band shortens, I-band remains unchanged, H-zone widens, and Z-lines move apart",
+      "Both A-band and I-band shorten equally, while the M-line detaches from myosin filaments",
+      "Length of A-band increases, I-band disappears completely, and actin filaments shorten in length"
+    ],
+    "correctIndex": 0,
+    "hint": "During contraction, thin (actin) filaments slide over thick (myosin) filaments without either filament changing its own length.",
+    "explanation": "According to the sliding filament theory, thin actin filaments slide inward over thick myosin filaments during contraction. Because thick filaments do not shorten, the anisotropic A-band retains its constant length, whereas the isotropic I-band shortens, the central H-zone narrows or disappears, and adjacent Z-lines are pulled closer together, shortening the sarcomere.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-mfp-477-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A bisexual, actinomorphic flower of family Solanaceae has the floral formula $\\oplus\\;\\text{bisexual}\\;K_{(5)}\\;\\widehat{C_{(5)}\\;A_5}\\;\\underline{G}_{(2)}$. Each stamen bears a dithecous (bilobed) anther with $2$ microsporangia per lobe, and each microsporangium contains $100$ microspore mother cells (PMCs). Assuming every PMC undergoes meiosis to yield $4$ viable pollen grains, what are the total number of floral appendages in the outer three whorls ($K + C + A$) and the total number of pollen grains produced by one flower?",
+    "options": [
+      "$15$ appendages and $8000$ pollen grains",
+      "$17$ appendages and $4000$ pollen grains",
+      "$15$ appendages and $4000$ pollen grains",
+      "$10$ appendages and $8000$ pollen grains"
+    ],
+    "correctIndex": 0,
+    "hint": "Count $5$ sepals + $5$ petals + $5$ stamens; multiply $5$ stamens by $4$ microsporangia per dithecous anther, then by $100$ PMCs and $4$ pollen grains per PMC.",
+    "explanation": "The outer three whorls consist of $5$ sepals ($K_{(5)}$), $5$ petals ($C_{(5)}$), and $5$ stamens ($A_5$), giving $5 + 5 + 5 = 15$ floral appendages. Each dithecous anther has $2 \\times 2 = 4$ microsporangia, so $5$ stamens contain $5 \\times 4 = 20$ microsporangia. Total PMCs = $20 \\times 100 = 2000$. Since each PMC forms $4$ pollen grains via meiosis, total pollen grains = $2000 \\times 4 = 8000$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-ncc-477-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Neural Control and Coordination",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A diagram of a chemical synapse depicts an action potential arriving at the axon terminal (pre-synaptic membrane), causing voltage-gated channels to open and synaptic vesicles to fuse with the membrane. Which ion enters the axon terminal to trigger vesicle fusion, and how does the signal cross to the post-synaptic neuron?",
+    "options": [
+      "$\\text{Ca}^{2+}$ enters the pre-synaptic terminal; neurotransmitters diffuse across the synaptic cleft and bind to specific receptors on the post-synaptic membrane, opening ion channels",
+      "$\\text{K}^{+}$ enters the pre-synaptic terminal; neurotransmitters pass directly through gap junctions into the post-synaptic cytoplasm",
+      "$\\text{Na}^{+}$ exits the pre-synaptic terminal; neurotransmitters bind to $\\text{Na}^+/\\text{K}^+$ ATPase pumps on the myelin sheath",
+      "$\\text{Cl}^{-}$ enters the pre-synaptic terminal; neurotransmitters are broken down before reaching the post-synaptic membrane"
+    ],
+    "correctIndex": 0,
+    "hint": "Depolarisation at the axon terminal opens voltage-gated calcium channels, triggering exocytosis of neurotransmitters into the synaptic cleft.",
+    "explanation": "When an impulse arrives at the axon terminal, it stimulates the movement of synaptic vesicles towards the membrane (triggered by $\\text{Ca}^{2+}$ influx), where they fuse and release neurotransmitters into the synaptic cleft. The neurotransmitters diffuse across the cleft and bind to specific receptors on the post-synaptic membrane, opening ion channels and generating a new potential.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-php-477-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements regarding $\\text{C}_4$ plants:\nStatement I: In $\\text{C}_4$ plants, photorespiration does not occur because $\\text{C}_4$ acid from mesophyll cells is broken down in bundle sheath cells to release $\\text{CO}_2$, raising the intracellular $\\text{CO}_2$ concentration around RuBisCO.\nStatement II: In $\\text{C}_4$ plants, PEPcase is located in the bundle sheath cells while RuBisCO is located in the mesophyll cells.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the spatial separation of enzymes in Kranz anatomy: mesophyll cells lack RuBisCO and bundle sheath cells lack PEPcase.",
+    "explanation": "Statement I is correct: decarboxylation of $\\text{C}_4$ acid in bundle sheath cells elevates $\\text{CO}_2$ concentration around RuBisCO, ensuring it acts predominantly as a carboxylase and minimises oxygenase activity (photorespiration). Statement II is incorrect because PEPcase is present in mesophyll cells (which lack RuBisCO), whereas RuBisCO is present in bundle sheath cells (which lack PEPcase).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-pgd-477-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Growth and Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two leaves A and B have initial surface areas of $5\\text{ cm}^2$ and $50\\text{ cm}^2$, respectively. After $1\\text{ day}$, their surface areas increase to $10\\text{ cm}^2$ and $55\\text{ cm}^2$, respectively. What are the absolute growth rates (AGR) and relative growth rates (RGR) of leaves A and B?",
+    "options": [
+      "Both leaves have the same AGR ($5\\text{ cm}^2\\text{ day}^{-1}$), but RGR of leaf A ($100\\%\\text{ day}^{-1}$) is $10$ times that of leaf B ($10\\%\\text{ day}^{-1}$)",
+      "Leaf B has a higher AGR ($55\\text{ cm}^2\\text{ day}^{-1}$) and a higher RGR ($110\\%\\text{ day}^{-1}$) than leaf A",
+      "Both leaves have the same AGR ($5\\text{ cm}^2\\text{ day}^{-1}$) and the same RGR ($10\\%\\text{ day}^{-1}$)",
+      "Leaf A has a higher AGR ($10\\text{ cm}^2\\text{ day}^{-1}$), while leaf B has a higher RGR ($50\\%\\text{ day}^{-1}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Absolute growth rate is total growth per unit time ($\\Delta A / \\Delta t$), while relative growth rate is growth per unit initial parameter ($(\\Delta A / A_0) \\times 100\\%$).",
+    "explanation": "For leaf A: $\\text{AGR}_A = 10 - 5 = 5\\text{ cm}^2\\text{ day}^{-1}$ and $\\text{RGR}_A = \\frac{5}{5} \\times 100\\% = 100\\%\\text{ day}^{-1}$. For leaf B: $\\text{AGR}_B = 55 - 50 = 5\\text{ cm}^2\\text{ day}^{-1}$ and $\\text{RGR}_B = \\frac{5}{50} \\times 100\\% = 10\\%\\text{ day}^{-1}$. Thus both have equal AGR, but leaf A has $10$ times the RGR of leaf B.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-pk-477-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A botanist records the following field and laboratory observations for four plant specimens (W, X, Y, and Z):\n- Specimen W: Dominant gametophyte; lacks true vascular tissues; requires water for fertilisation; sporophyte is attached to and dependent on the gametophyte.\n- Specimen X: Dominant sporophyte with true roots, stems, and leaves; independent free-living gametophyte (prothallus); heterosporous in genera such as *Selaginella* and *Salvinia*.\n- Specimen Y: Naked ovules not enclosed by any ovary wall; needle-like leaves with sunken stomata; always heterosporous.\n- Specimen Z: Predominantly marine; cell wall contains cellulose and algin; stores food as laminarin and mannitol; produces pyriform gametes with two laterally attached flagella.\nWhich option correctly identifies W, X, Y, and Z?",
+    "options": [
+      "W = Bryophyte, X = Pteridophyte, Y = Gymnosperm, Z = Phaeophyceae (Brown algae)",
+      "W = Pteridophyte, X = Bryophyte, Y = Gymnosperm, Z = Rhodophyceae (Red algae)",
+      "W = Bryophyte, X = Gymnosperm, Y = Pteridophyte, Z = Chlorophyceae (Green algae)",
+      "W = Chlorophyceae, X = Pteridophyte, Y = Bryophyte, Z = Phaeophyceae (Brown algae)"
+    ],
+    "correctIndex": 0,
+    "hint": "Match algin + laminarin/mannitol to brown algae, naked ovules to gymnosperms, and prothallus to pteridophytes.",
+    "explanation": "Specimen W shows typical bryophyte features (dominant gametophyte, dependent sporophyte, no vascular tissue). Specimen X represents pteridophytes (vascular sporophyte, independent prothallus, heterospory in *Selaginella* and *Salvinia*). Specimen Y represents gymnosperms (naked ovules, sunken stomata). Specimen Z represents Phaeophyceae (algin in cell wall, laminarin/mannitol reserve food, two unequal lateral flagella).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-rp-477-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Respiration in Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a schematic diagram of the mitochondrial Electron Transport System (ETS) across the inner mitochondrial membrane, electrons from $\\text{NADH} + \\text{H}^+$ enter at Complex I and electrons from $\\text{FADH}_2$ enter at Complex II, both converging via ubiquinone onto Complex III, cytochrome $c$, and Complex IV before reducing $\\text{O}_2$. If an inhibitor specifically blocks Complex IV (cytochrome $c$ oxidase), what happens immediately to $\\text{O}_2$ consumption, the proton gradient, and ATP synthesis at Complex V ($\\text{F}_0$-$\\text{F}_1$)?",
+    "options": [
+      "$\\text{O}_2$ consumption stops, proton pumping across the inner membrane halts, the proton gradient collapses, and oxidative phosphorylation at Complex V ceases",
+      "$\\text{O}_2$ consumption continues via Complex II, and ATP synthesis at Complex V doubles",
+      "Only $\\text{FADH}_2$ oxidation stops, while $\\text{NADH}$ oxidation continues to reduce $\\text{O}_2$ at Complex III",
+      "Protons accumulate in the mitochondrial matrix, driving reverse ATP synthesis at Complex V"
+    ],
+    "correctIndex": 0,
+    "hint": "Complex IV is the terminal oxidase that transfers electrons to $\\text{O}_2$; blocking it backs up the entire electron transport chain.",
+    "explanation": "Complex IV (cytochrome $c$ oxidase) is the final electron carrier that transfers electrons to molecular oxygen ($\\text{O}_2$), the terminal electron acceptor. Inhibiting Complex IV blocks electron flow from both Complex I and Complex II, stopping $\\text{O}_2$ consumption, halting proton pumping into the intermembrane space, collapsing the proton motive force, and stopping ATP synthesis at Complex V.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-soa-477-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "During a laboratory study of *Rana tigrina* (Indian bullfrog), a student records four observations:\n1. The heart has two atria and one ventricle, with a triangular sinus venosus joining the right atrium.\n2. Special venous connections exist between the liver and intestine, and between the kidneys and lower parts of the body.\n3. Dissolved oxygen in water is exchanged across the moist skin, which is also the sole respiratory organ during aestivation and hibernation.\n4. Nitrogenous waste is excreted primarily in the form of urea.\nWhich combination of terms accurately describes these four features?",
+    "options": [
+      "Incomplete double circulation; hepatic & renal portal systems; cutaneous respiration; ureotelic excretion",
+      "Complete double circulation; coronary & lymphatic systems; branchial respiration; uricotelic excretion",
+      "Single circulation; hepatic portal system only; pulmonary respiration during hibernation; ammonotelic excretion",
+      "Incomplete double circulation; renal portal system only; buccal respiration in water; uricotelic excretion"
+    ],
+    "correctIndex": 0,
+    "hint": "Frogs have a 3-chambered heart (mixing of oxygenated and deoxygenated blood in the single ventricle), both portal systems, skin breathing in water/dormancy, and excrete urea.",
+    "explanation": "In *Rana tigrina*, the single ventricle mixes oxygenated and deoxygenated blood from the two atria, resulting in incomplete double circulation. Frogs possess both a hepatic portal system (liver-intestine) and a renal portal system (kidney-lower body). Respiration in water and during aestivation/hibernation occurs through the skin (cutaneous respiration), and adult frogs are ureotelic.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-bio-tlw-477-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a hierarchical flow diagram of taxonomic categories from Species (bottom) to Kingdom (top) for *Mangifera indica* (mango) and *Triticum aestivum* (wheat), at which lowest common taxonomic category do both plants first converge, and how does the number of shared common characteristics change as one moves upward from Species to Kingdom?",
+    "options": [
+      "They converge at Division (Angiospermae); the number of shared common characteristics decreases as one moves upward from Species to Kingdom",
+      "They converge at Class (Dicotyledonae); the number of shared common characteristics increases as one moves upward",
+      "They converge at Order (Sapindales); the number of shared common characteristics decreases as one moves upward",
+      "They converge at Division (Angiospermae); the number of shared common characteristics increases as one moves upward"
+    ],
+    "correctIndex": 0,
+    "hint": "*Mangifera indica* belongs to Class Dicotyledonae and *Triticum aestivum* belongs to Class Monocotyledonae; both share the Division Angiospermae.",
+    "explanation": "According to the taxonomic classification of *Mangifera indica* (Family Anacardiaceae, Order Sapindales, Class Dicotyledonae, Division Angiospermae) and *Triticum aestivum* (Family Poaceae, Order Poales, Class Monocotyledonae, Division Angiospermae), both first converge at Division (Angiospermae). As we go higher from Species to Kingdom, the number of common characteristics goes on decreasing.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-cbms-477-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In the Molecular Orbital (MO) energy-level diagram for $\\text{O}_2$-type second-period diatomic species (without $2s$-$2p$ mixing), $\\sigma 2p_z$ lies below $\\pi 2p_x$ and $\\pi 2p_y$, which are followed by $\\pi^* 2p_x$, $\\pi^* 2p_y$, and $\\sigma^* 2p_z$. Based on this MO diagram, what is the correct decreasing order of bond order and the magnetic behaviour of $\\text{O}_2^+$, $\\text{O}_2$, and $\\text{O}_2^-$?",
+    "options": [
+      "$\\text{O}_2^+ (2.5) > \\text{O}_2 (2.0) > \\text{O}_2^- (1.5)$; all three are paramagnetic",
+      "$\\text{O}_2^- (2.5) > \\text{O}_2 (2.0) > \\text{O}_2^+ (1.5)$; only $\\text{O}_2$ is paramagnetic",
+      "$\\text{O}_2^+ (2.5) > \\text{O}_2 (2.0) > \\text{O}_2^- (1.5)$; $\\text{O}_2^+$ is diamagnetic while $\\text{O}_2$ and $\\text{O}_2^-$ are paramagnetic",
+      "$\\text{O}_2 (2.0) > \\text{O}_2^+ (1.5) > \\text{O}_2^- (1.0)$; all three are diamagnetic"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate bond order using $\\frac{1}{2}(N_b - N_a)$ and check for unpaired electrons in the $\\pi^* 2p$ orbitals.",
+    "explanation": "In $\\text{O}_2$ ($16\\text{ e}^-$), $N_b = 10$ and $N_a = 6$ with $2$ unpaired electrons in $\\pi^* 2p_x, \\pi^* 2p_y$, giving $\\text{BO} = \\frac{10-6}{2} = 2.0$. Removing one antibonding electron gives $\\text{O}_2^+$ ($15\\text{ e}^-$, $1$ unpaired $e^-$, $\\text{BO} = \\frac{10-5}{2} = 2.5$). Adding one antibonding electron gives $\\text{O}_2^-$ ($17\\text{ e}^-$, $1$ unpaired $e^-$, $\\text{BO} = \\frac{10-7}{2} = 1.5$). Since each species has at least one unpaired electron in $\\pi^* 2p$, all three are paramagnetic.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-cep-477-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\nStatement I: The first ionisation enthalpy of nitrogen ($Z = 7$) is higher than that of oxygen ($Z = 8$), whereas the second ionisation enthalpy of oxygen is higher than that of nitrogen.\nStatement II: Fluorine has a more negative electron gain enthalpy than chlorine because fluorine has a smaller atomic size.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $2p^3$ half-filled stability in $\\text{N}$ vs $\\text{O}^+$, and remember inter-electronic repulsion in the compact $2p$ subshell of $\\text{F}$.",
+    "explanation": "Statement I is correct: $\\text{N}$ ($1s^2 2s^2 2p^3$) has a stable half-filled $2p$ subshell, so its $\\Delta_i H_1$ is higher than $\\text{O}$ ($2p^4$). For the second ionisation, $\\text{O}^+$ ($2p^3$) has a half-filled subshell while $\\text{N}^+$ ($2p^2$) does not, so $\\Delta_i H_2(\\text{O}) > \\Delta_i H_2(\\text{N})$. Statement II is incorrect: chlorine ($-349\\text{ kJ mol}^{-1}$) has a more negative electron gain enthalpy than fluorine ($-328\\text{ kJ mol}^{-1}$) because the small $2p$ orbital of fluorine suffers strong inter-electronic repulsion.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-eq-477-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a reaction-progress diagram comparing the reaction quotient ($Q_c$) with the equilibrium constant ($K_c$) for a reversible reaction $a\\text{A} + b\\text{B} \\rightleftharpoons c\\text{C} + d\\text{D}$, a closed system is prepared such that $Q_c > K_c$. In which direction will the reaction proceed spontaneously, and how will the concentrations of reactants and products change until equilibrium is reached?",
+    "options": [
+      "Proceeds in the reverse direction; concentrations of reactants ($\\text{A}, \\text{B}$) increase while concentrations of products ($\\text{C}, \\text{D}$) decrease until $Q_c = K_c$",
+      "Proceeds in the forward direction; concentrations of products ($\\text{C}, \\text{D}$) increase until $Q_c = K_c$",
+      "The system is already at equilibrium and no net change in concentrations occurs",
+      "Proceeds in the reverse direction until all products are completely consumed ($Q_c = 0$)"
+    ],
+    "correctIndex": 0,
+    "hint": "When $Q_c > K_c$, the ratio of product concentrations to reactant concentrations is higher than its equilibrium value.",
+    "explanation": "Since $Q_c = \\frac{[\\text{C}]^c[\\text{D}]^d}{[\\text{A}]^a[\\text{B}]^b} > K_c$, there is an excess of products relative to the equilibrium state. To reduce $Q_c$ until $Q_c = K_c$, the reaction proceeds spontaneously in the reverse (backward) direction, consuming products ($\\text{C}, \\text{D}$) and forming reactants ($\\text{A}, \\text{B}$).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  }
+]

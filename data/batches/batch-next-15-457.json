@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-phy-mp-457-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A projectile is launched from level ground with an initial speed of $40\\text{ m s}^{-1}$ at an angle of $30^\\circ$ above the horizontal. Taking $g = 10\\text{ m s}^{-2}$, what are the maximum height $H$ attained and the horizontal range $R$?",
+    "options": [
+      "$H = 20\\text{ m}$ and $R = 80\\sqrt{3}\\text{ m}$",
+      "$H = 40\\text{ m}$ and $R = 80\\sqrt{3}\\text{ m}$",
+      "$H = 20\\text{ m}$ and $R = 160\\text{ m}$",
+      "$H = 60\\text{ m}$ and $R = 40\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $H = \\frac{u^2 \\sin^2\\theta}{2g}$ and $R = \\frac{u^2 \\sin(2\\theta)}{g}$.",
+    "explanation": "The maximum height is $H = \\frac{40^2 \\sin^2 30^\\circ}{2 \\times 10} = \\frac{1600 \\times (1/4)}{20} = 20\\text{ m}$. The horizontal range is $R = \\frac{40^2 \\sin 60^\\circ}{10} = 160 \\times \\frac{\\sqrt{3}}{2} = 80\\sqrt{3}\\text{ m}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-msl-457-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements regarding a velocity-time ($v$-$t$) graph for rectilinear motion:\nStatement I: The signed area enclosed between the $v$-$t$ curve and the time axis over an interval $[t_1, t_2]$ gives the displacement of the particle during that interval.\nStatement II: Because $v = \\frac{dx}{dt}$, integrating over $[t_1, t_2]$ gives $\\Delta x = \\int_{t_1}^{t_2} v\\,dt$, while the slope $\\frac{dv}{dt}$ of the curve represents instantaneous acceleration.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the geometric meanings of area under and slope of a $v$-$t$ graph.",
+    "explanation": "On a $v$-$t$ graph, the integral $\\int v\\,dt$ equals net displacement (signed area), and the derivative $\\frac{dv}{dt}$ equals instantaneous acceleration (slope). Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-osc-457-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "A simple pendulum of length $L = 1.0\\text{ m}$ has a time period $T = 2.0\\text{ s}$ at a location where $g = \\pi^2\\text{ m s}^{-2}$. To double its time period to $4.0\\text{ s}$ at the same location, what must its new length $L'$ be?",
+    "options": [
+      "$4.0\\text{ m}$",
+      "$2.0\\text{ m}$",
+      "$8.0\\text{ m}$",
+      "$0.5\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $T = 2\\pi\\sqrt{\\frac{L}{g}}$, which implies $T \\propto \\sqrt{L}$ at constant $g$.",
+    "explanation": "Since $T = 2\\pi\\sqrt{\\frac{L}{g}}$, we have $\\frac{T'}{T} = \\sqrt{\\frac{L'}{L}}$. Doubling the period ($\\frac{T'}{T} = 2$) requires $\\frac{L'}{L} = 2^2 = 4$, so $L' = 4 \\times 1.0 = 4.0\\text{ m}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-sprm-457-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: When a spinning ice skater pulls her outstretched arms close to her body, her angular speed ($\\omega$) increases.\nStatement II: Pulling the arms inward decreases her moment of inertia ($I$) about the axis of rotation, and in the absence of external torque, conservation of angular momentum ($L = I\\omega$) requires $\\omega$ to increase.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $I_1\\omega_1 = I_2\\omega_2$ when $\\tau_{\\text{ext}} = 0$.",
+    "explanation": "Bringing mass closer to the spin axis lowers the moment of inertia $I$. Because no external torque acts about the vertical axis, $L = I\\omega$ stays constant, so $\\omega$ increases. Both statements are true.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-tpm-457-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A $100\\text{ g}$ block of ice at $0^\\circ\\text{C}$ is dropped into $300\\text{ g}$ of water at $40^\\circ\\text{C}$ inside a perfectly insulated calorimeter of negligible heat capacity. Taking specific heat of water $s_w = 1\\text{ cal g}^{-1}\\,^\\circ\\text{C}^{-1}$ and latent heat of fusion of ice $L_f = 80\\text{ cal g}^{-1}$, what is the final equilibrium temperature of the mixture?",
+    "options": [
+      "$10^\\circ\\text{C}$",
+      "$20^\\circ\\text{C}$",
+      "$0^\\circ\\text{C}$",
+      "$15^\\circ\\text{C}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First check if the water has enough thermal energy to melt all $100\\text{ g}$ of ice ($8000\\text{ cal}$), then equate heat gained to heat lost.",
+    "explanation": "Melting $100\\text{ g}$ of ice at $0^\\circ\\text{C}$ requires $100 \\times 80 = 8000\\text{ cal}$, whereas cooling $300\\text{ g}$ of water to $0^\\circ\\text{C}$ releases $300 \\times 1 \\times 40 = 12000\\text{ cal}$, so all ice melts. By calorimetry, $8000 + 100(T - 0) = 300(40 - T) \\implies 400T = 4000 \\implies T = 10^\\circ\\text{C}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-td-457-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "An ideal Carnot heat engine operates between a hot reservoir at $600\\text{ K}$ and a cold sink at $300\\text{ K}$, absorbing $1200\\text{ J}$ of heat per cycle from the hot reservoir. What are the thermal efficiency of the engine and the net mechanical work done per cycle?",
+    "options": [
+      "$50\\%$ and $600\\text{ J}$",
+      "$50\\%$ and $1200\\text{ J}$",
+      "$25\\%$ and $300\\text{ J}$",
+      "$60\\%$ and $720\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $\\eta = 1 - \\frac{T_2}{T_1}$ using Kelvin temperatures, then $W = \\eta Q_1$.",
+    "explanation": "The Carnot efficiency is $\\eta = 1 - \\frac{300}{600} = 0.5 = 50\\%$. The net work delivered per cycle is $W = \\eta Q_1 = 0.5 \\times 1200 = 600\\text{ J}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-um-457-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): The dimensional formula of torque ($\\vec{\\tau} = \\vec{r} \\times \\vec{F}$) is $[\\text{M}^1\\text{L}^2\\text{T}^{-2}]$, which is identical to that of work and energy.\nReason (R): Torque is the cross product of position vector $[\\text{L}^1]$ and force $[\\text{M}^1\\text{L}^1\\text{T}^{-2}]$, though physically torque is a vector quantity whereas work is a scalar quantity.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $[\\text{L}^1]$ by $[\\text{M}^1\\text{L}^1\\text{T}^{-2}]$ to verify the dimensions of torque.",
+    "explanation": "Combining $[\\text{L}^1]$ and $[\\text{M}^1\\text{L}^1\\text{T}^{-2}]$ gives $[\\text{M}^1\\text{L}^2\\text{T}^{-2}]$, matching work/energy despite differing in vector vs. scalar nature. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wav-457-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the wave phenomena in List I with their governing physical relations or conditions in List II:\nList I:\n(A) Beats\n(B) Standing waves\n(C) Speed of sound in an ideal gas (Laplace correction)\n(D) Speed of a transverse wave on a stretched string\n\nList II:\n(I) $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$\n(II) $v = \\sqrt{\\frac{T}{\\mu}}$\n(III) Superposition of two waves of slightly different frequencies ($f_{\\text{beat}} = |f_1 - f_2|$)\n(IV) Superposition of two identical waves travelling in opposite directions",
+    "options": [
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)",
+      "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish between frequency-difference superposition (beats) and opposite-direction superposition (standing waves).",
+    "explanation": "Beats arise from two waves of slightly different frequencies (III); standing waves result from two identical waves travelling in opposite directions (IV); Laplace's adiabatic sound speed is $\\sqrt{\\gamma P/\\rho}$ (I); and transverse wave speed on a string is $\\sqrt{T/\\mu}$ (II).",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-wep-457-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case Study: An electric water pump lifts $600\\text{ kg}$ of water per minute from a well $15\\text{ m}$ deep and delivers it at negligible kinetic energy. Taking $g = 10\\text{ m s}^{-2}$, what is the useful mechanical power output of the pump?",
+    "options": [
+      "$1.5\\text{ kW}$",
+      "$9.0\\text{ kW}$",
+      "$3.0\\text{ kW}$",
+      "$0.9\\text{ kW}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute work done in $60\\text{ s}$ using $W = mgh$ and divide by $60\\text{ s}$.",
+    "explanation": "Work done per minute is $W = mgh = 600 \\times 10 \\times 15 = 90000\\text{ J}$. Dividing by $t = 60\\text{ s}$ gives power $P = \\frac{90000}{60} = 1500\\text{ W} = 1.5\\text{ kW}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bc-457-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Case Study: A conservation biologist studies Region X, which exhibits exceptionally high species richness, high endemism, and accelerated habitat loss, alongside Region Y, a protected biosphere reserve where wildlife is conserved in its natural ecosystem with core, buffer, and transition zones. How are Region X and the conservation approach in Region Y classified, respectively?",
+    "options": [
+      "Biodiversity hotspot; *in-situ* conservation",
+      "Sacred grove; *ex-situ* conservation",
+      "Biodiversity hotspot; *ex-situ* conservation",
+      "Botanical garden; *in-situ* conservation"
+    ],
+    "correctIndex": 0,
+    "hint": "High species richness + high endemism + threat defines a hotspot; conserving within natural habitats is *in-situ*.",
+    "explanation": "Regions with high species richness, high endemism, and severe threat of habitat loss are designated biodiversity hotspots (e.g., Western Ghats). Biosphere reserves exemplify *in-situ* (on-site) conservation.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-ba-457-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Case Study: Bt cotton expresses *cryIAc* and *cryIIAb* genes from *Bacillus thuringiensis* to resist cotton bollworms. When ingested by the bollworm, the crystal protein becomes an active toxin that creates pores in midgut epithelial cells and kills the larva. What converts the inactive protoxin into the active toxin in the insect gut, and why does it not kill the bacterium itself?",
+    "options": [
+      "The alkaline pH of the insect midgut solubilizes and activates the crystal; the bacterium stores it as an inactive protoxin",
+      "The acidic pH of the insect midgut activates the crystal; the bacterium lacks a cell membrane",
+      "High temperature in the insect gut activates the crystal; the bacterium pumps it out via flagella",
+      "Bollworm saliva digests the crystal; *Bacillus thuringiensis* degrades it immediately"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the pH of the lepidopteran insect midgut and the inactive state of the Bt crystal inside the bacterium.",
+    "explanation": "In *Bacillus thuringiensis*, the Bt toxin exists as an inactive protoxin crystal, leaving the bacterium unharmed. Once ingested by a bollworm, the alkaline pH of the midgut solubilizes the crystal and converts it into the active toxin.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-bpp-457-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "A foreign DNA fragment is ligated into the unique BamHI restriction site located within the tetracycline-resistance gene ($\\text{tet}^R$) of plasmid pBR322 (which also carries an intact ampicillin-resistance gene, $\\text{amp}^R$). After transforming *E. coli* and plating on ampicillin medium followed by replica plating onto tetracycline medium, how are recombinants distinguished from non-recombinants?",
+    "options": [
+      "Recombinants grow on ampicillin medium but fail to grow on tetracycline medium, whereas non-recombinants grow on both",
+      "Recombinants grow on both ampicillin and tetracycline media, whereas non-recombinants grow only on ampicillin",
+      "Recombinants fail to grow on ampicillin medium but grow on tetracycline medium",
+      "Neither recombinants nor non-recombinants can grow on ampicillin medium"
+    ],
+    "correctIndex": 0,
+    "hint": "Inserting foreign DNA into $\\text{tet}^R$ causes insertional inactivation of tetracycline resistance while $\\text{amp}^R$ remains functional.",
+    "explanation": "Ligation at the BamHI site disrupts $\\text{tet}^R$ (insertional inactivation), so recombinant transformants retain $\\text{amp}^R$ and grow on ampicillin agar, but die when replica-plated onto tetracycline agar. Non-recombinants with intact pBR322 grow on both antibiotics.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-eco-457-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In an aquatic food chain (phytoplankton $\\rightarrow$ zooplankton $\\rightarrow$ small fish), the Net Primary Productivity (NPP) of phytoplankton is $20000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$. Assuming Lindeman's $10\\%$ law of energy transfer at each trophic step, how much energy is available to small fish (primary carnivores)?",
+    "options": [
+      "$200\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$2000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$20\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$20000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $10\\%$ transfer twice: phytoplankton $\\to$ zooplankton $\\to$ small fish.",
+    "explanation": "Zooplankton (second trophic level) receive $10\\%$ of $20000 = 2000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$. Small fish (third trophic level, primary carnivores) receive $10\\%$ of $2000 = 200\\text{ kcal m}^{-2}\\text{ yr}^{-1}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-evo-457-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): The thorns of *Bougainvillea* and the tendrils of *Cucurbita* represent homologous organs demonstrating divergent evolution.\nReason (R): Both structures originate from axillary buds (shared anatomical origin) but have been modified to perform different functions—protection in *Bougainvillea* and climbing support in *Cucurbita*.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Homology means common structural origin with different functions (divergent evolution).",
+    "explanation": "Thorns of *Bougainvillea* and tendrils of *Cucurbita* are both modified axillary buds (common origin) adapted for different functions (protection vs. support), making them homologous structures. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hhd-457-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In the life cycle of *Plasmodium*, a female *Anopheles* mosquito injects sporozoites into a human host. Where do these sporozoites initially multiply asexually before invading red blood cells (RBCs), and which toxic substance released upon RBC rupture triggers the recurring chill and high fever?",
+    "options": [
+      "Liver cells (hepatocytes) and haemozoin",
+      "Spleen cells and bilirubin",
+      "Bone marrow cells and histamine",
+      "Lymph nodes and interferons"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace *Plasmodium* from bloodstream $\\to$ liver $\\to$ RBCs, and recall the pigment released during erythrocytic schizogony.",
+    "explanation": "Sporozoites travel via blood to the liver, where they multiply asexually in hepatocytes before infecting RBCs. Rupture of RBCs releases the toxic pigment haemozoin, causing recurring chills and fever every $3\\text{--}4$ days.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-chem-rr-432-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "In the balanced ionic equation in acidic medium:\n$$\\text{Cr}_2\\text{O}_7^{2-} + a\\,\\text{Fe}^{2+} + b\\,\\text{H}^+ \\longrightarrow 2\\,\\text{Cr}^{3+} + c\\,\\text{Fe}^{3+} + d\\,\\text{H}_2\\text{O}$$\nwhat are the stoichiometric coefficients $a, b, c,$ and $d$?",
+    "options": [
+      "$a = 6, b = 14, c = 6, d = 7$",
+      "$a = 3, b = 14, c = 3, d = 7$",
+      "$a = 6, b = 7, c = 6, d = 7$",
+      "$a = 5, b = 8, c = 5, d = 4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance the $6$-electron reduction of $\\text{Cr}_2\\text{O}_7^{2-}$ to $2\\,\\text{Cr}^{3+}$ with the $1$-electron oxidation of $\\text{Fe}^{2+}$ to $\\text{Fe}^{3+}$.",
+    "explanation": "Reduction half-reaction: $\\text{Cr}_2\\text{O}_7^{2-} + 14\\,\\text{H}^+ + 6e^- \\to 2\\,\\text{Cr}^{3+} + 7\\,\\text{H}_2\\text{O}$. Oxidation half-reaction (multiplied by $6$): $6\\,\\text{Fe}^{2+} \\to 6\\,\\text{Fe}^{3+} + 6e^-$. Adding both gives $a = 6, b = 14, c = 6, d = 7$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sbc-432-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "In a laboratory stoichiometry setup, $50.0\\text{ g}$ of $\\text{CaCO}_3$ ($M = 100\\text{ g mol}^{-1}$) is reacted with $50.0\\text{ mL}$ of $2.0\\text{ M}$ $\\text{HCl}$ according to:\n$$\\text{CaCO}_3(s) + 2\\text{HCl}(aq) \\longrightarrow \\text{CaCl}_2(aq) + \\text{H}_2\\text{O}(l) + \\text{CO}_2(g)$$\nIdentify the limiting reagent and the moles of $\\text{CO}_2(g)$ evolved.",
+    "options": [
+      "$\\text{HCl}$ is the limiting reagent; $0.05\\text{ mol}$ $\\text{CO}_2$ evolved",
+      "$\\text{CaCO}_3$ is the limiting reagent; $0.50\\text{ mol}$ $\\text{CO}_2$ evolved",
+      "$\\text{HCl}$ is the limiting reagent; $0.10\\text{ mol}$ $\\text{CO}_2$ evolved",
+      "Neither is limiting; $0.25\\text{ mol}$ $\\text{CO}_2$ evolved"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute moles of $\\text{CaCO}_3$ ($50/100$) and moles of $\\text{HCl}$ ($M \\times V_{\\text{L}}$), and use the $1:2$ stoichiometry.",
+    "explanation": "Moles of $\\text{CaCO}_3 = \\frac{50.0}{100} = 0.50\\text{ mol}$; moles of $\\text{HCl} = 2.0 \\times 0.050 = 0.10\\text{ mol}$. Since $0.50\\text{ mol}$ $\\text{CaCO}_3$ requires $1.00\\text{ mol}$ $\\text{HCl}$, $\\text{HCl}$ is the limiting reagent. Moles of $\\text{CO}_2$ formed $= \\frac{1}{2} \\times 0.10 = 0.05\\text{ mol}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-sa-432-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "**Case Study:** A metal surface with work function $\\phi_0 = 2.14\\text{ eV}$ is illuminated by monochromatic UV light of wavelength $\\lambda = 300\\text{ nm}$. Using $hc = 1242\\text{ eV}\\cdot\\text{nm}$, calculate the energy of each incident photon and the maximum kinetic energy $K_{\\max}$ of the ejected photoelectrons.",
+    "options": [
+      "$4.14\\text{ eV}$ and $2.00\\text{ eV}$",
+      "$4.14\\text{ eV}$ and $6.28\\text{ eV}$",
+      "$2.07\\text{ eV}$ and $0.00\\text{ eV}$",
+      "$3.14\\text{ eV}$ and $1.00\\text{ eV}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $E = \\frac{hc}{\\lambda}$ and subtract $\\phi_0$.",
+    "explanation": "Incident photon energy $E = \\frac{1242\\text{ eV}\\cdot\\text{nm}}{300\\text{ nm}} = 4.14\\text{ eV}$. By Einstein's photoelectric equation, $K_{\\max} = E - \\phi_0 = 4.14 - 2.14 = 2.00\\text{ eV}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-chem-td-432-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Thermodynamic Criterion / Relation) with Column II (Interpretation):\n**Column I**\nA. $\\Delta G = 0$ at constant $T, P$\nB. $\\Delta H < 0$ and $\\Delta S > 0$\nC. $\\Delta H > 0$ and $\\Delta S < 0$\nD. $C_P - C_V = R$ (for $1\\text{ mol}$ ideal gas)\n\n**Column II**\n(i) Non-spontaneous at all temperatures ($\\Delta G > 0$)\n(ii) System is at equilibrium\n(iii) Mayer's relation\n(iv) Spontaneous at all temperatures ($\\Delta G < 0$)",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Evaluate the sign of $\\Delta G = \\Delta H - T\\Delta S$ for $T > 0\\text{ K}$.",
+    "explanation": "At constant $T, P$, $\\Delta G = 0$ denotes equilibrium [A-(ii)]. When $\\Delta H < 0$ and $\\Delta S > 0$, $\\Delta G < 0$ at all $T$ (always spontaneous) [B-(iv)]. When $\\Delta H > 0$ and $\\Delta S < 0$, $\\Delta G > 0$ at all $T$ (always non-spontaneous) [C-(i)]. $C_P - C_V = R$ is Mayer's relation [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-ctp-432-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match Column I (Python Expression) with Column II (Exact Evaluated Result):\n**Column I**\nA. `\"Computer\"[::-2]`\nB. `[x**2 for x in range(1, 5) if x % 2 == 0]`\nC. `len({1, 2, 2, 3, 3, 3})`\nD. `\"ab\".join([\"1\", \"2\", \"3\"])`\n\n**Column II**\n(i) `3`\n(ii) `\"rtpo\"`\n(iii) `\"1ab2ab3\"`\n(iv) `[4, 16]`",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Remember that sets deduplicate elements, and `[::-2]` steps backward by $2$ from the last character.",
+    "explanation": "`\"Computer\"[::-2]` picks indices $7, 5, 3, 1$ (`'r','t','p','o'`) giving `\"rtpo\"` [A-(ii)]. Even numbers in `range(1, 5)` are $2, 4$, yielding `[4, 16]` [B-(iv)]. The set `{1, 2, 3}` has length `3` [C-(i)]. `\"ab\".join([\"1\", \"2\", \"3\"])` produces `\"1ab2ab3\"` [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-cso-432-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Using Boolean algebra / De Morgan's laws, simplify the logic circuit expression:\n$$F(A, B) = \\overline{(\\overline{A} + B)} + (\\overline{A} \\cdot \\overline{B})$$",
+    "options": [
+      "$\\overline{B}$",
+      "$\\overline{A}$",
+      "$A + \\overline{B}$",
+      "$A \\cdot B$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply De Morgan's law $\\overline{(\\overline{A} + B)} = A \\cdot \\overline{B}$ and factor out $\\overline{B}$.",
+    "explanation": "By De Morgan's law, $\\overline{(\\overline{A} + B)} = A \\cdot \\overline{B}$. Thus $F = A\\overline{B} + \\overline{A}\\overline{B} = (A + \\overline{A})\\overline{B} = 1 \\cdot \\overline{B} = \\overline{B}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-cs-sle-432-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "During an e-waste audit, a school replaces $40$ obsolete desktop units, each weighing $8.5\\text{ kg}$. If $60\\%$ of the total mass consists of recyclable metals/plastics and $4\\%$ consists of hazardous lead/mercury requiring specialized disposal, what are the total masses of recyclable material and hazardous waste?",
+    "options": [
+      "$204\\text{ kg}$ recyclable and $13.6\\text{ kg}$ hazardous",
+      "$240\\text{ kg}$ recyclable and $13.6\\text{ kg}$ hazardous",
+      "$204\\text{ kg}$ recyclable and $16.0\\text{ kg}$ hazardous",
+      "$136\\text{ kg}$ recyclable and $20.4\\text{ kg}$ hazardous"
+    ],
+    "correctIndex": 0,
+    "hint": "First calculate total e-waste mass $40 \\times 8.5 = 340\\text{ kg}$, then take $60\\%$ and $4\\%$.",
+    "explanation": "Total mass $= 40 \\times 8.5 = 340\\text{ kg}$. Recyclable mass $= 60\\%$ of $340 = 0.60 \\times 340 = 204\\text{ kg}$. Hazardous waste $= 4\\%$ of $340 = 0.04 \\times 340 = 13.6\\text{ kg}$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-gct-432-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "**Case Study:** Complete the following past-time narrative using the most accurate verb forms:\n\"By the time the rescue team arrived at the valley yesterday, the villagers already (1) _______ to higher ground, and the river (2) _______ over its banks for hours.\"",
+    "options": [
+      "(1) `had moved`, (2) `had been overflowing`",
+      "(1) `moved`, (2) `overflows`",
+      "(1) `have moved`, (2) `was overflowing`",
+      "(1) `will move`, (2) `had overflowed`"
+    ],
+    "correctIndex": 0,
+    "hint": "Use past perfect for an action completed before another past event (`arrived`), and past perfect continuous for an action continuing up to that past moment (`for hours`).",
+    "explanation": "Because the villagers' relocation finished *before* the team `arrived`, past perfect (`had moved`) is required for (1). Because the river's overflowing continued over a duration (`for hours`) up to that past point, past perfect continuous (`had been overflowing`) is required for (2).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-hs-432-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Given below are two statements labelled as Assertion (A) and Reason (R) based on A.J. Cronin's *Birth* (Snapshots):\n**Assertion (A):** Dr. Andrew Manson's determined efforts—alternately plunging the limp newborn into hot and cold water and rhythmically compressing its chest—successfully revive Joe and Susan Morgan's seemingly stillborn child.\n**Reason (R):** Andrew recognizes the infant's condition as *asphyxia pallida* from a medical case he had once witnessed at the Samaritan Hospital and refuses to give up even after the midwife abandons hope.\nChoose the correct option.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the medical diagnosis *asphyxia pallida* and Andrew's perseverance in *Birth*.",
+    "explanation": "Recognizing *asphyxia pallida* from his memory of a case in the Samaritan Hospital gives Andrew the exact resuscitation method (alternating hot and cold water + chest compression) and the resolve to persist until the baby breathes. Both A and R are true, and R explains A.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-eng-rcnm-432-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given below are two statements regarding CBSE Note-Making and Summarizing:\n**Statement I:** The summary following the notes should be written in coherent, grammatically complete sentences in the third person, synthesizing only the main points recorded in the notes without adding external opinions.\n**Statement II:** In Note-Making, abbreviations should be invented arbitrarily for every word in the passage without including a Key to Abbreviations.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Notes use recognizable abbreviations + a Key; the summary uses full sentences.",
+    "explanation": "The summary converts the note points into a brief, third-person paragraph of complete sentences (Statement I is true). Abbreviations must be standard or clearly recognizable, used selectively, and always explained in a Key to Abbreviations (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-bt-432-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match Column I (Binomial Expansion Quantity) with Column II (Value / Term):\n**Column I**\nA. Middle term of $(x + 2)^4$\nB. Coefficient of $x^3$ in $(1 + x)^5$\nC. Constant term in $\\left(x - \\dfrac{1}{x}\\right)^4$\nD. Total number of terms in $(a + b)^7$\n\n**Column II**\n(i) $6$\n(ii) $24x^2$\n(iii) $8$\n(iv) $10$",
+    "options": [
+      "A-(ii), B-(iv), C-(iii), D-(i)",
+      "A-(ii), B-(iv), C-(i), D-(iii)",
+      "A-(iv), B-(ii), C-(i), D-(iii)",
+      "A-(ii), B-(i), C-(iv), D-(iii)"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $T_3 = \\binom{4}{2}x^2(2)^2$, $\\binom{5}{3}$, and $\\binom{4}{2}(-1)^2$.",
+    "explanation": "Middle term of $(x+2)^4$ is $T_3 = \\binom{4}{2}x^2(4) = 24x^2$ [A-(ii)]. Coefficient of $x^3$ in $(1+x)^5$ is $\\binom{5}{3} = 10$ [B-(iv)]. Constant term in $(x - 1/x)^4$ is $T_3 = \\binom{4}{2}x^2(-1/x)^2 = 6$ [C-(i)]. $(a+b)^7$ has $7 + 1 = 8$ terms [D-(iii)].",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cnq-432-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "On the Argand plane, the complex number $z = 3 - 4i$ is reflected across the real axis to obtain its conjugate $\\overline{z}$. What is the distance between $z$ and $\\overline{z}$ on the Argand plane, and what is the modulus $|z|$?",
+    "options": [
+      "Distance $8$ and $|z| = 5$",
+      "Distance $6$ and $|z| = 5$",
+      "Distance $8$ and $|z| = 7$",
+      "Distance $10$ and $|z| = 5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $|z - \\overline{z}|$ for $\\overline{z} = 3 + 4i$, and $|z| = \\sqrt{3^2 + (-4)^2}$.",
+    "explanation": "Since $\\overline{z} = 3 + 4i$, the distance between $z$ and $\\overline{z}$ is $|z - \\overline{z}| = |(3 - 4i) - (3 + 4i)| = |-8i| = 8$ units. The modulus is $|z| = \\sqrt{3^2 + (-4)^2} = \\sqrt{25} = 5$.",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-cs-432-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\n**Statement I:** For the ellipse $\\dfrac{x^2}{25} + \\dfrac{y^2}{9} = 1$, the eccentricity is $e = \\dfrac{4}{5}$, the foci are $(\\pm 4, 0)$, and the length of the latus rectum is $\\dfrac{18}{5}$.\n**Statement II:** For the hyperbola $\\dfrac{x^2}{16} - \\dfrac{y^2}{9} = 1$, the eccentricity is $e = \\dfrac{\\sqrt{7}}{4}$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "For a hyperbola, $c^2 = a^2 + b^2$ and eccentricity $e = c/a > 1$.",
+    "explanation": "For the ellipse ($a=5, b=3$), $c = \\sqrt{25 - 9} = 4$, giving $e = 4/5$, foci $(\\pm 4, 0)$, and latus rectum $\\frac{2b^2}{a} = \\frac{18}{5}$ (Statement I is true). For the hyperbola ($a=4, b=3$), $c = \\sqrt{16 + 9} = 5$, so $e = \\frac{5}{4} > 1$, not $\\frac{\\sqrt{7}}{4}$ (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-3dg-432-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** In 3D space, the distance between the points $P(1, -2, 4)$ and $Q(4, 2, 4)$ is $5$ units.\n**Statement II:** Every point lying on the $y$-axis has coordinates of the form $(x, 0, z)$ with $y = 0$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "On the $y$-axis, both $x$ and $z$ coordinates vanish.",
+    "explanation": "Distance $PQ = \\sqrt{(4-1)^2 + (2 - (-2))^2 + (4-4)^2} = \\sqrt{9 + 16 + 0} = 5$ (Statement I is true). Any point on the $y$-axis has coordinates $(0, y, 0)$, whereas $(x, 0, z)$ represents the $xz$-plane (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ld-432-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\n**Statement I:** $\\lim_{x \\to 0} \\dfrac{\\sin 5x}{2x} = \\dfrac{5}{2}$.\n**Statement II:** The derivative of $f(x) = x\\sin x$ with respect to $x$ is $\\cos x$.\nChoose the correct option.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply the product rule $(uv)' = u'v + uv'$ to $x\\sin x$.",
+    "explanation": "$\\lim_{x \\to 0} \\frac{\\sin 5x}{2x} = \\frac{5}{2}\\lim_{x \\to 0}\\frac{\\sin 5x}{5x} = \\frac{5}{2}$ (Statement I is true). By the product rule, $\\frac{d}{dx}(x\\sin x) = 1\\cdot\\sin x + x\\cos x = \\sin x + x\\cos x \\neq \\cos x$ (Statement II is false).",
+    "source": "CBSE Class 11 Pattern (Original PYQ-Pattern)"
+  }
+]

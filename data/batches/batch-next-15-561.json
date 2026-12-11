@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_csat_numeracy_561_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "**Assertion (A):** For any natural number $n \\ge 1$, the number $7^{4n} - 1$ is always divisible by $10$.\n**Reason (R):** The unit digit of $7^{4n}$ is $1$ for every natural number $n \\ge 1$ because $7^4 = 2401$ ends in $1$.\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the cyclicity of the unit digit of powers of $7$: $7^1=7, 7^2=49, 7^3=343, 7^4=2401$.",
+    "explanation": "Since $7^4 = 2401$ ends in $1$, raising $7^4$ to any positive integer power $n$ gives $7^{4n} = (2401)^n$, which always has unit digit $1$. Subtracting $1$ yields a number ending in $0$, which is always divisible by $10$. Thus both (A) and (R) are true and (R) correctly explains (A).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_ied_561_02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following case and answer the question:\nIndia's Industrial Policy Resolution (IPR) of 1956 classified industries into three schedules: Schedule A (exclusively state-owned), Schedule B (progressively state-owned with private sector supplementing), and Schedule C (remaining industries left to the private sector). Even Schedule C units were kept under strict industrial licensing under the Industries (Development and Regulation) Act, 1951.\n\nWhat was the primary policy objective behind licensing Schedule C private-sector industries under IPR 1956?",
+    "options": [
+      "To promote regional equality by encouraging industrial location in backward areas and regulating capacity expansion",
+      "To nationalize all Schedule C consumer-goods enterprises within five years",
+      "To abolish all import tariffs on luxury consumer goods",
+      "To transfer ownership of public sector monopolies directly to foreign corporations"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider how the licensing raj aimed to balance regional development and align private investment with Five-Year Plan targets.",
+    "explanation": "Under IPR 1956, industrial licensing for Schedule C private enterprises was used to prevent concentration of economic power, regulate capacity in line with Five-Year Plan priorities, and promote regional equality by offering easier licenses and tax concessions for setting up units in economically backward regions.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_comprehension_561_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Read the following passage and answer the item that follows:\n\n\"Urban heat islands arise not merely from dark asphalt and concrete surfaces that absorb solar radiation, but also from reduced evapotranspiration due to sparse vegetation and waste heat from air-conditioning and vehicular traffic. Consequently, planting street trees alone without altering surface albedo or curbing anthropogenic heat emissions yields only partial mitigation.\"\n\nWhich one of the following statements best reflects the most logical and rational inference that can be made from the passage?",
+    "options": [
+      "Effective mitigation of urban heat islands requires a multi-pronged approach addressing surface materials, vegetation cover, and anthropogenic heat sources.",
+      "Planting street trees has no measurable effect on urban temperatures unless vehicular traffic is completely banned.",
+      "Dark asphalt is the sole cause of elevated nighttime temperatures in metropolitan areas.",
+      "Increasing air-conditioning usage is an effective way to cool outdoor urban microclimates."
+    ],
+    "correctIndex": 0,
+    "hint": "Notice that the passage identifies three distinct drivers and states that addressing only one yields partial mitigation.",
+    "explanation": "The passage attributes urban heat islands to low-albedo surfaces, sparse vegetation, and anthropogenic waste heat, concluding that tree planting alone gives only partial mitigation. Hence, the most logical inference is that effective mitigation requires combining surface-albedo changes, vegetation, and heat-emission reductions.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_micro_561_04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Observe the following short-run production schedule for a firm:\n\n| Units of Labour ($L$) | Total Product ($TP$) |\n| :--- | :--- |\n| 1 | 10 |\n| 2 | 24 |\n| 3 | 39 |\n| 4 | 52 |\n| 5 | 60 |\n\nFrom which unit of labour does the law of diminishing marginal returns set in (i.e., Marginal Product begins to decline)?",
+    "options": [
+      "2nd unit of labour",
+      "3rd unit of labour",
+      "4th unit of labour",
+      "5th unit of labour"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute Marginal Product $MP_n = TP_n - TP_{n-1}$ for each unit of labour.",
+    "explanation": "Calculating Marginal Product ($MP_n = TP_n - TP_{n-1}$): $MP_1 = 10$, $MP_2 = 14$, $MP_3 = 15$, $MP_4 = 13$, $MP_5 = 8$. Marginal Product rises up to the 3rd unit ($15$) and begins to fall at the 4th unit ($13$), so diminishing marginal returns set in from the 4th unit of labour.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_medieval_561_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List-I (Classical Work) with List-II (Author) and select the correct answer using the code given below:\n\n- **List-I:** A. *Mudrarakshasa*, B. *Mrichchhakatika*, C. *Kiratarjuniya*, D. *Brihat Samhita*\n- **List-II:** 1. Varahamihira, 2. Bharavi, 3. Shudraka, 4. Vishakhadatta",
+    "options": [
+      "A-4, B-2, C-3, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Vishakhadatta authored the political drama *Mudrarakshasa*, and Shudraka wrote *Mrichchhakatika*.",
+    "explanation": "*Mudrarakshasa* was written by Vishakhadatta (A-4), *Mrichchhakatika* by Shudraka (B-3), the mahakavya *Kiratarjuniya* by Bharavi (C-2), and the encyclopaedic *Brihat Samhita* by Varahamihira (D-1).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cbse_12_cs_stacks_net_561_06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "An initially empty stack `S` undergoes the following sequence of operations:\n\n| Step | Operation |\n| :--- | :--- |\n| 1 | `PUSH(15)` |\n| 2 | `PUSH(25)` |\n| 3 | `POP()` |\n| 4 | `PUSH(35)` |\n| 5 | `PUSH(45)` |\n| 6 | `POP()` |\n| 7 | `PUSH(55)` |\n\nWhat is the final state of stack `S` (from bottom to top) and the value returned by `PEEK()` after Step 7?",
+    "options": [
+      "Stack: `[15, 35, 55]`, `PEEK()`: `55`",
+      "Stack: `[55, 35, 15]`, `PEEK()`: `15`",
+      "Stack: `[15, 25, 55]`, `PEEK()`: `55`",
+      "Stack: `[15, 45, 55]`, `PEEK()`: `45`"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember LIFO (Last-In, First-Out): `POP()` removes the most recently pushed element.",
+    "explanation": "Tracing step-by-step: `[15]` -> `[15, 25]` -> `[15]` (`25` popped) -> `[15, 35]` -> `[15, 35, 45]` -> `[15, 35]` (`45` popped) -> `[15, 35, 55]`. Thus the stack from bottom to top is `[15, 35, 55]` and `PEEK()` returns `55`.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_cs_sql_561_07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table `ORDERS`:\n\n| OrderID | Dept | Amount |\n| :--- | :--- | :--- |\n| 101 | IT | 4000 |\n| 102 | HR | 2500 |\n| 103 | IT | NULL |\n| 104 | HR | 3500 |\n| 105 | IT | 6000 |\n\nWhat output will the following SQL query produce?\n`SELECT Dept, COUNT(*), COUNT(Amount), SUM(Amount) FROM ORDERS GROUP BY Dept HAVING COUNT(*) > 2;`",
+    "options": [
+      "`('IT', 3, 2, 10000)`",
+      "`('IT', 3, 3, 10000)`",
+      "`('IT', 3, 2, 10000)` and `('HR', 2, 2, 6000)`",
+      "`('IT', 2, 2, 10000)`"
+    ],
+    "correctIndex": 0,
+    "hint": "`COUNT(*)` counts all rows including `NULL`, whereas `COUNT(column)` and `SUM(column)` ignore `NULL` values.",
+    "explanation": "Grouping by `Dept` gives `IT` (3 rows) and `HR` (2 rows). `HAVING COUNT(*) > 2` filters out `HR`. For `IT`, `COUNT(*)` is `3`, `COUNT(Amount)` ignores the `NULL` in row 103 and returns `2`, and `SUM(Amount)` is `4000 + 6000 = 10000`.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_cs_exceptions_files_561_08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "**Assertion (A):** In Python, opening a binary file in `'rb+'` mode raises a `FileNotFoundError` if the file does not already exist.\n**Reason (R):** The `'r+'` and `'rb+'` modes require the target file to exist beforehand, whereas `'w+'` and `'wb+'` create a new file if it does not exist.\n\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the difference between read-write (`r+`/`rb+`) and write-read (`w+`/`wb+`) file opening modes in Python.",
+    "explanation": "Any read-based mode (`r`, `r+`, `rb`, `rb+`) expects the file to exist on disk and raises `FileNotFoundError` if it is missing, whereas write-based modes (`w`, `w+`, `wb`, `wb+`) create the file if absent. Hence both A and R are true and R explains A.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_eng_flamingo_561_09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each text from *Flamingo* in Column A with its central theme in Column B using the table below:\n\n| Column A (Text) | Column B (Central Theme) |\n| :--- | :--- |\n| A. *The Last Lesson* | 1. Eternal joy of nature and art as an antidote to human despondency |\n| B. *Lost Spring* | 2. Quiet introspection, universal brotherhood, and pause from destructive haste |\n| C. *Keeping Quiet* | 3. Cycle of poverty, child labour, and stolen childhood |\n| D. *A Thing of Beauty* | 4. Linguistic chauvinism and regret over procrastinated learning |",
+    "options": [
+      "A-4, B-2, C-3, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 2,
+    "hint": "Associate *The Last Lesson* with Alsace's imposed German language and *Lost Spring* with Saheb and Mukesh.",
+    "explanation": "*The Last Lesson* explores linguistic chauvinism and regret over neglected learning (A-4); *Lost Spring* depicts poverty and child labour (B-3); *Keeping Quiet* advocates stillness and brotherhood (C-2); *A Thing of Beauty* celebrates nature's enduring solace (D-1).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_eng_writing_561_10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each CBSE Class 12 formal writing task in Column A with its defining structural convention in Column B:\n\n| Column A (Format) | Column B (Structural Convention) |\n| :--- | :--- |\n| A. Notice | 1. Heading, byline, and past-tense factual account of an event |\n| B. Formal Invitation (Card) | 2. Sender's address, date, receiver's address, subject, salutation, and complimentary close |\n| C. Letter to the Editor | 3. Third-person phrasing, single-sentence layout, and no signature |\n| D. Report Writing | 4. Boxed format with issuing authority, date, heading, and 50-word limit |",
+    "options": [
+      "A-4, B-2, C-3, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Notices are boxed within 50 words, while printed formal invitation cards use third-person phrasing without a signature.",
+    "explanation": "A Notice uses a boxed format with a 50-word limit (A-4); a printed Formal Invitation Card uses third-person phrasing and omits a signature (B-3); a Letter to the Editor follows standard formal letter layout (C-2); a Report requires a heading, byline, and past-tense factual narration (D-1).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_eng_vistas_561_11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Read the following case summary from *The Third Level* (Vistas) and answer the question:\nCharley insists that Grand Central Station has a third level leading to Galesburg, Illinois in 1894, a peaceful pre-war world. His psychiatrist friend Sam dismisses it as a \"waking-dream wish fulfillment\" born of modern insecurity, fear, and stress—yet Sam himself later disappears and sends a letter dated July 18, 1894 from Galesburg.\n\nWhat does Sam's eventual disappearance to 1894 Galesburg most strongly signify in the narrative?",
+    "options": [
+      "Even rationalists who diagnose escapism are themselves vulnerable to the allure of an idealized past when confronted with modern anxiety.",
+      "Charley forged Sam's letter to win a bet against his wife Louisa.",
+      "Grand Central Station was physically demolished in 1894 and rebuilt in 1913.",
+      "Sam travelled to Galesburg solely to purchase rare 1894 postage stamps for profit."
+    ],
+    "correctIndex": 0,
+    "hint": "Reflect on the irony of a psychiatrist succumbing to the very refuge he diagnosed as a symptom of modern stress.",
+    "explanation": "Sam's disappearance creates situational irony: the psychiatrist who labelled the third level a 'waking-dream wish fulfillment' ultimately seeks the same tranquil 1894 refuge himself, underscoring how pervasive modern insecurity and the desire for escape are.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_math_aod_561_12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "For a twice-differentiable function $f(x)$ defined on $\\mathbb{R}$ with $f'(-1) = f'(2) = f'(5) = 0$, the sign of $f'(x)$ in each interval is given below:\n\n| Interval | $(-\\infty, -1)$ | $(-1, 2)$ | $(2, 5)$ | $(5, \\infty)$ |\n| :--- | :--- | :--- | :--- | :--- |\n| Sign of $f'(x)$ | $+$ | $-$ | $-$ | $+$ |\n\nWhich of the following conclusions is strictly correct?",
+    "options": [
+      "$x = -1$ is a point of local maximum, $x = 2$ is neither a local maximum nor a local minimum, and $x = 5$ is a point of local minimum.",
+      "$x = -1$ is a point of local minimum, $x = 2$ is a local maximum, and $x = 5$ is a local maximum.",
+      "$x = -1$ and $x = 5$ are both points of local maximum.",
+      "$x = 2$ is a point of local minimum because $f'(2) = 0$."
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the First Derivative Test: check whether $f'(x)$ changes sign from $+$ to $-$, $-$ to $+$, or does not change sign.",
+    "explanation": "At $x = -1$, $f'(x)$ changes from $+$ to $-$, giving a local maximum. At $x = 2$, $f'(x)$ remains $-$ on both sides, so it is a point of inflection (neither local max nor local min). At $x = 5$, $f'(x)$ changes from $-$ to $+$, giving a local minimum.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_math_aoi_561_13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match each bounded region in Column A with its exact area in Column B:\n\n| Column A (Region) | Column B (Area) |\n| :--- | :--- |\n| A. Region bounded by $y^2 = 4ax$ and $x = a$ ($a > 0$) | 1. $\\pi a b$ |\n| B. Region enclosed by the circle $x^2 + y^2 = r^2$ | 2. $\\frac{8}{3}a^2$ |\n| C. Region enclosed by the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ | 3. $2$ |\n| D. Region bounded by $y = \\sin x$ and the $x$-axis on $[0, \\pi]$ | 4. $\\pi r^2$ |",
+    "options": [
+      "A-2, B-4, C-3, D-1",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-1, B-4, C-2, D-3"
+    ],
+    "correctIndex": 1,
+    "hint": "For the parabola $y^2 = 4ax$ up to $x = a$, evaluate $2\\int_0^a 2\\sqrt{ax}\\,dx$.",
+    "explanation": "A: $2\\int_0^a 2\\sqrt{ax}\\,dx = 4\\sqrt{a}\\left[\\frac{2}{3}x^{3/2}\\right]_0^a = \\frac{8}{3}a^2$ (A-2). B: Area of circle $= \\pi r^2$ (B-4). C: Area of ellipse $= \\pi ab$ (C-1). D: $\\int_0^{\\pi} \\sin x\\,dx = [-\\cos x]_0^{\\pi} = 2$ (D-3).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_math_cont_diff_561_14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Function $y = f(x)$) with List-II (Derivative $\\frac{dy}{dx}$) and select the correct code:\n\n- **List-I:** A. $y = \\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)$ ($|x|<1$), B. $y = \\tan^{-1}\\left(\\frac{\\sqrt{1+x^2}-1}{x}\\right)$ ($x \\ne 0$), C. $y = x^x$ ($x > 0$), D. $y = e^{\\sin x}$\n- **List-II:** 1. $x^x(1 + \\ln x)$, 2. $e^{\\sin x}\\cos x$, 3. $\\frac{2}{1+x^2}$, 4. $\\frac{1}{2(1+x^2)}$",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $x = \\tan\\theta$ in A and B, and use logarithmic differentiation for $y = x^x$.",
+    "explanation": "For $|x|<1$, $\\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right) = 2\\tan^{-1}x$, so $\\frac{dy}{dx} = \\frac{2}{1+x^2}$ (A-3). Substituting $x = \\tan\\theta$ in B gives $\\tan^{-1}(\\tan(\\theta/2)) = \\frac{1}{2}\\tan^{-1}x$, so $\\frac{dy}{dx} = \\frac{1}{2(1+x^2)}$ (B-4). Logarithmic differentiation of $x^x$ yields $x^x(1+\\ln x)$ (C-1), and $\\frac{d}{dx}(e^{\\sin x}) = e^{\\sin x}\\cos x$ (D-2).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_math_determinants_561_15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Read the following problem context and answer the question:\nLet $A$ be a $3 \\times 3$ invertible matrix such that $|A| = 5$, and let $\\text{adj}(M)$ denote the adjugate (adjoint) of a square matrix $M$.\n\nUsing standard determinant properties, what is the value of $|\\text{adj}(2A)|$?",
+    "options": [
+      "$100$",
+      "$400$",
+      "$1600$",
+      "$8000$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $|kA| = k^n |A|$ and $|\\text{adj}(B)| = |B|^{n-1}$ for a $n \\times n$ matrix.",
+    "explanation": "For a $3 \\times 3$ matrix $A$, $|2A| = 2^3 |A| = 8 \\times 5 = 40$. Since $|\\text{adj}(B)| = |B|^{n-1}$ for an $n \\times n$ matrix, we obtain $|\\text{adj}(2A)| = |2A|^{3-1} = 40^2 = 1600$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

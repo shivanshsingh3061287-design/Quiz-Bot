@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_gs1_sci_tech_539_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Indian Space Mission / System) with List-II (Primary Objective) and select the correct answer using the codes given below:\nList-I:\nA. Aditya-L1\nB. Chandrayaan-3\nC. NavIC (IRNSS)\nD. Gaganyaan\n\nList-II:\n1. Human spaceflight mission to Low Earth Orbit\n2. Solar observatory in a halo orbit around the Sun–Earth L1 point\n3. Regional navigation satellite constellation over India and surrounding regions\n4. Lunar mission that achieved soft landing near the Moon's south pole",
+    "options": [
+      "A-2, B-4, C-3, D-1",
+      "A-4, B-2, C-3, D-1",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-4, C-2, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Aditya-L1 with solar observation at Lagrange point L1 and NavIC with regional navigation.",
+    "explanation": "Aditya-L1 (A-2) is India's solar observatory around the Sun–Earth L1 point; Chandrayaan-3 (B-4) achieved a soft landing near the lunar south pole; NavIC (C-3) is India's regional navigation satellite system; Gaganyaan (D-1) is ISRO's human spaceflight programme.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_quant_539_02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Quantitative Problem) with List-II (Result) and select the correct option:\nList-I:\nA. Net profit/loss $\\%$ when goods are marked $25\\%$ above cost price and sold at a $20\\%$ discount\nB. Simple interest on $\\text{Rs. } 5,000$ at $8\\%$ p.a. for $3$ years\nC. Value of $x$ satisfying $2^x = 128$\nD. HCF of $36$ and $84$\n\nList-II:\n1. $7$\n2. $0\\%$ (No profit, no loss)\n3. $12$\n4. $\\text{Rs. } 1,200$",
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-3, D-1",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $1.25 \\times 0.80$ for the markup-discount problem and $\\frac{P \\cdot R \\cdot T}{100}$ for simple interest.",
+    "explanation": "A: Selling price $= 1.25 \\times 0.80 = 1.00$ times cost price, giving $0\\%$ profit/loss (2). B: $\\text{SI} = \\frac{5000 \\times 8 \\times 3}{100} = \\text{Rs. } 1,200$ (4). C: $2^7 = 128 \\implies x = 7$ (1). D: $\\gcd(36, 84) = 12$ (3).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_numeracy_539_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Match List-I (Quantitative Problem) with List-II (Answer) and select the correct option:\nList-I:\nA. Remainder when $2^{20}$ is divided by $7$\nB. Number of trailing zeros in $50!$\nC. Unit digit of $7^{2023}$\nD. Number of diagonals in a regular octagon ($8$ sides)\n\nList-II:\n1. $20$\n2. $12$\n3. $4$\n4. $3$",
+    "options": [
+      "A-3, B-2, C-4, D-1",
+      "A-4, B-2, C-3, D-1",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-3, C-4, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $2^3 \\equiv 1 \\pmod 7$, Legendre's formula for powers of $5$ in $50!$, and $\\frac{n(n-3)}{2}$ for diagonals.",
+    "explanation": "A: $2^{20} = (2^3)^6 \\cdot 2^2 \\equiv 1^6 \\cdot 4 = 4 \\pmod 7$ (3). B: Trailing zeros in $50! = \\lfloor 50/5 \\rfloor + \\lfloor 50/25 \\rfloor = 10 + 2 = 12$ (2). C: $2023 \\equiv 3 \\pmod 4$, so unit digit of $7^{2023}$ matches $7^3$, which is $3$ (4). D: Diagonals $= \\frac{8(8-3)}{2} = 20$ (1).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_contemp_world_539_04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Read the following case and answer the question:\nFollowing the collapse of the Soviet Union in 1991, Russia and several post-Soviet republics undertook a rapid transition from an authoritarian socialist system to a democratic capitalist system. Guided by the World Bank and the International Monetary Fund (IMF), this model involved abrupt price liberalization, mass privatization of state-owned assets, and sudden opening to foreign trade.\n\nBy what name is this economic transition model known?",
+    "options": [
+      "Marshall Plan",
+      "Shock Therapy",
+      "New Economic Policy",
+      "Bretton Woods Consensus"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the term used in NCERT Class XII Contemporary World Politics for the rapid post-Soviet transition.",
+    "explanation": "The painful, rapid transition from a state-controlled socialist economy to a free-market capitalist economy in Russia, Central Asia, and East Europe after 1991—influenced by the IMF and World Bank—is known as 'Shock Therapy'.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_logic_539_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements regarding deductive logic:\nStatement I: If a deductively valid argument has a false conclusion, then at least one of its premises must be false.\nStatement II: If an argument has all true premises and a true conclusion, then the argument is necessarily deductively valid.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Remember that deductive validity depends on logical form, not merely on whether the premises and conclusion happen to be true.",
+    "explanation": "In a valid argument, true premises guarantee a true conclusion; therefore, a false conclusion implies at least one false premise (Statement I is correct). However, an invalid argument (e.g., affirming the consequent) can still happen to have all true premises and a true conclusion (Statement II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "jee_main_math_binomial_539_06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following table of binomial expansions and their claimed properties:\nRow | Expansion | Claimed Property\n1 | $(1 + x)^{10}$ | Total number of terms is $11$\n2 | $(x + y)^8$ | Sum of all binomial coefficients is $256$\n3 | $\\left(x^2 + \\frac{1}{x}\\right)^6$ | Term independent of $x$ is $15$\n4 | $(1 - x)^7$ | Coefficient of $x^3$ is $35$\n\nWhich row in the table states an incorrect property?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check the sign of the coefficient of $x^3$ in the expansion of $(1 - x)^7$.",
+    "explanation": "Row 4 is incorrect: in $(1 - x)^7$, the general term is $\\binom{7}{r}(-x)^r$, so the coefficient of $x^3$ ($r = 3$) is $(-1)^3\\binom{7}{3} = -35$, not $+35$. Rows 1, 2, and 3 are all correct.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_complex_539_07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Let $z = \\frac{1 + i\\sqrt{3}}{1 - i\\sqrt{3}}$. Find the modulus $|z|$, the principal argument $\\arg(z)$, and the value of $z^6$.",
+    "options": [
+      "$|z| = 1$, $\\arg(z) = \\frac{2\\pi}{3}$, $z^6 = 1$",
+      "$|z| = 1$, $\\arg(z) = \\frac{\\pi}{3}$, $z^6 = -1$",
+      "$|z| = 2$, $\\arg(z) = \\frac{2\\pi}{3}$, $z^6 = 64$",
+      "$|z| = 1$, $\\arg(z) = -\\frac{2\\pi}{3}$, $z^6 = 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write $1 + i\\sqrt{3} = 2e^{i\\pi/3}$ and $1 - i\\sqrt{3} = 2e^{-i\\pi/3}$ in polar form.",
+    "explanation": "In polar form, $1 + i\\sqrt{3} = 2e^{i\\pi/3}$ and $1 - i\\sqrt{3} = 2e^{-i\\pi/3}$, so $z = e^{i2\\pi/3}$. Thus $|z| = 1$, $\\arg(z) = \\frac{2\\pi}{3} \\in (-\\pi, \\pi]$, and $z^6 = e^{i4\\pi} = 1$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_coord_geom_539_08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "A circle passes through the points $(0, 0)$, $(4, 0)$, and $(0, 6)$. Find its radius $r$ and the perpendicular distance $d$ from its centre to the straight line $3x + 4y - 25 = 0$.",
+    "options": [
+      "$r = \\sqrt{13}$, $d = \\frac{18}{5}$",
+      "$r = \\sqrt{13}$, $d = \\frac{7}{5}$",
+      "$r = \\sqrt{52}$, $d = \\frac{7}{5}$",
+      "$r = 5$, $d = \\frac{7}{5}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Since the three points form a right angle at $(0, 0)$, the segment joining $(4, 0)$ and $(0, 6)$ is a diameter.",
+    "explanation": "The midpoint of diameter $(4, 0)$–$(0, 6)$ is the centre $(2, 3)$, and the radius is $r = \\sqrt{2^2 + 3^2} = \\sqrt{13}$. The perpendicular distance from $(2, 3)$ to $3x + 4y - 25 = 0$ is $d = \\frac{|3(2) + 4(3) - 25|}{\\sqrt{3^2 + 4^2}} = \\frac{|-7|}{5} = \\frac{7}{5}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_def_int_539_09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Let $I = \\int_0^{\\pi/2} \\frac{\\cos x}{1 + \\sin^2 x}\\,dx$ and $J = \\int_{-1}^{1} x^3 \\cos x\\,dx$. What is the value of $I + J$?",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi}{4}$",
+      "$1 + \\frac{\\pi}{4}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Substitute $t = \\sin x$ in $I$, and check the parity (odd/even) of the integrand in $J$.",
+    "explanation": "For $I$, substituting $t = \\sin x$ gives $I = \\int_0^1 \\frac{dt}{1 + t^2} = [\\tan^{-1} t]_0^1 = \\frac{\\pi}{4}$. For $J$, $x^3 \\cos x$ is an odd function integrated over the symmetric interval $[-1, 1]$, so $J = 0$. Hence $I + J = \\frac{\\pi}{4}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_diff_eq_539_10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Solve the linear differential equation $\\frac{dy}{dx} + y\\tan x = \\sec x$ subject to the initial condition $y(0) = 0$, and find the value of $y\\left(\\frac{\\pi}{4}\\right)$.",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\sqrt{2}$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the integrating factor $\\text{IF} = e^{\\int \\tan x\\,dx} = \\sec x$.",
+    "explanation": "The integrating factor is $\\text{IF} = e^{\\int \\tan x\\,dx} = \\sec x$. Multiplying through gives $\\frac{d}{dx}(y\\sec x) = \\sec^2 x$, so $y\\sec x = \\tan x + C$. Using $y(0) = 0$ yields $C = 0$, hence $y = \\sin x$. Thus $y(\\pi/4) = \\sin(\\pi/4) = \\frac{1}{\\sqrt{2}}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_int_calc_539_11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Evaluate the definite integral:\n$$I = \\int_0^{\\pi} \\frac{x \\sin x}{1 + \\cos^2 x}\\,dx$$",
+    "options": [
+      "$\\frac{\\pi^2}{2}$",
+      "$\\frac{\\pi^2}{4}$",
+      "$\\frac{\\pi^2}{8}$",
+      "$\\pi^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ to eliminate $x$ from the numerator.",
+    "explanation": "Using $\\int_0^{\\pi} f(x)\\,dx = \\int_0^{\\pi} f(\\pi - x)\\,dx$ gives $I = \\int_0^{\\pi} \\frac{(\\pi - x)\\sin x}{1 + \\cos^2 x}\\,dx$. Adding both expressions yields $2I = \\pi \\int_0^{\\pi} \\frac{\\sin x}{1 + \\cos^2 x}\\,dx$. Substituting $t = \\cos x$ gives $2I = \\pi \\int_{-1}^1 \\frac{dt}{1 + t^2} = \\pi \\cdot \\frac{\\pi}{2} = \\frac{\\pi^2}{2}$, so $I = \\frac{\\pi^2}{4}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_lcd_539_12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): The function $f(x) = |x - 2|$ is continuous at $x = 2$, but it is not differentiable at $x = 2$.\nReason (R): At $x = 2$, the left-hand derivative of $f(x)$ is $-1$ while the right-hand derivative is $+1$, so the two one-sided derivatives are unequal.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check whether $\\lim_{x\\to 2} f(x) = f(2)$ and compare $f'(2^-)$ with $f'(2^+)$.",
+    "explanation": "Since $\\lim_{x\\to 2}|x-2| = 0 = f(2)$, $f$ is continuous at $x = 2$. However, $f'(2^-) = -1 \\neq +1 = f'(2^+)$, so $f$ is not differentiable at $x = 2$. Both A and R are true, and R correctly explains A.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_matrices_539_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Let $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 4 \\end{pmatrix}$. Compute $\\det(A)$ and $\\det(3\\,\\text{adj}(A))$.",
+    "options": [
+      "$\\det(A) = 5$, $\\det(3\\,\\text{adj}(A)) = 15$",
+      "$\\det(A) = 5$, $\\det(3\\,\\text{adj}(A)) = 75$",
+      "$\\det(A) = 5$, $\\det(3\\,\\text{adj}(A)) = 45$",
+      "$\\det(A) = 11$, $\\det(3\\,\\text{adj}(A)) = 99$"
+    ],
+    "correctIndex": 2,
+    "hint": "For an $n \\times n$ matrix, $\\det(kB) = k^n \\det(B)$ and $\\det(\\text{adj}(A)) = (\\det A)^{n-1}$.",
+    "explanation": "First, $\\det(A) = 2(4) - 1(3) = 5$. Since $A$ is a $2 \\times 2$ matrix ($n = 2$), $\\det(\\text{adj}(A)) = (\\det A)^{2-1} = 5$. Therefore, $\\det(3\\,\\text{adj}(A)) = 3^2 \\cdot \\det(\\text{adj}(A)) = 9 \\times 5 = 45$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_pnc_539_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A committee of $5$ members is to be formed from $6$ men and $4$ women. In how many ways can this committee be formed so that it includes at least $3$ women?",
+    "options": [
+      "$60$",
+      "$66$",
+      "$126$",
+      "$186$"
+    ],
+    "correctIndex": 1,
+    "hint": "Sum the cases for exactly $3$ women ($2$ men) and exactly $4$ women ($1$ man).",
+    "explanation": "Case 1 ($3$ women, $2$ men): $\\binom{4}{3}\\binom{6}{2} = 4 \\times 15 = 60$. Case 2 ($4$ women, $1$ man): $\\binom{4}{4}\\binom{6}{1} = 1 \\times 6 = 6$. Total number of committees $= 60 + 6 = 66$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_quad_num_539_15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): If the quadratic equation $ax^2 + bx + c = 0$ ($a, b, c \\in \\mathbb{R}, a \\neq 0$) satisfies $a + b + c = 0$, then $x = 1$ is always a root and the other root is $\\frac{c}{a}$.\nReason (R): Substituting $x = 1$ into $ax^2 + bx + c$ yields $a + b + c = 0$, and by Vieta's formulas the product of the two roots is $\\frac{c}{a}$.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check both the value of the polynomial at $x = 1$ and the product of roots $\\alpha\\beta = c/a$.",
+    "explanation": "At $x = 1$, $a(1)^2 + b(1) + c = a + b + c = 0$, confirming $x = 1$ is a root. Since the product of the roots is $1 \\cdot \\beta = \\frac{c}{a}$, the other root is $\\frac{c}{a}$. Thus both A and R are true, and R correctly explains A.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  }
+]

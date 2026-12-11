@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_gs1_sci_tech_557_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "Consider the following table of human diseases and their causative pathogens:\nRow | Disease | Causative Pathogen\n1 | Tuberculosis | Bacterium (*Mycobacterium tuberculosis*)\n2 | Malaria | Protozoan (*Plasmodium*)\n3 | Influenza | Virus\n4 | Typhoid | Fungus (*Aspergillus*)\n\nWhich row in the table contains an incorrect pairing?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the bacterial pathogen *Salmonella typhi*.",
+    "explanation": "Row 4 is incorrect: Typhoid fever is caused by the bacterium *Salmonella typhi*, not by a fungus. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_politics_indep_557_02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In the 1977 Lok Sabha general election ($542$ seats), the Janata Party alone won $295$ seats (within the broader Janata alliance of $330$ seats), while the Indian National Congress won $154$ seats. What percentage of the $542$ seats did the Janata Party alone win (rounded to two decimal places), and by how many seats did it exceed the simple-majority mark ($> 50\\%$ of $542$)?",
+    "options": [
+      "$54.43\\%$; exceeds by $23$ seats",
+      "$54.43\\%$; exceeds by $24$ seats",
+      "$60.89\\%$; exceeds by $58$ seats",
+      "$52.43\\%$; exceeds by $23$ seats"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{295}{542} \\times 100\\%$ and subtract the simple-majority threshold ($272$ seats) from $295$.",
+    "explanation": "Janata Party's individual seat share $= \\frac{295}{542} \\times 100\\% = 54.43\\%$. A simple majority of $542$ seats is $\\frac{542}{2} + 1 = 272$ seats, so $295 - 272 = 23$ seats above the simple-majority mark.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_numeracy_557_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Match List-I (Quantitative Problem) with List-II (Exact Answer) and select the correct option:\nList-I:\nA. Sum of all interior angles of a regular hexagon ($6$ sides)\nB. Perimeter of a semicircle of radius $7\\text{ cm}$ ($\\pi = \\frac{22}{7}$)\nC. Average of the first $9$ positive odd integers\nD. Remainder when $10^{10}$ is divided by $9$\n\nList-II:\n1. $36\\text{ cm}$\n2. $9$\n3. $1$\n4. $720^\\circ$",
+    "options": [
+      "A-4, B-1, C-2, D-3",
+      "A-1, B-4, C-2, D-3",
+      "A-4, B-1, C-3, D-2",
+      "A-4, B-2, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $(n-2)\\times 180^\\circ$ for polygon angle sum and $\\pi r + 2r$ for the perimeter of a semicircle.",
+    "explanation": "A: $(6-2)\\times 180^\\circ = 720^\\circ$ (4). B: $\\pi r + 2r = 22 + 14 = 36\\text{ cm}$ (1). C: Average of the first $n$ positive odd integers equals $n = 9$ (2). D: $10 \\equiv 1 \\pmod 9 \\implies 10^{10} \\equiv 1 \\pmod 9$ (3).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_eng_rc_inf_557_04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of rhetorical devices and appeals in prose:\nRow | Rhetorical Term | Claimed Definition / Function\n1 | *Ethos* | Appeal to the speaker's credibility, authority, or ethical character\n2 | *Pathos* | Appeal to the audience's emotions, empathy, or values\n3 | *Logos* | Appeal to logic, reason, data, and structured evidence\n4 | *Hyperbole* | Understatement used to minimize the significance of an event\n\nWhich row in the table states an incorrect definition?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the meaning of *hyperbole* (deliberate exaggeration) versus understatement.",
+    "explanation": "Row 4 is incorrect: *hyperbole* is deliberate exaggeration for emphasis or rhetorical effect, whereas understatement is *litotes* or *meiosis*. Rows 1, 2, and 3 accurately define Aristotle's three rhetorical appeals.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_logic_557_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements regarding syllogistic reasoning:\nStatement I: From the two premises 'Some engineers are musicians' and 'All musicians are creative', it validly follows that 'Some engineers are creative'.\nStatement II: From the two premises 'All poets are dreamers' and 'Some dreamers are teachers', it necessarily follows that 'Some poets are teachers'.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check for the fallacy of the undistributed middle term ('dreamers') in Statement II.",
+    "explanation": "In Statement I, the engineers who are musicians must also be creative, so 'Some engineers are creative' follows validly. In Statement II, the dreamers who are teachers need not overlap with the poets inside the set of dreamers, so 'Some poets are teachers' does NOT necessarily follow.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cbse_11_math_stats_557_06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Read the following data case and answer the question:\nA student records five observations: $4, 8, 6, 10, 12$.\n\nWhat are the arithmetic mean $\\bar{x}$ and the population variance $\\sigma^2$ of these five observations?",
+    "options": [
+      "Mean $= 8$, Variance $= 8$",
+      "Mean $= 8$, Variance $= 10$",
+      "Mean $= 8$, Variance $= 40$",
+      "Mean $= 10$, Variance $= 8$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\bar{x} = \\frac{\\sum x_i}{5}$ and $\\sigma^2 = \\frac{\\sum (x_i - \\bar{x})^2}{5}$.",
+    "explanation": "Mean $\\bar{x} = \\frac{4 + 8 + 6 + 10 + 12}{5} = \\frac{40}{5} = 8$. Squared deviations from $8$ are $(-4)^2 + 0^2 + (-2)^2 + 2^2 + 4^2 = 16 + 0 + 4 + 4 + 16 = 40$, so $\\sigma^2 = \\frac{40}{5} = 8$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_lines_557_07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Find the equation of the straight line passing through $(2, 3)$ and perpendicular to the line $4x - 3y + 10 = 0$, and determine its $y$-intercept.",
+    "options": [
+      "$3x + 4y - 18 = 0$; $y$-intercept $= 6$",
+      "$3x + 4y - 18 = 0$; $y$-intercept $= \\frac{9}{2}$",
+      "$3x - 4y + 6 = 0$; $y$-intercept $= \\frac{3}{2}$",
+      "$4x + 3y - 17 = 0$; $y$-intercept $= \\frac{17}{3}$"
+    ],
+    "correctIndex": 1,
+    "hint": "The slope of $4x - 3y + 10 = 0$ is $\\frac{4}{3}$, so the perpendicular slope is $-\\frac{3}{4}$.",
+    "explanation": "The given line has slope $m_1 = \\frac{4}{3}$, so a perpendicular line has slope $m_2 = -\\frac{3}{4}$. Using point-slope form through $(2, 3)$: $y - 3 = -\\frac{3}{4}(x - 2) \\implies 3x + 4y - 18 = 0$. Setting $x = 0$ gives the $y$-intercept $y = \\frac{18}{4} = \\frac{9}{2}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_trig_557_08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of trigonometric identities:\nRow | Expression | Claimed Identity\n1 | $\\cos 2x$ | $\\cos^2 x - \\sin^2 x$\n2 | $\\sin 2x$ | $2\\sin x\\cos x$\n3 | $\\tan(\\pi - x)$ | $-\\tan x$\n4 | $\\cos\\left(\\frac{\\pi}{2} + x\\right)$ | $+\\sin x$\n\nWhich row in the table states an incorrect identity?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check the sign of cosine in the second quadrant ($\\frac{\\pi}{2} + x$ for acute $x$).",
+    "explanation": "Row 4 is incorrect: since $\\frac{\\pi}{2} + x$ lies in the second quadrant (for acute $x$) where cosine is negative, $\\cos\\left(\\frac{\\pi}{2} + x\\right) = -\\sin x$, not $+\\sin x$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_phy_gravitation_557_09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of quantities for a satellite of mass $m$ in a circular orbit of radius $r$ around a planet of mass $M$:\nRow | Physical Quantity | Claimed Expression\n1 | Orbital speed ($v_o$) | $\\sqrt{\\frac{GM}{r}}$\n2 | Kinetic energy ($K$) | $+\\frac{GMm}{2r}$\n3 | Gravitational potential energy ($U$) | $-\\frac{GMm}{r}$\n4 | Total mechanical energy ($E = K + U$) | $+\\frac{GMm}{2r}$\n\nWhich row in the table states an incorrect expression?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Add $K = +\\frac{GMm}{2r}$ and $U = -\\frac{GMm}{r}$.",
+    "explanation": "Row 4 is incorrect: total mechanical energy of a bound circular orbit is $E = K + U = \\frac{GMm}{2r} - \\frac{GMm}{r} = -\\frac{GMm}{2r}$ (negative), not $+\\frac{GMm}{2r}$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_phy_ktg_557_10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "At what temperature (in $^\\circ\\text{C}$) will the root-mean-square (rms) speed of oxygen ($\\text{O}_2$) molecules be double its rms speed at $27^\\circ\\text{C}$ ($300\\text{ K}$)?",
+    "options": [
+      "$54^\\circ\\text{C}$",
+      "$600^\\circ\\text{C}$",
+      "$927^\\circ\\text{C}$",
+      "$1200^\\circ\\text{C}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $v_{\\text{rms}} \\propto \\sqrt{T}$ with absolute temperature $T$ in Kelvin, then convert back to $^\\circ\\text{C}$.",
+    "explanation": "Since $v_{\\text{rms}} \\propto \\sqrt{T}$, doubling $v_{\\text{rms}}$ requires quadrupling the absolute temperature: $T_2 = 4 T_1 = 4(300\\text{ K}) = 1200\\text{ K}$. Converting to Celsius gives $1200 - 273 = 927^\\circ\\text{C}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_phy_laws_motion_557_11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Three blocks with masses listed in the table below are placed in contact on a frictionless horizontal surface in the order $m_1, m_2, m_3$ from left to right. A horizontal force $F = 30\\text{ N}$ pushes $m_1$ to the right:\nBlock | Mass ($\\text{kg}$)\n$m_1$ | $2$\n$m_2$ | $3$\n$m_3$ | $5$\n\nWhat are the common acceleration $a$ of the system and the contact force $N_{23}$ between $m_2$ and $m_3$?",
+    "options": [
+      "$a = 3\\text{ m/s}^2$, $N_{23} = 15\\text{ N}$",
+      "$a = 3\\text{ m/s}^2$, $N_{23} = 24\\text{ N}$",
+      "$a = 3\\text{ m/s}^2$, $N_{23} = 9\\text{ N}$",
+      "$a = 6\\text{ m/s}^2$, $N_{23} = 30\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $a = \\frac{F}{m_1 + m_2 + m_3}$, then apply $N_{23} = m_3 a$ to the rightmost block.",
+    "explanation": "Common acceleration $a = \\frac{30}{2 + 3 + 5} = 3\\text{ m/s}^2$. Since $N_{23}$ is the only horizontal force accelerating $m_3$, $N_{23} = m_3 a = 5 \\times 3 = 15\\text{ N}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_phy_fluids_557_12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of fluid mechanics laws and their statements:\nRow | Law / Principle | Claimed Statement / Formula\n1 | Pascal's Law | Pressure applied to an enclosed incompressible fluid is transmitted undiminished throughout\n2 | Archimedes' Principle | Upward buoyant force equals the weight of the fluid displaced\n3 | Stokes' Law | Viscous drag on a small sphere of radius $r$ at speed $v$ is $F = 6\\pi\\eta r v$\n4 | Torricelli's Law | Speed of efflux from a small orifice at depth $h$ is $v = \\sqrt{gh}$\n\nWhich row in the table states an incorrect formula?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall Torricelli's theorem for efflux speed from an open tank.",
+    "explanation": "Row 4 is incorrect: by Torricelli's law, the efflux speed from an orifice at depth $h$ below the free surface is $v = \\sqrt{2gh}$, not $\\sqrt{gh}$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_phy_solids_557_13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Elastic Quantity) with List-II (Definition) and select the correct option:\nList-I:\nA. Stress\nB. Longitudinal strain\nC. Young's modulus ($Y$)\nD. Poisson's ratio ($\\sigma$)\n\nList-II:\n1. Ratio of lateral strain to longitudinal strain\n2. Internal restoring force per unit cross-sectional area\n3. Ratio of change in length to original length ($\\Delta L / L$)\n4. Ratio of longitudinal stress to longitudinal strain",
+    "options": [
+      "A-2, B-3, C-4, D-1",
+      "A-3, B-2, C-4, D-1",
+      "A-2, B-3, C-1, D-4",
+      "A-4, B-3, C-2, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Match Poisson's ratio with lateral-to-longitudinal strain and Young's modulus with stress-to-strain.",
+    "explanation": "Stress is restoring force per unit area (A-2); longitudinal strain is $\\Delta L / L$ (B-3); Young's modulus is longitudinal stress divided by longitudinal strain (C-4); Poisson's ratio is lateral strain divided by longitudinal strain (D-1).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_phy_motion_plane_557_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A particle moves in uniform circular motion of radius $r = 2.0\\text{ m}$ at constant speed $v = 4.0\\text{ m/s}$. Consider the following table of its kinematic quantities:\nRow | Quantity | Claimed Value\n1 | Angular speed ($\\omega = v/r$) | $2.0\\text{ rad/s}$\n2 | Centripetal acceleration ($a_c = v^2 / r$) | $8.0\\text{ m/s}^2$\n3 | Time period ($T = 2\\pi r / v$) | $\\pi\\text{ s}$\n4 | Tangential acceleration ($a_t$) | $8.0\\text{ m/s}^2$\n\nWhich row in the table states an incorrect value?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check what happens to tangential acceleration $a_t = \\frac{dv}{dt}$ when speed $v$ is constant.",
+    "explanation": "Row 4 is incorrect: in UNIFORM circular motion, speed $v$ is constant, so tangential acceleration $a_t = \\frac{dv}{dt} = 0$, not $8.0\\text{ m/s}^2$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_phy_motion_line_557_15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A particle moves along the $x$-axis according to $x(t) = 3t^2 + 2t + 5$ (where $x$ is in metres and $t$ is in seconds), with sampled positions shown below:\nTime $t$ ($\\text{s}$) | Position $x(t)$ ($\\text{m}$)\n$0$ | $5$\n$1$ | $10$\n$2$ | $21$\n$3$ | $38$\n\nWhat are the average velocity $v_{\\text{avg}}$ between $t = 1\\text{ s}$ and $t = 3\\text{ s}$, and the instantaneous velocity $v(2)$ at $t = 2\\text{ s}$?",
+    "options": [
+      "$v_{\\text{avg}} = 14\\text{ m/s}$, $v(2) = 14\\text{ m/s}$",
+      "$v_{\\text{avg}} = 14\\text{ m/s}$, $v(2) = 12\\text{ m/s}$",
+      "$v_{\\text{avg}} = 10.5\\text{ m/s}$, $v(2) = 14\\text{ m/s}$",
+      "$v_{\\text{avg}} = 14\\text{ m/s}$, $v(2) = 21\\text{ m/s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{x(3) - x(1)}{3 - 1}$ and differentiate $x(t)$ to find $v(t) = \\frac{dx}{dt}$.",
+    "explanation": "Average velocity between $t = 1\\text{ s}$ and $t = 3\\text{ s}$ is $\\frac{38 - 10}{3 - 1} = 14\\text{ m/s}$. Instantaneous velocity is $v(t) = \\frac{dx}{dt} = 6t + 2$, so at $t = 2\\text{ s}$, $v(2) = 6(2) + 2 = 14\\text{ m/s}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]

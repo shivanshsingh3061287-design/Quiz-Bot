@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-bio-csf-492-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A eukaryotic somatic cell with $2n = 16$ chromosomes and DNA content $2C = 20\\text{ pg}$ in $G_1$ phase completes $S$ phase and enters $G_2$ phase. What are its chromosome number and DNA content in $G_2$ phase, and what are they in each daughter cell immediately after mitosis?",
+    "options": [
+      "$G_2$: $16$ chromosomes, $40\\text{ pg}$ DNA; after mitosis: $16$ chromosomes, $20\\text{ pg}$ DNA",
+      "$G_2$: $32$ chromosomes, $40\\text{ pg}$ DNA; after mitosis: $16$ chromosomes, $20\\text{ pg}$ DNA",
+      "$G_2$: $16$ chromosomes, $20\\text{ pg}$ DNA; after mitosis: $8$ chromosomes, $10\\text{ pg}$ DNA",
+      "$G_2$: $32$ chromosomes, $20\\text{ pg}$ DNA; after mitosis: $32$ chromosomes, $20\\text{ pg}$ DNA"
+    ],
+    "correctIndex": 0,
+    "hint": "During $S$ phase, DNA content doubles ($2C \\to 4C$) while the number of centromeres (chromosomes) remains unchanged.",
+    "explanation": "In $S$ phase, DNA replicates so content doubles from $20\\text{ pg}$ ($2C$) to $40\\text{ pg}$ ($4C$), while chromosome number stays $2n = 16$ (each chromosome now has two sister chromatids). Mitosis is an equational division, restoring $16$ chromosomes and $20\\text{ pg}$ DNA in each daughter cell.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-dlw-492-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A microbiologist isolates a prokaryote from a hot acidic sulphur spring ($80^\\circ\\text{C}$, $\\text{pH } 2$). Biochemical analysis reveals the absence of peptidoglycan in its cell wall and the presence of branched-chain ether-linked lipids in its plasma membrane. Which group does this organism belong to, and what enables its survival?",
+    "options": [
+      "Archaebacteria (thermoacidophiles); a unique non-peptidoglycan cell wall and specialised branched-chain membrane lipids",
+      "Eubacteria (cyanobacteria); heterocysts with thick glycolipid walls",
+      "Mycoplasma; complete absence of a cell wall and presence of sterols",
+      "Protista (diatoms); silica-embedded cell walls"
+    ],
+    "correctIndex": 0,
+    "hint": "Extremophiles thriving in hot springs and acidic environments belong to Archaebacteria.",
+    "explanation": "Thermoacidophiles are archaebacteria adapted to extreme heat and acidity. They survive harsh habitats because they possess a different cell wall structure (lacking peptidoglycan) and branched-chain lipids in their cell membranes.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ee-492-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a pond ecosystem initially containing $400$ lotus plants, $48$ new lotus plants are added through reproduction over one year while $16$ lotus plants die (with zero immigration or emigration). What are the birth rate (natality), death rate (mortality), and net population size at the end of the year?",
+    "options": [
+      "Birth rate $= 0.12\\text{ yr}^{-1}$, death rate $= 0.04\\text{ yr}^{-1}$, net population $= 432$",
+      "Birth rate $= 0.48\\text{ yr}^{-1}$, death rate $= 0.16\\text{ yr}^{-1}$, net population $= 432$",
+      "Birth rate $= 0.12\\text{ yr}^{-1}$, death rate $= 0.04\\text{ yr}^{-1}$, net population $= 464$",
+      "Birth rate $= 0.08\\text{ yr}^{-1}$, death rate $= 0.04\\text{ yr}^{-1}$, net population $= 416$"
+    ],
+    "correctIndex": 0,
+    "hint": "Per-capita birth rate $= \\frac{\\text{births}}{N_0}$ and per-capita death rate $= \\frac{\\text{deaths}}{N_0}$.",
+    "explanation": "Birth rate $= \\frac{48}{400} = 0.12$ offspring per lotus per year; death rate $= \\frac{16}{400} = 0.04$ individuals per lotus per year. Net population size at year-end $= 400 + 48 - 16 = 432$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ep-492-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a physiological feedback diagram of the Renin-Angiotensin-Aldosterone System (RAAS), a fall in glomerular blood flow / GFR stimulates JG cells to release Renin, which converts Angiotensinogen to Angiotensin I and then Angiotensin II. What are the two direct effects of Angiotensin II shown in the diagram?",
+    "options": [
+      "Potent vasoconstriction (raising glomerular blood pressure and GFR) and stimulation of the adrenal cortex to release Aldosterone (increasing $\\text{Na}^+$ and water reabsorption from DCT)",
+      "Vasodilation of afferent arterioles and inhibition of ADH release from the neurohypophysis",
+      "Secretion of ANF from the heart atria to lower blood pressure and promote $\\text{Na}^+$ excretion",
+      "Direct inhibition of $\\text{Na}^+$ reabsorption in the proximal convoluted tubule (PCT)"
+    ],
+    "correctIndex": 0,
+    "hint": "Angiotensin II acts both as a vasoconstrictor and as a trigger for aldosterone secretion.",
+    "explanation": "Angiotensin II is a powerful vasoconstrictor that increases glomerular blood pressure (restoring GFR) and also stimulates the adrenal cortex to secrete aldosterone, which promotes reabsorption of $\\text{Na}^+$ and water from the distal parts of the nephron.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ge-492-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a human pedigree chart, two phenotypically normal (unaffected) parents have an affected daughter and an unaffected son. Which mode of inheritance is confirmed by this pedigree, and what are the genotypes of the parents (using alleles $A/a$)?",
+    "options": [
+      "Autosomal recessive; both parents are heterozygous carriers ($Aa$)",
+      "X-linked recessive; mother is a carrier ($X^A X^a$) and father is unaffected ($X^A Y$)",
+      "Autosomal dominant; both parents are homozygous ($aa$)",
+      "X-linked dominant; father is $X^A Y$ and mother is $X^a X^a$"
+    ],
+    "correctIndex": 0,
+    "hint": "Unaffected parents having an affected child proves a recessive trait; an affected daughter cannot have an unaffected father if it were X-linked recessive.",
+    "explanation": "Because two unaffected parents produce an affected child, the trait must be recessive. If it were X-linked recessive, the affected daughter ($X^a X^a$) would have to inherit $X^a$ from her father, making the father affected—contradicting the pedigree. Therefore, it is autosomal recessive with both parents as heterozygous carriers ($Aa \\times Aa$).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-hp-492-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "On an oxygen-haemoglobin dissociation curve (percentage saturation of haemoglobin vs $p\\text{O}_2$), the normal curve is sigmoid. In metabolically active tissues where $p\\text{CO}_2$ is high, $\\text{H}^+$ concentration is high (low pH), and temperature is elevated, in which direction does the curve shift, and what is its physiological significance?",
+    "options": [
+      "Shifts to the right; affinity of haemoglobin for $\\text{O}_2$ decreases, promoting $\\text{O}_2$ unloading to tissues (Bohr effect)",
+      "Shifts to the left; affinity of haemoglobin for $\\text{O}_2$ increases, preventing $\\text{O}_2$ release",
+      "Becomes a flat horizontal line at $100\\%$ saturation",
+      "Shifts upward, causing $P_{50}$ to decrease sharply"
+    ],
+    "correctIndex": 0,
+    "hint": "High $p\\text{CO}_2$, high $[\\text{H}^+]$, and high temperature favour dissociation of oxyhaemoglobin.",
+    "explanation": "In active tissues, high $p\\text{CO}_2$, low pH (high $[\\text{H}^+]$), and higher temperature shift the oxygen-haemoglobin dissociation curve to the right (Bohr effect), lowering haemoglobin's affinity for $\\text{O}_2$ and enhancing oxygen delivery to the tissues.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-mbi-492-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a DNA replication fork diagram, DNA-dependent DNA polymerase catalyses polymerisation only in the $5' \\to 3'$ direction. How is DNA synthesis carried out along the two template strands ($3' \\to 5'$ and $5' \\to 3'$ relative to fork opening)?",
+    "options": [
+      "Continuous synthesis on the $3' \\to 5'$ template (leading strand), and discontinuous synthesis (Okazaki fragments joined by DNA ligase) on the $5' \\to 3'$ template (lagging strand)",
+      "Continuous synthesis on the $5' \\to 3'$ template and discontinuous synthesis on the $3' \\to 5'$ template",
+      "Continuous synthesis on both template strands simultaneously",
+      "Discontinuous synthesis on both template strands without RNA primers"
+    ],
+    "correctIndex": 0,
+    "hint": "The newly synthesised strand grows $5' \\to 3'$ antiparallel to the template strand.",
+    "explanation": "Because DNA polymerase only adds nucleotides in the $5' \\to 3'$ direction, replication is continuous on the template with polarity $3' \\to 5'$ and discontinuous (forming Okazaki fragments later sealed by DNA ligase) on the template with polarity $5' \\to 3'$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-php-492-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A plant physiologist compares the ATP and NADPH requirements to fix $6\\text{ molecules of CO}_2$ into $1\\text{ molecule of glucose}$ in a $\\text{C}_3$ plant (Calvin cycle) versus a $\\text{C}_4$ plant (where regenerating PEP from pyruvate in mesophyll cells costs $2$ extra ATP per $\\text{CO}_2$ fixed). Excluding photorespiration, what are the total ATP and NADPH consumed per glucose molecule?",
+    "options": [
+      "$\\text{C}_3$: $18\\text{ ATP}, 12\\text{ NADPH}$; $\\text{C}_4$: $30\\text{ ATP}, 12\\text{ NADPH}$",
+      "$\\text{C}_3$: $12\\text{ ATP}, 18\\text{ NADPH}$; $\\text{C}_4$: $30\\text{ ATP}, 18\\text{ NADPH}$",
+      "$\\text{C}_3$: $18\\text{ ATP}, 12\\text{ NADPH}$; $\\text{C}_4$: $24\\text{ ATP}, 12\\text{ NADPH}$",
+      "$\\text{C}_3$: $30\\text{ ATP}, 12\\text{ NADPH}$; $\\text{C}_4$: $18\\text{ ATP}, 12\\text{ NADPH}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calvin cycle uses $3\\text{ ATP} + 2\\text{ NADPH}$ per $\\text{CO}_2$; $\\text{C}_4$ plants add $2\\text{ ATP}$ per $\\text{CO}_2$ in the mesophyll.",
+    "explanation": "Fixing $6\\text{ CO}_2$ via the Calvin cycle requires $6 \\times 3 = 18\\text{ ATP}$ and $6 \\times 2 = 12\\text{ NADPH}$ in $\\text{C}_3$ plants. In $\\text{C}_4$ plants, regenerating PEP consumes an additional $6 \\times 2 = 12\\text{ ATP}$, giving $18 + 12 = 30\\text{ ATP}$ and $12\\text{ NADPH}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ppg-492-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Complete aerobic oxidation of tripalmitin follows the balanced equation: $2(\\text{C}_{51}\\text{H}_{98}\\text{O}_6) + 145\\text{O}_2 \\rightarrow 102\\text{CO}_2 + 98\\text{H}_2\\text{O} + \\text{Energy}$. What is the Respiratory Quotient ($\\text{RQ}$) for tripalmitin (to two decimal places), and how does it compare with carbohydrates ($\\text{RQ}_{\\text{carb}}$)?",
+    "options": [
+      "$\\text{RQ} = 0.70$, which is less than $\\text{RQ}_{\\text{carb}} = 1.00$",
+      "$\\text{RQ} = 1.42$, which is greater than $\\text{RQ}_{\\text{carb}} = 1.00$",
+      "$\\text{RQ} = 0.90$, which equals $\\text{RQ}_{\\text{protein}}$",
+      "$\\text{RQ} = 0.50$, which is half of $\\text{RQ}_{\\text{carb}} = 1.00$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\text{RQ} = \\frac{\\text{volume of CO}_2\\text{ evolved}}{\\text{volume of O}_2\\text{ consumed}} = \\frac{102}{145}$.",
+    "explanation": "For tripalmitin (a fat), $\\text{RQ} = \\frac{102}{145} \\approx 0.70$. For carbohydrates like glucose, equal volumes of $\\text{CO}_2$ and $\\text{O}_2$ are exchanged, giving $\\text{RQ}_{\\text{carb}} = 1.00$. Thus, $\\text{RQ}_{\\text{fat}} < \\text{RQ}_{\\text{carb}}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-rep-492-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a labelled diagram of a mature human spermatozoon, Structure P is a cap-like organelle at the anterior tip of the head, and Structure Q is the middle piece packed with spirally arranged mitochondria. What are the specific functions of P and Q?",
+    "options": [
+      "P (acrosome) contains hydrolytic enzymes that help fertilise the ovum; Q supplies ATP energy for tail motility",
+      "P (nucleus) stores ATP for motility; Q digests the zona pellucida",
+      "P (acrosome) synthesises testosterone; Q stores haploid paternal DNA",
+      "P (mitochondrial sheath) secretes seminal plasma; Q forms the tail axoneme"
+    ],
+    "correctIndex": 0,
+    "hint": "The acrosome aids penetration of the egg coats, while the middle piece powers flagellar movement.",
+    "explanation": "The acrosome (P) is filled with hydrolytic enzymes (such as hyaluronidase and acrosin) that assist in penetrating the ovum's protective layers during fertilisation. The middle piece (Q) contains numerous mitochondria that generate ATP for sperm motility.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-soap-492-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "An adult Indian bullfrog (*Rana tigrina*) has $4$ digits on each forelimb, $5$ digits on each hindlimb, and $10$ pairs of cranial nerves. What are the total number of digits across all four limbs and the total number of individual cranial nerves?",
+    "options": [
+      "$18$ digits and $20$ cranial nerves",
+      "$20$ digits and $10$ cranial nerves",
+      "$18$ digits and $24$ cranial nerves",
+      "$16$ digits and $20$ cranial nerves"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum $(2 \\times 4) + (2 \\times 5)$ for the four limbs, and multiply $10$ pairs by $2$.",
+    "explanation": "With $2$ forelimbs ($2 \\times 4 = 8$ digits) and $2$ hindlimbs ($2 \\times 5 = 10$ digits), the frog has $8 + 10 = 18$ digits in total. Having $10$ pairs of cranial nerves means $10 \\times 2 = 20$ individual cranial nerves.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-bp-492-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a pH-speciation diagram of glycine ($\\text{H}_2\\text{N-CH}_2\\text{-COOH}$), the dipolar zwitterionic form ($^+\\text{H}_3\\text{N-CH}_2\\text{-COO}^-$) predominates at neutral pH and shows zero net migration in an electric field at its isoelectric point ($\\text{pI}$). Why does this zwitterion form?",
+    "options": [
+      "The acidic $-\\text{COOH}$ group transfers a proton to the basic $-\\text{NH}_2$ group intramolecularly, forming a dipolar ion with equal positive and negative charges (net charge $= 0$)",
+      "Both $-\\text{COOH}$ and $-\\text{NH}_2$ groups remain completely un-ionised at $\\text{pH } 7$",
+      "Glycine polymerises into a neutral dipeptide at $\\text{pH } 7$",
+      "The $-\\text{NH}_2$ group loses a proton to $-\\text{COO}^-$, yielding a net $-2$ charge"
+    ],
+    "correctIndex": 0,
+    "hint": "An amino acid contains both an acidic carboxyl group and a basic amino group in the same molecule.",
+    "explanation": "In aqueous solution at neutral pH, the carboxyl group ($-\\text{COOH}$) donates a proton to the amino group ($-\\text{NH}_2$), producing a dipolar zwitterion ($^+\\text{H}_3\\text{N-CH}_2\\text{-COO}^-$) that is electrically neutral overall and therefore does not migrate at the isoelectric point.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cb-492-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a vector-sum dipole-moment diagram comparing $\\text{NH}_3$ and $\\text{NF}_3$ (both trigonal pyramidal with one lone pair on $\\text{N}$), why is the net dipole moment of $\\text{NH}_3$ ($1.47\\text{ D}$) much greater than that of $\\text{NF}_3$ ($0.24\\text{ D}$)?",
+    "options": [
+      "In $\\text{NH}_3$, the lone-pair orbital dipole and the resultant of the three $\\text{N–H}$ bond dipoles point in the same direction (toward $\\text{N}$); in $\\text{NF}_3$, the three $\\text{N–F}$ bond dipoles point toward $\\text{F}$ and oppose the lone-pair orbital dipole",
+      "$\\text{NF}_3$ is trigonal planar with a net dipole moment of zero",
+      "Hydrogen is more electronegative than nitrogen, reversing the $\\text{N–H}$ bond dipoles",
+      "$\\text{NF}_3$ has no lone pair on the central nitrogen atom"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the electronegativity order $\\text{F} > \\text{N} > \\text{H}$ and its effect on bond-dipole direction relative to the lone pair.",
+    "explanation": "Because $\\text{N}$ is more electronegative than $\\text{H}$, the three $\\text{N–H}$ bond dipoles point toward $\\text{N}$ and reinforce the lone-pair orbital dipole ($\\mu = 1.47\\text{ D}$). In $\\text{NF}_3$, $\\text{F}$ is more electronegative than $\\text{N}$, so the three $\\text{N–F}$ bond dipoles point toward $\\text{F}$ and largely cancel the lone-pair dipole ($\\mu = 0.24\\text{ D}$).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ck-492-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A first-order chemical reaction is $50\\%$ complete in $20\\text{ minutes}$. How much time will it take to reach $87.5\\%$ completion?",
+    "options": [
+      "$60\\text{ minutes}$",
+      "$40\\text{ minutes}$",
+      "$80\\text{ minutes}$",
+      "$35\\text{ minutes}$"
+    ],
+    "correctIndex": 0,
+    "hint": "At $87.5\\%$ completion, $12.5\\% = \\frac{1}{8} = \\left(\\frac{1}{2}\\right)^3$ of the initial reactant remains.",
+    "explanation": "For a first-order reaction, $t_{1/2} = 20\\text{ min}$ is constant. Reaching $87.5\\%$ completion leaves $12.5\\% = \\frac{1}{8} = \\left(\\frac{1}{2}\\right)^3$ of the reactant, which corresponds to $3$ half-lives: $t_{87.5\\%} = 3 \\times 20 = 60\\text{ minutes}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ct-492-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "For a chemical process, $\\Delta H = +40\\text{ kJ mol}^{-1}$ and $\\Delta S = +100\\text{ J K}^{-1}\\text{ mol}^{-1}$ (assumed independent of temperature). Above what temperature $T$ does this process become spontaneous ($\\Delta G < 0$)?",
+    "options": [
+      "Above $400\\text{ K}$",
+      "Below $400\\text{ K}$",
+      "Spontaneous at all temperatures",
+      "Non-spontaneous at all temperatures"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $\\Delta H$ to $\\text{J mol}^{-1}$ and set $\\Delta G = \\Delta H - T\\Delta S < 0$.",
+    "explanation": "For spontaneity, $\\Delta G = \\Delta H - T\\Delta S < 0 \\implies T > \\frac{\\Delta H}{\\Delta S} = \\frac{40{,}000\\text{ J mol}^{-1}}{100\\text{ J K}^{-1}\\text{ mol}^{-1}} = 400\\text{ K}$. Thus, the process is spontaneous above $400\\text{ K}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-phy-mcm-461-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A galvanometer of coil resistance $R_g = 99\\,\\Omega$ gives full-scale deflection for a current $I_g = 10\\text{ mA}$. What shunt resistance $S$ must be connected in parallel to convert it into an ammeter of range $0\\text{--}1.00\\text{ A}$, and what is the net resistance of the resulting ammeter?",
+    "options": [
+      "$S = 1.0\\,\\Omega$ and net resistance $= 0.99\\,\\Omega$",
+      "$S = 1.0\\,\\Omega$ and net resistance $= 100\\,\\Omega$",
+      "$S = 0.99\\,\\Omega$ and net resistance $= 1.0\\,\\Omega$",
+      "$S = 10.0\\,\\Omega$ and net resistance $= 9.08\\,\\Omega$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $S = \\frac{I_g R_g}{I - I_g}$ and find the parallel combination $\\frac{R_g S}{R_g + S}$.",
+    "explanation": "With $I_g = 0.01\\text{ A}$, $R_g = 99\\,\\Omega$, and $I = 1.00\\text{ A}$, the required parallel shunt is $S = \\frac{0.01 \\times 99}{1.00 - 0.01} = \\frac{0.99}{0.99} = 1.0\\,\\Omega$. The effective resistance of the ammeter is $R_{\\text{eff}} = \\frac{99 \\times 1}{99 + 1} = 0.99\\,\\Omega$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-nuc-461-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Both the fission of very heavy nuclei ($A > 170$) into medium-mass fragments and the fusion of very light nuclei ($A \\le 10$) release large amounts of nuclear energy.\nReason (R): The binding energy per nucleon curve peaks near $A = 56$ ($\\approx 8.75\\text{ MeV}$), so both fission of heavy nuclei and fusion of light nuclei produce daughter nuclei with higher binding energy per nucleon.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how moving toward the peak of the binding energy per nucleon curve releases energy.",
+    "explanation": "Because tightly bound nuclei have greater mass defect, transitioning from lower binding energy per nucleon (very light or very heavy nuclei) to higher binding energy per nucleon (intermediate $A$) releases energy $\\Delta E = \\Delta m c^2$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-rooi-461-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "An equilateral glass prism (prism angle $A = 60^\\circ$) produces an angle of minimum deviation $\\delta_m = 30^\\circ$ for monochromatic light. What are the angle of incidence $i$ at minimum deviation and the refractive index $\\mu$ of the prism glass?",
+    "options": [
+      "$45^\\circ$ and $\\sqrt{2}$",
+      "$30^\\circ$ and $\\sqrt{2}$",
+      "$45^\\circ$ and $\\sqrt{3}$",
+      "$60^\\circ$ and $1.5$"
+    ],
+    "correctIndex": 0,
+    "hint": "At minimum deviation, $i = \\frac{A + \\delta_m}{2}$ and $\\mu = \\frac{\\sin[(A + \\delta_m)/2]}{\\sin(A/2)}$.",
+    "explanation": "At minimum deviation, $i = \\frac{60^\\circ + 30^\\circ}{2} = 45^\\circ$. Using the prism formula, $\\mu = \\frac{\\sin 45^\\circ}{\\sin 30^\\circ} = \\frac{1/\\sqrt{2}}{1/2} = \\sqrt{2}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-se-461-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the semiconductor devices and materials in List I with their descriptions in List II:\nList I:\n(A) $n$-type semiconductor\n(B) $p$-type semiconductor\n(C) Depletion region of a $p$-$n$ junction\n(D) Full-wave rectifier\n\nList II:\n(I) Space-charge layer devoid of free carriers, containing immobile ionized donor and acceptor cores\n(II) Silicon doped with pentavalent impurity (e.g., $\\text{P}, \\text{As}$); electrons are majority carriers\n(III) Converts both half-cycles of an AC input into pulsating unidirectional DC\n(IV) Silicon doped with trivalent impurity (e.g., $\\text{B}, \\text{In}$); holes are majority carriers",
+    "options": [
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+      "(A)-(IV), (B)-(II), (C)-(I), (D)-(III)",
+      "(A)-(II), (B)-(IV), (C)-(III), (D)-(I)",
+      "(A)-(I), (B)-(IV), (C)-(II), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish pentavalent donors ($n$-type) from trivalent acceptors ($p$-type).",
+    "explanation": "Pentavalent doping produces $n$-type semiconductors (II); trivalent doping produces $p$-type semiconductors (IV); the depletion region holds immobile space-charge ions (I); and a full-wave rectifier rectifies both AC half-cycles (III).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-wo-461-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In a single-slit Fraunhofer diffraction experiment, monochromatic light of wavelength $\\lambda = 600\\text{ nm}$ falls normally on a slit of width $a = 0.30\\text{ mm}$, and the pattern is observed on a screen $D = 1.5\\text{ m}$ away. What is the linear width of the central bright maximum?",
+    "options": [
+      "$6.0\\text{ mm}$",
+      "$3.0\\text{ mm}$",
+      "$1.5\\text{ mm}$",
+      "$12.0\\text{ mm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "The central maximum spans between the first minima on either side, giving total width $W = \\frac{2\\lambda D}{a}$.",
+    "explanation": "The linear width of the central maximum is $W = \\frac{2\\lambda D}{a} = \\frac{2 \\times (600 \\times 10^{-9}\\text{ m}) \\times 1.5\\text{ m}}{0.30 \\times 10^{-3}\\text{ m}} = 6.0 \\times 10^{-3}\\text{ m} = 6.0\\text{ mm}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-am-461-06",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Atoms and Molecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case Study: A student weighs $9.0\\text{ g}$ of pure water ($\\text{H}_2\\text{O}$, molar mass $18\\text{ g mol}^{-1}$). Taking Avogadro's constant $N_A = 6.022 \\times 10^{23}\\text{ mol}^{-1}$, how many $\\text{H}_2\\text{O}$ molecules and how many total hydrogen ($\\text{H}$) atoms are present in this sample?",
+    "options": [
+      "$3.011 \\times 10^{23}$ molecules and $6.022 \\times 10^{23}$ hydrogen atoms",
+      "$6.022 \\times 10^{23}$ molecules and $1.204 \\times 10^{24}$ hydrogen atoms",
+      "$3.011 \\times 10^{23}$ molecules and $3.011 \\times 10^{23}$ hydrogen atoms",
+      "$1.505 \\times 10^{23}$ molecules and $3.011 \\times 10^{23}$ hydrogen atoms"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate moles $n = \\frac{9.0}{18} = 0.5\\text{ mol}$, then remember each $\\text{H}_2\\text{O}$ molecule contains $2$ hydrogen atoms.",
+    "explanation": "Moles of water $= \\frac{9.0}{18} = 0.5\\text{ mol}$, which equals $0.5 \\times 6.022 \\times 10^{23} = 3.011 \\times 10^{23}$ molecules. Since every $\\text{H}_2\\text{O}$ molecule has $2$ H atoms, there are $2 \\times 3.011 \\times 10^{23} = 6.022 \\times 10^{23}$ hydrogen atoms.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-flm-461-07",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force and Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements:\nStatement I: A cricket fielder pulls his hands backward while catching a fast-moving ball to reduce the impact force on his hands.\nStatement II: Increasing the time interval ($\\Delta t$) over which the ball's momentum changes ($\\Delta p$) decreases the average force $F = \\frac{\\Delta p}{\\Delta t}$ according to Newton's second law of motion.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate impulse $F\\Delta t = \\Delta p$ to the time taken to bring the ball to rest.",
+    "explanation": "By pulling his hands back, the fielder extends the stopping time $\\Delta t$ for the same change in momentum $\\Delta p$, thereby lowering the average impact force $F = \\frac{\\Delta p}{\\Delta t}$. Both statements are true.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-fwsm-461-08",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Force, Work & Simple Machines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements:\nStatement I: A passenger carrying a $15\\text{ kg}$ suitcase horizontally along a level platform at constant speed does zero mechanical work against gravity.\nStatement II: Mechanical work is $W = F s \\cos\\theta$, and because the downward gravitational force acts at $\\theta = 90^\\circ$ to the horizontal displacement, $W = F s \\cos 90^\\circ = 0$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the angle between vertical weight and horizontal displacement.",
+    "explanation": "Since gravity acts vertically downward and the suitcase moves horizontally, $\\theta = 90^\\circ$ and $\\cos 90^\\circ = 0$, so zero work is done against gravity. Both statements are true.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-grav-461-09",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the gravitational quantities in List I with their SI values/units in List II (take $g_{\\text{Earth}} = 9.8\\text{ m s}^{-2}$ and $g_{\\text{Moon}} = \\frac{1}{6}g_{\\text{Earth}}$):\nList I:\n(A) Universal gravitational constant ($G$)\n(B) Acceleration due to gravity on Earth ($g_{\\text{Earth}}$)\n(C) Weight of a $60\\text{ kg}$ object on the Moon\n(D) Mass of a $60\\text{ kg}$ object on the Moon\n\nList II:\n(I) $60\\text{ kg}$\n(II) $98\\text{ N}$\n(III) $6.67 \\times 10^{-11}\\text{ N m}^2\\text{ kg}^{-2}$\n(IV) $9.8\\text{ m s}^{-2}$",
+    "options": [
+      "(A)-(III), (B)-(IV), (C)-(II), (D)-(I)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+      "(A)-(III), (B)-(II), (C)-(IV), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Mass stays invariant anywhere, whereas weight on the Moon is $\\frac{1}{6}$ of Earth weight ($\\frac{60 \\times 9.8}{6}$).",
+    "explanation": "$G = 6.67 \\times 10^{-11}\\text{ N m}^2\\text{ kg}^{-2}$ (III); $g_{\\text{Earth}} = 9.8\\text{ m s}^{-2}$ (IV); weight on the Moon $= \\frac{60 \\times 9.8}{6} = 98\\text{ N}$ (II); and mass remains $60\\text{ kg}$ (I).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ifr-461-10",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Improvement in Food Resources",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: A fish farmer practices composite fish culture by stocking *Catla*, *Rohu*, and *Mrigal* together in a pond so they utilize all food zones without competing. However, many of these carps only breed during monsoon in flowing rivers, making pure fish seed scarce in still ponds. Which feeding zones do *Catla*, *Rohu*, and *Mrigal* occupy, and how is the breeding problem solved?",
+    "options": [
+      "Surface, middle-zone, and bottom feeders, respectively; solved by hormonal stimulation (induced breeding)",
+      "Bottom, surface, and middle-zone feeders, respectively; solved by adding sea salt",
+      "All three are surface feeders; solved by lowering pond temperature",
+      "Middle-zone, bottom, and surface feeders, respectively; solved by antibiotic feeding"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the vertical stratification of *Catla*, *Rohu*, and *Mrigal* in composite fish culture.",
+    "explanation": "In composite fish culture, *Catla* is a surface feeder, *Rohu* feeds in the middle zone, and *Mrigal* (with common carp) is a bottom feeder. Hormonal stimulation induces breeding in ponds to supply pure fish seed.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mpn-461-11",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Matter & Particulate Nature",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Match each change of state in List I with its correct physical description in List II:\nList I:\n(A) Sublimation\n(B) Deposition\n(C) Evaporation\n(D) Condensation\n\nList II:\n(I) Surface phenomenon where liquid turns into vapour below its boiling point\n(II) Direct transition of solid to gas without passing through the liquid state\n(III) Direct transition of gas to solid without passing through the liquid state\n(IV) Transition of gas/vapour into liquid upon cooling",
+    "options": [
+      "(A)-(II), (B)-(III), (C)-(I), (D)-(IV)",
+      "(A)-(III), (B)-(II), (C)-(I), (D)-(IV)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+      "(A)-(II), (B)-(III), (C)-(IV), (D)-(I)"
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast sublimation (solid $\\to$ gas) with deposition (gas $\\to$ solid).",
+    "explanation": "Sublimation is solid $\\to$ gas (II); deposition is gas $\\to$ solid (III); evaporation occurs from the liquid surface below the boiling point (I); and condensation is gas $\\to$ liquid (IV).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-mot-461-12",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: A car starts from rest and accelerates uniformly at $2.0\\text{ m s}^{-2}$ for $10\\text{ s}$ along a straight road, and then moves at constant velocity for the next $20\\text{ s}$. What are the total distance covered in $30\\text{ s}$ and the average speed of the car?",
+    "options": [
+      "$500\\text{ m}$ and $\\frac{50}{3}\\text{ m s}^{-1}$",
+      "$400\\text{ m}$ and $\\frac{40}{3}\\text{ m s}^{-1}$",
+      "$500\\text{ m}$ and $20\\text{ m s}^{-1}$",
+      "$600\\text{ m}$ and $20\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $s_1 = \\frac{1}{2}at_1^2$ and $v = at_1$ for the first $10\\text{ s}$, then $s_2 = v t_2$ for the next $20\\text{ s}$.",
+    "explanation": "In the first $10\\text{ s}$, $v = 0 + 2(10) = 20\\text{ m s}^{-1}$ and $s_1 = \\frac{1}{2}(2)(10)^2 = 100\\text{ m}$. In the next $20\\text{ s}$, $s_2 = 20 \\times 20 = 400\\text{ m}$. Total distance $= 100 + 400 = 500\\text{ m}$, giving average speed $= \\frac{500}{30} = \\frac{50}{3}\\text{ m s}^{-1}$.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-snd-461-13",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Sound",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): To hear a distinct echo of a sharp sound in air at $22^\\circ\\text{C}$ (where speed of sound $v = 344\\text{ m s}^{-1}$), the reflecting surface must be at least $17.2\\text{ m}$ away.\nReason (R): The human ear's persistence of hearing is $0.1\\text{ s}$, so the minimum round-trip distance $2d = v \\times t = 344 \\times 0.1 = 34.4\\text{ m}$, giving $d = 17.2\\text{ m}$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the minimum round-trip path $344 \\times 0.1\\text{ m}$ by $2$.",
+    "explanation": "Because the sensation of sound persists in the brain for $0.1\\text{ s}$, the reflected sound must travel at least $344 \\times 0.1 = 34.4\\text{ m}$ round-trip, requiring a one-way distance $d \\ge 17.2\\text{ m}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-sa-461-14",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "Structure of the Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the atomic concepts and experiments in List I with their descriptions in List II:\nList I:\n(A) Isotopes (e.g., $^{12}_{6}\\text{C}$ and $^{14}_{6}\\text{C}$)\n(B) Isobars (e.g., $^{40}_{18}\\text{Ar}$ and $^{40}_{20}\\text{Ca}$)\n(C) Rutherford's $\\alpha$-particle scattering experiment\n(D) Bohr's stationary orbits\n\nList II:\n(I) Atoms of different elements having the same mass number ($A$) but different atomic numbers ($Z$)\n(II) Discrete energy shells in which revolving electrons do not radiate energy\n(III) Atoms of the same element having the same atomic number ($Z$) but different mass numbers ($A$)\n(IV) Revealed that an atom has a tiny, dense, positively charged nucleus",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the definitions of isotopes (same $Z$) and isobars (same $A$).",
+    "explanation": "Isotopes share the same $Z$ with different $A$ (III); isobars share the same $A$ with different $Z$ (I); Rutherford's gold-foil experiment discovered the nucleus (IV); and Bohr's discrete orbits prevent radiative collapse (II).",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse9-exp-ful-461-15",
+    "exam": "CBSE-9",
+    "classLevel": "Class 9",
+    "subject": "Exploration",
+    "chapter": "The Fundamental Unit of Life",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: When placed in a hypotonic solution, plant cells swell by taking in water through osmosis (endosmosis) without bursting, whereas animal cells may swell and burst.\nStatement II: The rigid cellulose cell wall of a plant cell exerts an equal and opposite wall pressure against the swollen cell membrane, preventing lysis.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast plant cells (with a rigid cell wall) and animal cells (lacking a cell wall) in hypotonic media.",
+    "explanation": "In a hypotonic medium, water enters cells by osmosis. Plant cells build up turgor pressure balanced by the rigid cellulose cell wall (wall pressure), preventing bursting, whereas animal cells lack a cell wall and can lyse. Both statements are true.",
+    "source": "CBSE-9 Pattern (Original PYQ-Pattern)"
+  }
+]

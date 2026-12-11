@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-chem-ocph-447-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a two-step synthesis, propene ($\\text{CH}_3-\\text{CH}=\\text{CH}_2$) is treated with $\\text{HBr}$ in the presence of benzoyl peroxide to yield major product $X$, which is then heated with metallic sodium in dry ether (Wurtz reaction) to form hydrocarbon $Y$. What are $X$ and $Y$?",
+    "options": [
+      "$X = 1\\text{-bromopropane}$, $Y = n\\text{-hexane}$",
+      "$X = 2\\text{-bromopropane}$, $Y = 2,3\\text{-dimethylbutane}$",
+      "$X = 1\\text{-bromopropane}$, $Y = \\text{propane}$",
+      "$X = 2\\text{-bromopropane}$, $Y = n\\text{-hexane}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Peroxide promotes anti-Markovnikov free-radical addition of $\\text{HBr}$ to propene; the Wurtz reaction then couples two alkyl chains.",
+    "explanation": "In the presence of benzoyl peroxide (Kharasch effect), $\\text{HBr}$ adds to propene in an anti-Markovnikov manner to give $1$-bromopropane ($X$). Heating $1$-bromopropane with $\\text{Na}$ in dry ether couples two $n$-propyl radicals via the Wurtz reaction to produce $n$-hexane ($Y$).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ppdf-447-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A pale green crystalline salt $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$ is titrated against acidified $\\text{KMnO}_4$ solution, decolorizing the purple permanganate ion. What is the oxidation product of iron, and what is its spin-only magnetic moment?",
+    "options": [
+      "$\\text{Fe}^{3+}$ with $\\mu = \\sqrt{35}\\text{ BM} \\approx 5.92\\text{ BM}$",
+      "$\\text{Fe}^{3+}$ with $\\mu = \\sqrt{24}\\text{ BM} \\approx 4.90\\text{ BM}$",
+      "$\\text{Fe}^{2+}$ with $\\mu = \\sqrt{24}\\text{ BM} \\approx 4.90\\text{ BM}$",
+      "$\\text{Fe}^{3+}$ with $\\mu = \\sqrt{15}\\text{ BM} \\approx 3.87\\text{ BM}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the $3d$ electron configuration of $\\text{Fe}^{3+}$ ($Z = 26$) and use $\\mu = \\sqrt{n(n+2)}\\text{ BM}$.",
+    "explanation": "Acidified $\\text{MnO}_4^-$ oxidizes $\\text{Fe}^{2+}$ ($3d^6$) to $\\text{Fe}^{3+}$ ($3d^5$), which has $n = 5$ unpaired electrons. Its spin-only magnetic moment is $\\mu = \\sqrt{5(5+2)} = \\sqrt{35} \\approx 5.92\\text{ BM}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-rre-447-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement I: On dilution of an aqueous $\\text{KCl}$ solution, its conductivity ($\\kappa$) decreases while its molar conductivity ($\\Lambda_m$) increases.\nStatement II: Conductivity ($\\kappa$) represents the conductance of ions in unit volume of solution (which falls as ion concentration per unit volume drops), whereas $\\Lambda_m = \\kappa V$ rises because the increase in volume $V$ outweighs the decrease in $\\kappa$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish between conductance per unit volume ($\\kappa$) and conductance of the volume containing $1\\text{ mol}$ of electrolyte ($\\Lambda_m$).",
+    "explanation": "Dilution lowers the number of $\\text{K}^+$ and $\\text{Cl}^-$ ions per unit volume, so conductivity $\\kappa$ decreases. However, the total volume $V$ containing $1\\text{ mol}$ of $\\text{KCl}$ increases faster than $\\kappa$ decreases, causing $\\Lambda_m = \\kappa V$ to increase. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-se-447-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: A $0.1\\text{ m}$ aqueous solution of $\\text{BaCl}_2$ has a higher boiling point than a $0.1\\text{ m}$ aqueous solution of glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$).\nStatement II: Boiling point elevation ($\\Delta T_b = i K_b m$) is a colligative property depending on the number of solute particles, and $\\text{BaCl}_2$ dissociates with van 't Hoff factor $i \\approx 3$ whereas glucose is a non-electrolyte with $i = 1$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the van 't Hoff factor $i$ for $\\text{BaCl}_2 \\to \\text{Ba}^{2+} + 2\\text{Cl}^-$ versus non-dissociating glucose.",
+    "explanation": "Since $\\text{BaCl}_2$ dissociates into $3$ ions per formula unit ($i \\approx 3$) while glucose does not dissociate ($i = 1$), the boiling point elevation $\\Delta T_b = i K_b m$ is roughly three times larger for $\\text{BaCl}_2$. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sbcc-447-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: In an ammonia synthesis reactor, $28\\text{ g}$ of $\\text{N}_2$ (molar mass $28\\text{ g mol}^{-1}$) and $8\\text{ g}$ of $\\text{H}_2$ (molar mass $2\\text{ g mol}^{-1}$) are reacted according to $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$. Assuming complete reaction of the limiting reagent, which reactant is the limiting reagent and what mass of $\\text{NH}_3$ (molar mass $17\\text{ g mol}^{-1}$) is produced?",
+    "options": [
+      "$\\text{N}_2$ is the limiting reagent and $34\\text{ g}$ of $\\text{NH}_3$ is formed",
+      "$\\text{H}_2$ is the limiting reagent and $34\\text{ g}$ of $\\text{NH}_3$ is formed",
+      "$\\text{H}_2$ is the limiting reagent and $45.3\\text{ g}$ of $\\text{NH}_3$ is formed",
+      "$\\text{N}_2$ is the limiting reagent and $17\\text{ g}$ of $\\text{NH}_3$ is formed"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert both masses to moles and compare with the $1:3$ stoichiometric ratio.",
+    "explanation": "Moles of $\\text{N}_2 = \\frac{28}{28} = 1\\text{ mol}$ and moles of $\\text{H}_2 = \\frac{8}{2} = 4\\text{ mol}$. Since $1\\text{ mol}$ of $\\text{N}_2$ requires $3\\text{ mol}$ of $\\text{H}_2$ and $4\\text{ mol}$ of $\\text{H}_2$ are present, $\\text{H}_2$ is in excess ($1\\text{ mol}$ remaining) and $\\text{N}_2$ is the limiting reagent. It produces $2\\text{ mol}$ of $\\text{NH}_3$, weighing $2 \\times 17 = 34\\text{ g}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-sa-447-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "An electron in a hydrogen atom undergoes a transition from the $n = 4$ energy level to the $n = 2$ energy level. In which spectral series does this emitted photon lie, and how many total distinct spectral lines can be emitted when a sample of hydrogen atoms excited to $n = 4$ returns to the ground state ($n = 1$)?",
+    "options": [
+      "Balmer series and $6$ distinct spectral lines",
+      "Lyman series and $6$ distinct spectral lines",
+      "Balmer series and $4$ distinct spectral lines",
+      "Paschen series and $3$ distinct spectral lines"
+    ],
+    "correctIndex": 0,
+    "hint": "Transitions ending at $n_1 = 2$ belong to the Balmer series, and total lines from level $n$ to ground state equal $\\frac{n(n-1)}{2}$.",
+    "explanation": "A transition from $n = 4$ to $n = 2$ terminates at $n_1 = 2$, which belongs to the Balmer series. When hydrogen atoms in the $n = 4$ state de-excite to $n = 1$ through all possible pathways, the maximum number of distinct emission lines is $\\frac{4(4-1)}{2} = 6$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ce-447-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A uniform metallic wire of resistance $12\\,\\Omega$ is stretched uniformly to double its original length at constant volume. It is then cut into two equal halves, and the two halves are connected in parallel across an ideal $6.0\\text{ V}$ battery. What is the total current drawn from the battery?",
+    "options": [
+      "$0.5\\text{ A}$",
+      "$1.0\\text{ A}$",
+      "$2.0\\text{ A}$",
+      "$0.25\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Stretching a wire to $n$ times its length increases its resistance by a factor of $n^2$.",
+    "explanation": "Doubling the length at constant volume halves the cross-sectional area, so the new resistance is $R' = 2^2 \\times 12 = 48\\,\\Omega$. Cutting it into two equal parts yields two $24\\,\\Omega$ resistors, whose parallel equivalent is $R_{\\text{eq}} = \\frac{24}{2} = 12\\,\\Omega$. Thus the battery current is $I = \\frac{6.0\\text{ V}}{12\\,\\Omega} = 0.5\\text{ A}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-dnan-447-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: A radioactive sample initially contains $N_0 = 8.0 \\times 10^{16}$ undecayed nuclei of an isotope with a half-life of $10\\text{ days}$. After $30\\text{ days}$, how many undecayed nuclei remain and what fraction of the initial sample has decayed?",
+    "options": [
+      "$1.0 \\times 10^{16}$ nuclei remain and $\\frac{7}{8}$ has decayed",
+      "$1.0 \\times 10^{16}$ nuclei remain and $\\frac{1}{8}$ has decayed",
+      "$2.0 \\times 10^{16}$ nuclei remain and $\\frac{3}{4}$ has decayed",
+      "$4.0 \\times 10^{16}$ nuclei remain and $\\frac{1}{2}$ has decayed"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the number of half-lives $n = \\frac{t}{T_{1/2}}$ and apply $N = N_0 \\left(\\frac{1}{2}\\right)^n$.",
+    "explanation": "In $30\\text{ days}$, $n = \\frac{30}{10} = 3$ half-lives elapse. The remaining undecayed nuclei are $N = 8.0 \\times 10^{16} \\times \\left(\\frac{1}{2}\\right)^3 = 1.0 \\times 10^{16}$, meaning the decayed fraction is $1 - \\frac{1}{8} = \\frac{7}{8}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emwo-447-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match the electromagnetic radiations in List I with their typical applications in List II:\nList I:\n(A) Microwaves\n(B) Infrared waves\n(C) Ultraviolet rays\n(D) X-rays\n\nList II:\n(I) Remote switches and thermal imaging\n(II) Radar navigation and microwave ovens\n(III) Medical radiography for bone fractures\n(IV) Water purification and LASIK eye surgery",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)",
+      "(A)-(I), (B)-(II), (C)-(IV), (D)-(III)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Associate each band of the electromagnetic spectrum with its standard technological and medical use.",
+    "explanation": "Microwaves are used in radar and microwave ovens (II); infrared waves are used in remote controls and thermal imaging (I); ultraviolet rays are used in water sterilizers and LASIK surgery (IV); and X-rays are used in diagnostic radiography (III).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ed-447-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: A silicon p-n junction diode has a constant forward voltage drop of $0.7\\text{ V}$ when conducting. It is connected in forward bias in series with a $300\\,\\Omega$ resistor across a $6.7\\text{ V}$ DC battery. What are the current in the circuit and the power dissipated in the $300\\,\\Omega$ resistor?",
+    "options": [
+      "$20\\text{ mA}$ and $0.12\\text{ W}$",
+      "$22.3\\text{ mA}$ and $0.15\\text{ W}$",
+      "$20\\text{ mA}$ and $0.134\\text{ W}$",
+      "$10\\text{ mA}$ and $0.03\\text{ W}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract the $0.7\\text{ V}$ diode barrier drop from the supply voltage before applying Ohm's law to the resistor.",
+    "explanation": "The voltage across the $300\\,\\Omega$ resistor is $V_R = 6.7 - 0.7 = 6.0\\text{ V}$. Hence the circuit current is $I = \\frac{6.0\\text{ V}}{300\\,\\Omega} = 0.02\\text{ A} = 20\\text{ mA}$, and the power dissipated in the resistor is $P = V_R I = 6.0 \\times 0.02 = 0.12\\text{ W}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-es-447-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: Two capacitors $C_1 = 3\\,\\mu\\text{F}$ and $C_2 = 6\\,\\mu\\text{F}$ are connected in series across a $12\\text{ V}$ DC battery until fully charged. What are the charge stored on each capacitor and the total electrostatic energy stored in the combination?",
+    "options": [
+      "$24\\,\\mu\\text{C}$ and $144\\,\\mu\\text{J}$",
+      "$36\\,\\mu\\text{C}$ and $216\\,\\mu\\text{J}$",
+      "$24\\,\\mu\\text{C}$ and $288\\,\\mu\\text{J}$",
+      "$108\\,\\mu\\text{C}$ and $648\\,\\mu\\text{J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In series, both capacitors carry the same charge $Q = C_{\\text{eq}} V$, and total energy is $U = \\frac{1}{2}C_{\\text{eq}}V^2$.",
+    "explanation": "The series equivalent capacitance is $C_{\\text{eq}} = \\frac{3 \\times 6}{3 + 6} = 2\\,\\mu\\text{F}$. Thus each capacitor holds charge $Q = C_{\\text{eq}}V = 2\\,\\mu\\text{F} \\times 12\\text{ V} = 24\\,\\mu\\text{C}$, and the total stored energy is $U = \\frac{1}{2}(2\\,\\mu\\text{F})(12\\text{ V})^2 = 144\\,\\mu\\text{J}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-emi-447-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a series $LCR$ AC circuit:\nStatement I: At resonance, the circuit impedance attains its minimum value $Z = R$, and the current is in phase with the applied AC voltage.\nStatement II: At the resonant frequency, the inductive reactance equals the capacitive reactance ($X_L = X_C$), so the net reactive voltage drop across $L$ and $C$ vanishes.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Examine $Z = \\sqrt{R^2 + (X_L - X_C)^2}$ and $\\tan\\phi = \\frac{X_L - X_C}{R}$ when $X_L = X_C$.",
+    "explanation": "At resonance, $X_L = X_C$, which makes $X_L - X_C = 0$. Consequently, the reactive voltages across $L$ and $C$ cancel ($V_L = V_C$ with $180^\\circ$ phase difference), the impedance becomes minimum ($Z = R$), and the phase angle $\\phi = 0$. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-grav-447-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "A particle is projected vertically upward from the surface of the Earth (radius $R$) with a speed equal to half the escape speed ($v = \\frac{v_e}{2}$). Neglecting air resistance, what is the maximum height $h$ above the Earth's surface reached by the particle?",
+    "options": [
+      "$\\frac{R}{3}$",
+      "$\\frac{R}{2}$",
+      "$\\frac{R}{4}$",
+      "$\\frac{2R}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply conservation of mechanical energy using $v_e = \\sqrt{\\frac{2GM}{R}}$ and $U(r) = -\\frac{GMm}{r}$.",
+    "explanation": "Since $v = \\frac{1}{2}\\sqrt{\\frac{2GM}{R}}$, we have $v^2 = \\frac{GM}{2R}$. By energy conservation, $-\\frac{GMm}{R} + \\frac{1}{2}m\\left(\\frac{GM}{2R}\\right) = -\\frac{GMm}{R + h}$, which simplifies to $-\\frac{3}{4R} = -\\frac{1}{R + h}$. Solving gives $R + h = \\frac{4R}{3}$, so $h = \\frac{R}{3}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-kin-447-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): For a projectile launched obliquely from level ground ($0^\\circ < \\theta < 90^\\circ$) under uniform gravity without air resistance, its speed at the highest point is non-zero even though its vertical velocity is zero.\nReason (R): There is no horizontal acceleration acting on the projectile, so the horizontal velocity component $u\\cos\\theta$ remains constant throughout the flight.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "At the apex of projectile motion, $v_y = 0$ while $v_x = u\\cos\\theta \\neq 0$.",
+    "explanation": "Because gravity acts solely vertically downward, $a_x = 0$ and the horizontal velocity $u\\cos\\theta$ stays constant. At the peak, $v_y = 0$, leaving speed $v = u\\cos\\theta > 0$. Thus both (A) and (R) are true, and (R) correctly explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-lom-447-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A block of mass $5\\text{ kg}$ rests on a rough horizontal floor with coefficients of static and kinetic friction $\\mu_s = 0.4$ and $\\mu_k = 0.3$, respectively. Taking $g = 10\\text{ m s}^{-2}$, if a horizontal pulling force of $15\\text{ N}$ is applied to the block, what are the frictional force acting on it and its acceleration?",
+    "options": [
+      "$15\\text{ N}$ and $0\\text{ m s}^{-2}$",
+      "$20\\text{ N}$ and $0\\text{ m s}^{-2}$",
+      "$15\\text{ N}$ and $3\\text{ m s}^{-2}$",
+      "$20\\text{ N}$ and $1\\text{ m s}^{-2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the applied force with the limiting static friction $f_{s,\\max} = \\mu_s N$.",
+    "explanation": "The normal reaction is $N = mg = 5 \\times 10 = 50\\text{ N}$, so the limiting static friction is $f_{s,\\max} = \\mu_s N = 0.4 \\times 50 = 20\\text{ N}$. Since the applied force $15\\text{ N} < 20\\text{ N}$, the block does not move ($a = 0$), and static friction self-adjusts to $15\\text{ N}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

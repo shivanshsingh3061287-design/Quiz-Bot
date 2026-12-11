@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse11-math-3d-479-01",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Find the coordinates of the point on the $y$-axis which is equidistant from the points $A(3, 1, 2)$ and $B(5, 5, 2)$.",
+    "options": [
+      "$(0, 5, 0)$",
+      "$(0, 4, 0)$",
+      "$(0, -5, 0)$",
+      "$(0, 3, 0)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let the point on the $y$-axis be $P(0, y, 0)$ and equate $PA^2 = PB^2$ using the 3D distance formula.",
+    "explanation": "Let $P(0, y, 0)$ be the required point on the $y$-axis. Setting $PA^2 = PB^2$: $(0 - 3)^2 + (y - 1)^2 + (0 - 2)^2 = (0 - 5)^2 + (y - 5)^2 + (0 - 2)^2$, which simplifies to $9 + y^2 - 2y + 1 + 4 = 25 + y^2 - 10y + 25 + 4$, giving $14 - 2y = 54 - 10y \\implies 8y = 40 \\implies y = 5$. Thus, the point is $(0, 5, 0)$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ld-479-02",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): $\\lim_{x \\to 0} \\frac{\\sin 5x}{3x} = \\frac{5}{3}$.\nReason (R): $\\lim_{\\theta \\to 0} \\frac{\\sin \\theta}{\\theta} = 1$, where $\\theta$ is measured in radians.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $\\frac{\\sin 5x}{3x}$ as $\\frac{5}{3} \\cdot \\frac{\\sin 5x}{5x}$ and apply the standard trigonometric limit.",
+    "explanation": "Rewriting the expression gives $\\lim_{x \\to 0} \\frac{\\sin 5x}{3x} = \\frac{5}{3} \\lim_{x \\to 0} \\frac{\\sin 5x}{5x}$. Since $5x \\to 0$ as $x \\to 0$, applying $\\lim_{\\theta \\to 0} \\frac{\\sin \\theta}{\\theta} = 1$ yields $\\frac{5}{3} \\times 1 = \\frac{5}{3}$. Both A and R are true, and R correctly explains A.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-li-479-03",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A solution of $8\\%$ boric acid is to be diluted by adding a $2\\%$ boric acid solution to it. The resulting mixture must contain more than $4\\%$ but less than $6\\%$ boric acid. If there are $640\\text{ litres}$ of the $8\\%$ solution, what is the range of the volume $x$ (in litres) of the $2\\%$ solution that must be added?",
+    "options": [
+      "$320 < x < 1280$",
+      "$160 < x < 640$",
+      "$320 \\le x \\le 1280$",
+      "$640 < x < 1280$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set up $0.04(640 + x) < 0.08(640) + 0.02x < 0.06(640 + x)$ and solve both inequalities.",
+    "explanation": "The total volume is $(640 + x)\\text{ L}$ and total boric acid is $0.08(640) + 0.02x = 51.2 + 0.02x$. From $51.2 + 0.02x > 0.04(640 + x) = 25.6 + 0.04x$, we get $25.6 > 0.02x \\implies x < 1280$. From $51.2 + 0.02x < 0.06(640 + x) = 38.4 + 0.06x$, we get $12.8 < 0.04x \\implies x > 320$. Hence, $320 < x < 1280$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-pc-479-04",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A geometric diagram shows $12$ distinct points marked on the circumference of a circle. How many distinct chords (line segments joining two points) and how many distinct triangles (using three points as vertices) can be formed from these $12$ points?",
+    "options": [
+      "$66$ chords and $220$ triangles",
+      "$132$ chords and $220$ triangles",
+      "$66$ chords and $1320$ triangles",
+      "$54$ chords and $220$ triangles"
+    ],
+    "correctIndex": 0,
+    "hint": "No three points on a circle are collinear; use $\\binom{12}{2}$ for chords and $\\binom{12}{3}$ for triangles.",
+    "explanation": "Since no three points on a circle are collinear, each pair of points determines a unique chord and each triplet determines a unique triangle. Number of chords $= \\binom{12}{2} = \\frac{12 \\times 11}{2} = 66$. Number of triangles $= \\binom{12}{3} = \\frac{12 \\times 11 \\times 10}{6} = 220$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-prob-479-05",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two fair six-sided dice are thrown simultaneously. Let $A$ be the event of obtaining a sum of $8$, and $B$ be the event of obtaining a doublet (the same number on both dice). What is $P(A \\cup B)$?",
+    "options": [
+      "$\\frac{5}{18}$",
+      "$\\frac{11}{36}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$, noting that $(4, 4)$ belongs to both $A$ and $B$.",
+    "explanation": "Out of $36$ equally likely outcomes: $A = \\{(2,6), (3,5), (4,4), (5,3), (6,2)\\}$ has $5$ outcomes; $B = \\{(1,1), (2,2), (3,3), (4,4), (5,5), (6,6)\\}$ has $6$ outcomes; and $A \\cap B = \\{(4,4)\\}$ has $1$ outcome. Thus, $P(A \\cup B) = \\frac{5}{36} + \\frac{6}{36} - \\frac{1}{36} = \\frac{10}{36} = \\frac{5}{18}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-rf-479-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A coordinate graph displays the function $f(x) = |x - 2| + |x - 5|$ for $x \\in \\mathbb{R}$, forming a flat-bottomed trough-shaped curve. Over which interval is the graph horizontal, and what is the minimum value of $f(x)$?",
+    "options": [
+      "Horizontal on $[2, 5]$ with minimum value $3$",
+      "Horizontal on $[0, 5]$ with minimum value $2$",
+      "Horizontal on $[2, 5]$ with minimum value $7$",
+      "Has a single vertex at $x = 3.5$ with minimum value $0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Evaluate $f(x)$ piecewise on the three intervals $x < 2$, $2 \\le x \\le 5$, and $x > 5$.",
+    "explanation": "For $x < 2$, $f(x) = (2 - x) + (5 - x) = 7 - 2x > 3$. For $2 \\le x \\le 5$, $f(x) = (x - 2) + (5 - x) = 3$, which is constant (horizontal). For $x > 5$, $f(x) = (x - 2) + (x - 5) = 2x - 7 > 3$. Hence, the graph is horizontal on $[2, 5]$ with minimum value $3$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-ss-479-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a geometric progression (G.P.) of positive terms, the $3\\text{rd}$ term is $24$ and the $6\\text{th}$ term is $192$. What is the $10\\text{th}$ term of this G.P.?",
+    "options": [
+      "$3072$",
+      "$1536$",
+      "$6144$",
+      "$768$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $a_6 = ar^5$ by $a_3 = ar^2$ to find the common ratio $r$, then find $a$ and $a_{10} = ar^9$.",
+    "explanation": "Given $ar^2 = 24$ and $ar^5 = 192$, dividing gives $r^3 = \\frac{192}{24} = 8 \\implies r = 2$. Substituting $r = 2$ into $ar^2 = 24$ yields $4a = 24 \\implies a = 6$. Therefore, $a_{10} = 6 \\times 2^9 = 6 \\times 512 = 3072$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sets-479-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a survey of $400$ students in a school, $100$ students take apple juice, $150$ take orange juice, and $75$ take both apple juice and orange juice. How many students take neither apple juice nor orange juice?",
+    "options": [
+      "$225$",
+      "$175$",
+      "$250$",
+      "$150$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $n(A \\cup O) = n(A) + n(O) - n(A \\cap O)$, then subtract from the universal set $n(U) = 400$.",
+    "explanation": "Let $A$ be the set of students taking apple juice and $O$ be the set taking orange juice. Then $n(A \\cup O) = 100 + 150 - 75 = 175$. The number of students taking neither is $n(U) - n(A \\cup O) = 400 - 175 = 225$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-stat-479-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\nStatement I: If each observation in a dataset with variance $\\sigma^2$ is multiplied by $3$ and then increased by $5$, the new variance becomes $9\\sigma^2$.\nStatement II: Variance is independent of change of origin, but depends on change of scale.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "For $y_i = ax_i + b$, $\\text{Var}(y) = a^2 \\text{Var}(x)$.",
+    "explanation": "Under the linear transformation $y_i = 3x_i + 5$, the new mean is $\\bar{y} = 3\\bar{x} + 5$, so $y_i - \\bar{y} = 3(x_i - \\bar{x})$. Thus $\\sigma_y^2 = \\frac{1}{n}\\sum (y_i - \\bar{y})^2 = 3^2 \\sigma^2 = 9\\sigma^2$. Adding $5$ (change of origin) has no effect, while multiplying by $3$ (change of scale) scales the variance by $3^2 = 9$. Both statements are correct.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-sl-479-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "What is the perpendicular distance between the two parallel straight lines $3x - 4y + 7 = 0$ and $6x - 8y - 11 = 0$?",
+    "options": [
+      "$\\frac{5}{2}\\text{ units}$",
+      "$\\frac{18}{5}\\text{ units}$",
+      "$\\frac{4}{5}\\text{ units}$",
+      "$5\\text{ units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite the second line so both equations have the same coefficients for $x$ and $y$, then apply $d = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}}$.",
+    "explanation": "Dividing the second equation by $2$ gives $3x - 4y - \\frac{11}{2} = 0$, matching $A = 3, B = -4$ of the first line $3x - 4y + 7 = 0$. The perpendicular distance is $d = \\frac{\\left|7 - \\left(-\\frac{11}{2}\\right)\\right|}{\\sqrt{3^2 + (-4)^2}} = \\frac{25/2}{5} = \\frac{5}{2}\\text{ units}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-math-tf-479-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "On a unit-circle quadrant diagram, an angle $x$ lies in the second quadrant ($\\frac{\\pi}{2} < x < \\pi$) with $\\cos x = -\\frac{3}{5}$. Based on the quadrant signs and double-angle identities, what is the value of $\\sin(2x)$?",
+    "options": [
+      "$-\\frac{24}{25}$",
+      "$\\frac{24}{25}$",
+      "$-\\frac{7}{25}$",
+      "$-\\frac{12}{25}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In Quadrant II, $\\sin x > 0$; find $\\sin x$ from $\\sin^2 x + \\cos^2 x = 1$ and use $\\sin(2x) = 2\\sin x \\cos x$.",
+    "explanation": "Since $x$ is in the second quadrant, $\\sin x = +\\sqrt{1 - \\cos^2 x} = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$. Using the double-angle identity, $\\sin(2x) = 2\\sin x \\cos x = 2\\left(\\frac{4}{5}\\right)\\left(-\\frac{3}{5}\\right) = -\\frac{24}{25}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-grav-479-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A graph plots the magnitude of acceleration due to gravity $g$ against the radial distance $r$ from the centre of a uniform solid sphere of mass $M$ and radius $R$. Which description correctly represents the graph for $0 \\le r < R$ (inside) and $r \\ge R$ (outside)?",
+    "options": [
+      "Linearly increasing straight line from the origin ($g \\propto r$) for $r < R$, peaking at $r = R$, then decreasing as $g \\propto \\frac{1}{r^2}$ for $r > R$",
+      "Constant value $g_0$ for $r < R$, then decreasing as $g \\propto \\frac{1}{r}$ for $r > R$",
+      "Inversely proportional to $r^2$ for all $r > 0$, diverging to infinity as $r \\to 0$",
+      "Parabolic increase ($g \\propto r^2$) for $r < R$, followed by a linear decrease for $r > R$"
+    ],
+    "correctIndex": 0,
+    "hint": "Inside a uniform sphere, $g = \\frac{GM}{R^3}r$; outside, $g = \\frac{GM}{r^2}$.",
+    "explanation": "Inside a uniform solid sphere ($r < R$), only the mass enclosed within radius $r$ contributes, giving $g(r) = \\frac{GM}{R^3}r$, which is a straight line through the origin. Outside ($r \\ge R$), the entire mass acts as if concentrated at the centre, giving $g(r) = \\frac{GM}{r^2}$. The maximum value occurs at the surface $r = R$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-kt-479-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A rigid vessel contains a non-reacting mixture of $1\\text{ mol}$ of a monoatomic ideal gas ($\\text{He}$, $f = 3$) and $1\\text{ mol}$ of a diatomic rigid ideal gas ($\\text{N}_2$, $f = 5$) at temperature $T$. What is the adiabatic exponent $\\gamma_{\\text{mix}} = \\frac{C_{P,\\text{mix}}}{C_{V,\\text{mix}}}$ of the mixture?",
+    "options": [
+      "$1.50$",
+      "$1.40$",
+      "$1.67$",
+      "$1.33$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $C_{V,\\text{mix}} = \\frac{n_1 C_{V,1} + n_2 C_{V,2}}{n_1 + n_2}$, then use $C_{P,\\text{mix}} = C_{V,\\text{mix}} + R$.",
+    "explanation": "For monoatomic $\\text{He}$, $C_{V,1} = \\frac{3}{2}R$; for rigid diatomic $\\text{N}_2$, $C_{V,2} = \\frac{5}{2}R$. Thus $C_{V,\\text{mix}} = \\frac{1(\\frac{3}{2}R) + 1(\\frac{5}{2}R)}{1 + 1} = 2R$, and $C_{P,\\text{mix}} = C_{V,\\text{mix}} + R = 3R$. Therefore, $\\gamma_{\\text{mix}} = \\frac{3R}{2R} = 1.50$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-lom-479-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A block of mass $m = 4\\text{ kg}$ rests on a rough horizontal floor with coefficient of static friction $\\mu_s = 0.5$ and coefficient of kinetic friction $\\mu_k = 0.4$. If a horizontal force $F = 24\\text{ N}$ is applied to the block (take $g = 10\\text{ m s}^{-2}$), what is the resulting acceleration of the block?",
+    "options": [
+      "$2\\text{ m s}^{-2}$",
+      "$1\\text{ m s}^{-2}$",
+      "$6\\text{ m s}^{-2}$",
+      "$0\\text{ m s}^{-2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First check whether $F$ exceeds $f_{s,\\max} = \\mu_s mg$; once in motion, use kinetic friction $f_k = \\mu_k mg$.",
+    "explanation": "Normal reaction $N = mg = 4 \\times 10 = 40\\text{ N}$. Maximum static friction is $f_{s,\\max} = \\mu_s N = 0.5 \\times 40 = 20\\text{ N}$. Since $F = 24\\text{ N} > 20\\text{ N}$, the block moves and experiences kinetic friction $f_k = \\mu_k N = 0.4 \\times 40 = 16\\text{ N}$. Net force $= 24 - 16 = 8\\text{ N}$, so $a = \\frac{8}{4} = 2\\text{ m s}^{-2}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse11-phy-mpf-479-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a Venturi-meter diagram, water ($\\rho = 1000\\text{ kg m}^{-3}$) flows steadily through a horizontal wide section of cross-sectional area $A_1 = 4\\text{ cm}^2$ with speed $v_1 = 1\\text{ m s}^{-1}$ and enters a narrow throat of area $A_2 = 1\\text{ cm}^2$. Neglecting viscosity, what are the flow speed $v_2$ at the throat and the pressure drop $P_1 - P_2$?",
+    "options": [
+      "$v_2 = 4\\text{ m s}^{-1}$ and $P_1 - P_2 = 7.5\\text{ kPa}$",
+      "$v_2 = 4\\text{ m s}^{-1}$ and $P_1 - P_2 = 8.0\\text{ kPa}$",
+      "$v_2 = 2\\text{ m s}^{-1}$ and $P_1 - P_2 = 1.5\\text{ kPa}$",
+      "$v_2 = 16\\text{ m s}^{-1}$ and $P_1 - P_2 = 127.5\\text{ kPa}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the continuity equation $A_1 v_1 = A_2 v_2$ first, then Bernoulli's equation $P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2)$.",
+    "explanation": "By continuity, $v_2 = \\frac{A_1}{A_2}v_1 = \\frac{4}{1} \\times 1 = 4\\text{ m s}^{-1}$. For horizontal steady non-viscous flow, Bernoulli's principle gives $P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = \\frac{1}{2}(1000)(4^2 - 1^2) = 500 \\times 15 = 7500\\text{ Pa} = 7.5\\text{ kPa}$.",
+    "source": "CBSE-11 Pattern (Original PYQ-Pattern)"
+  }
+]

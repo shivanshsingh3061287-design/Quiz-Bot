@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_gt_num_di_544_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Assertion (A): If a sum of money doubles itself in $5\\text{ years}$ at compound interest (compounded annually), it will become $8$ times itself in $15\\text{ years}$ at the same interest rate.\nReason (R): Under annual compounding, the amount after $n$ years grows as $P(1 + r)^n$, so tripling the time ($5 \\rightarrow 15\\text{ years}$) cubes the growth factor ($2^3 = 8$).\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Express $(1 + r)^5 = 2$ and raise both sides to the $3$rd power.",
+    "explanation": "With $(1 + r)^5 = 2$, after $15\\text{ years}$ the amount is $P(1 + r)^{15} = P\\left[(1+r)^5\\right]^3 = P(2)^3 = 8P$. Both A and R are true, and R directly explains A.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_current_544_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of major Indian national initiatives and their primary focus:\nRow | Initiative | Primary Sector / Focus\n1 | PM GatiShakti | Multimodal infrastructure and logistics connectivity\n2 | CoWIN | Digital platform for COVID-19 vaccination management\n3 | PM-KUSUM | Solarization of agricultural pumps and rural solar power\n4 | Ayushman Bharat (PM-JAY) | Direct cash transfer for rural housing construction\n\nWhich row in the table contains an incorrect pairing?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the healthcare coverage objective of Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY).",
+    "explanation": "Row 4 is incorrect: Ayushman Bharat (PM-JAY) is India's flagship public health assurance scheme providing secondary and tertiary hospitalization cover, whereas rural housing assistance is under Pradhan Mantri Awaas Yojana–Gramin (PMAY-G). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_quant_544_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Consider the following two statements:\nStatement I: If the ratio of the areas of two similar triangles is $9 : 25$, then the ratio of their corresponding perimeters is $3 : 5$.\nStatement II: If the radius of a right circular cylinder is doubled while its height is halved, its volume remains unchanged.\n\nIn the light of the above statements, choose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct",
+      "Both Statement I and Statement II are incorrect",
+      "Statement I is correct, but Statement II is incorrect",
+      "Statement I is incorrect, but Statement II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check how cylinder volume $V = \\pi r^2 h$ scales when $r \\rightarrow 2r$ and $h \\rightarrow h/2$.",
+    "explanation": "For similar triangles, area scales as the square of the linear scale factor, so perimeter ratio is $\\sqrt{9} : \\sqrt{25} = 3 : 5$ (Statement I is correct). For a cylinder, $V' = \\pi (2r)^2 (h/2) = 2\\pi r^2 h = 2V$, so the volume doubles rather than remaining unchanged (Statement II is incorrect).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_geo_env_544_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Read the following case and answer the question:\nOriginating from the Chemayungdung glacier near Lake Mansarovar in Tibet, this trans-boundary river flows eastward through southern Tibet as the Yarlung Tsangpo, curves sharply around Namcha Barwa to enter Arunachal Pradesh as the Siang/Dihang, and flows across Assam before entering Bangladesh as the Jamuna.\n\nWhich river is described above?",
+    "options": [
+      "Indus",
+      "Brahmaputra",
+      "Sutlej",
+      "Teesta"
+    ],
+    "correctIndex": 1,
+    "hint": "Identify the river known as Yarlung Tsangpo in Tibet and Jamuna in Bangladesh.",
+    "explanation": "The Brahmaputra originates near Lake Mansarovar (Chemayungdung glacier), flows eastward as the Yarlung Tsangpo, enters India near Namcha Barwa as the Siang/Dihang, and enters Bangladesh as the Jamuna.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_contemp_world_544_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "The United Nations Security Council (UNSC) has $15$ members ($5$ permanent and $10$ non-permanent). Passing a substantive resolution requires at least $9$ affirmative votes and no veto from any permanent member. If a draft resolution receives $11$ affirmative votes, $2$ abstentions, and $2$ negative votes from non-permanent members, by how many votes does the affirmative tally exceed the minimum required threshold, and what percentage of total UNSC members voted in favour?",
+    "options": [
+      "Exceeds by $2$ votes; $73.33\\%$",
+      "Exceeds by $2$ votes; $84.62\\%$",
+      "Exceeds by $3$ votes; $73.33\\%$",
+      "Exceeds by $1$ vote; $60.00\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $11 - 9$ and $\\frac{11}{15} \\times 100\\%$.",
+    "explanation": "With $11$ affirmative votes and a minimum threshold of $9$, the tally exceeds the requirement by $11 - 9 = 2$ votes. The percentage of total ($15$) UNSC members voting in favour is $\\frac{11}{15} \\times 100\\% = 73.33\\%$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_sol_equil_544_06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Calculate the $\\text{pH}$ of a $0.005\\text{ M}$ aqueous solution of $\\text{Ca(OH)}_2$ at $298\\text{ K}$, assuming complete dissociation ($K_w = 1.0 \\times 10^{-14}$).",
+    "options": [
+      "$2$",
+      "$11.7$",
+      "$12$",
+      "$12.3$"
+    ],
+    "correctIndex": 2,
+    "hint": "Each mole of $\\text{Ca(OH)}_2$ releases $2$ moles of $\\text{OH}^-$ ions, so $[\\text{OH}^-] = 2 \\times 0.005\\text{ M}$.",
+    "explanation": "Complete dissociation of $0.005\\text{ M}$ $\\text{Ca(OH)}_2$ gives $[\\text{OH}^-] = 2 \\times 0.005 = 0.01 = 10^{-2}\\text{ M}$. Thus $\\text{pOH} = -\\log_{10}(10^{-2}) = 2$, and $\\text{pH} = 14 - 2 = 12$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_basic_concepts_544_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Chemical Law / Concept) with List-II (Statement / Example) and select the correct option:\nList-I:\nA. Law of Definite Proportions\nB. Law of Multiple Proportions\nC. Avogadro's Law\nD. Limiting Reagent\n\nList-II:\n1. Equal volumes of all gases at identical $T$ and $P$ contain equal numbers of molecules\n2. Reactant consumed completely first, limiting the amount of product formed\n3. A pure compound always contains the same elements in a fixed mass ratio\n4. In $\\text{CO}$ and $\\text{CO}_2$, oxygen masses combining with fixed carbon are in a $1 : 2$ ratio",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair $\\text{CO}/\\text{CO}_2$ with Multiple Proportions and equal gas volumes with Avogadro's Law.",
+    "explanation": "Law of Definite Proportions (A-3) states fixed mass composition; Law of Multiple Proportions (B-4) is illustrated by $\\text{CO}$ and $\\text{CO}_2$; Avogadro's Law (C-1) relates equal gas volumes to equal molecule counts; Limiting Reagent (D-2) is completely consumed first.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_atom_struct_544_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): No two electrons in the same atom can have the identical set of all four quantum numbers ($n, l, m_l, m_s$).\nReason (R): According to the Pauli Exclusion Principle, a single atomic orbital can hold at most two electrons, and those two electrons must have opposite spins.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the two equivalent formulations of the Pauli Exclusion Principle.",
+    "explanation": "If an orbital (defined by $n, l, m_l$) holds at most two electrons and they must have opposite $m_s$ ($+1/2$ and $-1/2$), then no two electrons in an atom can share all four quantum numbers. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phy_current_544_09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Three resistors whose values are listed in the table below are connected in parallel across an ideal $12\\text{ V}$ battery:\nResistor | Resistance ($\\Omega$)\n$R_1$ | $4$\n$R_2$ | $6$\n$R_3$ | $12$\n\nWhat are the equivalent resistance $R_{\\text{eq}}$ of the combination and the total current $I$ drawn from the battery?",
+    "options": [
+      "$R_{\\text{eq}} = 2\\text{ }\\Omega$, $I = 4\\text{ A}$",
+      "$R_{\\text{eq}} = 2\\text{ }\\Omega$, $I = 6\\text{ A}$",
+      "$R_{\\text{eq}} = 22\\text{ }\\Omega$, $I = 0.55\\text{ A}$",
+      "$R_{\\text{eq}} = 3\\text{ }\\Omega$, $I = 4\\text{ A}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\frac{1}{R_3}$ and $I = V / R_{\\text{eq}}$.",
+    "explanation": "$\\frac{1}{R_{\\text{eq}}} = \\frac{1}{4} + \\frac{1}{6} + \\frac{1}{12} = \\frac{3 + 2 + 1}{12} = \\frac{6}{12} = \\frac{1}{2}$, so $R_{\\text{eq}} = 2\\text{ }\\Omega$. Total current drawn is $I = \\frac{12}{2} = 6\\text{ A}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phy_modern_544_10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "The activity of a radioactive sample with half-life $T_{1/2} = 10\\text{ days}$ is recorded in the table below:\nTime $t$ ($\\text{days}$) | Activity $A(t)$ ($\\text{Bq}$)\n$0$ | $800$\n$10$ | $400$\n$20$ | $200$\n$30$ | $100$\n\nWhat will be the activity at $t = 50\\text{ days}$, and what fraction of the initial nuclei has decayed by $t = 40\\text{ days}$?",
+    "options": [
+      "$25\\text{ Bq}$; $\\frac{15}{16}$",
+      "$25\\text{ Bq}$; $\\frac{1}{16}$",
+      "$50\\text{ Bq}$; $\\frac{7}{8}$",
+      "$12.5\\text{ Bq}$; $\\frac{15}{16}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $A = A_0 / 2^n$ where $n = t / T_{1/2}$, and decayed fraction $= 1 - 1/2^n$.",
+    "explanation": "At $t = 50\\text{ days}$ ($n = 5$), $A(50) = \\frac{800}{2^5} = \\frac{800}{32} = 25\\text{ Bq}$. At $t = 40\\text{ days}$ ($n = 4$), the remaining fraction is $\\frac{1}{2^4} = \\frac{1}{16}$, so the decayed fraction is $1 - \\frac{1}{16} = \\frac{15}{16}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phy_em_optics_544_11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Optical Phenomenon) with List-II (Underlying Physical Principle) and select the correct option:\nList-I:\nA. Mirage in a desert\nB. Blue colour of the clear sky\nC. Colours of thin soap films\nD. Bending of light around a sharp edge\n\nList-II:\n1. Rayleigh scattering ($\\propto 1/\\lambda^4$)\n2. Interference of light waves\n3. Diffraction of light\n4. Total internal reflection (TIR)",
+    "options": [
+      "A-4, B-1, C-2, D-3",
+      "A-1, B-4, C-2, D-3",
+      "A-4, B-1, C-3, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair mirage with total internal reflection and soap film colours with thin-film interference.",
+    "explanation": "A mirage results from total internal reflection (A-4); the blue sky is due to Rayleigh scattering (B-1); soap film colours arise from thin-film interference (C-2); bending around sharp edges is diffraction (D-3).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phy_elec_dev_544_12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table comparing intrinsic and extrinsic silicon semiconductors:\nRow | Semiconductor Type | Majority Charge Carriers | Dopant Type\n1 | Intrinsic Si | Equal electrons and holes ($n_e = n_h$) | None (pure)\n2 | $n$-type Si | Electrons ($n_e \\gg n_h$) | Pentavalent (e.g., P, As, Sb)\n3 | $p$-type Si | Holes ($n_h \\gg n_e$) | Trivalent (e.g., B, Al, In)\n4 | $p$-type Si | Electrons ($n_e \\gg n_h$) | Pentavalent (e.g., P, As)\n\nWhich row in the table is incorrect?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check the majority carriers and dopant valency for $p$-type silicon.",
+    "explanation": "Row 4 is incorrect: $p$-type silicon is doped with trivalent impurities (acceptors) and has holes as majority charge carriers ($n_h \\gg n_e$), not electrons or pentavalent dopants. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phy_electrostatics_544_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "An air-filled parallel-plate capacitor of plate area $A$ and separation $d$ has capacitance $C_0 = \\frac{\\varepsilon_0 A}{d} = 10\\text{ }\\mu\\text{F}$. Consider the following table of modifications:\nCase | Modification | Claimed New Capacitance\n1 | Separation halved ($d \\rightarrow d/2$), air-filled | $20\\text{ }\\mu\\text{F}$\n2 | Plate area doubled ($A \\rightarrow 2A$), air-filled | $20\\text{ }\\mu\\text{F}$\n3 | Filled completely with dielectric $K = 4$ (original $A, d$) | $40\\text{ }\\mu\\text{F}$\n4 | Separation doubled ($d \\rightarrow 2d$), filled with dielectric $K = 4$ | $10\\text{ }\\mu\\text{F}$\n\nWhich case in the table states an incorrect new capacitance?",
+    "options": [
+      "Case 1",
+      "Case 2",
+      "Case 3",
+      "Case 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Calculate $C = \\frac{K \\varepsilon_0 A}{2d} = \\frac{K}{2} C_0$ for Case 4.",
+    "explanation": "In Case 4, $C = \\frac{K \\varepsilon_0 A}{2d} = \\frac{4}{2} C_0 = 2(10\\text{ }\\mu\\text{F}) = 20\\text{ }\\mu\\text{F}$, not $10\\text{ }\\mu\\text{F}$. Cases 1, 2, and 3 are all correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phy_emi_ac_544_14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In a series $LCR$ AC circuit at resonance ($\\omega = \\frac{1}{\\sqrt{LC}}$), the circuit impedance is minimum and equals the ohmic resistance $R$.\nReason (R): At resonance, the inductive reactance $X_L$ equals the capacitive reactance $X_C$, so $X_L - X_C = 0$ and the circuit behaves as purely resistive with power factor $\\cos\\phi = 1$.\n\nSelect the correct answer:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A",
+      "Both A and R are true, but R is NOT the correct explanation of A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $Z = \\sqrt{R^2 + (X_L - X_C)^2}$ when $X_L = X_C$.",
+    "explanation": "Because $Z = \\sqrt{R^2 + (X_L - X_C)^2}$, setting $X_L = X_C$ eliminates the reactive term, minimizing $Z$ to $R$ and making $\\cos\\phi = R/Z = 1$. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_phy_gravitation_544_15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026-27 NMC",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of gravitational quantities for Earth (radius $R_E$, surface acceleration $g = 9.8\\text{ m/s}^2$, escape speed $v_e = 11.2\\text{ km/s}$):\nRow | Quantity / Location | Claimed Value\n1 | Acceleration due to gravity at height $h = R_E$ | $g/4 = 2.45\\text{ m/s}^2$\n2 | Acceleration due to gravity at depth $d = R_E/2$ | $g/2 = 4.90\\text{ m/s}^2$\n3 | Escape speed from Earth's surface | $v_e = \\sqrt{2gR_E} \\approx 11.2\\text{ km/s}$\n4 | Orbital speed of a satellite very close to Earth's surface | $v_o = \\sqrt{2}\\,v_e$\n\nWhich row in the table states an incorrect relation?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Compare $v_o = \\sqrt{gR_E}$ with $v_e = \\sqrt{2gR_E}$.",
+    "explanation": "Row 4 is incorrect: for a low-Earth orbit, $v_o = \\sqrt{gR_E} = \\frac{v_e}{\\sqrt{2}} \\approx 7.9\\text{ km/s}$, not $\\sqrt{2}\\,v_e$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-math-lpp-460-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Linear Programming",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Maximize $Z = 5x + 3y$ subject to the constraints $3x + 5y \\le 15$, $5x + 2y \\le 10$, $x \\ge 0$, and $y \\ge 0$. What are the optimal point $(x, y)$ and the maximum value of $Z$?",
+    "options": [
+      "$\\left(\\frac{20}{19}, \\frac{45}{19}\\right)$ and $Z_{\\max} = \\frac{235}{19}$",
+      "$(2, 0)$ and $Z_{\\max} = 10$",
+      "$(0, 3)$ and $Z_{\\max} = 9$",
+      "$\\left(\\frac{15}{19}, \\frac{40}{19}\\right)$ and $Z_{\\max} = \\frac{195}{19}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the corner points of the bounded feasible region, including the intersection of $3x + 5y = 15$ and $5x + 2y = 10$, and evaluate $Z$ at each corner.",
+    "explanation": "The corner points of the bounded feasible region are $(0,0)$ ($Z=0$), $(2,0)$ ($Z=10$), $(0,3)$ ($Z=9$), and the intersection of $3x + 5y = 15$ and $5x + 2y = 10$, which solves to $x = \\frac{20}{19}, y = \\frac{45}{19}$. At this point, $Z = 5\\left(\\frac{20}{19}\\right) + 3\\left(\\frac{45}{19}\\right) = \\frac{235}{19} \\approx 12.37$, which is the maximum.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-mat-460-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Matrices",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Express the matrix $A = \\begin{pmatrix} 3 & 5 \\\\ 1 & -1 \\end{pmatrix}$ as the sum of a symmetric matrix $P = \\frac{1}{2}(A + A^T)$ and a skew-symmetric matrix $Q = \\frac{1}{2}(A - A^T)$. What are $P$ and $Q$?",
+    "options": [
+      "$P = \\begin{pmatrix} 3 & 3 \\\\ 3 & -1 \\end{pmatrix}$ and $Q = \\begin{pmatrix} 0 & 2 \\\\ -2 & 0 \\end{pmatrix}$",
+      "$P = \\begin{pmatrix} 3 & 2 \\\\ 2 & -1 \\end{pmatrix}$ and $Q = \\begin{pmatrix} 0 & 3 \\\\ -3 & 0 \\end{pmatrix}$",
+      "$P = \\begin{pmatrix} 3 & 3 \\\\ 3 & -1 \\end{pmatrix}$ and $Q = \\begin{pmatrix} 0 & -2 \\\\ 2 & 0 \\end{pmatrix}$",
+      "$P = \\begin{pmatrix} 6 & 6 \\\\ 6 & -2 \\end{pmatrix}$ and $Q = \\begin{pmatrix} 0 & 4 \\\\ -4 & 0 \\end{pmatrix}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $A^T = \\begin{pmatrix} 3 & 1 \\\\ 5 & -1 \\end{pmatrix}$, then take half of $(A + A^T)$ and $(A - A^T)$.",
+    "explanation": "With $A^T = \\begin{pmatrix} 3 & 1 \\\\ 5 & -1 \\end{pmatrix}$, we get $P = \\frac{1}{2}(A + A^T) = \\begin{pmatrix} 3 & 3 \\\\ 3 & -1 \\end{pmatrix}$ (symmetric) and $Q = \\frac{1}{2}(A - A^T) = \\begin{pmatrix} 0 & 2 \\\\ -2 & 0 \\end{pmatrix}$ (skew-symmetric), satisfying $P + Q = A$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-prob-460-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\nStatement I: If a fair coin is tossed $4$ times independently, the probability of obtaining at least $3$ heads is $\\frac{5}{16}$.\nStatement II: For $n = 4$ independent Bernoulli trials with $p = \\frac{1}{2}$, $P(X \\ge 3) = \\binom{4}{3}\\left(\\frac{1}{2}\\right)^4 + \\binom{4}{4}\\left(\\frac{1}{2}\\right)^4 = \\frac{4 + 1}{16} = \\frac{5}{16}$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum the binomial probabilities for exactly $3$ heads and exactly $4$ heads.",
+    "explanation": "Out of $2^4 = 16$ equally likely outcomes, obtaining at least $3$ heads corresponds to $3$ heads ($\\binom{4}{3} = 4$ ways) or $4$ heads ($\\binom{4}{4} = 1$ way), giving probability $\\frac{5}{16}$. Both statements are true.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-rf-460-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Match each relation defined on the set $A = \\{1, 2, 3\\}$ in List I with its exact classification in List II:\nList I:\n(A) $R_1 = \\{(1,1), (2,2), (3,3), (1,2), (2,1)\\}$\n(B) $R_2 = \\{(1,1), (2,2), (3,3), (1,2), (2,3), (1,3)\\}$\n(C) $R_3 = \\{(1,2), (2,1)\\}$\n(D) $R_4 = \\{(1,1), (2,2), (3,3)\\}$\n\nList II:\n(I) Reflexive and transitive, but not symmetric\n(II) Equivalence relation (reflexive, symmetric, and transitive)\n(III) Symmetric, but neither reflexive nor transitive\n(IV) Identity relation (smallest equivalence relation on $A$)",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+      "(A)-(I), (B)-(II), (C)-(III), (D)-(IV)",
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Test each relation systematically for reflexivity, symmetry, and transitivity on $\\{1, 2, 3\\}$.",
+    "explanation": "$R_1$ is reflexive, symmetric, and transitive, making it an equivalence relation (II); $R_2$ is reflexive and transitive but lacks $(2,1)$ so is not symmetric (I); $R_3$ is symmetric but lacks $(1,1)$ so is neither reflexive nor transitive (III); and $R_4$ is the identity relation on $A$ (IV).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-3dg-460-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 85,
+    "question": "Case Study: Two drone flight corridors in 3D space are modelled by the skew lines $\\vec{r}_1 = (\\hat{i} + 2\\hat{j} + \\hat{k}) + \\lambda(\\hat{i} - \\hat{j} + \\hat{k})$ and $\\vec{r}_2 = (2\\hat{i} - \\hat{j} - \\hat{k}) + \\mu(2\\hat{i} + \\hat{j} + 2\\hat{k})$. What is the shortest distance between these two lines?",
+    "options": [
+      "$\\frac{3\\sqrt{2}}{2}$ units",
+      "$3\\sqrt{2}$ units",
+      "$\\frac{9}{2}$ units",
+      "$\\sqrt{2}$ units"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the skew-lines shortest distance formula $d = \\frac{|(\\vec{a}_2 - \\vec{a}_1) \\cdot (\\vec{b}_1 \\times \\vec{b}_2)|}{|\\vec{b}_1 \\times \\vec{b}_2|}$.",
+    "explanation": "Here $\\vec{a}_2 - \\vec{a}_1 = \\hat{i} - 3\\hat{j} - 2\\hat{k}$ and $\\vec{b}_1 \\times \\vec{b}_2 = (\\hat{i} - \\hat{j} + \\hat{k}) \\times (2\\hat{i} + \\hat{j} + 2\\hat{k}) = -3\\hat{i} + 3\\hat{k}$, which has magnitude $3\\sqrt{2}$. Taking the dot product gives $|1(-3) + 0 + (-2)(3)| = 9$, so $d = \\frac{9}{3\\sqrt{2}} = \\frac{3\\sqrt{2}}{2}$ units.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-va-460-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Two adjacent sides of a parallelogram are represented by the vectors $\\vec{a} = 3\\hat{i} + \\hat{j} + 4\\hat{k}$ and $\\vec{b} = \\hat{i} - \\hat{j} + \\hat{k}$. What is the area of the parallelogram?",
+    "options": [
+      "$\\sqrt{42}$ sq. units",
+      "$\\frac{\\sqrt{42}}{2}$ sq. units",
+      "$\\sqrt{38}$ sq. units",
+      "$\\sqrt{26}$ sq. units"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the cross product $\\vec{a} \\times \\vec{b}$ and take its magnitude $|\\vec{a} \\times \\vec{b}|$.",
+    "explanation": "The cross product is $\\vec{a} \\times \\vec{b} = (1 + 4)\\hat{i} - (3 - 4)\\hat{j} + (-3 - 1)\\hat{k} = 5\\hat{i} + \\hat{j} - 4\\hat{k}$. The area of the parallelogram is $|\\vec{a} \\times \\vec{b}| = \\sqrt{5^2 + 1^2 + (-4)^2} = \\sqrt{25 + 1 + 16} = \\sqrt{42}$ sq. units.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ac-460-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Alternating Current",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "An ideal step-down transformer has $2000$ turns in its primary coil and $100$ turns in its secondary coil. The primary is connected to a $220\\text{ V}$ AC mains supply, and the secondary feeds a purely resistive $22\\,\\Omega$ load. Assuming $100\\%$ efficiency, what are the secondary voltage $V_s$ and the primary current $I_p$?",
+    "options": [
+      "$11\\text{ V}$ and $25\\text{ mA}$",
+      "$11\\text{ V}$ and $500\\text{ mA}$",
+      "$22\\text{ V}$ and $50\\text{ mA}$",
+      "$11\\text{ V}$ and $100\\text{ mA}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $V_s = V_p \\frac{N_s}{N_p}$, then $I_s = \\frac{V_s}{R_L}$, and finally $I_p = I_s \\frac{N_s}{N_p}$.",
+    "explanation": "The secondary voltage is $V_s = 220 \\times \\frac{100}{2000} = 11\\text{ V}$, giving secondary current $I_s = \\frac{11}{22} = 0.5\\text{ A}$. For an ideal transformer ($V_p I_p = V_s I_s$), $I_p = 0.5 \\times \\frac{100}{2000} = 0.025\\text{ A} = 25\\text{ mA}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ato-460-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case Study: In Bohr's model of the hydrogen atom, the energy of the $n\\text{th}$ orbit is $E_n = -\\frac{13.6}{n^2}\\text{ eV}$. A hydrogen atom initially in its ground state ($n = 1$) absorbs a photon of energy $12.75\\text{ eV}$. To which excited state $n$ does the electron transition, and how many distinct spectral lines can be emitted as it returns to the ground state?",
+    "options": [
+      "$n = 4$ and $6$ spectral lines",
+      "$n = 3$ and $3$ spectral lines",
+      "$n = 4$ and $4$ spectral lines",
+      "$n = 5$ and $10$ spectral lines"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $E_n = -13.6 + 12.75$ to find $n$, then use $\\frac{n(n-1)}{2}$ for the number of spectral lines.",
+    "explanation": "After absorbing $12.75\\text{ eV}$, the electron's energy is $-13.6 + 12.75 = -0.85\\text{ eV} = -\\frac{13.6}{n^2}$, giving $n^2 = 16 \\implies n = 4$. Returning to $n = 1$ can emit $\\frac{4(4-1)}{2} = 6$ distinct spectral lines.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ce-460-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match the electrical quantities and circuit laws in List I with their expressions or underlying conservation principles in List II:\nList I:\n(A) Drift speed ($v_d$)\n(B) Microscopic Ohm's law ($\\vec{J}$)\n(C) Kirchhoff's Junction Rule\n(D) Kirchhoff's Loop Rule\n\nList II:\n(I) $\\sigma \\vec{E}$\n(II) Conservation of electric charge ($\\sum I = 0$)\n(III) $\\frac{eE\\tau}{m}$\n(IV) Conservation of energy ($\\sum \\Delta V = 0$)",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(I), (B)-(III), (C)-(II), (D)-(IV)",
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Match drift speed in terms of relaxation time $\\tau$ and the two Kirchhoff rules with charge and energy conservation.",
+    "explanation": "Drift speed magnitude is $v_d = \\frac{eE\\tau}{m}$ (III); current density is $\\vec{J} = \\sigma\\vec{E}$ (I); Kirchhoff's Junction Rule expresses charge conservation (II); and the Loop Rule expresses energy conservation (IV).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-dnrm-460-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "An electron (mass $m_e$, charge magnitude $e$) and a proton (mass $m_p$, charge magnitude $e$) are accelerated from rest through the same potential difference $V$. What is the ratio of their de Broglie wavelengths $\\frac{\\lambda_e}{\\lambda_p}$?",
+    "options": [
+      "$\\sqrt{\\frac{m_p}{m_e}}$",
+      "$\\sqrt{\\frac{m_e}{m_p}}$",
+      "$\\frac{m_p}{m_e}$",
+      "$1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lambda = \\frac{h}{\\sqrt{2mqV}}$ for a particle accelerated through potential difference $V$.",
+    "explanation": "Since $\\lambda = \\frac{h}{\\sqrt{2meV}}$ and both particles share the same charge magnitude $e$ and accelerating potential $V$, $\\lambda \\propto \\frac{1}{\\sqrt{m}}$, yielding $\\frac{\\lambda_e}{\\lambda_p} = \\sqrt{\\frac{m_p}{m_e}}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-ecf-460-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "An electric dipole consists of charges $\\pm 2.0\\,\\mu\\text{C}$ separated by $2.0\\text{ cm}$ and is placed in a uniform electric field $E = 1.0 \\times 10^5\\text{ N C}^{-1}$ with its dipole moment oriented at $30^\\circ$ to the field. What is the magnitude of the torque acting on the dipole?",
+    "options": [
+      "$2.0 \\times 10^{-3}\\text{ N}\\cdot\\text{m}$",
+      "$4.0 \\times 10^{-3}\\text{ N}\\cdot\\text{m}$",
+      "$2.0\\sqrt{3} \\times 10^{-3}\\text{ N}\\cdot\\text{m}$",
+      "$1.0 \\times 10^{-3}\\text{ N}\\cdot\\text{m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute dipole moment $p = q(2a)$ in $\\text{C}\\cdot\\text{m}$ and apply $\\tau = pE\\sin\\theta$.",
+    "explanation": "The dipole moment is $p = (2.0 \\times 10^{-6}\\text{ C})(2.0 \\times 10^{-2}\\text{ m}) = 4.0 \\times 10^{-8}\\text{ C}\\cdot\\text{m}$. The torque magnitude is $\\tau = pE\\sin 30^\\circ = (4.0 \\times 10^{-8})(1.0 \\times 10^5)(0.5) = 2.0 \\times 10^{-3}\\text{ N}\\cdot\\text{m}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emi-460-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "A metallic rod of length $L = 1.0\\text{ m}$ rotates at a constant angular velocity $\\omega = 20\\text{ rad s}^{-1}$ about one end in a plane perpendicular to a uniform magnetic field $B = 0.5\\text{ T}$. What is the motional EMF induced between the pivoted end and the free tip of the rod?",
+    "options": [
+      "$5.0\\text{ V}$",
+      "$10.0\\text{ V}$",
+      "$2.5\\text{ V}$",
+      "$20.0\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the rotational motional EMF formula $\\varepsilon = \\frac{1}{2}B\\omega L^2$.",
+    "explanation": "Integrating $d\\varepsilon = B(\\omega r)\\,dr$ from $r = 0$ to $r = L$ gives $\\varepsilon = \\frac{1}{2}B\\omega L^2 = \\frac{1}{2}(0.5)(20)(1.0)^2 = 5.0\\text{ V}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-emw-460-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A plane electromagnetic wave in vacuum has an electric field described by $E_y = 60 \\sin(0.5 \\times 10^3 x + 1.5 \\times 10^{11} t)\\text{ V m}^{-1}$. Taking $c = 3 \\times 10^8\\text{ m s}^{-1}$, what are the direction of propagation of the wave and the amplitude $B_0$ of its magnetic field?",
+    "options": [
+      "Along $-x$-direction and $B_0 = 2.0 \\times 10^{-7}\\text{ T}$",
+      "Along $+x$-direction and $B_0 = 2.0 \\times 10^{-7}\\text{ T}$",
+      "Along $-x$-direction and $B_0 = 1.8 \\times 10^{10}\\text{ T}$",
+      "Along $+z$-direction and $B_0 = 2.0 \\times 10^{-8}\\text{ T}$"
+    ],
+    "correctIndex": 0,
+    "hint": "A phase of the form $(kx + \\omega t)$ indicates propagation along $-x$, and $B_0 = \\frac{E_0}{c}$.",
+    "explanation": "Since the phase $(kx + \\omega t)$ has a plus sign between $kx$ and $\\omega t$, the wave propagates along the $-x$-direction. The magnetic field amplitude is $B_0 = \\frac{E_0}{c} = \\frac{60}{3 \\times 10^8} = 2.0 \\times 10^{-7}\\text{ T}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-epc-460-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements:\nStatement I: The electrostatic work done in moving a test charge $q_0$ between any two points on an equipotential surface is zero.\nStatement II: Every point on an equipotential surface has the same electric potential ($\\Delta V = 0$), and the electric field is everywhere perpendicular to the equipotential surface.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $W = q_0 \\Delta V$ and the relation between $\\vec{E}$ and equipotential surfaces.",
+    "explanation": "On an equipotential surface, $\\Delta V = 0$, so $W = q_0\\Delta V = 0$. Moreover, if $\\vec{E}$ had a tangential component along the surface, moving a charge along it would require non-zero work; thus $\\vec{E}$ is perpendicular to the surface. Both statements are true.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-phy-mm-460-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding diamagnetic materials:\nStatement I: Diamagnetic substances are weakly repelled by a magnet and tend to move from stronger to weaker regions of a non-uniform magnetic field.\nStatement II: Diamagnetic materials have a small negative magnetic susceptibility ($\\chi < 0$) and relative permeability $0 \\le \\mu_r < 1$ that is independent of temperature.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the sign of $\\chi$ and temperature independence for diamagnetism versus paramagnetism.",
+    "explanation": "Diamagnetic substances (e.g., bismuth, copper, water) develop a weak induced magnetization opposite to the applied field ($\\chi < 0$, $0 \\le \\mu_r < 1$, independent of temperature) and therefore move from stronger to weaker field regions. Both statements are true.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]

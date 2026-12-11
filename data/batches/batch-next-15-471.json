@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-phy-lom-471-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A car of mass $1000\\text{ kg}$ negotiates a circular turn of radius $R = 30\\text{ m}$ banked at an angle $\\theta = 37^\\circ$ ($\\tan 37^\\circ = \\frac{3}{4}$, $\\cos 37^\\circ = \\frac{4}{5}$). Taking $g = 10\\text{ m s}^{-2}$, what are the optimum speed $v_{\\text{opt}}$ requiring zero friction and the normal reaction $N$ exerted by the road at that speed?",
+    "options": [
+      "$v_{\\text{opt}} = 15\\text{ m s}^{-1}$ and $N = 12500\\text{ N}$",
+      "$v_{\\text{opt}} = 15\\text{ m s}^{-1}$ and $N = 10000\\text{ N}$",
+      "$v_{\\text{opt}} = 20\\text{ m s}^{-1}$ and $N = 12500\\text{ N}$",
+      "$v_{\\text{opt}} = 15\\text{ m s}^{-1}$ and $N = 8000\\text{ N}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $v_{\\text{opt}} = \\sqrt{Rg\\tan\\theta}$ and vertical equilibrium $N\\cos\\theta = mg$.",
+    "explanation": "At optimum banking speed without friction, $v_{\\text{opt}} = \\sqrt{Rg\\tan\\theta} = \\sqrt{30 \\times 10 \\times \\frac{3}{4}} = \\sqrt{225} = 15\\text{ m s}^{-1}$. Vertical equilibrium requires $N\\cos 37^\\circ = mg \\implies N = \\frac{1000 \\times 10}{4/5} = 12500\\text{ N}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mecm-471-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects of Current & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In a moving-coil galvanometer, a rectangular coil of $100$ turns and area $2.0 \\times 10^{-3}\\text{ m}^2$ is suspended in a radial magnetic field of $0.25\\text{ T}$. If a steady current of $2.0\\text{ mA}$ produces an equilibrium deflection of $0.10\\text{ rad}$, what are the magnetic deflecting torque $\\tau$ and the torsional constant $k$ of the suspension fibre?",
+    "options": [
+      "$\\tau = 1.0 \\times 10^{-4}\\text{ N}\\cdot\\text{m}$ and $k = 1.0 \\times 10^{-3}\\text{ N}\\cdot\\text{m rad}^{-1}$",
+      "$\\tau = 1.0 \\times 10^{-4}\\text{ N}\\cdot\\text{m}$ and $k = 1.0 \\times 10^{-5}\\text{ N}\\cdot\\text{m rad}^{-1}$",
+      "$\\tau = 5.0 \\times 10^{-5}\\text{ N}\\cdot\\text{m}$ and $k = 5.0 \\times 10^{-4}\\text{ N}\\cdot\\text{m rad}^{-1}$",
+      "$\\tau = 2.0 \\times 10^{-4}\\text{ N}\\cdot\\text{m}$ and $k = 2.0 \\times 10^{-3}\\text{ N}\\cdot\\text{m rad}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In a radial field, $\\tau = NIAB$ and at equilibrium $\\tau = k\\theta$.",
+    "explanation": "The magnetic deflecting torque is $\\tau = NIAB = 100 \\times (2.0 \\times 10^{-3}) \\times (2.0 \\times 10^{-3}) \\times 0.25 = 1.0 \\times 10^{-4}\\text{ N}\\cdot\\text{m}$. Equating $\\tau = k\\theta$ gives $k = \\frac{1.0 \\times 10^{-4}}{0.10} = 1.0 \\times 10^{-3}\\text{ N}\\cdot\\text{m rad}^{-1}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-mspr-471-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Motion of System of Particles & Rigid Body",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Four point masses of $2.0\\text{ kg}$ each are fixed at the four corners of a rigid, massless square frame of side length $2.0\\text{ m}$. What is the moment of inertia of the system about an axis passing through the centre of the square and perpendicular to its plane?",
+    "options": [
+      "$16\\text{ kg}\\cdot\\text{m}^2$",
+      "$8\\text{ kg}\\cdot\\text{m}^2$",
+      "$32\\text{ kg}\\cdot\\text{m}^2$",
+      "$4\\text{ kg}\\cdot\\text{m}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the distance $r = \\frac{L}{\\sqrt{2}}$ of each corner from the centre and sum $4mr^2$.",
+    "explanation": "Each corner lies at distance $r = \\frac{2.0}{\\sqrt{2}} = \\sqrt{2}\\text{ m}$ from the centre, so $r^2 = 2.0\\text{ m}^2$. Summing over all four masses gives $I = 4mr^2 = 4(2.0)(2.0) = 16\\text{ kg}\\cdot\\text{m}^2$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-ow-471-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations and Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "An organ pipe open at both ends has length $L = 0.85\\text{ m}$, and the speed of sound in air is $340\\text{ m s}^{-1}$. What is its fundamental frequency, and what would the fundamental frequency become if one end of the pipe is closed?",
+    "options": [
+      "$200\\text{ Hz}$ (open) and $100\\text{ Hz}$ (closed)",
+      "$200\\text{ Hz}$ (open) and $400\\text{ Hz}$ (closed)",
+      "$100\\text{ Hz}$ (open) and $50\\text{ Hz}$ (closed)",
+      "$400\\text{ Hz}$ (open) and $200\\text{ Hz}$ (closed)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $f_{\\text{open}} = \\frac{v}{2L}$ and $f_{\\text{closed}} = \\frac{v}{4L}$.",
+    "explanation": "For an open-open pipe, $f_{\\text{open}} = \\frac{340}{2(0.85)} = \\frac{340}{1.70} = 200\\text{ Hz}$. Closing one end halves the fundamental frequency to $f_{\\text{closed}} = \\frac{v}{4L} = 100\\text{ Hz}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-pbm-471-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Bulk Matter",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Case Study: Water ($\\rho = 1000\\text{ kg m}^{-3}$) flows steadily through a horizontal pipe. At a wider section of cross-sectional area $20\\text{ cm}^2$, the flow speed is $2.0\\text{ m s}^{-1}$ and the gauge pressure is $1.5 \\times 10^4\\text{ Pa}$. At a narrower constriction, the cross-sectional area reduces to $10\\text{ cm}^2$. What are the flow speed and gauge pressure at the constriction?",
+    "options": [
+      "$4.0\\text{ m s}^{-1}$ and $9.0 \\times 10^3\\text{ Pa}$",
+      "$4.0\\text{ m s}^{-1}$ and $2.1 \\times 10^4\\text{ Pa}$",
+      "$1.0\\text{ m s}^{-1}$ and $1.65 \\times 10^4\\text{ Pa}$",
+      "$4.0\\text{ m s}^{-1}$ and $3.0 \\times 10^3\\text{ Pa}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $A_1 v_1 = A_2 v_2$ for speed, then Bernoulli's equation $P_1 + \\frac{1}{2}\\rho v_1^2 = P_2 + \\frac{1}{2}\\rho v_2^2$.",
+    "explanation": "By continuity, $v_2 = \\frac{A_1}{A_2} v_1 = \\frac{20}{10}(2.0) = 4.0\\text{ m s}^{-1}$. Applying Bernoulli's equation for horizontal flow gives $P_2 = P_1 - \\frac{1}{2}\\rho(v_2^2 - v_1^2) = 15000 - \\frac{1}{2}(1000)(16 - 4) = 15000 - 6000 = 9.0 \\times 10^3\\text{ Pa}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-tkt-471-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Thermodynamics & Kinetic Theory",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): For an ideal gas, the molar specific heat capacity at constant pressure ($C_P$) is always greater than the molar specific heat capacity at constant volume ($C_V$).\nReason (R): When heat is supplied at constant pressure, part of the energy increases the gas's internal energy ($nC_V\\Delta T$) while the rest performs external expansion work ($P\\Delta V = nR\\Delta T$), giving $C_P - C_V = R$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the physical meaning of Mayer's relation $C_P - C_V = R$.",
+    "explanation": "At constant volume, all supplied heat raises internal energy ($W = 0$). At constant pressure, extra heat is needed to do expansion work $P\\Delta V = nR\\Delta T$, so $C_P = C_V + R > C_V$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-um-471-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Units & Measurements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "In the van der Waals equation of state for $1\\text{ mol}$ of a real gas, $\\left(P + \\frac{a}{V^2}\\right)(V - b) = RT$, where $P$ is pressure and $V$ is molar volume, what are the dimensional formulas of the constants $a$ and $b$, respectively?",
+    "options": [
+      "$[\\text{M}^1\\text{L}^5\\text{T}^{-2}]$ and $[\\text{M}^0\\text{L}^3\\text{T}^0]$",
+      "$[\\text{M}^1\\text{L}^2\\text{T}^{-2}]$ and $[\\text{M}^0\\text{L}^3\\text{T}^0]$",
+      "$[\\text{M}^1\\text{L}^5\\text{T}^{-2}]$ and $[\\text{M}^1\\text{L}^3\\text{T}^0]$",
+      "$[\\text{M}^1\\text{L}^{-1}\\text{T}^{-2}]$ and $[\\text{M}^0\\text{L}^2\\text{T}^0]$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the principle of dimensional homogeneity: $[a/V^2] = [P]$ and $[b] = [V]$.",
+    "explanation": "By dimensional homogeneity, $[b] = [V] = [\\text{M}^0\\text{L}^3\\text{T}^0]$, and $[a] = [P][V^2] = [\\text{M}^1\\text{L}^{-1}\\text{T}^{-2}][\\text{L}^6] = [\\text{M}^1\\text{L}^5\\text{T}^{-2}]$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-phy-wep-471-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Assertion (A): In a head-on perfectly elastic collision between two identical spheres where the target sphere is initially at rest, the two spheres completely exchange their velocities.\nReason (R): Conservation of both linear momentum and kinetic energy in a 1D elastic collision of equal masses ($m_1 = m_2$) yields final velocities $v_1' = u_2 = 0$ and $v_2' = u_1$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $m_1 = m_2$ and $u_2 = 0$ into the 1D elastic collision velocity equations.",
+    "explanation": "Solving momentum and kinetic energy conservation simultaneously for equal masses ($m_1 = m_2$) gives $v_1' = u_2$ and $v_2' = u_1$, so the colliding sphere stops and the target moves off with velocity $u_1$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-apdi-471-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Active-Passive & Direct-Indirect Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each sentence in List I with its grammatically accurate passive or indirect transformation in List II:\nList I:\n(A) \"Open the main gate.\" (Passive)\n(B) \"Who wrote this report?\" (Passive)\n(C) \"He said, 'I am reading a novel.'\" (Indirect)\n(D) \"She said to me, 'Did you finish the task?'\" (Indirect)\n\nList II:\n(I) \"By whom was this report written?\"\n(II) \"Let the main gate be opened.\"\n(III) \"She asked me if I had finished the task.\"\n(IV) \"He said that he was reading a novel.\"",
+    "options": [
+      "(A)-(II), (B)-(I), (C)-(IV), (D)-(III)",
+      "(A)-(I), (B)-(II), (C)-(IV), (D)-(III)",
+      "(A)-(II), (B)-(I), (C)-(III), (D)-(IV)",
+      "(A)-(II), (B)-(IV), (C)-(I), (D)-(III)"
+    ],
+    "correctIndex": 0,
+    "hint": "Check imperative passive (`Let + object + be + V3`), `Who` $\\to$ `By whom`, and simple past question $\\to$ past perfect in indirect speech.",
+    "explanation": "Imperative \"Open the main gate\" becomes \"Let the main gate be opened\" (II); \"Who wrote...\" becomes \"By whom was... written?\" (I); present continuous shifts to past continuous (IV); and simple past interrogative shifts to `if + subject + had + V3` (III).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-essi-471-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Case Context: Identify the segment containing a grammatical error in the following sentence:\n\"Scarcely had the train left the station (A) / than the passengers realized (B) / that they had boarded the wrong coach. (C) / No error (D)\"",
+    "options": [
+      "Segment (B) — replace `than` with `when`",
+      "Segment (A) — replace `had the train left` with `the train had left`",
+      "Segment (C) — replace `had boarded` with `boarded`",
+      "No error (D)"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the correlative conjunction paired with `Scarcely` / `Hardly`.",
+    "explanation": "The correlative pair is `Scarcely ... when` (or `Hardly ... when`), whereas `than` pairs with `No sooner ... than`. Also, inversion (`had the train left`) in (A) is grammatically correct after negative adverbs.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-eng-iowc-471-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Match the idioms and one-word substitutions in List I with their meanings in List II:\nList I:\n(A) To spill the beans\n(B) A bolt from the blue\n(C) Panacea\n(D) Altruist\n\nList II:\n(I) A sudden, completely unexpected shock or event\n(II) A person who unselfishly works for the welfare of others\n(III) To reveal a secret accidentally or prematurely\n(IV) A universal remedy for all diseases or difficulties",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the standard SSC-CGL idioms and vocabulary roots (*pan-* = all, *alter* = other).",
+    "explanation": "\"To spill the beans\" means to divulge a secret (III); \"a bolt from the blue\" means an unexpected shock (I); \"panacea\" is a cure-all (IV); and an \"altruist\" is a selfless philanthropist (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-gs-471-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Case Study: Patient 1 develops an enlarged thyroid gland (goitre) due to a dietary deficiency of a mineral essential for thyroxine synthesis, while Patient 2 suffers from bleeding gums and slow wound healing (scurvy) due to a vitamin deficiency. Identify the deficient mineral and vitamin, respectively.",
+    "options": [
+      "Iodine and Vitamin C (ascorbic acid)",
+      "Iron and Vitamin D (calciferol)",
+      "Calcium and Vitamin A (retinol)",
+      "Iodine and Vitamin B12 (cyanocobalamin)"
+    ],
+    "correctIndex": 0,
+    "hint": "Associate thyroid hormone ($\text{T}_4$) synthesis with a halogen micronutrient and scurvy with citrus-rich ascorbic acid.",
+    "explanation": "Iodine is required by the thyroid gland to synthesize thyroxine, and its deficiency causes goitre. Deficiency of Vitamin C (ascorbic acid) impairs collagen synthesis, causing scurvy (bleeding gums).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ge-471-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): The Western Ghats receive heavy orographic rainfall on their western (windward) slopes during the Southwest Monsoon, whereas the interior Deccan Plateau to their east lies in a rain-shadow zone.\nReason (R): Moisture-laden Arabian Sea winds are forced to ascend the steep western escarpment, cool adiabatically to condense and precipitate, and then descend as warmer, drier air on the leeward eastern side.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the mechanism of orographic (relief) rainfall and the leeward rain-shadow effect.",
+    "explanation": "Warm, humid Southwest Monsoon winds from the Arabian Sea hit the Western Ghats, rise and cool to drop heavy rain on the windward coast, and descend on the eastern leeward side with little moisture left, creating a rain shadow over the Deccan. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-hc-471-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Match the historical monuments and literary works in List I with their patrons or authors in List II:\nList I:\n(A) Brihadisvara Temple (Thanjavur)\n(B) *Arthashastra*\n(C) Original brick core of Sanchi Stupa\n(D) *Ain-i-Akbari*\n\nList II:\n(I) Kautilya (Chanakya)\n(II) Abul Fazl\n(III) Rajaraja Chola I\n(IV) Emperor Ashoka",
+    "options": [
+      "(A)-(III), (B)-(I), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)",
+      "(A)-(III), (B)-(I), (C)-(II), (D)-(IV)"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect Chola architecture (Thanjavur), Mauryan statecraft/stupas, and Mughal court chronicles.",
+    "explanation": "The Brihadisvara Temple at Thanjavur was built by Rajaraja Chola I (III); *Arthashastra* was authored by Kautilya (I); Sanchi Stupa's original core was commissioned by Ashoka (IV); and *Ain-i-Akbari* was written by Abul Fazl (II).",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-ga-ie-471-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Case Study: To curb persistent demand-pull inflation, the Reserve Bank of India (RBI) sells government securities in the open market (Open Market Operations) and hikes the Repo Rate. What is the intended effect of these two contractionary monetary policy steps?",
+    "options": [
+      "Absorb excess bank liquidity, raise commercial lending rates, and reduce aggregate money supply and credit growth",
+      "Inject fresh liquidity into commercial banks and encourage cheaper consumer loans",
+      "Directly increase government fiscal deficit while lowering bank deposit rates",
+      "Depreciate the domestic currency by expanding foreign exchange reserves"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about what happens to bank cash reserves when RBI sells bonds and charges higher interest on short-term loans.",
+    "explanation": "Selling government securities drains cash liquidity from the banking system, and raising the Repo Rate makes borrowing from the RBI costlier for commercial banks, leading to higher lending rates and tighter credit to cool inflation.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  }
+]

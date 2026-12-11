@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem-math-cnqe-467-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "If a complex number $z$ satisfies $|z - 3 + 4i| = 5$, what are the minimum and maximum possible values of $|z|$, respectively?",
+    "options": [
+      "$0$ and $10$",
+      "$5$ and $10$",
+      "$1$ and $9$",
+      "$0$ and $5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the triangle inequality $\\big||z_0| - r\\big| \\le |z| \\le |z_0| + r$ for a circle $|z - z_0| = r$.",
+    "explanation": "The equation $|z - (3 - 4i)| = 5$ represents a circle centred at $z_0 = 3 - 4i$ with radius $r = 5$. Since $|z_0| = \\sqrt{3^2 + (-4)^2} = 5$, the minimum value of $|z|$ is $\\big||z_0| - r\\big| = |5 - 5| = 0$ and the maximum value is $|z_0| + r = 5 + 5 = 10$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-cg-467-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Case Study: A parabolic reflector is modelled by $y^2 = 12x$ with focus at $(3, 0)$. A focal chord $PQ$ of this parabola has one endpoint at $P(12, 12)$. What are the coordinates of the other endpoint $Q$ and the total length of the focal chord $PQ$?",
+    "options": [
+      "$Q\\left(\\frac{3}{4}, -3\\right)$ and $PQ = \\frac{75}{4}$",
+      "$Q\\left(\\frac{3}{4}, -3\\right)$ and $PQ = \\frac{25}{4}$",
+      "$Q(3, -6)$ and $PQ = 15$",
+      "$Q\\left(\\frac{4}{3}, -4\\right)$ and $PQ = \\frac{64}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Using parametric form $(3t^2, 6t)$, $P(12, 12)$ corresponds to $t_1 = 2$, and for a focal chord $t_1 t_2 = -1$.",
+    "explanation": "For $y^2 = 12x$, $a = 3$ and a general point is $(3t^2, 6t)$. At $P(12, 12)$, $t_1 = 2$, so the other end of the focal chord has parameter $t_2 = -\\frac{1}{t_1} = -\\frac{1}{2}$, giving $Q = \\left(3\\left(\\frac{1}{4}\\right), 6\\left(-\\frac{1}{2}\\right)\\right) = \\left(\\frac{3}{4}, -3\\right)$. The focal chord length is $a\\left(t_1 + \\frac{1}{t_1}\\right)^2 = 3\\left(2 + \\frac{1}{2}\\right)^2 = \\frac{75}{4}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-di-467-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "What is the exact value of the definite integral $I = \\int_{0}^{\\pi} \\frac{x \\sin x}{1 + \\cos^2 x} \\, dx$?",
+    "options": [
+      "$\\frac{\\pi^2}{4}$",
+      "$\\frac{\\pi^2}{2}$",
+      "$\\frac{\\pi^2}{8}$",
+      "$\\pi^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply King's property $x \\to \\pi - x$, add the two expressions for $I$, and substitute $u = \\cos x$.",
+    "explanation": "Using $\\int_0^\\pi f(x)\\,dx = \\int_0^\\pi f(\\pi - x)\\,dx$, we get $2I = \\pi \\int_0^\\pi \\frac{\\sin x}{1 + \\cos^2 x}\\,dx$. Substituting $u = \\cos x$ ($du = -\\sin x\\,dx$) transforms this to $2I = \\pi \\int_{-1}^{1} \\frac{du}{1 + u^2} = \\pi [\\tan^{-1} u]_{-1}^{1} = \\frac{\\pi^2}{2}$, so $I = \\frac{\\pi^2}{4}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-de-467-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "If $y = y(x)$ satisfies the linear differential equation $\\frac{dy}{dx} + y \\tan x = \\sec x$ for $x \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ with initial condition $y(0) = 2$, what is the value of $y\\left(\\frac{\\pi}{3}\\right)$?",
+    "options": [
+      "$1 + \\frac{\\sqrt{3}}{2}$",
+      "$1 - \\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1 + \\sqrt{3}}{2}$",
+      "$2 + \\frac{\\sqrt{3}}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the integrating factor $\\text{IF} = e^{\\int \\tan x\\,dx} = \\sec x$.",
+    "explanation": "The integrating factor is $\\sec x$, so $\\frac{d}{dx}(y\\sec x) = \\sec^2 x \\implies y\\sec x = \\tan x + C$. Using $y(0) = 2$ gives $C = 2$, so $y(x) = \\sin x + 2\\cos x$. Evaluating at $x = \\frac{\\pi}{3}$ gives $y\\left(\\frac{\\pi}{3}\\right) = \\frac{\\sqrt{3}}{2} + 2\\left(\\frac{1}{2}\\right) = 1 + \\frac{\\sqrt{3}}{2}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-ic-467-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: $\\int e^x \\left(\\frac{1}{x} - \\frac{1}{x^2}\\right) dx = \\frac{e^x}{x} + C$ ($x \\neq 0$).\nStatement II: For any differentiable function $f(x)$, $\\int e^x [f(x) + f'(x)]\\,dx = e^x f(x) + C$, and here $f(x) = \\frac{1}{x}$ has derivative $f'(x) = -\\frac{1}{x^2}$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate $\\frac{e^x}{x}$ using the product rule.",
+    "explanation": "Setting $f(x) = \\frac{1}{x}$ gives $f'(x) = -\\frac{1}{x^2}$, so the integral matches the standard form $\\int e^x [f(x) + f'(x)]\\,dx = e^x f(x) + C = \\frac{e^x}{x} + C$. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-lcd-467-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "What is the value of the limit $L = \\lim_{x \\to 0} (1 + \\sin 3x)^{\\cot 2x}$?",
+    "options": [
+      "$e^{3/2}$",
+      "$e^{2/3}$",
+      "$e^3$",
+      "$e^6$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite the $1^\\infty$ indeterminate form as $L = \\exp\\left(\\lim_{x \\to 0} \\sin 3x \\cdot \\cot 2x\\right)$.",
+    "explanation": "Since this is a $1^\\infty$ form, $\\ln L = \\lim_{x \\to 0} \\sin 3x \\cdot \\cot 2x = \\lim_{x \\to 0} \\frac{\\sin 3x}{3x} \\cdot \\frac{2x}{\\tan 2x} \\cdot \\frac{3}{2} = \\frac{3}{2}$. Hence $L = e^{3/2}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-md-467-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements:\nStatement I: The determinant of every $3 \\times 3$ skew-symmetric matrix is zero.\nStatement II: For any skew-symmetric matrix $A$ ($A^T = -A$) of order $n$, $\\det(A) = \\det(A^T) = \\det(-A) = (-1)^n \\det(A)$, which yields $2\\det(A) = 0 \\implies \\det(A) = 0$ whenever $n$ is odd.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\det(kA) = k^n \\det(A)$ for an $n \\times n$ matrix $A$.",
+    "explanation": "Since $A^T = -A$ and $\\det(A^T) = \\det(A)$, we have $\\det(A) = (-1)^n \\det(A)$. For odd $n$ (such as $n = 3$), $(-1)^n = -1$, forcing $\\det(A) = -\\det(A) \\implies \\det(A) = 0$. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-pnc-467-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "For a convex decagon ($10$-sided polygon), how many diagonals does it have, and how many triangles can be formed using its vertices such that no side of the triangle is a side of the decagon?",
+    "options": [
+      "$35$ diagonals and $50$ triangles",
+      "$35$ diagonals and $60$ triangles",
+      "$45$ diagonals and $50$ triangles",
+      "$35$ diagonals and $40$ triangles"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\binom{10}{2} - 10$ for diagonals, and subtract triangles sharing $1$ or $2$ polygon sides from $\\binom{10}{3}$.",
+    "explanation": "The number of diagonals is $\\binom{10}{2} - 10 = 45 - 10 = 35$. Out of $\\binom{10}{3} = 120$ total triangles, $10$ share two polygon sides (consecutive triples) and $10 \\times (10 - 4) = 60$ share exactly one polygon side. Thus $120 - 10 - 60 = 50$ triangles share no side with the decagon.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-qe-467-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Case Study: The roots $\\alpha$ and $\\beta$ of the quadratic equation $x^2 - 6x + k = 0$ satisfy $\\alpha^2 + \\beta^2 = 26$. What are the values of $k$ and $\\alpha^3 + \\beta^3$, respectively?",
+    "options": [
+      "$5$ and $126$",
+      "$5$ and $306$",
+      "$10$ and $36$",
+      "$5$ and $90$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\alpha + \\beta = 6$ and $\\alpha\\beta = k$ in $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$ and $\\alpha^3 + \\beta^3 = (\\alpha + \\beta)^3 - 3\\alpha\\beta(\\alpha + \\beta)$.",
+    "explanation": "From $\\alpha + \\beta = 6$ and $\\alpha^2 + \\beta^2 = 36 - 2k = 26$, we get $2k = 10 \\implies k = 5$. Then $\\alpha^3 + \\beta^3 = 6^3 - 3(5)(6) = 216 - 90 = 126$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-ss-467-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sequences & Series",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "A rubber ball is dropped from a height of $27\\text{ m}$ onto a flat floor. On each bounce, it rebounds to $\\frac{2}{3}$ of the height from which it fell. What is the total vertical distance travelled by the ball before coming to rest?",
+    "options": [
+      "$135\\text{ m}$",
+      "$81\\text{ m}$",
+      "$108\\text{ m}$",
+      "$162\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the initial drop $h = 27\\text{ m}$ once, and every subsequent rebound height twice (up and down): $D = h + 2\\sum_{k=1}^{\\infty} h r^k$.",
+    "explanation": "The total distance is $D = 27 + 2\\left[27\\left(\\frac{2}{3}\\right) + 27\\left(\\frac{2}{3}\\right)^2 + \\cdots\\right] = 27 + 2\\left(\\frac{18}{1 - 2/3}\\right) = 27 + 2(54) = 135\\text{ m}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-srf-467-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Sets, Relations & Functions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "Let $A = \\{1, 2, 3, 4\\}$ and $B = \\{a, b, c\\}$. How many total functions $f: A \\to B$ exist, and how many of them are onto (surjective) functions?",
+    "options": [
+      "$81$ total functions and $36$ onto functions",
+      "$64$ total functions and $24$ onto functions",
+      "$81$ total functions and $48$ onto functions",
+      "$81$ total functions and $27$ onto functions"
+    ],
+    "correctIndex": 0,
+    "hint": "Total functions $= |B|^{|A|}$; subtract functions missing at least one element of $B$ using inclusion-exclusion: $3^4 - \\binom{3}{1}2^4 + \\binom{3}{2}1^4$.",
+    "explanation": "Each of the $4$ elements of $A$ has $3$ choices in $B$, giving $3^4 = 81$ total functions. By inclusion-exclusion, the number of surjective (onto) functions is $3^4 - 3(2^4) + 3(1^4) = 81 - 48 + 3 = 36$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-sp-467-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Statistics & Probability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A diagnostic test for a rare condition correctly identifies $95\\%$ of infected individuals (sensitivity $= 0.95$) and produces a $5\\%$ false-positive rate in healthy individuals. If $2\\%$ of the population actually has the condition and a randomly chosen person tests positive, what is the probability that this person truly has the condition?",
+    "options": [
+      "$\\frac{19}{68}$",
+      "$\\frac{19}{20}$",
+      "$\\frac{19}{49}$",
+      "$\\frac{1}{50}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Bayes' theorem: $P(D \\mid +) = \\frac{P(D)P(+ \\mid D)}{P(D)P(+ \\mid D) + P(D')P(+ \\mid D')}$.",
+    "explanation": "With $P(D) = 0.02$, $P(D') = 0.98$, $P(+ \\mid D) = 0.95$, and $P(+ \\mid D') = 0.05$, Bayes' theorem gives $P(D \\mid +) = \\frac{0.02 \\times 0.95}{0.02 \\times 0.95 + 0.98 \\times 0.05} = \\frac{0.019}{0.019 + 0.049} = \\frac{19}{68}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-3dg-467-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Three Dimensional Geometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What is the acute angle between the two straight lines $\\frac{x - 1}{1} = \\frac{y + 2}{1} = \\frac{z - 3}{0}$ and $\\frac{x + 1}{1} = \\frac{y - 4}{0} = \\frac{z + 2}{1}$?",
+    "options": [
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\cos\\theta = \\frac{|\\vec{b}_1 \\cdot \\vec{b}_2|}{|\\vec{b}_1||\\vec{b}_2|}$ with direction vectors $\\vec{b}_1 = (1, 1, 0)$ and $\\vec{b}_2 = (1, 0, 1)$.",
+    "explanation": "The direction vectors are $\\vec{b}_1 = (1, 1, 0)$ and $\\vec{b}_2 = (1, 0, 1)$. Thus $\\cos\\theta = \\frac{|1(1) + 1(0) + 0(1)|}{\\sqrt{2}\\sqrt{2}} = \\frac{1}{2}$, giving $\\theta = 60^\\circ$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-trig-467-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Trigonometry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements regarding the trigonometric equation $\\sin 2x - \\sin 4x + \\sin 6x = 0$:\nStatement I: The general solution is $x = \\frac{n\\pi}{4}$ or $x = n\\pi \\pm \\frac{\\pi}{6}$ ($n \\in \\mathbb{Z}$).\nStatement II: Grouping $\\sin 6x + \\sin 2x = 2\\sin 4x \\cos 2x$ factors the equation as $\\sin 4x (2\\cos 2x - 1) = 0$, yielding $\\sin 4x = 0$ or $\\cos 2x = \\frac{1}{2}$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve $\\sin 4x = 0$ and $\\cos 2x = \\cos\\frac{\\pi}{3}$ separately.",
+    "explanation": "Using sum-to-product, $\\sin 6x + \\sin 2x - \\sin 4x = \\sin 4x(2\\cos 2x - 1) = 0$. Setting $\\sin 4x = 0$ gives $x = \\frac{n\\pi}{4}$, and $\\cos 2x = \\frac{1}{2}$ gives $2x = 2n\\pi \\pm \\frac{\\pi}{3} \\implies x = n\\pi \\pm \\frac{\\pi}{6}$. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-math-va-467-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Vector Algebra",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "A constant force $\\vec{F} = 3\\hat{i} + 4\\hat{j} - 5\\hat{k}$ displaces a particle from point $A(1, 2, -1)$ to point $B(4, 0, 3)$. What is the work done by the force?",
+    "options": [
+      "$-19$ units",
+      "$19$ units",
+      "$-11$ units",
+      "$21$ units"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the displacement vector $\\vec{AB} = \\vec{B} - \\vec{A}$ and evaluate the dot product $W = \\vec{F} \\cdot \\vec{AB}$.",
+    "explanation": "The displacement vector is $\\vec{AB} = (4 - 1)\\hat{i} + (0 - 2)\\hat{j} + (3 - (-1))\\hat{k} = 3\\hat{i} - 2\\hat{j} + 4\\hat{k}$. Therefore, the work done is $W = \\vec{F} \\cdot \\vec{AB} = 3(3) + 4(-2) + (-5)(4) = 9 - 8 - 20 = -19$ units.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

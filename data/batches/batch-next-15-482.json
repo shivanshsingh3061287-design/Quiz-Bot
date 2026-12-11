@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-chem-hh-482-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a potential-energy reaction coordinate diagram for the $\\text{S}_\\text{N}2$ reaction of optically active $(R)\\text{-2-bromobutane}$ with $\\text{HO}^-$ in acetone, the curve displays a single energy maximum (transition state) with no intermediate energy well. What is the carbon geometry at this transition state, and what is the stereochemical outcome?",
+    "options": [
+      "Pentacoordinate trigonal bipyramidal transition state (nucleophile and leaving group at $180^\\circ$); $100\\%$ inversion of configuration yielding $(S)\\text{-butan-2-ol}$",
+      "Planar $sp^2$ carbocation intermediate in a central energy well; racemic mixture of $(R)$- and $(S)\\text{-butan-2-ol}$",
+      "Tetrahedral transition state; $100\\%$ retention of configuration yielding $(R)\\text{-butan-2-ol}$",
+      "Free-radical intermediate; predominantly $(R)\\text{-butan-2-ol}$ with minor racemisation"
+    ],
+    "correctIndex": 0,
+    "hint": "In a concerted $\\text{S}_\\text{N}2$ mechanism, the nucleophile attacks from the backside ($180^\\circ$ opposite to the leaving group).",
+    "explanation": "An $\\text{S}_\\text{N}2$ reaction proceeds in a single concerted step without an intermediate. In the transition state, carbon is simultaneously partially bonded to both the incoming $\\text{HO}^-$ and the departing $\\text{Br}^-$ at $180^\\circ$ (pentacoordinate trigonal bipyramidal arrangement), resulting in complete (Walden) inversion of configuration from $(R)\\text{-2-bromobutane}$ to $(S)\\text{-butan-2-ol}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-sol-482-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A vapour pressure versus mole fraction diagram for a binary liquid mixture of chloroform ($\\text{CHCl}_3$) and acetone ($\\text{CH}_3\\text{COCH}_3$) shows the total vapour pressure curve dipping below the ideal Raoult's law straight line, reaching a minimum at an intermediate composition. What intermolecular interaction causes this behaviour, and what type of azeotrope is formed?",
+    "options": [
+      "Negative deviation due to stronger $\\text{C}-\\text{H}\\cdots\\text{O}$ hydrogen bonding between $\\text{CHCl}_3$ and acetone than in the pure liquids; forms a maximum-boiling azeotrope",
+      "Positive deviation due to weaker $\\text{CHCl}_3$–acetone interactions; forms a minimum-boiling azeotrope",
+      "Negative deviation due to endothermic mixing ($\\Delta_{\\text{mix}}H > 0$); forms a minimum-boiling azeotrope",
+      "Ideal behaviour because both components are polar liquids; forms no azeotrope"
+    ],
+    "correctIndex": 0,
+    "hint": "Lower vapour pressure corresponds to a higher boiling point at the azeotropic composition.",
+    "explanation": "Chloroform forms a hydrogen bond with the carbonyl oxygen of acetone, creating $\\text{CHCl}_3$–acetone attractions stronger than the pure-component interactions. This lowers the escaping tendency of molecules (negative deviation from Raoult's law), resulting in a minimum in vapour pressure and a maximum-boiling azeotrope.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-df-482-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A student examines the following standard reduction potentials in aqueous solution:\n- $E^\\circ(\\text{Cr}^{3+}/\\text{Cr}^{2+}) = -0.41\\text{ V}$\n- $E^\\circ(\\text{Mn}^{3+}/\\text{Mn}^{2+}) = +1.57\\text{ V}$\n- $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0.34\\text{ V}$\nBased on $d$-electron configurations and enthalpy factors, which conclusion is correct?",
+    "options": [
+      "$\\text{Cr}^{2+}$ is strongly reducing (oxidises to $d^3$ $\\text{Cr}^{3+}$ with half-filled $t_{2g}^3$), $\\text{Mn}^{3+}$ is strongly oxidising (reduces to half-filled $d^5$ $\\text{Mn}^{2+}$), and $\\text{Cu}$ cannot liberate $\\text{H}_2$ from dilute $\\text{HCl}$ due to high atomisation enthalpy not compensated by hydration enthalpy",
+      "$\\text{Cr}^{2+}$ is a strong oxidising agent, whereas $\\text{Mn}^{3+}$ is a strong reducing agent",
+      "$E^\\circ(\\text{Cu}^{2+}/\\text{Cu})$ is positive because copper has the lowest atomisation enthalpy among $3d$ metals",
+      "$\\text{Mn}^{2+}$ readily oxidises to $\\text{Mn}^{3+}$ in water because $d^4$ is more stable than $d^5$"
+    ],
+    "correctIndex": 0,
+    "hint": "Negative $E^\\circ(\\text{M}^{3+}/\\text{M}^{2+})$ favours $\\text{M}^{2+} \\to \\text{M}^{3+}$ (reducing $\\text{M}^{2+}$), whereas large positive $E^\\circ$ favours $\\text{M}^{3+} \\to \\text{M}^{2+}$ (oxidising $\\text{M}^{3+}$).",
+    "explanation": "$\\text{Cr}^{2+}$ ($d^4$) readily loses an electron to form $\\text{Cr}^{3+}$ ($d^3$, stable half-filled $t_{2g}^3$ level in aqueous octahedral complexes), making $\\text{Cr}^{2+}$ reducing. $\\text{Mn}^{3+}$ ($d^4$) readily gains an electron to attain the extra-stable half-filled $d^5$ configuration of $\\text{Mn}^{2+}$, making $\\text{Mn}^{3+}$ strongly oxidising. Copper has a positive $E^\\circ(\\text{Cu}^{2+}/\\text{Cu})$ because its high enthalpy of atomisation and ionisation are not balanced by its hydration enthalpy.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-dsn-482-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A stack diagram starts empty (`[]`) and executes the following sequence of LIFO operations: `PUSH(10)`, `PUSH(20)`, `POP()`, `PUSH(30)`, `PUSH(40)`, `POP()`, `PUSH(50)`. What is the final state of the stack from bottom to top, and which element is at `TOP`?",
+    "options": [
+      "`[10, 30, 50]` with `TOP = 50`",
+      "`[50, 30, 10]` with `TOP = 10`",
+      "`[10, 20, 30, 50]` with `TOP = 50`",
+      "`[10, 30]` with `TOP = 30`"
+    ],
+    "correctIndex": 0,
+    "hint": "Each `POP()` removes the most recently pushed element at the top of the stack.",
+    "explanation": "Tracing the stack from bottom to top: `PUSH(10)` -> `[10]`; `PUSH(20)` -> `[10, 20]`; `POP()` removes `20` -> `[10]`; `PUSH(30)` -> `[10, 30]`; `PUSH(40)` -> `[10, 30, 40]`; `POP()` removes `40` -> `[10, 30]`; `PUSH(50)` -> `[10, 30, 50]`, with `TOP = 50`.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-dms-482-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (SQL Clause / Keyword) with List II (Function):\nList I:\nA. `GROUP BY`\nB. `HAVING`\nC. `ORDER BY`\nD. `DISTINCT`\nList II:\n1. Filters grouped records using aggregate conditions\n2. Eliminates duplicate values in query output\n3. Groups rows with identical values for aggregate calculations\n4. Sorts query results in ascending or descending order",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that `WHERE` filters individual rows before grouping, whereas `HAVING` filters groups after `GROUP BY`.",
+    "explanation": "`GROUP BY` groups rows sharing a column value (A-3); `HAVING` filters groups based on aggregate conditions (B-1); `ORDER BY` sorts the output rows (C-4); and `DISTINCT` removes duplicate values from the result (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-cs-efh-482-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a Python exception-handling control-flow diagram, a block of code executes:\n```python\ntry:\n    x = int(\"12\")\n    y = 10 / 2\nexcept ValueError:\n    print(\"V\", end=\"\")\nexcept ZeroDivisionError:\n    print(\"Z\", end=\"\")\nelse:\n    print(\"E\", end=\"\")\nfinally:\n    print(\"F\", end=\"\")\n```\nFollowing the control flow in the diagram, what is printed on screen?",
+    "options": [
+      "`EF`",
+      "`F`",
+      "`VEF`",
+      "`ZEF`"
+    ],
+    "correctIndex": 0,
+    "hint": "The `else` block runs only when `try` completes without any exception, and `finally` always runs.",
+    "explanation": "Both `int(\"12\")` and `10 / 2` succeed without raising an exception. Hence, both `except` blocks are skipped, the `else` block runs (printing `E`), and the `finally` block always executes (printing `F`), giving `EF`.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-fpp-482-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: In Pablo Neruda's poem *Keeping Quiet*, the poet advocates total inactivity and death as the ultimate goal of human existence.\nStatement II: In Alphonse Daudet's *The Last Lesson*, M. Hamel describes French as the clearest and most logical language in the world, reminding the villagers that holding fast to their language is like holding the key to their prison.\nChoose the correct option:",
+    "options": [
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "In *Keeping Quiet*, Neruda explicitly clarifies: \"What I want should not be confused with total inactivity. Life is what it is about; I want no truck with death.\"",
+    "explanation": "Statement I is incorrect because Neruda explicitly rejects equating stillness with total inactivity or death, advocating quiet introspection to foster peace and self-understanding. Statement II is correct and reflects M. Hamel's central message in *The Last Lesson*.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-rccw-482-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (CBSE Creative Writing Format) with List II (Key Structural Convention):\nList I:\nA. Notice Writing\nB. Formal Invitation (Card format)\nC. Letter to the Editor\nD. Newspaper / Magazine Report\nList II:\n1. Written in third person without signature; specifies host, occasion, date, time, and venue\n2. Includes headline, byline, and objective past-tense account\n3. Enclosed in a box; includes issuing authority, `NOTICE`, date, heading, and ~50-word body\n4. Includes sender's address, date, receiver's address, subject, salutation, and complimentary close",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Notices are boxed and ~50 words; card invitations use third person.",
+    "explanation": "Notice writing uses a box with issuing authority, `NOTICE`, date, and heading (A-3); formal card invitations use third person without signature (B-1); letters to the editor follow full formal letter layout (C-4); and reports feature a headline, byline, and past-tense narration (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-eng-vis-482-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In Pearl S. Buck's *The Enemy*, Dr. Sadao Hoki operates on the wounded American prisoner of war despite knowing that sheltering an enemy soldier during wartime could lead to his arrest for treason.\nReason (R): Dr. Sadao's medical training and ethical duty as a doctor compel him to save a dying human life above national and wartime prejudices.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Consider why Dr. Sadao could not throw the wounded soldier back into the sea even though he was an American POW.",
+    "explanation": "Dr. Sadao risks treason by operating on and sheltering Tom, the American POW, because his training as a surgeon and moral commitment to saving life override wartime hostility. Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aod-482-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A sign-chart diagram of the derivative $f'(x) = (x - 1)(x - 3)$ for a differentiable function $f(x)$ shows $f'(x) > 0$ for $x < 1$, $f'(x) < 0$ for $1 < x < 3$, and $f'(x) > 0$ for $x > 3$. What does this diagram indicate at $x = 1$ and $x = 3$?",
+    "options": [
+      "Local maximum at $x = 1$ and local minimum at $x = 3$",
+      "Local minimum at $x = 1$ and local maximum at $x = 3$",
+      "Points of inflection at both $x = 1$ and $x = 3$",
+      "Local maximum at both $x = 1$ and $x = 3$"
+    ],
+    "correctIndex": 0,
+    "hint": "By the First Derivative Test, $f'(x)$ changing from $+$ to $-$ gives a local maximum, and $-$ to $+$ gives a local minimum.",
+    "explanation": "At $x = 1$, $f'(x)$ changes sign from positive (increasing) to negative (decreasing), so $x = 1$ is a point of local maximum. At $x = 3$, $f'(x)$ changes sign from negative to positive, so $x = 3$ is a point of local minimum.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-aoi-482-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "What is the area of the region bounded by the parabola $y = x^2$ and the horizontal line $y = 4$?",
+    "options": [
+      "$\\frac{32}{3}\\text{ sq. units}$",
+      "$\\frac{16}{3}\\text{ sq. units}$",
+      "$\\frac{8}{3}\\text{ sq. units}$",
+      "$\\frac{64}{3}\\text{ sq. units}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the intersection points $x = \\pm 2$ and evaluate $2\\int_0^2 (4 - x^2)\\,dx$.",
+    "explanation": "Solving $x^2 = 4$ gives $x = \\pm 2$. By symmetry about the $y$-axis, the bounded area is $A = 2\\int_0^2 (4 - x^2)\\,dx = 2\\left[4x - \\frac{x^3}{3}\\right]_0^2 = 2\\left(8 - \\frac{8}{3}\\right) = 2 \\times \\frac{16}{3} = \\frac{32}{3}\\text{ sq. units}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-cd-482-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "The graph of $f(x) = |x - 2|$ on $\\mathbb{R}$ forms a V-shaped curve with a sharp corner at $(2, 0)$. Which statement accurately describes the continuity and differentiability of $f(x)$ at $x = 2$?",
+    "options": [
+      "Continuous at $x = 2$, but not differentiable at $x = 2$ (left-hand derivative is $-1$ and right-hand derivative is $+1$)",
+      "Neither continuous nor differentiable at $x = 2$",
+      "Both continuous and differentiable at $x = 2$ with $f'(2) = 0$",
+      "Differentiable at $x = 2$, but discontinuous at $x = 2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $\\lim_{x \\to 2} |x - 2| = f(2)$ for continuity, and compare the slopes of the left and right branches at $x = 2$.",
+    "explanation": "Since $\\lim_{x \\to 2^-} |x - 2| = \\lim_{x \\to 2^+} |x - 2| = f(2) = 0$, $f(x)$ is continuous at $x = 2$. However, for $x < 2$, $f'(x) = -1$, while for $x > 2$, $f'(x) = +1$. Because $\\text{LHD} \\ne \\text{RHD}$, $f(x)$ is not differentiable at $x = 2$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-det-482-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Let $A$ be a $3 \\times 3$ invertible square matrix such that $|A| = 5$. What is the value of $|2\\,\\operatorname{adj}(A)|$?",
+    "options": [
+      "$200$",
+      "$50$",
+      "$40$",
+      "$1000$"
+    ],
+    "correctIndex": 0,
+    "hint": "For an $n \\times n$ matrix, $|kB| = k^n |B|$ and $|\\operatorname{adj}(A)| = |A|^{n-1}$.",
+    "explanation": "Here $n = 3$. Using $|kB| = k^n |B|$ and $|\\operatorname{adj}(A)| = |A|^{n-1}$, we get $|2\\,\\operatorname{adj}(A)| = 2^3 |\\operatorname{adj}(A)| = 8 |A|^{3-1} = 8 \\times 5^2 = 8 \\times 25 = 200$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-de-482-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A slope-field diagram for a first-order differential equation shows that at every point $(x, y)$ in the first quadrant, the tangent slope $\\frac{dy}{dx}$ equals $-\\frac{x}{y}$. Which family of solution curves does this represent, and what is the particular solution passing through $(3, 4)$?",
+    "options": [
+      "Concentric circles centred at the origin; the particular curve is $x^2 + y^2 = 25$",
+      "Rectangular hyperbolas; the particular curve is $xy = 12$",
+      "Parabolas opening upward; the particular curve is $y = \\frac{4}{9}x^2$",
+      "Straight lines through the origin; the particular curve is $3y = 4x$"
+    ],
+    "correctIndex": 0,
+    "hint": "Separate variables: $y\\,dy = -x\\,dx$, integrate both sides, and substitute $(3, 4)$.",
+    "explanation": "Separating variables gives $y\\,dy = -x\\,dx$. Integrating yields $\\frac{y^2}{2} = -\\frac{x^2}{2} + C_1$, or $x^2 + y^2 = C$, which represents concentric circles centred at the origin. Substituting $(3, 4)$ gives $C = 3^2 + 4^2 = 25$, so the particular solution is $x^2 + y^2 = 25$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-math-int-482-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Integrals",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Evaluate the definite integral $I = \\int_0^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$",
+      "$\\frac{\\pi}{8}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the property $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ and add the two integrals.",
+    "explanation": "Let $I = \\int_0^{\\pi/2} \\frac{\\sqrt{\\sin x}}{\\sqrt{\\sin x} + \\sqrt{\\cos x}}\\,dx$. Using $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$ with $\\sin(\\frac{\\pi}{2} - x) = \\cos x$, we also have $I = \\int_0^{\\pi/2} \\frac{\\sqrt{\\cos x}}{\\sqrt{\\cos x} + \\sqrt{\\sin x}}\\,dx$. Adding the two expressions gives $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2} \\implies I = \\frac{\\pi}{4}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]

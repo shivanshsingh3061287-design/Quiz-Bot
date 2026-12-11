@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_csat_basic_numeracy_527_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Assertion (A): Any integer that is divisible by $18$ is necessarily divisible by both $6$ and $9$.\nReason (R): Both $6$ and $9$ are factors (divisors) of $18$, and divisibility is a transitive relation.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is NOT the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Check whether $6 \\mid 18$ and $9 \\mid 18$.",
+    "explanation": "Both A and R are true, and R explains A: since $18 = 6 \\times 3 = 9 \\times 2$, any multiple $18k$ can be written as $6(3k)$ and $9(2k)$, so it is divisible by both $6$ and $9$.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_csat_logical_reasoning_527_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Consider the following table of phrases and their codes in a certain artificial language:\nPhrase | Code\nsky is blue | pa ni ta\nblue sea deep | ta lo me\ndeep blue water | me ta su\n\nWhat is the code for the word 'sea'?",
+    "options": [
+      "lo",
+      "me",
+      "ta",
+      "su"
+    ],
+    "correctIndex": 0,
+    "hint": "Eliminate the codes for 'blue' (common to all three rows) and 'deep' (common to rows 2 and 3).",
+    "explanation": "The word 'blue' appears in all three rows, so its code is 'ta'. The word 'deep' appears in rows 2 and 3, so its code is 'me'. In row 2 ('blue sea deep' = 'ta lo me'), the only remaining word 'sea' must correspond to 'lo'.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_medieval_527_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "Match List-I (Indian Temple Architecture Term) with List-II (Architectural Feature):\nList-I:\nA. *Shikhara*\nB. *Gopuram*\nC. *Garbhagriha*\nD. *Mandapa*\n\nList-II:\n1. Monumental entrance gateway tower in Dravida temple complexes\n2. Pillared hall for assembly preceding the main sanctum\n3. Curvilinear tower rising above the sanctum in Nagara temples\n4. Innermost sanctum sanctorum housing the principal deity\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-2, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "*Garbhagriha* is the 'womb-chamber' housing the deity, and *Gopuram* is the towering gateway of South Indian temples.",
+    "explanation": "*Shikhara* is the Nagara superstructure tower (A-3); *Gopuram* is the Dravida entrance gateway tower (B-1); *Garbhagriha* is the innermost sanctum (C-4); *Mandapa* is the pillared hall (D-2).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_current_events_527_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Consider the following table of national infrastructure and welfare programmes in India:\nPair | Programme | Primary Objective\n1 | Sagarmala | Port-led development and coastal shipping modernization\n2 | Bharatmala | Highway and economic corridor development\n3 | UDAN (RCS) | Regional air connectivity to underserved airports\n4 | Jal Jeevan Mission | Free high-speed optical fibre broadband at urban metro stations\n\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "Only one pair",
+      "Only two pairs",
+      "Only three pairs",
+      "All four pairs"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the core objective of the Jal Jeevan Mission (Har Ghar Jal).",
+    "explanation": "Pairs 1, 2, and 3 are correctly matched. Pair 4 is incorrect because the Jal Jeevan Mission aims to provide safe and adequate drinking water through individual household tap connections to rural households, not broadband at metro stations.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_geography_env_527_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Consider the following table of National Parks in India, their states/UTs, and flagship fauna:\nPair | National Park | State / UT & Flagship Fauna\n1 | Kaziranga | Assam; Greater One-Horned Rhinoceros\n2 | Gir | Gujarat; Asiatic Lion\n3 | Dachigam | Jammu & Kashmir; Hangul (Kashmir Stag)\n4 | Keibul Lamjao | Nagaland; Snow Leopard\n\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "Only one pair",
+      "Only two pairs",
+      "Only three pairs",
+      "All four pairs"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall where Keibul Lamjao (the world's only floating national park) is located and which deer species it protects.",
+    "explanation": "Pairs 1, 2, and 3 are correctly matched. Pair 4 is incorrect because Keibul Lamjao National Park is located on Loktak Lake in MANIPUR (not Nagaland) and is the natural habitat of the Sangai (brow-antlered deer), not the snow leopard.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "cbse_11_bio_plant_kingdom_527_06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table summarizing key features of major plant/algal groups:\nRow | Group | Pigments & Stored Food | Flagella / Gamete Motility\n1 | Chlorophyceae | Chlorophyll $a, b$; Starch | $2$–$8$, equal, apical\n2 | Phaeophyceae | Chlorophyll $a, c$, fucoxanthin; Mannitol & laminarin | $2$, unequal, lateral\n3 | Rhodophyceae | Chlorophyll $a, d$, phycoerythrin; Floridean starch | Flagella absent\n4 | Bryophytes (Mosses) | Chlorophyll $a, b$; Starch | Motile antherozoids absent; non-motile male gametes only\n\nWhich row in the table above contains an incorrect feature?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall why bryophytes are called 'amphibians of the plant kingdom' during sexual reproduction.",
+    "explanation": "Row 4 is incorrect: bryophytes produce biflagellate, motile antherozoids (male gametes) that require water to swim to the archegonium for fertilization. Rows 1, 2, and 3 accurately summarize the three classes of algae.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  },
+  {
+    "id": "cbse_11_bio_respiration_plants_527_07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Respiration in Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of Respiratory Quotient ($RQ = \\frac{\\text{CO}_2\\text{ evolved}}{\\text{O}_2\\text{ consumed}}$) values for different respiratory substrates:\nRow | Respiratory Substrate | Respiratory Quotient ($RQ$)\n1 | Carbohydrates (e.g., glucose) | $1.0$\n2 | Fats (e.g., tripalmitin) | $< 1$ (approx. $0.7$)\n3 | Proteins | $< 1$ (approx. $0.9$)\n4 | Organic acids (e.g., malic acid) | $0.5$\n\nWhich row in the table above lists an incorrect $RQ$ value?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Organic acids have high intrinsic oxygen content, so less external $\\text{O}_2$ is needed for their complete oxidation.",
+    "explanation": "Row 4 is incorrect: organic acids (such as malic or oxalic acid) are rich in oxygen, so they evolve more $\\text{CO}_2$ than $\\text{O}_2$ consumed, giving $RQ > 1$ (e.g., $1.33$ for malic acid), not $0.5$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  },
+  {
+    "id": "cbse_11_bio_struct_org_animals_527_08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of anatomical and physiological features of the frog (*Rana tigrina*):\nRow | Organ / System | Feature\n1 | Heart | Three-chambered ($2$ atria, $1$ ventricle) with sinus venosus\n2 | Respiration on land | Buccal cavity, skin, and lungs\n3 | Respiration in water | Cutaneous respiration through moist skin\n4 | Red blood cells (RBCs) | Non-nucleated and devoid of haemoglobin\n\nWhich row in the table above states an incorrect fact about *Rana tigrina*?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Compare amphibian erythrocytes with mammalian erythrocytes.",
+    "explanation": "Row 4 is incorrect: unlike mature mammalian RBCs, frog erythrocytes (RBCs) are oval, biconvex, NUCLEATED, and contain the respiratory pigment haemoglobin. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  },
+  {
+    "id": "cbse_11_bio_living_world_527_09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "In a taxonomic survey, $12$ distinct plant species are grouped into $4$ genera, which belong to $2$ families within $1$ order. Calculate the average number of species per genus and the number of obligate taxonomic ranks strictly above Order (up to Kingdom inclusive) in the standard 7-rank Linnaean hierarchy, respectively.",
+    "options": [
+      "$3$ species/genus; $3$ ranks",
+      "$4$ species/genus; $3$ ranks",
+      "$3$ species/genus; $4$ ranks",
+      "$6$ species/genus; $2$ ranks"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $12$ by $4$, and list the ranks above Order: Class, Division/Phylum, Kingdom.",
+    "explanation": "Average species per genus $= 12 / 4 = 3$. In the 7-rank hierarchy (Species, Genus, Family, Order, Class, Division/Phylum, Kingdom), there are $3$ obligate ranks above Order: Class, Division/Phylum, and Kingdom.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  },
+  {
+    "id": "cbse_11_chem_chem_bonding_527_10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of covalent molecules, their central-atom bond pairs, lone pairs, and VSEPR molecular shapes:\nRow | Molecule | Bond Pairs | Lone Pairs | Molecular Shape\n1 | $\\text{CH}_4$ | $4$ | $0$ | Tetrahedral\n2 | $\\text{NH}_3$ | $3$ | $1$ | Trigonal pyramidal\n3 | $\\text{H}_2\\text{O}$ | $2$ | $2$ | Bent (V-shaped)\n4 | $\\text{SF}_4$ | $4$ | $0$ | Tetrahedral\n\nWhich row in the table above lists an incorrect lone-pair count and molecular shape?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Count the valence electrons of sulfur ($6$) and the $4$ electrons used in $\\text{S}-\\text{F}$ bonds.",
+    "explanation": "Row 4 is incorrect: sulfur has $6$ valence electrons, so after forming $4$ single bonds with fluorine, $\\text{SF}_4$ retains $1$ lone pair ($sp^3d$ hybridization, steric number $5$), giving a see-saw molecular shape rather than tetrahedral. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  },
+  {
+    "id": "cbse_11_chem_periodicity_527_11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "An element $X$ has atomic number $Z = 24$. Determine its IUPAC group number and period number in the modern Periodic Table, and calculate $(n + l)$ for its $3d$ subshell, respectively.",
+    "options": [
+      "Group $6$, Period $4$; $(n + l) = 5$",
+      "Group $4$, Period $4$; $(n + l) = 5$",
+      "Group $6$, Period $3$; $(n + l) = 4$",
+      "Group $5$, Period $4$; $(n + l) = 6$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write the ground-state configuration of Cr ($Z = 24$): $[\\text{Ar}]3d^5 4s^1$.",
+    "explanation": "Chromium ($Z = 24$) has configuration $[\\text{Ar}]3d^5 4s^1$, placing it in Period $4$ (highest $n = 4$) and Group $6$ ($d$-block: $5 + 1 = 6$). For the $3d$ subshell, $n = 3$ and $l = 2$, so $n + l = 5$.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  },
+  {
+    "id": "cbse_11_chem_equilibrium_527_12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "For the Haber process $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)\\; (\\Delta H = -92.4\\text{ kJ mol}^{-1})$, consider the following table of Le Chatelier's principle predictions:\nRow | Disturbance Applied | Predicted Equilibrium Shift\n1 | Adding $\\text{N}_2(g)$ at constant $V, T$ | Forward (towards $\\text{NH}_3$)\n2 | Increasing pressure by decreasing volume | Forward (towards fewer gas moles)\n3 | Removing $\\text{NH}_3(g)$ continuously | Forward (towards $\\text{NH}_3$)\n4 | Increasing temperature | Forward (towards $\\text{NH}_3$)\n\nWhich row in the table above predicts an incorrect equilibrium shift?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Notice that $\\Delta H = -92.4\\text{ kJ mol}^{-1}$ means the forward reaction is exothermic.",
+    "explanation": "Row 4 is incorrect: because the forward reaction is exothermic ($\\Delta H < 0$), increasing temperature favours the endothermic reverse direction, shifting the equilibrium BACKWARD (reducing $\\text{NH}_3$ yield). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  },
+  {
+    "id": "cbse_11_chem_hydrocarbons_527_13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Complete combustion of $1\\text{ mole}$ of a gaseous alkane $\\text{C}_n\\text{H}_{2n+2}$ in excess $\\text{O}_2$ yields $3\\text{ moles}$ of $\\text{CO}_2(g)$ and $4\\text{ moles}$ of $\\text{H}_2\\text{O}(l)$. Calculate the value of $n$ and the number of moles of $\\text{O}_2$ consumed per mole of alkane, respectively.",
+    "options": [
+      "$n = 3$; $5\\text{ moles}$ of $\\text{O}_2$",
+      "$n = 3$; $4\\text{ moles}$ of $\\text{O}_2$",
+      "$n = 4$; $6.5\\text{ moles}$ of $\\text{O}_2$",
+      "$n = 2$; $3.5\\text{ moles}$ of $\\text{O}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Balance $\\text{C}_n\\text{H}_{2n+2} + \\left(\\frac{3n+1}{2}\\right)\\text{O}_2 \\rightarrow n\\text{CO}_2 + (n+1)\\text{H}_2\\text{O}$.",
+    "explanation": "Since $3\\text{ moles}$ of $\\text{CO}_2$ are formed, $n = 3$ (propane, $\\text{C}_3\\text{H}_8$). Balancing oxygen atoms in $\\text{C}_3\\text{H}_8 + 5\\text{O}_2 \\rightarrow 3\\text{CO}_2 + 4\\text{H}_2\\text{O}$ shows $5\\text{ moles}$ of $\\text{O}_2$ are consumed.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  },
+  {
+    "id": "cbse_11_chem_goc_527_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of electronic displacement effects in organic molecules:\nRow | Electronic Effect | Key Characteristic\n1 | Inductive effect ($I$-effect) | Permanent polarization of $\\sigma$-bonds along a carbon chain\n2 | Resonance ($R$) effect | Permanent delocalization of $\\pi$-electrons or lone pairs in conjugated systems\n3 | Hyperconjugation | Delocalization of $\\sigma$-electrons of a $\\text{C}-\\text{H}$ bond into an adjacent empty $p$-orbital or $\\pi$-system\n4 | Electromeric effect ($E$-effect) | Permanent polarization present even without an attacking reagent\n\nWhich row in the table above states an incorrect characteristic?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall which electronic effect is purely temporary and operates only on demand of an attacking reagent.",
+    "explanation": "Row 4 is incorrect: the Electromeric effect ($E$-effect) is a TEMPORARY effect that occurs only in the presence of an attacking reagent on a multiple bond and vanishes when the reagent is removed. Rows 1, 2, and 3 describe permanent effects accurately.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  },
+  {
+    "id": "cbse_11_chem_redox_527_15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Calculate the oxidation number of Chromium ($\\text{Cr}$) in potassium dichromate ($\\text{K}_2\\text{Cr}_2\\text{O}_7$) and of Manganese ($\\text{Mn}$) in potassium permanganate ($\\text{KMnO}_4$), respectively.",
+    "options": [
+      "$+6$ and $+7$",
+      "$+6$ and $+6$",
+      "$+3$ and $+7$",
+      "$+7$ and $+6$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use oxidation states $\\text{K} = +1$ and $\\text{O} = -2$ in neutral compounds.",
+    "explanation": "In $\\text{K}_2\\text{Cr}_2\\text{O}_7$: $2(+1) + 2x + 7(-2) = 0 \\implies 2x = 12 \\implies x = +6$. In $\\text{KMnO}_4$: $(+1) + y + 4(-2) = 0 \\implies y = +7$.",
+    "source": "PYQ-Pattern (CBSE Class 11)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_gt_logic_554_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of blood-relation statements and their claimed conclusions:\nRow | Given Statement | Claimed Relationship\n1 | $P$ is the father of $Q$, and $Q$ is the mother of $R$. | $P$ is the maternal grandfather of $R$\n2 | $A$ is the sister of $B$, and $C$ is the father of $B$. | $A$ is the daughter of $C$\n3 | $M$ is the brother of $N$, and $N$ is the wife of $K$. | $M$ is the brother-in-law of $K$\n4 | $X$ is the son of $Y$, and $Y$ is the son of $Z$. | $Z$ is the maternal grandfather of $X$\n\nWhich row in the table states an incorrect relationship?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check whether $Z$ is on $X$'s father's side or mother's side.",
+    "explanation": "Row 4 is incorrect: since $X$ is the son of $Y$ and $Y$ is the son of $Z$, $Z$ is $X$'s PATERNAL grandparent (and $Z$'s gender is not even specified), not the maternal grandfather. Rows 1, 2, and 3 are valid deductions.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_logic_554_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Argument Component) with List-II (Definition) and select the correct option:\nList-I:\nA. Premise\nB. Conclusion\nC. Counterargument\nD. Analogy\n\nList-II:\n1. An opposing viewpoint raised to challenge or qualify the main claim\n2. A comparison between two similar cases used to clarify or support a point\n3. A statement or evidence offered in support of a claim\n4. The main claim that the supporting reasons are intended to establish",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair 'Premise' with supporting evidence and 'Conclusion' with the main claim.",
+    "explanation": "A premise provides supporting evidence (A-3); a conclusion is the main claim established by the premises (B-4); a counterargument challenges or qualifies the claim (C-1); an analogy draws a comparison between similar cases (D-2).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_num_di_554_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Fraction / Decimal / Ratio) with List-II (Percentage Equivalent) and select the correct option:\nList-I:\nA. $\\frac{3}{8}$\nB. $\\frac{5}{4}$\nC. $0.045$\nD. Ratio $3 : 5$\n\nList-II:\n1. $4.5\\%$\n2. $60\\%$\n3. $37.5\\%$\n4. $125\\%$",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-1, C-4, D-2",
+      "A-3, B-4, C-2, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply each value in List-I by $100\\%$.",
+    "explanation": "$\\frac{3}{8} \\times 100\\% = 37.5\\%$ (A-3); $\\frac{5}{4} \\times 100\\% = 125\\%$ (B-4); $0.045 \\times 100\\% = 4.5\\%$ (C-1); $3:5 = \\frac{3}{5} \\times 100\\% = 60\\%$ (D-2).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_554_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "Read the following case and answer the question:\nLocated in Raisen district of Madhya Pradesh, this UNESCO World Heritage monument consists of a hemispherical dome (*anda*) crowned by a *harmika* and *chhatri*, enclosed by a stone *vedika* with four elaborately sculpted *toranas* (gateways) depicting Jataka tales and scenes from the Buddha's life. Its original brick core was commissioned by Emperor Ashoka in the 3rd century BCE.\n\nWhich monument is described above?",
+    "options": [
+      "Great Stupa at Sanchi",
+      "Dhamek Stupa at Sarnath",
+      "Mahabodhi Temple at Bodh Gaya",
+      "Bharhut Stupa"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the Ashokan stupa in Raisen district, Madhya Pradesh famous for its four intact carved *toranas*.",
+    "explanation": "The Great Stupa at Sanchi (Raisen district, MP) is one of India's oldest stone structures, originally commissioned by Ashoka in the 3rd century BCE and renowned for its *anda*, *harmika*, *vedika*, and four sculpted *toranas*.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_quant_554_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27 NTA",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following table of algebraic evaluations:\nRow | Given Values | Claimed Result\n1 | $a + b = 9$, $ab = 20$ | $a^2 + b^2 = 41$\n2 | $x - y = 4$, $xy = 12$ | $x^2 + y^2 = 40$\n3 | $p + q = 6$, $pq = 5$ | $p^3 + q^3 = 126$\n4 | $m - n = 5$, $mn = 6$ | $m^3 - n^3 = 185$\n\nWhich row in the table states an incorrect result?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Use $m^3 - n^3 = (m - n)^3 + 3mn(m - n)$ for Row 4.",
+    "explanation": "Row 4 is incorrect: $m^3 - n^3 = (m - n)^3 + 3mn(m - n) = 5^3 + 3(6)(5) = 125 + 90 = 215$, not $185$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse_11_bio_plant_kingdom_554_06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Kingdom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following botanical case and answer the question:\nA terrestrial vascular plant has a dominant, independent sporophyte differentiated into true roots, stem, and leaves. It is heterosporous (producing microspores and megaspores), yet it lacks seeds and flowers and still depends on water for fertilization.\n\nWhich plant group and representative genus match this description?",
+    "options": [
+      "Bryophyta; *Funaria*",
+      "Pteridophyta; *Selaginella*",
+      "Gymnospermae; *Pinus*",
+      "Bryophyta; *Marchantia*"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall the heterosporous pteridophytes (*Selaginella* and *Salvinia*) that represent a precursor to seed habit.",
+    "explanation": "Pteridophytes have an independent vascular sporophyte and require water for fertilization. Genera like *Selaginella* and *Salvinia* are heterosporous, producing microspores and megaspores without forming true seeds.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_respiration_554_07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Respiration in Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Complete aerobic oxidation of $1$ molecule of glucose yields $10\\text{ NADH}$ and $2\\text{ FADH}_2$ across glycolysis, pyruvate oxidation, and the Krebs cycle, in addition to $4\\text{ ATP}$ by substrate-level phosphorylation ($2$ net in glycolysis $+ 2$ GTP/ATP in the Krebs cycle). Using the NCERT oxidative phosphorylation values ($1\\text{ NADH} = 3\\text{ ATP}$, $1\\text{ FADH}_2 = 2\\text{ ATP}$), how many $\\text{ATP}$ molecules are generated via the electron transport system (ETS), and what is the grand total net $\\text{ATP}$ yield?",
+    "options": [
+      "$34\\text{ ATP}$ from ETS; $38\\text{ ATP}$ total",
+      "$30\\text{ ATP}$ from ETS; $34\\text{ ATP}$ total",
+      "$34\\text{ ATP}$ from ETS; $36\\text{ ATP}$ total",
+      "$32\\text{ ATP}$ from ETS; $36\\text{ ATP}$ total"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $10(3) + 2(2)$ for the ETS, then add $4$ substrate-level ATP.",
+    "explanation": "From the ETS: $10\\text{ NADH} \\times 3 + 2\\text{ FADH}_2 \\times 2 = 30 + 4 = 34\\text{ ATP}$. Adding the $4\\text{ ATP}$ formed directly by substrate-level phosphorylation gives $34 + 4 = 38\\text{ ATP}$ total.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_struct_org_554_08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Animal Tissue) with List-II (Location / Function) and select the correct option:\nList-I:\nA. Ciliated epithelium\nB. Tendon\nC. Ligament\nD. Adipose tissue\n\nList-II:\n1. Connects bone to bone\n2. Connects skeletal muscle to bone\n3. Specialized loose connective tissue storing fat\n4. Lines bronchioles and fallopian tubes to move particles/ova",
+    "options": [
+      "A-4, B-2, C-1, D-3",
+      "A-4, B-1, C-2, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-3, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish between Tendon (muscle to bone) and Ligament (bone to bone).",
+    "explanation": "Ciliated epithelium lines hollow organs like bronchioles and fallopian tubes (A-4); tendons attach skeletal muscles to bones (B-2); ligaments connect bone to bone (C-1); adipose tissue stores fat (D-3).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_living_world_554_09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "The Living World",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table comparing the taxonomic hierarchy of Mango (*Mangifera indica*) and Wheat (*Triticum aestivum*):\nRow | Taxonomic Category | Mango | Wheat\n1 | Genus | *Mangifera* | *Triticum*\n2 | Family | Anacardiaceae | Poaceae\n3 | Order | Sapindales | Poales\n4 | Class | Monocotyledonae | Dicotyledonae\n\nWhich row in the table contains an incorrect classification?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check which plant is a dicot and which is a monocot.",
+    "explanation": "Row 4 is incorrect: Mango (*Mangifera indica*) belongs to Class **Dicotyledonae**, whereas Wheat (*Triticum aestivum*) belongs to Class **Monocotyledonae**. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_chem_bonding_554_10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding and Molecular Structure",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of molecules with their claimed central-atom hybridization and VSEPR molecular shape:\nRow | Molecule | Hybridization | Molecular Shape\n1 | $\\text{CH}_4$ | $sp^3$ | Tetrahedral\n2 | $\\text{BF}_3$ | $sp^2$ | Trigonal planar\n3 | $\\text{SF}_6$ | $sp^3d^2$ | Octahedral\n4 | $\\text{NH}_3$ | $sp^2$ | Trigonal planar\n\nWhich row in the table is incorrect?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Account for the lone pair on nitrogen in $\\text{NH}_3$.",
+    "explanation": "Row 4 is incorrect: nitrogen in $\\text{NH}_3$ has $3$ bond pairs and $1$ lone pair ($4$ electron pairs total), giving **$sp^3$** hybridization and a **trigonal pyramidal** shape (not $sp^2$ trigonal planar). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_chem_periodicity_554_11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements and Periodicity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of general periodic trends across a period and down a group in the Modern Periodic Table:\nRow | Property | Across a Period (Left $\\rightarrow$ Right) | Down a Group (Top $\\rightarrow$ Bottom)\n1 | Atomic radius | Decreases (excluding noble gases) | Increases\n2 | First ionization enthalpy | Generally increases | Generally decreases\n3 | Electronegativity | Increases | Decreases\n4 | Metallic character | Increases | Decreases\n\nWhich row in the table states an incorrect periodic trend?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall how tendency to lose electrons (metallic character) changes as nuclear charge increases across a period.",
+    "explanation": "Row 4 is incorrect: across a period from left to right, non-metallic character increases and metallic character DECREASES; down a group, metallic character INCREASES. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_chem_equil_554_12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of Brønsted–Lowry acids and their claimed conjugate bases:\nRow | Acid | Claimed Conjugate Base\n1 | $\\text{HCl}$ | $\\text{Cl}^-$\n2 | $\\text{H}_2\\text{SO}_4$ | $\\text{HSO}_4^-$\n3 | $\\text{NH}_4^+$ | $\\text{NH}_3$\n4 | $\\text{HCO}_3^-$ | $\\text{H}_2\\text{CO}_3$\n\nWhich row in the table states an incorrect conjugate base?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "A conjugate base is formed by REMOVING one $\\text{H}^+$ ion from the acid.",
+    "explanation": "Row 4 is incorrect: removing one $\\text{H}^+$ from $\\text{HCO}_3^-$ yields $\\text{CO}_3^{2-}$ as its conjugate base, whereas $\\text{H}_2\\text{CO}_3$ is its conjugate ACID (formed by adding $\\text{H}^+$). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_chem_hydrocarbons_554_13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following reaction case and answer the question:\nPropene ($\\text{CH}_3-\\text{CH}=\\text{CH}_2$) is treated with $\\text{HBr}$ in the presence of benzoyl peroxide ($(\\text{C}_6\\text{H}_5\\text{COO})_2$).\n\nWhat are the governing effect (mechanism) and the major product formed?",
+    "options": [
+      "Peroxide effect (anti-Markovnikov free-radical addition); 1-bromopropane",
+      "Markovnikov's rule (carbocation mechanism); 2-bromopropane",
+      "Peroxide effect; 2-bromopropane",
+      "Markovnikov's rule; 1-bromopropane"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Kharasch (peroxide) effect specific to $\\text{HBr}$ addition to unsymmetrical alkenes.",
+    "explanation": "In the presence of organic peroxides, $\\text{HBr}$ adds to propene via a free-radical chain mechanism (Kharasch / peroxide effect), giving anti-Markovnikov orientation and yielding **1-bromopropane** as the major product.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_chem_goc_554_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Basic Principles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Read the following case and answer the question:\nConsider the four alkyl carbocations: $(\\text{CH}_3)_3\\text{C}^+$, $(\\text{CH}_3)_2\\text{CH}^+$, $\\text{CH}_3\\text{CH}_2^+$, and $\\text{CH}_3^+$.\n\nWhich carbocation is the MOST stable, what is the primary stabilizing effect (beyond $+I$ inductive effect), and how many $\\alpha$-hydrogens are present in that most stable carbocation?",
+    "options": [
+      "$\\text{CH}_3^+$; resonance; $0$ $\\alpha$-hydrogens",
+      "$(\\text{CH}_3)_3\\text{C}^+$; hyperconjugation; $9$ $\\alpha$-hydrogens",
+      "$(\\text{CH}_3)_3\\text{C}^+$; hyperconjugation; $6$ $\\alpha$-hydrogens",
+      "$(\\text{CH}_3)_2\\text{CH}^+$; electromeric effect; $6$ $\\alpha$-hydrogens"
+    ],
+    "correctIndex": 1,
+    "hint": "Count the $\\text{C}-\\text{H}$ bonds attached to the three methyl carbons adjacent to the positively charged carbon in $(\\text{CH}_3)_3\\text{C}^+$.",
+    "explanation": "The tertiary carbocation $(\\text{CH}_3)_3\\text{C}^+$ is the most stable among the four due to extensive **hyperconjugation** involving $3 \\times 3 = 9$ $\\alpha$-hydrogens (along with $+I$ stabilization from three methyl groups).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_chem_redox_554_15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following table of chemical reactions and their claimed classifications:\nRow | Chemical Reaction | Claimed Type\n1 | $2\\text{Mg}(s) + \\text{O}_2(g) \\rightarrow 2\\text{MgO}(s)$ | Combination redox reaction\n2 | $2\\text{H}_2\\text{O}(l) \\xrightarrow{\\Delta} 2\\text{H}_2(g) + \\text{O}_2(g)$ | Decomposition redox reaction\n3 | $\\text{Zn}(s) + \\text{CuSO}_4(aq) \\rightarrow \\text{ZnSO}_4(aq) + \\text{Cu}(s)$ | Metal displacement redox reaction\n4 | $\\text{CaCO}_3(s) \\xrightarrow{\\Delta} \\text{CaO}(s) + \\text{CO}_2(g)$ | Disproportionation redox reaction\n\nWhich row in the table states an incorrect classification?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Check whether any element undergoes a change in oxidation state in $\\text{CaCO}_3 \\rightarrow \\text{CaO} + \\text{CO}_2$.",
+    "explanation": "Row 4 is incorrect: in $\\text{CaCO}_3(s) \\rightarrow \\text{CaO}(s) + \\text{CO}_2(g)$, the oxidation states of $\\text{Ca}$ ($+2$), $\\text{C}$ ($+4$), and $\\text{O}$ ($-2$) remain unchanged, so it is a non-redox decomposition reaction—not a disproportionation redox reaction. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "neet-bio-dlw-469-01",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A botanist examines four plant specimens: *Chlamydomonas* (green alga), *Marchantia* (liverwort), *Selaginella* (pteridophyte), and *Pinus* (gymnosperm). How many of these four specimens possess true vascular tissues (xylem and phloem), and how many produce naked seeds?",
+    "options": [
+      "$2$ possess vascular tissues and $1$ produces naked seeds",
+      "$3$ possess vascular tissues and $1$ produces naked seeds",
+      "$2$ possess vascular tissues and $2$ produce naked seeds",
+      "$1$ possesses vascular tissues and $1$ produces naked seeds"
+    ],
+    "correctIndex": 0,
+    "hint": "Pteridophytes and seed plants are tracheophytes (vascular), whereas only gymnosperms produce naked seeds.",
+    "explanation": "Among the four specimens, *Selaginella* (pteridophyte) and *Pinus* (gymnosperm) possess true vascular tissues ($2$ specimens), while *Chlamydomonas* and *Marchantia* are non-vascular. Only *Pinus* produces naked seeds ($1$ specimen), as *Selaginella* is seedless.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ee-469-02",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding the species-area relationship:\nStatement I: Alexander von Humboldt observed that within a region, species richness increases with increasing explored area, but only up to a limit, yielding a rectangular hyperbola on a linear plot.\nStatement II: On a logarithmic scale, the relationship $\\log S = \\log C + Z \\log A$ is a straight line with slope $Z$, which typically lies between $0.1$ and $0.2$ for small regions regardless of taxonomic group or region.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $S = CA^Z$ and its log-transformed linear equation.",
+    "explanation": "Humboldt's species-area curve $S = CA^Z$ is a rectangular hyperbola on arithmetic axes and a straight line $\\log S = \\log C + Z\\log A$ on log-log axes, with $Z \\approx 0.1\\text{--}0.2$ for small-to-moderate areas across taxa. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ep-469-03",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "In the renal corpuscle (Malpighian body) of a human nephron, high glomerular capillary blood pressure drives ultrafiltration of blood plasma into Bowman's capsule. Which three structural layers constitute the filtration membrane?",
+    "options": [
+      "Endothelium of glomerular blood vessels, epithelium of Bowman's capsule (podocytes), and the basement membrane between them",
+      "Endothelium of peritubular capillaries, smooth muscle of afferent arteriole, and PCT brush border",
+      "Epithelium of collecting duct, basement membrane, and transitional epithelium of renal pelvis",
+      "Podocytes of loop of Henle, vasa recta endothelium, and fibrous renal capsule"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace the path of filtrate from the inside of the glomerular capillary into the lumen of Bowman's capsule.",
+    "explanation": "Ultrafiltration across the Malpighian body passes through three layers: (1) the fenestrated endothelium of glomerular blood vessels, (2) the intervening basement membrane, and (3) the epithelium of Bowman's capsule formed by podocytes with filtration slits.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ge-469-04",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In a pedigree analysis, a daughter expresses an autosomal recessive disorder even though both of her parents are phenotypically normal. If this affected daughter marries a man who is a heterozygous carrier for the same disorder, what is the probability that their first child will express the disorder?",
+    "options": [
+      "$50\\%$ ($\\frac{1}{2}$)",
+      "$25\\%$ ($\\frac{1}{4}$)",
+      "$75\\%$ ($\\frac{3}{4}$)",
+      "$100\\%$ ($1$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Perform a Punnett square cross between the affected daughter ($aa$) and the carrier husband ($Aa$).",
+    "explanation": "The affected daughter has homozygous recessive genotype $aa$, and the heterozygous carrier man has genotype $Aa$. Crossing $aa \\times Aa$ yields $50\\%$ $Aa$ (unaffected carriers) and $50\\%$ $aa$ (affected), so the probability is $50\\%$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-hp-469-05",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Case Study: Spirometry on a healthy adult male records Tidal Volume ($\\text{TV}$) $= 500\\text{ mL}$, Inspiratory Reserve Volume ($\\text{IRV}$) $= 2800\\text{ mL}$, Expiratory Reserve Volume ($\\text{ERV}$) $= 1100\\text{ mL}$, and Residual Volume ($\\text{RV}$) $= 1200\\text{ mL}$. What are his Vital Capacity ($\\text{VC}$) and Functional Residual Capacity ($\\text{FRC}$), respectively?",
+    "options": [
+      "$4400\\text{ mL}$ and $2300\\text{ mL}$",
+      "$5600\\text{ mL}$ and $2300\\text{ mL}$",
+      "$4400\\text{ mL}$ and $1700\\text{ mL}$",
+      "$3300\\text{ mL}$ and $1200\\text{ mL}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{VC} = \\text{IRV} + \\text{TV} + \\text{ERV}$ and $\\text{FRC} = \\text{ERV} + \\text{RV}$.",
+    "explanation": "Vital Capacity is $\\text{VC} = \\text{IRV} + \\text{TV} + \\text{ERV} = 2800 + 500 + 1100 = 4400\\text{ mL}$. Functional Residual Capacity is $\\text{FRC} = \\text{ERV} + \\text{RV} = 1100 + 1200 = 2300\\text{ mL}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-mbi-469-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "At a eukaryotic DNA replication fork, DNA-dependent DNA polymerase catalyzes polymerization only in the $5' \\rightarrow 3'$ direction. On which parental template strand does continuous synthesis (leading strand) occur, and which enzyme joins the discontinuously synthesized Okazaki fragments on the lagging strand?",
+    "options": [
+      "Template with $3' \\rightarrow 5'$ polarity; DNA ligase",
+      "Template with $5' \\rightarrow 3'$ polarity; DNA ligase",
+      "Template with $3' \\rightarrow 5'$ polarity; RNA primase",
+      "Template with $5' \\rightarrow 3'$ polarity; DNA helicase"
+    ],
+    "correctIndex": 0,
+    "hint": "Antiparallel base pairing means $5' \\to 3'$ synthesis moves continuously along a $3' \\to 5'$ template.",
+    "explanation": "Because DNA polymerase adds nucleotides only in the $5' \\rightarrow 3'$ direction, replication is continuous on the template strand with $3' \\rightarrow 5'$ polarity. On the $5' \\rightarrow 3'$ template, Okazaki fragments are synthesized discontinuously and sealed by DNA ligase.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-php-469-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the Calvin ($\\text{C}_3$) cycle, fixing $1$ molecule of $\\text{CO}_2$ requires $3\\text{ ATP}$ and $2\\text{ NADPH}$. How many $\\text{ATP}$ and $\\text{NADPH}$ molecules are consumed in total to synthesize $1$ molecule of sucrose ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$, requiring $12$ turns of the Calvin cycle)?",
+    "options": [
+      "$36\\text{ ATP}$ and $24\\text{ NADPH}$",
+      "$18\\text{ ATP}$ and $12\\text{ NADPH}$",
+      "$24\\text{ ATP}$ and $36\\text{ NADPH}$",
+      "$30\\text{ ATP}$ and $12\\text{ NADPH}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply the per-$\\text{CO}_2$ cost ($3\\text{ ATP}, 2\\text{ NADPH}$) by $12$.",
+    "explanation": "Since sucrose is a $12$-carbon disaccharide, $12$ molecules of $\\text{CO}_2$ must be fixed, consuming $12 \\times 3 = 36\\text{ ATP}$ and $12 \\times 2 = 24\\text{ NADPH}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-ppg-469-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "A horticulturist sprays a plant growth regulator on rosette-habit cabbage plants to induce rapid internode elongation prior to flowering (bolting) and also applies it to sugarcane to boost stem length and sugar yield. Which plant hormone is being used, and which hormone is primarily responsible for apical dominance?",
+    "options": [
+      "Gibberellin ($\\text{GA}_3$) for bolting/sugarcane elongation; Auxin for apical dominance",
+      "Cytokinin for bolting/sugarcane elongation; Abscisic acid for apical dominance",
+      "Ethylene for bolting/sugarcane elongation; Gibberellin for apical dominance",
+      "Auxin for bolting/sugarcane elongation; Cytokinin for apical dominance"
+    ],
+    "correctIndex": 0,
+    "hint": "Bolting in rosette plants is a classic bioassay/application of gibberellins, whereas apical bud auxin inhibits lateral buds.",
+    "explanation": "Gibberellins promote bolting (internode elongation just before flowering) in rosette plants like beet and cabbage and increase sugarcane stem yield. Auxin produced at the shoot apex suppresses lateral bud growth (apical dominance).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-rep-469-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Case Study: A healthy woman with a regular $28$-day menstrual cycle ovulates around Day $14$ and enters the luteal (secretory) phase from Day $15$ to Day $28$. Which pituitary hormone surge induces ovulation on Day $14$, and which ovarian hormone secreted mainly by the corpus luteum maintains the thickened endometrium during the luteal phase?",
+    "options": [
+      "LH (Luteinizing Hormone) surge induces ovulation; Progesterone maintains the endometrium",
+      "FSH surge induces ovulation; Oxytocin maintains the endometrium",
+      "Progesterone surge induces ovulation; LH maintains the endometrium",
+      "Estrogen drop induces ovulation; Relaxin maintains the endometrium"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the mid-cycle gonadotropin peak and the primary secretory product of the corpus luteum.",
+    "explanation": "Rapid secretion of LH leading to its maximum level during mid-cycle (LH surge) induces rupture of the Graafian follicle and release of the ovum. The remaining follicle transforms into the corpus luteum, which secretes large amounts of progesterone to maintain the endometrium.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-soap-469-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "In a histology lab, Tissue Sample 1 lines the inner surface of bronchioles and fallopian tubes to propel mucus or ova in a specific direction, while Tissue Sample 2 lines the dry surface of the skin and moist surface of the buccal cavity to protect against chemical and mechanical stress. Identify Tissue 1 and Tissue 2, respectively.",
+    "options": [
+      "Ciliated epithelium and compound (stratified) epithelium",
+      "Glandular epithelium and simple squamous epithelium",
+      "Brush-bordered cuboidal epithelium and adipose connective tissue",
+      "Transitional epithelium and simple columnar epithelium"
+    ],
+    "correctIndex": 0,
+    "hint": "Match directional particle movement (cilia) and multi-layered protection (compound epithelium).",
+    "explanation": "Ciliated epithelium (columnar or cuboidal cells bearing cilia) lines hollow organs like bronchioles and fallopian tubes to move particles/ova in one direction. Multi-layered compound epithelium provides protection against mechanical and chemical stress on skin and in the buccal cavity.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-bpc-469-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Case Study: In a carbohydrate analysis, aqueous solutions of glucose and maltose give positive Tollens' and Benedict's tests, whereas an aqueous solution of sucrose tests negative with both reagents. Why is sucrose a non-reducing sugar while maltose is a reducing sugar?",
+    "options": [
+      "In sucrose, the glycosidic bond links $\\text{C}1$ of $\\alpha$-D-glucose to $\\text{C}2$ of $\\beta$-D-fructose, locking both reducing groups; in maltose, $\\text{C}1$ of one glucose unit remains free",
+      "Sucrose is a polysaccharide with no glycosidic bonds, whereas maltose is a monosaccharide",
+      "Sucrose contains only $\\text{L}$-glucose units, which cannot react with $\\text{Cu}^{2+}$",
+      "Maltose hydrolyses spontaneously in neutral water, whereas sucrose is completely insoluble"
+    ],
+    "correctIndex": 0,
+    "hint": "Check which anomeric carbons participate in the glycosidic linkage of sucrose ($\\text{C}1-\\text{C}2$) versus maltose ($\\text{C}1-\\text{C}4$).",
+    "explanation": "In sucrose, both the aldehydic $\\text{C}1$ of $\\alpha$-D-glucose and the ketonic $\\text{C}2$ of $\\beta$-D-fructose are tied up in the glycosidic bond, leaving no free hemiacetal/hemiketal group. In maltose ($\\text{C}1-\\text{C}4$ linkage), the second glucose unit retains a free $\\text{C}1$ aldehyde/hemiacetal group, making it reducing.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cb-469-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Using VSEPR theory, how many lone pairs are present on the central atom of $\\text{SF}_4$, $\\text{XeF}_4$, and $\\text{ClF}_3$, respectively, and what is the molecular geometry of $\\text{SF}_4$?",
+    "options": [
+      "$1, 2, 2$ lone pairs; $\\text{SF}_4$ has see-saw geometry",
+      "$2, 2, 1$ lone pairs; $\\text{SF}_4$ has tetrahedral geometry",
+      "$1, 2, 3$ lone pairs; $\\text{SF}_4$ has square planar geometry",
+      "$0, 2, 2$ lone pairs; $\\text{SF}_4$ has trigonal bipyramidal geometry"
+    ],
+    "correctIndex": 0,
+    "hint": "Count valence electrons on $\\text{S}$ ($6$), $\\text{Xe}$ ($8$), and $\\text{Cl}$ ($7$) minus the electrons used in single bonds to $\\text{F}$.",
+    "explanation": "In $\\text{SF}_4$, $\\text{S}$ ($6$ valence $e^-$) uses $4$ in $\\text{S}-\\text{F}$ bonds, leaving $1$ lone pair ($4\\text{ bp} + 1\\text{ lp} \\implies$ see-saw shape). In $\\text{XeF}_4$, $\\text{Xe}$ ($8$ valence $e^-$) leaves $2$ lone pairs (square planar). In $\\text{ClF}_3$, $\\text{Cl}$ ($7$ valence $e^-$) leaves $2$ lone pairs (T-shaped).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ck-469-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "For a first-order reaction, $75\\%$ of the initial reactant is consumed in $40\\text{ minutes}$. How much total time (from $t = 0$) is required for $87.5\\%$ of the reactant to be consumed?",
+    "options": [
+      "$60\\text{ minutes}$",
+      "$80\\text{ minutes}$",
+      "$50\\text{ minutes}$",
+      "$45\\text{ minutes}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$75\\%$ completion corresponds to $2$ half-lives ($25\\%$ remaining), and $87.5\\%$ completion corresponds to $3$ half-lives ($12.5\\%$ remaining).",
+    "explanation": "At $75\\%$ completion, $\\frac{1}{4} = \\left(\\frac{1}{2}\\right)^2$ of the reactant remains, so $2 t_{1/2} = 40\\text{ min} \\implies t_{1/2} = 20\\text{ min}$. At $87.5\\%$ completion, $\\frac{1}{8} = \\left(\\frac{1}{2}\\right)^3$ remains, requiring $3 t_{1/2} = 3 \\times 20 = 60\\text{ minutes}$.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-ct-469-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Match the thermodynamic equations in List I with their physical significance in List II:\nList I:\n(A) $\\Delta H = \\Delta U + \\Delta n_g RT$\n(B) $\\Delta G^\\circ = -RT \\ln K_{\\text{eq}}$\n(C) $C_p - C_v = R$\n(D) $\\Delta S_{\\text{total}} > 0$\n\nList II:\n(I) Difference between molar heat capacities of $1\\text{ mol}$ of an ideal gas\n(II) Second-law criterion for a spontaneous process\n(III) Relates standard Gibbs free energy change to equilibrium constant\n(IV) Relates enthalpy change and internal energy change for a gaseous reaction at constant $T$",
+    "options": [
+      "(A)-(IV), (B)-(III), (C)-(I), (D)-(II)",
+      "(A)-(III), (B)-(IV), (C)-(I), (D)-(II)",
+      "(A)-(IV), (B)-(III), (C)-(II), (D)-(I)",
+      "(A)-(I), (B)-(III), (C)-(IV), (D)-(II)"
+    ],
+    "correctIndex": 0,
+    "hint": "Match Mayer's relation ($C_p - C_v = R$) and the spontaneity condition ($\\Delta S_{\\text{total}} > 0$).",
+    "explanation": "$\\Delta H = \\Delta U + \\Delta n_g RT$ connects enthalpy and internal energy changes for gaseous reactions (IV); $\\Delta G^\\circ = -RT\\ln K_{\\text{eq}}$ links standard free energy to $K_{\\text{eq}}$ (III); $C_p - C_v = R$ is Mayer's relation for an ideal gas (I); and $\\Delta S_{\\text{total}} > 0$ defines spontaneity (II).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-chem-cc-469-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What are the IUPAC name and the coordination number of platinum in the neutral coordination complex $[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}(\\text{NO}_2)]$?",
+    "options": [
+      "diamminechloridonitrito-N-platinum(II) and coordination number $4$",
+      "diamminechloridonitrito-N-platinate(II) and coordination number $4$",
+      "chloridodiamminenitroplatinum(IV) and coordination number $6$",
+      "diamminechloridonitrito-O-platinum(II) and coordination number $3$"
+    ],
+    "correctIndex": 0,
+    "hint": "List ligands alphabetically (`ammine`, `chlorido`, `nitrito-N`), and sum the monodentate ligands for coordination number.",
+    "explanation": "The complex is neutral, so the metal retains the name `platinum`. Ligands are named alphabetically (`diammine`, `chlorido`, `nitrito-N`), and platinum's oxidation state is $+2$ ($0 - 1 - 1 + x = 0 \\implies x = +2$), giving `diamminechloridonitrito-N-platinum(II)` with $4$ monodentate ligands (coordination number $4$).",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

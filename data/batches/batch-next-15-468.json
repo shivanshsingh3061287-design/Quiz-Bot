@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jeem-phy-ce-468-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a balanced Wheatstone bridge, the four arms have resistances $P = 10\\,\\Omega$, $Q = 20\\,\\Omega$, $R = 15\\,\\Omega$, and $S$ (unknown), with a $10\\,\\Omega$ galvanometer connected across the bridge diagonal. When an ideal $18\\text{ V}$ DC battery is connected across the main input terminals, what are the value of $S$ at balance and the total current drawn from the battery?",
+    "options": [
+      "$S = 30\\,\\Omega$ and $I = 1.0\\text{ A}$",
+      "$S = 30\\,\\Omega$ and $I = 1.5\\text{ A}$",
+      "$S = 7.5\\,\\Omega$ and $I = 1.0\\text{ A}$",
+      "$S = 30\\,\\Omega$ and $I = 0.6\\text{ A}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the balance condition $\\frac{P}{Q} = \\frac{R}{S}$ first; at balance, zero current flows through the galvanometer.",
+    "explanation": "At balance, $\\frac{10}{20} = \\frac{15}{S} \\implies S = 30\\,\\Omega$. Since no current passes through the galvanometer, the two parallel branches have resistances $10 + 20 = 30\\,\\Omega$ and $15 + 30 = 45\\,\\Omega$, giving $R_{\\text{eq}} = \\frac{30 \\times 45}{30 + 45} = 18\\,\\Omega$. Thus the battery current is $I = \\frac{18\\text{ V}}{18\\,\\Omega} = 1.0\\text{ A}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-dnan-468-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding nuclear mass defect and binding energy:\nStatement I: In an exothermic nuclear reaction, the total rest mass of the products is slightly less than that of the reactants, and the mass difference $\\Delta m$ is released as energy $\\Delta E = (\\Delta m)c^2$.\nStatement II: For a nucleus of atomic number $Z$ and mass number $A$, the mass defect is $\\Delta M = [Zm_p + (A - Z)m_n] - M_{\\text{nucleus}}$, and $1\\text{ u}$ corresponds to an energy equivalent of approximately $931.5\\text{ MeV}$.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Einstein's mass-energy equivalence and the standard conversion $1\\text{ u} \\approx 931.5\\text{ MeV}/c^2$.",
+    "explanation": "Nuclear binding energy arises from the mass defect $\\Delta M$ between constituent nucleons and the bound nucleus, with $1\\text{ u}$ equivalent to $\\approx 931.5\\text{ MeV}$, and exothermic nuclear reactions convert lost rest mass into kinetic/radiative energy via $\\Delta E = (\\Delta m)c^2$. Both statements are true.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-emw-468-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 80,
+    "question": "A parallel-plate capacitor with circular plates of radius $R = 10\\text{ cm}$ is charged by a steady conduction current $I = 2.0\\text{ A}$. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m A}^{-1}$, what are the total displacement current $I_d$ between the plates and the induced magnetic field $B$ at a radial distance $r = 5\\text{ cm}$ from the axis inside the gap?",
+    "options": [
+      "$I_d = 2.0\\text{ A}$ and $B = 2.0 \\times 10^{-6}\\text{ T}$",
+      "$I_d = 2.0\\text{ A}$ and $B = 4.0 \\times 10^{-6}\\text{ T}$",
+      "$I_d = 1.0\\text{ A}$ and $B = 2.0 \\times 10^{-6}\\text{ T}$",
+      "$I_d = 2.0\\text{ A}$ and $B = 8.0 \\times 10^{-6}\\text{ T}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $I_d = I$ and the Ampere-Maxwell law for $r < R$: $B(2\\pi r) = \\mu_0 I_d \\left(\\frac{r^2}{R^2}\\right)$.",
+    "explanation": "By current continuity, $I_d = I = 2.0\\text{ A}$. Applying the Ampere-Maxwell law to a circular loop of radius $r = 0.05\\text{ m} < R = 0.10\\text{ m}$ gives $B = \\frac{\\mu_0 I_d r}{2\\pi R^2} = \\frac{(4\\pi \\times 10^{-7})(2.0)(0.05)}{2\\pi (0.10)^2} = 2.0 \\times 10^{-6}\\text{ T}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-ed-468-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices & Experimental Skills",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "In a Vernier callipers, $1$ main scale division ($\\text{MSD}$) equals $1\\text{ mm}$, and $10$ Vernier scale divisions ($\\text{VSD}$) coincide with $9\\text{ MSD}$. While measuring a cylinder's diameter, the Vernier zero lies just past $2.4\\text{ cm}$ on the main scale and the $6\\text{th}$ Vernier division aligns with a main scale mark. If the callipers has a positive zero error of $+0.02\\text{ cm}$, what is the true diameter?",
+    "options": [
+      "$2.44\\text{ cm}$",
+      "$2.46\\text{ cm}$",
+      "$2.48\\text{ cm}$",
+      "$2.42\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\text{LC} = 1\\text{ MSD} - 1\\text{ VSD} = 0.01\\text{ cm}$, find observed reading, and subtract the positive zero error.",
+    "explanation": "The least count is $\\text{LC} = 1\\text{ mm} - 0.9\\text{ mm} = 0.1\\text{ mm} = 0.01\\text{ cm}$. The observed reading is $2.4\\text{ cm} + 6(0.01\\text{ cm}) = 2.46\\text{ cm}$. Subtracting the positive zero error gives true diameter $= 2.46 - 0.02 = 2.44\\text{ cm}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-es-468-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 70,
+    "question": "A parallel-plate air capacitor of capacitance $C_0 = 12\\,\\mu\\text{F}$ is charged to $100\\text{ V}$ and then disconnected from the battery. A dielectric slab of dielectric constant $K = 4$ is then inserted to completely fill the inter-plate gap. What are the new capacitance and the final electrostatic energy stored?",
+    "options": [
+      "$48\\,\\mu\\text{F}$ and $15\\text{ mJ}$",
+      "$48\\,\\mu\\text{F}$ and $240\\text{ mJ}$",
+      "$3\\,\\mu\\text{F}$ and $15\\text{ mJ}$",
+      "$48\\,\\mu\\text{F}$ and $60\\text{ mJ}$"
+    ],
+    "correctIndex": 0,
+    "hint": "When disconnected from the battery, charge $Q$ stays constant, so $C = K C_0$ and $U = \\frac{Q^2}{2C} = \\frac{U_0}{K}$.",
+    "explanation": "Inserting the dielectric increases capacitance to $C = K C_0 = 4 \\times 12 = 48\\,\\mu\\text{F}$. Because the capacitor is isolated, charge $Q$ remains constant and stored energy drops by a factor of $K$: $U_0 = \\frac{1}{2}(12 \\times 10^{-6})(100)^2 = 60\\text{ mJ}$, so $U = \\frac{60\\text{ mJ}}{4} = 15\\text{ mJ}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-emi-468-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Assertion (A): In an ideal purely inductive AC circuit, the average power dissipated over a complete cycle is zero even though a non-zero alternating current flows through the coil.\nReason (R): In a pure inductor, the alternating current lags behind the applied alternating voltage by $\\phi = \\frac{\\pi}{2}$, making the power factor $\\cos\\phi = 0$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $P_{\\text{avg}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$ for a pure inductor.",
+    "explanation": "In a pure inductor, current lags voltage by $90^\\circ$, so the power factor $\\cos 90^\\circ = 0$ and $P_{\\text{avg}} = 0$ (wattless current). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-kin-468-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A stone is released from rest from the top of an $80\\text{ m}$ tall tower at $t = 0$. Taking $g = 10\\text{ m s}^{-2}$, what are the total time of fall and the distance covered by the stone during the last second of its fall?",
+    "options": [
+      "$4\\text{ s}$ and $35\\text{ m}$",
+      "$4\\text{ s}$ and $45\\text{ m}$",
+      "$4\\text{ s}$ and $25\\text{ m}$",
+      "$8\\text{ s}$ and $35\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find total time $t$ from $h = \\frac{1}{2}gt^2$, then compute $s_n = \\frac{g}{2}(2n - 1)$.",
+    "explanation": "From $80 = \\frac{1}{2}(10)t^2$, total fall time is $t = 4\\text{ s}$. The distance covered in the $4\\text{th}$ (last) second is $s_4 = 0 + \\frac{10}{2}(2 \\times 4 - 1) = 35\\text{ m}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-mem-468-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "A circular coil of $50$ turns and radius $10\\text{ cm}$ carries a steady current of $2.0\\text{ A}$. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T}\\cdot\\text{m A}^{-1}$, what are the magnetic field at the centre of the coil and the magnitude of its magnetic dipole moment?",
+    "options": [
+      "$2\\pi \\times 10^{-4}\\text{ T}$ and $\\pi\\text{ A}\\cdot\\text{m}^2$",
+      "$\\pi \\times 10^{-4}\\text{ T}$ and $\\pi\\text{ A}\\cdot\\text{m}^2$",
+      "$2\\pi \\times 10^{-4}\\text{ T}$ and $2\\pi\\text{ A}\\cdot\\text{m}^2$",
+      "$4\\pi \\times 10^{-4}\\text{ T}$ and $0.5\\pi\\text{ A}\\cdot\\text{m}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $B = \\frac{\\mu_0 N I}{2R}$ and $M = N I (\\pi R^2)$ with $R = 0.10\\text{ m}$.",
+    "explanation": "At the centre, $B = \\frac{(4\\pi \\times 10^{-7})(50)(2.0)}{2(0.10)} = 2\\pi \\times 10^{-4}\\text{ T}$. The magnetic dipole moment is $M = N I (\\pi R^2) = 50 \\times 2.0 \\times \\pi(0.10)^2 = \\pi\\text{ A}\\cdot\\text{m}^2$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-opt-468-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Case Study: A $2.0\\text{ cm}$ tall object is placed $30\\text{ cm}$ in front of a convex lens of focal length $+20\\text{ cm}$. What are the image distance $v$ and the height and nature of the image?",
+    "options": [
+      "$v = +60\\text{ cm}$; real, inverted, and $4.0\\text{ cm}$ tall",
+      "$v = +60\\text{ cm}$; virtual, erect, and $4.0\\text{ cm}$ tall",
+      "$v = -60\\text{ cm}$; virtual, erect, and $4.0\\text{ cm}$ tall",
+      "$v = +12\\text{ cm}$; real, inverted, and $0.8\\text{ cm}$ tall"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the thin lens formula $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$ with $u = -30\\text{ cm}$ and $f = +20\\text{ cm}$.",
+    "explanation": "From $\\frac{1}{v} = \\frac{1}{20} + \\frac{1}{-30} = \\frac{1}{60}$, we get $v = +60\\text{ cm}$ (real). Magnification is $m = \\frac{v}{u} = \\frac{60}{-30} = -2$, giving an inverted image of height $|-2| \\times 2.0 = 4.0\\text{ cm}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-ow-468-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A transverse progressive wave on a taut string is given by $y(x, t) = 0.04 \\sin(4\\pi t - 0.5\\pi x)$, where $x$ and $y$ are in metres and $t$ is in seconds. What are the wavelength $\\lambda$ and the wave speed $v$?",
+    "options": [
+      "$\\lambda = 4.0\\text{ m}$ and $v = 8.0\\text{ m s}^{-1}$",
+      "$\\lambda = 2.0\\text{ m}$ and $v = 4.0\\text{ m s}^{-1}$",
+      "$\\lambda = 4.0\\text{ m}$ and $v = 2.0\\text{ m s}^{-1}$",
+      "$\\lambda = 0.5\\text{ m}$ and $v = 8.0\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify $\\omega = 4\\pi\\text{ rad s}^{-1}$ and $k = 0.5\\pi\\text{ m}^{-1}$, then compute $\\lambda = \\frac{2\\pi}{k}$ and $v = \\frac{\\omega}{k}$.",
+    "explanation": "Comparing with $y = A\\sin(\\omega t - kx)$ gives $\\omega = 4\\pi\\text{ rad s}^{-1}$ and $k = 0.5\\pi\\text{ m}^{-1}$. Thus $\\lambda = \\frac{2\\pi}{0.5\\pi} = 4.0\\text{ m}$ and $v = \\frac{\\omega}{k} = \\frac{4\\pi}{0.5\\pi} = 8.0\\text{ m s}^{-1}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-psl-468-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A spherical water drop of radius $R = 1.0\\text{ mm}$ breaks into $8$ identical smaller droplets of equal radius $r$ at constant temperature. What are the radius $r$ of each small droplet and the net increase in total surface area?",
+    "options": [
+      "$r = 0.5\\text{ mm}$ and $\\Delta A = 4\\pi \\times 10^{-6}\\text{ m}^2$",
+      "$r = 0.5\\text{ mm}$ and $\\Delta A = 8\\pi \\times 10^{-6}\\text{ m}^2$",
+      "$r = 0.25\\text{ mm}$ and $\\Delta A = 4\\pi \\times 10^{-6}\\text{ m}^2$",
+      "$r = 0.5\\text{ mm}$ and $\\Delta A = 2\\pi \\times 10^{-6}\\text{ m}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use volume conservation $R^3 = 8r^3$ to find $r$, then compute $8(4\\pi r^2) - 4\\pi R^2$.",
+    "explanation": "Volume conservation gives $r = \\frac{R}{8^{1/3}} = \\frac{R}{2} = 0.5\\text{ mm}$. Total new area is $8 \\times 4\\pi (R/2)^2 = 8\\pi R^2$, so the area increase is $8\\pi R^2 - 4\\pi R^2 = 4\\pi R^2 = 4\\pi(10^{-3})^2 = 4\\pi \\times 10^{-6}\\text{ m}^2$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jeem-phy-wep-468-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "A $2\\text{ kg}$ block slides from rest down a frictionless curved ramp from a vertical height $h = 5\\text{ m}$ onto a smooth horizontal floor, where it compresses an ideal spring of force constant $k = 800\\text{ N m}^{-1}$ before momentarily coming to rest. Taking $g = 10\\text{ m s}^{-2}$, what is the maximum compression of the spring?",
+    "options": [
+      "$0.50\\text{ m}$",
+      "$0.25\\text{ m}$",
+      "$1.00\\text{ m}$",
+      "$0.40\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate initial gravitational potential energy $mgh$ to maximum elastic potential energy $\\frac{1}{2}kx^2$.",
+    "explanation": "By conservation of mechanical energy, $mgh = \\frac{1}{2}kx^2 \\implies 2 \\times 10 \\times 5 = \\frac{1}{2}(800)x^2 \\implies 100 = 400x^2 \\implies x = 0.50\\text{ m}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-bhw-468-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A monomeric antibody molecule ($\\text{H}_2\\text{L}_2$, such as $\\text{IgG}$) consists of $2$ heavy and $2$ light polypeptide chains forming $2$ antigen-binding sites. How many heavy-and-light polypeptide chains and how many antigen-binding sites are present in a pentameric $\\text{IgM}$ antibody (composed of $5$ such $\\text{H}_2\\text{L}_2$ units, excluding the J-chain)?",
+    "options": [
+      "$20$ polypeptide chains and $10$ antigen-binding sites",
+      "$10$ polypeptide chains and $5$ antigen-binding sites",
+      "$20$ polypeptide chains and $5$ antigen-binding sites",
+      "$10$ polypeptide chains and $10$ antigen-binding sites"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply the chain count ($4$) and binding-site count ($2$) of one $\\text{H}_2\\text{L}_2$ monomer by $5$.",
+    "explanation": "Each $\\text{H}_2\\text{L}_2$ monomer has $4$ polypeptide chains ($2\\text{ H} + 2\\text{ L}$) and $2$ antigen-binding sites. Five monomers in a pentameric $\\text{IgM}$ therefore contain $5 \\times 4 = 20$ polypeptide chains and $5 \\times 2 = 10$ antigen-binding sites.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-biotech-468-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding genetically engineered human insulin:\nStatement I: Mature human insulin consists of two short polypeptide chains (Chain A and Chain B) linked by disulphide bridges, whereas proinsulin contains an extra stretch called the C-peptide.\nStatement II: In 1983, Eli Lilly produced functional human insulin by expressing DNA sequences for Chains A and B separately in *E. coli*, extracting them, and linking them via disulphide bonds.",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true",
+      "Both Statement I and Statement II are false"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why mature insulin lacks C-peptide and how Eli Lilly overcame proinsulin processing in *E. coli*.",
+    "explanation": "Proinsulin contains the C-peptide, which is excised during maturation to leave Chains A and B joined by disulphide bonds. Eli Lilly bypassed bacterial processing by synthesizing A and B chains separately in *E. coli* and chemically joining them. Both statements are true.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "neet-bio-csf-468-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Under the Fluid Mosaic Model of the plasma membrane (Singer and Nicolson, 1972), how are membrane proteins classified on the basis of ease of extraction, and what property of the lipid bilayer permits their lateral movement?",
+    "options": [
+      "Peripheral (extrinsic) and integral (intrinsic) proteins; the quasi-fluid nature of the lipid bilayer",
+      "Fibrous and globular proteins; covalent cross-linking of cholesterol molecules",
+      "Carrier and channel proteins; rigid crystalline packing of saturated tails",
+      "Extrinsic and nuclear proteins; active ATP-driven flip-flop of proteins"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the NCERT distinction between surface-bound vs. embedded membrane proteins and the fluidity of lipids.",
+    "explanation": "Depending on ease of extraction, membrane proteins are classified as peripheral (lying on the surface) or integral (partially or wholly buried in the bilayer). The quasi-fluid nature of the phospholipid bilayer enables lateral movement of proteins within the membrane.",
+    "source": "NEET-UG Pattern (Original PYQ-Pattern)"
+  }
+]

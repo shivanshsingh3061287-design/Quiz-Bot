@@ -1,0 +1,317 @@
+[
+  {
+    "id": "jee-chem-cb-489-01",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a VSEPR geometry diagram for $\\text{BrF}_5$ ($\\text{AB}_5\\text{E}$ type), the central bromine atom has $5$ bond pairs and $1$ lone pair. What are the hybridisation of $\\text{Br}$, the electron-pair geometry, and the actual molecular shape?",
+    "options": [
+      "$sp^3d^2$ hybridisation; octahedral electron-pair geometry; square pyramidal molecular shape",
+      "$sp^3d$ hybridisation; trigonal bipyramidal electron-pair geometry; trigonal bipyramidal molecular shape",
+      "$sp^3d^2$ hybridisation; octahedral electron-pair geometry; pentagonal planar molecular shape",
+      "$sp^3$ hybridisation; tetrahedral electron-pair geometry; see-saw molecular shape"
+    ],
+    "correctIndex": 0,
+    "hint": "Count steric number $= 5\\text{ bond pairs} + 1\\text{ lone pair} = 6$, and remember that one octahedral position is occupied by the lone pair.",
+    "explanation": "With $5$ bond pairs and $1$ lone pair around $\\text{Br}$ (steric number $6$), the hybridisation is $sp^3d^2$ and the electron-pair geometry is octahedral. Removing one vertex for the lone pair leaves a square pyramidal molecular shape.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-ck-489-02",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): A positive catalyst increases the rate of a reversible chemical reaction without changing its equilibrium constant ($K$) or enthalpy change ($\\Delta H$).\nReason (R): A catalyst provides an alternative reaction pathway with a lower activation energy ($E_a$) for both the forward and reverse reactions by the same amount, increasing $k_f$ and $k_r$ by an equal factor.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that $K = k_f / k_r$ and $\\Delta H = E_{a,f} - E_{a,r}$.",
+    "explanation": "A catalyst lowers the transition-state barrier by the same $\\Delta E_a$ for both forward and reverse steps, so $k_f$ and $k_r$ increase by the same factor $e^{\\Delta E_a / RT}$. Consequently, $K = k_f / k_r$ and $\\Delta H = E_{a,f} - E_{a,r}$ remain unchanged. Both A and R are true, and R explains A.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-cep-489-03",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A Period 3 element $X$ has the following successive ionisation enthalpies (in $\\text{kJ mol}^{-1}$): $\\Delta_i H_1 = 577$, $\\Delta_i H_2 = 1816$, $\\Delta_i H_3 = 2745$, and $\\Delta_i H_4 = 11577$. Which group and element does $X$ represent, and what is the formula of its stable oxide?",
+    "options": [
+      "Group 13, Aluminium ($\\text{Al}$); stable oxide $\\text{Al}_2\\text{O}_3$",
+      "Group 2, Magnesium ($\\text{Mg}$); stable oxide $\\text{MgO}$",
+      "Group 14, Silicon ($\\text{Si}$); stable oxide $\\text{SiO}_2$",
+      "Group 1, Sodium ($\\text{Na}$); stable oxide $\\text{Na}_2\\text{O}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Locate the sharpest jump between successive ionisation enthalpies to determine the number of valence electrons.",
+    "explanation": "The dramatic jump between $\\Delta_i H_3$ ($2745\\text{ kJ mol}^{-1}$) and $\\Delta_i H_4$ ($11577\\text{ kJ mol}^{-1}$) shows that removing the $4\\text{th}$ electron breaks into a stable noble-gas core, meaning $X$ has $3$ valence electrons (Group 13). In Period 3, this is Aluminium ($\\text{Al}$), whose stable oxide is $\\text{Al}_2\\text{O}_3$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-cc-489-04",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two octahedral $\\text{Co}^{3+}$ ($3d^6$) complexes are studied in aqueous solution:\n- Complex P: $[\\text{Co(NH}_3)_6]^{3+}$ (diamagnetic, $\\mu = 0\\text{ BM}$)\n- Complex Q: $[\\text{CoF}_6]^{3-}$ (paramagnetic, $\\mu \\approx 4.9\\text{ BM}$)\nWhich option correctly identifies the hybridisation, orbital type, and crystal field splitting condition for P and Q?",
+    "options": [
+      "P is $d^2sp^3$ (inner orbital, $\\Delta_o > P$); Q is $sp^3d^2$ (outer orbital, $\\Delta_o < P$)",
+      "P is $sp^3d^2$ (outer orbital, $\\Delta_o < P$); Q is $d^2sp^3$ (inner orbital, $\\Delta_o > P$)",
+      "Both P and Q are $d^2sp^3$ inner orbital complexes",
+      "Both P and Q are $sp^3d^2$ outer orbital complexes"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare strong-field $\\text{NH}_3$ (low-spin $t_{2g}^6 e_g^0$) with weak-field $\\text{F}^-$ (high-spin $t_{2g}^4 e_g^2$).",
+    "explanation": "In $[\\text{Co(NH}_3)_6]^{3+}$, $\\Delta_o > P$ pairs all six $3d$ electrons into $t_{2g}^6 e_g^0$ ($\\mu = 0$), leaving two inner $3d$ orbitals available for $d^2sp^3$ hybridisation. In $[\\text{CoF}_6]^{3-}$, weak-field $\\text{F}^-$ gives $\\Delta_o < P$ and high-spin $t_{2g}^4 e_g^2$ ($4$ unpaired electrons, $\\mu = \\sqrt{24} \\approx 4.9\\text{ BM}$), requiring outer $4d$ orbitals ($sp^3d^2$).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-df-489-05",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Transition Metal Ion) with List II (Spin-Only Magnetic Moment $\\mu = \\sqrt{n(n+2)}\\text{ BM}$):\nList I:\nA. $\\text{Ti}^{3+}$ ($3d^1$)\nB. $\\text{Fe}^{2+}$ ($3d^6$)\nC. $\\text{Mn}^{2+}$ ($3d^5$)\nD. $\\text{Zn}^{2+}$ ($3d^{10}$)\nList II:\n1. $4.90\\text{ BM}$\n2. $0\\text{ BM}$\n3. $1.73\\text{ BM}$\n4. $5.92\\text{ BM}$",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Count unpaired electrons $n$: $d^1 \\to 1$, $d^6 \\to 4$, $d^5 \\to 5$, $d^{10} \\to 0$.",
+    "explanation": "$\\text{Ti}^{3+}$ ($n=1$) gives $\\sqrt{3} \\approx 1.73\\text{ BM}$ (A-3); $\\text{Fe}^{2+}$ ($n=4$) gives $\\sqrt{24} \\approx 4.90\\text{ BM}$ (B-1); $\\text{Mn}^{2+}$ ($n=5$) gives $\\sqrt{35} \\approx 5.92\\text{ BM}$ (C-4); and $\\text{Zn}^{2+}$ ($n=0$) gives $0\\text{ BM}$ (D-2).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-eq-489-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a pH titration curve plotting pH against volume $V$ of $0.1\\text{ M NaOH}$ added to $20\\text{ mL}$ of $0.1\\text{ M CH}_3\\text{COOH}$ ($pK_a = 4.76$), what are the pH at the half-equivalence point ($V = 10\\text{ mL}$) and the pH nature at the equivalence point ($V = 20\\text{ mL}$)?",
+    "options": [
+      "At half-equivalence $\\text{pH} = 4.76$ (buffer region); at equivalence $\\text{pH} > 7$ (basic due to acetate hydrolysis)",
+      "At half-equivalence $\\text{pH} = 7.00$; at equivalence $\\text{pH} = 7.00$",
+      "At half-equivalence $\\text{pH} = 4.76$; at equivalence $\\text{pH} < 7$ (acidic)",
+      "At half-equivalence $\\text{pH} = 9.24$; at equivalence $\\text{pH} > 7$"
+    ],
+    "correctIndex": 0,
+    "hint": "At half-equivalence $[\\text{A}^-] = [\\text{HA}]$, so $\\text{pH} = pK_a$; at equivalence, $\\text{CH}_3\\text{COO}^-$ hydrolyses in water.",
+    "explanation": "At $V = 10\\text{ mL}$, half of $\\text{CH}_3\\text{COOH}$ is converted to $\\text{CH}_3\\text{COO}^-$, so $[\\text{salt}] = [\\text{acid}]$ and $\\text{pH} = pK_a + \\log(1) = 4.76$. At $V = 20\\text{ mL}$ (equivalence), the solution contains $\\text{CH}_3\\text{COONa}$, which undergoes anionic hydrolysis ($\\text{CH}_3\\text{COO}^- + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{COOH} + \\text{OH}^-$), making $\\text{pH} > 7$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-hc-489-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In the Newman projection potential-energy diagram for rotation about the $\\text{C}2\\text{–C}3$ bond of $n$-butane, four conformations appear: anti ($180^\\circ$), gauche ($60^\\circ$), partially eclipsed ($120^\\circ$), and fully eclipsed ($0^\\circ$). What is the correct decreasing order of their stability?",
+    "options": [
+      "Anti $>$ Gauche $>$ Partially eclipsed $>$ Fully eclipsed",
+      "Gauche $>$ Anti $>$ Fully eclipsed $>$ Partially eclipsed",
+      "Fully eclipsed $>$ Partially eclipsed $>$ Gauche $>$ Anti",
+      "Anti $>$ Partially eclipsed $>$ Gauche $>$ Fully eclipsed"
+    ],
+    "correctIndex": 0,
+    "hint": "Staggered conformations are more stable than eclipsed conformations, and minimising $\\text{CH}_3\\text{–CH}_3$ steric repulsion lowers energy further.",
+    "explanation": "In $n$-butane, the anti conformation ($180^\\circ$) has zero torsional strain and minimal steric repulsion, making it most stable. Gauche ($60^\\circ$) is staggered with minor methyl–methyl repulsion. Partially eclipsed ($120^\\circ$) has $\\text{CH}_3\\text{–H}$ eclipsing, while fully eclipsed ($0^\\circ$) has severe $\\text{CH}_3\\text{–CH}_3$ eclipsing and is least stable.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-hal-489-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): Chlorobenzene is much less reactive towards nucleophilic substitution than chloroethane under ordinary conditions.\nReason (R): In chlorobenzene, resonance delocalisation of chlorine's lone pair into the benzene ring imparts partial double-bond character to the $\\text{C–Cl}$ bond, and the $sp^2$ carbon holds the bonding electrons more tightly than an $sp^3$ carbon.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Consider both resonance (partial double-bond character) and hybridisation ($sp^2$ vs $sp^3$) effects on $\\text{C–Cl}$ bond strength.",
+    "explanation": "Resonance in chlorobenzene strengthens and shortens the $\\text{C–Cl}$ bond via partial double-bond character, while the higher $s$-character ($33.3\\%$) of the $sp^2$ ring carbon further strengthens it compared to $sp^3$ chloroethane. Both A and R are true, and R explains A.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-on-489-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A reaction-scheme diagram starts with benzenediazonium chloride ($\\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$) at $273\\text{–}278\\text{ K}$ and splits into two coupling branches: Branch I reacts with phenol in mildly alkaline medium ($\\text{pH } 9\\text{–}10$) to give Product P, and Branch II reacts with aniline in mildly acidic medium ($\\text{pH } 4\\text{–}5$) to give Product Q. What are P and Q?",
+    "options": [
+      "P = *p*-hydroxyazobenzene (orange dye); Q = *p*-aminoazobenzene (yellow dye)",
+      "P = *p*-nitrophenol; Q = *p*-bromoaniline",
+      "P = phenyl benzoate; Q = acetanilide",
+      "P = *p*-aminoazobenzene (yellow dye); Q = *p*-hydroxyazobenzene (orange dye)"
+    ],
+    "correctIndex": 0,
+    "hint": "Azo coupling retains the $-\\text{N=N}-$ linkage at the para position of phenol and aniline.",
+    "explanation": "Benzenediazonium chloride undergoes electrophilic azo coupling with phenol in mildly basic medium to form *p*-hydroxyazobenzene (an orange dye, P) and with aniline in mildly acidic medium to form *p*-aminoazobenzene (a yellow dye, Q).",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-pb-489-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the 3D structural diagram of diborane ($\\text{B}_2\\text{H}_6$), how many $2$-centre-$2$-electron ($2c\\text{-}2e^-$) terminal $\\text{B–H}$ bonds and how many $3$-centre-$2$-electron ($3c\\text{-}2e^-$) bridging $\\text{B–H–B}$ bonds are present, and what is the hybridisation of each boron atom?",
+    "options": [
+      "$4$ terminal $2c\\text{-}2e^-$ bonds, $2$ bridging $3c\\text{-}2e^-$ bonds, and $sp^3$ hybridisation on each $\\text{B}$",
+      "$2$ terminal $2c\\text{-}2e^-$ bonds, $4$ bridging $3c\\text{-}2e^-$ bonds, and $sp^2$ hybridisation on each $\\text{B}$",
+      "$6$ terminal $2c\\text{-}2e^-$ bonds, $0$ bridging bonds, and $sp^2$ hybridisation on each $\\text{B}$",
+      "$4$ terminal $2c\\text{-}2e^-$ bonds, $2$ bridging $3c\\text{-}2e^-$ bonds, and $sp^2$ hybridisation on each $\\text{B}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Four $\\text{H}$ atoms lie in one plane as terminal bonds, while two $\\text{H}$ atoms bridge above and below the plane.",
+    "explanation": "Diborane ($\\text{B}_2\\text{H}_6$) contains $4$ coplanar terminal $2c\\text{-}2e^-$ $\\text{B–H}$ bonds and $2$ bridging $3c\\text{-}2e^-$ $\\text{B–H–B}$ ('banana') bonds perpendicular to that plane. Each boron atom is $sp^3$ hybridised.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-pbo-489-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In Kjeldahl's estimation of nitrogen, $0.50\\text{ g}$ of an organic compound is digested with conc. $\\text{H}_2\\text{SO}_4$, and the liberated $\\text{NH}_3$ is absorbed in $50\\text{ mL}$ of $0.5\\text{ M H}_2\\text{SO}_4$. The residual acid requires $60\\text{ mL}$ of $0.5\\text{ M NaOH}$ for complete neutralisation. What is the percentage of nitrogen in the compound?",
+    "options": [
+      "$56\\%$",
+      "$28\\%$",
+      "$42\\%$",
+      "$63\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember $0.5\\text{ M H}_2\\text{SO}_4 = 1.0\\text{ N H}_2\\text{SO}_4$; find the milliequivalents neutralised by $\\text{NH}_3$ and use $\\%\\text{N} = \\frac{1.4 \\times \\text{meq}}{w}$.",
+    "explanation": "Total milliequivalents of $\\text{H}_2\\text{SO}_4$ taken $= 50 \\times (0.5 \\times 2) = 50\\text{ meq}$. Residual acid neutralised by $\\text{NaOH} = 60 \\times 0.5 = 30\\text{ meq}$. Thus, $\\text{NH}_3$ consumed $50 - 30 = 20\\text{ meq}$ of acid, so $\\%\\text{N} = \\frac{1.4 \\times 20}{0.50} = 56\\%$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-re-489-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In a galvanic cell, a salt bridge maintains electrical neutrality in both half-cells while completing the internal circuit.\nReason (R): Inert electrolyte ions (such as $\\text{K}^+$ and $\\text{NO}_3^-$) from the salt bridge migrate into the cathode and anode compartments to balance excess charges without reacting with the half-cell electrolytes.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Think about what prevents charge build-up in the anode and cathode compartments as current flows.",
+    "explanation": "Without a salt bridge, positive charge would accumulate in the anode half-cell and negative charge in the cathode half-cell, halting current flow. The salt bridge allows inert ions to migrate and neutralise both compartments while completing the internal circuit. Both A and R are true, and R explains A.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-sol-489-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "What is the boiling point (in $\\text{K}$) of an aqueous solution prepared by dissolving $0.1\\text{ mol}$ of $\\text{CaCl}_2$ (assuming $100\\%$ dissociation) in $500\\text{ g}$ of water? (Given: $K_b = 0.52\\text{ K kg mol}^{-1}$ and normal boiling point of water $= 373.15\\text{ K}$).",
+    "options": [
+      "$373.46\\text{ K}$",
+      "$373.25\\text{ K}$",
+      "$373.36\\text{ K}$",
+      "$373.67\\text{ K}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\Delta T_b = i K_b m$ with van 't Hoff factor $i = 3$ for completely dissociated $\\text{CaCl}_2$.",
+    "explanation": "Molality $m = \\frac{0.1\\text{ mol}}{0.5\\text{ kg}} = 0.2\\text{ mol kg}^{-1}$. For complete dissociation of $\\text{CaCl}_2 \\to \\text{Ca}^{2+} + 2\\text{Cl}^-$, $i = 3$. Thus $\\Delta T_b = 3 \\times 0.52 \\times 0.2 = 0.312\\text{ K}$, and the boiling point is $373.15 + 0.312 = 373.462\\text{ K} \\approx 373.46\\text{ K}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-sbcc-489-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a stoichiometric conversion flowchart starting from $11.2\\text{ L}$ of $\\text{CO}_2(g)$ at STP (molar volume $= 22.4\\text{ L mol}^{-1}$), the sample is converted to moles ($n$), total number of oxygen atoms ($N_{\\text{O}}$), and mass ($m$). Which option gives the exact values of $n$, $N_{\\text{O}}$ (in terms of $N_A$), and $m$?",
+    "options": [
+      "$n = 0.5\\text{ mol}$, $N_{\\text{O}} = N_A$, $m = 22\\text{ g}$",
+      "$n = 0.5\\text{ mol}$, $N_{\\text{O}} = 0.5 N_A$, $m = 22\\text{ g}$",
+      "$n = 2.0\\text{ mol}$, $N_{\\text{O}} = 4 N_A$, $m = 88\\text{ g}$",
+      "$n = 0.5\\text{ mol}$, $N_{\\text{O}} = 1.5 N_A$, $m = 11\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Each $\\text{CO}_2$ molecule contains $2$ oxygen atoms and has a molar mass of $44\\text{ g mol}^{-1}$.",
+    "explanation": "Moles $n = \\frac{11.2}{22.4} = 0.5\\text{ mol}$. Since each $\\text{CO}_2$ molecule has $2$ oxygen atoms, $N_{\\text{O}} = 0.5 \\times 2 \\times N_A = N_A$. Mass $m = 0.5 \\times 44 = 22\\text{ g}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "jee-chem-td-489-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Given the standard enthalpy of combustion ($\\Delta_c H^\\circ$) values at $298\\text{ K}$:\n- $\\text{C(graphite)} + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$, $\\Delta H_1^\\circ = -393.5\\text{ kJ mol}^{-1}$\n- $\\text{H}_2(g) + \\frac{1}{2}\\text{O}_2(g) \\rightarrow \\text{H}_2\\text{O}(l)$, $\\Delta H_2^\\circ = -285.8\\text{ kJ mol}^{-1}$\n- $\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$, $\\Delta H_3^\\circ = -890.3\\text{ kJ mol}^{-1}$\nUsing Hess's law, what is the standard enthalpy of formation ($\\Delta_f H^\\circ$) of $\\text{CH}_4(g)$ at $298\\text{ K}$?",
+    "options": [
+      "$-74.8\\text{ kJ mol}^{-1}$",
+      "$+74.8\\text{ kJ mol}^{-1}$",
+      "$-211.0\\text{ kJ mol}^{-1}$",
+      "$-1855.4\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Combine the equations to obtain $\\text{C(graphite)} + 2\\text{H}_2(g) \\rightarrow \\text{CH}_4(g)$: $\\Delta_f H^\\circ = \\Delta H_1^\\circ + 2\\Delta H_2^\\circ - \\Delta H_3^\\circ$.",
+    "explanation": "By Hess's law, $\\Delta_f H^\\circ(\\text{CH}_4) = \\Delta H_1^\\circ + 2\\Delta H_2^\\circ - \\Delta H_3^\\circ = -393.5 + 2(-285.8) - (-890.3) = -393.5 - 571.6 + 890.3 = -74.8\\text{ kJ mol}^{-1}$.",
+    "source": "JEE-Main Pattern (Original PYQ-Pattern)"
+  }
+]

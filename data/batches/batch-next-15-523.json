@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_gs1_modern_history_523_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Assertion (A): The Cabinet Mission Plan (1946) rejected the Muslim League's demand for a fully sovereign, independent state of Pakistan.\nReason (R): The Mission reasoned that partitioning India into a sovereign Pakistan would not solve the communal minority problem and would disrupt administrative, economic, and defence unity, proposing instead a three-tier federal Union.",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is NOT the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Cabinet Mission's May 16, 1946 statement on why it rejected a sovereign Pakistan.",
+    "explanation": "Both A and R are true, and R directly explains A: the Cabinet Mission (1946) rejected a sovereign Pakistan because large non-Muslim minorities would still remain in Pakistan and large Muslim minorities in India, while communication and defence networks would be fractured; instead it proposed a three-tier Union of India with grouped provinces.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_sci_tech_523_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Standard",
+    "expectedTimeSec": 80,
+    "question": "Consider the following statements regarding nuclear energy:\nStatement-I: Current commercial nuclear power plants generate electricity through controlled nuclear fission of heavy nuclei such as Uranium-235.\nStatement-II: Controlled nuclear fusion reactions require extremely high temperatures (millions of kelvin) to overcome electrostatic repulsion between positively charged light nuclei.\n\nWhich of the statements given above is/are correct?",
+    "options": [
+      "Statement-I only",
+      "Statement-II only",
+      "Both Statement-I and Statement-II",
+      "Neither Statement-I nor Statement-II"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between commercial fission reactors and experimental fusion reactors (like ITER/tokamaks).",
+    "explanation": "Both statements are correct. Commercial nuclear reactors rely on controlled fission of fissile isotopes like U-235 or Pu-239, whereas fusion of light nuclei (deuterium-tritium) requires extreme temperatures to overcome the Coulomb barrier.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_csat_basic_numeracy_523_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 100,
+    "question": "Match List-I (Quantitative Problem) with List-II (Answer):\nList-I:\nA. Compound interest on ₹ $10,000$ at $10\\%$ p.a. for $2$ years (compounded annually)\nB. Speed (in km/h) of a $150\\text{ m}$ train crossing a pole in $10\\text{ s}$\nC. Area of a square whose diagonal is $10\\sqrt{2}\\text{ cm}$\nD. LCM of $12, 18,$ and $24$\n\nList-II:\n1. $54\\text{ km/h}$\n2. $72$\n3. ₹ $2,100$\n4. $100\\text{ cm}^2$\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $15\\text{ m/s}$ to km/h by multiplying by $\\frac{18}{5}$, and use $\\text{Area} = \\frac{1}{2} d^2$ for the square.",
+    "explanation": "CI $= 10000(1.1^2 - 1) = ₹ 2,100$ (A-3); train speed $= \\frac{150}{10} = 15\\text{ m/s} = 15 \\times \\frac{18}{5} = 54\\text{ km/h}$ (B-1); square area $= \\frac{1}{2}(10\\sqrt{2})^2 = 100\\text{ cm}^2$ (C-4); $\\text{LCM}(12, 18, 24) = 72$ (D-2).",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_csat_logical_reasoning_523_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 95,
+    "question": "Three integers $x, y,$ and $z$ satisfy the conditions that $(x + y)$ is odd and $(y + z)$ is odd. Consider the following statements:\nStatement-I: $(x + z)$ must be an even integer.\nStatement-II: The product $(x \\cdot z)$ must be an even integer.\n\nWhich of the statements given above is/are necessarily true?",
+    "options": [
+      "Statement-I only",
+      "Statement-II only",
+      "Both Statement-I and Statement-II",
+      "Neither Statement-I nor Statement-II"
+    ],
+    "correctIndex": 0,
+    "hint": "Determine the parity of $x$ and $z$ relative to $y$, and test $x = 1, y = 2, z = 3$.",
+    "explanation": "Since $x + y$ is odd, $x$ and $y$ have opposite parities; since $y + z$ is odd, $y$ and $z$ also have opposite parities. Thus $x$ and $z$ must have the SAME parity (both even or both odd), making $x + z$ necessarily even (Statement-I is true). However, if $x = 1, y = 2, z = 3$, then $x \\cdot z = 3$ is odd, so Statement-II is not necessarily true.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_medieval_523_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27 CSE",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 85,
+    "question": "Consider the following table of the four Buddhist Councils, their venues, and patron rulers:\nPair | Buddhist Council | Venue | Patron Ruler\n1 | First Council | Rajagriha | Ajatashatru\n2 | Second Council | Vaishali | Kalashoka\n3 | Third Council | Pataliputra | Ashoka\n4 | Fourth Council | Sarnath | Harshavardhana\n\nHow many of the above pairs are correctly matched?",
+    "options": [
+      "Only one pair",
+      "Only two pairs",
+      "Only three pairs",
+      "All four pairs"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall where and under which Kushana ruler the Fourth Buddhist Council was convened.",
+    "explanation": "Pairs 1, 2, and 3 are correctly matched. Pair 4 is incorrect because the Fourth Buddhist Council was held at Kundalvana in Kashmir under the patronage of the Kushana ruler Kanishka, not at Sarnath under Harshavardhana.",
+    "source": "PYQ-Pattern (UPSC Prelims)"
+  },
+  {
+    "id": "cbse_10_math_probability_523_06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "One card is drawn at random from a well-shuffled standard deck of $52$ playing cards. Consider the following table of events and their stated probabilities:\nRow | Event | Stated Probability\n1 | Drawing a red king | $\\frac{1}{26}$\n2 | Drawing a face card (Jack, Queen, or King) | $\\frac{3}{13}$\n3 | Drawing an ace of spades | $\\frac{1}{52}$\n4 | Drawing a black queen | $\\frac{1}{13}$\n\nWhich row in the table above lists an incorrect probability?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Count how many black queens (spades and clubs) exist in a 52-card deck.",
+    "explanation": "Row 4 is incorrect: there are $2$ black queens (Queen of Spades and Queen of Clubs) in a $52$-card deck, so the probability is $\\frac{2}{52} = \\frac{1}{26}$, not $\\frac{1}{13}$. Rows 1 ($2/52$), 2 ($12/52$), and 3 ($1/52$) are correct.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  },
+  {
+    "id": "cbse_10_math_quad_eq_523_07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of quadratic equations, their discriminants ($\\Delta = b^2 - 4ac$), and nature of roots:\nRow | Quadratic Equation | Discriminant ($\\Delta$) | Nature of Roots\n1 | $x^2 - 4x + 4 = 0$ | $0$ | Two equal real roots\n2 | $x^2 - 5x + 6 = 0$ | $1$ | Two distinct real roots\n3 | $2x^2 + 3x + 5 = 0$ | $-31$ | No real roots\n4 | $3x^2 - 2x - 1 = 0$ | $-8$ | No real roots\n\nWhich row in the table above states an incorrect discriminant and nature of roots?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Carefully watch the sign of $c = -1$ when computing $b^2 - 4ac$ in Row 4.",
+    "explanation": "In Row 4, for $3x^2 - 2x - 1 = 0$, $\\Delta = (-2)^2 - 4(3)(-1) = 4 + 12 = 16 > 0$, so the equation has two distinct real roots (not $-8$ and no real roots). Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  },
+  {
+    "id": "cbse_10_math_real_numbers_523_08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Read the following problem carefully:\nA school librarian wants to arrange $84$ Mathematics books and $108$ Science books into equal stacks such that each stack contains books of only one subject and every stack has the same maximum possible number of books.\n\nWhat is the maximum number of books in each stack, and how many total stacks will be formed?",
+    "options": [
+      "$12$ books per stack; $16$ stacks",
+      "$6$ books per stack; $32$ stacks",
+      "$12$ books per stack; $18$ stacks",
+      "$24$ books per stack; $8$ stacks"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $\\text{HCF}(84, 108)$ for the stack size, then divide each count by the HCF and add.",
+    "explanation": "Prime factorizations: $84 = 2^2 \\times 3 \\times 7$ and $108 = 2^2 \\times 3^3$, so $\\text{HCF}(84, 108) = 2^2 \\times 3 = 12$ books per stack. Total number of stacks $= \\frac{84}{12} + \\frac{108}{12} = 7 + 9 = 16$ stacks.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  },
+  {
+    "id": "cbse_10_math_app_trig_523_09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "From the top of a $60\\text{ m}$ high lighthouse, the angles of depression of two ships on the same side of the lighthouse are $30^\\circ$ and $60^\\circ$. Calculate the exact distance between the two ships.",
+    "options": [
+      "$20\\sqrt{3}\\text{ m}$",
+      "$40\\sqrt{3}\\text{ m}$",
+      "$60\\sqrt{3}\\text{ m}$",
+      "$40\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the horizontal distances $d_1 = \\frac{60}{\\tan 60^\\circ}$ and $d_2 = \\frac{60}{\\tan 30^\\circ}$, then subtract $d_2 - d_1$.",
+    "explanation": "The horizontal distance of the closer ship is $d_1 = \\frac{60}{\\tan 60^\\circ} = \\frac{60}{\\sqrt{3}} = 20\\sqrt{3}\\text{ m}$, and that of the farther ship is $d_2 = \\frac{60}{\\tan 30^\\circ} = 60\\sqrt{3}\\text{ m}$. Hence the distance between the two ships is $60\\sqrt{3} - 20\\sqrt{3} = 40\\sqrt{3}\\text{ m}$.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  },
+  {
+    "id": "cbse_10_math_statistics_523_10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following grouped frequency distribution of marks obtained by $30$ students:\nClass Interval | Frequency ($f_i$) | Class Mark ($x_i$)\n$0 - 10$ | $4$ | $5$\n$10 - 20$ | $6$ | $15$\n$20 - 30$ | $12$ | $25$\n$30 - 40$ | $8$ | $35$\n\nUsing the table above, identify the modal class and calculate the mean of the distribution.",
+    "options": [
+      "Modal class: $20 - 30$; Mean $= 23$",
+      "Modal class: $30 - 40$; Mean $= 23$",
+      "Modal class: $20 - 30$; Mean $= 25$",
+      "Modal class: $10 - 20$; Mean $= 21$"
+    ],
+    "correctIndex": 0,
+    "hint": "The modal class has the maximum frequency; compute $\\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i}$.",
+    "explanation": "The highest frequency is $12$, so the modal class is $20 - 30$. Computing $\\sum f_i x_i = 4(5) + 6(15) + 12(25) + 8(35) = 20 + 90 + 300 + 280 = 690$, and $\\sum f_i = 30$, gives Mean $= 690 / 30 = 23$.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  },
+  {
+    "id": "cbse_10_math_surf_area_vol_523_11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A solid toy is in the form of a hemisphere surmounted by a right circular cone of the same base radius $r = 7\\text{ cm}$. If the vertical height of the conical part is $h = 24\\text{ cm}$, calculate the total surface area of the toy (take $\\pi = \\frac{22}{7}$).",
+    "options": [
+      "$704\\text{ cm}^2$",
+      "$858\\text{ cm}^2$",
+      "$924\\text{ cm}^2$",
+      "$1012\\text{ cm}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find slant height $l = \\sqrt{r^2 + h^2}$, then add the curved surface areas of the cone ($\\pi r l$) and hemisphere ($2\\pi r^2$).",
+    "explanation": "Slant height of the cone is $l = \\sqrt{7^2 + 24^2} = \\sqrt{49 + 576} = 25\\text{ cm}$. Total surface area $= \\pi r l + 2\\pi r^2 = \\pi r (l + 2r) = \\frac{22}{7} \\times 7 \\times (25 + 14) = 22 \\times 39 = 858\\text{ cm}^2$.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  },
+  {
+    "id": "cbse_10_math_triangles_523_12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Given that $\\triangle ABC \\sim \\triangle DEF$ with corresponding side ratio $\\frac{AB}{DE} = \\frac{2}{3}$, consider the following table of ratios:\nRow | Geometric Quantity | Stated Ratio ($\\triangle ABC : \\triangle DEF$)\n1 | Corresponding sides $BC : EF$ | $2 : 3$\n2 | Perimeters | $2 : 3$\n3 | Corresponding medians | $2 : 3$\n4 | Areas $\\text{ar}(\\triangle ABC) : \\text{ar}(\\triangle DEF)$ | $2 : 3$\n\nWhich row in the table above lists an incorrect ratio?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the theorem relating the areas of two similar triangles to the ratio of their corresponding sides.",
+    "explanation": "Row 4 is incorrect: the ratio of the areas of two similar triangles equals the SQUARE of the ratio of their corresponding sides, i.e., $(2/3)^2 = 4 : 9$, not $2 : 3$. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  },
+  {
+    "id": "cbse_10_sci_chem_reactions_523_13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following table of balanced chemical equations and their reaction classifications:\nRow | Balanced Chemical Equation | Reaction Type\n1 | $2\\text{Mg}(s) + \\text{O}_2(g) \\rightarrow 2\\text{MgO}(s)$ | Combination reaction\n2 | $2\\text{FeSO}_4(s) \\xrightarrow{\\Delta} \\text{Fe}_2\\text{O}_3(s) + \\text{SO}_2(g) + \\text{SO}_3(g)$ | Thermal decomposition reaction\n3 | $\\text{Fe}(s) + \\text{CuSO}_4(aq) \\rightarrow \\text{FeSO}_4(aq) + \\text{Cu}(s)$ | Displacement reaction\n4 | $\\text{Na}_2\\text{SO}_4(aq) + \\text{BaCl}_2(aq) \\rightarrow \\text{BaSO}_4(s) + 2\\text{NaCl}(aq)$ | Combination reaction\n\nWhich row in the table above states an incorrect reaction type?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Observe the exchange of ions between $\\text{Na}_2\\text{SO}_4$ and $\\text{BaCl}_2$ forming a white precipitate of $\\text{BaSO}_4$.",
+    "explanation": "Row 4 is incorrect: the reaction between sodium sulphate and barium chloride is a Double Displacement (and precipitation) reaction, not a combination reaction. Rows 1, 2, and 3 are correctly classified.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  },
+  {
+    "id": "cbse_10_sci_light_523_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Read the following case carefully:\nA student places a lighted candle $30\\text{ cm}$ in front of a concave mirror of focal length $f = -15\\text{ cm}$ and moves a screen to capture a sharp image.\n\nAt what position must the screen be placed, and what are the nature and size of the image formed?",
+    "options": [
+      "$30\\text{ cm}$ in front of the mirror; real, inverted, and same size",
+      "$15\\text{ cm}$ in front of the mirror; real, inverted, and diminished",
+      "$30\\text{ cm}$ behind the mirror; virtual, erect, and magnified",
+      "$60\\text{ cm}$ in front of the mirror; real, inverted, and magnified"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice that $|u| = 30\\text{ cm} = 2|f|$, meaning the candle is placed at the centre of curvature $C$.",
+    "explanation": "Using $\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = \\frac{1}{-15} - \\frac{1}{-30} = -\\frac{1}{30}$, we get $v = -30\\text{ cm}$ ($30\\text{ cm}$ in front of the mirror) and magnification $m = -\\frac{v}{u} = -1$. Thus the image is real, inverted, and of the same size.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  },
+  {
+    "id": "cbse_10_sst_dev_sectors_523_15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following table of economic sectors and representative employment/activities in India:\nRow | Sector | Example Activity / Work Condition\n1 | Primary Sector | Dairy farming, forestry, and mining\n2 | Secondary Sector | Cotton textile manufacturing and sugar milling\n3 | Tertiary Sector | Banking, transport, and software services\n4 | Unorganised Sector | Public sector bank employment with fixed hours, job security, and paid leave\n\nWhich row in the table above is incorrectly matched?",
+    "options": [
+      "Row 1",
+      "Row 2",
+      "Row 3",
+      "Row 4"
+    ],
+    "correctIndex": 3,
+    "hint": "Recall the defining employment protections of the Organised Sector versus the Unorganised Sector.",
+    "explanation": "Row 4 is incorrectly matched: regular employment with fixed working hours, job security, and paid leave belongs to the Organised Sector, whereas the Unorganised Sector consists of small, scattered units largely outside government regulation without assured benefits. Rows 1, 2, and 3 are correct.",
+    "source": "PYQ-Pattern (CBSE Class 10)"
+  }
+]

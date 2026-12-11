@@ -1,0 +1,317 @@
+[
+  {
+    "id": "ssc-qa-tw-496-01",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "$A$ can complete a piece of work in $12\\text{ days}$ and $B$ can complete it in $18\\text{ days}$. They start working together, but $A$ leaves $3\\text{ days}$ before the completion of the work. In how many total days is the entire work completed?",
+    "options": [
+      "$9\\text{ days}$",
+      "$8\\text{ days}$",
+      "$10\\text{ days}$",
+      "$7.5\\text{ days}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Assume total work $= \\text{LCM}(12, 18) = 36\\text{ units}$; compute the work done by $B$ alone in the final $3$ days, then divide the rest by their combined rate.",
+    "explanation": "Let total work $= 36\\text{ units}$, so $A$'s rate $= 3\\text{ units/day}$ and $B$'s rate $= 2\\text{ units/day}$. In the last $3\\text{ days}$, $B$ alone completes $3 \\times 2 = 6\\text{ units}$. The remaining $36 - 6 = 30\\text{ units}$ were completed together at $3 + 2 = 5\\text{ units/day}$, taking $\\frac{30}{5} = 6\\text{ days}$. Total time $= 6 + 3 = 9\\text{ days}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-tsd-496-02",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A train $180\\text{ m}$ long is running at a uniform speed of $72\\text{ km h}^{-1}$. How much time (in seconds) will it take to completely cross a $220\\text{ m}$ long bridge?",
+    "options": [
+      "$20\\text{ s}$",
+      "$11\\text{ s}$",
+      "$18\\text{ s}$",
+      "$25\\text{ s}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $72\\text{ km h}^{-1}$ to $\\text{m s}^{-1}$ by multiplying by $\\frac{5}{18}$, and sum both lengths for total distance.",
+    "explanation": "Speed $= 72 \\times \\frac{5}{18} = 20\\text{ m s}^{-1}$. Total distance to cross the bridge completely $= 180 + 220 = 400\\text{ m}$. Time $= \\frac{400}{20} = 20\\text{ s}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "ssc-qa-th-496-03",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "If $\\sin\\theta + \\cos\\theta = \\frac{\\sqrt{5}}{2}$ ($0^\\circ < \\theta < 90^\\circ$), what are the values of $\\sin\\theta\\cos\\theta$ and $\\sin^4\\theta + \\cos^4\\theta$?",
+    "options": [
+      "$\\sin\\theta\\cos\\theta = \\frac{1}{8}$ and $\\sin^4\\theta + \\cos^4\\theta = \\frac{31}{32}$",
+      "$\\sin\\theta\\cos\\theta = \\frac{1}{4}$ and $\\sin^4\\theta + \\cos^4\\theta = \\frac{7}{8}$",
+      "$\\sin\\theta\\cos\\theta = \\frac{1}{8}$ and $\\sin^4\\theta + \\cos^4\\theta = \\frac{15}{16}$",
+      "$\\sin\\theta\\cos\\theta = \\frac{1}{2}$ and $\\sin^4\\theta + \\cos^4\\theta = \\frac{1}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Square $\\sin\\theta + \\cos\\theta$ to find $\\sin\\theta\\cos\\theta$, then use $\\sin^4\\theta + \\cos^4\\theta = 1 - 2\\sin^2\\theta\\cos^2\\theta$.",
+    "explanation": "Squaring $\\sin\\theta + \\cos\\theta = \\frac{\\sqrt{5}}{2}$ gives $1 + 2\\sin\\theta\\cos\\theta = \\frac{5}{4} \\implies \\sin\\theta\\cos\\theta = \\frac{1}{8}$. Next, $\\sin^4\\theta + \\cos^4\\theta = (\\sin^2\\theta + \\cos^2\\theta)^2 - 2\\sin^2\\theta\\cos^2\\theta = 1 - 2\\left(\\frac{1}{8}\\right)^2 = 1 - \\frac{1}{32} = \\frac{31}{32}$.",
+    "source": "SSC-CGL Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-bndi-496-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A positive integer $N$ leaves a remainder of $3$ when divided by $5$, a remainder of $4$ when divided by $6$, and a remainder of $5$ when divided by $7$. What is the smallest such positive integer $N$, and what remainder does this $N$ leave when divided by $11$?",
+    "options": [
+      "$N = 208$ and remainder when divided by $11$ is $10$",
+      "$N = 212$ and remainder when divided by $11$ is $3$",
+      "$N = 208$ and remainder when divided by $11$ is $8$",
+      "$N = 418$ and remainder when divided by $11$ is $0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Note that $5 - 3 = 6 - 4 = 7 - 5 = 2$, so $N + 2$ is a multiple of $\\operatorname{LCM}(5, 6, 7)$.",
+    "explanation": "Since each divisor exceeds its remainder by $2$, $N + 2$ is divisible by $\\operatorname{LCM}(5, 6, 7) = 210$. The smallest positive solution is $N = 210 - 2 = 208$. Dividing $208$ by $11$: $208 = 11 \\times 18 + 10$, so the remainder is $10$.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-csat-clr-496-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements on formal logic:\nStatement I: A conditional statement \"If $P$, then $Q$\" ($P \\rightarrow Q$) is logically equivalent to its contrapositive \"If not $Q$, then not $P$\" ($\\neg Q \\rightarrow \\neg P$).\nStatement II: \"If $P$, then $Q$\" ($P \\rightarrow Q$) is always logically equivalent to its converse \"If $Q$, then $P$\" ($Q \\rightarrow P$).\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Test with an example: \"If it is a square, then it is a rectangle\" vs its converse \"If it is a rectangle, then it is a square.\"",
+    "explanation": "A conditional $P \\rightarrow Q$ is always logically equivalent to its contrapositive $\\neg Q \\rightarrow \\neg P$ (Statement I is correct). However, the converse $Q \\rightarrow P$ is not logically equivalent to $P \\rightarrow Q$ (Statement II is incorrect).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-amac-496-06",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Historical Text) with List II (Author):\nList I:\nA. *Arthashastra*\nB. *Indica*\nC. *Harshacharita*\nD. *Rajatarangini*\nList II:\n1. Megasthenes\n2. Kalhana\n3. Kautilya (Chanakya)\n4. Banabhatta",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Kalhana wrote the chronicle of Kashmir (*Rajatarangini*), and Banabhatta was Harshavardhana's court poet.",
+    "explanation": "*Arthashastra* was authored by Kautilya (A-3); *Indica* by the Greek ambassador Megasthenes (B-1); *Harshacharita* by Banabhatta (C-4); and *Rajatarangini* by Kalhana (D-2).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ceni-496-07",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: The International Solar Alliance (ISA), jointly launched by India and France at COP21 in Paris (2015), has its headquarters in Gurugram, Haryana.\nStatement II: India's updated Nationally Determined Contribution (NDC) under the Paris Agreement includes a target to achieve about $50\\%$ cumulative electric power installed capacity from non-fossil fuel-based energy resources by 2030.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Verify both ISA's headquarters in NCR (Gurugram) and India's 2030 Panchamrit non-fossil power capacity target.",
+    "explanation": "Both statements are correct: the ISA Secretariat is headquartered in Gurugram, Haryana, and India's updated 2022 NDC commits to achieving roughly $50\\%$ cumulative installed electric power capacity from non-fossil fuel sources by 2030.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ge-496-08",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (International Environmental Agreement) with List II (Primary Mandate):\nList I:\nA. Ramsar Convention (1971)\nB. Montreal Protocol (1987)\nC. Basel Convention (1989)\nD. Stockholm Convention (2001)\nList II:\n1. Phasing out ozone-depleting substances\n2. Eliminating or restricting Persistent Organic Pollutants (POPs)\n3. Conservation and wise use of wetlands\n4. Controlling transboundary movements of hazardous wastes",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Ramsar protects wetlands, Montreal protects the ozone layer, Basel regulates hazardous waste, and Stockholm targets POPs.",
+    "explanation": "Ramsar Convention covers wetlands (A-3); Montreal Protocol targets ozone-depleting substances (B-1); Basel Convention regulates hazardous waste movement (C-4); and Stockholm Convention addresses Persistent Organic Pollutants (D-2).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-iesd-496-09",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Economic / Fiscal Term) with List II (Definition):\nList I:\nA. Primary Deficit\nB. Revenue Deficit\nC. Statutory Liquidity Ratio (SLR)\nD. Gini Coefficient\nList II:\n1. Revenue Expenditure minus Revenue Receipts\n2. Measure of income or wealth inequality ($0 =$ perfect equality, $1 =$ maximum inequality)\n3. Fiscal Deficit minus Interest Payments\n4. Share of NDTL banks must hold in liquid assets such as cash, gold, or approved government securities",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Primary Deficit isolates current-year borrowing excluding past debt-service interest.",
+    "explanation": "Primary Deficit equals Fiscal Deficit minus Interest Payments (A-3); Revenue Deficit equals Revenue Expenditure minus Revenue Receipts (B-1); SLR is the liquid-asset reserve requirement on NDTL (C-4); and the Gini Coefficient measures inequality (D-2).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-ip-496-10",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In India, the Union Council of Ministers is collectively responsible to the Lok Sabha, not to the Rajya Sabha.\nReason (R): Article 75(3) of the Constitution of India explicitly mandates that the Council of Ministers shall be collectively responsible to the House of the People (Lok Sabha), meaning a no-confidence motion can only be introduced in the Lok Sabha.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Article 75(3) of the Indian Constitution.",
+    "explanation": "Article 75(3) explicitly provides that the Council of Ministers is collectively responsible to the House of the People (Lok Sabha). Consequently, only the Lok Sabha can pass a motion of no-confidence to remove the government. Both A and R are true, and R explains A.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-mih-496-11",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Constitutional Act / Pact) with List II (Key Provision):\nList I:\nA. Indian Councils Act, 1909 (Morley-Minto Reforms)\nB. Government of India Act, 1919 (Montagu-Chelmsford Reforms)\nC. Government of India Act, 1935\nD. Gandhi-Irwin Pact, 1931\nList II:\n1. Introduced dyarchy in the provinces and bicameralism at the Centre\n2. Suspension of Civil Disobedience Movement and Congress participation in the Second Round Table Conference\n3. Introduced separate electorates for Muslims\n4. Abolished provincial dyarchy and introduced provincial autonomy",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "1909 introduced communal/separate electorates, 1919 introduced provincial dyarchy, and 1935 replaced it with provincial autonomy.",
+    "explanation": "The 1909 Act introduced separate electorates for Muslims (A-3); the 1919 Act introduced provincial dyarchy and central bicameralism (B-1); the 1935 Act introduced provincial autonomy (C-4); and the 1931 Gandhi-Irwin Pact led to Congress attending the Second Round Table Conference (D-2).",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "upsc-gs1-st-496-12",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A space agency operates two satellites: Satellite A in a Geostationary Orbit (GEO) at $\\approx 35{,}786\\text{ km}$ above the equator ($24$-hour period), and Satellite B in a Sun-Synchronous Polar Orbit (SSPO) at $\\approx 700\\text{ km}$ altitude. Which pair of primary applications matches Satellite A and Satellite B, respectively?",
+    "options": [
+      "Satellite A: Continuous telecommunications and weather monitoring over a fixed region; Satellite B: High-resolution Earth observation, mapping, and remote sensing",
+      "Satellite A: High-resolution low-altitude mapping; Satellite B: Fixed-dish DTH television broadcasting",
+      "Both Satellite A and Satellite B remain stationary over the equator",
+      "Satellite A completes an orbit in $90\\text{ minutes}$; Satellite B takes $24\\text{ hours}$"
+    ],
+    "correctIndex": 0,
+    "hint": "GEO satellites appear stationary over one longitude (ideal for comms/weather), while low-altitude polar SSPO satellites scan the entire globe under consistent solar illumination.",
+    "explanation": "A geostationary satellite (GEO) matches Earth's rotation over the equator, making it ideal for continuous regional telecommunications and meteorological observation. A low-Earth Sun-Synchronous Polar Orbit (SSPO) passes over all latitudes at consistent local solar times, ideal for high-resolution remote sensing and mapping.",
+    "source": "UPSC-Prelims Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-drs-496-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): In the sentence `Few students attended the optional workshop, so the teacher postponed it`, replacing `Few` with `A few` would contradict the reason for postponing the workshop.\nReason (R): `Few` carries a negative sense ('hardly any / not enough'), whereas `a few` carries a positive sense ('some / a small number') with plural countable nouns.\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish `few` (insufficient/hardly any) from `a few` (a small positive number).",
+    "explanation": "Because the teacher postponed the workshop, attendance was insufficient (`few` = hardly any). Changing `Few` to `A few` would imply a positive small turnout, contradicting the postponement. Both A and R are true, and R explains A.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-ffpp-496-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List I (*First Flight* Text) with List II (Author / Poet):\nList I:\nA. *Dust of Snow*\nB. *A Tiger in the Zoo*\nC. *A Letter to God*\nD. *The Trees*\nList II:\n1. Leslie Norris\n2. Adrienne Rich\n3. Robert Frost\n4. G.L. Fuentes",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Robert Frost wrote *Dust of Snow*, and G.L. Fuentes wrote *A Letter to God*.",
+    "explanation": "*Dust of Snow* is by Robert Frost (A-3); *A Tiger in the Zoo* is by Leslie Norris (B-1); *A Letter to God* is by G.L. Fuentes (C-4); and *The Trees* is by Adrienne Rich (D-2).",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse10-eng-fwf-496-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: In Guy de Maupassant's *The Necklace*, Matilda Loisel spends ten years in poverty repaying the debt for a replacement diamond necklace, only to learn at the end that the original borrowed necklace was an imitation worth at most five hundred francs.\nStatement II: In Victor Canning's *A Question of Trust*, Horace Danby successfully outwits the young lady in red and escapes with the jewels from Shotover Grange without ever being arrested.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall who actually outwitted whom in *A Question of Trust*.",
+    "explanation": "Statement I accurately describes the ironic ending of *The Necklace*. Statement II is incorrect because the young lady in red (a cleverer thief posing as the homeowner's wife) tricked Horace Danby into opening the safe without gloves, leading to his arrest two days later.",
+    "source": "CBSE-10 Pattern (Original PYQ-Pattern)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cbse12-bio-hhd-481-01",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A monomeric immunoglobulin G ($\\text{IgG}$) antibody molecule is represented as $H_2 L_2$, consisting of two identical heavy chains and two identical light chains. In a purified sample containing $500$ $\\text{IgG}$ molecules, what is the total number of polypeptide chains and the maximum number of antigen-binding sites (paratopes) present?",
+    "options": [
+      "$2000$ polypeptide chains and $1000$ antigen-binding sites",
+      "$1000$ polypeptide chains and $500$ antigen-binding sites",
+      "$2000$ polypeptide chains and $2000$ antigen-binding sites",
+      "$1000$ polypeptide chains and $2000$ antigen-binding sites"
+    ],
+    "correctIndex": 0,
+    "hint": "Each $H_2 L_2$ antibody has $4$ polypeptide chains and $2$ identical antigen-binding sites formed by the variable regions of one heavy and one light chain.",
+    "explanation": "Each monomeric $\\text{IgG}$ ($H_2 L_2$) molecule contains $2 + 2 = 4$ polypeptide chains and $2$ antigen-binding sites. Therefore, $500$ $\\text{IgG}$ molecules contain $500 \\times 4 = 2000$ polypeptide chains and $500 \\times 2 = 1000$ antigen-binding sites.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-hr-481-02",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A clinical hormonal profile across a $28$-day human menstrual cycle records three stages:\n- Phase I (Days 6–13): FSH and oestrogen rise gradually, regenerating the uterine endometrium.\n- Event X (Day 14): A sharp surge in LH and FSH triggers rupture of the Graafian follicle and release of the secondary oocyte.\n- Phase II (Days 15–28): The corpus luteum secretes large amounts of progesterone; if fertilisation does not occur, the corpus luteum degenerates.\nWhich option correctly identifies Phase I, Event X, Phase II, and the primary hormonal trigger for menstruation?",
+    "options": [
+      "Phase I = Follicular (proliferative) phase; Event X = Ovulation (LH surge); Phase II = Luteal (secretory) phase; menstruation is triggered by a sharp decline in progesterone",
+      "Phase I = Luteal phase; Event X = Implantation; Phase II = Follicular phase; menstruation is triggered by an LH surge",
+      "Phase I = Menstrual phase; Event X = Ovulation (progesterone surge); Phase II = Follicular phase; menstruation is triggered by rising oestrogen",
+      "Phase I = Secretory phase; Event X = Fertilisation; Phase II = Proliferative phase; menstruation is triggered by high hCG"
+    ],
+    "correctIndex": 0,
+    "hint": "Progesterone from the corpus luteum maintains the endometrium during the luteal phase; its withdrawal causes endometrial shedding.",
+    "explanation": "Days 6–13 correspond to the follicular (proliferative) phase, Day 14 marks ovulation driven by the LH surge, and Days 15–28 correspond to the luteal (secretory) phase. In the absence of fertilisation, degeneration of the corpus luteum causes a sharp drop in progesterone, leading to breakdown of the endometrium (menstruation).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mhw-481-03",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Microorganism) with List II (Commercial Bioactive Molecule / Organic Acid):\nList I:\nA. *Trichoderma polysporum*\nB. *Monascus purpureus*\nC. *Aspergillus niger*\nD. *Streptococcus*\nList II:\n1. Statins (blood-cholesterol lowering agent)\n2. Streptokinase ('clot buster')\n3. Cyclosporin A (immunosuppressive agent)\n4. Citric acid",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Match *Trichoderma polysporum* to cyclosporin A and *Monascus purpureus* to statins.",
+    "explanation": "*Trichoderma polysporum* produces cyclosporin A (A-3); *Monascus purpureus* produces statins (B-1); *Aspergillus niger* produces citric acid (C-4); and *Streptococcus* produces streptokinase (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-mbi-481-04",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a schematic diagram of the *lac* operon in *E. coli* in the presence of the inducer (lactose/allolactose), the regulatory gene *i* synthesises the repressor protein, which binds to the inducer. What happens to the operator region (*o*) and the structural genes (*lac z*, *lac y*, *lac a*)?",
+    "options": [
+      "The repressor is inactivated by the inducer and cannot bind to the operator; RNA polymerase transcribes *lac z*, *lac y*, and *lac a* into a polycistronic mRNA",
+      "The repressor binds tightly to the operator, blocking RNA polymerase and halting transcription of *z*, *y*, and *a*",
+      "The inducer binds directly to the promoter, preventing RNA polymerase from binding to *lac z*",
+      "Only *lac z* is transcribed into monocistronic mRNA, while *lac y* and *lac a* remain repressed"
+    ],
+    "correctIndex": 0,
+    "hint": "Allolactose inactivates the repressor protein so it cannot block the operator.",
+    "explanation": "In the presence of lactose (inducer), the inducer binds to the repressor protein synthesised by the *i* gene and inactivates it. Consequently, the repressor cannot bind to the operator (*o*), allowing RNA polymerase access to the promoter to transcribe *lac z*, *lac y*, and *lac a* as a single polycistronic mRNA.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-op-481-05",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "An ecologist models a bacterial population in a resource-limited bioreactor with carrying capacity $K = 1000$ individuals and intrinsic rate of natural increase $r = 0.2\\text{ hr}^{-1}$, using the Verhulst-Pearl logistic growth equation $\\frac{dN}{dt} = rN\\left(\\frac{K - N}{K}\\right)$. At what population size $N$ is the growth rate $\\frac{dN}{dt}$ maximum, and what is $\\left(\\frac{dN}{dt}\\right)_{\\max}$?",
+    "options": [
+      "$N = 500$ and $\\left(\\frac{dN}{dt}\\right)_{\\max} = 50\\text{ hr}^{-1}$",
+      "$N = 1000$ and $\\left(\\frac{dN}{dt}\\right)_{\\max} = 200\\text{ hr}^{-1}$",
+      "$N = 500$ and $\\left(\\frac{dN}{dt}\\right)_{\\max} = 100\\text{ hr}^{-1}$",
+      "$N = 250$ and $\\left(\\frac{dN}{dt}\\right)_{\\max} = 37.5\\text{ hr}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Logistic growth rate is maximum at the inflection point $N = \\frac{K}{2}$.",
+    "explanation": "In the Verhulst-Pearl logistic equation, $\\frac{dN}{dt}$ is maximised when $N = \\frac{K}{2} = \\frac{1000}{2} = 500$. Substituting $N = 500$ gives $\\left(\\frac{dN}{dt}\\right)_{\\max} = 0.2 \\times 500 \\times \\left(\\frac{1000 - 500}{1000}\\right) = 100 \\times 0.5 = 50\\text{ individuals hr}^{-1}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-piv-481-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements regarding T.H. Morgan's dihybrid crosses in *Drosophila melanogaster*:\nStatement I: The percentage of recombinants between the genes for white eye and yellow body ($1.3\\%$) was much lower than that between the genes for white eye and miniature wing ($37.2\\%$). \nStatement II: Genes located very close together on the same chromosome exhibit strong linkage and low recombination, whereas genes located farther apart on the same chromosome show higher recombination.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Recall that recombination frequency is directly proportional to the physical distance between linked genes on a chromosome.",
+    "explanation": "Morgan observed $1.3\\%$ recombination between white and yellow (tightly linked) and $37.2\\%$ recombination between white and miniature wing (loosely linked). Both Statement I and Statement II are correct.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-rh-481-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given below are two statements:\nStatement I: Copper-releasing IUDs (such as CuT, Cu7, and Multiload 375) increase phagocytosis of sperms within the uterus and release $\\text{Cu}$ ions that suppress sperm motility and fertilising capacity.\nStatement II: In ZIFT (Zygote Intra Fallopian Transfer), an embryo with more than $8$ blastomeres is transferred directly into the uterus.\nChoose the correct option:",
+    "options": [
+      "Statement I is correct, but Statement II is incorrect.",
+      "Both Statement I and Statement II are correct.",
+      "Both Statement I and Statement II are incorrect.",
+      "Statement I is incorrect, but Statement II is correct."
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish between ZIFT (into the fallopian tube, up to $8$ blastomeres) and IUT (into the uterus, $>8$ blastomeres).",
+    "explanation": "Statement I is correct regarding copper-releasing IUDs. Statement II is incorrect because ZIFT transfers a zygote or early embryo with up to $8$ blastomeres into the fallopian tube, whereas transferring an embryo with more than $8$ blastomeres into the uterus is called Intra Uterine Transfer (IUT).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-bio-srfp-481-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a diploid angiosperm with $2n = 24$ chromosomes, a plant produces $100$ viable seeds via normal meiosis and double fertilisation. What are (i) the chromosome number in the Primary Endosperm Nucleus (PEN), and (ii) the minimum total number of meiotic divisions required to produce $100$ functional pollen grains and $100$ functional embryo sacs?",
+    "options": [
+      "$36$ chromosomes in PEN, and $125$ meiotic divisions",
+      "$24$ chromosomes in PEN, and $125$ meiotic divisions",
+      "$36$ chromosomes in PEN, and $200$ meiotic divisions",
+      "$12$ chromosomes in PEN, and $50$ meiotic divisions"
+    ],
+    "correctIndex": 0,
+    "hint": "PEN is triploid ($3n$); $1$ PMC meiosis produces $4$ functional pollen grains, whereas $1$ MMC meiosis produces $1$ functional megaspore (embryo sac).",
+    "explanation": "Since $2n = 24$, $n = 12$. The PEN is formed by triple fusion ($2n$ polar nuclei $+ n$ male gamete $= 3n$), giving $3 \\times 12 = 36$ chromosomes. For $100$ functional pollen grains, $\\frac{100}{4} = 25$ meiotic divisions are needed; for $100$ functional embryo sacs, $100$ meiotic divisions are needed (only $1$ of $4$ megaspores survives per meiosis). Minimum total $= 25 + 100 = 125$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ape-481-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Reaction) with List II (Major Product / Observation):\nList I:\nA. Phenol + $\\text{Br}_2(\\text{aq})$\nB. Phenol + $\\text{CHCl}_3$ + $\\text{aq. NaOH}$ (Reimer-Tiemann reaction)\nC. Sodium phenoxide + $\\text{CO}_2$, followed by $\\text{H}^+$ (Kolbe's reaction)\nD. Ethanol + conc. $\\text{H}_2\\text{SO}_4$ at $413\\text{ K}$\nList II:\n1. Salicylaldehyde ($2$-hydroxybenzaldehyde)\n2. Ethoxyethane (diethyl ether)\n3. White precipitate of $2,4,6$-tribromophenol\n4. Salicylic acid ($2$-hydroxybenzoic acid)",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Reimer-Tiemann introduces a $-\\text{CHO}$ group, Kolbe's reaction introduces a $-\\text{COOH}$ group, and ethanol dehydration at $413\\text{ K}$ yields an ether.",
+    "explanation": "Phenol with aqueous bromine forms $2,4,6$-tribromophenol (A-3); Reimer-Tiemann reaction gives salicylaldehyde (B-1); Kolbe's reaction gives salicylic acid (C-4); and ethanol with conc. $\\text{H}_2\\text{SO}_4$ at $413\\text{ K}$ gives ethoxyethane (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-akc-481-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List I (Named Reaction) with List II (Functional Group Transformation):\nList I:\nA. Rosenmund reduction ($\\text{H}_2 / \\text{Pd-BaSO}_4$)\nB. Stephen reaction ($\\text{SnCl}_2 + \\text{HCl}$, then $\\text{H}_3\\text{O}^+$)\nC. Clemmensen reduction ($\\text{Zn-Hg} / \\text{conc. HCl}$)\nD. Hell-Volhard-Zelinsky (HVZ) reaction ($\\text{X}_2 / \\text{red P}$, then $\\text{H}_2\\text{O}$)\nList II:\n1. Nitrile ($-\\text{CN}$) to aldehyde ($-\\text{CHO}$)\n2. $\\alpha$-Halogenation of carboxylic acids\n3. Acyl chloride ($-\\text{COCl}$) to aldehyde ($-\\text{CHO}$)\n4. Carbonyl group ($>\\text{C=O}$) to methylene group ($-\\text{CH}_2-$)",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Rosenmund reduces acyl chlorides; Stephen reduces nitriles; Clemmensen reduces $>\\text{C=O}$ to $-\\text{CH}_2-$; HVZ halogenates at the $\\alpha$-carbon of carboxylic acids.",
+    "explanation": "Rosenmund reduction converts acyl chlorides to aldehydes (A-3); Stephen reaction converts nitriles to aldehydes (B-1); Clemmensen reduction reduces carbonyls to alkanes/$\\text{CH}_2$ (C-4); and HVZ reaction $\\alpha$-halogenates carboxylic acids (D-2).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-am-481-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "When $9.3\\text{ g}$ of aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$, molar mass $= 93\\text{ g mol}^{-1}$) is treated with excess bromine water, $2,4,6$-tribromoaniline ($\\text{C}_6\\text{H}_4\\text{Br}_3\\text{N}$, molar mass $= 330\\text{ g mol}^{-1}$) precipitates. Assuming an $80\\%$ yield, what mass of $2,4,6$-tribromoaniline is obtained?",
+    "options": [
+      "$26.4\\text{ g}$",
+      "$33.0\\text{ g}$",
+      "$16.5\\text{ g}$",
+      "$13.2\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate moles of aniline ($9.3 / 93$), multiply by $330\\text{ g mol}^{-1}$ for theoretical yield, then take $80\\%$.",
+    "explanation": "Moles of aniline $= \\frac{9.3}{93} = 0.1\\text{ mol}$. Since $1\\text{ mol}$ of aniline gives $1\\text{ mol}$ of $2,4,6$-tribromoaniline, the theoretical mass is $0.1 \\times 330 = 33.0\\text{ g}$. At $80\\%$ yield, actual mass $= 33.0 \\times 0.80 = 26.4\\text{ g}$.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-bm-481-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In the Haworth projection diagrams of $\\alpha$-D-($+$)-glucopyranose and $\\beta$-D-($+$)-glucopyranose, both cyclic hemiacetal structures have identical configurations at C-2, C-3, C-4, and C-5, but differ in the orientation of the $-\\text{H}$ and $-\\text{OH}$ groups at C-1. What are C-1 and this pair of stereoisomers called?",
+    "options": [
+      "C-1 is the anomeric carbon, and $\\alpha$- and $\\beta$-D-($+$)-glucopyranose are anomers",
+      "C-1 is the $\\omega$-carbon, and the two forms are structural chain isomers",
+      "C-1 is the penultimate carbon, and the two forms are enantiomers",
+      "C-1 is the glycosidic nitrogen, and the two forms are zwitterions"
+    ],
+    "correctIndex": 0,
+    "hint": "Cyclic monosaccharides that differ only in configuration at the hemiacetal/hemiketal carbon are called anomers.",
+    "explanation": "During cyclisation of D-glucose, the aldehyde carbon (C-1) becomes a new chiral hemiacetal centre called the anomeric carbon. The $\\alpha$- and $\\beta$-forms differing only in configuration at C-1 are known as anomers.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ck-481-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given below are two statements:\nStatement I: For a first-order reaction, the time required for $99.9\\%$ completion ($t_{99.9\\%}$) is approximately $10$ times its half-life ($t_{1/2}$).\nStatement II: For a zero-order reaction, the half-life $t_{1/2}$ is directly proportional to the initial concentration $[R]_0$ of the reactant.\nChoose the correct option:",
+    "options": [
+      "Both Statement I and Statement II are correct.",
+      "Statement I is correct, but Statement II is incorrect.",
+      "Statement I is incorrect, but Statement II is correct.",
+      "Both Statement I and Statement II are incorrect."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare $t_{99.9\\%} = \\frac{2.303}{k}\\log(1000)$ with $t_{1/2} = \\frac{0.693}{k}$, and recall $t_{1/2} = \\frac{[R]_0}{2k}$ for zero order.",
+    "explanation": "For a first-order reaction, $t_{99.9\\%} = \\frac{2.303}{k}\\log\\left(\\frac{100}{0.1}\\right) = \\frac{3 \\times 2.303}{k} \\approx \\frac{6.909}{k}$, which is $\\approx 10 \\times \\frac{0.693}{k} = 10\\,t_{1/2}$ (Statement I is correct). For a zero-order reaction, $t_{1/2} = \\frac{[R]_0}{2k} \\propto [R]_0$ (Statement II is correct).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-cc-481-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Assertion (A): $[\\text{Ni(CN)}_4]^{2-}$ is square planar and diamagnetic, whereas $[\\text{NiCl}_4]^{2-}$ is tetrahedral and paramagnetic.\nReason (R): $\\text{CN}^-$ is a strong-field ligand that pairs the $3d^8$ electrons of $\\text{Ni}^{2+}$ ($dsp^2$ hybridisation), whereas $\\text{Cl}^-$ is a weak-field ligand that leaves two $3d$ electrons unpaired ($sp^3$ hybridisation).\nChoose the correct option:",
+    "options": [
+      "Both A and R are true, and R is the correct explanation of A.",
+      "Both A and R are true, but R is not the correct explanation of A.",
+      "A is true, but R is false.",
+      "A is false, but R is true."
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the ligand field strength of $\\text{CN}^-$ and $\\text{Cl}^-$ in the spectrochemical series for $\\text{Ni}^{2+}$ ($d^8$).",
+    "explanation": "In both complexes, nickel is in the $+2$ oxidation state ($3d^8$). Strong-field $\\text{CN}^-$ forces pairing of electrons, vacating one $3d$ orbital for $dsp^2$ (square planar, diamagnetic). Weak-field $\\text{Cl}^-$ does not pair electrons, leading to $sp^3$ (tetrahedral, paramagnetic with $2$ unpaired electrons). Both A and R are true, and R explains A.",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  },
+  {
+    "id": "cbse12-chem-ec-481-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2025-26",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A conductivity graph plots molar conductivity ($\\Lambda_m$) against $\\sqrt{c}$ for two aqueous electrolytes: Curve P ($\\text{KCl}$) decreases slowly and linearly with $\\sqrt{c}$ and extrapolates cleanly to $\\Lambda_m^\\circ$ at $\\sqrt{c} = 0$, whereas Curve Q ($\\text{CH}_3\\text{COOH}$) rises steeply at very low concentrations and cannot be extrapolated accurately to the $y$-axis. Why does Curve Q behave this way, and how is $\\Lambda_m^\\circ$ for $\\text{CH}_3\\text{COOH}$ obtained?",
+    "options": [
+      "$\\text{CH}_3\\text{COOH}$ is a weak electrolyte whose degree of dissociation ($\\alpha$) increases sharply upon dilution; $\\Lambda_m^\\circ$ is determined indirectly using Kohlrausch's law of independent migration of ions",
+      "$\\text{CH}_3\\text{COOH}$ is a strong electrolyte whose interionic attractions vanish only at high concentration; $\\Lambda_m^\\circ$ is found from the slope of Curve Q",
+      "$\\text{CH}_3\\text{COOH}$ precipitates at high dilution; $\\Lambda_m^\\circ$ is measured using a salt bridge",
+      "$\\text{KCl}$ is a weak electrolyte with $\\alpha \\ll 1$, whereas $\\text{CH}_3\\text{COOH}$ is completely ionised at all concentrations"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why weak electrolytes show a steep rise in $\\Lambda_m$ near $c \\to 0$ and how Kohlrausch's law combines strong-electrolyte $\\Lambda_m^\\circ$ values.",
+    "explanation": "Acetic acid is a weak electrolyte with a low degree of dissociation ($\\alpha$) at moderate concentrations; on dilution, $\\alpha$ increases steeply, causing $\\Lambda_m$ to shoot up sharply near $c \\to 0$, making linear extrapolation impossible. Its limiting molar conductivity $\\Lambda_m^\\circ$ is instead calculated using Kohlrausch's law from strong electrolytes ($\\text{HCl}$, $\\text{CH}_3\\text{COONa}$, and $\\text{NaCl}$).",
+    "source": "CBSE-12 Pattern (Original PYQ-Pattern)"
+  }
+]
