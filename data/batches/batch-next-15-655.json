@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-csat-clr-b655-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Five friends P, Q, R, S, and T are seated in a straight row facing North. Q sits to the immediate right of P, R sits at the extreme right end, and T sits strictly between Q and R. Consider the following two statements:\n\n**Statement-I:** S must sit at the extreme left end of the row.\n**Statement-II:** P sits strictly in the middle of the row ($3\\text{rd}$ from either end).\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Anchor R at position $5$, T at $4$, Q at $3$, and P at $2$, then see where S must sit.",
+    "explanation": "From the given conditions, R is at the extreme right (seat $5$), T sits strictly between Q and R (so Q is at $3$ and T is at $4$), and Q is to the immediate right of P (so P is at $2$). Thus S must occupy seat $1$ at the extreme left: `S, P, Q, T, R` (Statement-I is correct). The middle seat ($3\\text{rd}$) is occupied by Q, not P (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-imic-b655-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A perfectly competitive firm faces a market price of $P = ₹20$ per unit. Its short-run total cost function for producing $q$ units is $TC(q) = 20 + 4q + 2q^2$, and its marginal cost is $MC(q) = 4 + 4q$. What is the profit-maximising output ($q^*$) and the resulting maximum profit ($\\pi$)?",
+    "options": [
+      "$q^* = 4$ units; $\\pi = ₹12$",
+      "$q^* = 5$ units; $\\pi = ₹10$",
+      "$q^* = 4$ units; $\\pi = ₹32$",
+      "$q^* = 2$ units; $\\pi = ₹4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $P = MC(q)$ to find $q^*$, then compute $\\pi = Pq^* - TC(q^*)$.",
+    "explanation": "In perfect competition, profit maximisation requires $P = MC$: $20 = 4 + 4q \\implies 4q = 16 \\implies q^* = 4$ units (where $MC$ is rising). At $q^* = 4$, Total Revenue is $20 \\times 4 = ₹80$ and Total Cost is $20 + 4(4) + 2(4^2) = 20 + 16 + 32 = ₹68$, yielding profit $\\pi = 80 - 68 = ₹12$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-amac-b655-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the Delhi Sultanate:\n\n**Statement-I:** Amir Khusrau, a celebrated Persian and Hindavi poet and musician of the Delhi Sultanate, served under several Sultans including Alauddin Khalji and was a disciple of the Chishti Sufi saint Nizamuddin Auliya.\n**Statement-II:** The *Iqta* system of revenue and military administration was institutionalised under Iltutmish, whereby *iqtadars* (*muqtis*) collected revenue from assigned territories to maintain troops and remit surplus (*fawazil*) to the Sultan.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify both Amir Khusrau's court/Sufi associations and the institutionalisation of the *Iqta* system under Iltutmish.",
+    "explanation": "Both statements are historically accurate: Amir Khusrau served Delhi Sultans including Alauddin Khalji and was a devoted disciple of Nizamuddin Auliya (Statement-I), while Iltutmish organised the *Iqta* system in the Delhi Sultanate (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-mac-b655-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Balance of Payments (BoP) and exchange rates:\n\n**Statement-I:** Exports and imports of visible merchandise goods are recorded in the Current Account under the Balance of Trade, whereas Foreign Direct Investment (FDI) and external borrowings are recorded in the Capital Account.\n**Statement-II:** When the domestic currency depreciates against a foreign currency (for instance, from $₹80$ to $₹85$ per US dollar), domestic exports become cheaper for foreign buyers while imports become costlier for domestic residents.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the BoP classification of goods vs FDI and the trade-price effects of currency depreciation.",
+    "explanation": "Both statements are accurate macroeconomic facts: merchandise trade belongs to the Current Account while FDI belongs to the Capital Account (Statement-I), and currency depreciation lowers export prices abroad while raising import prices at home (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ce-b655-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding wetland conservation:\n\n**Statement-I:** The Ramsar Convention on Wetlands (adopted in 1971 in Ramsar, Iran) is an intergovernmental treaty providing the framework for the conservation and wise use of wetlands and their resources.\n**Statement-II:** The Montreux Record is a register of Ramsar sites where changes in ecological character have occurred, are occurring, or are likely to occur due to technological developments, pollution, or other human interference.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify both the Ramsar Convention (1971) and the purpose of its Montreux Record.",
+    "explanation": "Both statements are accurate: the 1971 Ramsar Convention promotes global wetland conservation and wise use (Statement-I), and the Montreux Record flags Ramsar sites facing adverse ecological change (Statement-II). Statement-II describes a specific mechanism under the treaty rather than explaining Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "ssc-cgl-gi-nvsr-b655-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A solid wooden cube of side $5\\text{ cm}$ is painted red on all six faces and then cut into $125$ identical smaller cubes of side $1\\text{ cm}$ each. How many of the smaller cubes have **exactly two** faces painted red, and how many have **no** face painted at all?",
+    "options": [
+      "$36$ with two faces painted; $27$ with no face painted",
+      "$24$ with two faces painted; $27$ with no face painted",
+      "$36$ with two faces painted; $54$ with no face painted",
+      "$48$ with two faces painted; $8$ with no face painted"
+    ],
+    "correctIndex": 0,
+    "hint": "For an $n \\times n \\times n$ painted cube ($n = 5$), two-face painted cubes equal $12(n - 2)$ and unpainted interior cubes equal $(n - 2)^3$.",
+    "explanation": "With $n = 5$, cubes with exactly two painted faces lie along the $12$ edges (excluding the $8$ corners): $12(5 - 2) = 36$. Unpainted cubes form the interior core: $(5 - 2)^3 = 3^3 = 27$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-gi-sc-b655-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding number patterns:\n\n**Statement-I:** In the number series $5, 11, 23, 47, 95, ?$, the next term is $191$ following the recurrence $a_{k+1} = 2a_k + 1$.\n**Statement-II:** Among the numbers $27, 64, 125,$ and $144$, the odd one out is $144$ because $27, 64,$ and $125$ are perfect cubes whereas $144$ is not.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $2(95) + 1$ for Statement-I and check $3^3, 4^3, 5^3$ vs $12^2$ for Statement-II.",
+    "explanation": "In Statement-I, $2(95) + 1 = 191$. In Statement-II, $27 = 3^3$, $64 = 4^3$, and $125 = 5^3$ are perfect cubes while $144 = 12^2$ is not. Both statements are correct and independent.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-gi-svd-b655-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Given the premises: \"All pens are pencils\" and \"Some pencils are erasers,\" consider the following two conclusions:\n\n**Statement-I:** \"Some erasers are pencils\" necessarily follows.\n**Statement-II:** \"Some pens are erasers\" necessarily follows.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check if the 'erasers' circle must intersect the inner 'pens' circle or only the outer 'pencils' circle.",
+    "explanation": "From \"Some pencils are erasers,\" its converse \"Some erasers are pencils\" always follows (Statement-I is correct). However, the erasers that are pencils could lie completely outside the set of pens, so \"Some pens are erasers\" does not necessarily follow (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-as-b655-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Read the Assertion (A) and Reason (R) below:\n\n**Assertion (A):** If $x + \\frac{1}{x} = 5$, then $x^3 + \\frac{1}{x^3} = 110$.\n**Reason (R):** Applying the identity $(a + b)^3 = a^3 + b^3 + 3ab(a + b)$ with $a = x$ and $b = \\frac{1}{x}$ yields $x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right) = 5^3 - 3(5) = 110$.\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $k = 5$ into $k^3 - 3k$.",
+    "explanation": "Using $x^3 + \\frac{1}{x^3} = \\left(x + \\frac{1}{x}\\right)^3 - 3\\left(x + \\frac{1}{x}\\right)$ gives $5^3 - 3(5) = 125 - 15 = 110$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-di-b655-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A company recorded quarterly revenues (in $₹$ crore) of $120$ in Q1, $150$ in Q2, $180$ in Q3, and $150$ in Q4. What is the percentage increase in revenue from Q1 to Q3, and what is the average quarterly revenue for the year?",
+    "options": [
+      "$50\\%$ increase; average $= ₹150\\text{ crore}$",
+      "$33.3\\%$ increase; average $= ₹150\\text{ crore}$",
+      "$50\\%$ increase; average $= ₹160\\text{ crore}$",
+      "$60\\%$ increase; average $= ₹150\\text{ crore}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $(180 - 120)$ by Q1's revenue ($120$) for the percentage increase, and divide the sum of all four quarters by $4$.",
+    "explanation": "The percentage increase from Q1 to Q3 is $\\frac{180 - 120}{120} \\times 100\\% = \\frac{60}{120} \\times 100\\% = 50\\%$. The average quarterly revenue is $\\frac{120 + 150 + 180 + 150}{4} = \\frac{600}{4} = ₹150\\text{ crore}$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-gm-b655-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding mensuration of 3D solids:\n\n**Statement-I:** If the base radius of a right circular cylinder is doubled and its height is halved, its curved surface area ($2\\pi r h$) remains unchanged while its volume ($\\pi r^2 h$) doubles.\n**Statement-II:** For a right circular cone of base radius $6\\text{ cm}$ and vertical height $8\\text{ cm}$, the slant height is $10\\text{ cm}$ and the curved surface area is $60\\pi\\text{ cm}^2$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Test $(2r, h/2)$ in $2\\pi r h$ and $\\pi r^2 h$, and compute $l = \\sqrt{6^2 + 8^2}$ and $\\pi r l$ for the cone.",
+    "explanation": "For the cylinder, $2\\pi(2r)(h/2) = 2\\pi r h$ and $\\pi(2r)^2(h/2) = 2\\pi r^2 h$ (Statement-I is correct). For the cone, $l = \\sqrt{6^2 + 8^2} = 10\\text{ cm}$ and $\\text{CSA} = \\pi(6)(10) = 60\\pi\\text{ cm}^2$ (Statement-II is correct). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-nss-b655-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Find the least positive integer $N$ which, when divided by $12, 15,$ and $18$, leaves a remainder of $7$ in each case, and is also exactly divisible by $11$. What is the sum of the digits of $N$?",
+    "options": [
+      "$N = 187$; sum of digits $= 16$",
+      "$N = 367$; sum of digits $= 16$",
+      "$N = 187$; sum of digits $= 15$",
+      "$N = 547$; sum of digits $= 16$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\operatorname{lcm}(12, 15, 18) = 180$ and test $N = 180k + 7$ for divisibility by $11$.",
+    "explanation": "Since $\\operatorname{lcm}(12, 15, 18) = 180$, any such number has the form $N = 180k + 7$. For $k = 1$, $N = 187 = 11 \\times 17$, which is divisible by $11$. The sum of its digits is $1 + 8 + 7 = 16$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-ppl-b655-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A dealer sells two bicycles for $₹9900$ each. On the first bicycle he makes a profit of $10\\%$, and on the second he incurs a loss of $10\\%$. What is his net profit or loss percentage and total rupee profit or loss on the combined transaction?",
+    "options": [
+      "$1\\%$ loss; total loss of $₹200$",
+      "No profit, no loss ($₹0$)",
+      "$1\\%$ profit; total profit of $₹200$",
+      "$2\\%$ loss; total loss of $₹400$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the cost prices $\\frac{9900}{1.1}$ and $\\frac{9900}{0.9}$ separately and compare total CP with total SP ($₹19{,}800$).",
+    "explanation": "Cost price of the first bicycle $= \\frac{9900}{1.1} = ₹9000$, and of the second $= \\frac{9900}{0.9} = ₹11{,}000$. Total $\\text{CP} = ₹20{,}000$ while total $\\text{SP} = ₹19{,}800$, giving a net loss of $₹200$, or $\\frac{200}{20{,}000} \\times 100\\% = 1\\%$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-rmp-b655-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A vessel contains $60\\text{ L}$ of a milk-and-water mixture in the ratio $7 : 3$. How many litres of pure water must be added to change the ratio of milk to water to $3 : 2$?",
+    "options": [
+      "$10\\text{ L}$",
+      "$12\\text{ L}$",
+      "$8\\text{ L}$",
+      "$15\\text{ L}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the initial milk ($42\\text{ L}$) and water ($18\\text{ L}$), then solve $\\frac{42}{18 + x} = \\frac{3}{2}$.",
+    "explanation": "Initial quantities are $\\frac{7}{10} \\times 60 = 42\\text{ L}$ milk and $18\\text{ L}$ water. Adding $x\\text{ L}$ of water gives $\\frac{42}{18 + x} = \\frac{3}{2} \\implies 84 = 54 + 3x \\implies 3x = 30 \\implies x = 10\\text{ L}$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-sci-b655-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "On a certain principal sum invested at $10\\%$ per annum, the difference between the Compound Interest (compounded annually) and Simple Interest for $2$ years is $₹65$. Find the principal sum ($P$) and the total Compound Interest earned over the $2$ years.",
+    "options": [
+      "$P = ₹6500$; $\\text{CI} = ₹1365$",
+      "$P = ₹6500$; $\\text{CI} = ₹1300$",
+      "$P = ₹6000$; $\\text{CI} = ₹1260$",
+      "$P = ₹5000$; $\\text{CI} = ₹1050$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{CI} - \\text{SI} = P\\left(\\frac{R}{100}\\right)^2$ for $2$ years.",
+    "explanation": "For $2$ years, $\\text{CI} - \\text{SI} = P\\left(\\frac{10}{100}\\right)^2 = 0.01P = 65 \\implies P = ₹6500$. Then $\\text{SI} = \\frac{6500 \\times 10 \\times 2}{100} = ₹1300$, so $\\text{CI} = 1300 + 65 = ₹1365$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_gt_logical_580_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "In a letter-to-number coding scheme, words are assigned numerical values as shown below:\n\n| Word | Code |\n| :--- | :--- |\n| `CAT` | $24$ |\n| `DOG` | $26$ |\n| `FOX` | $45$ |\n| `LION` | $?$ |\n\nUsing the same rule, what number should replace the question mark ($?$)?",
+    "options": [
+      "$48$",
+      "$50$",
+      "$52$",
+      "$54$"
+    ],
+    "correctIndex": 1,
+    "hint": "Sum the alphabetical positions ($A=1, B=2, \\dots, Z=26$) of the letters in each word.",
+    "explanation": "Each code is the sum of its letters' English alphabet positions: `CAT` $= 3+1+20 = 24$, `DOG` $= 4+15+7 = 26$, `FOX` $= 6+15+24 = 45$. Therefore, `LION` $= 12 + 9 + 15 + 14 = 50$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_current_580_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Match each global report/index in Column A with its publishing organization in Column B:\n\n| Column A (Report / Index) | Column B (Organization) |\n| :--- | :--- |\n| A. *World Economic Outlook* | 1. World Bank |\n| B. *Global Hunger Index* | 2. International Monetary Fund (IMF) |\n| C. *World Development Report* | 3. World Economic Forum (WEF) |\n| D. *Global Gender Gap Report* | 4. Concern Worldwide & Welthungerhilfe |",
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-4, C-2, D-3",
+      "A-3, B-4, C-1, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "The IMF publishes the *World Economic Outlook*, while the World Bank publishes the *World Development Report*.",
+    "explanation": "*World Economic Outlook* is published by the IMF (A-2); *Global Hunger Index* by Concern Worldwide and Welthungerhilfe (B-4); *World Development Report* by the World Bank (C-1); *Global Gender Gap Report* by the WEF (D-3).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_numerical_580_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Numerical Expression) with List-II (Exact Value) and select the correct code:\n\n- **List-I:** A. Compound interest on ₹$1,000$ at $10\\%$ p.a. for $2$ years (compounded annually), B. Simple interest on ₹$1,000$ at $10\\%$ p.a. for $2$ years, C. Mean of the first $5$ prime numbers ($2, 3, 5, 7, 11$), D. $15\\%$ of $240$\n- **List-II:** 1. $36$, 2. $5.6$, 3. ₹$200$, 4. ₹$210$",
+    "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $\\text{CI} = 1000(1.1^2 - 1) = 210$ and $\\text{Mean} = (2+3+5+7+11)/5 = 28/5 = 5.6$.",
+    "explanation": "Compound interest is ₹$210$ (A-4); simple interest is ₹$200$ (B-3); mean of $(2,3,5,7,11)$ is $28/5 = 5.6$ (C-2); $15\\%$ of $240$ is $36$ (D-1).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_geog_580_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Read the following geomorphic case and answer the question:\nA major Himalayan river carries a heavy sediment load across flat alluvial plains and, upon approaching the Bay of Bengal, splits into numerous distributaries to build a broad, fertile, triangular landform at its mouth.\n\nWhich coastal landform and dominant geomorphic process does this case describe?",
+    "options": [
+      "River delta formed by fluvial deposition as river velocity drops on entering standing seawater",
+      "Estuary formed solely by strong tidal scouring without sediment deposition",
+      "Oxbow lake formed by alpine glacial plucking",
+      "Yardang formed by aeolian abrasion in arid plateaus"
+    ],
+    "correctIndex": 0,
+    "hint": "Think of the Ganga–Brahmaputra mouth into the Bay of Bengal.",
+    "explanation": "When a sediment-laden river enters a low-wave-energy sea, its velocity drops sharply, causing fluvial deposition that forms distributaries and a fan-shaped/triangular delta.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_quant_580_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "The table below shows the marks (out of $100$) obtained by five students in Mathematics and English:\n\n| Student | Mathematics | English |\n| :--- | :--- | :--- |\n| Aman | $80$ | $70$ |\n| Bina | $90$ | $80$ |\n| Chetan | $70$ | $60$ |\n| Divya | $85$ | $75$ |\n| Esha | $75$ | $65$ |\n\nWhat is the difference between the average score in Mathematics and the average score in English?",
+    "options": [
+      "$5$ marks",
+      "$10$ marks",
+      "$12$ marks",
+      "$15$ marks"
+    ],
+    "correctIndex": 1,
+    "hint": "Notice that each student scored exactly $10$ marks higher in Mathematics than in English.",
+    "explanation": "The average in Mathematics is $\\frac{80+90+70+85+75}{5} = 80$, and the average in English is $\\frac{70+80+60+75+65}{5} = 70$. Their difference is $80 - 70 = 10$ marks.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse_11_bio_breathing_580_06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Breathing and Exchange of Gases",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Match List-I (Respiratory Volume / Capacity) with List-II (Standard Adult Value / Formula) and select the correct code:\n\n- **List-I:** A. Tidal Volume (TV), B. Residual Volume (RV), C. Vital Capacity (VC), D. Functional Residual Capacity (FRC)\n- **List-II:** 1. $\\text{ERV} + \\text{RV}$, 2. $\\text{ERV} + \\text{TV} + \\text{IRV}$, 3. ~$1100$–$1200\\text{ mL}$, 4. ~$500\\text{ mL}$",
+    "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "TV is the normal quiet breath (~$500\\text{ mL}$), and FRC is the air left after normal expiration ($\\text{ERV} + \\text{RV}$).",
+    "explanation": "Tidal Volume is ~$500\\text{ mL}$ (A-4); Residual Volume is ~$1100$–$1200\\text{ mL}$ (B-3); Vital Capacity $= \\text{ERV} + \\text{TV} + \\text{IRV}$ (C-2); Functional Residual Capacity $= \\text{ERV} + \\text{RV}$ (D-1).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_cell_cycle_580_07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Cell Cycle & Cell Division",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match each substage of Prophase I of Meiosis in Column A with its defining chromosomal event in Column B:\n\n| Column A (Substage) | Column B (Key Event) |\n| :--- | :--- |\n| A. Zygotene | 1. Crossing over (recombination) between non-sister chromatids |\n| B. Pachytene | 2. Synapsis of homologous chromosomes forming a synaptonemal complex |\n| C. Diplotene | 3. Terminalisation of chiasmata |\n| D. Diakinesis | 4. Dissolution of synaptonemal complex; X-shaped chiasmata become visible |",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Synapsis occurs in Zygotene, crossing over in Pachytene, and terminalisation in Diakinesis.",
+    "explanation": "Zygotene involves homologous pairing/synapsis (A-2); Pachytene involves crossing over (B-1); Diplotene shows chiasmata after synaptonemal complex dissolution (C-4); Diakinesis completes chiasmata terminalisation (D-3).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_cell_unit_580_08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Cell: The Unit of Life",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In a eukaryotic cell, a centriole exhibits a $9 + 0$ peripheral triplet microtubule organization ($9$ peripheral triplets, each made of $3$ microtubules), whereas a ciliary axoneme exhibits a $9 + 2$ arrangement ($9$ peripheral doublets plus $2$ central singlets).\n\nWhat is the total number of microtubules present in $1$ centriole and $1$ ciliary axoneme combined?",
+    "options": [
+      "$38$",
+      "$45$",
+      "$47$",
+      "$54$"
+    ],
+    "correctIndex": 2,
+    "hint": "Count $9 \\times 3$ for the centriole and $(9 \\times 2) + 2$ for the ciliary axoneme.",
+    "explanation": "One centriole contains $9 \\times 3 = 27$ microtubules. One ciliary axoneme contains $(9 \\times 2) + 2 = 20$ microtubules. Together, they contain $27 + 20 = 47$ microtubules.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_chem_coord_580_09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Chemical Coordination and Integration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "In a normal human glucose-homeostasis profile, fasting blood glucose is $90\\text{ mg/dL}$. Immediately after a carbohydrate-rich meal, blood glucose rises by $40\\%$ before pancreatic insulin acts to lower it back toward baseline.\n\nWhat is the post-meal blood glucose concentration (in $\\text{mg/dL}$) before insulin brings it down?",
+    "options": [
+      "$116\\text{ mg/dL}$",
+      "$126\\text{ mg/dL}$",
+      "$130\\text{ mg/dL}$",
+      "$136\\text{ mg/dL}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $90 + 0.40 \\times 90$.",
+    "explanation": "A $40\\%$ rise above $90\\text{ mg/dL}$ gives $90 + (0.40 \\times 90) = 90 + 36 = 126\\text{ mg/dL}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_excretory_580_10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Excretory Products and their Elimination",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "**Assertion (A):** Reptiles, birds, land snails, and insects are uricotelic animals that excrete nitrogenous waste as uric acid in the form of a pellet or paste.\n**Reason (R):** Uric acid is the least toxic and least water-soluble nitrogenous waste, enabling terrestrial organisms to conserve water.\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the water requirement for excreting ammonia, urea, and uric acid.",
+    "explanation": "Because uric acid has very low toxicity and minimal water solubility, excreting it as a semisolid paste/pellet conserves water in terrestrial animals. Both (A) and (R) are true and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_locomotion_580_11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Locomotion and Movement",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Read the following muscle-physiology case and answer the question:\nDuring skeletal muscle contraction (sliding filament mechanism), $\\text{Ca}^{2+}$ ions bind to troponin on thin actin filaments, allowing myosin heads to pull actin filaments inward toward the centre of the sarcomere.\n\nWhich region of the sarcomere retains a **constant length** during maximal muscle contraction?",
+    "options": [
+      "A-band (anisotropic band)",
+      "I-band (isotropic band)",
+      "H-zone",
+      "Distance between two successive Z-lines"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that the A-band length equals the length of the thick myosin filaments, which do not shorten.",
+    "explanation": "During contraction, thin actin filaments slide over thick myosin filaments: the I-band and H-zone shorten and Z-lines move closer, while the A-band (defined by myosin filament length) remains unchanged.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_morphology_580_12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Morphology of Flowering Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "A bisexual flower of family Solanaceae has $5$ sepals ($K_{(5)}$), $5$ petals ($C_{(5)}$), $5$ stamens ($A_5$), and a bicarpellary gynoecium ($\\underline{G}_{(2)}$).\n\nIf a single branch bears $8$ such complete flowers, what is the total number of sepals, petals, stamens, and carpels combined across all $8$ flowers?",
+    "options": [
+      "$120$",
+      "$128$",
+      "$136$",
+      "$144$"
+    ],
+    "correctIndex": 2,
+    "hint": "Sum the floral parts in one flower ($5 + 5 + 5 + 2$) and multiply by $8$.",
+    "explanation": "Each flower has $5 + 5 + 5 + 2 = 17$ floral parts. Across $8$ flowers, the total is $8 \\times 17 = 136$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_neural_580_13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Neural Control and Coordination",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "An axonal membrane has a resting membrane potential of $-70\\text{ mV}$ (inside negative relative to outside). Upon receiving a threshold stimulus, rapid $\\text{Na}^+$ influx depolarizes the membrane to a peak action potential of $+30\\text{ mV}$.\n\nWhat is the total magnitude of potential change (in $\\text{mV}$) from the resting state to the peak of depolarization?",
+    "options": [
+      "$40\\text{ mV}$",
+      "$70\\text{ mV}$",
+      "$100\\text{ mV}$",
+      "$130\\text{ mV}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $(+30\\text{ mV}) - (-70\\text{ mV})$.",
+    "explanation": "The potential shifts from $-70\\text{ mV}$ to $+30\\text{ mV}$, giving a total change of $30 - (-70) = 100\\text{ mV}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_photosynth_580_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "**Assertion (A):** Non-cyclic photophosphorylation (Z-scheme) produces both $\\text{ATP}$ and $\\text{NADPH} + \\text{H}^+$, and evolves molecular oxygen ($\\text{O}_2$).\n**Reason (R):** Electrons removed from PS II are replenished by photolysis of water, and electrons flow sequentially through PS II and PS I to reduce $\\text{NADP}^+$.\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare cyclic (PS I only, ATP only) and non-cyclic (PS II + PS I) photophosphorylation.",
+    "explanation": "In the Z-scheme, water splitting supplies electrons to PS II while releasing $\\text{O}_2$, and electron flow through both photosystems drives $\\text{ATP}$ synthesis and $\\text{NADP}^+$ reduction. Both (A) and (R) are true and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_bio_plant_growth_580_15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Plant Growth and Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Read the following two statements regarding plant growth regulators (PGRs):\n**Statement I:** Auxin promotes apical dominance by inhibiting the growth of lateral (axillary) buds, whereas cytokinin helps overcome apical dominance by promoting lateral bud growth.\n**Statement II:** Abscisic acid (ABA) is called the \"stress hormone\" because it stimulates stomatal closure during water deficit and promotes seed dormancy.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the antagonistic roles of auxin and cytokinin in apical dominance and the physiological effects of ABA.",
+    "explanation": "Auxin maintains apical dominance while cytokinin promotes lateral bud outgrowth (Statement I is true). ABA mediates drought stress responses (stomatal closure) and seed dormancy (Statement II is true).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]

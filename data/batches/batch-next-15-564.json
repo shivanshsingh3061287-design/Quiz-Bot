@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_gt_gk_564_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "General Knowledge & Current Affairs",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "**Assertion (A):** The Reserve Bank of India (RBI) acts as the \"lender of last resort\" for scheduled commercial banks in India.\n**Reason (R):** When commercial banks face an acute liquidity crunch and cannot meet their short-term obligations from the interbank market, the RBI provides emergency liquidity against eligible securities.\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about the central bank's role in preventing systemic banking failures during liquidity crises.",
+    "explanation": "As India's central bank, the RBI serves as the lender of last resort by extending emergency liquidity to solvent scheduled commercial banks facing temporary liquidity shortages against approved collateral. Thus both (A) and (R) are true and (R) explains (A).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_scitech_564_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding modern biotechnology:\n**Statement I:** CRISPR-Cas9 genome editing uses a guide RNA (gRNA) to direct the Cas9 endonuclease to a specific DNA target sequence adjacent to a Protospacer Adjacent Motif (PAM).\n**Statement II:** In mRNA vaccines, the delivered mRNA integrates permanently into the host cell's nuclear genome to produce viral antigens continuously.\n\nWhich of the above statements is/are correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check where mRNA is translated in eukaryotic cells and whether it enters the nucleus to integrate into DNA.",
+    "explanation": "Statement I is true: CRISPR-Cas9 relies on a guide RNA and a PAM sequence for site-specific DNA cleavage. Statement II is false: vaccine mRNA stays in the cytoplasm, is translated by host ribosomes, and degrades without entering the nucleus or integrating into host DNA.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_logical_564_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following seating arrangement case and answer the question:\nFive friends—P, Q, R, S, and T—are sitting in a row facing North. R sits exactly in the middle. P sits immediately to the left of R. T sits at the extreme right end. Q is not adjacent to R.\n\nWho sits immediately to the right of R?",
+    "options": [
+      "Q",
+      "S",
+      "P",
+      "T"
+    ],
+    "correctIndex": 1,
+    "hint": "Place R at position 3, P at position 2, and T at position 5, then use the condition on Q.",
+    "explanation": "In positions 1 to 5 (left to right): R is at 3, P is at 2, and T is at 5. Since Q cannot sit adjacent to R (position 4), Q must sit at position 1, leaving S at position 4. Thus the order is Q, P, R, S, T, and S sits immediately to the right of R.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_numeracy_564_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Read the following data case and answer the question:\nA cylindrical water tank has an internal radius of $7\\text{ m}$ and a height of $10\\text{ m}$. A pump fills the empty tank at a uniform rate of $77\\text{ m}^3$ per hour (take $\\pi = \\frac{22}{7}$).\n\nHow many hours will the pump take to fill the tank completely?",
+    "options": [
+      "$15$ hours",
+      "$20$ hours",
+      "$22$ hours",
+      "$25$ hours"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute the cylinder volume $V = \\pi r^2 h$ and divide by the flow rate.",
+    "explanation": "Volume of the tank $V = \\pi r^2 h = \\frac{22}{7} \\times 7^2 \\times 10 = 22 \\times 7 \\times 10 = 1540\\text{ m}^3$. Time required $= \\frac{1540}{77} = 20$ hours.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_numerical_564_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following two statements carefully:\n**Statement I:** If a shopkeeper marks an article $25\\%$ above its cost price and allows a $20\\%$ discount on the marked price, there is neither profit nor loss.\n**Statement II:** Two successive discounts of $10\\%$ and $10\\%$ are equivalent to a single discount of $20\\%$.\n\nWhich of the above statements is/are correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Test Statement I with $\\text{CP} = 100$ and use $a + b - \\frac{ab}{100}$ for successive discounts.",
+    "explanation": "For Statement I, if $\\text{CP} = 100$, $\\text{MP} = 125$, and $\\text{SP} = 125 \\times 0.80 = 100$, so there is neither profit nor loss (true). For Statement II, two successive $10\\%$ discounts equal $10 + 10 - \\frac{10 \\times 10}{100} = 19\\%$, not $20\\%$ (false).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse_12_phys_ray_optics_564_06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "A thin convex lens of focal length $f_1 = +20\\text{ cm}$ is placed in coaxial contact with a thin concave lens of focal length $f_2 = -30\\text{ cm}$. An object is placed at a distance of $120\\text{ cm}$ in front of this lens combination.\n\nWhat is the image distance $v$ from the combination?",
+    "options": [
+      "$+60\\text{ cm}$",
+      "$+120\\text{ cm}$",
+      "$-120\\text{ cm}$",
+      "$+40\\text{ cm}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the equivalent focal length using $\\frac{1}{F} = \\frac{1}{f_1} + \\frac{1}{f_2}$, then apply $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{F}$.",
+    "explanation": "Equivalent focal length: $\\frac{1}{F} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60} \\implies F = +60\\text{ cm}$. With $u = -120\\text{ cm}$, $\\frac{1}{v} = \\frac{1}{F} + \\frac{1}{u} = \\frac{1}{60} - \\frac{1}{120} = \\frac{1}{120}$, so $v = +120\\text{ cm}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_phys_semiconductor_564_07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "A silicon $p$-$n$ junction diode with a constant forward voltage drop of $0.7\\text{ V}$ is connected in series with a $430\\ \\Omega$ resistor across a $5.0\\text{ V}$ DC supply in forward bias.\n\nWhat are the circuit current ($I$) and the power ($P_R$) dissipated in the $430\\ \\Omega$ resistor?",
+    "options": [
+      "$I = 10\\text{ mA}$, $P_R = 43\\text{ mW}$",
+      "$I = 11.6\\text{ mA}$, $P_R = 50\\text{ mW}$",
+      "$I = 10\\text{ mA}$, $P_R = 50\\text{ mW}$",
+      "$I = 1.0\\text{ mA}$, $P_R = 4.3\\text{ mW}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract the $0.7\\text{ V}$ diode drop from the $5.0\\text{ V}$ supply to find the voltage across the resistor.",
+    "explanation": "The voltage across the resistor is $V_R = 5.0 - 0.7 = 4.3\\text{ V}$. Hence $I = \\frac{4.3}{430} = 0.01\\text{ A} = 10\\text{ mA}$, and the power dissipated in the resistor is $P_R = V_R I = 4.3 \\times 0.01 = 0.043\\text{ W} = 43\\text{ mW}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse_12_phys_wave_optics_564_08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Optical Phenomenon/Law) with List-II (Key Governing Feature) and select the correct code:\n\n- **List-I:** A. Interference (Young's Double Slit), B. Diffraction (Single Slit), C. Polarisation, D. Brewster's Law\n- **List-II:** 1. Bending of light around obstacles/apertures comparable to $\\lambda$, 2. Superposition of waves from two coherent sources, 3. $\\tan i_B = \\mu$ (reflected ray perpendicular to refracted ray), 4. Demonstrates the transverse nature of light waves",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-1, B-2, C-4, D-3",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Polarisation establishes that light waves are transverse, and Brewster's law relates the polarising angle to refractive index.",
+    "explanation": "Interference involves coherent superposition (A-2); diffraction is bending around apertures comparable to $\\lambda$ (B-1); polarisation proves light is transverse (C-4); Brewster's law states $\\tan i_B = \\mu$ (D-3).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "jee_main_chem_atomic_564_09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Read the following Bohr-model case and answer the question:\nFor a hydrogen-like ion, the energy of the $n^{\\text{th}}$ stationary orbit is $E_n = -13.6 \\frac{Z^2}{n^2}\\text{ eV}$. Consider a singly ionized helium ion, $\\text{He}^+$ ($Z = 2$).\n\nWhat is the minimum energy required to excite an electron in $\\text{He}^+$ from $n = 2$ to $n = 4$?",
+    "options": [
+      "$3.4\\text{ eV}$",
+      "$10.2\\text{ eV}$",
+      "$13.6\\text{ eV}$",
+      "$40.8\\text{ eV}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Substitute $Z = 2$ into $E_n$ for both $n = 2$ and $n = 4$, then compute $E_4 - E_2$.",
+    "explanation": "For $\\text{He}^+$ ($Z = 2$): $E_2 = -13.6 \\times \\frac{2^2}{2^2} = -13.6\\text{ eV}$, and $E_4 = -13.6 \\times \\frac{2^2}{4^2} = -3.4\\text{ eV}$. The excitation energy is $\\Delta E = E_4 - E_2 = -3.4 - (-13.6) = 10.2\\text{ eV}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_biomolecules_564_10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match each qualitative biochemical/organic test in Column A with its characteristic positive observation in Column B:\n\n| Column A (Test) | Column B (Positive Observation) |\n| :--- | :--- |\n| A. Molisch's test (carbohydrates) | 1. Deep blue-black colouration |\n| B. Fehling's test (reducing sugars) | 2. Silver mirror on the inner wall of the test tube |\n| C. Tollens' test (reducing sugars) | 3. Brick-red precipitate of $\\text{Cu}_2\\text{O}$ |\n| D. Iodine test (starch) | 4. Violet ring at the junction of two liquids |",
+    "options": [
+      "A-4, B-2, C-3, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Molisch's test gives a violet ring, while Fehling's solution reduces to brick-red $\\text{Cu}_2\\text{O}$.",
+    "explanation": "Molisch's test produces a violet ring at the interface (A-4); Fehling's test yields a brick-red $\\text{Cu}_2\\text{O}$ precipitate (B-3); Tollens' reagent forms a silver mirror (C-2); starch gives a deep blue-black complex with iodine (D-1).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_bonding_564_11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Read the following Molecular Orbital Theory (MOT) case and answer the question:\nAccording to MOT, bond order is $\\frac{N_b - N_a}{2}$, and species with unpaired electrons in molecular orbitals are paramagnetic. Consider the ionization of molecular oxygen $\\text{O}_2$ to the dioxygenyl cation $\\text{O}_2^+$.\n\nHow do the bond order and magnetic character change during the process $\\text{O}_2 \\rightarrow \\text{O}_2^+ + e^-$?",
+    "options": [
+      "Bond order increases from $2.0$ to $2.5$, and both species remain paramagnetic",
+      "Bond order decreases from $2.0$ to $1.5$, and $\\text{O}_2^+$ becomes diamagnetic",
+      "Bond order increases from $2.0$ to $2.5$, and $\\text{O}_2^+$ becomes diamagnetic",
+      "Bond order decreases from $2.5$ to $2.0$, and both species remain paramagnetic"
+    ],
+    "correctIndex": 0,
+    "hint": "In $\\text{O}_2$, the highest occupied molecular orbitals are the two degenerate $\\pi^*2p$ antibonding orbitals, each holding one electron.",
+    "explanation": "$\\text{O}_2$ ($16\\ e^-$) has two unpaired electrons in $\\pi^*2p$ orbitals, giving bond order $\\frac{10 - 6}{2} = 2.0$ (paramagnetic). Removing one electron from $\\pi^*2p$ forms $\\text{O}_2^+$ ($15\\ e^-$), leaving one unpaired electron and raising the bond order to $\\frac{10 - 5}{2} = 2.5$ (still paramagnetic).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_kinetics_564_12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following kinetics case and answer the question:\nA first-order thermal decomposition reaction $\\text{A}(g) \\rightarrow \\text{B}(g) + \\text{C}(g)$ has a half-life $t_{1/2} = 20\\text{ min}$ at $300\\text{ K}$.\n\nHow much time is required for $87.5\\%$ of reactant $\\text{A}$ to decompose at the same temperature?",
+    "options": [
+      "$40\\text{ min}$",
+      "$60\\text{ min}$",
+      "$80\\text{ min}$",
+      "$30\\text{ min}$"
+    ],
+    "correctIndex": 1,
+    "hint": "When $87.5\\%$ has decomposed, $12.5\\% = \\frac{1}{8} = (\\frac{1}{2})^3$ of the initial reactant remains.",
+    "explanation": "Since $87.5\\%$ decomposition leaves $12.5\\% = \\frac{1}{8} = \\left(\\frac{1}{2}\\right)^3$ of $\\text{A}$, exactly $3$ half-lives have elapsed. Thus $t = 3 \\times t_{1/2} = 3 \\times 20 = 60\\text{ min}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_periodicity_564_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List-I (Periodic Comparison) with List-II (Correct Order & Reason) and select the correct code:\n\n- **List-I:** A. First ionization enthalpy of $\\text{N}$ vs $\\text{O}$, B. Magnitude of electron gain enthalpy of $\\text{F}$ vs $\\text{Cl}$, C. Ionic radius of $\\text{O}^{2-}$, $\\text{F}^-$, $\\text{Na}^+$, D. First ionization enthalpy of $\\text{Be}$ vs $\\text{B}$\n- **List-II:** 1. $\\text{Cl} > \\text{F}$ (lower inter-electronic repulsion in $3p$), 2. $\\text{N} > \\text{O}$ (extra stability of half-filled $2p^3$), 3. $\\text{Be} > \\text{B}$ (higher penetration of $2s^2$ electrons), 4. $\\text{O}^{2-} > \\text{F}^- > \\text{Na}^+$ (isoelectronic; decreases with $Z$)",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-3, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the half-filled $2p^3$ exception for nitrogen and the compact $2p$ repulsion in fluorine.",
+    "explanation": "$\\text{IE}_1(\\text{N}) > \\text{IE}_1(\\text{O})$ due to half-filled $2p^3$ stability (A-2); $|\\Delta_{\\text{eg}}H|$ is higher for $\\text{Cl}$ than $\\text{F}$ (B-1); isoelectronic radii follow $\\text{O}^{2-} > \\text{F}^- > \\text{Na}^+$ (C-4); $\\text{IE}_1(\\text{Be}) > \\text{IE}_1(\\text{B})$ due to $2s$ penetration (D-3).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_coord_564_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** Both $[\\text{Ni}(\\text{CO})_4]$ and $[\\text{Ni}(\\text{CN})_4]^{2-}$ are diamagnetic, yet $[\\text{Ni}(\\text{CO})_4]$ is tetrahedral while $[\\text{Ni}(\\text{CN})_4]^{2-}$ is square planar.\n**Reason (R):** In $[\\text{Ni}(\\text{CO})_4]$, nickel is in the $0$ oxidation state ($3d^{10}$, $sp^3$ hybridized), whereas in $[\\text{Ni}(\\text{CN})_4]^{2-}$, $\\text{Ni}^{2+}$ ($3d^8$) undergoes $dsp^2$ hybridization as the strong-field $\\text{CN}^-$ ligand pairs the $3d$ electrons.\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the oxidation state and $d$-electron count of $\\text{Ni}$ in both complexes.",
+    "explanation": "In $[\\text{Ni}(\\text{CO})_4]$, $\\text{Ni}(0)$ has $3d^{10}$ (all paired, $sp^3$, tetrahedral). In $[\\text{Ni}(\\text{CN})_4]^{2-}$, $\\text{Ni}^{2+}$ has $3d^8$ and strong-field $\\text{CN}^-$ pairs all $8$ electrons into four $3d$ orbitals, freeing one $3d$ orbital for $dsp^2$ square-planar hybridization. Thus both (A) and (R) are true and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_df_block_564_15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following two statements carefully:\n**Statement I:** $\\text{Cr}^{2+}$ ($3d^4$) acts as a strong reducing agent in aqueous solution because it readily oxidizes to $\\text{Cr}^{3+}$ ($3d^3$), which attains a half-filled $t_{2g}^3$ configuration.\n**Statement II:** $\\text{Mn}^{3+}$ ($3d^4$) acts as a strong oxidizing agent in aqueous solution because reduction to $\\text{Mn}^{2+}$ yields a stable half-filled $3d^5$ configuration.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the crystal-field and exchange-energy stabilities of $t_{2g}^3$ ($\\text{Cr}^{3+}$) and $d^5$ ($\\text{Mn}^{2+}$).",
+    "explanation": "In aqueous solution, $\\text{Cr}^{2+}$ ($d^4$) is strongly reducing because $\\text{Cr}^{3+}$ has a stable half-filled $t_{2g}^3$ level (Statement I is true). Conversely, $\\text{Mn}^{3+}$ ($d^4$) is strongly oxidizing because $\\text{Mn}^{2+}$ has an extra-stable half-filled $d^5$ configuration (Statement II is true).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  }
+]

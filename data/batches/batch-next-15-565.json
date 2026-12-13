@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_csat_logic_565_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "**Assertion (A):** In deductive syllogisms, if the premises \"All rivers are bodies of water\" and \"All bodies of water evaporate\" are true, then \"All rivers evaporate\" must necessarily be true.\n**Reason (R):** A valid deductive argument guarantees the truth of its conclusion whenever all of its premises are true.\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the definition of deductive validity in formal logic.",
+    "explanation": "The syllogism follows the valid transitive form: All $A$ are $B$, All $B$ are $C$, therefore All $A$ are $C$. Because a valid deductive argument preserves truth from premises to conclusion, both (A) and (R) are true and (R) explains (A).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_quant_565_02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Geometric Quantity) with List-II (Value) and select the correct code:\n\n- **List-I:** A. Diagonal of a square of side $6\\text{ cm}$, B. Area of an equilateral triangle of side $4\\text{ cm}$, C. Circumference of a circle of radius $7\\text{ cm}$ ($\\pi = \\frac{22}{7}$), D. Total surface area of a cube of edge $3\\text{ cm}$\n- **List-II:** 1. $44\\text{ cm}$, 2. $54\\text{ cm}^2$, 3. $6\\sqrt{2}\\text{ cm}$, 4. $4\\sqrt{3}\\text{ cm}^2$",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $d = a\\sqrt{2}$, $A = \\frac{\\sqrt{3}}{4}a^2$, $C = 2\\pi r$, and $\\text{TSA} = 6a^2$.",
+    "explanation": "Diagonal $= 6\\sqrt{2}\\text{ cm}$ (A-3); equilateral triangle area $= \\frac{\\sqrt{3}}{4}(4)^2 = 4\\sqrt{3}\\text{ cm}^2$ (B-4); circumference $= 2 \\times \\frac{22}{7} \\times 7 = 44\\text{ cm}$ (C-1); cube TSA $= 6(3)^2 = 54\\text{ cm}^2$ (D-2).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_565_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "**Assertion (A):** Most of Emperor Ashoka's inscriptions across the Indian subcontinent were composed in Prakrit and written in the Brahmi script.\n**Reason (R):** Ashoka chose popular vernacular languages and local scripts (such as Kharosthi in the northwest) so that ordinary people could read and understand his Dhamma edicts.\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about why Ashoka avoided courtly Sanskrit in favor of Prakrit, Greek, and Aramaic.",
+    "explanation": "Ashokan edicts were predominantly in Prakrit using Brahmi script (with Kharosthi in the northwest and Greek/Aramaic in Afghanistan) specifically so that the general populace could comprehend his moral and administrative message. Thus both (A) and (R) are true and (R) explains (A).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_world_565_04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (International Treaty/Protocol) with List-II (Primary Objective) and select the correct code:\n\n- **List-I:** A. Montreal Protocol (1987), B. Kyoto Protocol (1997), C. Nuclear Non-Proliferation Treaty (1968), D. Antarctic Treaty (1959)\n- **List-II:** 1. Preserving Antarctica exclusively for peaceful purposes and scientific research, 2. Preventing the spread of nuclear weapons while promoting peaceful nuclear energy, 3. Setting binding greenhouse-gas emission reduction targets for industrialized nations, 4. Phasing out ozone-depleting substances such as CFCs",
+    "options": [
+      "A-4, B-2, C-3, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Montreal targets ozone depletion, whereas Kyoto targets greenhouse-gas emissions.",
+    "explanation": "Montreal Protocol phases out ozone-depleting substances (A-4); Kyoto Protocol sets binding GHG reduction targets (B-3); NPT prevents nuclear proliferation (C-2); Antarctic Treaty reserves Antarctica for peaceful scientific use (D-1).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_current_565_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Read the following case and answer the question:\nIndia's Unified Payments Interface (UPI), operated by the National Payments Corporation of India (NPCI), enables instant real-time bank-to-bank transfers and has expanded cross-border interoperability with partner countries such as Singapore, France, the UAE, and Sri Lanka.\n\nWhich statutory body regulates NPCI and India's payment and settlement systems under the Payment and Settlement Systems Act, 2007?",
+    "options": [
+      "Reserve Bank of India (RBI)",
+      "Securities and Exchange Board of India (SEBI)",
+      "Ministry of Corporate Affairs",
+      "NITI Aayog"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the central bank's statutory mandate over retail and wholesale payment systems in India.",
+    "explanation": "Under the Payment and Settlement Systems Act, 2007, the Reserve Bank of India (RBI) is the designated authority for regulating and supervising payment systems in India, including NPCI.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "jee_main_chem_equil_565_06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Equilibrium Reaction) with List-II ($K_p$–$K_c$ Relation) and select the correct code:\n\n- **List-I:** A. $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, B. $\\text{H}_2(g) + \\text{I}_2(g) \\rightleftharpoons 2\\text{HI}(g)$, C. $\\text{PCl}_5(g) \\rightleftharpoons \\text{PCl}_3(g) + \\text{Cl}_2(g)$, D. $\\text{CaCO}_3(s) \\rightleftharpoons \\text{CaO}(s) + \\text{CO}_2(g)$\n- **List-II:** 1. $K_p = K_c$, 2. $K_p = K_c(RT)^{-2}$, 3. $K_p = p_{\\text{CO}_2}$, 4. $K_p = K_c(RT)$",
+    "options": [
+      "A-2, B-1, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-4, B-1, C-2, D-3",
+      "A-1, B-2, C-4, D-3"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $K_p = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g$ counts only gaseous moles.",
+    "explanation": "For A, $\\Delta n_g = 2 - 4 = -2 \\implies K_p = K_c(RT)^{-2}$ (A-2). For B, $\\Delta n_g = 0 \\implies K_p = K_c$ (B-1). For C, $\\Delta n_g = 2 - 1 = 1 \\implies K_p = K_c(RT)$ (C-4). For D, solids have unit activity, so $K_p = p_{\\text{CO}_2}$ (D-3).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_hydrocarbons_565_07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following two statements carefully:\n**Statement I:** Addition of $\\text{HBr}$ to propene in the presence of benzoyl peroxide gives $1$-bromopropane as the major product via a free-radical mechanism.\n**Statement II:** The peroxide effect (Kharasch effect) is observed equally with $\\text{HCl}$, $\\text{HBr}$, and $\\text{HI}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall why $\\text{HCl}$ and $\\text{HI}$ fail to undergo free-radical anti-Markovnikov addition.",
+    "explanation": "Statement I is true because $\\text{HBr}$ undergoes anti-Markovnikov free-radical addition to propene in the presence of peroxides. Statement II is false because the peroxide effect works only with $\\text{HBr}$ (for $\\text{HCl}$ and $\\text{HI}$, one of the chain-propagation steps is endothermic).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_halogens_565_08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Compare the nucleophilic substitution pathways summarized in the table below:\n\n| Feature | $\\text{S}_{\\text{N}}1$ Pathway | $\\text{S}_{\\text{N}}2$ Pathway |\n| :--- | :--- | :--- |\n| Rate Law | $\\text{Rate} = k[\\text{R-X}]$ | $\\text{Rate} = k[\\text{R-X}][\\text{Nu}^-]$ |\n| Reactivity Order | $3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3\\text{X}$ | $\\text{CH}_3\\text{X} > 1^\\circ > 2^\\circ > 3^\\circ$ |\n| Stereochemistry | Racemization | Inversion of configuration |\n\nWhich substrate undergoes the fastest $\\text{S}_{\\text{N}}1$ solvolysis in aqueous ethanol, and which undergoes the fastest $\\text{S}_{\\text{N}}2$ displacement with $\\text{NaI}$ in dry acetone?",
+    "options": [
+      "$\\text{S}_{\\text{N}}1$: $(\\text{CH}_3)_3\\text{C-Br}$; $\\text{S}_{\\text{N}}2$: $\\text{CH}_3\\text{Br}$",
+      "$\\text{S}_{\\text{N}}1$: $\\text{CH}_3\\text{Br}$; $\\text{S}_{\\text{N}}2$: $(\\text{CH}_3)_3\\text{C-Br}$",
+      "$\\text{S}_{\\text{N}}1$: $\\text{CH}_3\\text{CH}_2\\text{Br}$; $\\text{S}_{\\text{N}}2$: $(\\text{CH}_3)_2\\text{CH-Br}$",
+      "Both $\\text{S}_{\\text{N}}1$ and $\\text{S}_{\\text{N}}2$ are fastest for $(\\text{CH}_3)_3\\text{C-Br}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$\\text{S}_{\\text{N}}1$ is governed by carbocation stability ($3^\\circ$ best), while $\\text{S}_{\\text{N}}2$ is governed by minimal steric hindrance ($\\text{CH}_3\\text{X}$ best).",
+    "explanation": "Tertiary $(\\text{CH}_3)_3\\text{C-Br}$ forms the most stable $3^\\circ$ carbocation, reacting fastest via $\\text{S}_{\\text{N}}1$. Methyl bromide ($\\text{CH}_3\\text{Br}$) has the least steric hindrance for backside attack, reacting fastest via $\\text{S}_{\\text{N}}2$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_ox_nitro_565_09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Read the following reaction sequence case and answer the question:\nAniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) is treated with $\\text{NaNO}_2 + \\text{HCl}$ at $273\\text{–}278\\text{ K}$ to form compound $\\text{P}$. Compound $\\text{P}$ is warmed with $\\text{H}_2\\text{O}$ to give $\\text{Q}$, which reacts with $\\text{CHCl}_3 + \\text{aq. NaOH}$ at $340\\text{ K}$ followed by acidification to yield salicylaldehyde as the major product.\n\nIdentify $\\text{P}$, $\\text{Q}$, and the named reaction converting $\\text{Q}$ to salicylaldehyde:",
+    "options": [
+      "$\\text{P}$ = benzenediazonium chloride, $\\text{Q}$ = phenol, Reimer–Tiemann reaction",
+      "$\\text{P}$ = nitrobenzene, $\\text{Q}$ = aniline, Kolbe's reaction",
+      "$\\text{P}$ = benzenediazonium chloride, $\\text{Q}$ = chlorobenzene, Sandmeyer reaction",
+      "$\\text{P}$ = acetanilide, $\\text{Q}$ = phenol, Gattermann–Koch reaction"
+    ],
+    "correctIndex": 0,
+    "hint": "Diazotization of aniline gives $\\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$, and hydrolysis yields phenol.",
+    "explanation": "Aniline undergoes diazotization at $273\\text{–}278\\text{ K}$ to give benzenediazonium chloride ($\\text{P}$). Hydrolysis in warm water produces phenol ($\\text{Q}$), which undergoes the Reimer–Tiemann reaction with $\\text{CHCl}_3/\\text{NaOH}$ to form salicylaldehyde.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_p_block_565_10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Read the following two statements carefully:\n**Statement I:** Among the hydrides of Group 15 ($\\text{NH}_3, \\text{PH}_3, \\text{AsH}_3, \\text{SbH}_3, \\text{BiH}_3$), thermal stability decreases down the group from $\\text{NH}_3$ to $\\text{BiH}_3$.\n**Statement II:** $\\text{NH}_3$ has a higher boiling point than $\\text{PH}_3$ because $\\text{NH}_3$ forms intermolecular hydrogen bonds.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check how $\\text{E–H}$ bond dissociation enthalpy varies down Group 15 and why $\\text{NH}_3$ associates strongly in the liquid state.",
+    "explanation": "As atomic size increases down Group 15, the $\\text{E–H}$ bond length increases and bond dissociation enthalpy decreases, lowering thermal stability (Statement I is true). Strong intermolecular $\\text{N–H}\\cdots\\text{N}$ hydrogen bonding gives $\\text{NH}_3$ a higher boiling point than $\\text{PH}_3$ (Statement II is true).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_purif_goc_565_11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In the estimation of nitrogen by Kjeldahl's method, $0.50\\text{ g}$ of an organic compound evolved ammonia which completely neutralized $10\\text{ mL}$ of $1.0\\text{ M }\\text{H}_2\\text{SO}_4$.\n\nWhat is the percentage of nitrogen in the organic compound? (Atomic mass of $\\text{N} = 14\\text{ u}$)",
+    "options": [
+      "$28\\%$",
+      "$42\\%$",
+      "$56\\%$",
+      "$70\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "Each mole of $\\text{H}_2\\text{SO}_4$ neutralizes $2$ moles of $\\text{NH}_3$.",
+    "explanation": "Moles of $\\text{H}_2\\text{SO}_4 = 1.0 \\times 0.010 = 0.010\\text{ mol}$, so moles of $\\text{NH}_3$ (and hence $\\text{N}$) $= 2 \\times 0.010 = 0.020\\text{ mol}$. Mass of nitrogen $= 0.020 \\times 14 = 0.28\\text{ g}$. Thus, $\\%\\text{N} = \\frac{0.28}{0.50} \\times 100\\% = 56\\%$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_redox_echem_565_12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Read the following two statements carefully:\n**Statement I:** For a galvanic cell, $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}$, so a spontaneous standard cell reaction has $E^\\circ_{\\text{cell}} > 0$ and equilibrium constant $K > 1$.\n**Statement II:** Doubling the stoichiometric coefficients of a balanced cell reaction doubles the standard cell potential $E^\\circ_{\\text{cell}}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall whether electrode potential is an intensive or extensive property.",
+    "explanation": "Statement I is true because $\\Delta G^\\circ = -RT\\ln K = -nFE^\\circ_{\\text{cell}}$ implies $E^\\circ_{\\text{cell}} > 0 \\iff \\Delta G^\\circ < 0 \\iff K > 1$. Statement II is false because $E^\\circ_{\\text{cell}}$ is an intensive property and remains unchanged when stoichiometric coefficients are multiplied by $2$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_solutions_565_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "A $0.20\\text{ m}$ aqueous solution of a weak monobasic acid $\\text{HX}$ freezes at $-0.465^\\circ\\text{C}$. Given $K_f(\\text{H}_2\\text{O}) = 1.86\\text{ K}\\cdot\\text{kg}\\cdot\\text{mol}^{-1}$, what are the van't Hoff factor ($i$) and the percentage degree of dissociation ($\\alpha$) of $\\text{HX}$?",
+    "options": [
+      "$i = 1.25$, $\\alpha = 25\\%$",
+      "$i = 1.50$, $\\alpha = 50\\%$",
+      "$i = 1.25$, $\\alpha = 12.5\\%$",
+      "$i = 1.15$, $\\alpha = 15\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\Delta T_f = i K_f m$ to find $i$, then $i = 1 + \\alpha$ for a weak monobasic acid.",
+    "explanation": "Here $\\Delta T_f = 0.465\\text{ K}$, so $i = \\frac{\\Delta T_f}{K_f m} = \\frac{0.465}{1.86 \\times 0.20} = \\frac{0.465}{0.372} = 1.25$. Since $\\text{HX} \\rightleftharpoons \\text{H}^+ + \\text{X}^-$ gives $n = 2$ ions, $i = 1 + (2 - 1)\\alpha \\implies \\alpha = 1.25 - 1 = 0.25 = 25\\%$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_basic_concepts_565_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Read the following stoichiometry case and answer the question:\nDinitrogen and dihydrogen react according to $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$. In a closed vessel, $56\\text{ g}$ of $\\text{N}_2$ ($M = 28\\text{ g/mol}$) and $10\\text{ g}$ of $\\text{H}_2$ ($M = 2\\text{ g/mol}$) are mixed and allowed to react completely.\n\nWhich reactant is the limiting reagent, and how much $\\text{NH}_3$ ($M = 17\\text{ g/mol}$) is formed?",
+    "options": [
+      "$\\text{H}_2$ is the limiting reagent; $56.67\\text{ g}$ of $\\text{NH}_3$ is formed",
+      "$\\text{N}_2$ is the limiting reagent; $68.0\\text{ g}$ of $\\text{NH}_3$ is formed",
+      "$\\text{H}_2$ is the limiting reagent; $34.0\\text{ g}$ of $\\text{NH}_3$ is formed",
+      "Neither is limiting; $66.0\\text{ g}$ of $\\text{NH}_3$ is formed"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert both masses to moles and compare with the $1:3$ stoichiometric ratio.",
+    "explanation": "Moles of $\\text{N}_2 = \\frac{56}{28} = 2.0\\text{ mol}$ (which requires $6.0\\text{ mol}$ of $\\text{H}_2$). Only $\\frac{10}{2} = 5.0\\text{ mol}$ of $\\text{H}_2$ is present, so $\\text{H}_2$ is limiting. Moles of $\\text{NH}_3 = \\frac{2}{3} \\times 5.0 = \\frac{10}{3}\\text{ mol}$, corresponding to $\\frac{10}{3} \\times 17 = 56.67\\text{ g}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_chem_thermo_565_15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Thermodynamic Process/Condition) with List-II (Expression) and select the correct code:\n\n- **List-I:** A. Adiabatic process ($q = 0$), B. Isothermal reversible expansion of an ideal gas, C. Relation between $\\Delta H$ and $\\Delta U$, D. Criterion for spontaneity at constant $T$ and $P$\n- **List-II:** 1. $\\Delta G < 0$, 2. $\\Delta H = \\Delta U + \\Delta n_g RT$, 3. $\\Delta U = w$, 4. $w = -nRT\\ln\\left(\\frac{V_2}{V_1}\\right)$",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-1, B-4, C-2, D-3"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the First Law $\\Delta U = q + w$ for an adiabatic process.",
+    "explanation": "For an adiabatic process ($q=0$), $\\Delta U = w$ (A-3); isothermal reversible ideal-gas expansion work is $w = -nRT\\ln(V_2/V_1)$ (B-4); $\\Delta H = \\Delta U + \\Delta n_g RT$ (C-2); at constant $T,P$, spontaneity requires $\\Delta G < 0$ (D-1).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_gs1_scitech_575_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Read the following orbital mechanics case and answer the question:\nA communication satellite is placed in a Geostationary Orbit (GEO) directly above Earth's equator at an altitude of about $35,786\\text{ km}$, orbiting from west to east with a period matching Earth's sidereal rotation ($23\\text{ h }56\\text{ min}$).\n\nWhy does such a satellite appear fixed in the sky to a ground observer, and why is it ideal for continuous regional telecommunications?",
+    "options": [
+      "It orbits in the equatorial plane with zero inclination and the same angular velocity as Earth's rotation, allowing fixed ground dishes to maintain continuous line-of-sight over roughly one-third of Earth's surface",
+      "It passes over both geographic poles every $90$ minutes, scanning every latitude at low altitude",
+      "It remains stationary because Earth's gravitational acceleration drops to zero at $35,786\\text{ km}$",
+      "It orbits retrograde (east to west) at $20,200\\text{ km}$ altitude"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three defining conditions of a geostationary orbit: equatorial plane, circular, prograde with Earth's rotational period.",
+    "explanation": "A geostationary satellite orbits in the equatorial plane in the same direction and with the same angular speed as Earth's rotation, so its relative position in the sky remains fixed, enabling uninterrupted telecommunications with stationary ground antennas.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_numerical_575_02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following motion case and answer the question:\nA train $150\\text{ m}$ long passes a stationary telegraph pole in $10\\text{ seconds}$. Moving at the same uniform speed, it then crosses a $300\\text{ m}$ long railway bridge.\n\nHow many seconds will the train take to cross the bridge completely?",
+    "options": [
+      "$20\\text{ s}$",
+      "$25\\text{ s}$",
+      "$30\\text{ s}$",
+      "$35\\text{ s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "First find the train's speed from passing the pole ($150\\text{ m}/10\\text{ s}$), then use total distance $= 150 + 300\\text{ m}$.",
+    "explanation": "The speed of the train is $\\frac{150}{10} = 15\\text{ m/s}$. To cross a $300\\text{ m}$ bridge completely, the train must cover $150 + 300 = 450\\text{ m}$, which takes $\\frac{450}{15} = 30\\text{ seconds}$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_numeracy_575_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Match List-I (Percentage) with List-II (Equivalent Fraction in Lowest Terms) and select the correct code:\n\n- **List-I:** A. $12.5\\%$, B. $16\\frac{2}{3}\\%$, C. $37.5\\%$, D. $62.5\\%$\n- **List-II:** 1. $\\frac{1}{6}$, 2. $\\frac{1}{8}$, 3. $\\frac{5}{8}$, 4. $\\frac{3}{8}$",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{1}{8} = 12.5\\%$ to deduce $37.5\\% = 3 \\times 12.5\\%$ and $62.5\\% = 5 \\times 12.5\\%$.",
+    "explanation": "$12.5\\% = \\frac{1}{8}$ (A-2); $16\\frac{2}{3}\\% = \\frac{50}{300} = \\frac{1}{6}$ (B-1); $37.5\\% = \\frac{3}{8}$ (C-4); $62.5\\% = \\frac{5}{8}$ (D-3).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_quant_575_04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "Read the following age-average case and answer the question:\nThe average age of $4$ brothers is $15$ years. When their father's age is included, the average age of all $5$ persons increases by $7$ years.\n\nWhat is the father's age?",
+    "options": [
+      "$42$ years",
+      "$45$ years",
+      "$50$ years",
+      "$55$ years"
+    ],
+    "correctIndex": 2,
+    "hint": "Subtract the sum of the $4$ brothers' ages ($4 \\times 15$) from the new sum of $5$ persons ($5 \\times 22$).",
+    "explanation": "Sum of the $4$ brothers' ages $= 4 \\times 15 = 60$ years. Including the father makes the new average $15 + 7 = 22$ years, so the total age of $5$ persons is $5 \\times 22 = 110$ years. Thus the father's age is $110 - 60 = 50$ years.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_logic_575_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two logical statements:\n**Statement I:** In a letter-shift cipher where every letter is shifted forward by a fixed number of positions in the alphabet, the original word can always be uniquely recovered by shifting backward by the same number.\n**Statement II:** If the statement \"All $A$ are $B$\" is true, then \"All $B$ are $A$\" must also necessarily be true.\n\nWhich of the above statements is/are correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Test Statement II with a simple counterexample such as 'All dogs are mammals'.",
+    "explanation": "A fixed cyclic shift on the alphabet is a bijection and therefore uniquely invertible (Statement I is true). However, 'All $A$ are $B$' means $A \\subseteq B$, which does not imply $B \\subseteq A$ (Statement II is false).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "ssc_cgl_quant_time_work_575_06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Pipe A can fill an empty tank in $12$ hours and Pipe B can fill it in $18$ hours. Both pipes are opened together for $4$ hours, after which Pipe A is closed.\n\nHow many more hours will Pipe B take to fill the remaining part of the tank?",
+    "options": [
+      "$6$ hours",
+      "$8$ hours",
+      "$9$ hours",
+      "$10$ hours"
+    ],
+    "correctIndex": 1,
+    "hint": "Take total tank capacity as $\\text{LCM}(12, 18) = 36$ units.",
+    "explanation": "Let total capacity $= 36$ units. Pipe A fills $3$ units/h and Pipe B fills $2$ units/h. In $4$ hours together, they fill $4 \\times (3 + 2) = 20$ units. Remaining $36 - 20 = 16$ units are filled by Pipe B alone in $\\frac{16}{2} = 8$ hours.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_quant_tsd_575_07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A boat takes $6$ hours to travel $36\\text{ km}$ upstream and returns the same $36\\text{ km}$ downstream in $4$ hours.\n\nWhat are the speed of the boat in still water and the speed of the stream, respectively?",
+    "options": [
+      "$7.5\\text{ km/h}$ and $1.5\\text{ km/h}$",
+      "$8.0\\text{ km/h}$ and $2.0\\text{ km/h}$",
+      "$7.0\\text{ km/h}$ and $2.0\\text{ km/h}$",
+      "$6.5\\text{ km/h}$ and $2.5\\text{ km/h}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find upstream speed $u - v = 36/6$ and downstream speed $u + v = 36/4$, then solve for $u$ and $v$.",
+    "explanation": "Upstream speed $u - v = \\frac{36}{6} = 6\\text{ km/h}$, and downstream speed $u + v = \\frac{36}{4} = 9\\text{ km/h}$. Hence boat speed $u = \\frac{9+6}{2} = 7.5\\text{ km/h}$ and stream speed $v = \\frac{9-6}{2} = 1.5\\text{ km/h}$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc_cgl_quant_trig_575_08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "From the top of a $60\\text{ m}$ tall vertical tower, the angles of depression of two cars on a straight level road on the same side of the tower are $45^\\circ$ and $30^\\circ$.\n\nWhat is the distance between the two cars?",
+    "options": [
+      "$60(\\sqrt{3} - 1)\\text{ m}$",
+      "$60(\\sqrt{3} + 1)\\text{ m}$",
+      "$30(\\sqrt{3} - 1)\\text{ m}$",
+      "$60\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the horizontal distances $60\\cot 45^\\circ$ and $60\\cot 30^\\circ$ from the tower base.",
+    "explanation": "The nearer car is at $60\\cot 45^\\circ = 60\\text{ m}$ from the base, and the farther car is at $60\\cot 30^\\circ = 60\\sqrt{3}\\text{ m}$. Thus the distance between them is $60\\sqrt{3} - 60 = 60(\\sqrt{3} - 1)\\text{ m}$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "cbse_10_eng_det_speech_575_09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Read the following two statements on English grammar:\n**Statement I:** Used before uncountable nouns, *\"little\"* (without *\"a\"*) carries a negative sense meaning *\"hardly any\"*, whereas *\"a little\"* means *\"a small positive amount\"*.\n**Statement II:** When reporting a universal truth in indirect speech (e.g., *The teacher said, \"The Earth revolves around the Sun.\"*), the verb in the reported clause remains in the simple present tense.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the contrast between *little* vs *a little* and the tense exception for universal truths in reported speech.",
+    "explanation": "*Little* conveys scarcity/negation while *a little* conveys a positive small quantity (Statement I is true). Universal truths and habitual facts retain simple present tense in reported speech even when the reporting verb is in the past (Statement II is true).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_eng_first_flight_575_10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Read the following two statements based on *First Flight* (Class 10):\n**Statement I:** In *A Letter to God*, Lencho's absolute faith in God leads him to suspect that the post-office employees stole thirty pesos from the money God sent him.\n**Statement II:** In Robert Frost's poem *Fire and Ice*, \"fire\" symbolizes destructive desire and passion, while \"ice\" symbolizes cold hatred and indifference.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the ending of *A Letter to God* and the central metaphors in *Fire and Ice*.",
+    "explanation": "Lencho received 70 pesos instead of the 100 he asked for and ironically blamed the kind post-office staff (Statement I is true). Frost pairs 'fire' with desire and 'ice' with hatred as twin forces of human self-destruction (Statement II is true).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_eng_footprints_575_11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Match each story from *Footprints Without Feet* in Column A with its central character and core theme in Column B:\n\n| Column A (Story) | Column B (Character & Theme) |\n| :--- | :--- |\n| A. *A Triumph of Surgery* | 1. Hari Singh; trust and compassion can reform a thief |\n| B. *The Thief's Story* | 2. Tricki; overindulgence harms health, while disciplined care restores it |\n| C. *The Necklace* | 3. Griffin; misuse of scientific power without morality leads to ruin |\n| D. *Footprints Without Feet* | 4. Matilda Loisel; vanity and dishonesty cause years of needless hardship |",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Match Tricki with *A Triumph of Surgery* and Matilda Loisel with *The Necklace*.",
+    "explanation": "*A Triumph of Surgery* is about Tricki's recovery (A-2); *The Thief's Story* follows Hari Singh's transformation (B-1); *The Necklace* centres on Matilda Loisel (C-4); *Footprints Without Feet* depicts Griffin's misuse of invisibility (D-3).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_eng_modals_clauses_575_12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Modals & Clauses",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Match List-I (Sentence with Modal Auxiliary) with List-II (Communicative Function) and select the correct code:\n\n- **List-I:** A. *\"You must wear a helmet while riding.\"*, B. *\"Could you please pass the salt?\"*, C. *\"It might rain later this evening.\"*, D. *\"He would walk five miles daily in his youth.\"*\n- **List-II:** 1. Polite request, 2. Strong obligation / rule, 3. Past habitual action, 4. Weak or remote possibility",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice that *would* here expresses a repeated past habit, while *might* expresses uncertainty.",
+    "explanation": "*Must* expresses strong obligation (A-2); *Could you please...* expresses a polite request (B-1); *might* expresses weak possibility (C-4); *would* expresses past habit (D-3).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_eng_rc_analytical_575_13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Reading Comprehension & Analytical Paragraph",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding CBSE Class 10 Analytical Paragraph writing:\n**Statement I:** An analytical paragraph should objectively summarize trends, comparisons, and key figures from the given chart or table without inventing unsupported external statistics.\n**Statement II:** Comparative connectors such as *\"whereas\"*, *\"in contrast\"*, and *\"significantly higher than\"* enhance coherence when presenting data comparisons.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the purpose and formal register of data-interpretation paragraphs.",
+    "explanation": "Analytical paragraphs must remain faithful to the provided visual/tabular data (Statement I is true) and use clear comparative discourse markers to link observations (Statement II is true).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_eng_sva_tenses_575_14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Subject-Verb Agreement & Tenses",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Match each subject pattern in Column A with its grammatically correct verb rule and example in Column B:\n\n| Column A (Subject Pattern) | Column B (Verb Rule & Example) |\n| :--- | :--- |\n| A. *Each of + plural noun* | 1. Singular verb (*Each of the players **is** ready*) |\n| B. *A number of + plural noun* | 2. Singular verb (*The number of errors **has** dropped*) |\n| C. *The number of + plural noun* | 3. Plural verb (*A number of students **were** absent*) |\n| D. *Bread and butter* (single dish) | 4. Singular verb (*Bread and butter **is** his staple breakfast*) |",
+    "options": [
+      "A-1, B-3, C-2, D-4",
+      "A-1, B-2, C-3, D-4",
+      "A-3, B-1, C-2, D-4",
+      "A-1, B-3, C-4, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember: *A number of* means 'many' (plural), whereas *The number of* refers to a single count (singular).",
+    "explanation": "*Each of* takes a singular verb (A-1); *A number of* takes a plural verb (B-3); *The number of* takes a singular verb (C-2); paired nouns forming a single unit like *bread and butter* take a singular verb (D-4).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse_10_hindi_alankar_samas_575_15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Hindi (Course A / B)",
+    "chapter": "अलंकार एवं समास",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "सूची-I (समस्त पद / काव्य-पंक्ति) को सूची-II (समास / अलंकार भेद) से सुमेलित कीजिए:\n\n- **सूची-I:** A. *नीलकमल* (नीला है जो कमल), B. *माता-पिता* (माता और पिता), C. *चारु चंद्र की चंचल किरणें* ('च' वर्ण की आवृत्ति), D. *पीपर पात सरिस मन डोला* ('सरिस' द्वारा तुलना)\n- **सूची-II:** 1. द्वंद्व समास, 2. कर्मधारय समास, 3. उपमा अलंकार, 4. अनुप्रास अलंकार",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "विशेषण-विशेष्य संबंध में कर्मधारय समास और दोनों पद प्रधान होने पर द्वंद्व समास होता है।",
+    "explanation": "*नीलकमल* में विशेषण-विशेष्य संबंध होने से कर्मधारय समास (A-2) है; *माता-पिता* में दोनों पद प्रधान होने से द्वंद्व समास (B-1) है; 'च' वर्ण की आवृत्ति से अनुप्रास अलंकार (C-4) है; तथा 'सरिस' वाचक शब्द से उपमा अलंकार (D-3) है।",
+    "source": "PYQ-Pattern (CBSE-10)"
+  }
+]

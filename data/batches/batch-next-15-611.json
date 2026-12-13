@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-gs1-st-b611-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements comparing satellite orbits:\n\n**Statement-I:** A geostationary satellite orbits Earth at an altitude of roughly $35{,}786\\text{ km}$ above the equator, whereas a Sun-synchronous polar Earth-observation satellite typically orbits at a much lower altitude of $500\\text{–}900\\text{ km}$.\n**Statement-II:** A geostationary satellite requires a large orbital radius so its orbital period matches Earth's $24$-hour sidereal rotation, whereas a Sun-synchronous satellite flies in Low Earth Orbit (LEO) to achieve high spatial imaging resolution while crossing each latitude at roughly the same local solar time.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate Kepler's Third Law ($T^2 \\propto r^3$) to why $24$-hour communication satellites sit high above the equator while imaging satellites fly low.",
+    "explanation": "By Kepler's Third Law, matching Earth's rotation period requires an altitude of ~$35{,}786\\text{ km}$ in the equatorial plane (geostationary), whereas high-resolution remote sensing satellites use Sun-synchronous polar orbits at $500\\text{–}900\\text{ km}$ altitude. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-lr-b611-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding linear ranking:\n\n**Statement-I:** In a single row of $40$ students facing North, if Rahul is $14^{\\text{th}}$ from the left end, his position from the right end is $27^{\\text{th}}$.\n**Statement-II:** In a row of $N$ individuals, the rank from the opposite end is given by $N - \\text{Rank from given end} + 1$, which yields $40 - 14 + 1 = 27$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember to add $1$ because Rahul himself is counted from both ends.",
+    "explanation": "Since $13$ students sit to Rahul's left, there are $40 - 14 = 26$ students to his right, making him $26 + 1 = 27^{\\text{th}}$ from the right end. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b611-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding percentage changes:\n\n**Statement-I:** If the price of petrol first increases by $25\\%$ and subsequently decreases by $20\\%$, the final price equals the original price.\n**Statement-II:** Taking the initial price as $100$, a $25\\%$ increase raises it to $125$, and a subsequent $20\\%$ decrease reduces it to $125 \\times 0.80 = 100$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply the two factors $\\frac{5}{4} \\times \\frac{4}{5}$.",
+    "explanation": "Increasing by $25\\%$ multiplies by $\\frac{5}{4}$, and decreasing by $20\\%$ multiplies by $\\frac{4}{5}$; their product is $\\frac{5}{4} \\times \\frac{4}{5} = 1$, returning the price to its original value. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-nadi-b611-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding compound ratios:\n\n**Statement-I:** The compound ratio of $2 : 3$, $4 : 5$, and $15 : 8$ is $1 : 1$.\n**Statement-II:** The compound ratio of $a : b$, $c : d$, and $e : f$ is $(a \\times c \\times e) : (b \\times d \\times f)$, which here equals $(2 \\times 4 \\times 15) : (3 \\times 5 \\times 8) = 120 : 120 = 1 : 1$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply the antecedents ($2 \\times 4 \\times 15$) and the consequents ($3 \\times 5 \\times 8$).",
+    "explanation": "Multiplying the three ratios gives $\\frac{2}{3} \\times \\frac{4}{5} \\times \\frac{15}{8} = \\frac{120}{120} = 1 : 1$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b611-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Read the passage and evaluate the two statements that follow:\n\n*\"Microplastics—plastic fragments smaller than $5\\text{ mm}$—enter marine food webs both as primary microbeads and via the UV-driven fragmentation of larger plastic debris. Because filter-feeding bivalves such as mussels ingest these particles along with phytoplankton, microplastics can bioaccumulate at higher trophic levels.\"*\n\n**Statement-I:** Banning primary microbeads alone would not completely stop microplastics from entering marine food webs.\n**Statement-II:** Marine microplastics are also generated as secondary particles from the ultraviolet degradation and fragmentation of larger plastic debris.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the two distinct pathways of microplastic formation mentioned in the first sentence.",
+    "explanation": "Because microplastics originate both from primary microbeads and from UV-driven breakdown of larger plastic litter (Statement-II), banning primary microbeads alone leaves the secondary fragmentation pathway active (Statement-I). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cbse-11-math-stat-b611-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Calculate the arithmetic mean ($\\bar{x}$), variance ($\\sigma^2$), and standard deviation ($\\sigma$) of the first $7$ natural numbers: $1, 2, 3, 4, 5, 6, 7$.",
+    "options": [
+      "$\\bar{x} = 4$, $\\sigma^2 = 4$, $\\sigma = 2$",
+      "$\\bar{x} = 4$, $\\sigma^2 = 2$, $\\sigma = \\sqrt{2}$",
+      "$\\bar{x} = 3.5$, $\\sigma^2 = 4$, $\\sigma = 2$",
+      "$\\bar{x} = 4$, $\\sigma^2 = 28$, $\\sigma = 2\\sqrt{7}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\bar{x} = 4$, find squared deviations $(x_i - 4)^2$, and divide their sum by $7$ (or use $\\sigma^2 = \\frac{n^2 - 1}{12}$).",
+    "explanation": "Mean $\\bar{x} = \\frac{1 + 2 + 3 + 4 + 5 + 6 + 7}{7} = 4$. Squared deviations from $4$ are $(-3)^2, (-2)^2, (-1)^2, 0^2, 1^2, 2^2, 3^2$, which sum to $9 + 4 + 1 + 0 + 1 + 4 + 9 = 28$. Thus variance $\\sigma^2 = \\frac{28}{7} = 4$ and standard deviation $\\sigma = \\sqrt{4} = 2$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-sl-b611-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Find the equation of the straight line perpendicular to $3x - 4y + 7 = 0$ and passing through the point $(2, 1)$, and calculate the perpendicular distance from the origin $(0, 0)$ to this new line.",
+    "options": [
+      "$4x + 3y - 11 = 0$; distance $= \\frac{11}{5}$ units",
+      "$4x + 3y - 11 = 0$; distance $= \\frac{7}{5}$ units",
+      "$3x + 4y - 10 = 0$; distance $= 2$ units",
+      "$4x - 3y - 5 = 0$; distance $= 1$ unit"
+    ],
+    "correctIndex": 0,
+    "hint": "A line perpendicular to $3x - 4y + 7 = 0$ has the form $4x + 3y + k = 0$; substitute $(2, 1)$ to find $k$, then use $d = \\frac{|c|}{\\sqrt{a^2 + b^2}}$.",
+    "explanation": "The slope of $3x - 4y + 7 = 0$ is $\\frac{3}{4}$, so the perpendicular line has slope $-\\frac{4}{3}$. Passing through $(2, 1)$: $y - 1 = -\\frac{4}{3}(x - 2) \\implies 4x + 3y - 11 = 0$. The perpendicular distance from $(0, 0)$ is $\\frac{|-11|}{\\sqrt{4^2 + 3^2}} = \\frac{11}{5}$ units.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-tf-b611-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Trigonometry: Given that $\\sin x = \\frac{3}{5}$ and $x$ lies in the second quadrant ($\\frac{\\pi}{2} < x < \\pi$), find the exact values of $\\cos x$, $\\sin 2x$, and $\\cos 2x$.",
+    "options": [
+      "$\\cos x = -\\frac{4}{5}$, $\\sin 2x = -\\frac{24}{25}$, $\\cos 2x = \\frac{7}{25}$",
+      "$\\cos x = \\frac{4}{5}$, $\\sin 2x = \\frac{24}{25}$, $\\cos 2x = \\frac{7}{25}$",
+      "$\\cos x = -\\frac{4}{5}$, $\\sin 2x = -\\frac{24}{25}$, $\\cos 2x = -\\frac{7}{25}$",
+      "$\\cos x = -\\frac{3}{5}$, $\\sin 2x = -\\frac{12}{25}$, $\\cos 2x = \\frac{7}{25}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In Quadrant II, $\\cos x$ is negative; then apply $\\sin 2x = 2\\sin x\\cos x$ and $\\cos 2x = 1 - 2\\sin^2 x$.",
+    "explanation": "Since $x$ is in Quadrant II, $\\cos x = -\\sqrt{1 - \\left(\\frac{3}{5}\\right)^2} = -\\frac{4}{5}$. Using double-angle identities: $\\sin 2x = 2\\left(\\frac{3}{5}\\right)\\left(-\\frac{4}{5}\\right) = -\\frac{24}{25}$, and $\\cos 2x = 1 - 2\\left(\\frac{9}{25}\\right) = \\frac{7}{25}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-grav-b611-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Case-Based Orbital Mechanics: An artificial satellite of mass $m = 500\\text{ kg}$ moves in a circular orbit around Earth at an altitude $h = R_E$ above Earth's surface ($R_E = 6.4 \\times 10^6\\text{ m}$, surface gravity $g = 10\\text{ m s}^{-2}$, $\\sqrt{32} \\approx 5.66$). Calculate its orbital speed ($v_o$, in $\\text{km s}^{-1}$) and the ratio of its kinetic energy ($K$) to the magnitude of its gravitational potential energy ($|U|$).",
+    "options": [
+      "$v_o \\approx 5.66\\text{ km s}^{-1}$ and $\\frac{K}{|U|} = \\frac{1}{2}$",
+      "$v_o \\approx 8.00\\text{ km s}^{-1}$ and $\\frac{K}{|U|} = \\frac{1}{2}$",
+      "$v_o \\approx 5.66\\text{ km s}^{-1}$ and $\\frac{K}{|U|} = 1$",
+      "$v_o \\approx 11.31\\text{ km s}^{-1}$ and $\\frac{K}{|U|} = \\frac{1}{4}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $r = R_E + h = 2R_E$, $GM = g R_E^2$, and $v_o = \\sqrt{\\frac{GM}{r}}$, along with $K = \\frac{GMm}{2r}$ and $|U| = \\frac{GMm}{r}$.",
+    "explanation": "At altitude $h = R_E$, the orbital radius is $r = 2R_E$. Using $GM = g R_E^2$, $v_o = \\sqrt{\\frac{g R_E^2}{2 R_E}} = \\sqrt{\\frac{10 \\times 6.4 \\times 10^6}{2}} = \\sqrt{32} \\times 10^3\\text{ m s}^{-1} \\approx 5.66\\text{ km s}^{-1}$. For any circular orbit, $K = \\frac{GMm}{2r}$ and $|U| = \\frac{GMm}{r}$, so $\\frac{K}{|U|} = \\frac{1}{2}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-kt-b611-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Calculate the ratio of the root-mean-square speed ($v_{\\text{rms}}$) of hydrogen molecules ($\\text{H}_2$, molar mass $= 2\\text{ g mol}^{-1}$) to that of oxygen molecules ($\\text{O}_2$, molar mass $= 32\\text{ g mol}^{-1}$) at the same temperature $T = 300\\text{ K}$, and also find the ratio of their average translational kinetic energies per molecule at $300\\text{ K}$.",
+    "options": [
+      "$v_{\\text{rms}}$ ratio $= 4 : 1$; average translational KE ratio $= 1 : 1$",
+      "$v_{\\text{rms}}$ ratio $= 16 : 1$; average translational KE ratio $= 1 : 1$",
+      "$v_{\\text{rms}}$ ratio $= 4 : 1$; average translational KE ratio $= 4 : 1$",
+      "$v_{\\text{rms}}$ ratio $= 1 : 4$; average translational KE ratio $= 1 : 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}}$ and $E_{\\text{avg}} = \\frac{3}{2} k_B T$.",
+    "explanation": "At constant temperature $T$, $v_{\\text{rms}} \\propto \\frac{1}{\\sqrt{M}}$, so $\\frac{v_{\\text{rms}}(\\text{H}_2)}{v_{\\text{rms}}(\\text{O}_2)} = \\sqrt{\\frac{32}{2}} = \\sqrt{16} = 4 : 1$. Since average translational kinetic energy per molecule is $\\frac{3}{2} k_B T$ (depending only on $T$), the ratio of their average translational kinetic energies is $1 : 1$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-lom-b611-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A car of mass $1{,}000\\text{ kg}$ negotiates a flat, unbanked circular turn of radius $R = 50\\text{ m}$ where the coefficient of static friction between the tyres and the road is $\\mu_s = 0.5$ ($g = 10\\text{ m s}^{-2}$, $\\sqrt{250} \\approx 15.8$). Calculate the maximum static friction force available and the maximum safe speed ($v_{\\max}$) without skidding.",
+    "options": [
+      "$f_{\\max} = 5{,}000\\text{ N}$ and $v_{\\max} \\approx 15.8\\text{ m s}^{-1}$",
+      "$f_{\\max} = 5{,}000\\text{ N}$ and $v_{\\max} \\approx 22.4\\text{ m s}^{-1}$",
+      "$f_{\\max} = 10{,}000\\text{ N}$ and $v_{\\max} \\approx 22.4\\text{ m s}^{-1}$",
+      "$f_{\\max} = 2{,}500\\text{ N}$ and $v_{\\max} \\approx 11.2\\text{ m s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $\\frac{m v_{\\max}^2}{R} = f_{\\max} = \\mu_s m g$.",
+    "explanation": "Maximum static friction is $f_{\\max} = \\mu_s m g = 0.5 \\times 1{,}000 \\times 10 = 5{,}000\\text{ N}$. Equating this to the required centripetal force gives $v_{\\max} = \\sqrt{\\mu_s R g} = \\sqrt{0.5 \\times 50 \\times 10} = \\sqrt{250} \\approx 15.8\\text{ m s}^{-1}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-mpf-b611-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Pascal's Law: In a hydraulic lift, the small piston has cross-sectional area $A_1 = 5\\text{ cm}^2$ and the large piston has cross-sectional area $A_2 = 500\\text{ cm}^2$. A car of mass $1{,}500\\text{ kg}$ rests on the large piston ($g = 10\\text{ m s}^{-2}$). Calculate the downward force ($F_1$) needed on the small piston to support the car and the fluid pressure transmitted (in $\\text{kPa}$).",
+    "options": [
+      "$F_1 = 150\\text{ N}$; pressure $= 300\\text{ kPa}$",
+      "$F_1 = 1{,}500\\text{ N}$; pressure $= 300\\text{ kPa}$",
+      "$F_1 = 150\\text{ N}$; pressure $= 30\\text{ kPa}$",
+      "$F_1 = 15\\text{ N}$; pressure $= 3{,}000\\text{ kPa}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $P = \\frac{F_1}{A_1} = \\frac{F_2}{A_2}$ with $F_2 = mg = 15{,}000\\text{ N}$ and $1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$.",
+    "explanation": "The weight of the car is $F_2 = 1{,}500 \\times 10 = 15{,}000\\text{ N}$. Fluid pressure is $P = \\frac{F_2}{A_2} = \\frac{15{,}000}{500 \\times 10^{-4}\\text{ m}^2} = 300{,}000\\text{ Pa} = 300\\text{ kPa}$. By Pascal's law, $F_1 = F_2 \\left(\\frac{A_1}{A_2}\\right) = 15{,}000 \\times \\frac{5}{500} = 150\\text{ N}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-mps-b611-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Calculate the fractional compression $\\frac{\\Delta V}{V}$ and the percentage decrease in volume of water at the bottom of an ocean where the pressure increase is $\\Delta P = 2.2 \\times 10^7\\text{ Pa}$, given the bulk modulus of water $B = 2.2 \\times 10^9\\text{ Pa}$.",
+    "options": [
+      "$\\frac{\\Delta V}{V} = 0.01$; $1\\%$ decrease in volume",
+      "$\\frac{\\Delta V}{V} = 0.001$; $0.1\\%$ decrease in volume",
+      "$\\frac{\\Delta V}{V} = 0.1$; $10\\%$ decrease in volume",
+      "$\\frac{\\Delta V}{V} = 0.022$; $2.2\\%$ decrease in volume"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $B = \\frac{\\Delta P}{\\Delta V / V}$ and multiply the fractional change by $100\\%$.",
+    "explanation": "From the definition of bulk modulus, $\\frac{\\Delta V}{V} = \\frac{\\Delta P}{B} = \\frac{2.2 \\times 10^7}{2.2 \\times 10^9} = 0.01$, which corresponds to a $0.01 \\times 100\\% = 1\\%$ decrease in volume.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-mp-b611-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A ball is projected horizontally with speed $u = 15\\text{ m s}^{-1}$ from the top of a $45\\text{ m}$ high vertical cliff ($g = 10\\text{ m s}^{-2}$, neglecting air resistance). Calculate the time taken for the ball to hit the ground and the horizontal distance from the foot of the cliff where it lands.",
+    "options": [
+      "$t = 3\\text{ s}$; horizontal range $= 45\\text{ m}$",
+      "$t = 3\\text{ s}$; horizontal range $= 30\\text{ m}$",
+      "$t = 4.5\\text{ s}$; horizontal range $= 67.5\\text{ m}$",
+      "$t = 9\\text{ s}$; horizontal range $= 135\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use vertical free-fall $h = \\frac{1}{2}gt^2$ to find $t$, then horizontal range $R = ut$.",
+    "explanation": "Since initial vertical velocity is zero, $45 = \\frac{1}{2}(10)t^2 = 5t^2 \\implies t^2 = 9 \\implies t = 3\\text{ s}$. Horizontal speed remains constant at $15\\text{ m s}^{-1}$, so horizontal range $R = u t = 15 \\times 3 = 45\\text{ m}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-msl-b611-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding vertical motion under gravity (neglecting air resistance):\n\n**Statement-I:** A ball thrown vertically upward has zero instantaneous velocity at its highest point, yet its acceleration at that instant is non-zero.\n**Statement-II:** Throughout the flight, Earth's gravitational force acts continuously downward on the ball, producing a constant downward acceleration $g \\approx 9.8\\text{ m s}^{-2}$ even as the velocity passes through zero.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish instantaneous velocity ($v = 0$ at the peak) from the rate of change of velocity ($a = -g \\neq 0$).",
+    "explanation": "At the highest point, the ball reverses direction so its instantaneous velocity is $0$, but gravity continues to act downward, giving a constant acceleration $g$ downward (otherwise the ball would remain suspended at the top). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]

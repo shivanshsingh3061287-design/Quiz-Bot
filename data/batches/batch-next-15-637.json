@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-csat-clr-b637-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A committee strictly enforces two rules:\n1. Every proposal approved by the Finance Wing is forwarded to the Board.\n2. No proposal forwarded to the Board is rejected without a written audit.\n\nConsider the following two statements:\n**Statement-I:** If a proposal was rejected without a written audit, it could not have been approved by the Finance Wing.\n**Statement-II:** If a proposal is not approved by the Finance Wing, it cannot be forwarded to the Board.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply contrapositive reasoning to both rules and distinguish between sufficient and necessary conditions.",
+    "explanation": "By the contrapositive of Rule 2, a proposal rejected without a written audit was not forwarded to the Board. By the contrapositive of Rule 1, a proposal not forwarded to the Board could not have been approved by the Finance Wing; hence Statement-I is correct. Rule 1 only states that Finance Wing approval is sufficient for forwarding, not necessary—proposals from other wings might also be forwarded. Thus Statement-II is incorrect.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gt-lr-b637-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Sequence) with List-II (Next Term) and select the correct answer:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. $3, 7, 13, 21, 31, ?$ | 1. $162$ |\n| B. $\\text{B}, \\text{E}, \\text{H}, \\text{K}, \\text{N}, ?$ | 2. $43$ |\n| C. $2, 6, 18, 54, ?$ | 3. $25$ |\n| D. $100, 95, 85, 70, 50, ?$ | 4. $\\text{Q}$ |",
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-3, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Check consecutive differences in A and D, alphabetical shifts in B, and constant ratio in C.",
+    "explanation": "In A, differences increase by $2$ ($+4, +6, +8, +10, +12$), giving $31 + 12 = 43$ (A-2). In B, each letter advances by $3$ positions ($14 + 3 = 17 \\rightarrow \\text{Q}$, B-4). In C, each term is multiplied by $3$, giving $54 \\times 3 = 162$ (C-1). In D, differences are $-5, -10, -15, -20, -25$, giving $50 - 25 = 25$ (D-3).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-amac-b637-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Indian temple architecture:\n\n**Statement-I:** In classical Nagara temple architecture, the *garbhagriha* is typically surmounted by a curvilinear tower called a *shikhara*, whereas in Dravida architecture, the pyramidal tower rising directly above the sanctum is termed a *vimana*.\n**Statement-II:** Unlike most Nagara temples, Dravida temple complexes are typically enclosed within compound walls featuring a prominent entrance gateway (*gopuram*) and often include a water tank within the precinct.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare the superstructure over the sanctum and the enclosure/gateway features of Nagara and Dravida styles.",
+    "explanation": "Both statements accurately describe classical Nagara and Dravida temple architecture. Nagara temples feature a curvilinear shikhara over the sanctum while Dravida temples feature a stepped pyramidal vimana (Statement-I). Dravida complexes are also characterised by boundary walls, tall gopurams, and temple tanks (Statement-II). Statement-II does not explain the terminology or shape in Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gt-nadi-b637-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding percentage changes:\n\n**Statement-I:** If the price of an article is first increased by $25\\%$ and then decreased by $20\\%$, the net percentage change in its price is $0\\%$.\n**Statement-II:** Increasing a positive quantity by $x\\%$ and then decreasing the resulting value by $x\\%$ (for $x > 0$) always yields a final value smaller than the original quantity.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Test Statement-I starting from $100$, and evaluate $(1 + x/100)(1 - x/100)$ for Statement-II.",
+    "explanation": "Starting at $100$, a $25\\%$ increase gives $125$, and a $20\\%$ decrease on $125$ subtracts $25$, returning to $100$ ($0\\%$ net change, Statement-I). For equal percentages $+x\\%$ and $-x\\%$, the multiplier is $1 - \\frac{x^2}{10000} < 1$, so the final value is always less than the original (Statement-II). Statement-II concerns equal percentage changes and does not explain Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ce-b637-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding maritime zones under the United Nations Convention on the Law of the Sea (UNCLOS):\n\n**Statement-I:** A coastal State's Territorial Sea may extend up to $12$ nautical miles from its baseline, within which foreign vessels retain the right of innocent passage.\n**Statement-II:** In the Exclusive Economic Zone (EEZ), extending up to $200$ nautical miles from the baseline, the coastal State exercises full territorial sovereignty identical to that over its land territory, barring foreign navigation and overflight.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between 'sovereignty' in the Territorial Sea and 'sovereign rights' for resource exploration in the EEZ.",
+    "explanation": "Under UNCLOS, the Territorial Sea extends up to $12$ nautical miles from the baseline with a right of innocent passage for foreign ships (Statement-I is correct). In the EEZ (up to $200$ nautical miles), the coastal State has sovereign rights for exploring and exploiting natural resources, NOT full territorial sovereignty, and all States enjoy freedom of navigation and overflight (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cbse-11-math-cnqe-b637-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In an electrical circuit model, two complex impedances are given by $z_1 = 3 + 4i$ and $z_2 = 1 - 2i$. If $\\overline{z_1}$ denotes the complex conjugate of $z_1$, what are the values of $\\left|\\frac{z_1}{z_2}\\right|^2$ and $\\operatorname{Im}(\\overline{z_1} + z_2)$?",
+    "options": [
+      "$\\left|\\frac{z_1}{z_2}\\right|^2 = 5$ and $\\operatorname{Im}(\\overline{z_1} + z_2) = -6$",
+      "$\\left|\\frac{z_1}{z_2}\\right|^2 = \\sqrt{5}$ and $\\operatorname{Im}(\\overline{z_1} + z_2) = -6$",
+      "$\\left|\\frac{z_1}{z_2}\\right|^2 = 5$ and $\\operatorname{Im}(\\overline{z_1} + z_2) = 2$",
+      "$\\left|\\frac{z_1}{z_2}\\right|^2 = 25$ and $\\operatorname{Im}(\\overline{z_1} + z_2) = -2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\left|\\frac{z_1}{z_2}\\right|^2 = \\frac{|z_1|^2}{|z_2|^2}$ and compute $\\overline{z_1} = 3 - 4i$.",
+    "explanation": "We have $|z_1|^2 = 3^2 + 4^2 = 25$ and $|z_2|^2 = 1^2 + (-2)^2 = 5$, so $\\left|\\frac{z_1}{z_2}\\right|^2 = \\frac{25}{5} = 5$. Also, $\\overline{z_1} + z_2 = (3 - 4i) + (1 - 2i) = 4 - 6i$, whose imaginary part is $-6$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-cs-b637-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "An ellipse centred at the origin with its major axis along the $x$-axis has eccentricity $e = \\frac{3}{5}$ and length of latus rectum equal to $\\frac{32}{5}$. Find the distance between its two foci and the length of its minor axis.",
+    "options": [
+      "Distance between foci $= 6$, minor axis length $= 8$",
+      "Distance between foci $= 3$, minor axis length $= 4$",
+      "Distance between foci $= 8$, minor axis length $= 6$",
+      "Distance between foci $= 6$, minor axis length $= 10$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{2b^2}{a} = \\frac{32}{5}$ and $b^2 = a^2(1 - e^2)$ to solve for $a$ and $b$.",
+    "explanation": "Given $\\frac{2b^2}{a} = \\frac{32}{5} \\implies \\frac{b^2}{a} = \\frac{16}{5}$. Since $b^2 = a^2(1 - e^2) = a^2\\left(1 - \\frac{9}{25}\\right) = \\frac{16}{25}a^2$, substituting gives $\\frac{16}{25}a = \\frac{16}{5}$, so $a = 5$. Then $b^2 = \\frac{16}{25}(25) = 16 \\implies b = 4$. Therefore, the distance between the foci is $2ae = 2(5)\\left(\\frac{3}{5}\\right) = 6$, and the minor axis length is $2b = 8$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-3dg-b637-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Read the Assertion (A) and Reason (R) below regarding three-dimensional coordinate geometry:\n\n**Assertion (A):** The point $P(-3, 4, -5)$ lies in the sixth octant ($X'OYZ'$).\n**Reason (R):** In three-dimensional space, any point $(x, y, z)$ satisfying $x < 0$, $y > 0$, and $z < 0$ lies in the octant $X'OYZ'$ (sixth octant).\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the signs of the coordinates $(-3, 4, -5)$ against the standard octant sign convention.",
+    "explanation": "For $P(-3, 4, -5)$, we have $x = -3 < 0$, $y = 4 > 0$, and $z = -5 < 0$. By the standard octant numbering, $(-, +, -)$ corresponds to the sixth octant $X'OYZ'$. Thus both (A) and (R) are true, and (R) correctly explains (A).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-ld-b637-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\n\n**Statement-I:** $\\lim_{x \\to 0} \\frac{\\sin(5x)}{3x} = \\frac{5}{3}$.\n**Statement-II:** The function $f(x) = |x|$ is continuous at $x = 0$, and its derivative $f'(0)$ exists and equals $0$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$ for Statement-I, and compare the left-hand and right-hand derivatives of $|x|$ at $x = 0$.",
+    "explanation": "Writing $\\frac{\\sin(5x)}{3x} = \\frac{5}{3} \\cdot \\frac{\\sin(5x)}{5x}$, the limit as $x \\to 0$ is $\\frac{5}{3} \\cdot 1 = \\frac{5}{3}$, so Statement-I is correct. For $f(x) = |x|$, the left-hand derivative at $x = 0$ is $-1$ while the right-hand derivative is $+1$; because they are unequal, $f'(0)$ does not exist, making Statement-II incorrect.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-li-b637-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Find the number of integer values of $x$ that simultaneously satisfy both inequalities:\n$$3x - 7 < 5 + x \\quad \\text{and} \\quad \\frac{11 - 5x}{2} \\le 1$$\nAlso find the sum of all such integer solutions.",
+    "options": [
+      "$4$ integer solutions, sum $= 14$",
+      "$5$ integer solutions, sum $= 20$",
+      "$4$ integer solutions, sum $= 10$",
+      "$3$ integer solutions, sum $= 12$"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve each inequality separately for $x$, then take the intersection of both solution sets.",
+    "explanation": "From $3x - 7 < 5 + x$, we get $2x < 12 \\implies x < 6$. From $\\frac{11 - 5x}{2} \\le 1$, we get $11 - 5x \\le 2 \\implies 5x \\ge 9 \\implies x \\ge 1.8$. Thus $1.8 \\le x < 6$. The integers in this interval are $2, 3, 4, 5$, giving $4$ solutions whose sum is $2 + 3 + 4 + 5 = 14$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-pc-b637-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "How many $4$-digit even numbers strictly greater than $5000$ can be formed using the digits $2, 3, 5, 6, 8$ if no digit is repeated?",
+    "options": [
+      "$42$",
+      "$36$",
+      "$48$",
+      "$24$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split into two cases based on whether the thousands digit is $5$ or in $\\{6, 8\\}$.",
+    "explanation": "For the number to be greater than $5000$, the thousands digit must be $5$, $6$, or $8$. If the thousands digit is $5$ ($1$ choice), the units digit can be any of $2, 6, 8$ ($3$ choices), and the middle two digits can be filled in $3 \\times 2 = 6$ ways, giving $1 \\times 3 \\times 6 = 18$ numbers. If the thousands digit is $6$ or $8$ ($2$ choices), the units digit has $2$ remaining even choices, and the middle two digits have $3 \\times 2 = 6$ ways, giving $2 \\times 2 \\times 6 = 24$ numbers. Total $= 18 + 24 = 42$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-prob-b637-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Two fair six-sided dice are rolled simultaneously. Let $A$ be the event that the sum of the numbers is at least $10$, and let $B$ be the event that at least one die shows $5$. Find $P(A \\cup B)$ and $P(A \\cap B)$.",
+    "options": [
+      "$P(A \\cup B) = \\frac{7}{18}$, $P(A \\cap B) = \\frac{1}{12}$",
+      "$P(A \\cup B) = \\frac{17}{36}$, $P(A \\cap B) = \\frac{1}{12}$",
+      "$P(A \\cup B) = \\frac{7}{18}$, $P(A \\cap B) = \\frac{1}{9}$",
+      "$P(A \\cup B) = \\frac{5}{12}$, $P(A \\cap B) = \\frac{1}{18}$"
+    ],
+    "correctIndex": 0,
+    "hint": "List the outcomes in $A$ and $B$ out of $36$ total outcomes, and use $P(A \\cup B) = P(A) + P(B) - P(A \\cap B)$.",
+    "explanation": "Out of $36$ outcomes, $A = \\{(4,6),(5,5),(6,4),(5,6),(6,5),(6,6)\\}$ has $6$ outcomes. Event $B$ (at least one $5$) has $6 + 6 - 1 = 11$ outcomes. Their intersection $A \\cap B = \\{(5,5),(5,6),(6,5)\\}$ has $3$ outcomes, so $P(A \\cap B) = \\frac{3}{36} = \\frac{1}{12}$. Therefore, $|A \\cup B| = 6 + 11 - 3 = 14$, giving $P(A \\cup B) = \\frac{14}{36} = \\frac{7}{18}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-rf-b637-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Let $A$ and $B$ be two non-empty finite sets with $n(A) = 3$ and $n(B) = 4$. Consider the following two statements:\n\n**Statement-I:** The total number of relations from $A$ to $B$ is $4096$.\n**Statement-II:** Every relation from $A$ to $B$ is a function from $A$ to $B$, so the total number of functions from $A$ to $B$ is also $4096$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare the number of subsets of $A \\times B$ with the number of functions $n(B)^{n(A)}$.",
+    "explanation": "A relation from $A$ to $B$ is any subset of $A \\times B$. Since $n(A \\times B) = 3 \\times 4 = 12$, there are $2^{12} = 4096$ relations (Statement-I is correct). However, a function requires every element of $A$ to have exactly one image in $B$, giving $4^3 = 64$ functions, not $4096$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-ss-b637-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a geometric progression (GP) with positive terms, the $3\\text{rd}$ term is $24$ and the $6\\text{th}$ term is $192$. Find the sum of the first $5$ terms of the GP.",
+    "options": [
+      "$186$",
+      "$192$",
+      "$90$",
+      "$378$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $a_6 = ar^5$ by $a_3 = ar^2$ to find the common ratio $r$, then compute $S_5$.",
+    "explanation": "Given $ar^2 = 24$ and $ar^5 = 192$, dividing gives $r^3 = \\frac{192}{24} = 8 \\implies r = 2$. Substituting $r = 2$ into $ar^2 = 24$ gives $4a = 24 \\implies a = 6$. Thus the sum of the first $5$ terms is $S_5 = \\frac{a(r^5 - 1)}{r - 1} = \\frac{6(2^5 - 1)}{2 - 1} = 6 \\times 31 = 186$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-sets-b637-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Let $U = \\{1, 2, 3, 4, 5, 6\\}$, $A = \\{1, 2, 3\\}$, and $B = \\{2, 3, 4, 5\\}$. Match List-I (Set Operation) with List-II (Resulting Set):\n\n| List-I | List-II |\n| :--- | :--- |\n| A. $A - B$ | 1. $\\{4, 5\\}$ |\n| B. $B - A$ | 2. $\\{1, 4, 5\\}$ |\n| C. $(A \\cup B)'$ | 3. $\\{1\\}$ |\n| D. $(A - B) \\cup (B - A)$ | 4. $\\{6\\}$ |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-2, C-3, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $A - B$, $B - A$, and $A \\cup B = \\{1, 2, 3, 4, 5\\}$ first.",
+    "explanation": "We have $A - B = \\{1\\}$ (A-3), $B - A = \\{4, 5\\}$ (B-1), $A \\cup B = \\{1, 2, 3, 4, 5\\}$ so $(A \\cup B)' = \\{6\\}$ (C-4), and the symmetric difference $(A - B) \\cup (B - A) = \\{1, 4, 5\\}$ (D-2).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]

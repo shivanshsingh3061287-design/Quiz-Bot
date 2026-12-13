@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pol-ime-b598-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "The market demand and supply functions for wheat are $Q_d = 500 - 10P$ and $Q_s = 100 + 15P$, where $P$ is the price in $₹\\text{ per kg}$ and $Q$ is quantity in tonnes. Calculate the equilibrium price ($P^*$) and equilibrium quantity ($Q^*$), and determine the excess supply (surplus) if the government enforces a binding price floor (Minimum Support Price) at $P_f = ₹20\\text{ per kg}$.",
+    "options": [
+      "$P^* = ₹16\\text{ per kg}$, $Q^* = 340\\text{ tonnes}$; surplus $= 100\\text{ tonnes}$",
+      "$P^* = ₹16\\text{ per kg}$, $Q^* = 340\\text{ tonnes}$; shortage $= 100\\text{ tonnes}$",
+      "$P^* = ₹20\\text{ per kg}$, $Q^* = 300\\text{ tonnes}$; surplus $= 50\\text{ tonnes}$",
+      "$P^* = ₹15\\text{ per kg}$, $Q^* = 350\\text{ tonnes}$; surplus $= 125\\text{ tonnes}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $Q_d = Q_s$ to solve for $P^*$ and $Q^*$, then evaluate $Q_s(20) - Q_d(20)$ at the price floor.",
+    "explanation": "Setting $Q_d = Q_s$: $500 - 10P = 100 + 15P \\implies 25P = 400 \\implies P^* = ₹16\\text{ per kg}$, and $Q^* = 500 - 10(16) = 340\\text{ tonnes}$. At the price floor $P_f = ₹20$: $Q_d = 500 - 200 = 300\\text{ tonnes}$ and $Q_s = 100 + 300 = 400\\text{ tonnes}$, creating an excess supply (surplus) of $400 - 300 = 100\\text{ tonnes}$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ce-b598-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Economic Governance: A statutory six-member committee constituted under the Reserve Bank of India Act, 1934 (as amended in 2016) meets at least four times a year to set the benchmark policy repo rate needed to maintain India's flexible inflation target ($4\\% \\pm 2\\%$ CPI inflation), with the RBI Governor serving as its ex-officio Chairperson and holding a casting vote in case of a tie. Which body does this describe?",
+    "options": [
+      "Monetary Policy Committee (MPC)",
+      "Financial Stability and Development Council (FSDC)",
+      "Finance Commission of India",
+      "Public Debt Management Agency (PDMA)"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the statutory body created in 2016 (3 RBI members + 3 Government-nominated external members) tasked with setting the policy repo rate.",
+    "explanation": "The **Monetary Policy Committee (MPC)**, established under Section 45ZB of the amended RBI Act, 1934, comprises six members (three from the RBI including the Governor as ex-officio Chairperson, and three appointed by the Central Government) and decides the policy repo rate to achieve the $4\\% \\pm 2\\%$ inflation target.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-mac-b598-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements regarding National Income accounting:\n\n**Statement-I:** National Income ($\\text{NNP}_{FC}$) is obtained from Gross Domestic Product at Market Price ($\\text{GDP}_{MP}$) via $\\text{NNP}_{FC} = \\text{GDP}_{MP} - \\text{Depreciation} + \\text{NFIA} - \\text{Net Indirect Taxes}$.\n**Statement-II:** Subtracting depreciation converts Gross to Net, adding Net Factor Income from Abroad (NFIA) converts Domestic to National, and subtracting Net Indirect Taxes (Indirect Taxes minus Subsidies) converts Market Price to Factor Cost.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify the three standard accounting bridges: Gross $\\leftrightarrow$ Net, Domestic $\\leftrightarrow$ National, and Market Price $\\leftrightarrow$ Factor Cost.",
+    "explanation": "Converting $\\text{GDP}_{MP}$ to $\\text{NNP}_{FC}$ requires three adjustments: $-\\text{Depreciation}$ (Gross to Net), $+\\text{NFIA}$ (Domestic to National), and $-\\text{Net Indirect Taxes}$ (Market Price to Factor Cost). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ge-b598-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Physical Geography: A major peninsular river originates near the Amarkantak plateau in Madhya Pradesh, flows westward through a structural rift valley between the Vindhya and Satpura ranges, forms the Dhuandhar Falls near Jabalpur, and empties into the Gulf of Khambhat (Arabian Sea) through an estuary rather than a delta. Which river is described?",
+    "options": [
+      "Narmada",
+      "Godavari",
+      "Mahanadi",
+      "Krishna"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall India's largest west-flowing peninsular river that flows through a rift valley between the Vindhyas and Satpuras.",
+    "explanation": "The **Narmada** rises on the Amarkantak plateau, flows westward in a rift valley flanked by the Vindhya range to the north and the Satpura range to the south, creates the Dhuandhar Falls at Bhedaghat (Jabalpur), and drains into the Gulf of Khambhat via an estuary.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-pisi-b598-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Under the Tenth Schedule (Anti-Defection Law, as amended by the 91st Constitutional Amendment Act, 2003), a merger of a legislature party with another political party is exempt from disqualification only if at least two-thirds of the members of the legislature party agree to the merger. If a legislature party has $63$ MLAs in a State Assembly and $38$ MLAs break away to merge with another party, what is the minimum number of MLAs required for a valid merger and by how many MLAs do the $38$ members fall short?",
+    "options": [
+      "$42$ MLAs required; short by $4$ MLAs",
+      "$32$ MLAs required; exceeds by $6$ MLAs",
+      "$42$ MLAs required; short by $5$ MLAs",
+      "$21$ MLAs required; exceeds by $17$ MLAs"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{2}{3} \\times 63$ and subtract $38$.",
+    "explanation": "Two-thirds of $63$ MLAs is $\\frac{2}{3} \\times 63 = 42$ MLAs. Since only $38$ MLAs agreed to break away, they fall short of the $42$-MLA threshold by $42 - 38 = 4$ MLAs and are therefore liable to disqualification under the Tenth Schedule.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-se-b598-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions & Equilibrium",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A buffer solution is prepared by mixing $500\\text{ mL}$ of $0.2\\text{ M}$ $\\text{CH}_3\\text{COOH}$ ($pK_a = 4.74$) with $500\\text{ mL}$ of $0.4\\text{ M}$ $\\text{CH}_3\\text{COONa}$. Calculate the $pH$ of the resulting buffer solution (given $\\log_{10} 2 = 0.30$).",
+    "options": [
+      "$5.04$",
+      "$4.44$",
+      "$4.74$",
+      "$5.34$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the Henderson–Hasselbalch equation $pH = pK_a + \\log_{10}\\left(\\frac{[\\text{Salt}]}{[\\text{Acid}]}\\right)$.",
+    "explanation": "Upon mixing equal volumes ($500\\text{ mL}$ each), the concentrations halve to $[\\text{CH}_3\\text{COOH}] = 0.1\\text{ M}$ and $[\\text{CH}_3\\text{COONa}] = 0.2\\text{ M}$. By the Henderson–Hasselbalch equation, $pH = 4.74 + \\log_{10}\\left(\\frac{0.2}{0.1}\\right) = 4.74 + \\log_{10} 2 = 4.74 + 0.30 = 5.04$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-sbcc-b598-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "$50.0\\text{ kg}$ of $\\text{N}_2(g)$ (molar mass $= 28\\text{ g mol}^{-1}$) and $10.0\\text{ kg}$ of $\\text{H}_2(g)$ (molar mass $= 2\\text{ g mol}^{-1}$) are mixed to synthesise $\\text{NH}_3(g)$ (molar mass $= 17\\text{ g mol}^{-1}$) via $\\text{N}_2(g) + 3\\text{H}_2(g) \\to 2\\text{NH}_3(g)$. Identify the limiting reagent and calculate the theoretical mass of $\\text{NH}_3(g)$ formed (in $\\text{kg}$).",
+    "options": [
+      "$\\text{H}_2$ is the limiting reagent; $56.7\\text{ kg}$ of $\\text{NH}_3$ formed",
+      "$\\text{N}_2$ is the limiting reagent; $60.7\\text{ kg}$ of $\\text{NH}_3$ formed",
+      "$\\text{H}_2$ is the limiting reagent; $60.0\\text{ kg}$ of $\\text{NH}_3$ formed",
+      "$\\text{N}_2$ is the limiting reagent; $56.7\\text{ kg}$ of $\\text{NH}_3$ formed"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert masses to moles ($50{,}000/28$ for $\\text{N}_2$ and $10{,}000/2$ for $\\text{H}_2$), check the $1 : 3$ stoichiometric requirement, and compute $\\text{NH}_3$ from the limiting reagent.",
+    "explanation": "Moles of $\\text{N}_2 = \\frac{50{,}000}{28} \\approx 1785.7\\text{ mol}$, which requires $3 \\times 1785.7 = 5357.1\\text{ mol}$ of $\\text{H}_2$. Available moles of $\\text{H}_2 = \\frac{10{,}000}{2} = 5{,}000\\text{ mol}$, so $\\text{H}_2$ is the limiting reagent. Moles of $\\text{NH}_3$ formed $= \\frac{2}{3} \\times 5{,}000 = 3333.33\\text{ mol}$, giving a mass of $3333.33 \\times 17 \\approx 56{,}667\\text{ g} \\approx 56.7\\text{ kg}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-sa-b598-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Complete **(X)**, **(Y)**, and **(Z)** in the table of atomic orbitals and their node counts:\n\n| Orbital | Principal Quantum No. ($n$) | Azimuthal Quantum No. ($l$) | Radial Nodes ($n - l - 1$) | Angular Nodes ($l$) |\n| :--- | :--- | :--- | :--- | :--- |\n| $3s$ | $3$ | $0$ | $2$ | $0$ |\n| $4p$ | $4$ | **(X)** | **(Y)** | $1$ |\n| $3d$ | $3$ | $2$ | **(Z)** | $2$ |",
+    "options": [
+      "(X): $1$; (Y): $2$; (Z): $0$",
+      "(X): $1$; (Y): $3$; (Z): $1$",
+      "(X): $2$; (Y): $1$; (Z): $0$",
+      "(X): $1$; (Y): $2$; (Z): $1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember $l = 0, 1, 2$ correspond to $s, p, d$ subshells respectively, and radial nodes $= n - l - 1$.",
+    "explanation": "For a $4p$ orbital, $n = 4$ and $l = 1$ (X), so radial nodes $= 4 - 1 - 1 = 2$ (Y). For a $3d$ orbital, $n = 3$ and $l = 2$, so radial nodes $= 3 - 2 - 1 = 0$ (Z).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-phy-ce-b598-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Circuit Analysis: Two incandescent electric bulbs rated $40\\text{ W}, 220\\text{ V}$ and $60\\text{ W}, 220\\text{ V}$ are connected in **series** across a $220\\text{ V}$ mains supply. Assuming constant filament resistances, which bulb has the higher filament resistance and which bulb glows brighter in this series arrangement?",
+    "options": [
+      "The $40\\text{ W}$ bulb has higher resistance and glows brighter",
+      "The $60\\text{ W}$ bulb has higher resistance and glows brighter",
+      "The $40\\text{ W}$ bulb has higher resistance, but the $60\\text{ W}$ bulb glows brighter",
+      "Both bulbs have equal resistance and glow with equal brightness"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $R = \\frac{V_{\\text{rated}}^2}{P_{\\text{rated}}}$ to compare resistances, then use $P_{\\text{series}} = I^2 R$ since the same current $I$ flows through both.",
+    "explanation": "From $R = \\frac{V^2}{P}$, the $40\\text{ W}$ bulb has a higher filament resistance than the $60\\text{ W}$ bulb ($R_{40} : R_{60} = 60 : 40 = 3 : 2$). When connected in series, the same current $I$ flows through both bulbs, so power dissipated is $P = I^2 R \\propto R$. Hence the $40\\text{ W}$ bulb dissipates more power and glows brighter.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-phy-dnan-b598-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Dual Nature, Atoms & Nuclei",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Monochromatic light of photon energy $4.5\\text{ eV}$ is incident on a clean metal surface having a work function of $\\phi_0 = 2.2\\text{ eV}$. Calculate the maximum kinetic energy ($K_{\\max}$) of the emitted photoelectrons and the stopping potential ($V_0$).",
+    "options": [
+      "$K_{\\max} = 2.3\\text{ eV}$ and $V_0 = 2.3\\text{ V}$",
+      "$K_{\\max} = 6.7\\text{ eV}$ and $V_0 = 6.7\\text{ V}$",
+      "$K_{\\max} = 2.3\\text{ eV}$ and $V_0 = 4.5\\text{ V}$",
+      "$K_{\\max} = 1.15\\text{ eV}$ and $V_0 = 1.15\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Einstein's photoelectric equation $K_{\\max} = h\\nu - \\phi_0$ and $eV_0 = K_{\\max}$.",
+    "explanation": "By Einstein's photoelectric equation, $K_{\\max} = h\\nu - \\phi_0 = 4.5 - 2.2 = 2.3\\text{ eV}$. Since $eV_0 = K_{\\max}$, the stopping potential is $V_0 = 2.3\\text{ V}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-phy-emwo-b598-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves & Optics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A coin lies at the bottom of a tank filled with water ($n_w = \\frac{4}{3}$) to a real depth of $24\\text{ cm}$. Calculate the apparent depth of the coin when viewed nearly normally from air above, and the critical angle ($\\theta_c$) for total internal reflection at the water–air interface.",
+    "options": [
+      "Apparent depth $= 18\\text{ cm}$; $\\theta_c = \\sin^{-1}\\left(\\frac{3}{4}\\right)$",
+      "Apparent depth $= 32\\text{ cm}$; $\\theta_c = \\sin^{-1}\\left(\\frac{3}{4}\\right)$",
+      "Apparent depth $= 18\\text{ cm}$; $\\theta_c = \\sin^{-1}\\left(\\frac{1}{4}\\right)$",
+      "Apparent depth $= 16\\text{ cm}$; $\\theta_c = \\cos^{-1}\\left(\\frac{3}{4}\\right)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{Apparent depth} = \\frac{\\text{Real depth}}{n_w}$ and $\\sin\\theta_c = \\frac{1}{n_w}$.",
+    "explanation": "When viewed nearly normally from air, $\\text{Apparent depth} = \\frac{24}{4/3} = 18\\text{ cm}$. For total internal reflection from water ($n_w = 4/3$) into air ($n_a = 1$), $\\sin\\theta_c = \\frac{1}{n_w} = \\frac{3}{4}$, so $\\theta_c = \\sin^{-1}\\left(\\frac{3}{4}\\right)$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-phy-ed-b598-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electronic Devices",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Digital Logic: Two binary inputs $A$ and $B$ are fed into a two-input NAND gate whose output $Y_1$ is connected to both inputs of a second two-input NAND gate to produce the final output $Y$. Which single standard logic gate does this circuit represent, and what is $Y$ when $A = 1$ and $B = 0$?",
+    "options": [
+      "AND gate; $Y = 0$",
+      "OR gate; $Y = 1$",
+      "NOR gate; $Y = 0$",
+      "XOR gate; $Y = 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "A two-input NAND gate with its inputs tied together acts as a NOT gate.",
+    "explanation": "The first NAND gate outputs $Y_1 = \\overline{A \\cdot B}$. The second NAND gate has its inputs tied together, acting as a NOT gate, so $Y = \\overline{Y_1} = \\overline{\\overline{A \\cdot B}} = A \\cdot B$ (an **AND** gate). For $A = 1, B = 0$, $Y = 1 \\cdot 0 = 0$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-phy-es-b598-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Two identical small conducting spheres carrying charges $+8\\,\\mu\\text{C}$ and $-2\\,\\mu\\text{C}$ are separated by a distance $r$ in air and attract each other with an electrostatic force of $16\\text{ N}$. The spheres are brought into contact and then separated back to the same distance $r$. What is the new charge on each sphere and the new electrostatic force between them?",
+    "options": [
+      "$+3\\,\\mu\\text{C}$ on each; $9\\text{ N}$ (repulsive)",
+      "$+3\\,\\mu\\text{C}$ on each; $9\\text{ N}$ (attractive)",
+      "$+5\\,\\mu\\text{C}$ on each; $25\\text{ N}$ (repulsive)",
+      "$+6\\,\\mu\\text{C}$ on each; $36\\text{ N}$ (repulsive)"
+    ],
+    "correctIndex": 0,
+    "hint": "Upon contact, total charge is conserved and shared equally between identical spheres; compare $F' \\propto q_1' q_2'$ with $F \\propto |q_1 q_2|$.",
+    "explanation": "Initially, $F = k\\frac{8 \\times 2}{r^2} = \\frac{16k}{r^2} = 16\\text{ N}$, so $\\frac{k}{r^2} = 1\\text{ N}/\\mu\\text{C}^2$. When touched together, the net charge $+8 + (-2) = +6\\,\\mu\\text{C}$ divides equally, leaving $+3\\,\\mu\\text{C}$ on each sphere. At separation $r$, the new force is $F' = k\\frac{3 \\times 3}{r^2} = 9\\text{ N}$, and since both charges are positive, the force is repulsive.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-phy-emiac-b598-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI and Alternating Currents",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding AC circuits:\n\n**Statement-I:** An ideal choke coil (pure inductor) is preferred over a resistor for limiting alternating current in AC appliances such as fluorescent tube circuits.\n**Statement-II:** In an ideal inductor, the alternating current lags behind the applied voltage by $\\frac{\\pi}{2}$, making the power factor $\\cos\\phi = 0$ and resulting in zero average power dissipation.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare $P = I_{\\text{rms}}^2 R$ in a resistor with $P = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$ in an ideal inductor.",
+    "explanation": "A resistor limits AC current at the cost of continuous $I^2 R$ Joule heating. An ideal choke coil limits current via inductive reactance $X_L = \\omega L$ while maintaining a $\\frac{\\pi}{2}$ phase difference between voltage and current, so $\\cos\\phi = \\cos 90^\\circ = 0$ and average power loss is zero. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-phy-grav-b598-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Taking Earth's surface gravity as $g = 9.8\\text{ m s}^{-2}$ and escape velocity as $v_e = 11.2\\text{ km s}^{-1}$, identify **(X)**, **(Y)**, and **(Z)** in the table below:\n\n| Location / Orbital Condition | Formula | Numerical Value |\n| :--- | :--- | :--- |\n| Altitude $h = R$ above Earth's surface | $g' = \\frac{g}{\\left(1 + \\frac{h}{R}\\right)^2}$ | **(X)** |\n| Depth $d = \\frac{R}{2}$ below Earth's surface | $g'' = g\\left(1 - \\frac{d}{R}\\right)$ | **(Y)** |\n| Circular orbit just above Earth's surface | $v_o = \\frac{v_e}{\\sqrt{2}}$ | **(Z)** |",
+    "options": [
+      "(X): $2.45\\text{ m s}^{-2}$; (Y): $4.90\\text{ m s}^{-2}$; (Z): $7.92\\text{ km s}^{-1}$",
+      "(X): $4.90\\text{ m s}^{-2}$; (Y): $2.45\\text{ m s}^{-2}$; (Z): $7.92\\text{ km s}^{-1}$",
+      "(X): $2.45\\text{ m s}^{-2}$; (Y): $4.90\\text{ m s}^{-2}$; (Z): $5.60\\text{ km s}^{-1}$",
+      "(X): $3.27\\text{ m s}^{-2}$; (Y): $4.90\\text{ m s}^{-2}$; (Z): $15.84\\text{ km s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $h = R$, $d = R/2$, and $\\sqrt{2} \\approx 1.414$ into each formula.",
+    "explanation": "At altitude $h = R$, $g' = \\frac{9.8}{(1 + 1)^2} = \\frac{9.8}{4} = 2.45\\text{ m s}^{-2}$ (X). At depth $d = \\frac{R}{2}$, $g'' = 9.8\\left(1 - \\frac{1}{2}\\right) = 4.90\\text{ m s}^{-2}$ (Y). Close-to-surface orbital speed is $v_o = \\frac{11.2}{\\sqrt{2}} \\approx 7.92\\text{ km s}^{-1}$ (Z).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  }
+]

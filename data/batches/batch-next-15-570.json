@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_gt_numerical_570_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "**Assertion (A):** If a sum of money doubles itself in $5$ years at simple interest, it will become four times itself in $15$ years at the same rate of simple interest.\n**Reason (R):** Under simple interest, the annual interest earned is constant, so accumulating interest equal to $3P$ (to reach $4P$) takes $3$ times as long as accumulating interest equal to $P$ (to reach $2P$).\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that simple interest grows linearly with time: $A = P + \\text{SI}$.",
+    "explanation": "Doubling means earning $\\text{SI} = P$ in $5$ years. Becoming four times ($4P$) requires $\\text{SI} = 3P$, which at a constant yearly interest takes $3 \\times 5 = 15$ years. Both (A) and (R) are true and (R) explains (A).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_econ_570_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match each fiscal/monetary term in Column A with its correct definition in Column B:\n\n| Column A (Term) | Column B (Definition) |\n| :--- | :--- |\n| A. Primary Deficit | 1. Revenue Expenditure minus Revenue Receipts |\n| B. Revenue Deficit | 2. Fiscal Deficit minus Interest Payments |\n| C. Repo Rate | 3. Rate at which RBI absorbs surplus liquidity from banks against collateral |\n| D. Reverse Repo Rate | 4. Rate at which RBI lends short-term funds to commercial banks against securities |",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-1, B-2, C-4, D-3",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Primary Deficit excludes past interest obligations from Fiscal Deficit.",
+    "explanation": "Primary Deficit $=$ Fiscal Deficit $-$ Interest Payments (A-2); Revenue Deficit $=$ Revenue Expenditure $-$ Revenue Receipts (B-1); Repo Rate is the RBI's lending rate to banks (C-4); Reverse Repo Rate is the rate at which RBI absorbs liquidity (D-3).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_gt_quant_570_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Read the following two statements carefully:\n**Statement I:** If the base radius of a right circular cone is doubled and its height is halved, its volume is doubled.\n**Statement II:** If each edge of a cube is increased by $50\\%$, its total surface area increases by $125\\%$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $V = \\frac{1}{3}\\pi r^2 h$ for the cone and $\\text{TSA} = 6a^2$ for the cube.",
+    "explanation": "For the cone, $V' = \\frac{1}{3}\\pi (2r)^2 (h/2) = 2\\left(\\frac{1}{3}\\pi r^2 h\\right) = 2V$ (Statement I is true). For the cube, $a' = 1.5a \\implies \\text{TSA}' = 6(1.5a)^2 = 2.25(6a^2)$, a $125\\%$ increase (Statement II is true).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_polity_570_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Read the following constitutional case and answer the question:\nUnder Article 200, the Governor of a State reserves a non-Money Bill passed by the State Legislature for the consideration of the President. Under Article 201, the President directs the Governor to return the Bill to the State Legislature for reconsideration.\n\nIf the State Legislature passes the Bill again within six months (with or without amendments) and presents it to the President, what is the President's constitutional position?",
+    "options": [
+      "The President is not bound to give assent to the reconsidered Bill",
+      "The President must mandatorily give assent within $14$ days",
+      "The Bill automatically becomes law even without Presidential assent",
+      "The Supreme Court must countersign the Bill before Presidential assent"
+    ],
+    "correctIndex": 0,
+    "hint": "Contrast Article 200 (Governor's obligation on a reconsidered Bill) with Article 201 (President's discretion).",
+    "explanation": "Under Article 201, even if a State Legislature passes a returned Bill again and presents it to the President, the Constitution does not bind the President to give assent (unlike the Governor under Article 200).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_world_570_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "The United Nations Security Council (UNSC) has $15$ members: $5$ permanent members (P5) and $10$ non-permanent members. Passing a substantive resolution requires at least $9$ affirmative votes AND no veto from any P5 member.\n\nIf all $5$ permanent members vote in favour of a substantive resolution, what is the minimum number of non-permanent members that must also vote in favour for the resolution to pass?",
+    "options": [
+      "$3$",
+      "$4$",
+      "$5$",
+      "$6$"
+    ],
+    "correctIndex": 1,
+    "hint": "Subtract the $5$ affirmative P5 votes from the $9$-vote threshold.",
+    "explanation": "A substantive UNSC resolution requires at least $9$ affirmative votes. With all $5$ permanent members voting in favour, at least $9 - 5 = 4$ non-permanent members must also vote in favour.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "neet_ug_bio_struct_org_570_06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "In a dissected specimen of *Periplaneta americana* (cockroach), there are $120$ Malpighian tubules at the midgut–hindgut junction, $8$ hepatic caeca at the foregut–midgut junction, and $10$ pairs of spiracles along the lateral body wall.\n\nWhat is the total count of these three anatomical structures (counting individual spiracles) in this specimen?",
+    "options": [
+      "$138$",
+      "$148$",
+      "$158$",
+      "$128$"
+    ],
+    "correctIndex": 1,
+    "hint": "Remember that $10$ pairs of spiracles equal $20$ individual spiracles.",
+    "explanation": "Counting individual structures: $120$ Malpighian tubules $+\\ 8$ hepatic caeca $+\\ (10 \\times 2)$ spiracles $= 120 + 8 + 20 = 148$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_biomolecules_570_07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each carbohydrate in Column A with its monosaccharide composition and glycosidic linkage in Column B:\n\n| Column A (Carbohydrate) | Column B (Composition & Linkage) |\n| :--- | :--- |\n| A. Sucrose | 1. Linear polymer of $\\beta$-D-glucose ($\\text{C1–C4}$ linkage) |\n| B. Maltose | 2. $\\beta$-D-galactose $+$ $\\beta$-D-glucose ($\\text{C1–C4}$ linkage) |\n| C. Lactose | 3. Two $\\alpha$-D-glucose units ($\\text{C1–C4}$ linkage) |\n| D. Cellulose | 4. $\\alpha$-D-glucose $+$ $\\beta$-D-fructose ($\\text{C1–C2}$ linkage) |",
+    "options": [
+      "A-4, B-2, C-3, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Sucrose is a non-reducing disaccharide linked at $\\text{C1}$ of glucose and $\\text{C2}$ of fructose.",
+    "explanation": "Sucrose is formed from $\\alpha$-D-glucose and $\\beta$-D-fructose via a $\\text{C1–C2}$ linkage (A-4); maltose from two $\\alpha$-D-glucose units via $\\text{C1–C4}$ (B-3); lactose from $\\beta$-D-galactose and $\\beta$-D-glucose via $\\text{C1–C4}$ (C-2); cellulose is a $\\beta$-D-glucose polymer (D-1).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_bonding_570_08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match List-I (Molecule) with List-II (VSEPR Shape & Hybridization) and select the correct code:\n\n- **List-I:** A. $\\text{SF}_4$, B. $\\text{PCl}_5$, C. $\\text{XeF}_4$, D. $\\text{ClF}_3$\n- **List-II:** 1. Trigonal bipyramidal ($sp^3d$), 2. See-saw ($sp^3d$, $1$ lone pair), 3. T-shaped ($sp^3d$, $2$ lone pairs), 4. Square planar ($sp^3d^2$, $2$ lone pairs)",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Count steric number (bond pairs + lone pairs) around each central atom.",
+    "explanation": "$\\text{SF}_4$ has $4$ BP $+\\ 1$ LP (see-saw, A-2); $\\text{PCl}_5$ has $5$ BP $+\\ 0$ LP (trigonal bipyramidal, B-1); $\\text{XeF}_4$ has $4$ BP $+\\ 2$ LP (square planar, C-4); $\\text{ClF}_3$ has $3$ BP $+\\ 2$ LP (T-shaped, D-3).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_kinetics_570_09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "Read the following two statements carefully:\n**Statement I:** For a zero-order reaction, the half-life $t_{1/2}$ is directly proportional to the initial concentration $[R]_0$ of the reactant.\n**Statement II:** For a first-order reaction, the half-life $t_{1/2}$ is independent of the initial concentration $[R]_0$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare $t_{1/2} = \\frac{[R]_0}{2k}$ (zero order) and $t_{1/2} = \\frac{\\ln 2}{k}$ (first order).",
+    "explanation": "For a zero-order reaction, $t_{1/2} = \\frac{[R]_0}{2k} \\propto [R]_0$ (Statement I is true). For a first-order reaction, $t_{1/2} = \\frac{0.693}{k}$, which does not depend on $[R]_0$ (Statement II is true).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_thermo_570_10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Read the following two statements carefully:\n**Statement I:** Entropy ($S$) is an extensive state function, and for any spontaneous process in an isolated system, $\\Delta S_{\\text{total}} > 0$.\n**Statement II:** During the isothermal reversible expansion of an ideal gas from $V_1$ to $V_2$, $\\Delta U = 0$ and $\\Delta S_{\\text{system}} = nR\\ln\\left(\\frac{V_2}{V_1}\\right) > 0$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Second Law of Thermodynamics and that internal energy $U$ of an ideal gas depends only on temperature $T$.",
+    "explanation": "Entropy is an extensive state function that increases for spontaneous processes in isolated systems (Statement I is true). For an ideal gas at constant $T$, $\\Delta U = 0$, and expansion ($V_2 > V_1$) increases system entropy by $nR\\ln(V_2/V_1) > 0$ (Statement II is true).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_coord_570_11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Calculate the spin-only magnetic moments ($\\mu = \\sqrt{n(n+2)}\\text{ BM}$) of $[\\text{Fe}(\\text{H}_2\\text{O})_6]^{2+}$ and $[\\text{Fe}(\\text{CN})_6]^{4-}$, respectively (atomic number of $\\text{Fe} = 26$).",
+    "options": [
+      "$4.90\\text{ BM}$ and $0\\text{ BM}$",
+      "$5.92\\text{ BM}$ and $1.73\\text{ BM}$",
+      "$3.87\\text{ BM}$ and $0\\text{ BM}$",
+      "$4.90\\text{ BM}$ and $2.83\\text{ BM}$"
+    ],
+    "correctIndex": 0,
+    "hint": "$\\text{Fe}^{2+}$ is $3d^6$; $\\text{H}_2\\text{O}$ is a weak-field ligand while $\\text{CN}^-$ is a strong-field ligand.",
+    "explanation": "In both complexes, $\\text{Fe}^{2+}$ has $3d^6$. With weak-field $\\text{H}_2\\text{O}$ ($t_{2g}^4 e_g^2$), there are $n = 4$ unpaired electrons, so $\\mu = \\sqrt{4(6)} = \\sqrt{24} \\approx 4.90\\text{ BM}$. With strong-field $\\text{CN}^-$ ($t_{2g}^6 e_g^0$), $n = 0$, so $\\mu = 0\\text{ BM}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_halogens_ox_n_570_12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "A monohydric alcohol $\\text{A}$ (molar mass $= 60\\text{ g/mol}$) reacts with excess $\\text{PCl}_5$ to yield an alkyl chloride $\\text{B}$ (molar mass $= 78.5\\text{ g/mol}$).\n\nIf $12.0\\text{ g}$ of $\\text{A}$ reacts completely and the percentage yield of $\\text{B}$ is $80\\%$, what mass of $\\text{B}$ is obtained?",
+    "options": [
+      "$12.56\\text{ g}$",
+      "$15.70\\text{ g}$",
+      "$9.60\\text{ g}$",
+      "$6.28\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find moles of $\\text{A}$, multiply by $0.80$ for the $80\\%$ yield of $\\text{B}$, then multiply by $78.5\\text{ g/mol}$.",
+    "explanation": "Moles of $\\text{A} = \\frac{12.0}{60} = 0.20\\text{ mol}$. With $1:1$ stoichiometry and $80\\%$ yield, actual moles of $\\text{B} = 0.20 \\times 0.80 = 0.16\\text{ mol}$. Mass of $\\text{B} = 0.16 \\times 78.5 = 12.56\\text{ g}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_org_hydro_570_13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Count the total number of $\\sigma$-bonds and $\\pi$-bonds present in one molecule of toluene ($\\text{C}_6\\text{H}_5\\text{CH}_3$).",
+    "options": [
+      "$15\\ \\sigma$-bonds and $3\\ \\pi$-bonds",
+      "$12\\ \\sigma$-bonds and $3\\ \\pi$-bonds",
+      "$14\\ \\sigma$-bonds and $3\\ \\pi$-bonds",
+      "$15\\ \\sigma$-bonds and $6\\ \\pi$-bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Count $\\text{C–C}$ and $\\text{C–H}$ single-bond frameworks in the phenyl ring plus the $-\\text{CH}_3$ group.",
+    "explanation": "Toluene has $6$ ring $\\text{C–C}$ $\\sigma$-bonds, $5$ ring $\\text{C–H}$ $\\sigma$-bonds, $1$ $\\text{C}_{\\text{ring}}\\text{–C}_{\\text{methyl}}$ $\\sigma$-bond, and $3$ methyl $\\text{C–H}$ $\\sigma$-bonds, totaling $15\\ \\sigma$-bonds, along with $3\\ \\pi$-bonds in the aromatic ring.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_periodicity_block_570_14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Read the following titration case and answer the question:\nIn an acidic medium (dilute $\\text{H}_2\\text{SO}_4$), potassium permanganate ($\\text{KMnO}_4$) oxidizes oxalic acid ($\\text{H}_2\\text{C}_2\\text{O}_4$), where $\\text{MnO}_4^-$ is reduced to $\\text{Mn}^{2+}$ and $\\text{C}_2\\text{O}_4^{2-}$ is oxidized to $\\text{CO}_2$.\n\nHow many moles of $\\text{KMnO}_4$ are required to completely oxidize $5$ moles of oxalic acid in acidic medium?",
+    "options": [
+      "$1\\text{ mol}$",
+      "$2\\text{ mol}$",
+      "$2.5\\text{ mol}$",
+      "$5\\text{ mol}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Balance electron transfer: $\\text{MnO}_4^-$ gains $5e^-$ while $\\text{C}_2\\text{O}_4^{2-}$ loses $2e^-$.",
+    "explanation": "The balanced ionic equation is $2\\,\\text{MnO}_4^- + 5\\,\\text{C}_2\\text{O}_4^{2-} + 16\\,\\text{H}^+ \\rightarrow 2\\,\\text{Mn}^{2+} + 10\\,\\text{CO}_2 + 8\\,\\text{H}_2\\text{O}$. Therefore, $2$ moles of $\\text{KMnO}_4$ oxidize $5$ moles of oxalic acid.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet_ug_chem_redox_echem_570_15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Read the following two statements carefully:\n**Statement I:** Molar conductivity ($\\Lambda_m$) of both strong and weak electrolytes increases with dilution, with weak electrolytes showing a steep rise at low concentrations due to increased degree of dissociation ($\\alpha$).\n**Statement II:** Limiting molar conductivity ($\\Lambda_m^\\circ$) of a weak electrolyte like $\\text{CH}_3\\text{COOH}$ can be determined directly by linear extrapolation of its $\\Lambda_m$ versus $\\sqrt{c}$ plot to $c = 0$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall why Kohlrausch's law of independent migration of ions is needed for weak electrolytes.",
+    "explanation": "Dilution increases ion mobility for strong electrolytes and sharply increases dissociation $\\alpha$ for weak electrolytes (Statement I is true). However, because $\\Lambda_m$ for weak electrolytes curves steeply upward near $c \\to 0$, $\\Lambda_m^\\circ$ cannot be found by linear extrapolation and requires Kohlrausch's law (Statement II is false).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  }
+]

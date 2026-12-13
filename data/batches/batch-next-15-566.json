@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_pol_econ_const_566_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Suppose a Constitutional Amendment Bill under Article 368 is put to vote in the Lok Sabha (total membership $= 543$). On the day of voting, $480$ members are present and voting. To pass the bill, it must secure BOTH: (i) a majority of the total membership of the House, and (ii) a majority of not less than two-thirds of the members present and voting.\n\nWhat is the minimum number of votes in favour required to pass the bill in the Lok Sabha on that day?",
+    "options": [
+      "$272$",
+      "$300$",
+      "$320$",
+      "$362$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute both thresholds separately and take the larger of the two.",
+    "explanation": "Condition (i) requires a majority of the total membership of $543$, which is $272$. Condition (ii) requires at least $\\frac{2}{3} \\times 480 = 320$ votes. Because both conditions must be satisfied simultaneously, at least $\\max(272, 320) = 320$ votes are required.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_geog_566_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding India's peninsular physiography:\n**Statement I:** The Western Ghats are a UNESCO World Heritage Site and one of the world's biodiversity hotspots with high levels of endemism.\n**Statement II:** The Western Ghats are discontinuous, low-lying hills broken by wide river deltas flowing into the Arabian Sea.\n\nWhich of the above statements is/are correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between the continuous Western Ghats and the discontinuous Eastern Ghats.",
+    "explanation": "Statement I is true: the Western Ghats are globally recognized as a biodiversity hotspot and UNESCO World Heritage Site. Statement II is false: it is the Eastern Ghats that are discontinuous and cut by wide east-flowing deltas into the Bay of Bengal, whereas the Western Ghats form a largely continuous escarpment.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_ied_566_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "In an economy's sectoral GDP breakdown, total GDP in Year 1 is ₹$2000$ crore, with Agriculture contributing $40\\%$, Industry $25\\%$, and Services $35\\%$. In Year 2, Agriculture grows by $5\\%$, Industry by $10\\%$, and Services by $20\\%$.\n\nWhat is the overall percentage growth in total GDP from Year 1 to Year 2?",
+    "options": [
+      "$10.5\\%$",
+      "$11.5\\%$",
+      "$12.0\\%$",
+      "$15.0\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute each sector's Year 1 value, apply its Year 2 growth rate, sum them, and find the percentage increase.",
+    "explanation": "In Year 1: Agriculture $= 800$, Industry $= 500$, Services $= 700$ crore. In Year 2: Agriculture $= 800(1.05) = 840$, Industry $= 500(1.10) = 550$, Services $= 700(1.20) = 840$, giving total GDP $= 2230$ crore. Overall growth $= \\frac{2230 - 2000}{2000} \\times 100\\% = 11.5\\%$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_econ_566_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding price indices in India:\n**Statement I:** The Wholesale Price Index (WPI) tracks price changes of goods only and does not include services.\n**Statement II:** The Consumer Price Index (CPI-Combined) serves as the Reserve Bank of India's primary nominal anchor for inflation targeting.\n\nWhich of the above statements is/are correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the basket coverage of WPI vs CPI-Combined under India's monetary policy framework.",
+    "explanation": "WPI measures wholesale price movements of physical goods only (Statement I is true). Under the flexible inflation targeting framework adopted in India, the RBI uses headline CPI-Combined as its nominal anchor (Statement II is true).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_micro_566_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Read the following two statements on market structures:\n**Statement I:** Under perfect competition, a firm is a price taker, so its Marginal Revenue ($MR$), Average Revenue ($AR$), and market price ($P$) are equal at all output levels.\n**Statement II:** Under monopoly, the Marginal Revenue ($MR$) curve lies above the Average Revenue ($AR$) curve because a monopolist can sell more only by raising the price.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Think about the slope of the demand ($AR$) curve faced by a monopolist.",
+    "explanation": "Under perfect competition, price is constant for an individual firm, so $MR = AR = P$ (Statement I is true). Under monopoly, the demand ($AR$) curve slopes downward, so to sell an extra unit the monopolist must lower the price on all units, making $MR < AR$ (Statement II is false).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "jee_main_math_binomial_566_06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "Using the Binomial Theorem, find the remainder when $7^{103}$ is divided by $25$.",
+    "options": [
+      "$7$",
+      "$11$",
+      "$18$",
+      "$24$"
+    ],
+    "correctIndex": 2,
+    "hint": "Write $7^{103} = 7 \\cdot (7^2)^{51} = 7 \\cdot (50 - 1)^{51}$ and expand $(50 - 1)^{51}$.",
+    "explanation": "We have $7^{103} = 7 \\cdot (7^2)^{51} = 7(50 - 1)^{51}$. In the binomial expansion of $(50 - 1)^{51}$, every term except the last contains a positive power of $50$ and is divisible by $25$. Thus $7^{103} = 25m + 7(-1)^{51} = 25m - 7 = 25(m - 1) + 18$, leaving a remainder of $18$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_complex_566_07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "If $z = \\left(\\frac{1 + i}{1 - i}\\right)^{2025} + \\left(\\frac{1 - i}{1 + i}\\right)^{2026}$, what is the modulus $|z|$?",
+    "options": [
+      "$0$",
+      "$1$",
+      "$\\sqrt{2}$",
+      "$2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Simplify $\\frac{1+i}{1-i} = i$ and $\\frac{1-i}{1+i} = -i$ before raising to the powers.",
+    "explanation": "Since $\\frac{1+i}{1-i} = i$ and $\\frac{1-i}{1+i} = -i$, we have $i^{2025} = i^{4(506)+1} = i$ and $(-i)^{2026} = i^{2026} = i^2 = -1$. Therefore $z = -1 + i$, and $|z| = \\sqrt{(-1)^2 + 1^2} = \\sqrt{2}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_coord_566_08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Find the length of the chord intercepted by the circle $x^2 + y^2 - 6x - 8y = 0$ on the line $3x + 4y = 5$.",
+    "options": [
+      "$3$",
+      "$4$",
+      "$6$",
+      "$8$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the center and radius of the circle, compute the perpendicular distance $d$ to the line, and use $L = 2\\sqrt{r^2 - d^2}$.",
+    "explanation": "The circle $(x-3)^2 + (y-4)^2 = 25$ has center $C(3,4)$ and radius $r = 5$. The perpendicular distance from $C(3,4)$ to $3x + 4y - 5 = 0$ is $d = \\frac{|9 + 16 - 5|}{\\sqrt{3^2 + 4^2}} = \\frac{20}{5} = 4$. Hence the chord length is $2\\sqrt{5^2 - 4^2} = 6$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_def_int_566_09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Evaluate the definite integral $I = \\int_{-2}^{2} |x^2 - 1|\\,dx$.",
+    "options": [
+      "$2$",
+      "$3$",
+      "$4$",
+      "$6$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use symmetry of the even integrand and split $[0, 2]$ at $x = 1$.",
+    "explanation": "Since $|x^2 - 1|$ is even, $I = 2\\left[\\int_0^1 (1 - x^2)\\,dx + \\int_1^2 (x^2 - 1)\\,dx\\right] = 2\\left[\\left(1 - \\frac{1}{3}\\right) + \\left(\\left(\\frac{8}{3} - 2\\right) - \\left(\\frac{1}{3} - 1\\right)\\right)\\right] = 2\\left[\\frac{2}{3} + \\frac{4}{3}\\right] = 4$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_diff_eq_566_10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Match List-I (Linear Differential Equation) with List-II (Integrating Factor) and select the correct code:\n\n- **List-I:** A. $\\frac{dy}{dx} + y\\tan x = \\sec x$, B. $\\frac{dy}{dx} + \\frac{y}{x} = x^2$, C. $(1+x^2)\\frac{dy}{dx} + 2xy = \\cos x$, D. $\\frac{dy}{dx} - y = e^{2x}$\n- **List-II:** 1. $e^{-x}$, 2. $1 + x^2$, 3. $\\sec x$, 4. $x$",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-4, B-3, C-2, D-1",
+      "A-2, B-4, C-3, D-1"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert each equation to standard form $\\frac{dy}{dx} + P(x)y = Q(x)$ and compute $e^{\\int P(x)\\,dx}$.",
+    "explanation": "For A, $e^{\\int \\tan x\\,dx} = \\sec x$ (A-3). For B, $e^{\\int (1/x)\\,dx} = x$ (B-4). For C, $P(x) = \\frac{2x}{1+x^2}$ gives $\\text{IF} = 1 + x^2$ (C-2). For D, $e^{\\int -1\\,dx} = e^{-x}$ (D-1).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_int_calc_566_11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Evaluate the definite integral $I = \\int_{0}^{\\pi/4} \\frac{\\sec^2 x}{1 + \\tan^2 x + 2\\tan x}\\,dx$.",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Substitute $t = \\tan x$ and note that $1 + t^2 + 2t = (1 + t)^2$.",
+    "explanation": "Let $t = \\tan x$, so $dt = \\sec^2 x\\,dx$ and the limits become $t = 0$ to $t = 1$. Then $I = \\int_0^1 \\frac{dt}{(1+t)^2} = \\left[-\\frac{1}{1+t}\\right]_0^1 = -\\frac{1}{2} - (-1) = \\frac{1}{2}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_lcd_566_12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each limit in Column A with its exact value in Column B:\n\n| Column A (Limit) | Column B (Value) |\n| :--- | :--- |\n| A. $\\lim_{x \\to 0} \\frac{1 - \\cos 2x}{x^2}$ | 1. $e^3$ |\n| B. $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$ | 2. $2$ |\n| C. $\\lim_{x \\to 0} (1 + 3x)^{1/x}$ | 3. $3$ |\n| D. $\\lim_{x \\to 0} \\frac{\\sin 5x}{\\tan 2x}$ | 4. $\\frac{5}{2}$ |",
+    "options": [
+      "A-2, B-3, C-1, D-4",
+      "A-2, B-1, C-3, D-4",
+      "A-3, B-2, C-1, D-4",
+      "A-2, B-3, C-4, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $1 - \\cos 2x = 2\\sin^2 x$ and standard limits $\\lim_{x\\to 0}(1 + ax)^{1/x} = e^a$.",
+    "explanation": "$\\lim_{x\\to 0}\\frac{2\\sin^2 x}{x^2} = 2$ (A-2); $\\lim_{x\\to 0}\\frac{e^{3x}-1}{x} = 3$ (B-3); $\\lim_{x\\to 0}(1+3x)^{1/x} = e^3$ (C-1); $\\lim_{x\\to 0}\\frac{\\sin 5x}{\\tan 2x} = \\frac{5}{2}$ (D-4).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_matrices_det_566_13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Read the following two statements carefully:\n**Statement I:** If $A$ is a $3 \\times 3$ skew-symmetric matrix with real entries, then $\\det(A) = 0$.\n**Statement II:** For any $n \\times n$ matrix $A$ and any scalar $k$, $\\det(kA) = k^n \\det(A)$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\det(A^T) = \\det(A)$ and $A^T = -A$ for a skew-symmetric matrix of odd order.",
+    "explanation": "For a $3 \\times 3$ skew-symmetric matrix, $\\det(A) = \\det(A^T) = \\det(-A) = (-1)^3 \\det(A) = -\\det(A) \\implies \\det(A) = 0$ (Statement I is true). Multiplying each of the $n$ rows of $A$ by $k$ multiplies the determinant by $k^n$ (Statement II is true).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_pnc_566_14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "How many $4$-digit even numbers greater than $4000$ can be formed using the digits $\\{1, 2, 3, 4, 5, 6\\}$ if repetition of digits is NOT allowed?",
+    "options": [
+      "$72$",
+      "$84$",
+      "$96$",
+      "$108$"
+    ],
+    "correctIndex": 1,
+    "hint": "Split into two cases based on whether the thousands digit is $5$ (odd) or in $\\{4, 6\\}$ (even).",
+    "explanation": "For the number to exceed $4000$ and be even: (i) If the thousands digit is $5$ ($1$ choice), the units digit has $3$ choices ($2, 4, 6$), and the middle two places have $4 \\times 3 = 12$ choices, giving $1 \\times 3 \\times 12 = 36$ numbers. (ii) If the thousands digit is $4$ or $6$ ($2$ choices), the units digit has $2$ remaining even choices, giving $2 \\times 2 \\times 12 = 48$ numbers. Total $= 36 + 48 = 84$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee_main_math_quad_secb_566_15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "For $f(x) = ax^2 + bx + c = 0$ ($a > 0$) with discriminant $\\Delta = b^2 - 4ac$, match List-I (Location of Roots) with List-II (Necessary & Sufficient Condition):\n\n- **List-I:** A. Both roots are positive, B. Roots have opposite signs, C. Both roots are greater than $k$, D. $k$ lies strictly between the two roots\n- **List-II:** 1. $a \\cdot f(k) < 0$, 2. $\\frac{c}{a} < 0$, 3. $\\Delta \\ge 0, -\\frac{b}{2a} > k, f(k) > 0$, 4. $\\Delta \\ge 0, -\\frac{b}{a} > 0, \\frac{c}{a} > 0$",
+    "options": [
+      "A-4, B-2, C-1, D-3",
+      "A-4, B-2, C-3, D-1",
+      "A-3, B-2, C-4, D-1",
+      "A-2, B-4, C-3, D-1"
+    ],
+    "correctIndex": 1,
+    "hint": "Remember that when $a > 0$, $f(k) < 0$ forces $k$ to lie strictly between the two real roots.",
+    "explanation": "Both roots positive requires real roots with positive sum and product (A-4); opposite signs requires negative product $\\frac{c}{a} < 0$ (B-2); both roots $> k$ requires $\\Delta \\ge 0$, vertex $> k$, and $f(k) > 0$ (C-3); $k$ between the roots requires $a \\cdot f(k) < 0$ (D-1).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  }
+]

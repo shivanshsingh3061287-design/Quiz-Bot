@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-csat-bndi-b597-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding mensuration:\n\n**Statement-I:** If the side length of a square is increased by $20\\%$, its area increases by $44\\%$.\n**Statement-II:** Increasing the side $s$ by $20\\%$ gives a new side of $1.2s$, so the new area is $(1.2s)^2 = 1.44s^2$, which is $44\\%$ larger than $s^2$.\n\nWhich one of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $(1 + 0.20)^2 - 1$ as a percentage.",
+    "explanation": "If the original side is $s$, the new side is $1.2s$, and the new area is $(1.2s)^2 = 1.44s^2$. The percentage increase in area is $(1.44 - 1) \\times 100\\% = 44\\%$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-ic-b597-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Under Article 171 of the Indian Constitution, in a State Legislative Council (*Vidhan Parishad*) of total strength $78$ members, $\\frac{1}{3}$ are elected by local bodies, $\\frac{1}{12}$ by graduates, $\\frac{1}{12}$ by teachers, $\\frac{1}{3}$ by Members of the Legislative Assembly (MLAs), and the remainder are nominated by the Governor; furthermore, $\\frac{1}{3}$ of the total members retire every $2$ years. Calculate the number of members nominated by the Governor and the number of members retiring at the end of every two-year cycle.",
+    "options": [
+      "$13$ nominated members; $26$ retiring every $2$ years",
+      "$13$ nominated members; $13$ retiring every $2$ years",
+      "$26$ nominated members; $26$ retiring every $2$ years",
+      "$6$ nominated members; $26$ retiring every $2$ years"
+    ],
+    "correctIndex": 0,
+    "hint": "Add the four elected fractions $\\frac{1}{3} + \\frac{1}{12} + \\frac{1}{12} + \\frac{1}{3}$ and subtract from $1$ to find the Governor's nominated fraction.",
+    "explanation": "The elected fraction is $\\frac{1}{3} + \\frac{1}{12} + \\frac{1}{12} + \\frac{1}{3} = \\frac{4 + 1 + 1 + 4}{12} = \\frac{10}{12} = \\frac{5}{6}$. Therefore, the Governor nominates $\\frac{1}{6} \\times 78 = 13$ members. Since $\\frac{1}{3}$ of the total membership retires every $2$ years, $\\frac{1}{3} \\times 78 = 26$ members retire in each two-year cycle.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b597-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Four friends—Ananya, Bharat, Chirag, and Divya—each own one distinct pet (Dog, Cat, Parrot, or Fish) and live in four different cities (Delhi, Mumbai, Pune, or Jaipur). Use the clues below to fill in **(X)**, **(Y)**, and **(Z)** in the table:\n\n1. The person living in Mumbai owns the Cat.\n2. Ananya does not own a Dog.\n3. Divya owns a Dog.\n\n| Friend | City | Pet |\n| :--- | :--- | :--- |\n| Ananya | Delhi | **(X)** |\n| Bharat | **(Y)** | Cat |\n| Chirag | Pune | Parrot |\n| Divya | Jaipur | **(Z)** |",
+    "options": [
+      "(X): Fish; (Y): Mumbai; (Z): Dog",
+      "(X): Dog; (Y): Mumbai; (Z): Fish",
+      "(X): Fish; (Y): Jaipur; (Z): Dog",
+      "(X): Parrot; (Y): Mumbai; (Z): Dog"
+    ],
+    "correctIndex": 0,
+    "hint": "Use clue 1 with Bharat's row (Cat) to find **(Y)**, clue 3 for **(Z)**, and eliminate pets to find **(X)**.",
+    "explanation": "From clue 1, since Bharat owns the Cat, Bharat must live in Mumbai (Y). From clue 3, Divya owns the Dog (Z). Since Cat, Parrot, and Dog are taken by Bharat, Chirag, and Divya respectively, Ananya must own the Fish (X).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-ied-b597-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Indian Economic Policy Milestone) with List-II (Core Objective / Feature) and select the correct code:\n\n**List-I**\nA. Second Five-Year Plan (1956–61)\nB. Industrial Policy Resolution (1956)\nC. Green Revolution (late 1960s)\nD. New Economic Policy (1991)\n\n**List-II**\n1. HYV seeds, chemical fertilisers, and assured irrigation for foodgrain self-sufficiency\n2. Classified industries into three schedules (A, B, and C) with a leading public-sector role\n3. Liberalisation, Privatisation, and Globalisation (LPG) structural reforms\n4. Mahalanobis strategy emphasising heavy and basic capital-goods industries",
+    "options": [
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-1, C-2, D-3",
+      "A-4, B-2, C-3, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect P.C. Mahalanobis to the Second Plan, the three-schedule classification to IPR 1956, HYV technology to the Green Revolution, and LPG to 1991.",
+    "explanation": "The Second Five-Year Plan adopted the Mahalanobis model favouring heavy industries (A-4). The Industrial Policy Resolution of 1956 grouped industries into Schedules A, B, and C (B-2). The Green Revolution introduced HYV seeds and modern inputs to achieve foodgrain self-sufficiency (C-1). The 1991 New Economic Policy ushered in LPG reforms (D-3).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-amac-b597-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** Emperor Ashoka's *Dhamma* was not a sectarian religious dogma, but a broad ethical and moral code aimed at fostering social harmony across his diverse empire.\n**Reason (R):** In his rock and pillar edicts (such as Major Rock Edict XII), Ashoka advocated mutual respect among all religious sects, reverence toward elders and teachers, kindness to animals, and restraint in speech.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the universal civic virtues emphasised across Ashoka's Major Rock Edicts.",
+    "explanation": "Ashoka's *Dhamma* functioned as a civic ethic rather than an exclusive Buddhist creed, seeking cohesion across varied communities (A). His edicts—such as Major Rock Edict XII on religious tolerance and others on compassion, non-violence, and respect for elders—directly demonstrate this ethical character (R). Thus both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "neet-ug-bio-soap-b597-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Structural Organisation in Animals & Plants",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "In *Periplaneta americana* (cockroach), each individual has $3$ pairs of walking legs (on the prothorax, mesothorax, and metathorax), $2$ pairs of wings (on the mesothorax and metathorax), and $10$ pairs of spiracles on the lateral sides of the body. In a laboratory sample of $15$ cockroaches, what are the total numbers of walking legs, wings, and spiracles combined?",
+    "options": [
+      "$90$ walking legs, $60$ wings, and $300$ spiracles",
+      "$45$ walking legs, $30$ wings, and $150$ spiracles",
+      "$90$ walking legs, $30$ wings, and $300$ spiracles",
+      "$60$ walking legs, $60$ wings, and $150$ spiracles"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert each 'pair' count to individual structures per cockroach ($3 \\times 2 = 6$ legs, $2 \\times 2 = 4$ wings, $10 \\times 2 = 20$ spiracles) before multiplying by $15$.",
+    "explanation": "Each cockroach has $3$ pairs $= 6$ walking legs, $2$ pairs $= 4$ wings, and $10$ pairs $= 20$ spiracles. Across $15$ cockroaches: walking legs $= 15 \\times 6 = 90$; wings $= 15 \\times 4 = 60$; spiracles $= 15 \\times 20 = 300$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-bpc-b597-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Twelve molecules of glycine ($\\text{NH}_2\\text{CH}_2\\text{COOH}$, molar mass $= 75\\text{ g mol}^{-1}$) undergo condensation polymerisation to form a linear dodecapeptide. Calculate the number of peptide bonds formed and the molar mass of the resulting dodecapeptide (in $\\text{g mol}^{-1}$, given molar mass of $\\text{H}_2\\text{O} = 18\\text{ g mol}^{-1}$).",
+    "options": [
+      "$11$ peptide bonds; molar mass $= 702\\text{ g mol}^{-1}$",
+      "$12$ peptide bonds; molar mass $= 684\\text{ g mol}^{-1}$",
+      "$11$ peptide bonds; molar mass $= 900\\text{ g mol}^{-1}$",
+      "$10$ peptide bonds; molar mass $= 720\\text{ g mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "A linear chain of $n$ amino acids contains $(n - 1)$ peptide bonds and eliminates $(n - 1)$ molecules of $\\text{H}_2\\text{O}$.",
+    "explanation": "Condensing $12$ glycine residues into a linear dodecapeptide forms $12 - 1 = 11$ peptide bonds and eliminates $11$ molecules of $\\text{H}_2\\text{O}$. Therefore, the molar mass of the dodecapeptide is $12(75) - 11(18) = 900 - 198 = 702\\text{ g mol}^{-1}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-cb-b597-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Using Molecular Orbital Theory (MOT), identify the correct entries for **(X)**, **(Y)**, and **(Z)** in the table of diatomic species below:\n\n| Species | Total Electrons | Bond Order | Magnetic Behaviour |\n| :--- | :--- | :--- | :--- |\n| $\\text{N}_2$ | $14$ | $3.0$ | Diamagnetic |\n| $\\text{O}_2^+$ | $15$ | **(X)** | Paramagnetic |\n| $\\text{O}_2^-$ | $17$ | **(Y)** | **(Z)** |",
+    "options": [
+      "(X): $2.5$; (Y): $1.5$; (Z): Paramagnetic",
+      "(X): $1.5$; (Y): $2.5$; (Z): Diamagnetic",
+      "(X): $2.5$; (Y): $1.0$; (Z): Paramagnetic",
+      "(X): $3.0$; (Y): $1.5$; (Z): Diamagnetic"
+    ],
+    "correctIndex": 0,
+    "hint": "In $\\text{O}_2$ (bond order $2.0$), removing an antibonding $\\pi^* 2p$ electron increases bond order by $0.5$, while adding one decreases it by $0.5$.",
+    "explanation": "$\\text{O}_2$ ($16e^-$) has bond order $2.0$. Removing one $\\pi^* 2p$ electron gives $\\text{O}_2^+$ ($15e^-$) with bond order $2.5$ (X). Adding one $\\pi^* 2p$ electron gives $\\text{O}_2^-$ ($17e^-$) with bond order $1.5$ (Y) and $1$ unpaired electron in $\\pi^* 2p$, making it paramagnetic (Z).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-ck-b597-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Case-Based Initial Rate Study: For the reaction $2\\text{A} + \\text{B} \\to \\text{C}$ at $298\\text{ K}$, three experiments yielded the following initial rates:\n- Experiment 1: $[\\text{A}] = 0.1\\text{ M}$, $[\\text{B}] = 0.1\\text{ M}$, Initial Rate $= 2.0 \\times 10^{-3}\\text{ M s}^{-1}$\n- Experiment 2: $[\\text{A}] = 0.2\\text{ M}$, $[\\text{B}] = 0.1\\text{ M}$, Initial Rate $= 8.0 \\times 10^{-3}\\text{ M s}^{-1}$\n- Experiment 3: $[\\text{A}] = 0.2\\text{ M}$, $[\\text{B}] = 0.2\\text{ M}$, Initial Rate $= 1.6 \\times 10^{-2}\\text{ M s}^{-1}$\n\nDetermine the rate law and the rate constant $k$.",
+    "options": [
+      "$\\text{Rate} = k[\\text{A}]^2[\\text{B}]$; $k = 2.0\\text{ L}^2\\text{ mol}^{-2}\\text{ s}^{-1}$",
+      "$\\text{Rate} = k[\\text{A}][\\text{B}]^2$; $k = 2.0\\text{ L}^2\\text{ mol}^{-2}\\text{ s}^{-1}$",
+      "$\\text{Rate} = k[\\text{A}]^2[\\text{B}]$; $k = 0.2\\text{ L}^2\\text{ mol}^{-2}\\text{ s}^{-1}$",
+      "$\\text{Rate} = k[\\text{A}]^2[\\text{B}]^2$; $k = 20.0\\text{ L}^3\\text{ mol}^{-3}\\text{ s}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare Exp 1 & 2 to find the order in $\\text{A}$, Exp 2 & 3 to find the order in $\\text{B}$, then substitute Exp 1 values to solve for $k$.",
+    "explanation": "From Exp 1 to Exp 2, doubling $[\\text{A}]$ at constant $[\\text{B}]$ quadruples the rate ($2^m = 4 \\implies m = 2$). From Exp 2 to Exp 3, doubling $[\\text{B}]$ at constant $[\\text{A}]$ doubles the rate ($2^n = 2 \\implies n = 1$). Thus $\\text{Rate} = k[\\text{A}]^2[\\text{B}]$. Using Exp 1: $k = \\frac{2.0 \\times 10^{-3}}{(0.1)^2(0.1)} = 2.0\\text{ L}^2\\text{ mol}^{-2}\\text{ s}^{-1}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-ct-b597-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Thermodynamics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** Entropy change ($\\Delta S$) is a state function, whereas heat ($q$) and work ($w$) are path functions.\n**Reason (R):** The entropy change $\\Delta S = S_{\\text{final}} - S_{\\text{initial}}$ depends solely on the initial and final equilibrium states of the system, whereas $q$ and $w$ depend on the specific reversible or irreversible path followed.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the definition of state functions versus path functions in classical thermodynamics.",
+    "explanation": "Because $S$ is a thermodynamic state property, $\\Delta S$ between two equilibrium states is independent of whether the process is reversible or irreversible, whereas $q$ and $w$ depend on the path taken (though $q + w = \\Delta U$ is a state function). Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-cc-b597-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Coordination Complex) with List-II (Hybridisation & Geometry) and select the correct code:\n\n**List-I**\nA. $[\\text{Ni(CN)}_4]^{2-}$\nB. $[\\text{NiCl}_4]^{2-}$\nC. $[\\text{Co(NH}_3)_6]^{3+}$\nD. $[\\text{CoF}_6]^{3-}$\n\n**List-II**\n1. $sp^3$, Tetrahedral\n2. $dsp^2$, Square planar\n3. $sp^3d^2$, Octahedral (outer orbital)\n4. $d^2sp^3$, Octahedral (inner orbital)",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Strong-field ligands ($\\text{CN}^-$, $\\text{NH}_3$ with $\\text{Co}^{3+}$) pair $3d$ electrons to give inner-orbital/square-planar complexes, whereas weak-field ligands ($\\text{Cl}^-$, $\\text{F}^-$) form outer-orbital/tetrahedral complexes.",
+    "explanation": "$[\\text{Ni(CN)}_4]^{2-}$ ($d^8$, strong-field $\\text{CN}^-$) is $dsp^2$ square planar (A-2). $[\\text{NiCl}_4]^{2-}$ ($d^8$, weak-field $\\text{Cl}^-$) is $sp^3$ tetrahedral (B-1). $[\\text{Co(NH}_3)_6]^{3+}$ ($d^6$, low-spin) is $d^2sp^3$ inner-orbital octahedral (C-4). $[\\text{CoF}_6]^{3-}$ ($d^6$, high-spin) is $sp^3d^2$ outer-orbital octahedral (D-3).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-honc-b597-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Halogens, Oxygen & Nitrogen Compounds",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "When $14.6\\text{ g}$ of propanamide ($\\text{CH}_3\\text{CH}_2\\text{CONH}_2$, molar mass $= 73\\text{ g mol}^{-1}$) undergoes Hoffmann bromamide degradation with $\\text{Br}_2/\\text{KOH}$ in $75\\%$ yield, calculate the mass of ethanamine ($\\text{CH}_3\\text{CH}_2\\text{NH}_2$, molar mass $= 45\\text{ g mol}^{-1}$) obtained.",
+    "options": [
+      "$6.75\\text{ g}$",
+      "$9.00\\text{ g}$",
+      "$10.95\\text{ g}$",
+      "$4.50\\text{ g}$"
+    ],
+    "correctIndex": 0,
+    "hint": "In Hoffmann bromamide degradation, $1\\text{ mol}$ of primary amide gives $1\\text{ mol}$ of primary amine with one fewer carbon atom.",
+    "explanation": "Moles of propanamide $= \\frac{14.6}{73} = 0.20\\text{ mol}$. Theoretical yield of ethanamine $= 0.20\\text{ mol}$. At $75\\%$ yield, moles of ethanamine formed $= 0.20 \\times 0.75 = 0.15\\text{ mol}$, corresponding to a mass of $0.15 \\times 45 = 6.75\\text{ g}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-ocph-b597-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Chemistry — Principles & Hydrocarbons",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In the Carius method for estimating bromine, $0.400\\text{ g}$ of an organic compound yielded $0.376\\text{ g}$ of $\\text{AgBr}$ (molar mass of $\\text{AgBr} = 188\\text{ g mol}^{-1}$, atomic mass of $\\text{Br} = 80\\text{ g mol}^{-1}$). Calculate the percentage of bromine in the organic compound.",
+    "options": [
+      "$40.0\\%$",
+      "$20.0\\%$",
+      "$42.6\\%$",
+      "$80.0\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find moles of $\\text{AgBr}$ formed, multiply by $80\\text{ g mol}^{-1}$ to get the mass of $\\text{Br}$, and divide by $0.400\\text{ g}$.",
+    "explanation": "Moles of $\\text{AgBr} = \\frac{0.376}{188} = 0.002\\text{ mol}$, which contains $0.002\\text{ mol}$ of $\\text{Br}$ atoms. Mass of $\\text{Br} = 0.002 \\times 80 = 0.160\\text{ g}$. Therefore, $\\%\\text{Br} = \\frac{0.160}{0.400} \\times 100\\% = 40.0\\%$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-ppdf-b597-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Periodicity, p-, d- & f-Block Elements",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding $f$-block and transition elements:\n\n**Statement-I:** Across the lanthanoid series ($Z = 57$ to $71$), atomic and ionic radii of $\\text{Ln}^{3+}$ ions decrease steadily, resulting in $\\text{Zr}$ ($4d$) and $\\text{Hf}$ ($5d$) having nearly identical atomic radii.\n**Statement-II:** The $4f$ electrons provide very poor shielding of the increasing nuclear charge, causing lanthanoid contraction that compensates for the expected shell-size increase between the $4d$ and $5d$ series.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the shielding efficiency order $s > p > d > f$ and its effect on post-lanthanoid $5d$ elements.",
+    "explanation": "Due to the diffuse shape of $4f$ orbitals, $4f$ electrons shield the outer electrons poorly from the increasing nuclear charge across the lanthanoid series (Statement-II). This lanthanoid contraction shrinks $\\text{Ln}^{3+}$ radii steadily and makes $4d$ ($\\text{Zr}$, $160\\text{ pm}$) and $5d$ ($\\text{Hf}$, $159\\text{ pm}$) congeners nearly identical in size (Statement-I).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-chem-rre-b597-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox Reactions & Electrochemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Electrochemical Quantity / Law) with List-II (Expression / SI Unit) and select the correct code:\n\n**List-I**\nA. Molar conductivity ($\\Lambda_m$)\nB. Cell constant ($G^*$)\nC. Kohlrausch's law for strong electrolytes\nD. Faraday constant ($F$)\n\n**List-II**\n1. $\\frac{l}{A}$ ($\\text{m}^{-1}$)\n2. $\\text{S m}^2\\text{ mol}^{-1}$\n3. $\\approx 96{,}500\\text{ C mol}^{-1}$\n4. $\\Lambda_m = \\Lambda_m^\\circ - A\\sqrt{c}$",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-3, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall $\\Lambda_m = \\frac{\\kappa}{c}$, $G^* = \\frac{l}{A}$, and the Debye–Hückel–Onsager linear $\\sqrt{c}$ dependence for strong electrolytes.",
+    "explanation": "Molar conductivity has SI unit $\\text{S m}^2\\text{ mol}^{-1}$ (A-2). Cell constant is $G^* = \\frac{l}{A}$ in $\\text{m}^{-1}$ (B-1). For strong electrolytes, $\\Lambda_m$ varies linearly with $\\sqrt{c}$ as $\\Lambda_m = \\Lambda_m^\\circ - A\\sqrt{c}$ (C-4). The charge on $1\\text{ mol}$ of electrons is $F \\approx 96{,}500\\text{ C mol}^{-1}$ (D-3).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  }
+]

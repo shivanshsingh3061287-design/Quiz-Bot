@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-gs1-st-b647-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding optical fibre communication:\n\n**Statement-I:** Optical fibres guide light signals along the glass core via total internal reflection because the core is made of a material with a higher refractive index than the surrounding cladding.\n**Statement-II:** Semiconductor light-emitting diodes (LEDs) and laser diodes used as optical transmitters generate light through electron–hole recombination across a $p\\text{-}n$ junction.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify both the refractive-index condition for total internal reflection ($n_{\\text{core}} > n_{\\text{cladding}}$) and the mechanism of LEDs/laser diodes.",
+    "explanation": "Both statements are correct: total internal reflection inside an optical fibre requires $n_{\\text{core}} > n_{\\text{cladding}}$ (Statement-I), and LEDs/laser diodes emit photons via radiative electron–hole recombination in forward-biased $p\\text{-}n$ junctions (Statement-II). Statement-II explains light generation rather than light confinement inside the fibre.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gt-gkca-b647-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "General Knowledge & Current Affairs",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the International Court of Justice (ICJ):\n\n**Statement-I:** The ICJ, the principal judicial organ of the United Nations, is seated at the Peace Palace in The Hague, Netherlands, and comprises $15$ judges elected for nine-year terms.\n**Statement-II:** Unlike the UN Security Council, where five permanent members hold veto power, ICJ decisions are made by a majority of the judges present with no individual State veto.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the seat, bench strength, and voting rule of the ICJ under the UN Charter and ICJ Statute.",
+    "explanation": "Both statements are accurate: the ICJ sits at The Hague with $15$ judges serving nine-year terms (Statement-I), and under Article 55 of the ICJ Statute, questions are decided by a majority of judges present without any State veto (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b647-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider a two-digit number $10a + b$ (with $a > b$) whose difference from the number obtained by reversing its digits ($10b + a$) is $45$. Consider the following two statements:\n\n**Statement-I:** The digits must satisfy $a - b = 5$.\n**Statement-II:** There are exactly $4$ such two-digit numbers $10a + b$ ($a > b$) satisfying this condition.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "List all valid pairs $(a, b)$ with $a \\in \\{1,\\dots,9\\}$, $b \\in \\{0,\\dots,9\\}$, and $a - b = 5$.",
+    "explanation": "Since $(10a + b) - (10b + a) = 9(a - b) = 45$, we get $a - b = 5$ (Statement-I is correct). The valid pairs $(a, b)$ are $(5, 0), (6, 1), (7, 2), (8, 3), (9, 4)$, giving $5$ such two-digit numbers ($50, 61, 72, 83, 94$), not $4$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gt-lr-b647-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a letter-rearrangement cipher:\n\n**Statement-I:** If `SYSTEM` is coded as `SYSMET` and `NEARER` is coded as `AENRER`, the cipher splits each word into two equal halves and reverses the letters within each half.\n**Statement-II:** Under the exact same rule, the $8$-letter word `FRACTION` is coded as `CARFNOIT`.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Split `FRACTION` into `FRAC` and `TION` and reverse each 4-letter half.",
+    "explanation": "Reversing the two halves of `SYSTEM` (`SYS` $\\to$ `SYS`, `TEM` $\\to$ `MET`) and `NEARER` (`NEA` $\\to$ `AEN`, `RER` $\\to$ `RER`) matches Statement-I. Applying the same half-reversal to `FRACTION` (`FRAC` $\\to$ `CARF`, `TION` $\\to$ `NOIT`) yields `CARFNOIT` (Statement-II is correct). Statement-II is an application of the rule rather than an explanation of Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b647-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a survey of $60$ people, $35$ speak Hindi, $30$ speak English, and $10$ speak neither Hindi nor English. Consider the following two statements:\n\n**Statement-I:** Exactly $15$ people in the group speak both Hindi and English.\n**Statement-II:** Exactly $20$ people in the group speak only English.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Find $|H \\cup E| = 60 - 10 = 50$, then compute $|H \\cap E|$ and $|E| - |H \\cap E|$.",
+    "explanation": "The number speaking at least one of the two languages is $60 - 10 = 50$. Thus the number speaking both is $35 + 30 - 50 = 15$ (Statement-I is correct). The number speaking only English is $30 - 15 = 15$, not $20$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "jee-main-math-bt-b647-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements:\n\n**Statement-I:** The remainder when $5^{99}$ is divided by $13$ is $8$.\n**Statement-II:** The coefficient of $x^{10}$ in the binomial expansion of $\\left(x^2 - \\frac{2}{x}\\right)^{10}$ is $-15360$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Note that $5^2 = 25 \\equiv -1 \\pmod{13}$ for Statement-I, and check the exponent $20 - 3r = 10$ in Statement-II.",
+    "explanation": "Since $5^2 = 25 = 2(13) - 1 \\equiv -1 \\pmod{13}$, we have $5^{99} = 5 \\cdot (5^2)^{49} \\equiv 5(-1)^{49} = -5 \\equiv 8 \\pmod{13}$ (Statement-I is correct). In $\\left(x^2 - \\frac{2}{x}\\right)^{10}$, the general term has $x^{20 - 3r}$; setting $20 - 3r = 10$ gives $r = \\frac{10}{3} \\notin \\mathbb{Z}$, so the coefficient of $x^{10}$ is $0$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-cnqe-b647-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "If $z$ is a complex number satisfying $|z - 3 - 4i| = 2$, what are the maximum and minimum possible values of $|z|$?",
+    "options": [
+      "$|z|_{\\max} = 7$, $|z|_{\\min} = 3$",
+      "$|z|_{\\max} = 9$, $|z|_{\\min} = 1$",
+      "$|z|_{\\max} = 7$, $|z|_{\\min} = 1$",
+      "$|z|_{\\max} = 5$, $|z|_{\\min} = 2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Interpret $|z - (3 + 4i)| = 2$ as a circle of radius $2$ centred at $z_0 = 3 + 4i$, and apply the triangle inequality.",
+    "explanation": "The locus is a circle with centre $z_0 = 3 + 4i$ (distance from origin $|z_0| = \\sqrt{3^2 + 4^2} = 5$) and radius $r = 2$. By the triangle inequality, $||z_0| - r| \\le |z| \\le |z_0| + r$, giving $|z|_{\\min} = 5 - 2 = 3$ and $|z|_{\\max} = 5 + 2 = 7$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-cg-b647-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A circle has diameter endpoints $A(-2, 3)$ and $B(4, -5)$. Find the coordinates of its centre and the length of its radius $r$.",
+    "options": [
+      "Centre $(1, -1)$, radius $r = 5$",
+      "Centre $(1, -1)$, radius $r = 10$",
+      "Centre $(3, -4)$, radius $r = 5$",
+      "Centre $(-1, 1)$, radius $r = 5$"
+    ],
+    "correctIndex": 0,
+    "hint": "The centre is the midpoint of $AB$, and the radius is half the distance $AB$.",
+    "explanation": "The centre is the midpoint $\\left(\\frac{-2+4}{2}, \\frac{3-5}{2}\\right) = (1, -1)$. The diameter is $AB = \\sqrt{(4 - (-2))^2 + (-5 - 3)^2} = \\sqrt{36 + 64} = 10$, so the radius is $r = \\frac{10}{2} = 5$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-di-b647-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Evaluate the definite integral $I = \\int_{0}^{\\pi} \\frac{x\\sin x}{1 + \\cos^2 x}\\,dx$.",
+    "options": [
+      "$\\frac{\\pi^2}{4}$",
+      "$\\frac{\\pi^2}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\pi^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $\\int_0^\\pi f(x)\\,dx = \\int_0^\\pi f(\\pi - x)\\,dx$, add the two expressions for $I$, and substitute $t = \\cos x$.",
+    "explanation": "Replacing $x$ with $\\pi - x$ gives $I = \\int_0^\\pi \\frac{(\\pi - x)\\sin x}{1 + \\cos^2 x}\\,dx$. Adding both gives $2I = \\pi \\int_0^\\pi \\frac{\\sin x}{1 + \\cos^2 x}\\,dx$. Substituting $t = \\cos x$ ($dt = -\\sin x\\,dx$) yields $2I = \\pi \\int_{-1}^1 \\frac{dt}{1+t^2} = \\pi\\left[\\tan^{-1} t\\right]_{-1}^1 = \\frac{\\pi^2}{2}$, so $I = \\frac{\\pi^2}{4}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-de-b647-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Let $y(x)$ be the solution of the linear differential equation $\\frac{dy}{dx} + \\frac{2y}{x} = x^2$ ($x > 0$) satisfying $y(1) = \\frac{1}{5}$. Find the value of $y(2)$.",
+    "options": [
+      "$\\frac{8}{5}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{16}{5}$",
+      "$\\frac{2}{5}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute the integrating factor $\\text{IF} = e^{\\int \\frac{2}{x}\\,dx} = x^2$.",
+    "explanation": "The integrating factor is $x^2$, giving $\\frac{d}{dx}(x^2 y) = x^4 \\implies x^2 y = \\frac{x^5}{5} + C$. Using $y(1) = \\frac{1}{5}$ yields $\\frac{1}{5} = \\frac{1}{5} + C \\implies C = 0$. Thus $y(x) = \\frac{x^3}{5}$, so $y(2) = \\frac{8}{5}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-ic-b647-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "If $I = \\int_{0}^{1} x^2 e^{x^3}\\,dx$, find the value of $3I + 1$.",
+    "options": [
+      "$e$",
+      "$e - 1$",
+      "$3e$",
+      "$e + 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $u = x^3$ so that $du = 3x^2\\,dx$.",
+    "explanation": "Let $u = x^3$, so $x^2\\,dx = \\frac{du}{3}$ with limits $u = 0$ to $u = 1$. Then $I = \\frac{1}{3}\\int_0^1 e^u\\,du = \\frac{e - 1}{3}$, whence $3I + 1 = (e - 1) + 1 = e$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-lcd-b647-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements:\n\n**Statement-I:** $\\lim_{x \\to 0} \\frac{e^{3x} - 1 - 3x}{x^2} = \\frac{9}{2}$.\n**Statement-II:** The greatest integer function $f(x) = [x]$ is continuous at every integer $x = n \\in \\mathbb{Z}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Use the Maclaurin series $e^{3x} = 1 + 3x + \\frac{9x^2}{2} + \\dots$ and check the left-hand limit of $[x]$ at $x = n$.",
+    "explanation": "Expanding $e^{3x} = 1 + 3x + \\frac{(3x)^2}{2!} + \\dots$, the limit becomes $\\lim_{x \\to 0} \\left(\\frac{9}{2} + O(x)\\right) = \\frac{9}{2}$ (Statement-I is correct). At any integer $n$, $\\lim_{x \\to n^-} [x] = n - 1 \\ne n = [n]$, so $[x]$ is discontinuous at every integer (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-md-b647-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding square matrices:\n\n**Statement-I:** If $A$ is a skew-symmetric matrix of odd order $n$, then $\\det(A) = 0$.\n**Statement-II:** For any square matrix $B$, $B + B^T$ is symmetric and $B - B^T$ is skew-symmetric.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $\\det(A) = \\det(A^T) = \\det(-A) = (-1)^n\\det(A)$ for Statement-I.",
+    "explanation": "Since $A^T = -A$ and $n$ is odd, $\\det(A) = \\det(-A) = -\\det(A) \\implies \\det(A) = 0$ (Statement-I is correct). Also $(B+B^T)^T = B+B^T$ and $(B-B^T)^T = -(B-B^T)$ (Statement-II is correct). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-pc-b647-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A committee of $5$ members is to be formed from $6$ men and $4$ women such that it includes **at least $3$ women**. In how many ways can this committee be formed?",
+    "options": [
+      "$66$",
+      "$60$",
+      "$120$",
+      "$72$"
+    ],
+    "correctIndex": 0,
+    "hint": "Add the two valid cases: ($3$ women, $2$ men) and ($4$ women, $1$ man).",
+    "explanation": "Case 1 ($3$ women, $2$ men): $\\binom{4}{3}\\binom{6}{2} = 4 \\times 15 = 60$. Case 2 ($4$ women, $1$ man): $\\binom{4}{4}\\binom{6}{1} = 1 \\times 6 = 6$. Total number of committees $= 60 + 6 = 66$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-qe-b647-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $2x^2 - 5x + 2 = 0$, match List-I (Symmetric Expression) with List-II (Exact Value):\n\n| List-I | List-II |\n| :--- | :--- |\n| A. $\\alpha + \\beta$ | 1. $\\frac{17}{4}$ |\n| B. $\\alpha\\beta$ | 2. $\\frac{5}{2}$ |\n| C. $\\alpha^2 + \\beta^2$ | 3. $\\frac{3}{2}$ |\n| D. $|\\alpha - \\beta|$ | 4. $1$ |",
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-3, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Vieta's formulas $\\alpha + \\beta = \\frac{5}{2}$ and $\\alpha\\beta = 1$, then compute $(\\alpha + \\beta)^2 - 2\\alpha\\beta$ and $\\sqrt{(\\alpha+\\beta)^2 - 4\\alpha\\beta}$.",
+    "explanation": "From $2x^2 - 5x + 2 = 0$, $\\alpha + \\beta = \\frac{5}{2}$ (A-2) and $\\alpha\\beta = 1$ (B-4). Then $\\alpha^2 + \\beta^2 = \\left(\\frac{5}{2}\\right)^2 - 2(1) = \\frac{17}{4}$ (C-1), and $|\\alpha - \\beta| = \\sqrt{\\frac{25}{4} - 4} = \\frac{3}{2}$ (D-3).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  }
+]

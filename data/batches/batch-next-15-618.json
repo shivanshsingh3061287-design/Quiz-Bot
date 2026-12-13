@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pe-ic-b618-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Suppose a Constitutional Amendment Bill under Article 368 is put to vote in the $543$-member Lok Sabha when $420$ members are present and voting ($123$ members are absent or abstaining). Passage requires BOTH a majority of the total membership of the House AND a majority of not less than two-thirds of the members present and voting. What are these two minimum vote thresholds, respectively, and how many votes are required to pass the Bill?",
+    "options": [
+      "$272$ and $210$; at least $272$ votes required",
+      "$272$ and $280$; at least $280$ votes required",
+      "$271$ and $280$; at least $271$ votes required",
+      "$362$ and $280$; at least $362$ votes required"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute half-plus-one of $543$ for total membership majority, and $\\frac{2}{3} \\times 420$ for the two-thirds requirement; then take the larger of the two.",
+    "explanation": "A majority of the total membership of $543$ is $\\lfloor 543/2 \\rfloor + 1 = 272$ votes. Two-thirds of the $420$ members present and voting is $\\frac{2}{3} \\times 420 = 280$ votes. Because both conditions must be satisfied simultaneously, at least $\\max(272, 280) = 280$ votes are required.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-st-b618-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match the biotechnology platforms in Column I with their core mechanisms in Column II:\n\n| Column I (Platform / Technique) | Column II (Core Mechanism) |\n| :--- | :--- |\n| A. CRISPR-Cas9 | 1. Patient's T-cells are engineered to express chimeric antigen receptors against cancer cells |\n| B. CAR-T Cell Therapy | 2. Guide RNA directs an endonuclease to cleave a specific target DNA sequence |\n| C. RT-PCR | 3. Viral RNA is reverse-transcribed into complementary DNA (cDNA) and amplified |\n| D. mRNA Vaccine | 4. Synthetic messenger RNA instructs host cells to produce a harmless viral antigen |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-4, B-1, C-3, D-2",
+      "A-2, B-1, C-3, D-4",
+      "A-3, B-2, C-1, D-4"
+    ],
+    "correctIndex": 2,
+    "hint": "Pair CRISPR-Cas9 with guide-RNA-directed DNA cleavage and RT-PCR with reverse transcription to cDNA.",
+    "explanation": "CRISPR-Cas9 uses a guide RNA to direct the Cas9 endonuclease to a target DNA locus (A-2); CAR-T therapy engineers patient T-cells to recognize cancer antigens (B-1); RT-PCR converts RNA into cDNA via reverse transcriptase before PCR amplification (C-3); and mRNA vaccines deliver synthetic mRNA encoding an antigenic protein (D-4).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-ied-b618-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "**Case-Based:** During India's Second Five-Year Plan (1956–61), economic planning shifted from agriculture to rapid industrialization with a strong emphasis on heavy and basic capital-goods industries under the Industrial Policy Resolution of 1956.\n\nWho is regarded as the chief architect of this Second Five-Year Plan development model?",
+    "options": [
+      "P. C. Mahalanobis",
+      "M. Visvesvaraya",
+      "Dadabhai Naoroji",
+      "V. K. R. V. Rao"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the Indian statistician who founded the Indian Statistical Institute and formulated the two-sector/four-sector heavy-industry growth model.",
+    "explanation": "Prasanta Chandra Mahalanobis (P. C. Mahalanobis) formulated the heavy-industry-led growth strategy (the Mahalanobis Model) that served as the analytical foundation of India's Second Five-Year Plan (1956–61).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b618-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a moving train:\n\n**Statement-I:** A train $150\\text{ m}$ long running at a uniform speed of $54\\text{ km/h}$ completely crosses a $300\\text{ m}$ long platform in $30\\text{ seconds}$.\n**Statement-II:** Converting $54\\text{ km/h}$ into $\\text{m/s}$ gives $54 \\times \\frac{5}{18} = 15\\text{ m/s}$, and the total distance covered to cross the platform is $150 + 300 = 450\\text{ m}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide the total distance ($150 + 300\\text{ m}$) by the speed in $\\text{m/s}$.",
+    "explanation": "Speed $= 54 \\times \\frac{5}{18} = 15\\text{ m/s}$. Total distance to completely clear the platform $= 150 + 300 = 450\\text{ m}$. Time taken $= \\frac{450}{15} = 30\\text{ s}$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-im-b618-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a Production Possibility Curve (PPC):\n\n**Statement-I:** A Production Possibility Curve is typically concave to the origin when resources are not equally efficient in the production of all goods.\n**Statement-II:** Concavity of the PPC reflects an increasing Marginal Opportunity Cost (Marginal Rate of Transformation), meaning successively larger amounts of one good must be sacrificed to produce each additional unit of the other good.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate the bowed-out (concave) shape of the PPC to how its slope (MRT) changes as output shifts.",
+    "explanation": "Because resources are specialized and not equally productive across different goods, shifting resources toward one good raises the Marginal Rate of Transformation (increasing marginal opportunity cost). This makes the PPC steeper from left to right, i.e., concave to the origin. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-12-phy-rooi-b618-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Ray Optics and Optical Instruments",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Two thin lenses $L_1$ and $L_2$ have the following focal lengths in air:\n\n| Optical Element | Lens Type | Focal Length ($f$) |\n| :--- | :--- | :--- |\n| $L_1$ | Convex | $+20\\text{ cm}$ |\n| $L_2$ | Concave | $-50\\text{ cm}$ |\n\nIf $L_1$ and $L_2$ are placed in coaxial contact in air, what are the equivalent focal length $f_{\\text{eq}}$ and net power $P_{\\text{eq}}$ of the combination?",
+    "options": [
+      "$f_{\\text{eq}} = -\\frac{100}{3}\\text{ cm}$, $P_{\\text{eq}} = -3\\text{ D}$",
+      "$f_{\\text{eq}} = +\\frac{100}{3}\\text{ cm}$, $P_{\\text{eq}} = +3\\text{ D}$",
+      "$f_{\\text{eq}} = +\\frac{100}{7}\\text{ cm}$, $P_{\\text{eq}} = +7\\text{ D}$",
+      "$f_{\\text{eq}} = -30\\text{ cm}$, $P_{\\text{eq}} = -3.33\\text{ D}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Add the individual powers $P_1 = \\frac{100}{f_1(\\text{cm})}$ and $P_2 = \\frac{100}{f_2(\\text{cm})}$.",
+    "explanation": "The individual powers are $P_1 = \\frac{100}{+20} = +5\\text{ D}$ and $P_2 = \\frac{100}{-50} = -2\\text{ D}$. For thin lenses in contact, $P_{\\text{eq}} = P_1 + P_2 = +5 - 2 = +3\\text{ D}$, and $f_{\\text{eq}} = \\frac{100}{P_{\\text{eq}}} = +\\frac{100}{3}\\text{ cm}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phy-se-b618-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Semiconductor Electronics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a $p$-$n$ junction diode:\n\n**Statement-I:** When a $p$-$n$ junction diode is forward-biased by an external voltage $V$, the width of the depletion layer decreases and the effective barrier height drops from $V_0$ to $(V_0 - V)$.\n**Statement-II:** Under forward bias, the applied electric field opposes the built-in electric field across the depletion region, allowing majority carriers from both sides to diffuse across the junction.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the direction of the applied forward-bias field with the built-in barrier field from $n$ to $p$.",
+    "explanation": "In forward bias (p-side positive, n-side negative), the external field opposes the built-in depletion-layer field. This reduces the barrier height to $(V_0 - V)$ and narrows the depletion width, enabling majority carrier diffusion across the junction. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phy-wo-b618-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Wave Optics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In Young's double-slit experiment, the slits are separated by $d = 0.28\\text{ mm}$ and the screen is placed at $D = 1.4\\text{ m}$ away. The distance between the central bright fringe and the fourth bright fringe is measured to be $1.2\\text{ cm}$. What is the wavelength $\\lambda$ of the light used?",
+    "options": [
+      "$400\\text{ nm}$",
+      "$500\\text{ nm}$",
+      "$600\\text{ nm}$",
+      "$700\\text{ nm}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $y_n = \\frac{n\\lambda D}{d}$ with $n = 4$.",
+    "explanation": "For the $4^{\\text{th}}$ bright fringe, $y_4 = \\frac{4\\lambda D}{d}$. Substituting $y_4 = 1.2 \\times 10^{-2}\\text{ m}$, $d = 2.8 \\times 10^{-4}\\text{ m}$, and $D = 1.4\\text{ m}$ gives $\\lambda = \\frac{1.2 \\times 10^{-2} \\times 2.8 \\times 10^{-4}}{4 \\times 1.4} = 0.6 \\times 10^{-6}\\text{ m} = 600\\text{ nm}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "jee-main-chem-as-b618-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Atomic Structure",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Complete the node count table for the given atomic orbitals:\n\n| Orbital | Principal ($n$) | Azimuthal ($l$) | Radial Nodes | Angular Nodes |\n| :--- | :--- | :--- | :--- | :--- |\n| $3p$ | $3$ | $1$ | $x_1$ | $y_1$ |\n| $4d$ | $4$ | $2$ | $x_2$ | $y_2$ |\n| $5s$ | $5$ | $0$ | $x_3$ | $y_3$ |\n\nWhat is the value of $(x_1 + x_2 + x_3) - (y_1 + y_2 + y_3)$?",
+    "options": [
+      "$1$",
+      "$2$",
+      "$3$",
+      "$4$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use radial nodes $= n - l - 1$ and angular nodes $= l$.",
+    "explanation": "Radial nodes $= n - l - 1$: $x_1 = 3 - 1 - 1 = 1$, $x_2 = 4 - 2 - 1 = 1$, $x_3 = 5 - 0 - 1 = 4$, so $x_1 + x_2 + x_3 = 6$. Angular nodes $= l$: $y_1 = 1$, $y_2 = 2$, $y_3 = 0$, so $y_1 + y_2 + y_3 = 3$. Hence, $6 - 3 = 3$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-bpc-b618-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules & Practical Chemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a redox titration, $20\\text{ mL}$ of $0.1\\text{ M}$ oxalic acid ($\\text{H}_2\\text{C}_2\\text{O}_4$) solution in acidic medium is completely oxidized by $V\\text{ mL}$ of $0.05\\text{ M}$ $\\text{KMnO}_4$ solution according to:\n$$2\\text{MnO}_4^- + 5\\text{H}_2\\text{C}_2\\text{O}_4 + 6\\text{H}^+ \\rightarrow 2\\text{Mn}^{2+} + 10\\text{CO}_2 + 8\\text{H}_2\\text{O}$$\nWhat is the volume $V$ of $\\text{KMnO}_4$ solution required?",
+    "options": [
+      "$10\\text{ mL}$",
+      "$16\\text{ mL}$",
+      "$20\\text{ mL}$",
+      "$25\\text{ mL}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the $2:5$ molar ratio between $\\text{MnO}_4^-$ and $\\text{H}_2\\text{C}_2\\text{O}_4$.",
+    "explanation": "Millimoles of $\\text{H}_2\\text{C}_2\\text{O}_4 = 20 \\times 0.1 = 2.0\\text{ mmol}$. From the balanced equation, millimoles of $\\text{KMnO}_4$ needed $= \\frac{2}{5} \\times 2.0 = 0.8\\text{ mmol}$. Therefore, $V = \\frac{0.8}{0.05} = 16\\text{ mL}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-cb-b618-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Bonding",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding dioxygen and its molecular ions based on Molecular Orbital Theory (MOT):\n\n**Statement-I:** The bond dissociation energy decreases in the order $\\text{O}_2^+ > \\text{O}_2 > \\text{O}_2^- > \\text{O}_2^{2-}$, and among these four species only $\\text{O}_2^{2-}$ is diamagnetic.\n**Statement-II:** In $\\text{O}_2$ and its ions, electrons beyond $14$ occupy the doubly degenerate antibonding $\\pi^*_{2p}$ molecular orbitals, reducing the bond order by $0.5$ for each added electron and pairing all electrons only at $18$ electrons ($\\text{O}_2^{2-}$).\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the $\\pi^*_{2p}$ electrons in $\\text{O}_2^+$ ($1$), $\\text{O}_2$ ($2$), $\\text{O}_2^-$ ($3$), and $\\text{O}_2^{2-}$ ($4$).",
+    "explanation": "The bond orders are $\\text{O}_2^+$ ($2.5$, $1$ unpaired $e^-$), $\\text{O}_2$ ($2.0$, $2$ unpaired $e^-$), $\\text{O}_2^-$ ($1.5$, $1$ unpaired $e^-$), and $\\text{O}_2^{2-}$ ($1.0$, $0$ unpaired $e^-$). Higher bond order corresponds to higher bond dissociation energy, and only $\\text{O}_2^{2-}$ has all $\\pi^*_{2p}$ orbitals completely paired. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-ck-b618-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A first-order reaction $\\text{A}(g) \\rightarrow \\text{B}(g) + \\text{C}(g)$ is monitored at $300\\text{ K}$:\n\n| Time $t$ ($\\text{min}$) | $0$ | $20$ | $40$ | $60$ |\n| :--- | :--- | :--- | :--- | :--- |\n| $[\\text{A}]$ ($\\text{mol L}^{-1}$) | $0.80$ | $0.40$ | $0.20$ | $x$ |\n\nWhat is the concentration $x$ at $t = 60\\text{ min}$, and what is the rate constant $k$ (given $\\ln 2 \\approx 0.693$)?",
+    "options": [
+      "$x = 0.05\\text{ mol L}^{-1}$, $k = 3.465 \\times 10^{-2}\\text{ min}^{-1}$",
+      "$x = 0.10\\text{ mol L}^{-1}$, $k = 3.465 \\times 10^{-2}\\text{ min}^{-1}$",
+      "$x = 0.10\\text{ mol L}^{-1}$, $k = 1.732 \\times 10^{-2}\\text{ min}^{-1}$",
+      "$x = 0.00\\text{ mol L}^{-1}$, $k = 6.930 \\times 10^{-2}\\text{ min}^{-1}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Determine the constant half-life $t_{1/2}$ from the table, then use $k = \\frac{\\ln 2}{t_{1/2}}$.",
+    "explanation": "Since $[\\text{A}]$ halves every $20\\text{ min}$ ($0.80 \\to 0.40 \\to 0.20$), the half-life is $t_{1/2} = 20\\text{ min}$. At $t = 60\\text{ min}$ ($3$ half-lives), $x = \\frac{0.20}{2} = 0.10\\text{ mol L}^{-1}$. The rate constant is $k = \\frac{0.693}{20} = 3.465 \\times 10^{-2}\\text{ min}^{-1}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-cep-b618-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Classification of Elements & Periodicity",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Successive ionization enthalpies (in $\\text{kJ mol}^{-1}$) of three main-group elements $P, Q,$ and $R$ are tabulated below:\n\n| Element | $IE_1$ | $IE_2$ | $IE_3$ | $IE_4$ |\n| :--- | :--- | :--- | :--- | :--- |\n| $P$ | $520$ | $7298$ | $11815$ | — |\n| $Q$ | $738$ | $1451$ | $7733$ | $10540$ |\n| $R$ | $578$ | $1817$ | $2745$ | $11577$ |\n\nWhich elements could $P, Q,$ and $R$ represent, respectively?",
+    "options": [
+      "$\\text{Li}, \\text{Mg}, \\text{Al}$",
+      "$\\text{Mg}, \\text{Li}, \\text{Al}$",
+      "$\\text{Al}, \\text{Mg}, \\text{Li}$",
+      "$\\text{Li}, \\text{Al}, \\text{Si}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Locate the sharp jump in ionization enthalpy, which indicates removal of an electron from a stable noble-gas core.",
+    "explanation": "Element $P$ shows a massive jump after $IE_1$ ($520 \\to 7298$), indicating $1$ valence electron (Group 1, e.g., $\\text{Li}$). Element $Q$ jumps sharply after $IE_2$ ($1451 \\to 7733$), indicating $2$ valence electrons (Group 2, e.g., $\\text{Mg}$). Element $R$ jumps sharply after $IE_3$ ($2745 \\to 11577$), indicating $3$ valence electrons (Group 13, e.g., $\\text{Al}$).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-cc-b618-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the stereoisomer counts of the three coordination complexes listed below:\n\n| Complex | Geometry | Isomer Type Counted | Count |\n| :--- | :--- | :--- | :--- |\n| $[\\text{Pt(NH}_3)(\\text{py})\\text{ClBr}]$ | Square planar | Geometrical isomers | $n_1$ |\n| $[\\text{Co(NH}_3)_4\\text{Cl}_2]^+$ | Octahedral | Geometrical isomers | $n_2$ |\n| $[\\text{Co(en)}_3]^{3+}$ | Octahedral | Optical isomers | $n_3$ |\n\nWhat is the ordered triple $(n_1, n_2, n_3)$?",
+    "options": [
+      "$(2, 2, 2)$",
+      "$(3, 2, 2)$",
+      "$(3, 3, 2)$",
+      "$(2, 3, 2)$"
+    ],
+    "correctIndex": 1,
+    "hint": "Count geometrical isomers for $MABCD$ square planar and $MA_4B_2$ octahedral, and optical isomers for $M(AA)_3$.",
+    "explanation": "A square-planar $MABCD$ complex like $[\\text{Pt(NH}_3)(\\text{py})\\text{ClBr}]$ forms $3$ geometrical isomers ($n_1 = 3$). An octahedral $MA_4B_2$ complex like $[\\text{Co(NH}_3)_4\\text{Cl}_2]^+$ forms $2$ geometrical isomers (*cis* and *trans*, $n_2 = 2$). The chiral tris-chelate $[\\text{Co(en)}_3]^{3+}$ forms $2$ optical isomers ($d$ and $l$, $n_3 = 2$).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-dfb-b618-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "d- and f-Block Elements",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match each oxidizing agent and medium in Column I with its reduced product and oxidation-state change in Column II:\n\n| Column I (Reagent & Medium) | Column II (Reduced Product) |\n| :--- | :--- |\n| A. $\\text{MnO}_4^-$ in strongly acidic medium | 1. $\\text{MnO}_4^{2-}$ ($+7 \\to +6$) |\n| B. $\\text{MnO}_4^-$ in neutral / faintly alkaline medium | 2. $\\text{Mn}^{2+}$ ($+7 \\to +2$) |\n| C. $\\text{MnO}_4^-$ in strongly alkaline medium | 3. $\\text{MnO}_2$ ($+7 \\to +4$) |\n| D. $\\text{Cr}_2\\text{O}_7^{2-}$ in acidic medium | 4. $\\text{Cr}^{3+}$ ($+6 \\to +3$) |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-1, C-3, D-4",
+      "A-3, B-2, C-1, D-4",
+      "A-2, B-3, C-1, D-4",
+      "A-2, B-3, C-4, D-1"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the $n$-factors of $\\text{MnO}_4^-$ in acidic ($5$), neutral ($3$), and strongly alkaline ($1$) media.",
+    "explanation": "In strongly acidic medium, $\\text{MnO}_4^-$ reduces to $\\text{Mn}^{2+}$ (A-2); in neutral or faintly alkaline medium, it reduces to $\\text{MnO}_2$ (B-3); in strongly alkaline medium, it reduces to green $\\text{MnO}_4^{2-}$ (C-1); and $\\text{Cr}_2\\text{O}_7^{2-}$ in acidic medium reduces to $\\text{Cr}^{3+}$ (D-4).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  }
+]

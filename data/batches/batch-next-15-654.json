@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pe-cwp-b654-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In the Council of the European Union ($27$ member states with a combined population of $450\\text{ million}$), a 'qualified majority' requires at least $55\\%$ of the member states representing at least $65\\%$ of the total EU population. What are the minimum whole number of member states and the minimum combined population required to pass a decision by qualified majority?",
+    "options": [
+      "$15$ member states representing at least $292.5\\text{ million}$ people",
+      "$14$ member states representing at least $270.0\\text{ million}$ people",
+      "$15$ member states representing at least $247.5\\text{ million}$ people",
+      "$18$ member states representing at least $292.5\\text{ million}$ people"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $0.55 \\times 27$ (rounding up to the next whole state) and $0.65 \\times 450\\text{ million}$.",
+    "explanation": "First, $55\\%$ of $27$ is $0.55 \\times 27 = 14.85$, so at least $15$ member states are required. Second, $65\\%$ of $450\\text{ million}$ is $0.65 \\times 450 = 292.5\\text{ million}$ people.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-st-b654-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding human immunology and therapeutics:\n\n**Statement-I:** Vaccines stimulate the adaptive immune system—activating B- and T-lymphocytes to generate antibodies and memory cells—without causing severe disease.\n**Statement-II:** Antibiotics are effective against both bacterial infections and viral infections such as influenza and the common cold.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether antibiotics target bacterial cell processes or viruses.",
+    "explanation": "Vaccines prime adaptive immunity and immunological memory (Statement-I is correct). Antibiotics target bacterial structures or metabolic pathways (such as cell-wall synthesis or 70S ribosomes) and are ineffective against viruses like influenza or rhinoviruses (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-ic-b654-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "The Rajya Sabha has a sanctioned current strength of $245$ seats. On a day when $5$ seats are vacant and $40$ members are absent, a resolution for the removal of the Vice-President under Article 67(b) is put to vote in the Rajya Sabha, requiring a majority of 'all the then members' of the House (effective majority). What is the minimum number of affirmative votes required to pass the resolution?",
+    "options": [
+      "$121$",
+      "$101$",
+      "$123$",
+      "$160$"
+    ],
+    "correctIndex": 0,
+    "hint": "'All the then members' equals the current strength minus vacancies (absentees are not subtracted).",
+    "explanation": "The effective strength ('all the then members') of the Rajya Sabha is $245 - 5 = 240$ (absent members do not reduce the effective strength). A majority of $240$ requires at least $\\frac{240}{2} + 1 = 121$ affirmative votes.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b654-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding divisibility rules for positive integers:\n\n**Statement-I:** A positive integer is divisible by $12$ if and only if it is divisible by both $3$ and $4$.\n**Statement-II:** A positive integer is divisible by $24$ if and only if it is divisible by both $4$ and $6$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether $\\gcd(3,4) = 1$ and test $12$ against Statement-II.",
+    "explanation": "Since $3$ and $4$ are coprime ($\\operatorname{lcm}(3, 4) = 12$), divisibility by both $3$ and $4$ is equivalent to divisibility by $12$ (Statement-I is correct). However, $4$ and $6$ are not coprime ($\\operatorname{lcm}(4, 6) = 12$); for instance, $12$ is divisible by both $4$ and $6$ yet is not divisible by $24$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-ied-b654-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding rural employment in India:\n\n**Statement-I:** Disguised unemployment occurs when more workers are engaged on a farm than are technically needed, so the marginal productivity of the surplus workers is zero.\n**Statement-II:** Seasonal unemployment in agriculture refers to off-season months between sowing and harvesting when farm labourers lack regular agricultural work.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish between disguised unemployment (zero marginal product) and seasonal unemployment (slack agricultural periods).",
+    "explanation": "Both statements accurately define two major forms of rural unemployment in India: disguised unemployment (Statement-I) and seasonal unemployment (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "ssc-cgl-eng-essi-b654-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Error Spotting & Sentence Improvement",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Read the Assertion (A) and Reason (R) below regarding subject–verb agreement:\n\n**Assertion (A):** The sentence \"Neither the manager nor the employees was informed about the schedule change\" is grammatically incorrect and should use \"were\" instead of \"was\".\n**Reason (R):** When two subjects are joined by 'neither ... nor', the verb agrees in number with the subject placed nearer to the verb ('the employees', which is plural).\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the proximity rule for 'neither ... nor' and 'either ... or'.",
+    "explanation": "Under the rule of proximity for 'neither ... nor', the verb agrees with the closer noun phrase 'the employees' (plural), requiring 'were'. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-eng-iowc-b654-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "English Comprehension",
+    "chapter": "Idioms, One-Word Substitution & Cloze Test",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding English idioms and one-word substitutions:\n\n**Statement-I:** The idiom 'to bite the bullet' means to face an unavoidable, difficult, or unpleasant situation with courage.\n**Statement-II:** A person who hates humankind in general is called a *philanthropist*.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Contrast *misanthrope* (hater of humankind) with *philanthropist* (lover/benefactor of humankind).",
+    "explanation": "'To bite the bullet' means to endure a difficult situation bravely (Statement-I is correct). A hater of humankind is a *misanthrope*, whereas a *philanthropist* promotes human welfare (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-ga-gs-b654-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "General Science",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding human vitamins:\n\n**Statement-I:** Vitamin C (ascorbic acid) is a water-soluble vitamin whose deficiency causes scurvy, marked by bleeding gums and poor wound healing.\n**Statement-II:** Vitamin D (calciferol) is a fat-soluble vitamin synthesised in human skin upon exposure to UVB sunlight, and its deficiency causes rickets in children.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the solubility and deficiency diseases of Vitamins C and D.",
+    "explanation": "Both statements are correct general science facts: Vitamin C deficiency causes scurvy (Statement-I), and Vitamin D deficiency causes rickets in children (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-ga-ge-b654-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Geography & Environment",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Examine the table below listing four major Indian rivers, their sources, and a major tributary:\n\n| Row | River | Origin / Source | Tributary |\n| :--- | :--- | :--- | :--- |\n| 1 | Ganga | Gangotri Glacier (Bhagirathi) | Yamuna |\n| 2 | Godavari | Trimbakeshwar (Maharashtra) | Pranhita |\n| 3 | Krishna | Mahabaleshwar (Maharashtra) | Tungabhadra |\n| 4 | Narmada | Amarkantak Plateau | Chambal |\n\nWhich row contains an **incorrect** tributary pairing?",
+    "options": [
+      "Row 4 (Narmada — Chambal)",
+      "Row 1 (Ganga — Yamuna)",
+      "Row 2 (Godavari — Pranhita)",
+      "Row 3 (Krishna — Tungabhadra)"
+    ],
+    "correctIndex": 0,
+    "hint": "Check which river system the Chambal River joins.",
+    "explanation": "Rows 1, 2, and 3 list accurate river–source–tributary pairs. Row 4 is incorrect because the Chambal River is a major tributary of the Yamuna (Ganga basin), not the Narmada.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-ga-hc-b654-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "History & Culture",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding 18th-century British expansion in India:\n\n**Statement-I:** The Battle of Plassey (1757), fought between the British East India Company under Robert Clive and Nawab Siraj-ud-Daulah of Bengal, laid the foundation of British political dominance in India.\n**Statement-II:** Following the Battle of Buxar (1764), the Treaty of Allahabad (1765) granted the East India Company the *Diwani* (revenue collection) rights of Bengal, Bihar, and Orissa.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify the years and significance of Plassey (1757) and Buxar/Allahabad (1764–1765).",
+    "explanation": "Both statements are historically accurate milestones in Bengal: Plassey (1757) initiated British political ascendancy (Statement-I), and the Treaty of Allahabad (1765) after Buxar conferred *Diwani* rights of Bengal, Bihar, and Orissa (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-ga-ie-b654-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Economy",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Economic Concept / Institution) with List-II (Definition / Role) and select the correct option:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Repo Rate | 1. Statutory regulator of securities markets in India |\n| B. SEBI | 2. Government taxation and public expenditure decisions |\n| C. Lorenz Curve | 3. Rate at which the RBI lends short-term funds to banks against securities |\n| D. Fiscal Policy | 4. Graphical measure of income or wealth inequality |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-2, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Repo Rate with RBI short-term lending and Lorenz Curve with inequality measurement.",
+    "explanation": "Repo Rate is the RBI's short-term lending rate to commercial banks (A-3); SEBI regulates India's capital markets (B-1); the Lorenz Curve depicts income/wealth inequality (C-4); and Fiscal Policy covers government taxation and spending (D-2).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-ga-ip-b654-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the Attorney General for India:\n\n**Statement-I:** Under Article 76 of the Constitution, the Attorney General for India is the highest law officer of the country, appointed by the President and holding office during the pleasure of the President.\n**Statement-II:** Under Article 88, the Attorney General has the right to speak and take part in the proceedings of either House of Parliament as well as the right to vote in both Houses.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether Article 88 grants the Attorney General the right to vote in Parliament.",
+    "explanation": "Article 76 establishes the Attorney General for India appointed by the President (Statement-I is correct). Article 88 grants the Attorney General the right to speak and participate in parliamentary proceedings, but explicitly states they do NOT have the right to vote (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-ga-skca-b654-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Awareness",
+    "chapter": "Static GK & Current Affairs",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "Match List-I (Indian Classical Dance) with List-II (State of Origin) and select the correct option:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Bharatanatyam | 1. Kerala |\n| B. Kathakali | 2. Assam |\n| C. Kuchipudi | 3. Tamil Nadu |\n| D. Sattriya | 4. Andhra Pradesh |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Sattriya with Assam and Kathakali with Kerala.",
+    "explanation": "Bharatanatyam hails from Tamil Nadu (A-3), Kathakali from Kerala (B-1), Kuchipudi from Andhra Pradesh (C-4), and Sattriya from Assam (D-2).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-gi-brds-b654-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Blood Relations & Direction Sense",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Ravi walks $12\\text{ m}$ North from his house, turns right and walks $5\\text{ m}$, and then turns right again and walks $12\\text{ m}$. Consider the following two statements:\n\n**Statement-I:** Ravi is now $5\\text{ m}$ East of his starting point.\n**Statement-II:** At the end of his walk, Ravi is facing South.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Trace the coordinates $(0,0) \\to (0,12) \\to (5,12) \\to (5,0)$ and track each $90^\\circ$ clockwise turn.",
+    "explanation": "Walking $12\\text{ m}$ North, $5\\text{ m}$ East (right), and $12\\text{ m}$ South (right) leaves Ravi at $5\\text{ m}$ East of his starting point (Statement-I is correct) and facing South (Statement-II is correct). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-gi-ca-b654-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Coding & Analogy",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Analogy) with List-II (Missing Term) and select the correct code:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Doctor : Hospital :: Teacher : ? | 1. Atmospheric Pressure |\n| B. Thermometer : Temperature :: Barometer : ? | 2. `SUW` |\n| C. $4 : 64 :: 5 : ?$ | 3. School |\n| D. `ACE` : `GIK` :: `MOQ` : ? | 4. $125$ |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-2, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice $4^3 = 64$ in C and a $+6$ alphabetical shift on each letter in D.",
+    "explanation": "A teacher works in a School (A-3); a barometer measures Atmospheric Pressure (B-1); $5^3 = 125$ (C-4); and shifting each letter of `MOQ` forward by $6$ positions gives `SUW` (D-2).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  }
+]

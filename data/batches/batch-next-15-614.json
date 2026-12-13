@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pe-mac-b614-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a two-sector economy, the consumption function is $C = 100 + 0.75Y$, where $Y$ is national income. If autonomous investment increases from $I_1 = \\text{₹}200\\text{ crore}$ to $I_2 = \\text{₹}350\\text{ crore}$, what is the new equilibrium level of consumption ($C_2$)?",
+    "options": [
+      "$\\text{₹}1{,}350\\text{ crore}$",
+      "$\\text{₹}1{,}450\\text{ crore}$",
+      "$\\text{₹}1{,}800\\text{ crore}$",
+      "$\\text{₹}1{,}000\\text{ crore}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the investment multiplier $k = \\frac{1}{1 - \\text{MPC}}$, compute the new equilibrium income $Y_2$, and substitute into $C = 100 + 0.75Y_2$.",
+    "explanation": "Here $\\text{MPC} = 0.75$, so the investment multiplier is $k = \\frac{1}{1 - 0.75} = 4$. At $I_2 = 350$, equilibrium income is $Y_2 = k(\\bar{C} + I_2) = 4(100 + 350) = \\text{₹}1{,}800\\text{ crore}$. Substituting $Y_2$ into the consumption function gives $C_2 = 100 + 0.75(1{,}800) = 100 + 1{,}350 = \\text{₹}1{,}450\\text{ crore}$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-mih-b614-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding the Cabinet Mission Plan of 1946:\n\n**Statement-I:** The Cabinet Mission Plan rejected the demand for a sovereign Pakistan and proposed a three-tier federal union with a central authority limited to defence, foreign affairs, and communications.\n**Statement-II:** Under the Cabinet Mission Plan, the grouping of provinces into Sections A, B, and C was optional at the initial stage, allowing any province to opt out before the first general elections.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the disagreement between the Congress and the Muslim League over whether provincial grouping was compulsory initially.",
+    "explanation": "Statement-I is correct: the Cabinet Mission (1946) rejected a full-fledged Pakistan and proposed a loose three-tier federation where the Union controlled defence, foreign affairs, and communications. Statement-II is incorrect because grouping into Sections A, B, and C was **compulsory** initially; a province could opt out of its group only **after** the first general elections under the new constitution.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-pisi-b614-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In the $543$-member Lok Sabha, a ruling coalition holds $290$ seats, including $48$ MPs from Coalition Partner $X$. Suppose $30$ MPs from Partner $X$ break away and cross over to the opposition without a valid merger. Under the Tenth Schedule (as amended by the $91^{\\text{st}}$ Constitutional Amendment Act, 2003), (i) what is the minimum number of MPs from Partner $X$ required for a valid two-thirds merger, and (ii) if those $30$ MPs are disqualified (reducing the effective strength of the House), what is the new simple majority mark in the Lok Sabha?",
+    "options": [
+      "$24$ MPs required for merger; new majority mark is $257$",
+      "$32$ MPs required for merger; new majority mark is $257$",
+      "$32$ MPs required for merger; new majority mark is $272$",
+      "$16$ MPs required for merger; new majority mark is $256$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $\\frac{2}{3} \\times 48$ for the merger threshold, then subtract $30$ from $543$ to find the new effective strength and half-plus-one majority.",
+    "explanation": "Under the Tenth Schedule post-$91^{\\text{st}}$ Amendment, a merger is valid only if at least two-thirds of the legislature party agrees: $\\frac{2}{3} \\times 48 = 32$ MPs. Since only $30$ MPs broke away, they face disqualification. Removing $30$ seats reduces the effective strength of the Lok Sabha to $543 - 30 = 513$, making the new simple majority mark $\\lfloor 513/2 \\rfloor + 1 = 256 + 1 = 257$ seats.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-st-b614-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match the Indian space missions in Column I with their primary scientific objectives in Column II:\n\n| Column I (Mission) | Column II (Objective) |\n| :--- | :--- |\n| A. Aditya-L1 | 1. X-ray polarimetry of bright astronomical sources |\n| B. XPoSat | 2. Dual-frequency synthetic aperture radar Earth observation (NASA–ISRO) |\n| C. NISAR | 3. Study of the solar corona and chromosphere from Lagrange point L1 |\n| D. Mangalyaan (MOM) | 4. Mars orbiter studying Martian surface morphology and atmosphere |\n\nSelect the correct match:",
+    "options": [
+      "A-3, B-2, C-1, D-4",
+      "A-1, B-3, C-2, D-4",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 2,
+    "hint": "Pair Aditya-L1 with solar observation at L1 and XPoSat with X-ray polarimetry.",
+    "explanation": "Aditya-L1 is India's first space-based solar observatory positioned at the Sun-Earth L1 point (A-3); XPoSat (X-ray Polarimeter Satellite) studies polarization of cosmic X-rays (B-1); NISAR is the joint NASA–ISRO L- and S-band SAR Earth-observation mission (C-2); and Mangalyaan (Mars Orbiter Mission) studied Mars's surface and atmosphere (D-4).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-eng-rci-b614-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Read the passage carefully:\n\n*\"While digital archiving has democratized access to rare manuscripts, it has also introduced a subtle epistemological risk: scholars increasingly rely on optical character recognition (OCR) search rather than sequential reading. Consequently, unindexed marginalia and non-standard orthography—often the richest clues to an author's intellectual evolution—vanish from scholarly view even though the pages themselves are publicly online.\"*\n\nConsider the following two statements:\n**Statement-I:** The passage suggests that digitizing rare manuscripts ensures more thorough study of marginalia because the pages are publicly accessible online.\n**Statement-II:** According to the passage, heavy dependence on OCR keyword searching can inadvertently obscure unindexed marginal notes and irregular spellings from researchers.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 3,
+    "hint": "Compare what the passage says happens to marginalia despite public online availability.",
+    "explanation": "Statement-I contradicts the passage, which explicitly states that unindexed marginalia 'vanish from scholarly view even though the pages themselves are publicly online.' Statement-II accurately paraphrases the passage's warning that reliance on OCR keyword searches hides unindexed marginalia and non-standard orthography.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-12-chem-ape-b614-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Alcohols, Phenols and Ethers",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Salicylic acid ($\\text{C}_7\\text{H}_6\\text{O}_3$, molar mass $= 138\\text{ g mol}^{-1}$) reacts with excess acetic anhydride to produce aspirin ($\\text{C}_9\\text{H}_8\\text{O}_4$, molar mass $= 180\\text{ g mol}^{-1}$) and acetic acid. If $27.6\\text{ g}$ of salicylic acid yields $27.0\\text{ g}$ of aspirin, what is the percentage yield of the reaction?",
+    "options": [
+      "$65\\%$",
+      "$75\\%$",
+      "$80\\%$",
+      "$90\\%$"
+    ],
+    "correctIndex": 1,
+    "hint": "Calculate the moles of salicylic acid, find the theoretical mass of aspirin from the $1:1$ stoichiometry, and divide actual yield by theoretical yield.",
+    "explanation": "Moles of salicylic acid $= \\frac{27.6}{138} = 0.20\\text{ mol}$. Since $1\\text{ mol}$ of salicylic acid theoretically gives $1\\text{ mol}$ of aspirin, the theoretical yield of aspirin is $0.20 \\times 180 = 36.0\\text{ g}$. Percentage yield $= \\frac{27.0}{36.0} \\times 100\\% = 75\\%$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-chem-akc-b614-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "An organic compound $X$ (molecular formula $\\text{C}_3\\text{H}_6\\text{O}$) gives a positive Tollens' test (silver mirror) and does not respond to the iodoform test. When $5.8\\text{ g}$ of $X$ is completely oxidized by excess Tollens' reagent in alkaline medium, what mass of metallic silver ($\\text{Ag}$, atomic mass $= 108\\text{ g mol}^{-1}$) is precipitated?",
+    "options": [
+      "$10.8\\text{ g}$",
+      "$21.6\\text{ g}$",
+      "$32.4\\text{ g}$",
+      "$43.2\\text{ g}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Identify $X$ as propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$) and note that $1\\text{ mol}$ of an aldehyde reduces $2\\text{ mol}$ of $[\\text{Ag(NH}_3)_2]^+$ to $2\\text{ mol}$ of $\\text{Ag}$.",
+    "explanation": "Compound $X$ ($\\text{C}_3\\text{H}_6\\text{O}$, molar mass $= 58\\text{ g mol}^{-1}$) gives Tollens' test, so it is propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$). Moles of propanal $= \\frac{5.8}{58} = 0.10\\text{ mol}$. Since each mole of aldehyde precipitates $2\\text{ mol}$ of $\\text{Ag}$, moles of $\\text{Ag} = 2 \\times 0.10 = 0.20\\text{ mol}$, corresponding to $0.20 \\times 108 = 21.6\\text{ g}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-chem-am-b614-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Amines",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A pure aliphatic primary amine $\\text{RNH}_2$ of mass $2.25\\text{ g}$ reacts completely with excess nitrous acid ($\\text{HNO}_2$) to evolve $1.12\\text{ L}$ of $\\text{N}_2$ gas at STP ($22.4\\text{ L mol}^{-1}$). What is the molar mass of the amine, and how many carbon atoms does it contain?",
+    "options": [
+      "$31\\text{ g mol}^{-1}$ ($1$ carbon atom)",
+      "$59\\text{ g mol}^{-1}$ ($3$ carbon atoms)",
+      "$45\\text{ g mol}^{-1}$ ($2$ carbon atoms)",
+      "$73\\text{ g mol}^{-1}$ ($4$ carbon atoms)"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $\\text{RNH}_2 + \\text{HNO}_2 \\rightarrow \\text{ROH} + \\text{N}_2\\uparrow + \\text{H}_2\\text{O}$ to equate moles of amine to moles of $\\text{N}_2$.",
+    "explanation": "Moles of $\\text{N}_2$ evolved $= \\frac{1.12}{22.4} = 0.05\\text{ mol}$. From the $1:1$ stoichiometry, moles of $\\text{RNH}_2 = 0.05\\text{ mol}$, so its molar mass is $\\frac{2.25}{0.05} = 45\\text{ g mol}^{-1}$. For $\\text{C}_n\\text{H}_{2n+3}\\text{N}$, $14n + 17 = 45 \\implies n = 2$ (ethylamine, $2$ carbon atoms).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-chem-bio-b614-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "The amino acid alanine has $pK_{a1} = 2.34$ (for the $-\\text{COOH}$ group) and $pK_{a2} = 9.66$ (for the $-\\text{NH}_3^+$ group). What is its isoelectric point ($\\text{pI}$), and what is the net charge on an alanine molecule in an aqueous buffer at $\\text{pH} = 1.0$?",
+    "options": [
+      "$\\text{pI} = 6.00$, net charge $= +1$",
+      "$\\text{pI} = 6.00$, net charge $= -1$",
+      "$\\text{pI} = 3.66$, net charge $= +1$",
+      "$\\text{pI} = 7.32$, net charge $= 0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\text{pI} = \\frac{pK_{a1} + pK_{a2}}{2}$ and check the protonation state when $\\text{pH} < pK_{a1}$.",
+    "explanation": "For a neutral amino acid like alanine, $\\text{pI} = \\frac{pK_{a1} + pK_{a2}}{2} = \\frac{2.34 + 9.66}{2} = 6.00$. At $\\text{pH} = 1.0$ (below $pK_{a1}$), both the carboxyl group ($-\\text{COOH}$) and the amino group ($-\\text{NH}_3^+$) remain protonated, giving a net charge of $+1$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-chem-ck-b614-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Chemical Kinetics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "For the reaction $2\\text{A} + \\text{B} \\rightarrow \\text{Products}$, the initial rate data at $298\\text{ K}$ are given below:\n\n| Experiment | $[\\text{A}]_0\\text{ (mol L}^{-1})$ | $[\\text{B}]_0\\text{ (mol L}^{-1})$ | Initial Rate ($\\text{mol L}^{-1}\\text{ s}^{-1}$) |\n| :--- | :--- | :--- | :--- |\n| $1$ | $0.10$ | $0.10$ | $2.0 \\times 10^{-3}$ |\n| $2$ | $0.20$ | $0.10$ | $4.0 \\times 10^{-3}$ |\n| $3$ | $0.10$ | $0.20$ | $8.0 \\times 10^{-3}$ |\n\nWhat are the rate law and the overall order of the reaction?",
+    "options": [
+      "$\\text{Rate} = k[\\text{A}]^2[\\text{B}]$, overall order $= 3$",
+      "$\\text{Rate} = k[\\text{A}][\\text{B}]^2$, overall order $= 3$",
+      "$\\text{Rate} = k[\\text{A}][\\text{B}]$, overall order $= 2$",
+      "$\\text{Rate} = k[\\text{A}]^2[\\text{B}]^2$, overall order $= 4$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare Experiments $1$ and $2$ to find the order in $\\text{A}$, and Experiments $1$ and $3$ to find the order in $\\text{B}$.",
+    "explanation": "Comparing Experiments $1$ and $2$ at constant $[\\text{B}]$, doubling $[\\text{A}]$ doubles the rate, so order with respect to $\\text{A}$ is $1$. Comparing Experiments $1$ and $3$ at constant $[\\text{A}]$, doubling $[\\text{B}]$ increases the rate fourfold ($2^2$), so order with respect to $\\text{B}$ is $2$. Thus, $\\text{Rate} = k[\\text{A}][\\text{B}]^2$ and overall order $= 1 + 2 = 3$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-chem-cc-b614-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Coordination Compounds",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Given that $\\text{Co}^{3+}$ is a $3d^6$ ion, calculate the difference in the magnitudes of the $\\Delta_o$-dependent Crystal Field Stabilization Energy ($|\\text{CFSE}_{\\text{low-spin}}| - |\\text{CFSE}_{\\text{high-spin}}|$ in units of $\\Delta_o$) and the difference in the number of unpaired electrons between $[\\text{Co(NH}_3)_6]^{3+}$ (low-spin) and $[\\text{CoF}_6]^{3-}$ (high-spin).",
+    "options": [
+      "$1.2\\Delta_o$ and $2$",
+      "$2.4\\Delta_o$ and $4$",
+      "$2.0\\Delta_o$ and $4$",
+      "$2.0\\Delta_o$ and $2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Write the $t_{2g}$ and $e_g$ occupancies for low-spin $d^6$ ($t_{2g}^6 e_g^0$) and high-spin $d^6$ ($t_{2g}^4 e_g^2$), using $-0.4\\Delta_o$ per $t_{2g}$ electron and $+0.6\\Delta_o$ per $e_g$ electron.",
+    "explanation": "For low-spin $[\\text{Co(NH}_3)_6]^{3+}$ ($t_{2g}^6 e_g^0$): $\\text{CFSE}(\\Delta_o) = -0.4(6)\\Delta_o = -2.4\\Delta_o$ with $0$ unpaired electrons. For high-spin $[\\text{CoF}_6]^{3-}$ ($t_{2g}^4 e_g^2$): $\\text{CFSE}(\\Delta_o) = [-0.4(4) + 0.6(2)]\\Delta_o = -0.4\\Delta_o$ with $4$ unpaired electrons. The differences are $2.4\\Delta_o - 0.4\\Delta_o = 2.0\\Delta_o$ and $4 - 0 = 4$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-chem-ec-b614-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Electrochemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Case-Based:** A galvanic cell is constructed at $298\\text{ K}$ based on the reaction $\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\rightarrow \\text{Zn}^{2+}(aq) + \\text{Cu}(s)$, with $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$, $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0.34\\text{ V}$, and $\\frac{2.303RT}{F} = 0.059\\text{ V}$. The electrolyte concentrations are $[\\text{Zn}^{2+}] = 0.1\\text{ M}$ and $[\\text{Cu}^{2+}] = 0.001\\text{ M}$.\n\nWhat is the EMF ($E_{\\text{cell}}$) of this cell at $298\\text{ K}$?",
+    "options": [
+      "$1.159\\text{ V}$",
+      "$1.100\\text{ V}$",
+      "$1.041\\text{ V}$",
+      "$0.982\\text{ V}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} - E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}}$ and apply the Nernst equation with $n = 2$.",
+    "explanation": "First, $E^\\circ_{\\text{cell}} = 0.34 - (-0.76) = 1.10\\text{ V}$. With $n = 2$ and $Q = \\frac{[\\text{Zn}^{2+}]}{[\\text{Cu}^{2+}]} = \\frac{0.1}{0.001} = 100$, the Nernst equation gives $E_{\\text{cell}} = 1.10 - \\frac{0.059}{2}\\log_{10}(100) = 1.10 - 0.059 = 1.041\\text{ V}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-chem-hh-b614-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Haloalkanes and Haloarenes",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding nucleophilic substitution in halides:\n\n**Statement-I:** Chlorobenzene ($\\text{C}_6\\text{H}_5\\text{Cl}$) is much less reactive than chloroethane ($\\text{C}_2\\text{H}_5\\text{Cl}$) towards nucleophilic substitution reactions.\n**Statement-II:** In chlorobenzene, resonance imparts partial double-bond character to the $\\text{C}-\\text{Cl}$ bond and the carbon atom is $sp^2$-hybridized, making the $\\text{C}-\\text{Cl}$ bond shorter and stronger than in chloroethane.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider how resonance and carbon hybridization affect the $\\text{C}-\\text{Cl}$ bond strength in aryl halides.",
+    "explanation": "In chlorobenzene, the lone pairs on chlorine delocalize into the benzene ring, giving the $\\text{C}-\\text{Cl}$ bond partial double-bond character; additionally, the $sp^2$-hybridized ring carbon holds the shared electron pair more tightly than the $sp^3$ carbon in chloroethane. Consequently, bond cleavage is much harder. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-chem-sol-b614-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match each solute-solvent system in Column I with its ideal van 't Hoff factor ($i$) in Column II:\n\n| Column I (Solute System) | Column II (Ideal van 't Hoff Factor $i$) |\n| :--- | :--- |\n| A. $\\text{K}_4[\\text{Fe(CN)}_6]$ in water ($100\\%$ dissociated) | 1. $0.5$ |\n| B. $\\text{CH}_3\\text{COOH}$ in benzene ($100\\%$ dimerized) | 2. $5$ |\n| C. $\\text{CaCl}_2$ in water ($100\\%$ dissociated) | 3. $4$ |\n| D. $\\text{AlCl}_3$ in water ($100\\%$ dissociated) | 4. $3$ |\n\nSelect the correct match:",
+    "options": [
+      "A-4, B-1, C-2, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-3, C-4, D-1",
+      "A-3, B-1, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Count the total ions formed per formula unit for complete dissociation, and use $i = 1/2$ for complete dimerization.",
+    "explanation": "$\\text{K}_4[\\text{Fe(CN)}_6]$ dissociates into $4\\text{K}^+ + [\\text{Fe(CN)}_6]^{4-}$ ($5$ ions, $i = 5$, A-2); acetic acid dimerizes in benzene ($i = 0.5$, B-1); $\\text{CaCl}_2$ forms $\\text{Ca}^{2+} + 2\\text{Cl}^-$ ($3$ ions, $i = 3$, C-4); and $\\text{AlCl}_3$ forms $\\text{Al}^{3+} + 3\\text{Cl}^-$ ($4$ ions, $i = 4$, D-3).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-chem-dfb-b614-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Chemistry",
+    "chapter": "The d- and f-Block Elements",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** In aqueous solution, $\\text{Cr}^{2+}$ ($d^4$) is a strong reducing agent whereas $\\text{Mn}^{3+}$ ($d^4$) is a strong oxidizing agent.\n**Reason (R):** Oxidation of $\\text{Cr}^{2+}$ to $\\text{Cr}^{3+}$ yields a stable half-filled $t_{2g}^3$ configuration in octahedral aqua complexes, whereas reduction of $\\text{Mn}^{3+}$ to $\\text{Mn}^{2+}$ yields a stable half-filled $d^5$ configuration.\n\nChoose the correct option:",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)",
+      "Assertion (A) is true, but Reason (R) is false",
+      "Assertion (A) is false, but Reason (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $d$-electron configurations of $\\text{Cr}^{3+}$ ($d^3$, $t_{2g}^3$) and $\\text{Mn}^{2+}$ ($d^5$).",
+    "explanation": "$\\text{Cr}^{2+}$ ($d^4$) readily loses an electron to form $\\text{Cr}^{3+}$ ($d^3$), which has a half-filled $t_{2g}^3$ level in octahedral $[\\text{Cr(H}_2\\text{O)}_6]^{3+}$, making $\\text{Cr}^{2+}$ strongly reducing. Conversely, $\\text{Mn}^{3+}$ ($d^4$) readily gains an electron to form $\\text{Mn}^{2+}$ ($d^5$), which has extra stability due to a half-filled $d$-subshell, making $\\text{Mn}^{3+}$ strongly oxidizing. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

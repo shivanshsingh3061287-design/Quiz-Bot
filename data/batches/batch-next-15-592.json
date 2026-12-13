@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pol-ic-b592-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Under Article 55 of the Indian Constitution, the value of the vote of an elected MLA of a State in the Presidential election is given by $\\frac{\\text{State Population (1971 Census)}}{\\text{Number of Elected MLAs} \\times 1000}$. Suppose State $X$ has a 1971 population of $4{,}20{,}00{,}000$ with $200$ elected MLAs, and State $Y$ has a 1971 population of $1{,}80{,}00{,}000$ with $150$ elected MLAs. What is the vote value of one MLA in each State, and what is the combined vote value of $10$ MLAs from State $X$ plus $10$ MLAs from State $Y$?",
+    "options": [
+      "State $X = 210$, State $Y = 120$; combined $= 3{,}300$",
+      "State $X = 210$, State $Y = 150$; combined $= 3{,}600$",
+      "State $X = 120$, State $Y = 210$; combined $= 3{,}300$",
+      "State $X = 2100$, State $Y = 1200$; combined $= 33{,}000$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide each State's population by $(\\text{elected MLAs} \\times 1000)$ first, then multiply each per-MLA value by $10$ and add.",
+    "explanation": "For State $X$, vote value per MLA $= \\frac{4{,}20{,}00{,}000}{200 \\times 1000} = 210$. For State $Y$, vote value per MLA $= \\frac{1{,}80{,}00{,}000}{150 \\times 1000} = 120$. The combined vote value of $10$ MLAs from State $X$ and $10$ MLAs from State $Y$ is $10(210) + 10(120) = 2{,}100 + 1{,}200 = 3{,}300$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ip-b592-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding parliamentary accountability in India:\n\n**Statement-I:** Under Article 75(3) of the Constitution of India, the Union Council of Ministers is collectively responsible to the Lok Sabha rather than to Parliament as a whole.\n**Statement-II:** A No-Confidence Motion against the Council of Ministers can be introduced only in the Lok Sabha, and if passed by a majority of members present and voting, the entire Council of Ministers must resign.\n\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Check whether the Rajya Sabha can pass a No-Confidence Motion to remove the Union Government.",
+    "explanation": "Article 75(3) explicitly states that the Council of Ministers shall be collectively responsible to the House of the People (Lok Sabha). Consequently, a No-Confidence Motion can only be moved in the Lok Sabha, and its passage forces the entire Council of Ministers to resign (even ministers from the Rajya Sabha). Thus both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-ied-b592-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "In a rural district with a total population of $80{,}000$, the working-age population (aged $15\\text{–}59$ years) constitutes $60\\%$ of the total population. Within this working-age population, the Labour Force Participation Rate (LFPR) is $75\\%$. If $8\\%$ of the labour force is unemployed, calculate the total labour force and the Worker-Population Ratio (WPR, as a percentage of the total population).",
+    "options": [
+      "Total labour force $= 36{,}000$; WPR $= 41.4\\%$",
+      "Total labour force $= 48{,}000$; WPR $= 45.0\\%$",
+      "Total labour force $= 36{,}000$; WPR $= 45.0\\%$",
+      "Total labour force $= 33{,}120$; WPR $= 69.0\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute working-age population ($0.60 \\times 80{,}000$), then labour force ($75\\%$ of working-age), then employed workers ($92\\%$ of labour force), and divide by $80{,}000$.",
+    "explanation": "Working-age population $= 0.60 \\times 80{,}000 = 48{,}000$. Total labour force $= 0.75 \\times 48{,}000 = 36{,}000$. Employed workers $= 36{,}000 \\times (1 - 0.08) = 33{,}120$. Therefore, the Worker-Population Ratio is $\\frac{33{,}120}{80{,}000} \\times 100\\% = 41.4\\%$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-mih-b592-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Historical Context: In March 1931, following the Salt Satyagraha, a political agreement was signed in which the British Government agreed to release political prisoners not convicted of violence, permit peaceful picketing of liquor and foreign cloth shops, and allow coastal residents to make salt for personal consumption, while the Indian National Congress agreed to suspend the Civil Disobedience Movement and attend the Second Round Table Conference. Which agreement does this describe, and which Congress session ratified it?",
+    "options": [
+      "Gandhi–Irwin Pact; ratified at the Karachi Session (1931)",
+      "Poona Pact; ratified at the Lahore Session (1929)",
+      "Lucknow Pact; ratified at the Calcutta Session (1928)",
+      "Gandhi–Irwin Pact; ratified at the Faizpur Session (1936)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the March 1931 pact signed by Mahatma Gandhi and Viceroy Lord Irwin just before the Congress session presided over by Sardar Vallabhbhai Patel.",
+    "explanation": "The agreement signed on 5 March 1931 between Mahatma Gandhi and Viceroy Lord Irwin was the **Gandhi–Irwin Pact** (Delhi Pact). It was subsequently endorsed at the special **Karachi Session (March 1931)** of the Indian National Congress, presided over by Sardar Vallabhbhai Patel.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-ime-b592-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A competitive firm has the short-run Total Cost function $TC(Q) = 100 + 20Q + 2Q^2$, where $Q$ is output in units and cost is in $₹$. At an output level of $Q = 5$ units, calculate the firm's Average Fixed Cost ($AFC$), Average Variable Cost ($AVC$), and Marginal Cost ($MC$).",
+    "options": [
+      "$AFC = ₹20$, $AVC = ₹30$, $MC = ₹40$",
+      "$AFC = ₹100$, $AVC = ₹30$, $MC = ₹40$",
+      "$AFC = ₹20$, $AVC = ₹50$, $MC = ₹30$",
+      "$AFC = ₹20$, $AVC = ₹40$, $MC = ₹30$"
+    ],
+    "correctIndex": 0,
+    "hint": "Separate $TFC = 100$ and $TVC = 20Q + 2Q^2$, then use $AFC = \\frac{TFC}{Q}$, $AVC = \\frac{TVC}{Q}$, and $MC = \\frac{d(TC)}{dQ}$.",
+    "explanation": "From $TC(Q) = 100 + 20Q + 2Q^2$, we have $TFC = 100$ and $TVC = 20Q + 2Q^2$. At $Q = 5$: $AFC = \\frac{100}{5} = ₹20$; $AVC = \\frac{20(5) + 2(25)}{5} = 20 + 2(5) = ₹30$; and $MC = \\frac{d(TC)}{dQ} = 20 + 4Q = 20 + 4(5) = ₹40$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "jee-main-chem-eq-b592-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Complete **(X)**, **(Y)**, and **(Z)** in the aqueous equilibrium table at $298\\text{ K}$ ($pK_w = 14$, $\\sqrt{1.6} \\approx 1.26$):\n\n| Aqueous System at $298\\text{ K}$ | Given Constant | Calculated Value |\n| :--- | :--- | :--- |\n| $0.1\\text{ M}$ $\\text{CH}_3\\text{COOH}$ | $pK_a = 4.74$ | $pH = \\mathbf{(X)}$ |\n| Equimolar buffer: $0.2\\text{ M}$ $\\text{NH}_4\\text{OH}$ + $0.2\\text{ M}$ $\\text{NH}_4\\text{Cl}$ | $pK_b = 4.74$ | $pH = \\mathbf{(Y)}$ |\n| Saturated $\\text{AgCl}(s)$ in pure water | $K_{sp} = 1.6 \\times 10^{-10}$ | Molar solubility $s = \\mathbf{(Z)}$ |",
+    "options": [
+      "(X): $2.87$; (Y): $9.26$; (Z): $1.26 \\times 10^{-5}\\text{ M}$",
+      "(X): $4.74$; (Y): $4.74$; (Z): $1.60 \\times 10^{-5}\\text{ M}$",
+      "(X): $2.87$; (Y): $4.74$; (Z): $1.26 \\times 10^{-5}\\text{ M}$",
+      "(X): $3.37$; (Y): $9.26$; (Z): $4.00 \\times 10^{-5}\\text{ M}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $pH = \\frac{1}{2}(pK_a - \\log C)$ for a weak acid, $pOH = pK_b + \\log\\frac{[\\text{Salt}]}{[\\text{Base}]}$ for a basic buffer, and $s = \\sqrt{K_{sp}}$ for $\\text{AgCl}$.",
+    "explanation": "For $0.1\\text{ M}$ $\\text{CH}_3\\text{COOH}$: $pH = \\frac{1}{2}(pK_a - \\log 0.1) = \\frac{1}{2}(4.74 + 1) = 2.87$ (X). For the equimolar basic buffer: $pOH = pK_b + \\log(1) = 4.74$, so $pH = 14 - 4.74 = 9.26$ (Y). For $\\text{AgCl}(s) \\rightleftharpoons \\text{Ag}^+ + \\text{Cl}^-$, $s = \\sqrt{K_{sp}} = \\sqrt{1.6 \\times 10^{-10}} \\approx 1.26 \\times 10^{-5}\\text{ M}$ (Z).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-hc-b592-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Organic Analysis: An alkene $\\mathbf{A}$ ($\\text{C}_6\\text{H}_{12}$) upon reductive ozonolysis ($\\text{O}_3$, followed by $\\text{Zn}/\\text{H}_2\\text{O}$) yields two moles of a single carbonyl compound $\\mathbf{B}$ ($\\text{C}_3\\text{H}_6\\text{O}$). Compound $\\mathbf{B}$ gives a yellow precipitate with $\\text{I}_2/\\text{NaOH}$ (positive iodoform test) but does not reduce Fehling's solution. Identify $\\mathbf{A}$ and $\\mathbf{B}$.",
+    "options": [
+      "$\\mathbf{A}$: $2,3$-Dimethylbut-$2$-ene; $\\mathbf{B}$: Propanone",
+      "$\\mathbf{A}$: Hex-$3$-ene; $\\mathbf{B}$: Propanal",
+      "$\\mathbf{A}$: $2$-Methylpent-$2$-ene; $\\mathbf{B}$: Propanone",
+      "$\\mathbf{A}$: $2,3$-Dimethylbut-$1$-ene; $\\mathbf{B}$: Propanal"
+    ],
+    "correctIndex": 0,
+    "hint": "A negative Fehling's test rules out an aldehyde, and obtaining two identical $\\text{C}_3$ carbonyl fragments implies a symmetrical $\\text{C}_6$ alkene.",
+    "explanation": "Since $\\mathbf{B}$ ($\\text{C}_3\\text{H}_6\\text{O}$) gives a positive iodoform test and fails to reduce Fehling's solution, $\\mathbf{B}$ must be the methyl ketone propanone ($\\text{CH}_3\\text{COCH}_3$). Reductive ozonolysis of the symmetrical alkene $2,3$-dimethylbut-$2$-ene, $(\\text{CH}_3)_2\\text{C}=\\text{C}(\\text{CH}_3)_2$, cleaves the central double bond to yield $2$ moles of propanone.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-och-b592-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding nucleophilic substitution in haloarenes:\n\n**Statement-I:** Chlorobenzene is substantially less reactive towards nucleophilic substitution than chloroethane under ordinary conditions.\n**Statement-II:** In chlorobenzene, resonance delocalises the chlorine lone pair into the benzene ring, giving the $\\text{C–Cl}$ bond partial double-bond character, and the $sp^2$-hybridised carbon holds the chlorine atom more tightly.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the $\\text{C–Cl}$ bond length and strength in $sp^2$-hybridised aryl halides versus $sp^3$-hybridised alkyl halides.",
+    "explanation": "Chlorobenzene is far less reactive towards nucleophilic substitution than chloroethane (Statement-I). This is because resonance gives the $\\text{C–Cl}$ bond partial double-bond character and the $sp^2$-hybridised ring carbon is more electronegative, making the $\\text{C–Cl}$ bond shorter and stronger to cleave (Statement-II).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-onoc-b592-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Salicylic acid ($\\text{C}_7\\text{H}_6\\text{O}_3$, molar mass $= 138\\text{ g mol}^{-1}$) reacts with excess acetic anhydride to form aspirin ($\\text{C}_9\\text{H}_8\\text{O}_4$, molar mass $= 180\\text{ g mol}^{-1}$). If $13.8\\text{ g}$ of salicylic acid produces aspirin in $80\\%$ yield, how many $300\\text{ mg}$ aspirin tablets can be manufactured from the product?",
+    "options": [
+      "$48$ tablets",
+      "$60$ tablets",
+      "$36$ tablets",
+      "$40$ tablets"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate moles of salicylic acid, multiply by $0.80$ to get moles of aspirin, convert to milligrams, and divide by $300\\text{ mg}$.",
+    "explanation": "Moles of salicylic acid $= \\frac{13.8}{138} = 0.10\\text{ mol}$. At $80\\%$ yield, moles of aspirin formed $= 0.10 \\times 0.80 = 0.08\\text{ mol}$. Mass of aspirin $= 0.08 \\times 180 = 14.4\\text{ g} = 14{,}400\\text{ mg}$. Number of $300\\text{ mg}$ tablets $= \\frac{14{,}400}{300} = 48$ tablets.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-pblock-b592-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** The dipole moment of $\\text{NF}_3$ ($0.24\\text{ D}$) is significantly smaller than that of $\\text{NH}_3$ ($1.47\\text{ D}$).\n**Reason (R):** In $\\text{NH}_3$, the orbital dipole due to the lone pair reinforces the resultant dipole of the three $\\text{N–H}$ bonds, whereas in $\\text{NF}_3$, the lone-pair orbital dipole opposes the resultant dipole of the three $\\text{N–F}$ bonds.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the electronegativity order $\\text{H} < \\text{N} < \\text{F}$ to determine the direction of bond dipoles relative to the lone pair.",
+    "explanation": "Since $\\text{N}$ is more electronegative than $\\text{H}$, the $\\text{N–H}$ bond dipoles point toward $\\text{N}$, aligning with the lone-pair orbital dipole and yielding a large dipole moment ($1.47\\text{ D}$). Since $\\text{F}$ is more electronegative than $\\text{N}$, the $\\text{N–F}$ bond dipoles point away from $\\text{N}$, opposing the lone-pair dipole and reducing the net dipole moment to $0.24\\text{ D}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-pboc-b592-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In Kjeldahl's estimation of nitrogen, $0.50\\text{ g}$ of an organic compound is digested with concentrated $\\text{H}_2\\text{SO}_4$, and the liberated $\\text{NH}_3$ is absorbed in $50\\text{ mL}$ of $0.5\\text{ M}$ $\\text{H}_2\\text{SO}_4$. The remaining unused acid requires $60\\text{ mL}$ of $0.5\\text{ M}$ $\\text{NaOH}$ for complete neutralisation. Calculate the percentage of nitrogen in the organic compound.",
+    "options": [
+      "$56\\%$",
+      "$28\\%$",
+      "$42\\%$",
+      "$14\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Note that $0.5\\text{ M}$ $\\text{H}_2\\text{SO}_4 = 1.0\\text{ N}$ $\\text{H}_2\\text{SO}_4$, so initial acid $= 50\\text{ meq}$; subtract the $\\text{meq}$ of $\\text{NaOH}$ used to find $\\text{mmol}$ of $\\text{NH}_3$.",
+    "explanation": "Initial milliequivalents of $\\text{H}_2\\text{SO}_4 = 50\\text{ mL} \\times (0.5 \\times 2)\\text{ N} = 50\\text{ meq}$. Unused acid neutralised by $\\text{NaOH} = 60 \\times 0.5 = 30\\text{ meq}$. Acid neutralised by $\\text{NH}_3 = 50 - 30 = 20\\text{ meq} = 20\\text{ mmol}$ of $\\text{NH}_3$ ($20\\text{ mmol}$ of $\\text{N}$). Mass of $\\text{N} = 20 \\times 10^{-3} \\times 14 = 0.28\\text{ g}$, so $\\%\\text{N} = \\frac{0.28}{0.50} \\times 100\\% = 56\\%$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-re-b592-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "A steady current of $2.0\\text{ A}$ is passed for $965\\text{ s}$ through an aqueous $\\text{CuSO}_4$ solution using inert platinum electrodes ($F = 96{,}500\\text{ C mol}^{-1}$, atomic mass of $\\text{Cu} = 63.5\\text{ g mol}^{-1}$, molar volume at STP $= 22.4\\text{ L mol}^{-1}$). Calculate the mass of copper deposited at the cathode and the volume of $\\text{O}_2$ gas liberated at the anode at STP.",
+    "options": [
+      "$0.635\\text{ g}$ of $\\text{Cu}$ and $0.112\\text{ L}$ of $\\text{O}_2$",
+      "$1.270\\text{ g}$ of $\\text{Cu}$ and $0.224\\text{ L}$ of $\\text{O}_2$",
+      "$0.635\\text{ g}$ of $\\text{Cu}$ and $0.224\\text{ L}$ of $\\text{O}_2$",
+      "$0.318\\text{ g}$ of $\\text{Cu}$ and $0.112\\text{ L}$ of $\\text{O}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find Faradays passed $Q/F = 0.02\\text{ F}$. Note that $1\\text{ mol Cu}$ requires $2\\text{ F}$ while $1\\text{ mol O}_2$ requires $4\\text{ F}$.",
+    "explanation": "Charge passed $Q = I t = 2.0 \\times 965 = 1930\\text{ C} = \\frac{1930}{96{,}500} = 0.02\\text{ F}$. At the cathode ($\\text{Cu}^{2+} + 2e^- \\to \\text{Cu}$), moles of $\\text{Cu} = \\frac{0.02}{2} = 0.01\\text{ mol}$, giving mass $= 0.01 \\times 63.5 = 0.635\\text{ g}$. At the anode ($2\\text{H}_2\\text{O} \\to \\text{O}_2 + 4\\text{H}^+ + 4e^-$), moles of $\\text{O}_2 = \\frac{0.02}{4} = 0.005\\text{ mol}$, giving volume at STP $= 0.005 \\times 22.4 = 0.112\\text{ L}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-sol-b592-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A $0.5\\text{ molal}$ aqueous solution of a weak monobasic acid $\\text{HA}$ is $20\\%$ ionised at its freezing point. Taking $K_f$ of water as $1.86\\text{ K kg mol}^{-1}$, calculate the van 't Hoff factor ($i$) and the freezing point of the solution (in $^\\circ\\text{C}$).",
+    "options": [
+      "$i = 1.20$; freezing point $= -1.116^\\circ\\text{C}$",
+      "$i = 1.20$; freezing point $= -0.930^\\circ\\text{C}$",
+      "$i = 1.40$; freezing point $= -1.302^\\circ\\text{C}$",
+      "$i = 0.80$; freezing point $= -0.744^\\circ\\text{C}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $i = 1 + (n - 1)\\alpha$ with $n = 2$ and $\\alpha = 0.20$, then $\\Delta T_f = i K_f m$.",
+    "explanation": "For $\\text{HA} \\rightleftharpoons \\text{H}^+ + \\text{A}^-$, $n = 2$ ions per formula unit and degree of ionisation $\\alpha = 0.20$, so $i = 1 + (2 - 1)(0.20) = 1.20$. The depression in freezing point is $\\Delta T_f = i K_f m = 1.20 \\times 1.86 \\times 0.5 = 1.116\\text{ K}$. Since pure water freezes at $0^\\circ\\text{C}$, the solution freezes at $-1.116^\\circ\\text{C}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-sbcc-b592-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding concentration terms:\n\n**Statement-I:** Molarity of an aqueous solution varies with temperature, whereas molality and mole fraction are independent of temperature.\n**Statement-II:** Molarity is defined per unit volume of solution (which changes with thermal expansion or contraction), whereas molality and mole fraction depend solely on the masses (or moles) of solute and solvent.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Check which concentration units contain solution volume in the denominator versus mass or mole counts.",
+    "explanation": "Molarity ($\\text{mol L}^{-1}$) depends on solution volume, which varies with temperature due to thermal expansion/contraction, so molarity changes with temperature. Molality ($\\text{mol kg}^{-1}$ of solvent) and mole fraction depend only on masses/moles, which are invariant with temperature. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-td-b592-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Case-Based Thermochemistry: The complete combustion of $1\\text{ mol}$ of liquid benzene at $300\\text{ K}$ in a bomb calorimeter follows the equation $\\text{C}_6\\text{H}_6(l) + \\frac{15}{2}\\text{O}_2(g) \\to 6\\text{CO}_2(g) + 3\\text{H}_2\\text{O}(l)$ and evolves $3264\\text{ kJ}$ of heat at constant volume ($\\Delta U = -3264\\text{ kJ mol}^{-1}$). Taking $R = 8.314\\text{ J K}^{-1}\\text{ mol}^{-1}$, calculate $\\Delta n_g$ and the enthalpy of combustion $\\Delta H$ (in $\\text{kJ mol}^{-1}$).",
+    "options": [
+      "$\\Delta n_g = -1.5$; $\\Delta H = -3267.74\\text{ kJ mol}^{-1}$",
+      "$\\Delta n_g = +1.5$; $\\Delta H = -3260.26\\text{ kJ mol}^{-1}$",
+      "$\\Delta n_g = -1.5$; $\\Delta H = -3260.26\\text{ kJ mol}^{-1}$",
+      "$\\Delta n_g = +1.5$; $\\Delta H = -3267.74\\text{ kJ mol}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\Delta n_g = n_{\\text{gaseous products}} - n_{\\text{gaseous reactants}}$ (ignoring liquids) and apply $\\Delta H = \\Delta U + \\Delta n_g R T$.",
+    "explanation": "Counting only gaseous species, $\\Delta n_g = 6 - \\frac{15}{2} = -1.5$. Using $R = 8.314 \\times 10^{-3}\\text{ kJ K}^{-1}\\text{ mol}^{-1}$ and $T = 300\\text{ K}$, $\\Delta n_g R T = (-1.5)(8.314 \\times 10^{-3})(300) = -3.7413\\text{ kJ mol}^{-1}$. Therefore, $\\Delta H = \\Delta U + \\Delta n_g R T = -3264 - 3.74 = -3267.74\\text{ kJ mol}^{-1}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-gen-qr-b612-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding simple and compound interest:\n\n**Statement-I:** For a principal of $\\text{₹}10{,}000$ invested at $10\\%$ per annum for $2$ years, the difference between compound interest (compounded annually) and simple interest is $\\text{₹}100$.\n**Statement-II:** For any principal $P$ invested at an annual rate of $R\\%$ for $2$ years, the difference between annually compounded interest and simple interest is given by $P\\left(\\frac{R}{100}\\right)^2$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\text{SI} = \\frac{PRT}{100}$ and $\\text{CI} = P\\left(1 + \\frac{R}{100}\\right)^2 - P$, then subtract the two expressions.",
+    "explanation": "For $P = \\text{₹}10{,}000$, $R = 10\\%$, and $T = 2$ years: $\\text{SI} = \\text{₹}2{,}000$ and $\\text{CI} = 10{,}000(1.1)^2 - 10{,}000 = \\text{₹}2{,}100$, so $\\text{CI} - \\text{SI} = \\text{₹}100$. Algebraically, $P\\left(1 + \\frac{R}{100}\\right)^2 - P - \\frac{2PR}{100} = P\\left(\\frac{R}{100}\\right)^2$, which directly yields $10{,}000 \\times (0.1)^2 = \\text{₹}100$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-amac-b612-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding Chola local self-government:\n\n**Statement-I:** The Uttaramerur inscriptions from the reign of Chola ruler Parantaka I record detailed rules for selecting members to village committees (*variyams*) through the *kudavolai* (pot-ticket) system.\n**Statement-II:** Under the *kudavolai* system described at Uttaramerur, every adult resident of the village was eligible to contest for committee membership regardless of land ownership, tax-paying status, or Vedic learning.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall whether the Uttaramerur inscriptions imposed strict property, age, and educational qualifications on candidates.",
+    "explanation": "Statement-I is correct: the 10th-century Uttaramerur inscriptions of Parantaka I describe the *variyam* committee system and the *kudavolai* draw of lots. Statement-II is incorrect because strict eligibility criteria applied—candidates had to own tax-paying land, possess a house built on their own site, be between $35$ and $70$ years of age, and have knowledge of Vedic mantras and administrative integrity.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-cwp-b612-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding post-Soviet economic transition:\n\n**Statement-I:** The 'Shock Therapy' model implemented in Russia and Eastern Europe in the early 1990s resulted in a severe collapse of state-controlled industrial complexes, hyperinflation, and the under-valued sale of public assets.\n**Statement-II:** Shock Therapy prescribed a slow, state-protected transition from socialism to capitalism while retaining collective farming (*kolkhoz*) structures and universal state subsidies.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Why was the post-Soviet economic transition called 'Shock Therapy' rather than gradualism?",
+    "explanation": "Statement-I is correct: Shock Therapy led to the 'largest garage sale in history' as nearly $90\\%$ of Russian state industries were sold off cheaply, accompanied by hyperinflation and loss of savings. Statement-II is incorrect because Shock Therapy mandated an abrupt, rapid shift to privatization, market deregulation, breakup of collective farms, and withdrawal of state subsidies.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ce-b612-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following table of multilateral initiatives and their secretariat locations:\n\n| Initiative / Grouping | Primary Focus | Secretariat / Headquarters Location |\n| :--- | :--- | :--- |\n| 1. International Solar Alliance (ISA) | Solar energy deployment | Gurugram, India |\n| 2. Coalition for Disaster Resilient Infrastructure (CDRI) | Disaster-resilient infrastructure | New Delhi, India |\n| 3. Global Biofuels Alliance (GBA) | Sustainable biofuels adoption | Geneva, Switzerland |\n| 4. BIMSTEC | Bay of Bengal regional cooperation | Dhaka, Bangladesh |\n\nHow many of the rows in the table above are **correctly** matched?",
+    "options": [
+      "Only one",
+      "Only two",
+      "Only three",
+      "All four"
+    ],
+    "correctIndex": 2,
+    "hint": "Check where the Global Biofuels Alliance, launched during India's 2023 G20 Presidency, is headquartered.",
+    "explanation": "Rows 1, 2, and 4 are correctly matched: ISA is headquartered in Gurugram (India), CDRI in New Delhi (India), and the BIMSTEC Permanent Secretariat is in Dhaka (Bangladesh). Row 3 is incorrect because the Global Biofuels Alliance (GBA), launched at the 2023 G20 New Delhi Summit, has its Secretariat in New Delhi, India—not Geneva, Switzerland.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-ic-b612-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match the Constitutional Amendment Acts in the left column with their key provisions in the right column:\n\n| Amendment Act | Key Constitutional Provision |\n| :--- | :--- |\n| A. $42^{\\text{nd}}$ Amendment Act, 1976 | 1. Lowered the voting age from $21$ to $18$ years |\n| B. $44^{\\text{th}}$ Amendment Act, 1978 | 2. Added Fundamental Duties under Part IVA |\n| C. $61^{\\text{st}}$ Amendment Act, 1988 | 3. Moved Right to Property to Article 300A |\n| D. $73^{\\text{rd}}$ Amendment Act, 1992 | 4. Granted constitutional status to Panchayati Raj |\n\nSelect the correct matching code:",
+    "options": [
+      "A-3, B-2, C-1, D-4",
+      "A-2, B-3, C-1, D-4",
+      "A-2, B-1, C-3, D-4",
+      "A-4, B-3, C-1, D-2"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall which amendment introduced Part IVA (Article 51A) and which moved the Right to Property out of Fundamental Rights.",
+    "explanation": "The $42^{\\text{nd}}$ Amendment (1976) inserted Part IVA (Fundamental Duties, A-2); the $44^{\\text{th}}$ Amendment (1978) made the Right to Property a legal right under Article 300A (B-3); the $61^{\\text{st}}$ Amendment (1988) lowered the Lok Sabha and Assembly voting age to $18$ (C-1); and the $73^{\\text{rd}}$ Amendment (1992) added Part IX for Panchayati Raj Institutions (D-4).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-11-phy-osc-b612-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Oscillations",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A particle of mass $0.5\\text{ kg}$ executes simple harmonic motion along the $x$-axis with angular frequency $\\omega = 4\\text{ rad/s}$ and amplitude $A = 0.1\\text{ m}$. Calculate its kinetic energy at the instant its displacement from the mean position is $x = 0.06\\text{ m}$.",
+    "options": [
+      "$1.44 \\times 10^{-2}\\text{ J}$",
+      "$2.56 \\times 10^{-2}\\text{ J}$",
+      "$4.00 \\times 10^{-2}\\text{ J}$",
+      "$5.12 \\times 10^{-2}\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $K = \\frac{1}{2}m\\omega^2(A^2 - x^2)$ after computing $A^2 - x^2$.",
+    "explanation": "The kinetic energy in SHM is $K = \\frac{1}{2}m\\omega^2(A^2 - x^2)$. First, $A^2 - x^2 = (0.1)^2 - (0.06)^2 = 0.01 - 0.0036 = 0.0064\\text{ m}^2$. Next, $\\frac{1}{2}m\\omega^2 = \\frac{1}{2}(0.5)(4)^2 = 4\\text{ N/m}$. Therefore, $K = 4 \\times 0.0064 = 0.0256\\text{ J} = 2.56 \\times 10^{-2}\\text{ J}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-sprm-b612-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "System of Particles and Rotational Motion",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "**Case-Based:** A solid cylinder of mass $M = 2\\text{ kg}$ and radius $R = 0.2\\text{ m}$ rolls without slipping down a rough inclined plane of vertical height $h = 1.5\\text{ m}$, starting from rest. Take $g = 10\\text{ m/s}^2$ and the moment of inertia of the solid cylinder about its symmetry axis as $I = \\frac{1}{2}MR^2$.\n\nWhat is the translational speed $v$ of the centre of mass of the cylinder when it reaches the bottom of the incline?",
+    "options": [
+      "$\\sqrt{15}\\text{ m/s}$",
+      "$\\sqrt{30}\\text{ m/s}$",
+      "$2\\sqrt{5}\\text{ m/s}$",
+      "$4\\sqrt{5}\\text{ m/s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Equate initial gravitational potential energy $Mgh$ to the sum of translational and rotational kinetic energies using $v = \\omega R$.",
+    "explanation": "For pure rolling without slipping, $v = \\omega R$. By conservation of mechanical energy: $Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2 = \\frac{1}{2}Mv^2 + \\frac{1}{2}\\left(\\frac{1}{2}MR^2\\right)\\frac{v^2}{R^2} = \\frac{3}{4}Mv^2$. Solving for $v$ gives $v = \\sqrt{\\frac{4gh}{3}} = \\sqrt{\\frac{4 \\times 10 \\times 1.5}{3}} = \\sqrt{20} = 2\\sqrt{5}\\text{ m/s}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-tpm-b612-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermal Properties of Matter",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Two metal rods $P$ and $Q$ have steady-state thermal properties as listed in the table below:\n\n| Rod | Length ($L$) | Cross-Sectional Area ($A$) | Thermal Conductivity ($K$) |\n| :--- | :--- | :--- | :--- |\n| Rod $P$ | $0.4\\text{ m}$ | $2 \\times 10^{-4}\\text{ m}^2$ | $400\\text{ W m}^{-1}\\text{ K}^{-1}$ |\n| Rod $Q$ | $0.2\\text{ m}$ | $4 \\times 10^{-4}\\text{ m}^2$ | $50\\text{ W m}^{-1}\\text{ K}^{-1}$ |\n\nIf both rods are maintained across the same temperature difference $\\Delta T = 50\\text{ K}$ in steady state, what is the ratio of the rate of heat conduction through Rod $P$ to that through Rod $Q$ ($\\dot{Q}_P : \\dot{Q}_Q$)?",
+    "options": [
+      "$2 : 1$",
+      "$1 : 2$",
+      "$4 : 1$",
+      "$8 : 1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Fourier's law of heat conduction, $\\dot{Q} = \\frac{KA\\Delta T}{L}$.",
+    "explanation": "In steady state, $\\dot{Q} = \\frac{KA\\Delta T}{L}$. Since $\\Delta T$ is identical for both rods, $\\frac{\\dot{Q}_P}{\\dot{Q}_Q} = \\frac{K_P A_P L_Q}{K_Q A_Q L_P} = \\frac{400 \\times (2 \\times 10^{-4}) \\times 0.2}{50 \\times (4 \\times 10^{-4}) \\times 0.4} = 8 \\times \\frac{1}{2} \\times \\frac{1}{2} = 2$. Thus, the ratio is $2 : 1$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-td-b612-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A Carnot engine operates between a hot reservoir at $600\\text{ K}$ and a cold sink at $300\\text{ K}$, absorbing $1200\\text{ J}$ of heat from the source in each cycle. If the sink temperature is lowered to $200\\text{ K}$ while keeping the source temperature and the heat absorbed per cycle unchanged, what is the increase in work done per cycle?",
+    "options": [
+      "$150\\text{ J}$",
+      "$200\\text{ J}$",
+      "$600\\text{ J}$",
+      "$800\\text{ J}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the efficiency $\\eta = 1 - \\frac{T_2}{T_1}$ and work $W = \\eta Q_1$ for both sink temperatures, then subtract.",
+    "explanation": "Initially, $\\eta_1 = 1 - \\frac{300}{600} = 0.5$, so $W_1 = 0.5 \\times 1200 = 600\\text{ J}$. After lowering the sink to $200\\text{ K}$, $\\eta_2 = 1 - \\frac{200}{600} = \\frac{2}{3}$, so $W_2 = \\frac{2}{3} \\times 1200 = 800\\text{ J}$. The increase in work done per cycle is $\\Delta W = 800 - 600 = 200\\text{ J}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-um-b612-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Units and Measurements",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A physical quantity $P$ is related to four measurable quantities $a, b, c,$ and $d$ as $P = \\frac{a^3 b^2}{\\sqrt{c}\\,d}$. The percentage errors of measurement in $a, b, c,$ and $d$ are $1\\%, 3\\%, 4\\%,$ and $2\\%$ respectively. What is the maximum percentage error in $P$?",
+    "options": [
+      "$10\\%$",
+      "$11\\%$",
+      "$15\\%$",
+      "$13\\%$"
+    ],
+    "correctIndex": 3,
+    "hint": "For maximum relative error, add the magnitude of each fractional error multiplied by the absolute value of its exponent.",
+    "explanation": "The maximum percentage error in $P$ is $3\\%\\text{ error}(a) + 2\\%\\text{ error}(b) + \\frac{1}{2}\\%\\text{ error}(c) + 1\\%\\text{ error}(d) = 3(1\\%) + 2(3\\%) + \\frac{1}{2}(4\\%) + 1(2\\%) = 3\\% + 6\\% + 2\\% + 2\\% = 13\\%$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-wav-b612-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Waves",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** A closed organ pipe of length $L$ produces only odd harmonics of its fundamental frequency, whereas an open organ pipe of the same length produces both odd and even harmonics.\n**Reason (R):** At the closed end of an organ pipe a displacement node is formed while at an open end a displacement antinode is formed, yielding allowed frequencies $f_n = (2n - 1)\\frac{v}{4L}$ for a closed pipe and $f_n = n\\frac{v}{2L}$ for an open pipe ($n = 1, 2, 3, \\dots$).\n\nChoose the correct option:",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)",
+      "Assertion (A) is true, but Reason (R) is false",
+      "Assertion (A) is false, but Reason (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the boundary conditions for standing longitudinal waves at closed and open ends of an air column.",
+    "explanation": "Because air molecules cannot vibrate longitudinally against a rigid closed end, a displacement node forms there, whereas an open end allows maximum vibration (displacement antinode). This boundary condition restricts a closed pipe to odd harmonics $(2n - 1)\\frac{v}{4L}$ while allowing all integer harmonics $n\\frac{v}{2L}$ in an open pipe. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phy-wep-b612-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Work, Energy and Power",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "**Case-Based:** A block of mass $m = 2\\text{ kg}$ slides on a horizontal frictionless surface with a speed of $v = 4\\text{ m/s}$ and collides head-on with a light horizontal spring of spring constant $k = 200\\text{ N/m}$ fixed at its other end.\n\nWhat is the speed of the block at the instant the spring is compressed by $x = 0.2\\text{ m}$?",
+    "options": [
+      "$2\\text{ m/s}$",
+      "$\\sqrt{6}\\text{ m/s}$",
+      "$2\\sqrt{3}\\text{ m/s}$",
+      "$4\\text{ m/s}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use conservation of mechanical energy: $\\frac{1}{2}mv^2 = \\frac{1}{2}mv_f^2 + \\frac{1}{2}kx^2$.",
+    "explanation": "Initial kinetic energy is $K_i = \\frac{1}{2}(2)(4)^2 = 16\\text{ J}$. At compression $x = 0.2\\text{ m}$, the spring stores potential energy $U_s = \\frac{1}{2}(200)(0.2)^2 = 4\\text{ J}$. By conservation of mechanical energy, $K_f = 16 - 4 = 12\\text{ J}$, so $\\frac{1}{2}(2)v_f^2 = 12 \\implies v_f = \\sqrt{12} = 2\\sqrt{3}\\text{ m/s}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-12-bio-bc-b612-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biodiversity and Conservation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Using Alexander von Humboldt's species-area equation $\\log_{10} S = \\log_{10} C + Z \\log_{10} A$ with $\\log_{10} C = 1.0$ and area $A = 10^5\\text{ km}^2$, calculate the difference in predicted species richness ($S_2 - S_1$) when the regression slope increases from $Z_1 = 0.2$ to $Z_2 = 0.4$.",
+    "options": [
+      "$100$",
+      "$900$",
+      "$1000$",
+      "$450$"
+    ],
+    "correctIndex": 1,
+    "hint": "Substitute $\\log_{10} A = 5$ into the logarithmic equation for both $Z_1$ and $Z_2$, then convert $\\log_{10} S$ back to $S$.",
+    "explanation": "With $\\log_{10} A = \\log_{10}(10^5) = 5$: for $Z_1 = 0.2$, $\\log_{10} S_1 = 1.0 + 0.2(5) = 2.0 \\implies S_1 = 10^2 = 100$. For $Z_2 = 0.4$, $\\log_{10} S_2 = 1.0 + 0.4(5) = 3.0 \\implies S_2 = 10^3 = 1000$. Thus, $S_2 - S_1 = 1000 - 100 = 900$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-ba-b612-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "During recombinant human insulin production, Chain A ($21$ amino acids) and Chain B ($30$ amino acids) are synthesized separately in *E. coli* and joined by disulphide bonds. If a bioreactor yields $20\\text{ mg}$ of combined insulin chains per litre of culture with an $80\\%$ downstream purification recovery, how many $4\\text{-mg}$ insulin vials can be filled from $50\\text{ L}$ of culture?",
+    "options": [
+      "$160$",
+      "$250$",
+      "$400$",
+      "$200$"
+    ],
+    "correctIndex": 3,
+    "hint": "First find the total crude yield from $50\\text{ L}$, apply the $80\\%$ recovery factor, and divide by $4\\text{ mg}$ per vial.",
+    "explanation": "Total crude yield from $50\\text{ L}$ is $50 \\times 20\\text{ mg} = 1000\\text{ mg}$. With $80\\%$ recovery, purified insulin is $1000 \\times 0.80 = 800\\text{ mg}$. Dividing by $4\\text{ mg}$ per vial gives $800 / 4 = 200$ vials.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-bpp-b612-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Biotechnology: Principles & Processes",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A foreign DNA fragment is ligated at the *BamHI* site (located within the tetracycline-resistance gene $\\text{tet}^R$) of plasmid vector pBR322 and transformed into competent *E. coli* cells. Based on the replica-plating results below, which colony represents **transformants containing the recombinant plasmid**?\n\n| Colony | Growth on Ampicillin Medium | Growth on Tetracycline Medium |\n| :--- | :--- | :--- |\n| Colony W | Growth observed | Growth observed |\n| Colony X | Growth observed | No growth |\n| Colony Y | No growth | Growth observed |\n| Colony Z | No growth | No growth |",
+    "options": [
+      "Colony W",
+      "Colony X",
+      "Colony Y",
+      "Colony Z"
+    ],
+    "correctIndex": 1,
+    "hint": "Insertion at the *BamHI* site causes insertional inactivation of $\\text{tet}^R$ while leaving $\\text{amp}^R$ intact.",
+    "explanation": "Ligation at *BamHI* disrupts the $\\text{tet}^R$ gene, so recombinant transformants lose tetracycline resistance (no growth on tetracycline) while retaining ampicillin resistance ($\\text{amp}^R$, growth on ampicillin). Colony X matches this phenotype; Colony W is a non-recombinant transformant, and Colony Z is a non-transformant.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

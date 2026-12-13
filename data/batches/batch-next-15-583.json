@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc_prelims_csat_logic_583_01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the rule: *\"Only graduates are eligible for this fellowship, and all eligible candidates must clear the written test.\"*\n\nWhich of the following conclusions necessarily follows from the rule?",
+    "options": [
+      "Anyone who is not a graduate is ineligible for this fellowship",
+      "Every graduate is automatically eligible for this fellowship",
+      "Everyone who clears the written test is eligible for this fellowship",
+      "No graduate can fail the written test"
+    ],
+    "correctIndex": 0,
+    "hint": "'Only $G$ are $E$' translates logically to 'If $E$, then $G$' (contrapositive: 'If not $G$, then not $E$').",
+    "explanation": "The condition 'Only graduates are eligible' means being a graduate is a necessary condition for eligibility ($E \\subseteq G$). By contraposition, anyone who is not a graduate cannot be eligible.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_post_indep_583_02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "In India's $1962$ general election, the Indian National Congress (INC) won $361$ out of $494$ Lok Sabha seats. In the $1967$ fourth general election, the INC won $283$ out of $520$ Lok Sabha seats.\n\nBy approximately how many percentage points did the INC's Lok Sabha seat share decline from $1962$ to $1967$?",
+    "options": [
+      "$18.7$ percentage points (from $73.1\\%$ to $54.4\\%$)",
+      "$15.0$ percentage points (from $73.1\\%$ to $58.1\\%$)",
+      "$22.4$ percentage points (from $76.8\\%$ to $54.4\\%$)",
+      "$12.5$ percentage points (from $66.9\\%$ to $54.4\\%$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{361}{494} \\times 100\\%$ and $\\frac{283}{520} \\times 100\\%$, then subtract.",
+    "explanation": "In $1962$, the seat share was $\\frac{361}{494} \\times 100\\% \\approx 73.1\\%$. In $1967$, it fell to $\\frac{283}{520} \\times 100\\% \\approx 54.4\\%$, a decline of $73.1 - 54.4 = 18.7$ percentage points.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_ancient_583_03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "**Assertion (A):** The Gandhara School of Art ($1^{\\text{st}}$–$4^{\\text{th}}$ century CE) produced Buddhist sculptures displaying Greco-Roman features such as wavy hair, realistic drapery folds, and Apollo-like facial proportions.\n**Reason (R):** Flourishing in the northwestern frontier (Taxila–Peshawar region) along Silk Route trade corridors under Kushan patronage, Gandhara workshops blended Hellenistic sculptural techniques with Indian Buddhist iconography.\n\nSelect the correct answer using the code given below:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the geographic crossroads and Kushan cultural synthesis that shaped Gandhara art.",
+    "explanation": "Gandhara art is renowned for its Indo-Greek (Greco-Roman) aesthetic applied to Buddhist themes, resulting from Hellenistic artistic contact in the Kushan-ruled northwest frontier. Both (A) and (R) are true and (R) explains (A).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_eng_rc_583_04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Match each reading-comprehension question type in Column A with its primary solving strategy in Column B:\n\n| Column A (Question Type) | Column B (Primary Strategy) |\n| :--- | :--- |\n| A. Central Theme / Main Idea | 1. Locate and verify directly stated facts in the passage |\n| B. Author's Tone / Attitude | 2. Use surrounding sentence clues rather than isolated dictionary meanings |\n| C. Vocabulary in Context | 3. Examine emotive adjectives, modifiers, and rhetorical stance |\n| D. Explicit Detail | 4. Synthesize the overarching thesis across all paragraphs |",
+    "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Central Theme spans the whole passage, whereas Explicit Detail checks a specific stated fact.",
+    "explanation": "Central Theme requires synthesizing the whole passage (A-4); Tone relies on emotive word choice and stance (B-3); Vocabulary in Context uses surrounding clues (C-2); Explicit Detail verifies directly stated facts (D-1).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_current_583_05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Read the following climate-governance case and answer the question:\nAgreed at COP27 and operationalized at COP28 ($2023$), the **Loss and Damage Fund** (hosted initially by the World Bank as an interim financial intermediary fund) was created to assist developing countries particularly vulnerable to climate change.\n\nWhat distinct role does the Loss and Damage Fund serve compared to traditional climate mitigation finance?",
+    "options": [
+      "It addresses irreversible or unavoidable economic and non-economic climate impacts already occurring beyond adaptation limits",
+      "It exclusively subsidizes nuclear power plants in OECD member states",
+      "It replaces all Nationally Determined Contributions (NDCs) under the Paris Agreement",
+      "It funds only space-based weather satellites for developed nations"
+    ],
+    "correctIndex": 0,
+    "hint": "Think of the three pillars of international climate action: mitigation, adaptation, and loss & damage.",
+    "explanation": "While mitigation reduces emissions and adaptation builds resilience, the Loss and Damage Fund specifically assists vulnerable countries coping with climate-induced losses and damages that can no longer be avoided or adapted to.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cbse_11_math_complex_583_06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers and Quadratic Equations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Read the following complex-number case and answer the question:\nConsider the complex quotient $z = \\frac{3 + 4i}{1 - 2i}$.\n\nWhat are the standard Cartesian form ($a + ib$) and the modulus ($|z|$) of $z$, respectively?",
+    "options": [
+      "$-1 + 2i$ and $\\sqrt{5}$",
+      "$1 - 2i$ and $\\sqrt{5}$",
+      "$-1 - 2i$ and $5$",
+      "$2 + i$ and $\\sqrt{5}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply numerator and denominator by the conjugate $1 + 2i$.",
+    "explanation": "$z = \\frac{(3 + 4i)(1 + 2i)}{(1 - 2i)(1 + 2i)} = \\frac{3 + 6i + 4i + 8i^2}{1 + 4} = \\frac{-5 + 10i}{5} = -1 + 2i$. Its modulus is $|z| = \\sqrt{(-1)^2 + 2^2} = \\sqrt{5}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_conics_583_07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Conic Sections",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Read the following ellipse case and answer the question:\nAn ellipse is centred at the origin with its major axis along the $x$-axis, eccentricity $e = \\frac{3}{5}$, and foci at $(\\pm 6, 0)$.\n\nWhat are the standard equation of this ellipse and the length of its latus rectum?",
+    "options": [
+      "$\\frac{x^2}{100} + \\frac{y^2}{64} = 1$ and latus rectum $= 12.8$",
+      "$\\frac{x^2}{64} + \\frac{y^2}{100} = 1$ and latus rectum $= 12.8$",
+      "$\\frac{x^2}{100} + \\frac{y^2}{36} = 1$ and latus rectum $= 7.2$",
+      "$\\frac{x^2}{100} + \\frac{y^2}{64} = 1$ and latus rectum $= 6.4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $c = ae = 6$ to find $a$, then $b^2 = a^2 - c^2$, and latus rectum $= \\frac{2b^2}{a}$.",
+    "explanation": "Given $ae = 6$ and $e = \\frac{3}{5}$, we get $a = 10$ ($a^2 = 100$). Then $b^2 = a^2 - c^2 = 100 - 36 = 64$. Thus the ellipse is $\\frac{x^2}{100} + \\frac{y^2}{64} = 1$, and its latus rectum has length $\\frac{2b^2}{a} = \\frac{2(64)}{10} = 12.8$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_3d_geom_583_08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Introduction to Three Dimensional Geometry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Find the coordinates of the point $P$ that divides the line segment joining $A(2, -3, 4)$ and $B(7, 2, -6)$ internally in the ratio $2 : 3$.",
+    "options": [
+      "$(4, -1, 0)$",
+      "$(5, 0, -2)$",
+      "$(4, 1, 0)$",
+      "$(3, -1, 2)$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the internal section formula $\\left(\\frac{mx_2 + nx_1}{m+n}, \\frac{my_2 + ny_1}{m+n}, \\frac{mz_2 + nz_1}{m+n}\\right)$ with $m=2, n=3$.",
+    "explanation": "$P = \\left(\\frac{2(7) + 3(2)}{2+3},\\ \\frac{2(2) + 3(-3)}{2+3},\\ \\frac{2(-6) + 3(4)}{2+3}\\right) = \\left(\\frac{20}{5},\\ \\frac{-5}{5},\\ \\frac{0}{5}\\right) = (4, -1, 0)$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_limits_583_09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Limits & Derivatives",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Match each function $f(x)$ in Column A with its derivative $f'(x)$ in Column B:\n\n| Column A ($f(x)$) | Column B ($f'(x)$) |\n| :--- | :--- |\n| A. $x^3 \\sin x$ | 1. $\\frac{x\\cos x - \\sin x}{x^2}$ |\n| B. $\\frac{\\sin x}{x}$ | 2. $3x^2\\sin x + x^3\\cos x$ |\n| C. $\\tan x$ | 3. $-\\csc x\\cot x$ |\n| D. $\\csc x$ | 4. $\\sec^2 x$ |",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the product rule to $x^3 \\sin x$ and the quotient rule to $\\frac{\\sin x}{x}$.",
+    "explanation": "$\\frac{d}{dx}(x^3\\sin x) = 3x^2\\sin x + x^3\\cos x$ (A-2); $\\frac{d}{dx}\\left(\\frac{\\sin x}{x}\\right) = \\frac{x\\cos x - \\sin x}{x^2}$ (B-1); $\\frac{d}{dx}(\\tan x) = \\sec^2 x$ (C-4); $\\frac{d}{dx}(\\csc x) = -\\csc x\\cot x$ (D-3).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_ineq_583_10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Linear Inequalities",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Solve the following system of linear inequalities for real $x$:\n$\\frac{3(x - 2)}{5} \\le \\frac{5(2 - x)}{3}$ and $2x - 1 > -5$.",
+    "options": [
+      "$(-2, 2]$",
+      "$[-2, 2)$",
+      "$(-2, 2)$",
+      "$[-2, 2]$"
+    ],
+    "correctIndex": 0,
+    "hint": "Solve each inequality separately and take the intersection of their solution intervals.",
+    "explanation": "From $\\frac{3(x-2)}{5} \\le \\frac{5(2-x)}{3}$, cross-multiplying by $15$ gives $9x - 18 \\le 50 - 25x \\implies 34x \\le 68 \\implies x \\le 2$. From $2x - 1 > -5$, $2x > -4 \\implies x > -2$. Their intersection is $(-2, 2]$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_pnc_583_11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Permutations and Combinations",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "In how many distinct ways can all the letters of the word `MISSISSIPPI` be arranged such that all four `I`'s do NOT come together?",
+    "options": [
+      "$33,810$",
+      "$34,650$",
+      "$840$",
+      "$32,970$"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract the arrangements where `IIII` is treated as one block ($\\frac{8!}{4!\\,2!}$) from total arrangements ($\\frac{11!}{4!\\,4!\\,2!}$).",
+    "explanation": "Total arrangements of `MISSISSIPPI` ($1\\text{ M}, 4\\text{ I}, 4\\text{ S}, 2\\text{ P}$) $= \\frac{11!}{4!\\,4!\\,2!} = 34,650$. Treating `IIII` as a single unit gives $8$ units ($1\\text{ M}, 4\\text{ S}, 2\\text{ P}, 1\\text{ block}$), which can be arranged in $\\frac{8!}{4!\\,2!} = 840$ ways. Thus the required count is $34,650 - 840 = 33,810$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_prob_583_12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Probability",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "A committee of $3$ persons is chosen at random from $4$ men and $3$ women.\n\nWhat is the probability that the committee includes at least $2$ women?",
+    "options": [
+      "$\\frac{12}{35}$",
+      "$\\frac{13}{35}$",
+      "$\\frac{18}{35}$",
+      "$\\frac{22}{35}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Count the cases with $2$ women + $1$ man and $3$ women + $0$ men, then divide by $\\binom{7}{3}$.",
+    "explanation": "Total committees $= \\binom{7}{3} = 35$. Favourable committees (at least $2$ women) $= \\binom{3}{2}\\binom{4}{1} + \\binom{3}{3}\\binom{4}{0} = 3(4) + 1(1) = 13$. Hence the probability is $\\frac{13}{35}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_rel_func_583_13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Relations and Functions",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Real Function $f(x)$) with List-II (Natural Domain) and select the correct code:\n\n- **List-I:** A. $f(x) = \\sqrt{9 - x^2}$, B. $f(x) = \\frac{1}{x^2 - 5x + 6}$, C. $f(x) = \\frac{1}{\\sqrt{x - 4}}$, D. $f(x) = |x - 2| + 5$\n- **List-II:** 1. $\\mathbb{R} \\setminus \\{2, 3\\}$, 2. $[-3, 3]$, 3. $\\mathbb{R}$, 4. $(4, \\infty)$",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-3, B-1, C-4, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Exclude roots of denominators and enforce non-negativity inside square roots.",
+    "explanation": "$9 - x^2 \\ge 0 \\implies x \\in [-3, 3]$ (A-2); $x^2 - 5x + 6 = (x-2)(x-3) \\ne 0 \\implies \\mathbb{R}\\setminus\\{2,3\\}$ (B-1); $x - 4 > 0 \\implies (4, \\infty)$ (C-4); $|x-2|+5$ is defined for all $x \\in \\mathbb{R}$ (D-3).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_seq_583_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sequences and Series",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "What is the sum of all natural numbers between $100$ and $500$ (inclusive) that are divisible by $7$?",
+    "options": [
+      "$17,157$",
+      "$16,856$",
+      "$17,458$",
+      "$16,555$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the first term ($105$), last term ($497$), and number of terms ($57$), then use $S_n = \\frac{n}{2}(a + l)$.",
+    "explanation": "The multiples of $7$ form an AP from $a = 105$ ($7 \\times 15$) to $l = 497$ ($7 \\times 71$). The number of terms is $n = 71 - 15 + 1 = 57$. Thus $S = \\frac{57}{2}(105 + 497) = 57 \\times 301 = 17,157$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_sets_583_15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Sets",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 45,
+    "question": "Read the following two statements on set theory:\n**Statement I:** If a finite set $A$ has $m$ elements, its power set $P(A)$ has $2^m$ elements, and $A$ has $2^m - 1$ proper subsets.\n**Statement II:** For any two sets $A$ and $B$ in a universal set $U$, $(A \\cup B)' = A' \\cup B'$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall De Morgan's law for the complement of a union of sets.",
+    "explanation": "A set of $m$ elements has $2^m$ subsets and $2^m - 1$ proper subsets (excluding $A$ itself, Statement I is true). By De Morgan's law, $(A \\cup B)' = A' \\cap B'$, not $A' \\cup B'$ (Statement II is false).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]

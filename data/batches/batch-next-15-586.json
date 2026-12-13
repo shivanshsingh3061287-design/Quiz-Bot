@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-gen-qr-b586-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** If a sum of money triples itself in $8$ years at compound interest compounded annually, it will become $27$ times itself in $24$ years.\n**Reason (R):** Under annual compounding, a principal $P$ grows by a constant multiplicative factor over equal intervals of time, so if $P$ becomes $kP$ in $T$ years, it becomes $k^n P$ in $nT$ years.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Express $27$ as a power of $3$, and compare the exponent with the number of $8$-year intervals in $24$ years.",
+    "explanation": "If $P\\left(1 + \\frac{r}{100}\\right)^8 = 3P$, then $\\left(1 + \\frac{r}{100}\\right)^8 = 3$. Raising both sides to the power $3$ gives $\\left(1 + \\frac{r}{100}\\right)^{24} = 3^3 = 27$. Thus the amount becomes $27P$ in $24$ years, so (A) is true. Reason (R) states the exact multiplicative property of compound interest over equal time intervals ($n = 3$, $k = 3$, $T = 8$), which directly explains (A).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b586-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements regarding consecutive integers:\n\n**Statement-I:** The sum of any three consecutive integers is always divisible by $3$.\n**Statement-II:** If three consecutive integers are represented as $(n - 1)$, $n$, and $(n + 1)$ for any integer $n$, their sum equals $3n$.\n\nWhich one of the following is correct in respect of the above statements?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Add $(n - 1) + n + (n + 1)$ algebraically and check divisibility by $3$.",
+    "explanation": "Let the three consecutive integers be $n - 1$, $n$, and $n + 1$, where $n$ is any integer. Their sum is $(n - 1) + n + (n + 1) = 3n$, which is an integer multiple of $3$ and therefore always divisible by $3$. Hence both statements are correct, and Statement-II directly explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-cwp-b586-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In the context of economic globalisation, suppose total world merchandise exports grow from $\\$18\\text{ trillion}$ to $\\$25\\text{ trillion}$ over a decade, while a developing nation's share in world merchandise exports rises from $1.5\\%$ to $2.4\\%$. What is the absolute increase in that nation's merchandise exports (in $\\$$ billion) and its percentage growth over the decade?",
+    "options": [
+      "Increase of $\\$330\\text{ billion}$; growth of $122.22\\%$",
+      "Increase of $\\$270\\text{ billion}$; growth of $60.00\\%$",
+      "Increase of $\\$330\\text{ billion}$; growth of $55.00\\%$",
+      "Increase of $\\$600\\text{ billion}$; growth of $122.22\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert trillions to billions ($1\\text{ trillion} = 1{,}000\\text{ billion}$), compute initial and final export values separately, and then find the difference and percentage change.",
+    "explanation": "Initial exports $= 1.5\\% \\times \\$18{,}000\\text{ billion} = \\$270\\text{ billion}$. Final exports $= 2.4\\% \\times \\$25{,}000\\text{ billion} = \\$600\\text{ billion}$. Absolute increase $= 600 - 270 = \\$330\\text{ billion}$. Percentage growth $= \\frac{330}{270} \\times 100\\% = \\frac{11}{9} \\times 100\\% \\approx 122.22\\%$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b586-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Logical Reasoning: Five researchers—P, Q, R, S, and T—are scheduled to present one paper each on Monday through Friday of the same week, subject to the following conditions:\n1. P presents on the day immediately before Q.\n2. R presents on Wednesday.\n3. T does not present on Monday or Friday.\n\nWhich of the following statements MUST be true?",
+    "options": [
+      "P presents on Monday",
+      "T presents on either Tuesday or Thursday",
+      "S presents on Friday",
+      "Q presents on Tuesday"
+    ],
+    "correctIndex": 1,
+    "hint": "Fix R on Wednesday first, then list the only two adjacent day-pairs available for P and Q.",
+    "explanation": "Since R is fixed on Wednesday, the only two consecutive day-pairs available for P followed immediately by Q are (Monday, Tuesday) or (Thursday, Friday). If (P, Q) are on (Monday, Tuesday), then T (who cannot present on Monday or Friday) must present on Thursday, and S on Friday. If (P, Q) are on (Thursday, Friday), then T must present on Tuesday, and S on Monday. In both possible schedules, T presents on either Tuesday or Thursday.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-ic-b586-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Under Article 368 of the Indian Constitution, a Constitutional Amendment Bill requires a special majority in each House: a majority of the total membership of that House AND a majority of not less than two-thirds of the members of that House present and voting. If the Lok Sabha has a total membership of $543$ and $390$ members are present and voting on a Bill, what is the minimum number of affirmative votes required to pass the Bill, and by how many votes does this exceed two-thirds of the members present and voting?",
+    "options": [
+      "$272$ votes; exceeds by $12$ votes",
+      "$260$ votes; exceeds by $0$ votes",
+      "$273$ votes; exceeds by $13$ votes",
+      "$280$ votes; exceeds by $20$ votes"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute both thresholds separately—(1) more than half of $543$, and (2) two-thirds of $390$—and take the larger integer.",
+    "explanation": "1. Majority of total membership ($543$): $\\lfloor 543/2 \\rfloor + 1 = 271 + 1 = 272$ votes.\n2. Two-thirds of members present and voting ($390$): $\\frac{2}{3} \\times 390 = 260$ votes.\nSince both conditions must be satisfied simultaneously, at least $\\max(272, 260) = 272$ affirmative votes are required. This exceeds $260$ by $272 - 260 = 12$ votes.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-12-bio-eco-b586-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In a terrestrial ecosystem, the Gross Primary Productivity (GPP) of producers is $25{,}000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$, and respiratory losses ($R$) by producers account for $20\\%$ of GPP. Assuming Lindeman's $10\\%$ energy transfer efficiency at each successive trophic level (Producers $\\to$ Primary Consumers $\\to$ Secondary Consumers $\\to$ Tertiary Consumers), calculate the energy available to the tertiary consumers (in $\\text{kcal m}^{-2}\\text{ yr}^{-1}$).",
+    "options": [
+      "$20\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$25\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$200\\text{ kcal m}^{-2}\\text{ yr}^{-1}$",
+      "$5\\text{ kcal m}^{-2}\\text{ yr}^{-1}$"
+    ],
+    "correctIndex": 0,
+    "hint": "First calculate Net Primary Productivity using $\\text{NPP} = \\text{GPP} - R$, then apply the $10\\%$ law three times.",
+    "explanation": "Respiratory loss $R = 20\\% \\times 25{,}000 = 5{,}000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$. Thus, Net Primary Productivity $\\text{NPP} = \\text{GPP} - R = 25{,}000 - 5{,}000 = 20{,}000\\text{ kcal m}^{-2}\\text{ yr}^{-1}$. Applying $10\\%$ transfer across three steps: Primary consumers receive $2{,}000$, Secondary consumers receive $200$, and Tertiary consumers receive $20\\text{ kcal m}^{-2}\\text{ yr}^{-1}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-evo-b586-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Case-Based Question: In a large, randomly mating population of $2{,}000$ butterflies in Hardy-Weinberg equilibrium, wing colour is governed by a single autosomal gene with two alleles: $B$ (black, dominant) and $b$ (white, recessive). A field survey records $320$ white-winged butterflies in the population. Based on this data, what is the frequency of the dominant allele $B$ ($p$) and how many butterflies are expected to be heterozygous carriers ($Bb$)?",
+    "options": [
+      "$p = 0.6$ and $960$ heterozygous carriers",
+      "$p = 0.4$ and $960$ heterozygous carriers",
+      "$p = 0.6$ and $720$ heterozygous carriers",
+      "$p = 0.84$ and $320$ heterozygous carriers"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $q^2 = \\frac{320}{2{,}000}$ to find $q$, then $p = 1 - q$, and finally $2pq \\times 2{,}000$.",
+    "explanation": "White-winged butterflies are homozygous recessive ($bb$), so $q^2 = \\frac{320}{2{,}000} = 0.16$, giving $q = \\sqrt{0.16} = 0.4$. Since $p + q = 1$, the frequency of the dominant allele $B$ is $p = 1 - 0.4 = 0.6$. The frequency of heterozygotes ($Bb$) is $2pq = 2(0.6)(0.4) = 0.48$, so the expected number of heterozygous carriers is $0.48 \\times 2{,}000 = 960$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-hhd-b586-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "An IgG antibody molecule is represented as $\\text{H}_2\\text{L}_2$ and contains $2$ antigen-binding sites and $4$ inter-chain disulfide bonds ($2$ linking heavy and light chains, and $2$ linking the two heavy chains). If a plasma cell secretes $150$ IgG molecules, what are the total number of polypeptide chains, total antigen-binding sites, and total inter-chain disulfide bonds present across all $150$ molecules?",
+    "options": [
+      "$600$ polypeptide chains, $300$ antigen-binding sites, and $600$ inter-chain disulfide bonds",
+      "$300$ polypeptide chains, $300$ antigen-binding sites, and $600$ inter-chain disulfide bonds",
+      "$600$ polypeptide chains, $150$ antigen-binding sites, and $300$ inter-chain disulfide bonds",
+      "$600$ polypeptide chains, $300$ antigen-binding sites, and $300$ inter-chain disulfide bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Each $\\text{H}_2\\text{L}_2$ molecule has $4$ polypeptide chains ($2$ heavy + $2$ light). Multiply each per-molecule count by $150$.",
+    "explanation": "Each IgG molecule ($\\text{H}_2\\text{L}_2$) consists of $2$ heavy + $2$ light $= 4$ polypeptide chains, $2$ antigen-binding sites, and $4$ inter-chain disulfide bonds. For $150$ molecules: total polypeptide chains $= 150 \\times 4 = 600$; total antigen-binding sites $= 150 \\times 2 = 300$; total inter-chain disulfide bonds $= 150 \\times 4 = 600$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-hr-b586-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "During human gametogenesis, each primary spermatocyte undergoes one complete meiotic division (Meiosis I and II) to produce $4$ functional spermatozoa, whereas each primary oocyte undergoes one complete meiotic division to produce $1$ functional ovum. How many primary spermatocytes, primary oocytes, and total complete meiotic divisions are required to produce $200$ spermatozoa and $200$ ova?",
+    "options": [
+      "$50$ primary spermatocytes, $200$ primary oocytes, and $250$ total meiotic divisions",
+      "$200$ primary spermatocytes, $200$ primary oocytes, and $400$ total meiotic divisions",
+      "$50$ primary spermatocytes, $50$ primary oocytes, and $100$ total meiotic divisions",
+      "$100$ primary spermatocytes, $200$ primary oocytes, and $300$ total meiotic divisions"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $200$ spermatozoa by $4$ to find the number of primary spermatocytes, and $200$ ova by $1$ to find the number of primary oocytes.",
+    "explanation": "One primary spermatocyte yields $4$ spermatozoa, so $200$ spermatozoa require $\\frac{200}{4} = 50$ primary spermatocytes ($50$ complete meiotic divisions). One primary oocyte yields $1$ ovum, so $200$ ova require $\\frac{200}{1} = 200$ primary oocytes ($200$ complete meiotic divisions). Total complete meiotic divisions $= 50 + 200 = 250$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-mhw-b586-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A $500\\text{ L}$ municipal sewage sample has an initial Biochemical Oxygen Demand (BOD) of $480\\text{ mg/L}$. Primary treatment removes $25\\%$ of the BOD, and subsequent secondary (biological) treatment using aerobic flocs reduces the remaining BOD by $80\\%$. What is the final BOD concentration (in $\\text{mg/L}$) and the total mass of BOD (in $\\text{g}$) removed during secondary treatment alone?",
+    "options": [
+      "$72\\text{ mg/L}$ final BOD; $144\\text{ g}$ removed in secondary treatment",
+      "$96\\text{ mg/L}$ final BOD; $192\\text{ g}$ removed in secondary treatment",
+      "$72\\text{ mg/L}$ final BOD; $204\\text{ g}$ removed in secondary treatment",
+      "$24\\text{ mg/L}$ final BOD; $144\\text{ g}$ removed in secondary treatment"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the BOD concentration entering secondary treatment first, then compute $80\\%$ of that value for $500\\text{ L}$ ($1{,}000\\text{ mg} = 1\\text{ g}$).",
+    "explanation": "After primary treatment ($25\\%$ removal), remaining BOD $= 480 \\times (1 - 0.25) = 360\\text{ mg/L}$. Secondary treatment removes $80\\%$ of $360\\text{ mg/L} = 288\\text{ mg/L}$, leaving a final BOD of $360 - 288 = 72\\text{ mg/L}$. Over $500\\text{ L}$, the mass removed in secondary treatment is $288\\text{ mg/L} \\times 500\\text{ L} = 144{,}000\\text{ mg} = 144\\text{ g}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-mbi-b586-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "A double-stranded B-DNA segment has a total length of $68\\text{ nm}$ (with a distance of $0.34\\text{ nm}$ between consecutive base pairs). If $30\\%$ of the total nitrogenous bases in this DNA molecule are adenine ($A$), calculate the total number of hydrogen bonds between complementary base pairs in this DNA segment.",
+    "options": [
+      "$480$ hydrogen bonds",
+      "$440$ hydrogen bonds",
+      "$240$ hydrogen bonds",
+      "$520$ hydrogen bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "First determine the number of base pairs from $\\frac{68}{0.34}$, then use Chargaff's rules ($A=T$ with $2$ H-bonds; $G=C$ with $3$ H-bonds).",
+    "explanation": "Total base pairs $= \\frac{68\\text{ nm}}{0.34\\text{ nm/bp}} = 200\\text{ bp}$ ($400$ bases total). Since $A = 30\\%$ of total bases, $A = 0.30 \\times 400 = 120$ (so there are $120$ A–T base pairs). The remaining $200 - 120 = 80$ base pairs are G–C pairs ($G = C = 20\\%$). Total hydrogen bonds $= (120 \\times 2) + (80 \\times 3) = 240 + 240 = 480$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-op-b586-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** In Verhulst-Pearl logistic population growth, the absolute growth rate $\\frac{dN}{dt}$ reaches its maximum when the population size $N$ equals half of the carrying capacity ($K/2$).\n**Reason (R):** In the logistic growth equation $\\frac{dN}{dt} = rN\\left(\\frac{K - N}{K}\\right)$, the factor $N(K - N)$ attains its maximum value at $N = \\frac{K}{2}$, corresponding to the inflection point of the sigmoid curve.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Expand $N(K - N) = KN - N^2$ and find its maximum using vertex/derivative $K - 2N = 0$.",
+    "explanation": "In $\\frac{dN}{dt} = \\frac{r}{K} N(K - N)$, differentiating $f(N) = KN - N^2$ gives $f'(N) = K - 2N = 0 \\implies N = K/2$, with $f''(N) = -2 < 0$ (maximum). Thus $\\frac{dN}{dt}$ peaks at $N = K/2$ (the inflection point of the S-shaped curve), making both (A) and (R) true with (R) explaining (A).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-piv-b586-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Study the following table of human genetic disorders and identify the correct entries for **(X)**, **(Y)**, and **(Z)**:\n\n| Disorder | Karyotype / Genetic Cause | Characteristic Feature |\n| :--- | :--- | :--- |\n| Down's syndrome | Trisomy of chromosome $21$ | Short statured, furrowed tongue, congenital heart disease |\n| Klinefelter's syndrome | **(X)** | Overall masculine development with gynaecomastia; sterile |\n| Turner's syndrome | $44 + \\text{XO}$ ($45$ chromosomes) | **(Y)** |\n| Phenylketonuria | **(Z)** | Mental retardation; accumulation of phenylpyruvic acid |",
+    "options": [
+      "(X): $44 + \\text{XXY}$ ($47$ chromosomes); (Y): Rudimentary ovaries, lack of secondary sexual characters; (Z): Autosomal recessive; deficiency of phenylalanine hydroxylase",
+      "(X): $44 + \\text{XYY}$ ($47$ chromosomes); (Y): Gynaecomastia and tall stature; (Z): X-linked recessive; deficiency of tyrosinase",
+      "(X): $44 + \\text{XXY}$ ($47$ chromosomes); (Y): Broad palm with characteristic palm crease; (Z): Autosomal dominant; excess phenylalanine hydroxylase",
+      "(X): $45 + \\text{XXY}$ ($48$ chromosomes); (Y): Rudimentary ovaries, lack of secondary sexual characters; (Z): Autosomal recessive; deficiency of homogentisate oxidase"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the sex chromosome complement in Klinefelter's ($47, \\text{XXY}$), female sterility features in Turner's ($45, \\text{XO}$), and the autosomal recessive enzyme defect in PKU.",
+    "explanation": "Klinefelter's syndrome results from an extra X chromosome in males ($44 + \\text{XXY} = 47$ chromosomes). Turner's syndrome ($44 + \\text{XO}$) causes sterile females with rudimentary ovaries and lack of secondary sexual characters. Phenylketonuria is an autosomal recessive inborn error of metabolism caused by lack of the enzyme phenylalanine hydroxylase.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-rh-b586-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** Copper-releasing intrauterine devices (such as CuT, Cu7, and Multiload 375) are effective contraceptives that suppress sperm motility and their fertilising capacity.\n**Reason (R):** Copper ions released by these devices inhibit ovulation and prevent implantation of the blastocyst by altering maternal progesterone levels.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between the mechanism of copper-releasing IUDs (spermicidal/motility suppression) and oral hormonal pills (ovulation inhibition).",
+    "explanation": "Copper-releasing IUDs (CuT, Cu7, Multiload 375) increase phagocytosis of sperms within the uterus and the $\\text{Cu}^{2+}$ ions released suppress sperm motility and fertilising capacity, so (A) is true. However, copper IUDs do not inhibit ovulation or alter systemic progesterone levels (hormone-releasing IUDs like LNG-20 make the uterus unsuitable for implantation, and oral pills inhibit ovulation), so (R) is false.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-srfp-b586-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements regarding angiosperm reproduction:\n\n**Statement-I:** A typical mature angiosperm embryo sac at the time of fertilisation is $7$-celled and $8$-nucleate.\n**Statement-II:** During double fertilisation, one male gamete fuses with the egg cell (syngamy) to form a diploid zygote, while the other male gamete fuses with the two polar nuclei (triple fusion) to form a triploid primary endosperm nucleus (PEN).\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct",
+      "Both Statement-I and Statement-II are incorrect",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the cells and nuclei in the Polygonum-type embryo sac ($3$ antipodals + $2$ synergids + $1$ egg + $1$ binucleate central cell) and verify ploidy levels in double fertilisation.",
+    "explanation": "A typical mature angiosperm embryo sac has $3$ antipodal cells ($3$ nuclei), an egg apparatus with $1$ egg cell and $2$ synergids ($3$ nuclei), and $1$ large central cell containing $2$ polar nuclei—totalling $7$ cells and $8$ nuclei (Statement-I is correct). During double fertilisation, syngamy produces a diploid ($2n$) zygote and triple fusion produces a triploid ($3n$) PEN (Statement-II is also correct).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

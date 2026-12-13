@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-gs1-st-b629-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding India's Three-Stage Nuclear Power Programme:\n\n**Statement-I:** Conceived by Dr. Homi J. Bhabha, India's three-stage nuclear programme is designed to utilize India's abundant thorium-$232$ reserves in the third stage by converting thorium-$232$ into fissile uranium-$233$.\n**Statement-II:** Because thorium-$232$ is itself fissile and directly sustains a thermal-neutron chain reaction, natural thorium fuel rods are used directly in Stage 1 Pressurized Heavy Water Reactors (PHWRs).\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between *fertile* isotopes (like $\\text{Th}^{232}$) and *fissile* isotopes (like $\\text{U}^{235}, \\text{Pu}^{239}, \\text{U}^{233}$), and recall the fuel used in Stage 1 PHWRs.",
+    "explanation": "Statement-I is correct: the three-stage programme culminates in thorium-$232$ / uranium-$233$ reactors. Statement-II is incorrect because thorium-$232$ is **fertile** (not fissile) and cannot sustain a chain reaction on its own; Stage 1 PHWRs use natural uranium to generate plutonium-$239$, which in Stage 2 Fast Breeder Reactors helps breed $\\text{U}^{233}$ from $\\text{Th}^{232}$.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-im-b629-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "**Case-Based:** A consumer buys $40$ units of a good when its price is $\\text{₹}10$ per unit. When the price rises to $\\text{₹}12$ per unit, the consumer's total expenditure on the good increases from $\\text{₹}400$ to $\\text{₹}432$.\n\nUsing the percentage method, what is the price elasticity of demand ($|e_d|$) for this good, and how is demand classified?",
+    "options": [
+      "$|e_d| = 0.5$ (inelastic demand)",
+      "$|e_d| = 2.0$ (elastic demand)",
+      "$|e_d| = 1.0$ (unitary elastic demand)",
+      "$|e_d| = 0.8$ (inelastic demand)"
+    ],
+    "correctIndex": 0,
+    "hint": "First find the new quantity $Q_2 = \\frac{\\text{Total Expenditure}_2}{P_2}$, then compute $\\left|\\frac{\\%\\Delta Q}{\\%\\Delta P}\\right|$.",
+    "explanation": "At $P_2 = \\text{₹}12$, quantity demanded is $Q_2 = \\frac{432}{12} = 36$ units. Thus $\\%\\Delta Q = \\frac{36 - 40}{40} \\times 100\\% = -10\\%$ and $\\%\\Delta P = \\frac{12 - 10}{10} \\times 100\\% = +20\\%$. Therefore, $|e_d| = \\frac{10\\%}{20\\%} = 0.5 < 1$, which is inelastic demand.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b629-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding an arithmetic average:\n\n**Statement-I:** If the average weight of $15$ students in a class is $48\\text{ kg}$ and a teacher weighing $64\\text{ kg}$ joins the group, the new average weight of the $16$ persons becomes $49\\text{ kg}$.\n**Statement-II:** The total weight rises from $15 \\times 48 = 720\\text{ kg}$ to $720 + 64 = 784\\text{ kg}$, giving a new average of $\\frac{784}{16} = 49\\text{ kg}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice that the teacher's extra $16\\text{ kg}$ ($64 - 48$) distributed across $16$ people adds $1\\text{ kg}$ to the average.",
+    "explanation": "Initial sum $= 15 \\times 48 = 720\\text{ kg}$. Adding $64\\text{ kg}$ gives $784\\text{ kg}$ across $16$ people, so $\\frac{784}{16} = 49\\text{ kg}$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-mac-b629-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding exchange rate appreciation under a flexible exchange rate regime:\n\n**Statement-I:** An appreciation of the Indian Rupee against the US Dollar (e.g., from $\\text{₹}84/\\$$ to $\\text{₹}80/\\$$) tends to make Indian exports costlier for foreign buyers and imports cheaper for domestic residents.\n**Statement-II:** When the Rupee appreciates, fewer Rupees are required to purchase one US Dollar (lowering the Rupee price of imported goods), whereas a fixed Rupee-priced export translates into more US Dollars abroad.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Check how $\\text{₹}84/\\$ \\to \\text{₹}80/\\$$ affects a $\\$100$ import in Rupees and a $\\text{₹}800$ export in Dollars.",
+    "explanation": "When the exchange rate moves from $\\text{₹}84/\\$$ to $\\text{₹}80/\\$$, a $\\$100$ import falls in cost from $\\text{₹}8{,}400$ to $\\text{₹}8{,}000$ (cheaper imports), while a $\\text{₹}800$ export rises in Dollar price from $\\$9.52$ to $\\$10.00$ (costlier exports). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b629-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding linear ranking:\n\n**Statement-I:** In a class of $50$ students, if Meena ranks $18^{\\text{th}}$ from the top, her rank from the bottom is $33^{\\text{rd}}$.\n**Statement-II:** In a list of $N$ individuals, the rank from the opposite end is $N - \\text{given rank} + 1 = 50 - 18 + 1 = 33$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the $50 - 18 = 32$ students below Meena, then add $1$ for Meena herself.",
+    "explanation": "Since $17$ students rank above Meena and $50 - 18 = 32$ students rank below her, Meena is $32 + 1 = 33^{\\text{rd}}$ from the bottom. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "ssc-cgl-qa-tw-b629-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time & Work",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A and B can complete a piece of work in $20$ days and $30$ days, respectively. They begin working together, but A leaves $5$ days before the completion of the work. In how many total days was the entire work completed?",
+    "options": [
+      "$12\\text{ days}$",
+      "$14\\text{ days}$",
+      "$15\\text{ days}$",
+      "$16\\text{ days}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Assume total work $= \\text{LCM}(20, 30) = 60$ units, compute the work B does alone in the last $5$ days, and find how many days A and B worked together.",
+    "explanation": "Taking total work $= 60$ units, A's daily rate is $3$ units and B's daily rate is $2$ units. In the final $5$ days, B works alone and completes $5 \\times 2 = 10$ units. The remaining $60 - 10 = 50$ units were completed by A and B together at $3 + 2 = 5$ units/day in $\\frac{50}{5} = 10$ days. Thus, total time $= 10 + 5 = 15$ days.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-tsd-b629-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Time, Speed & Distance",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding average speed:\n\n**Statement-I:** If a car travels from City A to City B at $60\\text{ km/h}$ and returns along the same route at $40\\text{ km/h}$, its average speed for the entire round trip is $48\\text{ km/h}$.\n**Statement-II:** When equal distances are covered at speeds $v_1$ and $v_2$, the average speed equals the harmonic mean $\\frac{2 v_1 v_2}{v_1 + v_2}$, which gives $\\frac{2 \\times 60 \\times 40}{60 + 40} = 48\\text{ km/h}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute total distance $2d$ divided by total time $\\frac{d}{60} + \\frac{d}{40}$.",
+    "explanation": "For a one-way distance $d$, total distance is $2d$ and total time is $\\frac{d}{60} + \\frac{d}{40} = \\frac{5d}{120} = \\frac{d}{24}$, giving average speed $\\frac{2d}{d/24} = 48\\text{ km/h}$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-th-b629-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Trigonometry & Heights",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "From a point $P$ on level ground, the angle of elevation of the top of a vertical tower is $30^\\circ$. On moving $40\\text{ m}$ horizontally towards the base of the tower to a point $Q$, the angle of elevation becomes $60^\\circ$. What is the height of the tower?",
+    "options": [
+      "$20\\text{ m}$",
+      "$20\\sqrt{3}\\text{ m}$",
+      "$40\\text{ m}$",
+      "$40\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Let $x$ be the distance from $Q$ to the base, express $x = h/\\sqrt{3}$ and $x + 40 = h\\sqrt{3}$, and solve for $h$.",
+    "explanation": "If the tower height is $h$ and $Q$ is at distance $x$ from its base, $\\tan 60^\\circ = \\frac{h}{x} \\implies x = \\frac{h}{\\sqrt{3}}$, and $\\tan 30^\\circ = \\frac{h}{x + 40} \\implies x + 40 = h\\sqrt{3}$. Subtracting gives $40 = h\\left(\\sqrt{3} - \\frac{1}{\\sqrt{3}}\\right) = \\frac{2h}{\\sqrt{3}}$, so $h = 20\\sqrt{3}\\text{ m}$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "cbse-10-eng-drs-b629-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Determiners & Reported Speech",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Case-Based:** Read the short exchange:\n*Teacher: \"Have you completed the science project, Arjun?\"*\n*Arjun: \"I have only _____ time left, so I need _____ help from you right now.\"*\n\nWhich determiners complete Arjun's reply, and how is the Teacher's question correctly reported in indirect speech?",
+    "options": [
+      "`a few`, `many`; *The teacher asked Arjun that had he completed the science project.*",
+      "`a little`, `some`; *The teacher asked Arjun if he had completed the science project.*",
+      "`little`, `few`; *The teacher told Arjun whether he completed the science project.*",
+      "`a little`, `a few`; *The teacher asked Arjun if he has completed the science project.*"
+    ],
+    "correctIndex": 1,
+    "hint": "Both `time` and `help` are uncountable nouns, and yes/no questions in reported speech use `if`/`whether` with tense backshift.",
+    "explanation": "Uncountable `time` after `only` takes `a little`, and uncountable `help` in an affirmative request takes `some`. In indirect speech, `Have you completed...?` backshifts to `if he had completed the science project`.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-eng-ffpp-b629-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "First Flight — Prose & Poetry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Robert Frost's poem *Dust of Snow*:\n\n**Statement-I:** A seemingly trivial event—a crow shaking snow from a hemlock tree onto the poet—transforms the poet's gloomy mood and saves the rest of his day from regret.\n**Statement-II:** Frost deliberately chooses a crow and a poisonous hemlock tree (traditional symbols of gloom and ill omen) to show that even dark or ordinary aspects of nature can bring unexpected emotional renewal.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect Frost's unconventional imagery (crow, hemlock) to the poem's central theme of mood transformation.",
+    "explanation": "In *Dust of Snow*, Frost breaks away from conventional symbols of beauty (like nightingales or roses) and uses a crow and hemlock tree to show how even bleak elements of nature can uplift the human spirit. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-eng-fwf-b629-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Footprints Without Feet",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Case-Based:** In Ruskin Bond's *The Thief's Story*, Hari Singh steals Anil's bundle of $600$ rupees and reaches the railway station in time to board the Lucknow Express, yet he hesitates on the platform and returns to slip the damp notes back under Anil's mattress.\n\nWhat primarily motivates Hari Singh to return Anil's money?",
+    "options": [
+      "He realizes that the police are already searching the railway station",
+      "He values Anil's quiet trust and the chance to learn reading and writing, which can transform his future far more than stolen cash",
+      "He discovers that the currency notes in the bundle are counterfeit",
+      "He misses the train because the ticket counter is closed"
+    ],
+    "correctIndex": 1,
+    "hint": "Recall Hari Singh's reflections on education and Anil's reaction if he found out about the theft (sadness over loss of trust, not money).",
+    "explanation": "Hari Singh realizes that Anil's trust and his promise to teach him to read and write full sentences offer a lasting, respectable life worth far more than a few hundred stolen rupees.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-eng-mc-b629-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Modals & Clauses",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding English modal auxiliaries:\n\n**Statement-I:** In the sentence *\"The streets are wet; it must have rained heavily last night,\"* the modal construction `must have + V3` expresses strong logical deduction about a past event.\n**Statement-II:** Replacing `must have rained` with `should have rained` preserves the exact same meaning of logical certainty about last night's weather.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Compare logical deduction (`must have + V3`) with unfulfilled expectation/regret (`should have + V3`).",
+    "explanation": "Statement-I is correct: `must have + V3` conveys near-certainty about a past event based on present evidence. Statement-II is incorrect because `should have rained` conveys an expectation or wish that did not happen, not logical certainty.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-eng-rcap-b629-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Reading Comprehension & Analytical Paragraph",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "The table below presents the results of a school commute survey of $200$ students:\n\n| Mode of Commute | Number of Students |\n| :--- | :--- |\n| School Bus | $80$ |\n| Bicycle | $50$ |\n| Walking | $40$ |\n| Private Car / Two-Wheeler | $30$ |\n\nFor an analytical paragraph summarizing this data, which statement **accurately** interprets the table?",
+    "options": [
+      "Private cars and two-wheelers account for the largest share of commuters at $30\\%$.",
+      "Active commuting (bicycle and walking combined) accounts for $45\\%$ of students, exceeding the $40\\%$ who take the school bus.",
+      "More than half of all surveyed students travel by school bus.",
+      "Walking is the least common mode of commute among the four categories."
+    ],
+    "correctIndex": 1,
+    "hint": "Convert each count out of $200$ into a percentage: $80/200 = 40\\%$, $(50 + 40)/200 = 45\\%$.",
+    "explanation": "Out of $200$ students: School Bus $= 80/200 = 40\\%$, Bicycle $+$ Walking $= (50 + 40)/200 = 90/200 = 45\\%$, and Private Car/Two-Wheeler $= 30/200 = 15\\%$. Thus, active commuting ($45\\%$) exceeds school bus ridership ($40\\%$).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-eng-svat-b629-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "English",
+    "chapter": "Subject-Verb Agreement & Tenses",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding subject-verb agreement:\n\n**Statement-I:** In formal English, *\"The number of applicants for the scholarship has risen this year\"* takes a singular verb (`has`), whereas *\"A number of applicants have submitted their forms\"* takes a plural verb (`have`).\n**Statement-II:** In `the number of`, the head noun `number` is singular (referring to a single numerical count), whereas `a number of` functions as a plural quantifier meaning `several` or `many`.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish the singular head noun `the number` from the plural quantifier `a number of` (= several).",
+    "explanation": "`The number of + plural noun` refers to one count and takes a singular verb (`has`), while `A number of + plural noun` means 'many' and takes a plural verb (`have`). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-hin-as-b629-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Hindi (Course A / B)",
+    "chapter": "अलंकार एवं समास",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "स्तंभ I में दिए गए समस्त पदों का स्तंभ II में दिए गए समास के भेदों से सही मिलान कीजिए:\n\n| स्तंभ I (समस्त पद) | स्तंभ II (समास का भेद) |\n| :--- | :--- |\n| A. यथाशक्ति | 1. द्वंद्व समास |\n| B. माता-पिता | 2. अव्ययीभाव समास |\n| C. नीलकंठ (शिव के अर्थ में) | 3. तत्पुरुष समास |\n| D. राजपुत्र (राजा का पुत्र) | 4. बहुव्रीहि समास |\n\nसही विकल्प चुनिए:",
+    "options": [
+      "A-2, B-1, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-4, D-2",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 1,
+    "hint": "प्रथम पद अव्यय होने पर अव्ययीभाव तथा अन्य पद की प्रधानता होने पर बहुव्रीहि समास होता है।",
+    "explanation": "'यथाशक्ति' (शक्ति के अनुसार) में प्रथम पद 'यथा' अव्यय है, अतः अव्ययीभाव समास (A-2)। 'माता-पिता' में दोनों पद प्रधान हैं, अतः द्वंद्व समास (B-1)। 'नीलकंठ' किसी तीसरे अर्थ (शिव) की ओर संकेत करता है, अतः बहुव्रीहि समास (C-4)। 'राजपुत्र' (राजा का पुत्र) में कारक चिह्न का लोप है, अतः तत्पुरुष समास (D-3)।",
+    "source": "PYQ-Pattern (CBSE-10)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-gt-lr-b658-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a letter-shift cipher:\n\n**Statement-I:** If `TABLE` is coded as `UBCMF` by shifting each letter one position forward in the English alphabet, then `CHAIR` is coded as `DIBJS`.\n**Statement-II:** Under the exact same $+1$ forward-shift rule, `BOARD` is coded as `CPBSE`.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Apply $+1$ to every letter of `CHAIR` and `BOARD`.",
+    "explanation": "Shifting each letter forward by $1$ gives `CHAIR` $\\to$ `DIBJS` (Statement-I is correct) and `BOARD` $\\to$ `CPBSE` (Statement-II is correct). Statement-II is another example of the rule rather than an explanation of Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b658-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A shopkeeper offers a $20\\%$ discount on the marked price of an article and still makes a $20\\%$ profit on the cost price. Consider the following two statements:\n\n**Statement-I:** The marked price is $50\\%$ higher than the cost price.\n**Statement-II:** If no discount is given and the article is sold at its marked price, the profit percentage would be $40\\%$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Solve $0.80 \\times \\text{MP} = 1.20 \\times \\text{CP}$ for the ratio $\\text{MP}/\\text{CP}$.",
+    "explanation": "From $0.80\\,\\text{MP} = 1.20\\,\\text{CP}$, we obtain $\\text{MP} = \\frac{1.20}{0.80}\\,\\text{CP} = 1.50\\,\\text{CP}$, meaning the marked price is $50\\%$ above the cost price (Statement-I is correct). Selling at the marked price with $0\\%$ discount would yield a $50\\%$ profit, not $40\\%$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gt-nadi-b658-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding consecutive integers:\n\n**Statement-I:** If the arithmetic mean of $5$ consecutive odd integers is $27$, then the largest of those five integers is $31$.\n**Statement-II:** If the arithmetic mean of $4$ consecutive even integers is $25$, then the smallest of those four integers is $22$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "List the $5$ consecutive odd integers centred at $27$ and the $4$ consecutive even integers centred at $25$.",
+    "explanation": "The $5$ consecutive odd integers with mean $27$ are $23, 25, 27, 29, 31$, so the largest is $31$ (Statement-I is correct). The $4$ consecutive even integers with mean $25$ are $22, 24, 26, 28$, so the smallest is $22$ (Statement-II is correct). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b658-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Seven boxes P, Q, R, S, T, U, and V are stacked one above another (numbered $1$ at the bottom to $7$ at the top). Box S is at position $1$, Box P is at position $6$, there are exactly two boxes between P and Q, and Box R is immediately above Q. Consider the following two statements:\n\n**Statement-I:** Box R is placed at position $4$ from the bottom.\n**Statement-II:** Box Q is placed at position $2$ from the bottom.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "With P at $6$, count two boxes ($5$ and $4$) below P to find Q's position.",
+    "explanation": "Since P is at $6$ and there are two boxes between P and Q, Q must be at $3$ (leaving positions $4$ and $5$ between them). Since R is immediately above Q, R is at $4$ (Statement-I is correct), whereas Q is at $3$, not $2$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gt-qr-b658-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A train $150\\text{ m}$ long is moving at a uniform speed of $54\\text{ km h}^{-1}$. Consider the following two statements:\n\n**Statement-I:** The train completely crosses a stationary electric pole in $10\\text{ s}$.\n**Statement-II:** At the same speed, the train completely crosses a $225\\text{ m}$ long bridge in $25\\text{ s}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert $54\\text{ km h}^{-1}$ to $15\\text{ m s}^{-1}$ and divide the total distance covered in each case by $15$.",
+    "explanation": "Since $54\\text{ km h}^{-1} = 54 \\times \\frac{5}{18} = 15\\text{ m s}^{-1}$, crossing a pole takes $\\frac{150}{15} = 10\\text{ s}$ (Statement-I is correct), and crossing a $225\\text{ m}$ bridge covers $150 + 225 = 375\\text{ m}$ in $\\frac{375}{15} = 25\\text{ s}$ (Statement-II is correct). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-10-math-prob-b658-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "All $4$ Kings and all $4$ Queens are removed from a standard $52$-card deck, and one card is drawn at random from the remaining cards. What is the probability that the drawn card is (i) a black face card, and (ii) a red card?",
+    "options": [
+      "(i) $\\frac{1}{22}$, (ii) $\\frac{1}{2}$",
+      "(i) $\\frac{1}{11}$, (ii) $\\frac{1}{2}$",
+      "(i) $\\frac{1}{22}$, (ii) $\\frac{11}{26}$",
+      "(i) $\\frac{3}{22}$, (ii) $\\frac{1}{2}$"
+    ],
+    "correctIndex": 0,
+    "hint": "After removing $8$ cards ($4$ red, $4$ black), $44$ cards remain, and the only face cards left are the $4$ Jacks.",
+    "explanation": "Remaining cards $= 52 - 8 = 44$. The only face cards remaining are the $4$ Jacks, of which $2$ are black (Spades, Clubs), so $P(\\text{black face card}) = \\frac{2}{44} = \\frac{1}{22}$. Since $4$ red cards ($2$ red Kings, $2$ red Queens) were removed, $26 - 4 = 22$ red cards remain, so $P(\\text{red card}) = \\frac{22}{44} = \\frac{1}{2}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-qe-b658-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Quadratic Equation) with List-II (Discriminant $D$ and Nature of Roots) and select the correct option:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. $x^2 - 6x + 9 = 0$ | 1. $D = 17 > 0$, two distinct irrational roots |\n| B. $2x^2 - 5x + 1 = 0$ | 2. $D = 1 > 0$, two distinct rational roots |\n| C. $x^2 + 4x + 5 = 0$ | 3. $D = 0$, two equal real roots |\n| D. $x^2 - 5x + 6 = 0$ | 4. $D = -4 < 0$, no real roots |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-2, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $D = b^2 - 4ac$ for each equation.",
+    "explanation": "For A, $D = (-6)^2 - 4(1)(9) = 0$ (equal real roots, A-3). For B, $D = (-5)^2 - 4(2)(1) = 17$ (distinct irrational roots, B-1). For C, $D = 4^2 - 4(1)(5) = -4 < 0$ (no real roots, C-4). For D, $D = (-5)^2 - 4(1)(6) = 1$ (distinct rational roots, D-2).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-rn-b658-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Find the largest positive integer that divides $398$, $436$, and $542$ leaving remainders $7$, $11$, and $15$ respectively.",
+    "options": [
+      "$17$",
+      "$23$",
+      "$19$",
+      "$13$"
+    ],
+    "correctIndex": 0,
+    "hint": "Subtract each remainder from its dividend and find the HCF of $391, 425,$ and $527$.",
+    "explanation": "The required divisor must exactly divide $398 - 7 = 391$, $436 - 11 = 425$, and $542 - 15 = 527$. Factorising: $391 = 17 \\times 23$, $425 = 17 \\times 5^2$, and $527 = 17 \\times 31$. Hence $\\operatorname{HCF}(391, 425, 527) = 17$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-sat-b658-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "From a point on level ground $30\\text{ m}$ away from the foot of a building, the angle of elevation of the top of the building is $30^\\circ$, and the angle of elevation of the top of a flagpole fixed on the roof of the building is $45^\\circ$. Find the height of the building and the length of the flagpole.",
+    "options": [
+      "Building $= 10\\sqrt{3}\\text{ m}$; flagpole $= 10(3 - \\sqrt{3})\\text{ m}$",
+      "Building $= 15\\sqrt{3}\\text{ m}$; flagpole $= 15(2 - \\sqrt{3})\\text{ m}$",
+      "Building $= 30\\sqrt{3}\\text{ m}$; flagpole $= 30(\\sqrt{3} - 1)\\text{ m}$",
+      "Building $= 10\\sqrt{3}\\text{ m}$; flagpole $= 20\\sqrt{3}\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute building height $30\\tan 30^\\circ$ and total height $30\\tan 45^\\circ$, then subtract.",
+    "explanation": "Building height $= 30\\tan 30^\\circ = \\frac{30}{\\sqrt{3}} = 10\\sqrt{3}\\text{ m}$. Total height to the top of the flagpole $= 30\\tan 45^\\circ = 30\\text{ m}$. Therefore, flagpole length $= 30 - 10\\sqrt{3} = 10(3 - \\sqrt{3})\\text{ m}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-stat-b658-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a grouped frequency distribution, the median is $32$ and the mean is $30$. Using the empirical relationship among mean, median, and mode, find the mode. If every observation in the dataset is then increased by $5$, what is the new mode?",
+    "options": [
+      "Mode $= 36$; new mode $= 41$",
+      "Mode $= 34$; new mode $= 39$",
+      "Mode $= 36$; new mode $= 36$",
+      "Mode $= 26$; new mode $= 31$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$, and remember shifting all observations by $+5$ shifts the mode by $+5$.",
+    "explanation": "By the empirical relation, $\\text{Mode} = 3(32) - 2(30) = 96 - 60 = 36$. Adding a constant $5$ to every observation shifts all measures of central tendency by $+5$, so the new mode is $36 + 5 = 41$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-sav-b658-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding spheres and hemispheres of radius $r$:\n\n**Statement-I:** A solid hemisphere of radius $r$ has curved surface area $2\\pi r^2$, circular base area $\\pi r^2$, and total surface area $3\\pi r^2$.\n**Statement-II:** The volume of a sphere of radius $r$ is $\\frac{4}{3}\\pi r^3$, which is twice the volume of a hemisphere of the same radius.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify both the surface-area formulas of a solid hemisphere and the volume formula of a sphere/hemisphere.",
+    "explanation": "Both statements are correct mensuration formulas: a solid hemisphere has $\\text{CSA} = 2\\pi r^2$ and $\\text{TSA} = 3\\pi r^2$ (Statement-I), and a sphere has volume $\\frac{4}{3}\\pi r^3 = 2 \\times \\frac{2}{3}\\pi r^3$ (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-tri-b658-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Triangle Theorem / Property) with List-II (Statement / Relation) and select the correct option:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Basic Proportionality Theorem | 1. Two triangles with equal corresponding angles are similar |\n| B. AAA Similarity Criterion | 2. Ratio of perimeters of similar triangles equals ratio of corresponding sides |\n| C. SAS Similarity Criterion | 3. A line parallel to one side divides the other two sides in the same ratio |\n| D. Similar Triangles $\\triangle ABC \\sim \\triangle PQR$ | 4. One pair of angles equal and the sides including them proportional |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-2, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Basic Proportionality Theorem (Thales' theorem) with parallel lines dividing two sides proportionally.",
+    "explanation": "BPT states that a line parallel to one side divides the other two sides in the same ratio (A-3); AAA criterion equates corresponding angles (B-1); SAS criterion requires an equal included angle and proportional adjacent sides (C-4); and perimeters of similar triangles scale with corresponding sides (D-2).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sci-cre-b658-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Read the Assertion (A) and Reason (R) below for the reaction $\\text{CuO}(s) + \\text{H}_2(g) \\xrightarrow{\\Delta} \\text{Cu}(s) + \\text{H}_2\\text{O}(g)$:\n\n**Assertion (A):** Copper(II) oxide ($\\text{CuO}$) acts as the oxidising agent, whereas hydrogen ($\\text{H}_2$) acts as the reducing agent.\n**Reason (R):** During the reaction, $\\text{CuO}$ loses oxygen (is reduced to $\\text{Cu}$) while oxidising $\\text{H}_2$ to $\\text{H}_2\\text{O}$, and $\\text{H}_2$ gains oxygen (is oxidised to $\\text{H}_2\\text{O}$) while reducing $\\text{CuO}$.\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify which substance gets reduced (the oxidising agent) and which gets oxidised (the reducing agent).",
+    "explanation": "Because $\\text{CuO}$ supplies oxygen to $\\text{H}_2$ and is itself reduced to $\\text{Cu}$, $\\text{CuO}$ is the oxidising agent; $\\text{H}_2$ gains oxygen and reduces $\\text{CuO}$, making $\\text{H}_2$ the reducing agent. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sci-lrr-b658-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A $3\\text{ cm}$ tall illuminated object is placed $30\\text{ cm}$ in front of a converging (convex) lens of focal length $f = +20\\text{ cm}$. What are the image distance ($v$), image height ($h'$), and nature of the image formed?",
+    "options": [
+      "$v = +60\\text{ cm}$, $h' = -6\\text{ cm}$ (real, inverted, magnified)",
+      "$v = +12\\text{ cm}$, $h' = -1.2\\text{ cm}$ (real, inverted, diminished)",
+      "$v = -60\\text{ cm}$, $h' = +6\\text{ cm}$ (virtual, erect, magnified)",
+      "$v = +60\\text{ cm}$, $h' = +6\\text{ cm}$ (real, erect, magnified)"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\frac{1}{v} - \\frac{1}{u} = \\frac{1}{f}$ with $u = -30\\text{ cm}$ and $f = +20\\text{ cm}$, then $m = \\frac{v}{u} = \\frac{h'}{h}$.",
+    "explanation": "From $\\frac{1}{v} = \\frac{1}{f} + \\frac{1}{u} = \\frac{1}{20} - \\frac{1}{30} = \\frac{1}{60}$, we get $v = +60\\text{ cm}$. Magnification is $m = \\frac{v}{u} = \\frac{60}{-30} = -2$, so $h' = -2 \\times 3 = -6\\text{ cm}$ (real, inverted, and magnified).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-ds-b658-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A country with a population of $4\\text{ million}$ records a total Gross Domestic Product (GDP) of $₹2{,}400{,}000\\text{ million}$. If the Primary sector contributes $20\\%$ of GDP and the Secondary sector contributes $30\\%$ of GDP, what are (i) the per capita income of the country, and (ii) the GDP contribution of the Tertiary sector?",
+    "options": [
+      "Per capita income $= ₹600{,}000$; Tertiary GDP $= ₹1{,}200{,}000\\text{ million}$",
+      "Per capita income $= ₹60{,}000$; Tertiary GDP $= ₹1{,}200{,}000\\text{ million}$",
+      "Per capita income $= ₹600{,}000$; Tertiary GDP $= ₹720{,}000\\text{ million}$",
+      "Per capita income $= ₹480{,}000$; Tertiary GDP $= ₹1{,}440{,}000\\text{ million}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide total GDP by population for per capita income, and take $100\\% - (20\\% + 30\\%) = 50\\%$ for the Tertiary sector.",
+    "explanation": "Per capita income $= \\frac{₹2{,}400{,}000\\text{ million}}{4\\text{ million}} = ₹600{,}000$. The Tertiary sector accounts for $100\\% - (20\\% + 30\\%) = 50\\%$ of GDP, which equals $0.50 \\times 2{,}400{,}000 = ₹1{,}200{,}000\\text{ million}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  }
+]

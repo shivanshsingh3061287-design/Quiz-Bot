@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-csat-clr-b601-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Read the passage and evaluate the two statements that follow:\n\n*\"Remote sensing satellites measure electromagnetic radiation reflected or emitted from Earth's surface across multiple spectral bands. Because healthy green vegetation strongly absorbs red light for photosynthesis while reflecting near-infrared (NIR) wavelengths, indices such as the Normalised Difference Vegetation Index (NDVI) can monitor crop vigour at regional scales without physical ground sampling.\"*\n\n**Statement-I:** NDVI relies on the sharp contrast between low red-band reflectance and high near-infrared reflectance of healthy leaves to assess vegetation vigour remotely.\n**Statement-II:** Chlorophyll pigments absorb red wavelengths for photosynthesis, whereas internal leaf cellular structure strongly scatters near-infrared radiation.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Connect the biological/structural properties of healthy green leaves (chlorophyll absorption vs cellular scattering) to the spectral contrast used by NDVI.",
+    "explanation": "The passage notes that healthy green vegetation absorbs red light and reflects near-infrared light, enabling NDVI to monitor crop vigour (Statement-I). Physically, chlorophyll absorbs red wavelengths while leaf mesophyll structure scatters NIR wavelengths (Statement-II), explaining why the red–NIR contrast signals plant health.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-nadi-b601-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Case-Based Pipes and Cisterns: Pipe A can fill an empty cistern in $12\\text{ hours}$, Pipe B can fill it in $15\\text{ hours}$, and Pipe C can empty the full cistern in $10\\text{ hours}$. Pipes A and B are opened together for $4\\text{ hours}$, after which Pipe C is also opened while A and B continue running. How many additional hours will it take to completely fill the remaining part of the cistern?",
+    "options": [
+      "$8\\text{ hours}$",
+      "$6\\text{ hours}$",
+      "$10\\text{ hours}$",
+      "$12\\text{ hours}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the fraction filled by A and B in $4\\text{ hours}$, subtract from $1$, and divide by the net rate $\\frac{1}{12} + \\frac{1}{15} - \\frac{1}{10}$.",
+    "explanation": "In $4\\text{ hours}$, A and B fill $4\\left(\\frac{1}{12} + \\frac{1}{15}\\right) = 4\\left(\\frac{5 + 4}{60}\\right) = \\frac{36}{60} = \\frac{3}{5}$ of the cistern, leaving $\\frac{2}{5}$ unfilled. With all three pipes open, the net filling rate is $\\frac{1}{12} + \\frac{1}{15} - \\frac{1}{10} = \\frac{5 + 4 - 6}{60} = \\frac{1}{20}$ per hour. Time to fill the remaining $\\frac{2}{5}$ is $\\frac{2/5}{1/20} = 8\\text{ hours}$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-amac-b601-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Complete **(X)**, **(Y)**, and **(Z)** in the table of Indian philosophical and Bhakti traditions:\n\n| Thinker / Saint | Philosophical / Bhakti Tradition | Core Teaching / Contribution |\n| :--- | :--- | :--- |\n| Shankaracharya | Advaita Vedanta | **(X)** |\n| Ramanujacharya | **(Y)** | Qualified non-dualism; devotion (*prapatti*) as path to salvation |\n| Basavanna | Virashaiva (Lingayat) movement | **(Z)** |",
+    "options": [
+      "(X): Non-dualism asserting *Brahman* alone is ultimate reality; (Y): Vishishtadvaita; (Z): Opposed caste hierarchy and ritualism through *Vachanas* in Kannada",
+      "(X): Dualism (*Dvaita*) separating *Jiva* and *Ishvara*; (Y): Shuddhadvaita; (Z): Composed *Abhangs* in Marathi",
+      "(X): Non-dualism asserting *Brahman* alone is ultimate reality; (Y): Dvaita; (Z): Founded the *Pushtimarga* tradition",
+      "(X): Qualified non-dualism; (Y): Advaita Vedanta; (Z): Opposed caste hierarchy and ritualism through *Vachanas* in Kannada"
+    ],
+    "correctIndex": 0,
+    "hint": "Associate Advaita with Shankaracharya, Vishishtadvaita with Ramanujacharya, and Kannada *Vachanas* with Basavanna.",
+    "explanation": "Shankaracharya propounded Advaita Vedanta (non-dualism, X). Ramanujacharya propounded Vishishtadvaita (qualified non-dualism, Y). Basavanna led the 12th-century Virashaiva movement in Karnataka, challenging caste and ritual orthodoxy through Kannada *Vachanas* (Z).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-qr-b601-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Boat & Stream: A motorboat takes $4\\text{ hours}$ to travel $48\\text{ km}$ downstream and $6\\text{ hours}$ to return the same $48\\text{ km}$ upstream. What is the speed of the boat in still water, and how long will the boat take to travel $60\\text{ km}$ in still water?",
+    "options": [
+      "$10\\text{ km h}^{-1}$; $6\\text{ hours}$",
+      "$8\\text{ km h}^{-1}$; $7.5\\text{ hours}$",
+      "$12\\text{ km h}^{-1}$; $5\\text{ hours}$",
+      "$10\\text{ km h}^{-1}$; $5\\text{ hours}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find downstream speed $u + v = \\frac{48}{4}$ and upstream speed $u - v = \\frac{48}{6}$, then average them to get $u$.",
+    "explanation": "Downstream speed $u + v = \\frac{48}{4} = 12\\text{ km h}^{-1}$ and upstream speed $u - v = \\frac{48}{6} = 8\\text{ km h}^{-1}$. Speed of the boat in still water is $u = \\frac{12 + 8}{2} = 10\\text{ km h}^{-1}$. Time to travel $60\\text{ km}$ in still water $= \\frac{60}{10} = 6\\text{ hours}$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ce-b601-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding India's digital payments infrastructure:\n\n**Statement-I:** India's Unified Payments Interface (UPI), developed by the National Payments Corporation of India (NPCI), enables instant real-time inter-bank peer-to-peer and person-to-merchant transactions via mobile devices.\n**Statement-II:** NPCI was incorporated as a not-for-profit umbrella organisation under the initiative of the Reserve Bank of India (RBI) and the Indian Banks' Association (IBA) to operate retail payment and settlement systems in India.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Both facts are true—check whether NPCI's not-for-profit incorporation legally explains *how* UPI performs instant mobile transactions.",
+    "explanation": "Both statements are factually correct: UPI facilitates instant real-time mobile inter-bank payments (Statement-I), and NPCI was set up as a not-for-profit umbrella body by RBI and IBA (Statement-II). However, NPCI's corporate structure does not explain the technical mechanism of real-time mobile settlement in Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "ssc-cgl-gi-nvsr-b601-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** If a solid $4\\text{ cm} \\times 4\\text{ cm} \\times 4\\text{ cm}$ cube painted on all six faces is cut into $64$ identical $1\\text{ cm} \\times 1\\text{ cm} \\times 1\\text{ cm}$ cubes, exactly $24$ small cubes have two faces painted and $8$ small cubes have zero faces painted.\n**Reason (R):** For an $n \\times n \\times n$ painted cube ($n = 4$), the number of cubes with two painted faces (located along the $12$ edges excluding corners) is $12(n - 2) = 24$, and the number of unpainted interior cubes is $(n - 2)^3 = 8$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $n = 4$ into the standard cube-cutting formulas $12(n - 2)$ and $(n - 2)^3$.",
+    "explanation": "With $n = 4$: cubes with $2$ painted faces lie on the $12$ edges (excluding the $8$ corners), giving $12(4 - 2) = 24$ cubes; completely unpainted cubes form the inner core of size $(4 - 2)^3 = 2^3 = 8$ cubes. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-gi-sc-b601-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding the number series $5, 11, 23, 47, 95, ?$:\n\n**Statement-I:** The missing term replacing `?` in the series is $191$.\n**Statement-II:** Each term after the first is generated by the recurrence $a_{n+1} = 2a_n + 1$, so $a_6 = 2(95) + 1 = 191$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Check $2(5)+1 = 11$, $2(11)+1 = 23$, $2(23)+1 = 47$, and $2(47)+1 = 95$.",
+    "explanation": "Every consecutive term satisfies $a_{n+1} = 2a_n + 1$, giving $2(95) + 1 = 191$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-gi-svd-b601-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Given the statements:\n1. All pens are books.\n2. Some books are pencils.\n\nIdentify the logical status of Conclusions I, II, and III as **(X)**, **(Y)**, and **(Z)** in the table below:\n\n| Conclusion | Logical Status |\n| :--- | :--- |\n| I. Some books are pens. | **(X)** |\n| II. All pencils are books. | **(Y)** |\n| III. Some pens are pencils. | **(Z)** |",
+    "options": [
+      "(X): Definitely follows; (Y): Does not follow; (Z): Does not follow",
+      "(X): Definitely follows; (Y): Does not follow; (Z): Definitely follows",
+      "(X): Does not follow; (Y): Definitely follows; (Z): Does not follow",
+      "(X): Definitely follows; (Y): Definitely follows; (Z): Does not follow"
+    ],
+    "correctIndex": 0,
+    "hint": "'All A are B' always implies 'Some B are A', whereas 'Some books are pencils' allows pencils to be disjoint from pens and partly outside books.",
+    "explanation": "From 'All pens are books', the converse 'Some books are pens' definitely follows (X). From 'Some books are pencils', neither 'All pencils are books' (Y) nor 'Some pens are pencils' (Z) necessarily follows, because pencils may lie partly outside books and completely outside pens.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-as-b601-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "If $x + \\frac{1}{x} = 5$, calculate the values of $x^2 + \\frac{1}{x^2}$ and $x^3 + \\frac{1}{x^3}$.",
+    "options": [
+      "$x^2 + \\frac{1}{x^2} = 23$ and $x^3 + \\frac{1}{x^3} = 110$",
+      "$x^2 + \\frac{1}{x^2} = 25$ and $x^3 + \\frac{1}{x^3} = 125$",
+      "$x^2 + \\frac{1}{x^2} = 23$ and $x^3 + \\frac{1}{x^3} = 140$",
+      "$x^2 + \\frac{1}{x^2} = 27$ and $x^3 + \\frac{1}{x^3} = 110$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $x^2 + \\frac{1}{x^2} = k^2 - 2$ and $x^3 + \\frac{1}{x^3} = k^3 - 3k$ where $k = 5$.",
+    "explanation": "Squaring $x + \\frac{1}{x} = 5$ gives $x^2 + \\frac{1}{x^2} = 5^2 - 2 = 23$. Cubing gives $x^3 + \\frac{1}{x^3} = 5^3 - 3(5) = 125 - 15 = 110$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-di-b601-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A company's quarterly revenues (in $₹\\text{ crore}$) for a financial year are: $\\text{Q1} = 120$, $\\text{Q2} = 150$, $\\text{Q3} = 180$, and $\\text{Q4} = 150$. Calculate the average quarterly revenue (in $₹\\text{ crore}$) and the percentage increase in revenue from Q1 to Q3.",
+    "options": [
+      "Average $= ₹150\\text{ crore}$; percentage increase $= 50\\%$",
+      "Average $= ₹150\\text{ crore}$; percentage increase $= 33.33\\%$",
+      "Average $= ₹140\\text{ crore}$; percentage increase $= 50\\%$",
+      "Average $= ₹155\\text{ crore}$; percentage increase $= 60\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Sum all four quarters and divide by $4$ for the average; compute $\\frac{\\text{Q3} - \\text{Q1}}{\\text{Q1}} \\times 100\\%$ for the percentage increase.",
+    "explanation": "Average quarterly revenue $= \\frac{120 + 150 + 180 + 150}{4} = \\frac{600}{4} = ₹150\\text{ crore}$. Percentage increase from Q1 ($120$) to Q3 ($180$) $= \\frac{180 - 120}{120} \\times 100\\% = \\frac{60}{120} \\times 100\\% = 50\\%$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-gm-b601-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A solid metallic sphere of radius $R = 6\\text{ cm}$ is melted and recast into a solid right circular cone of base radius $r = 6\\text{ cm}$. Calculate the volume of the solid (in $\\text{cm}^3$, in terms of $\\pi$) and the height ($h$) of the cone.",
+    "options": [
+      "Volume $= 288\\pi\\text{ cm}^3$ and height $h = 24\\text{ cm}$",
+      "Volume $= 288\\pi\\text{ cm}^3$ and height $h = 12\\text{ cm}$",
+      "Volume $= 144\\pi\\text{ cm}^3$ and height $h = 12\\text{ cm}$",
+      "Volume $= 288\\pi\\text{ cm}^3$ and height $h = 18\\text{ cm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Equate $\\frac{4}{3}\\pi R^3 = \\frac{1}{3}\\pi r^2 h$ with $R = r = 6\\text{ cm}$.",
+    "explanation": "Volume of the sphere $= \\frac{4}{3}\\pi (6)^3 = \\frac{4}{3}\\pi (216) = 288\\pi\\text{ cm}^3$. Equating this to the cone's volume $\\frac{1}{3}\\pi (6)^2 h = 12\\pi h$ gives $12\\pi h = 288\\pi \\implies h = 24\\text{ cm}$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-nss-b601-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "The HCF and LCM of two positive integers are $12$ and $360$ respectively. If one of the numbers is $72$, find the other number and the sum of the two numbers.",
+    "options": [
+      "Other number $= 60$; sum $= 132$",
+      "Other number $= 48$; sum $= 120$",
+      "Other number $= 60$; sum $= 120$",
+      "Other number $= 84$; sum $= 156$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{Product of two numbers} = \\text{HCF} \\times \\text{LCM}$.",
+    "explanation": "Let the other number be $b$. Then $72 \\times b = 12 \\times 360 \\implies b = \\frac{12 \\times 360}{72} = 60$. The sum of the two numbers is $72 + 60 = 132$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-ppl-b601-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A trader sells two articles at $₹2{,}400$ each. On the first article he earns a profit of $20\\%$, and on the second article he incurs a loss of $20\\%$. What is his overall profit or loss percentage across both transactions combined?",
+    "options": [
+      "$4\\%$ loss",
+      "$4\\%$ profit",
+      "No profit, no loss",
+      "$2\\%$ loss"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the separate Cost Prices $\\text{CP}_1 = \\frac{2400}{1.20}$ and $\\text{CP}_2 = \\frac{2400}{0.80}$, then compare total SP with total CP.",
+    "explanation": "$\\text{CP}_1 = \\frac{2400}{1.20} = ₹2{,}000$ and $\\text{CP}_2 = \\frac{2400}{0.80} = ₹3{,}000$, so total $\\text{CP} = ₹5{,}000$. Total $\\text{SP} = 2{,}400 + 2{,}400 = ₹4{,}800$. Net loss $= ₹200$, so loss percentage $= \\frac{200}{5{,}000} \\times 100\\% = 4\\%$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-rmp-b601-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A and B start a business by investing $₹40{,}000$ and $₹60{,}000$ respectively. After $6$ months, A withdraws $₹10{,}000$ while B invests an additional $₹20{,}000$. At the end of $1$ year ($12$ months), if the total profit is $₹54{,}000$, what is B's share of the profit?",
+    "options": [
+      "$₹36{,}000$",
+      "$₹18{,}000$",
+      "$₹32{,}400$",
+      "$₹40{,}500$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute each partner's effective capital-time product over the first $6$ months and the next $6$ months to find the profit-sharing ratio.",
+    "explanation": "A's capital-time product $= (40{,}000 \\times 6) + (30{,}000 \\times 6) = 4{,}20{,}000$. B's capital-time product $= (60{,}000 \\times 6) + (80{,}000 \\times 6) = 8{,}40{,}000$. Thus $A : B = 4{,}20{,}000 : 8{,}40{,}000 = 1 : 2$. B's share $= \\frac{2}{3} \\times ₹54{,}000 = ₹36{,}000$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-sci-b601-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "The difference between Compound Interest (compounded annually) and Simple Interest on a certain principal $P$ at $10\\%$ per annum for $2$ years is $₹45$. Find the principal $P$ and the Compound Interest earned in $2$ years.",
+    "options": [
+      "$P = ₹4{,}500$; $\\text{CI} = ₹945$",
+      "$P = ₹4{,}500$; $\\text{CI} = ₹900$",
+      "$P = ₹5{,}000$; $\\text{CI} = ₹1{,}050$",
+      "$P = ₹4{,}000$; $\\text{CI} = ₹840$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the 2-year difference identity $\\text{CI} - \\text{SI} = P\\left(\\frac{R}{100}\\right)^2$.",
+    "explanation": "For $2$ years, $\\text{CI} - \\text{SI} = P\\left(\\frac{R}{100}\\right)^2 \\implies 45 = P(0.1)^2 = 0.01P \\implies P = ₹4{,}500$. Then $\\text{SI} = \\frac{4500 \\times 10 \\times 2}{100} = ₹900$, so $\\text{CI} = 900 + 45 = ₹945$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  }
+]

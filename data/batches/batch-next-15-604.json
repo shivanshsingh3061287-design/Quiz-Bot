@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pol-pisi-b604-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "In India's first Lok Sabha general election (1951–52), out of $489$ elective seats, the Indian National Congress won $364$ seats. Approximately what percentage of the $489$ seats did the Congress win, and how many seats were won by all other political parties and independent candidates combined?",
+    "options": [
+      "$74.4\\%$ of seats; $125$ seats won by others",
+      "$64.4\\%$ of seats; $125$ seats won by others",
+      "$74.4\\%$ of seats; $135$ seats won by others",
+      "$80.2\\%$ of seats; $97$ seats won by others"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{364}{489} \\times 100\\%$ and subtract $364$ from $489$.",
+    "explanation": "Seats won by all other parties and independents $= 489 - 364 = 125$ seats. The Congress seat share was $\\frac{364}{489} \\times 100\\% \\approx 74.4\\%$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b604-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements regarding consecutive positive integers:\n\n**Statement-I:** The product of any four consecutive positive integers plus $1$ is always a perfect square.\n**Statement-II:** Writing four consecutive positive integers as $n, (n+1), (n+2), (n+3)$, their product plus $1$ equals $(n^2 + 3n)(n^2 + 3n + 2) + 1 = (n^2 + 3n + 1)^2$.\n\nWhich one of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair the outer terms $n(n+3) = n^2 + 3n$ and the inner terms $(n+1)(n+2) = n^2 + 3n + 2$, let $u = n^2 + 3n$, and simplify $u(u + 2) + 1$.",
+    "explanation": "Grouping $n(n+3) = u$ and $(n+1)(n+2) = u + 2$ gives $n(n+1)(n+2)(n+3) + 1 = u(u + 2) + 1 = u^2 + 2u + 1 = (u + 1)^2 = (n^2 + 3n + 1)^2$, which is always the square of an integer. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-eng-rci-b604-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding reading comprehension skills:\n\n**Statement-I:** A valid *inference* in reading comprehension is an unstated conclusion logically supported by textual evidence, rather than a directly quoted fact or an unsupported personal guess.\n**Statement-II:** Drawing a sound inference requires combining explicit clues from the passage with logical reasoning while avoiding assumptions that contradict or exceed the passage's scope.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish explicit detail retrieval, valid textual inference, and out-of-scope extrapolation.",
+    "explanation": "An inference goes beyond verbatim repetition to uncover what the text implies (Statement-I), and it remains valid only when grounded in textual evidence and sound logic without unwarranted extrapolation (Statement-II). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b604-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Logical Fallacy) with List-II (Defining Reasoning Error) and select the correct code:\n\n**List-I**\nA. *Ad hominem*\nB. *Post hoc ergo propter hoc* (False cause)\nC. *Straw man*\nD. Circular reasoning (*Petitio principii*)\n\n**List-II**\n1. Assuming event A caused event B merely because A preceded B in time\n2. Attacking the speaker's personal character instead of addressing their argument\n3. Assuming the very conclusion to be proved within the premise itself\n4. Distorting an opponent's position into an extreme caricature to refute it easily",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Translate the Latin phrases: *ad hominem* ('to the person') and *post hoc* ('after this, therefore because of this').",
+    "explanation": "*Ad hominem* attacks the person rather than the argument (A-2). *Post hoc ergo propter hoc* infers causation solely from temporal sequence (B-1). A *straw man* misrepresents an opponent's stance into an exaggerated target (C-4). Circular reasoning presupposes its own conclusion as a premise (D-3).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-eng-var-b604-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Verbal Ability & Rearrangement",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding paragraph-rearrangement (para-jumble) strategy:\n\n**Statement-I:** Sentences beginning with standalone demonstrative pronouns such as *\"This\"*, *\"These\"*, or *\"Such\"* rarely function as the opening sentence of a well-formed paragraph.\n**Statement-II:** Demonstrative pronouns and transitional connectors like *\"However\"* or *\"Consequently\"* grammatically require an antecedent noun or idea introduced in an earlier sentence.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Think about why a reader cannot interpret 'These measures' without first knowing which measures were mentioned.",
+    "explanation": "Standalone demonstratives (*This, These, Such*) and discourse markers (*However, Consequently*) depend on prior context for their referent (Statement-II), which is why sentences starting with them almost never open a standalone paragraph (Statement-I). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-10-math-prob-b604-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Probability",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Two fair six-sided dice are thrown simultaneously. Calculate the probability that: (i) the sum of the two numbers appearing on top is $8$, and (ii) the product of the two numbers is a prime number.",
+    "options": [
+      "(i) $\\frac{5}{36}$; (ii) $\\frac{1}{6}$",
+      "(i) $\\frac{1}{6}$; (ii) $\\frac{5}{36}$",
+      "(i) $\\frac{5}{36}$; (ii) $\\frac{1}{9}$",
+      "(i) $\\frac{1}{9}$; (ii) $\\frac{1}{6}$"
+    ],
+    "correctIndex": 0,
+    "hint": "List all ordered pairs $(a, b)$ out of $36$ with $a + b = 8$, and remember a product $ab$ is prime only when one factor is $1$ and the other is prime ($2, 3,$ or $5$).",
+    "explanation": "Total outcomes $= 6 \\times 6 = 36$. For sum $= 8$, favourable pairs are $(2,6), (3,5), (4,4), (5,3), (6,2)$ ($5$ outcomes), giving probability $\\frac{5}{36}$. For product $ab$ to be prime, one die must show $1$ and the other a prime ($2, 3,$ or $5$): $(1,2), (1,3), (1,5), (2,1), (3,1), (5,1)$ ($6$ outcomes), giving probability $\\frac{6}{36} = \\frac{1}{6}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-qe-b604-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Quadratic Equations",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Case-Based Quadratic Equations: A rectangular park is to be designed whose breadth is $3\\text{ m}$ less than its length. Its area is to be $4\\text{ m}^2$ more than the area of an adjacent triangular garden whose base equals the breadth of the rectangular park and whose altitude is $12\\text{ m}$. Find the length and breadth of the rectangular park.",
+    "options": [
+      "Length $= 7\\text{ m}$, Breadth $= 4\\text{ m}$",
+      "Length $= 8\\text{ m}$, Breadth $= 5\\text{ m}$",
+      "Length $= 6\\text{ m}$, Breadth $= 3\\text{ m}$",
+      "Length $= 9\\text{ m}$, Breadth $= 6\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Let breadth $= x\\text{ m}$ and length $= (x + 3)\\text{ m}$, then set $x(x + 3) = \\frac{1}{2}(x)(12) + 4$.",
+    "explanation": "Let the breadth be $x\\text{ m}$, so length $= (x + 3)\\text{ m}$. Area of the rectangle $= x(x + 3)$, and area of the triangle $= \\frac{1}{2}(x)(12) = 6x$. From the given condition, $x^2 + 3x = 6x + 4 \\implies x^2 - 3x - 4 = 0 \\implies (x - 4)(x + 1) = 0$. Since $x > 0$, breadth $= 4\\text{ m}$ and length $= 7\\text{ m}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-rn-b604-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Real Numbers",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Three bells toll at regular intervals of $12$, $15$, and $18$ minutes respectively. If they all toll together at $8:00\\text{ AM}$, after how many hours will they next toll together, and how many times will the $12$-minute bell have tolled during this interval (excluding the initial $8:00\\text{ AM}$ toll)?",
+    "options": [
+      "After $3\\text{ hours}$ ($11:00\\text{ AM}$); $15$ times",
+      "After $3\\text{ hours}$ ($11:00\\text{ AM}$); $12$ times",
+      "After $2.5\\text{ hours}$ ($10:30\\text{ AM}$); $15$ times",
+      "After $6\\text{ hours}$ ($2:00\\text{ PM}$); $30$ times"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $\\text{LCM}(12, 15, 18)$ in minutes, convert to hours, and divide the LCM by $12$.",
+    "explanation": "Using prime factorisation: $12 = 2^2 \\times 3$, $15 = 3 \\times 5$, $18 = 2 \\times 3^2$, so $\\text{LCM}(12, 15, 18) = 2^2 \\times 3^2 \\times 5 = 180\\text{ minutes} = 3\\text{ hours}$ (next tolling together at $11:00\\text{ AM}$). In $180\\text{ minutes}$, the $12$-minute bell tolls $\\frac{180}{12} = 15$ times.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-sat-b604-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Some Applications of Trigonometry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Heights & Distances: From the top of a $60\\text{ m}$ high lighthouse, the angles of depression of two ships on the same side of the lighthouse are observed to be $30^\\circ$ and $45^\\circ$, with one ship directly behind the other. Find the distance between the two ships (in $\\text{m}$).",
+    "options": [
+      "$60(\\sqrt{3} - 1)\\text{ m}$",
+      "$60(\\sqrt{3} + 1)\\text{ m}$",
+      "$60\\sqrt{3}\\text{ m}$",
+      "$30(\\sqrt{3} - 1)\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the horizontal distances of the nearer ship ($\\frac{60}{\\tan 45^\\circ}$) and farther ship ($\\frac{60}{\\tan 30^\\circ}$) from the base, then subtract.",
+    "explanation": "Let the horizontal distances from the base of the lighthouse to the nearer and farther ships be $d_1$ and $d_2$. Then $d_1 = \\frac{60}{\\tan 45^\\circ} = 60\\text{ m}$ and $d_2 = \\frac{60}{\\tan 30^\\circ} = 60\\sqrt{3}\\text{ m}$. Hence the distance between the two ships is $d_2 - d_1 = 60(\\sqrt{3} - 1)\\text{ m}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-stat-b604-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** For a moderately skewed frequency distribution with $\\text{Mean} = 24$ and $\\text{Median} = 26$, the $\\text{Mode}$ estimated by the empirical relation is $30$.\n**Reason (R):** The empirical relationship between the three measures of central tendency is $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$, which yields $3(26) - 2(24) = 30$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Verify $3\\,\\text{Median} - 2\\,\\text{Mean}$ with $\\text{Median} = 26$ and $\\text{Mean} = 24$.",
+    "explanation": "Using the empirical formula $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean} = 3(26) - 2(24) = 78 - 48 = 30$. Both (A) and (R) are true, and (R) directly explains (A).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-sav-b604-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Surface Areas and Volumes",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A solid wooden toy is in the form of a hemisphere surmounted by a right circular cone of the same base radius $r = 3\\text{ cm}$. If the height of the cone is $h = 4\\text{ cm}$, calculate the slant height ($l$) of the cone and the total surface area of the toy (in $\\text{cm}^2$, in terms of $\\pi$).",
+    "options": [
+      "$l = 5\\text{ cm}$; Total surface area $= 33\\pi\\text{ cm}^2$",
+      "$l = 5\\text{ cm}$; Total surface area $= 42\\pi\\text{ cm}^2$",
+      "$l = 7\\text{ cm}$; Total surface area $= 39\\pi\\text{ cm}^2$",
+      "$l = 5\\text{ cm}$; Total surface area $= 24\\pi\\text{ cm}^2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $l = \\sqrt{r^2 + h^2}$, then add the curved surface areas $\\pi r l + 2\\pi r^2$.",
+    "explanation": "Slant height of the cone is $l = \\sqrt{3^2 + 4^2} = 5\\text{ cm}$. The total exposed surface area of the toy equals the CSA of the cone plus the CSA of the hemisphere: $\\pi r l + 2\\pi r^2 = \\pi(3)(5) + 2\\pi(3)^2 = 15\\pi + 18\\pi = 33\\pi\\text{ cm}^2$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-math-tri-b604-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Mathematics (Standard)",
+    "chapter": "Triangles",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Triangle Similarity: In $\\triangle ABC$, a line segment $DE$ is drawn parallel to $BC$, intersecting $AB$ at $D$ and $AC$ at $E$. If $AD = 3\\text{ cm}$, $DB = 6\\text{ cm}$, and $AE = 4\\text{ cm}$, calculate the length of $EC$ and the ratio $DE : BC$.",
+    "options": [
+      "$EC = 8\\text{ cm}$ and $DE : BC = 1 : 3$",
+      "$EC = 8\\text{ cm}$ and $DE : BC = 1 : 2$",
+      "$EC = 6\\text{ cm}$ and $DE : BC = 1 : 3$",
+      "$EC = 12\\text{ cm}$ and $DE : BC = 1 : 4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Basic Proportionality Theorem $\\frac{AD}{DB} = \\frac{AE}{EC}$ for $EC$, and $\\triangle ADE \\sim \\triangle ABC$ for $\\frac{DE}{BC} = \\frac{AD}{AB}$.",
+    "explanation": "By the Basic Proportionality Theorem (Thales' theorem), $\\frac{AD}{DB} = \\frac{AE}{EC} \\implies \\frac{3}{6} = \\frac{4}{EC} \\implies EC = 8\\text{ cm}$. Since $DE \\parallel BC$, $\\triangle ADE \\sim \\triangle ABC$, so $\\frac{DE}{BC} = \\frac{AD}{AB} = \\frac{3}{3 + 6} = \\frac{3}{9} = \\frac{1}{3}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sci-cre-b604-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Chemical Reactions & Equations",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Calcium carbonate decomposes upon strong heating according to $\\text{CaCO}_3(s) \\xrightarrow{\\Delta} \\text{CaO}(s) + \\text{CO}_2(g)$. If $50\\text{ g}$ of pure $\\text{CaCO}_3$ (molar mass $= 100\\text{ g mol}^{-1}$) is completely decomposed, calculate the masses of quicklime ($\\text{CaO}$, molar mass $= 56\\text{ g mol}^{-1}$) and carbon dioxide ($\\text{CO}_2$, molar mass $= 44\\text{ g mol}^{-1}$) produced.",
+    "options": [
+      "$28\\text{ g}$ of $\\text{CaO}$ and $22\\text{ g}$ of $\\text{CO}_2$",
+      "$56\\text{ g}$ of $\\text{CaO}$ and $44\\text{ g}$ of $\\text{CO}_2$",
+      "$28\\text{ g}$ of $\\text{CaO}$ and $44\\text{ g}$ of $\\text{CO}_2$",
+      "$14\\text{ g}$ of $\\text{CaO}$ and $36\\text{ g}$ of $\\text{CO}_2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate moles of $\\text{CaCO}_3 = \\frac{50}{100} = 0.5\\text{ mol}$ and verify that the product masses sum to $50\\text{ g}$.",
+    "explanation": "Moles of $\\text{CaCO}_3 = \\frac{50}{100} = 0.5\\text{ mol}$. By $1:1:1$ stoichiometry, $0.5\\text{ mol}$ of $\\text{CaO}$ ($0.5 \\times 56 = 28\\text{ g}$) and $0.5\\text{ mol}$ of $\\text{CO}_2$ ($0.5 \\times 44 = 22\\text{ g}$) are produced, conserving total mass ($28 + 22 = 50\\text{ g}$).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sci-lrr-b604-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Science",
+    "chapter": "Light — Reflection & Refraction",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "An object $4\\text{ cm}$ tall is placed $30\\text{ cm}$ in front of a concave mirror of focal length $20\\text{ cm}$. Using the New Cartesian Sign Convention ($u = -30\\text{ cm}$, $f = -20\\text{ cm}$), calculate the image position ($v$) and the height and nature of the image.",
+    "options": [
+      "$v = -60\\text{ cm}$; real, inverted, and $8\\text{ cm}$ tall",
+      "$v = -60\\text{ cm}$; virtual, erect, and $8\\text{ cm}$ tall",
+      "$v = -12\\text{ cm}$; real, inverted, and $1.6\\text{ cm}$ tall",
+      "$v = +60\\text{ cm}$; virtual, erect, and $8\\text{ cm}$ tall"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the mirror formula $\\frac{1}{v} + \\frac{1}{u} = \\frac{1}{f}$ and magnification $m = -\\frac{v}{u} = \\frac{h'}{h}$.",
+    "explanation": "From $\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = \\frac{1}{-20} - \\frac{1}{-30} = -\\frac{1}{20} + \\frac{1}{30} = -\\frac{1}{60}$, we get $v = -60\\text{ cm}$ (in front of the mirror). Magnification $m = -\\frac{v}{u} = -\\frac{-60}{-30} = -2$, so $h' = m \\cdot h = -2 \\times 4 = -8\\text{ cm}$ (real, inverted, and $8\\text{ cm}$ tall).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-ds-b604-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Development & Sectors",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Economic Term / Sector) with List-II (Key Characteristic) and select the correct code:\n\n**List-I**\nA. Primary Sector\nB. Tertiary Sector\nC. Human Development Index (HDI)\nD. Organised Sector\n\n**List-II**\n1. Composite indicator combining per capita income, life expectancy, and education\n2. Direct production using natural resources (agriculture, fishing, mining)\n3. Registered enterprises offering job security, fixed hours, and statutory benefits\n4. Service-providing activities such as transport, banking, and communication",
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-3, D-1",
+      "A-1, B-4, C-2, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three sectors of the Indian economy (NCERT Economics Ch. 2) and UNDP's HDI (Ch. 1).",
+    "explanation": "The Primary Sector involves direct extraction/cultivation of natural resources (A-2). The Tertiary Sector provides services supporting production (B-4). HDI combines income, health (life expectancy), and education (C-1). The Organised Sector consists of registered workplaces with formal employment terms and benefits (D-3).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  }
+]

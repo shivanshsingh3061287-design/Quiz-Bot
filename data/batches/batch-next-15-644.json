@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pe-ic-b644-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Under Article 171 of the Constitution of India, the total strength of a State Legislative Council (Vidhan Parishad) cannot exceed one-third of the total strength of the State Legislative Assembly (Vidhan Sabha) and must be at least $40$, with $\\frac{1}{6}$ of the Council's members nominated by the Governor. If a State's Legislative Assembly has $216$ seats, what is the maximum permissible strength of its Legislative Council, and how many members are nominated by the Governor at that maximum strength?",
+    "options": [
+      "Maximum strength $= 72$; Governor-nominated $= 12$",
+      "Maximum strength $= 108$; Governor-nominated $= 18$",
+      "Maximum strength $= 72$; Governor-nominated $= 24$",
+      "Maximum strength $= 54$; Governor-nominated $= 9$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{1}{3}$ of $216$ for the Council's upper limit, then take $\\frac{1}{6}$ of that number.",
+    "explanation": "One-third of $216$ is $\\frac{216}{3} = 72$ (which satisfies the minimum threshold of $40$). At a strength of $72$, the Governor nominates $\\frac{1}{6} \\times 72 = 12$ members under Article 171(3)(e).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b644-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a row of $40$ students facing North, Meera is $14\\text{th}$ from the left end and Rohan is $18\\text{th}$ from the right end. Consider the following two statements:\n\n**Statement-I:** There are $8$ students sitting strictly between Meera and Rohan.\n**Statement-II:** If Meera and Rohan interchange their positions, Meera's new rank from the left end becomes $23\\text{rd}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Convert Rohan's right-end rank ($18\\text{th}$) to his left-end rank using $40 - 18 + 1$.",
+    "explanation": "Since $14 + 18 = 32 < 40$, there is no overlap and $40 - 32 = 8$ students sit strictly between them (Statement-I is correct). Rohan's position from the left end is $40 - 18 + 1 = 23\\text{rd}$, so after interchanging seats Meera becomes $23\\text{rd}$ from the left (Statement-II is correct). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-ied-b644-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding India's industrial and trade policy during the planning era (1950–1990):\n\n**Statement-I:** Following the Karve Committee (1955) recommendations, small-scale industries were actively promoted for rural employment, and several products were reserved exclusively for small-scale units.\n**Statement-II:** Under the import-substitution strategy of 1950–1990, India eliminated all import tariffs and quantitative restrictions on consumer goods so domestic manufacturers would face unrestricted foreign competition.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall how import substitution protected domestic industries using high tariffs and import quotas.",
+    "explanation": "The Karve Committee (1955) supported small-scale industries for rural development and product reservation (Statement-I is correct). During 1950–1990, import substitution relied on high tariffs and strict quantitative restrictions (quotas/licences) to shield domestic producers from foreign imports, not the elimination of barriers (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-amac-b644-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding medieval Indian temple architecture:\n\n**Statement-I:** The Brihadisvara Temple at Thanjavur, commissioned by Rajaraja Chola I in the early 11th century CE, is an iconic monument of Dravida architecture featuring a towering stepped pyramidal *vimana*.\n**Statement-II:** The Kandariya Mahadeva Temple at Khajuraho, built under the Chandela rulers, exemplifies the Nagara style with clusters of miniature spires (*urushringas*) rising around the main *shikhara*.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify the dynasty, style, and architectural features of both temples.",
+    "explanation": "Both statements are accurate: Brihadisvara at Thanjavur (Rajaraja Chola I) is a masterpiece of Chola Dravida architecture (Statement-I), and Kandariya Mahadeva at Khajuraho (Chandelas) is a celebrated Nagara temple with *urushringas* (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-imic-b644-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding short-run production functions:\n\n**Statement-I:** Whenever the Marginal Product ($MP$) of a variable factor exceeds its Average Product ($AP$), the Average Product curve rises, and $MP$ intersects $AP$ at the maximum point of $AP$.\n**Statement-II:** According to the Law of Variable Proportions, the Marginal Product ($MP$) curve remains upward-sloping across all three stages of production.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the shape of the $MP$ curve across Stages I, II, and III of the Law of Variable Proportions.",
+    "explanation": "When $MP > AP$, the marginal unit pulls the average up, so $AP$ rises and peaks where $MP = AP$ (Statement-I is correct). Under the Law of Variable Proportions, $MP$ rises initially, reaches a maximum, then falls in Stage II, and becomes negative in Stage III (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-12-phys-at-b644-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Atoms",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a hydrogen atom (ground-state energy $E_1 = -13.6\\text{ eV}$), an electron jumps from the $n = 3$ orbit to the $n = 2$ orbit. Calculate the energy of the emitted photon (in $\\text{eV}$) and the ratio of the Bohr radius of $n = 3$ to that of $n = 2$ ($r_3 / r_2$).",
+    "options": [
+      "Photon energy $= 1.89\\text{ eV}$, $r_3 / r_2 = 2.25$",
+      "Photon energy $= 1.89\\text{ eV}$, $r_3 / r_2 = 1.50$",
+      "Photon energy $= 10.2\\text{ eV}$, $r_3 / r_2 = 2.25$",
+      "Photon energy $= 3.40\\text{ eV}$, $r_3 / r_2 = 1.50$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $E_n = -\\frac{13.6}{n^2}\\text{ eV}$ and $r_n \\propto n^2$.",
+    "explanation": "Here $E_3 = -\\frac{13.6}{9} \\approx -1.51\\text{ eV}$ and $E_2 = -\\frac{13.6}{4} = -3.40\\text{ eV}$, so the emitted photon energy is $\\Delta E = E_3 - E_2 = 1.89\\text{ eV}$. Since Bohr orbit radius scales as $r_n \\propto n^2$, the ratio is $\\frac{r_3}{r_2} = \\frac{3^2}{2^2} = \\frac{9}{4} = 2.25$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phys-ce-b644-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Current Electricity",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Kirchhoff's circuit laws:\n\n**Statement-I:** Kirchhoff's Junction Rule states that the algebraic sum of currents meeting at any junction is zero, which is a direct consequence of the conservation of electric charge.\n**Statement-II:** Kirchhoff's Loop Rule states that the algebraic sum of potential changes around any closed loop is zero, which follows from the conservation of energy.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Identify the underlying conservation law for each of Kirchhoff's two rules.",
+    "explanation": "Both statements are fundamental principles of circuit analysis: the Junction Rule expresses conservation of charge (Statement-I), and the Loop Rule expresses conservation of energy in conservative electrostatic fields (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phys-dnrm-b644-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Dual Nature of Radiation and Matter",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Monochromatic radiation of photon energy $4.5\\text{ eV}$ strikes a photosensitive metal surface having a work function of $\\phi_0 = 2.3\\text{ eV}$. What are the maximum kinetic energy ($K_{\\max}$) of the emitted photoelectrons and the stopping potential ($V_0$)?",
+    "options": [
+      "$K_{\\max} = 2.2\\text{ eV}$, $V_0 = 2.2\\text{ V}$",
+      "$K_{\\max} = 6.8\\text{ eV}$, $V_0 = 6.8\\text{ V}$",
+      "$K_{\\max} = 2.2\\text{ eV}$, $V_0 = 4.5\\text{ V}$",
+      "$K_{\\max} = 1.1\\text{ eV}$, $V_0 = 1.1\\text{ V}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply Einstein's photoelectric equation $K_{\\max} = h\\nu - \\phi_0$ and $eV_0 = K_{\\max}$.",
+    "explanation": "By Einstein's photoelectric equation, $K_{\\max} = h\\nu - \\phi_0 = 4.5\\text{ eV} - 2.3\\text{ eV} = 2.2\\text{ eV}$. Since $eV_0 = K_{\\max}$, the stopping potential is $V_0 = 2.2\\text{ V}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phys-ecf-b644-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electric Charges & Fields",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Two point charges $+4\\text{ }\\mu\\text{C}$ and $+16\\text{ }\\mu\\text{C}$ are placed $30\\text{ cm}$ apart in air. At what distance from the $+4\\text{ }\\mu\\text{C}$ charge on the line joining them is the net electric field equal to zero?",
+    "options": [
+      "$10\\text{ cm}$ (between the two charges)",
+      "$20\\text{ cm}$ (between the two charges)",
+      "$15\\text{ cm}$ (between the two charges)",
+      "$10\\text{ cm}$ (outside the segment, on the side of $+4\\text{ }\\mu\\text{C}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "For like charges, the null point lies between them; equate the magnitudes of the two electric fields at distance $x$ from $+4\\text{ }\\mu\\text{C}$.",
+    "explanation": "Because both charges are positive, their electric fields oppose each other between the charges. Setting $\\frac{k(4)}{x^2} = \\frac{k(16)}{(30 - x)^2}$ and taking positive square roots gives $\\frac{2}{x} = \\frac{4}{30 - x} \\implies 4x = 60 - 2x \\implies 6x = 60 \\implies x = 10\\text{ cm}$ from $+4\\text{ }\\mu\\text{C}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phys-emi-b644-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Induction",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Electromagnetic Induction Concept) with List-II (Formula) and select the correct option:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Faraday's law of induced EMF | 1. $Blv$ |\n| B. Motional EMF across a rod moving $\\perp$ to $B$ | 2. $\\frac{1}{2}LI^2$ |\n| C. Self-inductance of a long air-core solenoid | 3. $\\varepsilon = -\\frac{d\\Phi_B}{dt}$ |\n| D. Magnetic energy stored in an inductor | 4. $\\mu_0 n^2 A l$ |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-2, C-3, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the negative sign of Lenz's law in Faraday's law and $L = \\mu_0 n^2 A l$ for a solenoid.",
+    "explanation": "Faraday's law is $\\varepsilon = -\\frac{d\\Phi_B}{dt}$ (A-3). Motional EMF across a conductor moving perpendicular to $B$ is $Blv$ (B-1). Self-inductance of a long solenoid is $\\mu_0 n^2 A l$ (C-4). Magnetic energy stored in an inductor is $\\frac{1}{2}LI^2$ (D-2).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phys-emw-b644-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electromagnetic Waves",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Electromagnetic Spectrum Region) with List-II (Primary Application) and choose the correct code:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Radio waves | 1. Remote controls and thermal imaging |\n| B. Microwaves | 2. AM/FM broadcasting and cellular communication |\n| C. Infrared waves | 3. Medical radiography and crystal structure study |\n| D. X-rays | 4. Radar navigation and microwave ovens |",
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-3, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair microwaves with radar and infrared waves with remote controls/thermal imaging.",
+    "explanation": "Radio waves are used in broadcasting and cellular links (A-2); microwaves in radar and microwave ovens (B-4); infrared waves in remote controls and thermal imaging (C-1); and X-rays in medical radiography and crystallography (D-3).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phys-epc-b644-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Electrostatic Potential and Capacitance",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Electrostatic Quantity) with List-II (Standard Expression) and select the correct option:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Axial potential of a short electric dipole ($r \\gg a$) | 1. $\\frac{K\\varepsilon_0 A}{d}$ |\n| B. Capacitance of a parallel-plate capacitor with dielectric $K$ | 2. $\\frac{C}{2}$ |\n| C. Electrostatic energy density in vacuum | 3. $\\frac{1}{4\\pi\\varepsilon_0}\\frac{p}{r^2}$ |\n| D. Equivalent capacitance of two identical capacitors $C$ in series | 4. $\\frac{1}{2}\\varepsilon_0 E^2$ |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4",
+      "A-4, B-2, C-3, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $V_{\\text{axial}} = \\frac{p}{4\\pi\\varepsilon_0 r^2}$ and $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C} + \\frac{1}{C}$.",
+    "explanation": "Axial dipole potential for $r \\gg a$ is $\\frac{1}{4\\pi\\varepsilon_0}\\frac{p}{r^2}$ (A-3). Dielectric-filled parallel-plate capacitance is $\\frac{K\\varepsilon_0 A}{d}$ (B-1). Vacuum electrostatic energy density is $\\frac{1}{2}\\varepsilon_0 E^2$ (C-4). Two equal capacitors $C$ in series give $\\frac{C}{2}$ (D-2).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phys-mm-b644-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Magnetism and Matter",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Magnetic Material) with List-II (Susceptibility $\\chi$ and Behaviour) and select the correct code:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Diamagnetic (e.g., Bismuth) | 1. Very large positive $\\chi$; exhibits domains and hysteresis |\n| B. Paramagnetic (e.g., Aluminium) | 2. Small negative $\\chi$; weakly repelled by a magnetic field |\n| C. Ferromagnetic (e.g., Iron) | 3. Perfect diamagnetism with $\\chi = -1$ and $\\mu_r = 0$ |\n| D. Superconductor (Meissner effect) | 4. Small positive $\\chi$; obeys Curie's law ($\\chi \\propto 1/T$) |",
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-3, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the signs and magnitudes of $\\chi$ for diamagnetic, paramagnetic, ferromagnetic, and superconducting materials.",
+    "explanation": "Diamagnetic substances have small negative $\\chi$ (A-2); paramagnetic substances have small positive $\\chi$ following Curie's law (B-4); ferromagnetic materials have very large positive $\\chi$ with domains and hysteresis (C-1); and superconductors expel magnetic flux completely with $\\chi = -1$ (D-3).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phys-mcm-b644-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Moving Charges and Magnetism",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A proton ($q = 1.6 \\times 10^{-19}\\text{ C}$) enters a uniform magnetic field $B = 0.5\\text{ T}$ perpendicular to its velocity $v = 2.0 \\times 10^6\\text{ m s}^{-1}$. What is the magnitude of the magnetic force acting on the proton, and what is the change in its kinetic energy ($\\Delta K$) after completing half a circular orbit?",
+    "options": [
+      "$F = 1.6 \\times 10^{-13}\\text{ N}$, $\\Delta K = 0\\text{ J}$",
+      "$F = 3.2 \\times 10^{-13}\\text{ N}$, $\\Delta K = 0\\text{ J}$",
+      "$F = 1.6 \\times 10^{-13}\\text{ N}$, $\\Delta K = 3.2 \\times 10^{-13}\\text{ J}$",
+      "$F = 0.8 \\times 10^{-13}\\text{ N}$, $\\Delta K = 0\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $F = qvB\\sin 90^\\circ$ and note that magnetic force is always perpendicular to velocity.",
+    "explanation": "The magnetic Lorentz force is $F = qvB\\sin 90^\\circ = (1.6 \\times 10^{-19})(2.0 \\times 10^6)(0.5) = 1.6 \\times 10^{-13}\\text{ N}$. Because $\\vec{F} = q(\\vec{v} \\times \\vec{B})$ is always perpendicular to $\\vec{v}$, the magnetic force performs zero work and the proton's kinetic energy remains unchanged ($\\Delta K = 0\\text{ J}$).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-phys-nuc-b644-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Physics",
+    "chapter": "Nuclei",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding atomic nuclei:\n\n**Statement-I:** Nuclear density is practically independent of mass number $A$ because the nuclear radius scales as $R = R_0 A^{1/3}$, making nuclear volume directly proportional to $A$.\n**Statement-II:** The nuclear force is a short-range, charge-independent, strongly attractive interaction (at nucleon separations around $1\\text{–}2\\text{ fm}$) that binds protons and neutrons together.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Check $\\rho = \\frac{M}{V} \\propto \\frac{A}{(R_0 A^{1/3})^3}$ and the key properties of the strong nuclear force.",
+    "explanation": "Since $R = R_0 A^{1/3}$, nuclear volume $V = \\frac{4}{3}\\pi R_0^3 A$ is proportional to $A$, so nuclear density is independent of $A$ (Statement-I is correct). Statement-II accurately describes the nuclear force, though it does not derive the $A$-independence of nuclear density in Statement-I.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

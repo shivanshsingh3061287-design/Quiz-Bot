@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-gen-nadi-b622-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding consecutive odd integers:\n\n**Statement-I:** If the average of five consecutive odd integers is $27$, then the largest of these five integers is $31$.\n**Statement-II:** Because consecutive odd integers form an arithmetic progression with common difference $2$, their average equals the middle ($3^{\\text{rd}}$) term, making the five integers $23, 25, 27, 29, 31$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "For an odd number of consecutive terms in an arithmetic progression, the mean equals the middle term.",
+    "explanation": "Five consecutive odd integers can be written as $n-4, n-2, n, n+2, n+4$, whose average is $n = 27$. Therefore, the largest integer is $27 + 4 = 31$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b622-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a work-and-time problem:\n\n**Statement-I:** If A can complete a piece of work in $12$ days and B can complete the same work in $18$ days, then working together they finish the work in $7.2$ days.\n**Statement-II:** Their combined one-day work is $\\frac{1}{12} + \\frac{1}{18} = \\frac{5}{36}$, so the total time taken together is $\\frac{36}{5} = 7.2$ days.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Add the daily work rates $\\frac{1}{12}$ and $\\frac{1}{18}$ and take the reciprocal.",
+    "explanation": "A's daily rate is $\\frac{1}{12}$ and B's daily rate is $\\frac{1}{18}$. Together they complete $\\frac{3 + 2}{36} = \\frac{5}{36}$ of the work per day, requiring $\\frac{36}{5} = 7.2$ days. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-qr-b622-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the area of a square:\n\n**Statement-I:** If each side of a square is increased by $20\\%$, its area increases by $44\\%$.\n**Statement-II:** Scaling each side by a factor of $1.2$ scales the area by $(1.2)^2 = 1.44$, which corresponds to a $44\\%$ increase.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $A' = (1.2s)^2 = 1.44s^2$.",
+    "explanation": "If original side is $s$ and area is $s^2$, increasing the side by $20\\%$ gives $1.2s$ and new area $(1.2s)^2 = 1.44s^2$, an increase of $44\\%$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b622-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding calendar days:\n\n**Statement-I:** If $1^{\\text{st}}$ January of a non-leap year falls on a Monday, then $31^{\\text{st}}$ December of that same year also falls on a Monday.\n**Statement-II:** A non-leap year has $365$ days ($52$ weeks $+ 1$ day), so moving from $1^{\\text{st}}$ January to $31^{\\text{st}}$ December advances by $364$ days ($52$ exact weeks, $0$ odd days).\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Count the number of days elapsed from $1^{\\text{st}}$ January to $31^{\\text{st}}$ December in a $365$-day year.",
+    "explanation": "From $1^{\\text{st}}$ January to $31^{\\text{st}}$ December in a non-leap year is $365 - 1 = 364$ days. Since $364 = 52 \\times 7$ leaves remainder $0$, $31^{\\text{st}}$ December falls on the exact same day of the week (Monday). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-cwp-b622-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Case-Based:** Adopted in 1997 and entering into force in 2005, the Kyoto Protocol operationalized the UNFCCC by setting binding greenhouse gas emission reduction targets for industrialized countries based on the principle of 'Common but Differentiated Responsibilities'.\n\nWhy were developing countries such as India and China exempted from binding emission-reduction caps during the Kyoto Protocol's first commitment period?",
+    "options": [
+      "Because developing countries produced zero carbon emissions in 1997",
+      "Because their historical cumulative and per-capita emissions were far lower than those of industrialized nations, and their primary priority was poverty eradication and development",
+      "Because only European Union member states had signed the UNFCCC",
+      "Because the Kyoto Protocol regulated only ozone-depleting chlorofluorocarbons"
+    ],
+    "correctIndex": 1,
+    "hint": "Relate the principle of 'Common but Differentiated Responsibilities' to historical emissions and developmental needs.",
+    "explanation": "Under the principle of Common but Differentiated Responsibilities (CBDR), industrialized nations bore the primary responsibility for historical greenhouse gas accumulation, whereas developing countries like India and China had much lower per-capita emissions and urgent economic development needs.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "jee-main-phy-es-b622-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Electrostatics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Three capacitors are connected as specified in the table below:\n\n| Capacitor | Capacitance | Network Connection |\n| :--- | :--- | :--- |\n| $C_1$ | $4\\,\\mu\\text{F}$ | In series with $C_2$ |\n| $C_2$ | $12\\,\\mu\\text{F}$ | In series with $C_1$ |\n| $C_3$ | $3\\,\\mu\\text{F}$ | In parallel across the $(C_1\\text{–}C_2)$ branch |\n\nIf a $100\\text{ V}$ DC battery is connected across this network, what are the equivalent capacitance $C_{\\text{eq}}$ and the total electrostatic energy $U$ stored?",
+    "options": [
+      "$C_{\\text{eq}} = 19\\,\\mu\\text{F}$, $U = 95\\text{ mJ}$",
+      "$C_{\\text{eq}} = 6\\,\\mu\\text{F}$, $U = 30\\text{ mJ}$",
+      "$C_{\\text{eq}} = 3\\,\\mu\\text{F}$, $U = 15\\text{ mJ}$",
+      "$C_{\\text{eq}} = 6\\,\\mu\\text{F}$, $U = 60\\text{ mJ}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute the series equivalent of $C_1$ and $C_2$, add $C_3$ in parallel, and apply $U = \\frac{1}{2}C_{\\text{eq}}V^2$.",
+    "explanation": "For $C_1$ and $C_2$ in series, $C_{12} = \\frac{4 \\times 12}{4 + 12} = 3\\,\\mu\\text{F}$. In parallel with $C_3 = 3\\,\\mu\\text{F}$, $C_{\\text{eq}} = 3 + 3 = 6\\,\\mu\\text{F}$. The stored energy is $U = \\frac{1}{2}(6 \\times 10^{-6})(100)^2 = 3 \\times 10^{-2}\\text{ J} = 30\\text{ mJ}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-phy-emiac-b622-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "EMI & Alternating Currents",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding two magnetically coupled coils of self-inductances $L_1$ and $L_2$:\n\n**Statement-I:** The mutual inductance $M$ between the two coils satisfies $M = k\\sqrt{L_1 L_2}$ with $0 \\le k \\le 1$, so $M$ can never exceed $\\sqrt{L_1 L_2}$.\n**Statement-II:** The total magnetic energy stored in the coupled system, $U = \\frac{1}{2}L_1 I_1^2 + \\frac{1}{2}L_2 I_2^2 \\pm M I_1 I_2$, must remain non-negative for all real currents $I_1$ and $I_2$, which mathematically requires $M^2 \\le L_1 L_2$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Check the discriminant of the quadratic form $L_1 I_1^2 - 2M I_1 I_2 + L_2 I_2^2 \\ge 0$.",
+    "explanation": "Magnetic energy cannot be negative, so $\\frac{1}{2}L_1 I_1^2 + \\frac{1}{2}L_2 I_2^2 - M I_1 I_2 \\ge 0$ for all real $I_1, I_2$. Completing the square requires $M^2 \\le L_1 L_2$, i.e., $M = k\\sqrt{L_1 L_2}$ with $0 \\le k \\le 1$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-phy-kin-b622-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Kinematics (Section B Numerical)",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a projectile launched from level ground with speed $u$ at an angle $\\theta$ above the horizontal:\n\n**Statement-I:** If the horizontal range $R$ of the projectile equals $4$ times its maximum height $H$, then the launch angle is $\\theta = 45^\\circ$.\n**Statement-II:** Since $R = \\frac{u^2 \\sin 2\\theta}{g}$ and $H = \\frac{u^2 \\sin^2\\theta}{2g}$, the ratio $\\frac{R}{H} = \\frac{4}{\\tan\\theta}$; setting $\\frac{R}{H} = 4$ gives $\\tan\\theta = 1 \\implies \\theta = 45^\\circ$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Divide $R = \\frac{2u^2\\sin\\theta\\cos\\theta}{g}$ by $H = \\frac{u^2\\sin^2\\theta}{2g}$.",
+    "explanation": "Taking the ratio $\\frac{R}{H} = \\frac{(2u^2\\sin\\theta\\cos\\theta)/g}{(u^2\\sin^2\\theta)/(2g)} = 4\\cot\\theta = \\frac{4}{\\tan\\theta}$. When $R = 4H$, $\\tan\\theta = 1$, so $\\theta = 45^\\circ$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-phy-mem-b622-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Magnetic Effects & Magnetism",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A circular coil of $50$ turns and radius $R = 0.10\\text{ m}$ carries a steady current $I = 2.0\\text{ A}$. What is the ratio of the magnetic field at the centre of the coil to the magnetic field at an axial point located at distance $x = \\sqrt{3}\\,R$ from the centre?",
+    "options": [
+      "$2 : 1$",
+      "$4 : 1$",
+      "$8 : 1$",
+      "$16 : 1$"
+    ],
+    "correctIndex": 2,
+    "hint": "Use $B_{\\text{axis}} = \\frac{\\mu_0 N I R^2}{2(R^2 + x^2)^{3/2}}$ and $B_{\\text{centre}} = \\frac{\\mu_0 N I}{2R}$.",
+    "explanation": "The ratio is $\\frac{B_{\\text{centre}}}{B_{\\text{axis}}} = \\frac{(R^2 + x^2)^{3/2}}{R^3} = \\left(1 + \\frac{x^2}{R^2}\\right)^{3/2}$. Substituting $x = \\sqrt{3}\\,R$ gives $(1 + 3)^{3/2} = 4^{3/2} = 8$, so the ratio is $8 : 1$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-phy-opt-b622-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Optics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Three ideal polarizers $P_1, P_2,$ and $P_3$ are arranged coaxially with pass-axis angles as shown in the table. Unpolarized light of intensity $I_0 = 64\\text{ W/m}^2$ is incident normally on $P_1$.\n\n| Polarizer | Pass-Axis Angle Relative to $P_1$ |\n| :--- | :--- |\n| $P_1$ | $0^\\circ$ |\n| $P_2$ | $45^\\circ$ |\n| $P_3$ | $90^\\circ$ |\n\nWhat is the intensity of the light emerging from $P_3$?",
+    "options": [
+      "$0\\text{ W/m}^2$",
+      "$8\\text{ W/m}^2$",
+      "$16\\text{ W/m}^2$",
+      "$32\\text{ W/m}^2$"
+    ],
+    "correctIndex": 1,
+    "hint": "Unpolarized light drops to $I_0/2$ after $P_1$; apply Malus's law $I = I_{\\text{in}}\\cos^2\\theta$ at $P_2$ and $P_3$.",
+    "explanation": "After passing through $P_1$, intensity becomes $I_1 = \\frac{64}{2} = 32\\text{ W/m}^2$. Between $P_1$ and $P_2$, $\\theta_1 = 45^\\circ$, so $I_2 = 32\\cos^2 45^\\circ = 16\\text{ W/m}^2$. Between $P_2$ and $P_3$, $\\theta_2 = 90^\\circ - 45^\\circ = 45^\\circ$, so $I_3 = 16\\cos^2 45^\\circ = 8\\text{ W/m}^2$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-phy-ow-b622-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Oscillations & Waves",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match each oscillating system in Column I with its time period $T$ in Column II:\n\n| Column I (Oscillating System) | Column II (Time Period $T$) |\n| :--- | :--- |\n| A. Simple pendulum of length $l$ in a lift accelerating upward with $a$ | 1. $2\\pi\\sqrt{\\frac{m}{k_1 + k_2}}$ |\n| B. Two springs ($k_1, k_2$) in parallel attached to mass $m$ | 2. $2\\pi\\sqrt{\\frac{l}{g + a}}$ |\n| C. Two springs ($k_1, k_2$) in series attached to mass $m$ | 3. $2\\pi\\sqrt{\\frac{l}{g - a}}$ |\n| D. Simple pendulum of length $l$ in a lift accelerating downward with $a$ ($a < g$) | 4. $2\\pi\\sqrt{\\frac{m(k_1 + k_2)}{k_1 k_2}}$ |\n\nSelect the correct match:",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-3, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $g_{\\text{eff}} = g \\pm a$ for the accelerating lift and $k_{\\text{parallel}} = k_1 + k_2$, $k_{\\text{series}} = \\frac{k_1 k_2}{k_1 + k_2}$.",
+    "explanation": "An upward-accelerating lift gives $g_{\\text{eff}} = g + a$ (A-2), while downward acceleration gives $g_{\\text{eff}} = g - a$ (D-3). Springs in parallel have $k_{\\text{eq}} = k_1 + k_2$ (B-1), and in series have $k_{\\text{eq}} = \\frac{k_1 k_2}{k_1 + k_2}$ (C-4).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-phy-psl-b622-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Properties of Solids & Liquids",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match each fluid mechanics quantity in Column I with its standard formula in Column II:\n\n| Column I (Physical Quantity) | Column II (Formula) |\n| :--- | :--- |\n| A. Viscous drag on a sphere of radius $r$ moving at speed $v$ (Stokes' law) | 1. $\\frac{4T}{R}$ |\n| B. Excess pressure inside a soap bubble of radius $R$ | 2. $6\\pi\\eta r v$ |\n| C. Speed of efflux from an orifice at depth $h$ (Torricelli's theorem) | 3. $\\frac{2T\\cos\\theta}{r\\rho g}$ |\n| D. Capillary rise $h$ in a tube of radius $r$ | 4. $\\sqrt{2gh}$ |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-3, C-4, D-1",
+      "A-4, B-1, C-2, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-4, D-3"
+    ],
+    "correctIndex": 2,
+    "hint": "Remember a soap bubble has two free surfaces ($4T/R$) and Stokes' drag is $6\\pi\\eta rv$.",
+    "explanation": "Stokes' viscous drag is $6\\pi\\eta r v$ (A-2); excess pressure in a soap bubble with two liquid-air interfaces is $\\frac{4T}{R}$ (B-1); Torricelli's efflux speed is $\\sqrt{2gh}$ (C-4); and capillary rise is $\\frac{2T\\cos\\theta}{r\\rho g}$ (D-3).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-phy-wep-b622-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Physics",
+    "chapter": "Work, Energy & Power",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding a head-on ($1\\text{D}$) elastic collision:\n\n**Statement-I:** When a body of mass $m_1$ moving with velocity $u_1$ collides elastically head-on with an initially stationary body of equal mass $m_2 = m_1$, the two bodies exchange velocities completely ($v_1' = 0$ and $v_2' = u_1$).\n**Statement-II:** Conservation of linear momentum and kinetic energy ($e = 1$) in a $1\\text{D}$ collision with $u_2 = 0$ yields $v_1' = \\frac{m_1 - m_2}{m_1 + m_2}u_1$ and $v_2' = \\frac{2m_1}{m_1 + m_2}u_1$, which simplify to $0$ and $u_1$ when $m_1 = m_2$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $m_1 = m_2$ into the standard $1\\text{D}$ elastic collision velocity equations.",
+    "explanation": "For a $1\\text{D}$ elastic collision with a stationary target, momentum and kinetic energy conservation give $v_1' = \\frac{m_1 - m_2}{m_1 + m_2}u_1$ and $v_2' = \\frac{2m_1}{m_1 + m_2}u_1$. Setting $m_1 = m_2$ gives $v_1' = 0$ and $v_2' = u_1$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "neet-ug-bio-bhw-b622-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biology and Human Welfare",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** Colostrum, the yellowish fluid secreted by the mother during the initial days of lactation, provides passive immunity to the newborn infant.\n**Reason (R):** Colostrum is abundant in $\\text{IgA}$ antibodies that directly protect the infant's mucosal surfaces without requiring the infant's own immune system to synthesize them initially.\n\nChoose the correct option:",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)",
+      "Assertion (A) is true, but Reason (R) is false",
+      "Assertion (A) is false, but Reason (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the antibody class enriched in colostrum and the definition of natural passive immunity.",
+    "explanation": "Passive immunity occurs when ready-made antibodies are transferred to protect the recipient. Colostrum is rich in secretory $\\text{IgA}$ antibodies that shield the newborn during early life before active immunity matures. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-ba-b622-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Biotechnology and its Applications",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match each biotechnological tool or gene in Column I with its specific target or clinical application in Column II:\n\n| Column I (Tool / Gene) | Column II (Target / Application) |\n| :--- | :--- |\n| A. *cryIAc* and *cryIIAb* genes | 1. Control corn borer insect |\n| B. *cryIAb* gene | 2. Control cotton bollworms |\n| C. RNA interference (RNAi) via *Agrobacterium* | 3. Silences nematode-specific mRNA in tobacco roots (*Meloidegyne incognitia*) |\n| D. ADA cDNA via retroviral vector | 4. Gene therapy for adenosine deaminase deficiency |\n\nSelect the correct match:",
+    "options": [
+      "A-1, B-2, C-3, D-4",
+      "A-2, B-1, C-3, D-4",
+      "A-2, B-1, C-4, D-3",
+      "A-3, B-1, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Distinguish *cryIAc*/*cryIIAb* (cotton bollworms) from *cryIAb* (corn borer).",
+    "explanation": "The proteins encoded by *cryIAc* and *cryIIAb* control cotton bollworms (A-2), whereas *cryIAb* controls the corn borer (B-1). RNAi protects tobacco plants against the nematode *Meloidegyne incognitia* (C-3), and functional ADA cDNA introduced via a retroviral vector treats ADA deficiency (D-4).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  }
+]

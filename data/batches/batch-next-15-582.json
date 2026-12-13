@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet_ug_pol_econ_ied_582_01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "During the Green Revolution, a district's wheat-cultivated area increased from $20,000$ hectares to $25,000$ hectares, while average yield rose from $1.5\\text{ tonnes/hectare}$ to $3.0\\text{ tonnes/hectare}$.\n\nBy what percentage did total wheat production in the district increase?",
+    "options": [
+      "$100\\%$",
+      "$125\\%$",
+      "$150\\%$",
+      "$250\\%$"
+    ],
+    "correctIndex": 2,
+    "hint": "Calculate initial output ($20,000 \\times 1.5$) and new output ($25,000 \\times 3.0$), then find the percentage increase.",
+    "explanation": "Initial wheat output $= 20,000 \\times 1.5 = 30,000\\text{ tonnes}$. New output $= 25,000 \\times 3.0 = 75,000\\text{ tonnes}$. Percentage increase $= \\frac{75,000 - 30,000}{30,000} \\times 100\\% = 150\\%$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_gs1_scitech_582_02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding energy technologies:\n**Statement I:** Lithium-ion batteries store and release electrical energy through the reversible movement (intercalation) of $\\text{Li}^+$ ions between the anode and cathode.\n**Statement II:** Commercial nuclear fusion reactors currently generate electricity worldwide by splitting heavy nuclei such as Uranium-$235$ with thermal neutrons.\n\nWhich of the above statements is/are correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between nuclear fission (splitting heavy nuclei) and nuclear fusion (combining light nuclei).",
+    "explanation": "Lithium-ion batteries operate via reversible $\\text{Li}^+$ ion intercalation (Statement I is true). Splitting Uranium-$235$ is nuclear **fission**, not nuclear fusion (Statement II is false).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_micro_582_03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "A firm's Total Fixed Cost ($\\text{TFC}$) is ₹$200$. At output $Q = 4$ units, its Total Variable Cost ($\\text{TVC}$) is ₹$360$, and at $Q = 5$ units, its $\\text{TVC}$ is ₹$450$.\n\nWhat are the Average Total Cost ($\\text{ATC}$) at $Q = 5$ units and the Marginal Cost ($\\text{MC}$) of the $5^{\\text{th}}$ unit, respectively?",
+    "options": [
+      "$\\text{ATC}_5 = ₹130$, $\\text{MC}_5 = ₹90$",
+      "$\\text{ATC}_5 = ₹90$, $\\text{MC}_5 = ₹130$",
+      "$\\text{ATC}_5 = ₹140$, $\\text{MC}_5 = ₹90$",
+      "$\\text{ATC}_5 = ₹130$, $\\text{MC}_5 = ₹110$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{TC} = \\text{TFC} + \\text{TVC}$, $\\text{ATC} = \\text{TC}/Q$, and $\\text{MC}_5 = \\text{TC}_5 - \\text{TC}_4$.",
+    "explanation": "At $Q = 5$, $\\text{TC}_5 = 200 + 450 = ₹650$, so $\\text{ATC}_5 = \\frac{650}{5} = ₹130$. At $Q = 4$, $\\text{TC}_4 = 200 + 360 = ₹560$. Thus $\\text{MC}_5 = 650 - 560 = ₹90$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc_prelims_csat_numeracy_582_04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Read the following mixture-profit case and answer the question:\nA trader mixes $30\\text{ kg}$ of rice costing ₹$40/\\text{kg}$ with $20\\text{ kg}$ of rice costing ₹$60/\\text{kg}$, and sells the entire $50\\text{ kg}$ mixture at ₹$54/\\text{kg}$.\n\nWhat is the trader's overall percentage profit?",
+    "options": [
+      "$10\\%$ profit",
+      "$12.5\\%$ profit",
+      "$15\\%$ profit",
+      "$8.33\\%$ profit"
+    ],
+    "correctIndex": 1,
+    "hint": "Find total cost price ($30 \\times 40 + 20 \\times 60$) and total selling price ($50 \\times 54$).",
+    "explanation": "Total cost price $= (30 \\times 40) + (20 \\times 60) = 1200 + 1200 = ₹2,400$. Total selling price $= 50 \\times 54 = ₹2,700$. Profit $= ₹300$, so profit percentage $= \\frac{300}{2400} \\times 100\\% = 12.5\\%$.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet_ug_pol_econ_macro_582_05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements on monetary policy and exchange rates:\n**Statement I:** When the Central Bank purchases government securities in the open market (Open Market Operations), commercial bank reserves increase and the money supply expands.\n**Statement II:** An appreciation of the domestic currency (fewer rupees per US dollar) makes domestic exports cheaper for foreign buyers and tends to increase net exports.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check how domestic currency appreciation affects the foreign-currency price of exports.",
+    "explanation": "Open-market purchases inject high-powered reserves into banks, expanding money supply (Statement I is true). Currency appreciation makes domestic goods *more expensive* for foreign buyers, reducing exports and net exports (Statement II is false).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse_11_chem_basic_concepts_582_06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "An organic compound contains $40.0\\%$ carbon, $6.67\\%$ hydrogen, and $53.33\\%$ oxygen by mass. If its molar mass is $180\\text{ g/mol}$, what is its molecular formula? (Atomic masses: $\\text{C}=12, \\text{H}=1, \\text{O}=16$)",
+    "options": [
+      "$\\text{CH}_2\\text{O}$",
+      "$\\text{C}_2\\text{H}_4\\text{O}_2$",
+      "$\\text{C}_6\\text{H}_{12}\\text{O}_6$",
+      "$\\text{C}_3\\text{H}_6\\text{O}_3$"
+    ],
+    "correctIndex": 2,
+    "hint": "Find the empirical formula from mole ratios, then divide molar mass ($180$) by empirical formula mass.",
+    "explanation": "In $100\\text{ g}$: moles of $\\text{C} = \\frac{40.0}{12} = 3.33$, $\\text{H} = \\frac{6.67}{1} = 6.67$, $\\text{O} = \\frac{53.33}{16} = 3.33$, giving empirical formula $\\text{CH}_2\\text{O}$ (mass $= 30\\text{ g/mol}$). Then $n = \\frac{180}{30} = 6$, so the molecular formula is $\\text{C}_6\\text{H}_{12}\\text{O}_6$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_chem_atom_582_07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Calculate the de Broglie wavelength of an electron (mass $m = 9.1 \\times 10^{-31}\\text{ kg}$) moving with a speed of $2.0 \\times 10^6\\text{ m/s}$ (Planck's constant $h = 6.626 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$).",
+    "options": [
+      "$0.364\\text{ nm}$",
+      "$3.64\\text{ nm}$",
+      "$0.182\\text{ nm}$",
+      "$7.28\\text{ nm}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\lambda = \\frac{h}{mv}$ and convert metres to nanometres ($1\\text{ nm} = 10^{-9}\\text{ m}$).",
+    "explanation": "$\\lambda = \\frac{6.626 \\times 10^{-34}}{(9.1 \\times 10^{-31})(2.0 \\times 10^6)} = \\frac{6.626 \\times 10^{-34}}{1.82 \\times 10^{-24}} \\approx 3.64 \\times 10^{-10}\\text{ m} = 0.364\\text{ nm}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_chem_thermo_582_08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Read the following two statements carefully:\n**Statement I:** Internal energy ($U$), enthalpy ($H = U + PV$), and Gibbs free energy ($G = H - TS$) are all state functions and extensive properties.\n**Statement II:** For an ideal gas undergoing free expansion into vacuum ($P_{\\text{ext}} = 0$) under adiabatic conditions ($q = 0$), both $w = 0$ and $\\Delta U = 0$, so $\\Delta T = 0$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that for an ideal gas, $U$ depends solely on temperature $T$.",
+    "explanation": "$U$, $H$, and $G$ depend only on the state of the system and scale with system size (Statement I is true). In adiabatic free expansion ($q = 0$, $P_{\\text{ext}} = 0 \\implies w = 0$), $\\Delta U = q + w = 0$, which for an ideal gas means $\\Delta T = 0$ (Statement II is true).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_cs_python_582_09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "What output will the following Python code snippet print?\n```python\nnums = [2, 5, 8, 11, 14]\ntotal = 0\nfor i in range(1, len(nums), 2):\n    total += nums[i] * 2\nprint(total)\n```",
+    "options": [
+      "$20$",
+      "$32$",
+      "$48$",
+      "$80$"
+    ],
+    "correctIndex": 1,
+    "hint": "`range(1, 5, 2)` iterates over indices `1` and `3`.",
+    "explanation": "`len(nums)` is `5`, so `range(1, 5, 2)` produces `i = 1` (`nums[1] = 5`) and `i = 3` (`nums[3] = 11`). Thus `total = (5 * 2) + (11 * 2) = 10 + 22 = 32`.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_cs_systems_582_10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements on computer organization and digital logic:\n**Statement I:** According to De Morgan's laws in Boolean algebra, $\\overline{A + B} = \\overline{A} \\cdot \\overline{B}$ and $\\overline{A \\cdot B} = \\overline{A} + \\overline{B}$.\n**Statement II:** Static RAM (SRAM) uses flip-flop circuits and does not need periodic refreshing, making it faster (and suitable for CPU cache) than Dynamic RAM (DRAM).\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall De Morgan's complementation rules and the hardware difference between SRAM and DRAM.",
+    "explanation": "Both identities in Statement I are De Morgan's theorems (true). SRAM retains data in flip-flops without refresh cycles and is much faster than capacitor-based DRAM (Statement II is true).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_cs_ethics_582_11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "A school cybersecurity policy mandates $6$-character passcodes chosen from $26$ uppercase letters, $26$ lowercase letters, and $10$ digits ($62$ symbols total, with repetition allowed, giving $62^6 \\approx 5.68 \\times 10^{10}$ combinations).\n\nIf an automated brute-force tool tests $10^7$ passcodes per second, approximately how many seconds are needed to exhaust all $62^6$ combinations?",
+    "options": [
+      "$568\\text{ s}$",
+      "$5,680\\text{ s}$",
+      "$56,800\\text{ s}$",
+      "$56.8\\text{ s}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide total combinations ($5.68 \\times 10^{10}$) by the test rate ($10^7$ per second).",
+    "explanation": "Exhaustive search time $= \\frac{5.68 \\times 10^{10}}{10^7} = 5.68 \\times 10^3 = 5,680\\text{ seconds}$ (roughly $1.58$ hours).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_eng_grammar_582_12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Standard",
+    "expectedTimeSec": 50,
+    "question": "Match List-I (Sentence with Bolded Subordinate Clause) with List-II (Clause Type) and select the correct code:\n\n- **List-I:** A. *I know **that he is honest**.*, B. *The girl **who won the medal** is my sister.*, C. *Wait here **until I return**.*, D. *He worked hard **so that he might succeed**.*\n- **List-II:** 1. Adverbial clause of purpose, 2. Adverbial clause of time, 3. Adjective (Relative) clause, 4. Noun clause",
+    "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "*That he is honest* acts as the object of *know*, while *until I return* indicates time.",
+    "explanation": "*That he is honest* is a noun clause (A-4); *who won the medal* modifies *the girl* (adjective clause, B-3); *until I return* marks time (C-2); *so that he might succeed* states purpose (D-1).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_eng_hornbill_582_13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Match each CBSE Class 11 text in Column A with its author and core theme in Column B:\n\n| Column A (Text) | Column B (Author & Core Theme) |\n| :--- | :--- |\n| A. *The Portrait of a Lady* | 1. J. B. Priestley; dignity and respect for mothers within the household |\n| B. *We're Not Afraid to Die...* | 2. William Saroyan; honesty and honour of the Garoghlanian family |\n| C. *The Summer of the Beautiful White Horse* | 3. Gordon Cook & Alan East; courage and family solidarity at sea |\n| D. *Mother's Day* | 4. Khushwant Singh; affectionate bond between a grandson and his grandmother |",
+    "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Khushwant Singh wrote *The Portrait of a Lady*, and J. B. Priestley wrote the play *Mother's Day*.",
+    "explanation": "*The Portrait of a Lady* is by Khushwant Singh (A-4); *We're Not Afraid to Die...* is by Gordon Cook & Alan East (B-3); *The Summer of the Beautiful White Horse* is by William Saroyan (C-2); *Mother's Day* is by J. B. Priestley (D-1).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_eng_note_making_582_14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Match each Note-Making component in Column A with its standard CBSE Class 11 convention in Column B:\n\n| Column A (Component) | Column B (Convention) |\n| :--- | :--- |\n| A. Title | 1. Concise ~$80$-word paragraph drafted strictly from the notes |\n| B. Main Headings & Sub-points | 2. Boxed legend listing $4$–$5$ recognizable shortened forms used |\n| C. Key to Abbreviations | 3. Indented numbering ($1, 1.1, 1.2$) written in crisp phrases, not full sentences |\n| D. Summary | 4. Brief, relevant noun phrase capturing the passage's central theme |",
+    "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-4, B-3, C-2, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-3, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Notes use indented phrases rather than full sentences, accompanied by a boxed abbreviation key.",
+    "explanation": "The Title is a brief thematic phrase (A-4); Headings/Sub-points use indented numbering in phrase form (B-3); Key to Abbreviations is a boxed legend (C-2); the Summary condenses the notes into about $80$ words (D-1).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse_11_math_binomial_582_15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026-27",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 50,
+    "question": "Read the following two statements on the Binomial Theorem:\n**Statement I:** For any positive integer $n$, the expansion of $(x + a)^n$ contains $n + 1$ terms, and the sum of all binomial coefficients $\\binom{n}{0} + \\binom{n}{1} + \\cdots + \\binom{n}{n}$ equals $2^n$.\n**Statement II:** In the expansion of $(1 + x)^{10}$, the coefficients of the $4^{\\text{th}}$ term and the $8^{\\text{th}}$ term are equal because $\\binom{10}{3} = \\binom{10}{7}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement I and Statement II are true",
+      "Both Statement I and Statement II are false",
+      "Statement I is true, but Statement II is false",
+      "Statement I is false, but Statement II is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that the $k^{\\text{th}}$ term is $T_k = T_{(k-1)+1}$ and $\\binom{n}{r} = \\binom{n}{n-r}$.",
+    "explanation": "Setting $x = a = 1$ in $(x+a)^n$ gives $2^n$ as the sum of the $n+1$ binomial coefficients (Statement I is true). In $(1+x)^{10}$, $T_4$ has coefficient $\\binom{10}{3} = 120$ and $T_8$ has coefficient $\\binom{10}{7} = 120$ (Statement II is true).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]

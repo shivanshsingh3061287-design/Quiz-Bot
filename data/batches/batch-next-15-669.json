@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-csat-bndi-b669-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two number-theory statements:\n\n**Statement-I:** The unit digit of $7^{100}$ is $1$.\n**Statement-II:** If a positive integer $k$ leaves a remainder of $3$ when divided by $12$, then $k^2$ leaves a remainder of $9$ when divided by $12$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Use the cyclicity of $7^n \\pmod{10}$ for Statement-I, and write $k = 12q + 3$ for Statement-II.",
+    "explanation": "Since $7^4 = 2401 \\equiv 1 \\pmod{10}$, $7^{100} = (7^4)^{25} \\equiv 1 \\pmod{10}$, so its unit digit is $1$ (Statement-I is correct). Writing $k = 12q + 3$ gives $k^2 = 144q^2 + 72q + 9 = 12(12q^2 + 6q) + 9$, leaving remainder $9$ modulo $12$ (Statement-II is correct). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gt-qr-b669-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 55,
+    "question": "Evaluate the following two quantitative statements:\n\n**Statement-I:** If two positive numbers are in the ratio $3 : 5$ and their sum is $96$, then the larger number is $60$.\n**Statement-II:** If a cyclist covers $45\\text{ km}$ in $1.5\\text{ hours}$, his average speed is $25\\text{ km/h}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Divide $45$ by $1.5$ to check the average speed in Statement-II.",
+    "explanation": "Let the numbers be $3x$ and $5x$: $3x + 5x = 96 \\Rightarrow x = 12$, so the larger number is $5(12) = 60$ (Statement-I is correct). Average speed $= \\frac{45\\text{ km}}{1.5\\text{ h}} = 30\\text{ km/h}$, not $25\\text{ km/h}$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b669-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the rule: *\"If a candidate qualifies the interview, then the candidate receives an offer letter.\"*\n\nAssuming this rule is strictly true, evaluate the two statements below:\n\n**Statement-I:** If a candidate did not receive an offer letter, then the candidate did not qualify the interview.\n**Statement-II:** If a candidate received an offer letter, then the candidate definitely qualified the interview.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Distinguish between the contrapositive ($\\neg Q \\Rightarrow \\neg P$) and the converse ($Q \\Rightarrow P$).",
+    "explanation": "For an implication $P \\Rightarrow Q$, its contrapositive $\\neg Q \\Rightarrow \\neg P$ is always logically equivalent (Statement-I is correct). However, its converse $Q \\Rightarrow P$ does not necessarily follow—an offer letter could be issued under another criterion (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-cwp-b669-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding regional organizations:\n\n**Statement-I:** ASEAN (Association of Southeast Asian Nations) was founded in 1967 by five countries—Indonesia, Malaysia, the Philippines, Singapore, and Thailand—through the Bangkok Declaration.\n**Statement-II:** The European Union's single currency, the Euro, was adopted simultaneously by all $27$ EU member states when the Maastricht Treaty entered into force in 1993.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall when the Euro was launched and whether all EU members (such as Denmark or Sweden) adopted it.",
+    "explanation": "ASEAN was established in 1967 via the Bangkok Declaration by those five founding members (Statement-I is correct). The Euro was introduced in 1999 (notes/coins in 2002) and has never been adopted simultaneously by all $27$ EU member states (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-amac-b669-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Indian classical music traditions:\n\n**Statement-I:** Hindustani classical music features major vocal forms such as *Dhrupad* and *Khayal* and commonly employs instruments like the sitar, sarod, and tabla.\n**Statement-II:** Carnatic classical music, rooted in southern India, places strong emphasis on composed *kritis* (such as those of Tyagaraja, Muthuswami Dikshitar, and Syama Sastri) and features instruments like the mridangam and veena.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify the vocal forms, trinity of composers, and instruments of both traditions.",
+    "explanation": "Both statements accurately describe the Hindustani and Carnatic classical music traditions respectively. Because they describe two distinct regional traditions, Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cbse-12-cs-dsn-b669-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Evaluate the postfix expression `6 3 2 + * 8 4 / -` using a stack. What is the final evaluated result, and what is the maximum number of elements present on the stack at any point during evaluation?",
+    "options": [
+      "Result $= 28$, maximum stack size $= 3$",
+      "Result $= 28$, maximum stack size $= 4$",
+      "Result $= 26$, maximum stack size $= 3$",
+      "Result $= 32$, maximum stack size $= 2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace each push and pop operation from left to right; remember `a b -` computes `a - b` where `b` is popped first.",
+    "explanation": "Trace: push `6, 3, 2` (size $3$); `+` pops `2, 3` and pushes `5` (`[6, 5]`); `*` pops `5, 6` and pushes `30` (`[30]`); push `8, 4` (`[30, 8, 4]`, size $3$); `/` pops `4, 8` and pushes `2` (`[30, 2]`); `-` pops `2, 30` and pushes `28`. Thus the final result is $28$ and maximum stack size is $3$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-cs-dbsql-b669-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "In a relational database, table `STUDENT` has $5$ columns and $12$ rows, and table `COURSE` has $4$ columns and $6$ rows. If you compute their Cartesian product (`SELECT * FROM STUDENT, COURSE;`) and then apply a `WHERE` equijoin condition in which each of the $12$ students is enrolled in exactly $2$ courses, what are the **degree** and **cardinality** of the Cartesian product, and the **cardinality** of the filtered equijoin?",
+    "options": [
+      "Degree $= 9$, Cartesian cardinality $= 72$, equijoin cardinality $= 24$",
+      "Degree $= 20$, Cartesian cardinality $= 72$, equijoin cardinality $= 24$",
+      "Degree $= 9$, Cartesian cardinality $= 18$, equijoin cardinality $= 12$",
+      "Degree $= 9$, Cartesian cardinality $= 72$, equijoin cardinality $= 12$"
+    ],
+    "correctIndex": 0,
+    "hint": "Degree of $A \\times B$ is $\\text{deg}(A) + \\text{deg}(B)$, while cardinality of $A \\times B$ is $\\text{card}(A) \\times \\text{card}(B)$.",
+    "explanation": "Step 1: Degree of Cartesian product $= 5 + 4 = 9$ columns. Step 2: Cardinality of Cartesian product $= 12 \\times 6 = 72$ rows. Step 3: With each of the $12$ students matching $2$ courses, the equijoin returns $12 \\times 2 = 24$ rows.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-cs-efhp-b669-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding Python file handling:\n\n**Statement-I:** Opening a text file in `'w'` mode creates a new file if it does not exist, and overwrites (truncates) existing contents if the file already exists.\n**Statement-II:** Opening a file using a `with open(...) as f:` context manager automatically closes the file when execution leaves the `with` block, even if an exception is raised inside it.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Evaluate `'w'` mode behavior and the `with` context manager independently.",
+    "explanation": "Both statements accurately describe Python file-handling behavior: `'w'` truncates existing files (Statement-I), and the `with` statement guarantees automatic file closure upon exiting the block (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-eng-fpp-b669-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements based on Class 12 *Flamingo* texts:\n\n**Statement-I:** In Alphonse Daudet's *The Last Lesson*, M. Hamel holds not only the students' procrastination responsible for their neglect of French, but also the parents and himself.\n**Statement-II:** In Pablo Neruda's poem *Keeping Quiet*, the poet advocates \"total inactivity\" akin to death so that humanity permanently ceases all action and speech.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall Neruda's explicit clarification: *\"What I want should not be confused with total inactivity.\"*",
+    "explanation": "In *The Last Lesson*, M. Hamel blames parents for sending children to work and himself for giving holidays when he went fishing (Statement-I is correct). In *Keeping Quiet*, Neruda explicitly rejects equating stillness with death or 'total inactivity', calling instead for quiet introspection (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-eng-rccw-b669-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements on CBSE Class 12 formal writing conventions:\n\n**Statement-I:** A formal notice must be enclosed within a box and state the issuing authority, date of issue, clear heading, and essential event details (date, time, venue).\n**Statement-II:** A formal newspaper or school-magazine report should be written in the first-person plural (*\"we\"*) and conclude with a complimentary close such as *\"Yours sincerely\"*.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the format of a formal report versus a formal letter.",
+    "explanation": "A CBSE notice requires a box, issuing body, date, heading, and event details (Statement-I is correct). Reports are written objectively in the third person (past tense) with a headline and byline, without letter salutations or sign-offs like *'Yours sincerely'* (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-eng-vis-b669-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "**Case Study:** In Pearl S. Buck's *The Enemy*, Dr. Sadao Hoki discovers a badly wounded American prisoner of war washed ashore near his Japanese coastal home during World War II. Although harbouring an enemy soldier carries the risk of being branded a traitor, Dr. Sadao performs surgery to save the soldier's life and later arranges his escape.\n\nWhich statement best explains Dr. Sadao's primary motivation?",
+    "options": [
+      "His medical ethics and humanitarian duty as a doctor compel him to save a dying human life above wartime hostility",
+      "He hopes to receive a financial reward from the American military after the war ends",
+      "He wants to prove to his servants that he is superior to the Japanese General",
+      "He is unaware that Japan and the United States are at war when he treats the soldier"
+    ],
+    "correctIndex": 0,
+    "hint": "Think of the moral conflict between professional duty and narrow nationalism.",
+    "explanation": "Dr. Sadao is fully aware of the wartime danger and acts neither for reward nor out of ignorance; his professional training and humanitarian conscience compel him to save a dying man's life first.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-math-aod-b669-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 65,
+    "question": "Consider the following two statements for $f(x) = x^3 - 3x + 5$:\n\n**Statement-I:** The point $x = 1$ is a point of local minimum of $f(x)$, with local minimum value $f(1) = 3$.\n**Statement-II:** By the Second Derivative Test, if $f'(c) = 0$ and $f''(c) > 0$ for a twice-differentiable function $f$, then $x = c$ is a point of local minimum.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $f'(1)$ and $f''(1)$ for $f(x) = x^3 - 3x + 5$.",
+    "explanation": "Here $f'(x) = 3x^2 - 3$ vanishes at $x = 1$, and $f''(x) = 6x$ gives $f''(1) = 6 > 0$. By the Second Derivative Test (Statement-II), $x = 1$ is a local minimum with $f(1) = 1 - 3 + 5 = 3$ (Statement-I). Thus both are correct and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-math-aoi-b669-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "Find the area (in square units) of the bounded region enclosed between the parabola $y = x^2$ and the horizontal line $y = 4$.",
+    "options": [
+      "$\\frac{32}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{64}{3}$",
+      "$8$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use symmetry about the $y$-axis: $\\text{Area} = 2\\int_0^2 (4 - x^2)\\,dx$.",
+    "explanation": "Step 1: Intersection of $y = x^2$ and $y = 4$ gives $x = \\pm 2$. Step 2: By symmetry, $\\text{Area} = 2\\int_0^2 (4 - x^2)\\,dx = 2\\left[4x - \\frac{x^3}{3}\\right]_0^2 = 2\\left(8 - \\frac{8}{3}\\right) = \\frac{32}{3}$ square units.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-math-cd-b669-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 70,
+    "question": "For the parametric curve $x = at^2,\\; y = 2at$ ($a \\neq 0$), calculate $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$ at $t = 1$.",
+    "options": [
+      "$\\frac{dy}{dx} = 1$ and $\\frac{d^2y}{dx^2} = -\\frac{1}{2a}$",
+      "$\\frac{dy}{dx} = 1$ and $\\frac{d^2y}{dx^2} = -1$",
+      "$\\frac{dy}{dx} = 2a$ and $\\frac{d^2y}{dx^2} = -\\frac{1}{2a}$",
+      "$\\frac{dy}{dx} = 1$ and $\\frac{d^2y}{dx^2} = \\frac{1}{2a}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember to apply the chain rule $\\frac{d^2y}{dx^2} = \\frac{d}{dt}\\left(\\frac{dy}{dx}\\right) \\cdot \\frac{1}{dx/dt}$.",
+    "explanation": "Step 1: $\\frac{dx}{dt} = 2at$ and $\\frac{dy}{dt} = 2a$, so $\\frac{dy}{dx} = \\frac{2a}{2at} = \\frac{1}{t}$. At $t = 1$, $\\frac{dy}{dx} = 1$. Step 2: $\\frac{d^2y}{dx^2} = \\frac{d}{dt}\\left(\\frac{1}{t}\\right) \\cdot \\frac{dt}{dx} = \\left(-\\frac{1}{t^2}\\right)\\left(\\frac{1}{2at}\\right) = -\\frac{1}{2at^3}$. At $t = 1$, $\\frac{d^2y}{dx^2} = -\\frac{1}{2a}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-math-det-b669-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Let $A$ be a square matrix of order $3$ such that $|A| = 4$. Calculate $|\\text{adj}(A)|$ and $|2A|$.",
+    "options": [
+      "$|\\text{adj}(A)| = 16$ and $|2A| = 32$",
+      "$|\\text{adj}(A)| = 16$ and $|2A| = 8$",
+      "$|\\text{adj}(A)| = 64$ and $|2A| = 32$",
+      "$|\\text{adj}(A)| = 4$ and $|2A| = 16$"
+    ],
+    "correctIndex": 0,
+    "hint": "For an $n \\times n$ matrix, $|\\text{adj}(A)| = |A|^{n-1}$ and $|kA| = k^n |A|$.",
+    "explanation": "With $n = 3$ and $|A| = 4$: Step 1: $|\\text{adj}(A)| = |A|^{3-1} = 4^2 = 16$. Step 2: $|2A| = 2^3 |A| = 8 \\times 4 = 32$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

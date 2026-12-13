@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-gs1-st-b593-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Study the following table of major Indian Space Research Organisation (ISRO) missions and identify the correct entries for **(X)**, **(Y)**, and **(Z)**:\n\n| Mission | Launch Vehicle | Primary Objective / Orbit |\n| :--- | :--- | :--- |\n| Chandrayaan-3 | LVM3-M4 | **(X)** |\n| Aditya-L1 | **(Y)** | Solar observation at Sun–Earth Lagrange Point L1 |\n| Gaganyaan (crewed mission) | HLVM3 | **(Z)** |",
+    "options": [
+      "(X): Lunar south-polar soft landing and rover demonstration; (Y): PSLV-C57; (Z): Low Earth Orbit (~400 km) human spaceflight",
+      "(X): Solar corona spectroscopy; (Y): GSLV Mk-II; (Z): Geostationary Transfer Orbit crewed dock",
+      "(X): Lunar south-polar soft landing and rover demonstration; (Y): SSLV-D2; (Z): Martian polar orbiter",
+      "(X): Asteroid sample return; (Y): PSLV-C57; (Z): Sun-synchronous orbit satellite"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the launch vehicle used for Aditya-L1 in September 2023 and the target orbital altitude for India's Gaganyaan human spaceflight programme.",
+    "explanation": "Chandrayaan-3 (launched by LVM3-M4) demonstrated safe soft landing and roving near the lunar south pole (X). Aditya-L1 was launched aboard PSLV-C57 to study the Sun from a halo orbit around L1 (Y). Gaganyaan aims to send an Indian crew to Low Earth Orbit (~400 km) aboard the human-rated HLVM3 (Z).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-mac-b593-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Case-Based Balance of Payments (BoP) Data: In a country's annual BoP statement, Merchandise Exports are $\\$320\\text{ billion}$, Merchandise Imports are $\\$410\\text{ billion}$, Net Invisibles (services, transfers, and income) show a surplus of $\\$65\\text{ billion}$, and Net Capital Account inflows stand at $\\$40\\text{ billion}$. Calculate the **Current Account Balance** and the **Overall BoP Balance**.",
+    "options": [
+      "Current Account Deficit of $\\$25\\text{ billion}$; Overall BoP Surplus of $\\$15\\text{ billion}$",
+      "Current Account Deficit of $\\$90\\text{ billion}$; Overall BoP Deficit of $\\$50\\text{ billion}$",
+      "Current Account Surplus of $\\$25\\text{ billion}$; Overall BoP Surplus of $\\$65\\text{ billion}$",
+      "Current Account Deficit of $\\$25\\text{ billion}$; Overall BoP Deficit of $\\$15\\text{ billion}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute Trade Balance ($\\text{Exports} - \\text{Imports}$), add Net Invisibles to get Current Account Balance, and then add Net Capital Account inflows.",
+    "explanation": "Trade Balance $= 320 - 410 = -\\$90\\text{ billion}$. Current Account Balance $= \\text{Trade Balance} + \\text{Net Invisibles} = -90 + 65 = -\\$25\\text{ billion}$ (a deficit of $\\$25\\text{ billion}$). Overall BoP Balance $= -25 + 40 = +\\$15\\text{ billion}$ (a surplus of $\\$15\\text{ billion}$).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b593-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements regarding positive real numbers $x$ and $y$ satisfying $x + y = 24$:\n\n**Statement-I:** The maximum possible value of $xy$ is $144$, and the minimum possible value of $x^2 + y^2$ is $288$.\n**Statement-II:** By the algebraic identity $x^2 + y^2 = (x + y)^2 - 2xy = 576 - 2xy$, maximising $xy$ simultaneously minimises $x^2 + y^2$, and by the AM–GM inequality $xy \\le \\left(\\frac{x + y}{2}\\right)^2 = 144$ with equality at $x = y = 12$.\n\nWhich one of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $x = y = 12$ into both $xy$ and $x^2 + y^2$ and check the AM–GM bound.",
+    "explanation": "With $x + y = 24$, AM–GM gives $\\sqrt{xy} \\le \\frac{x+y}{2} = 12 \\implies xy \\le 144$, attained at $x = y = 12$. Since $x^2 + y^2 = 576 - 2xy$, the minimum of $x^2 + y^2$ occurs at the maximum of $xy$, giving $576 - 2(144) = 288$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-pisi-b593-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "In a $240$-seat State Legislative Assembly election, Party X wins $45\\%$ of the seats, Party Y wins $30\\%$ of the seats, independent candidates win $8$ seats, and Party Z wins all remaining seats. If Party Y and Party Z form a post-poll coalition, how many seats does their coalition hold, and by how many seats does it exceed the simple majority mark of $121$?",
+    "options": [
+      "$124$ seats; exceeds majority mark by $3$ seats",
+      "$120$ seats; short of majority mark by $1$ seat",
+      "$132$ seats; exceeds majority mark by $11$ seats",
+      "$116$ seats; short of majority mark by $5$ seats"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate Party X ($0.45 \\times 240$) and Party Y ($0.30 \\times 240$) seats first, subtract Party X, Party Y, and $8$ independents from $240$ to get Party Z, then add Party Y and Party Z.",
+    "explanation": "Party X wins $0.45 \\times 240 = 108$ seats, and Party Y wins $0.30 \\times 240 = 72$ seats. Independents win $8$ seats, so Party Z wins $240 - (108 + 72 + 8) = 52$ seats. The Party Y + Party Z coalition holds $72 + 52 = 124$ seats, exceeding the simple majority mark of $121$ by $124 - 121 = 3$ seats.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b593-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** From the two premises *\"All poets are dreamers\"* and *\"Some dreamers are realists\"*, it cannot be validly deduced that *\"Some poets are realists.\"*\n**Reason (R):** The middle term *\"dreamers\"* is undistributed in both premises, allowing the set of poets and the set of realists to be completely disjoint subsets within the larger set of dreamers.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Draw a Venn diagram with a large circle for \"dreamers\" containing two non-overlapping circles for \"poets\" and \"realists\".",
+    "explanation": "If \"dreamers\" contains two disjoint subsets—all \"poets\" on one side and some \"realists\" on the other—both premises hold true while \"Some poets are realists\" is false. This invalidity arises precisely because the middle term \"dreamers\" is undistributed in both premises. Thus both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "jee-main-math-bt-b593-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Find the value of the term independent of $x$ in the binomial expansion of $\\left(2x^2 - \\frac{1}{x}\\right)^9$.",
+    "options": [
+      "$672$",
+      "$-672$",
+      "$5376$",
+      "$336$"
+    ],
+    "correctIndex": 0,
+    "hint": "Write the general term $T_{r+1} = \\binom{9}{r} (2x^2)^{9-r} \\left(-\\frac{1}{x}\\right)^r$ and set the exponent of $x$ equal to $0$.",
+    "explanation": "The general term is $T_{r+1} = \\binom{9}{r} 2^{9-r} (-1)^r x^{18 - 3r}$. For the term independent of $x$, $18 - 3r = 0 \\implies r = 6$. Substituting $r = 6$ gives $T_7 = \\binom{9}{6} 2^3 (-1)^6 = 84 \\times 8 \\times 1 = 672$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-cnqe-b593-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Complex Numbers & Quadratic Equations",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "If $\\omega$ is a non-real cube root of unity, evaluate $(1 - \\omega + \\omega^2)^5 + (1 + \\omega - \\omega^2)^5$.",
+    "options": [
+      "$32$",
+      "$-32$",
+      "$64$",
+      "$0$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $1 + \\omega + \\omega^2 = 0$ to simplify $1 + \\omega^2 = -\\omega$ and $1 + \\omega = -\\omega^2$, along with $\\omega^3 = 1$.",
+    "explanation": "Since $1 + \\omega + \\omega^2 = 0$, we have $1 - \\omega + \\omega^2 = -2\\omega$ and $1 + \\omega - \\omega^2 = -2\\omega^2$. Thus $(-2\\omega)^5 + (-2\\omega^2)^5 = -32\\omega^5 - 32\\omega^{10} = -32(\\omega^2 + \\omega) = -32(-1) = 32$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-cg-b593-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Coordinate Geometry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A circle with centre $(3, 4)$ touches the straight line $5x + 12y - 11 = 0$. Find the radius of the circle and the area (in square units) of a square inscribed in this circle.",
+    "options": [
+      "Radius $= 4$; Area of square $= 32$",
+      "Radius $= 4$; Area of square $= 16$",
+      "Radius $= 5$; Area of square $= 50$",
+      "Radius $= 3$; Area of square $= 18$"
+    ],
+    "correctIndex": 0,
+    "hint": "The radius equals the perpendicular distance from $(3, 4)$ to $5x + 12y - 11 = 0$, and the diagonal of the inscribed square equals $2r$.",
+    "explanation": "Since the line is tangent to the circle, $r = \\frac{|5(3) + 12(4) - 11|}{\\sqrt{5^2 + 12^2}} = \\frac{|15 + 48 - 11|}{13} = \\frac{52}{13} = 4$. The diagonal of a square inscribed in a circle of radius $r$ is $2r = 8$, so its area is $\\frac{(2r)^2}{2} = 2r^2 = 2(16) = 32$ square units.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-di-b593-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Definite Integration",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Let $I = \\int_{-1}^{3} |x - 1|\\,dx$ and $J = \\int_{-\\pi/2}^{\\pi/2} \\sin^3 x \\cos^2 x\\,dx$. Calculate the value of $I + J$.",
+    "options": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$6$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split $I$ at $x = 1$ (or use triangle areas) and check whether the integrand of $J$ is an odd function on $[-\\pi/2, \\pi/2]$.",
+    "explanation": "Splitting $I$ at $x = 1$ gives $I = \\int_{-1}^{1} (1 - x)\\,dx + \\int_{1}^{3} (x - 1)\\,dx = 2 + 2 = 4$. For $J$, let $f(x) = \\sin^3 x \\cos^2 x$; since $f(-x) = -f(x)$ is odd on the symmetric interval $[-\\pi/2, \\pi/2]$, $J = 0$. Therefore, $I + J = 4 + 0 = 4$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-de-b593-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Differential Equations",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Identify the correct entries for **(X)**, **(Y)**, and **(Z)** in the table of differential equations below:\n\n| Differential Equation | Order | Degree |\n| :--- | :--- | :--- |\n| $\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\left(\\frac{dy}{dx}\\right)^4 + y = 0$ | $2$ | **(X)** |\n| $\\frac{d^3y}{dx^3} + 2\\left(\\frac{d^2y}{dx^2}\\right)^2 + \\sin\\left(\\frac{dy}{dx}\\right) = 0$ | **(Y)** | **(Z)** |",
+    "options": [
+      "(X): $3$; (Y): $3$; (Z): Not defined",
+      "(X): $4$; (Y): $3$; (Z): $1$",
+      "(X): $3$; (Y): $2$; (Z): $2$",
+      "(X): $3$; (Y): $3$; (Z): $1$"
+    ],
+    "correctIndex": 0,
+    "hint": "Degree is defined only when the differential equation can be expressed as a polynomial in all its derivatives.",
+    "explanation": "In the first equation, the highest-order derivative is $\\frac{d^2y}{dx^2}$ (order $2$) and its highest power is $3$, so degree $= 3$ (X). In the second equation, the highest-order derivative is $\\frac{d^3y}{dx^3}$ (order $3$, Y), but because $\\sin\\left(\\frac{dy}{dx}\\right)$ is transcendental in $\\frac{dy}{dx}$, the equation is not a polynomial in derivatives and its degree is not defined (Z).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-ic-b593-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Integral Calculus",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Evaluate the definite integral $\\int_0^{\\pi/4} \\sec^4 x\\,dx$.",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{2}{3}$",
+      "$2$",
+      "$\\frac{5}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $\\sec^4 x = (1 + \\tan^2 x)\\sec^2 x$ and substitute $t = \\tan x$.",
+    "explanation": "Let $t = \\tan x$, so $dt = \\sec^2 x\\,dx$, with $t = 0$ at $x = 0$ and $t = 1$ at $x = \\frac{\\pi}{4}$. Then $\\int_0^{\\pi/4} \\sec^4 x\\,dx = \\int_0^1 (1 + t^2)\\,dt = \\left[t + \\frac{t^3}{3}\\right]_0^1 = 1 + \\frac{1}{3} = \\frac{4}{3}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-lcd-b593-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Limit, Continuity & Differentiability",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Limit Expression) with List-II (Evaluated Value) and select the correct code:\n\n**List-I**\nA. $\\lim_{x \\to 0} \\frac{\\sin 5x}{3x}$\nB. $\\lim_{x \\to 0} \\frac{1 - \\cos 2x}{x^2}$\nC. $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$\nD. $\\lim_{x \\to \\infty} \\left(1 + \\frac{4}{x}\\right)^x$\n\n**List-II**\n1. $2$\n2. $\\frac{5}{3}$\n3. $e^4$\n4. $3$",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-3, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $1 - \\cos 2x = 2\\sin^2 x$ for B and the standard exponential limit $\\lim_{x\\to\\infty}(1 + k/x)^x = e^k$ for D.",
+    "explanation": "A: $\\lim_{x\\to 0} \\frac{5}{3}\\cdot\\frac{\\sin 5x}{5x} = \\frac{5}{3}$ (A-2). B: $\\lim_{x\\to 0} \\frac{2\\sin^2 x}{x^2} = 2$ (B-1). C: $\\lim_{x\\to 0} 3\\cdot\\frac{e^{3x} - 1}{3x} = 3$ (C-4). D: $\\lim_{x\\to\\infty}\\left(1 + \\frac{4}{x}\\right)^x = e^4$ (D-3).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-md-b593-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Matrices & Determinants",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Let $A$ and $B$ be $3 \\times 3$ invertible matrices with $|A| = 2$ and $|B| = 3$. Match List-I with List-II and select the correct code:\n\n**List-I**\nA. $|AB|$\nB. $|A^{-1}|$\nC. $|2A|$\nD. $|\\text{adj}(B)|$\n\n**List-II**\n1. $\\frac{1}{2}$\n2. $6$\n3. $9$\n4. $16$",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-4, B-1, C-2, D-3",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that for a $3 \\times 3$ matrix, $|kA| = k^3|A|$ and $|\\text{adj}(B)| = |B|^{3-1} = |B|^2$.",
+    "explanation": "A: $|AB| = |A||B| = 2 \\times 3 = 6$ (A-2). B: $|A^{-1}| = \\frac{1}{|A|} = \\frac{1}{2}$ (B-1). C: $|2A| = 2^3|A| = 8 \\times 2 = 16$ (C-4). D: $|\\text{adj}(B)| = |B|^{3-1} = 3^2 = 9$ (D-3).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-pc-b593-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Permutations & Combinations",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "From a group of $6$ boys and $4$ girls, a committee of $5$ members is to be formed such that the committee includes at least $3$ girls. How many distinct committees can be formed?",
+    "options": [
+      "$66$",
+      "$60$",
+      "$126$",
+      "$84$"
+    ],
+    "correctIndex": 0,
+    "hint": "Split into two mutually exclusive cases: ($3$ girls and $2$ boys) OR ($4$ girls and $1$ boy).",
+    "explanation": "Case 1 ($3$ girls, $2$ boys): $\\binom{4}{3}\\binom{6}{2} = 4 \\times 15 = 60$ committees. Case 2 ($4$ girls, $1$ boy): $\\binom{4}{4}\\binom{6}{1} = 1 \\times 6 = 6$ committees. Total distinct committees $= 60 + 6 = 66$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-math-qe-b593-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Mathematics",
+    "chapter": "Quadratic Equations (Section B Numerical)",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Study the table of quadratic equations with roots $\\alpha$ and $\\beta$ and identify the correct entries for **(X)**, **(Y)**, and **(Z)**:\n\n| Quadratic Equation | $\\alpha + \\beta$ | $\\alpha\\beta$ | $\\alpha^2 + \\beta^2$ |\n| :--- | :--- | :--- | :--- |\n| $x^2 - 5x + 6 = 0$ | $5$ | $6$ | $13$ |\n| $2x^2 - 6x + 3 = 0$ | **(X)** | $\\frac{3}{2}$ | **(Y)** |\n| $x^2 + 4x + k = 0$ (equal roots) | $-4$ | **(Z)** | $8$ |",
+    "options": [
+      "(X): $3$; (Y): $6$; (Z): $4$",
+      "(X): $6$; (Y): $33$; (Z): $4$",
+      "(X): $3$; (Y): $12$; (Z): $16$",
+      "(X): $-3$; (Y): $6$; (Z): $4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use Vieta's formulas $\\alpha + \\beta = -\\frac{b}{a}$, $\\alpha\\beta = \\frac{c}{a}$, $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta$, and discriminant $b^2 - 4ac = 0$ for equal roots.",
+    "explanation": "For $2x^2 - 6x + 3 = 0$: $\\alpha + \\beta = \\frac{6}{2} = 3$ (X), and $\\alpha^2 + \\beta^2 = 3^2 - 2\\left(\\frac{3}{2}\\right) = 9 - 3 = 6$ (Y). For $x^2 + 4x + k = 0$ to have equal roots, $\\Delta = 4^2 - 4(1)(k) = 0 \\implies k = 4$, so $\\alpha\\beta = k = 4$ (Z).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  }
+]

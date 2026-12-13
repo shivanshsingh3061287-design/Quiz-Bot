@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pe-mac-b640-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a two-sector Keynesian economy, autonomous consumption is $\\bar{C} = ₹100\\text{ crore}$, the marginal propensity to consume is $\\text{MPC} = 0.8$, and autonomous investment is $\\bar{I} = ₹300\\text{ crore}$. Calculate the investment multiplier ($k$) and the equilibrium level of income ($Y^*$).",
+    "options": [
+      "$k = 5$, $Y^* = ₹2000\\text{ crore}$",
+      "$k = 4$, $Y^* = ₹1600\\text{ crore}$",
+      "$k = 5$, $Y^* = ₹1500\\text{ crore}$",
+      "$k = 1.25$, $Y^* = ₹500\\text{ crore}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $k = \\frac{1}{1 - \\text{MPC}}$ and $Y^* = k(\\bar{C} + \\bar{I})$.",
+    "explanation": "The investment multiplier is $k = \\frac{1}{1 - \\text{MPC}} = \\frac{1}{1 - 0.8} = 5$. Autonomous expenditure is $\\bar{C} + \\bar{I} = 100 + 300 = ₹400\\text{ crore}$. Therefore, equilibrium income is $Y^* = 5 \\times 400 = ₹2000\\text{ crore}$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b640-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements about positive integers:\n\n**Statement-I:** The sum of any three consecutive positive integers is always divisible by $3$.\n**Statement-II:** The product of any three consecutive positive integers is always divisible by $6$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Write three consecutive integers as $n, n+1, n+2$ and check both their sum and their factors.",
+    "explanation": "The sum of $n + (n+1) + (n+2) = 3(n+1)$ is always a multiple of $3$ (Statement-I is correct). Among any three consecutive integers, at least one is even (divisible by $2$) and exactly one is divisible by $3$, so their product is always divisible by $2 \\times 3 = 6$ (Statement-II is correct). However, Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-pisi-b640-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a multi-party parliamentary constituency election under the First-Past-the-Post (FPTP) system, $480{,}000$ valid votes are cast. Party A secures $37.5\\%$ of the valid votes, Party B secures $30\\%$, Party C secures $20\\%$, and Independent candidates share the rest. How many valid votes does the winning candidate (Party A) receive, and by what margin does Party A defeat the runner-up (Party B)?",
+    "options": [
+      "$180{,}000$ votes; margin of $36{,}000$ votes",
+      "$180{,}000$ votes; margin of $144{,}000$ votes",
+      "$160{,}000$ votes; margin of $24{,}000$ votes",
+      "$144{,}000$ votes; margin of $36{,}000$ votes"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $37.5\\% = \\frac{3}{8}$ of $480{,}000$ and multiply the percentage difference $(37.5\\% - 30\\% = 7.5\\%)$ by $480{,}000$.",
+    "explanation": "Party A receives $0.375 \\times 480{,}000 = 180{,}000$ votes, while Party B receives $0.30 \\times 480{,}000 = 144{,}000$ votes. Thus Party A wins by a margin of $180{,}000 - 144{,}000 = 36{,}000$ votes.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b640-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "In a family, A is the brother of B, B is the mother of C, D is the father of C, and E is the sister of D. Consider the following two statements:\n\n**Statement-I:** A is the maternal uncle of C.\n**Statement-II:** E is the paternal aunt of C.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Trace C's maternal side (B and her brother A) and paternal side (D and his sister E).",
+    "explanation": "Since B is C's mother and A is B's brother, A is C's maternal uncle (Statement-I is correct). Since D is C's father and E is D's sister, E is C's paternal aunt (Statement-II is correct). The two statements are independent deductions and Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-eng-rci-b640-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding reading comprehension analysis:\n\n**Statement-I:** An author's *tone* reflects their attitude toward the subject or reader, conveyed primarily through word choice (diction) and emphasis.\n**Statement-II:** A passage written in an *objective* or *analytical* tone relies mainly on verifiable evidence and neutral phrasing rather than emotional appeals or hyperbole.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Check both the general definition of tone and the characteristics of an objective/analytical tone.",
+    "explanation": "Both statements are accurate: tone is the writer's attitude signalled by diction and emphasis (Statement-I), and an objective/analytical tone avoids hyperbole and relies on evidence and neutral language (Statement-II). Statement-II illustrates one specific type of tone rather than explaining Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-12-bio-eco-b640-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Ecosystem",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a terrestrial food chain ($\\text{Grass} \\rightarrow \\text{Rabbit} \\rightarrow \\text{Fox} \\rightarrow \\text{Eagle}$), the Net Primary Productivity (NPP) of grass is $20{,}000\\text{ kJ m}^{-2}\\text{ yr}^{-1}$. Assuming Lindeman's $10\\%$ law of energy transfer between successive trophic levels, how much energy is available to the tertiary consumer (Eagle), and what percentage of the producer's NPP is lost before reaching the secondary consumer (Fox)?",
+    "options": [
+      "$20\\text{ kJ m}^{-2}\\text{ yr}^{-1}$ available to Eagle; $99\\%$ lost before Fox",
+      "$200\\text{ kJ m}^{-2}\\text{ yr}^{-1}$ available to Eagle; $90\\%$ lost before Fox",
+      "$2\\text{ kJ m}^{-2}\\text{ yr}^{-1}$ available to Eagle; $99\\%$ lost before Fox",
+      "$20\\text{ kJ m}^{-2}\\text{ yr}^{-1}$ available to Eagle; $99.9\\%$ lost before Fox"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply the $10\\%$ transfer step-by-step from T1 (Grass) to T2 (Rabbit), T3 (Fox), and T4 (Eagle).",
+    "explanation": "Grass (T1) $= 20{,}000\\text{ kJ}$; Rabbit (T2) $= 2000\\text{ kJ}$; Fox (T3, secondary consumer) $= 200\\text{ kJ}$; Eagle (T4, tertiary consumer) $= 20\\text{ kJ m}^{-2}\\text{ yr}^{-1}$. Energy lost before reaching Fox is $20{,}000 - 200 = 19{,}800\\text{ kJ}$, which is $\\frac{19{,}800}{20{,}000} \\times 100\\% = 99\\%$ of the producer's NPP.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-evo-b640-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Evolution",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "In a large randomly mating population in Hardy–Weinberg equilibrium, $9\\%$ of individuals express an autosomal recessive phenotype ($aa$). Calculate the frequency of the dominant allele ($p$) and the percentage of heterozygous carriers ($Aa$) in the population.",
+    "options": [
+      "$p = 0.7$, heterozygous carriers $= 42\\%$",
+      "$p = 0.91$, heterozygous carriers $= 18\\%$",
+      "$p = 0.3$, heterozygous carriers $= 42\\%$",
+      "$p = 0.7$, heterozygous carriers $= 21\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $q^2 = 0.09$ to find $q$, then $p = 1 - q$ and carrier frequency $= 2pq$.",
+    "explanation": "Since $q^2 = 0.09$, the recessive allele frequency is $q = \\sqrt{0.09} = 0.3$. Therefore, $p = 1 - 0.3 = 0.7$, and the heterozygous carrier frequency is $2pq = 2(0.7)(0.3) = 0.42 = 42\\%$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-hhd-b640-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Health and Disease",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In an ELISA-based malaria screening survey of $2000$ residents, $160$ individuals actually carry *Plasmodium* infection. The test kit has $95\\%$ sensitivity (correctly detects $95\\%$ of infected individuals) and $90\\%$ specificity (correctly clears $90\\%$ of uninfected individuals). How many total positive test results (true positives $+$ false positives) are recorded?",
+    "options": [
+      "$336$",
+      "$152$",
+      "$184$",
+      "$356$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute true positives from the $160$ infected people and false positives ($10\\%$) from the $1840$ uninfected people.",
+    "explanation": "True positives $= 0.95 \\times 160 = 152$. Uninfected individuals $= 2000 - 160 = 1840$. False positive rate $= 100\\% - 90\\% = 10\\%$, giving $0.10 \\times 1840 = 184$ false positives. Total positive test results $= 152 + 184 = 336$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-hr-b640-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Human Reproduction",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "During human gametogenesis, how many primary spermatocytes and primary oocytes are minimally required to produce $200$ functional spermatozoa and $200$ functional ova, respectively? Also find the total number of polar bodies formed in producing those $200$ ova (assuming the first polar body does not divide further).",
+    "options": [
+      "$50$ primary spermatocytes, $200$ primary oocytes, $400$ polar bodies",
+      "$200$ primary spermatocytes, $200$ primary oocytes, $200$ polar bodies",
+      "$50$ primary spermatocytes, $50$ primary oocytes, $400$ polar bodies",
+      "$100$ primary spermatocytes, $200$ primary oocytes, $600$ polar bodies"
+    ],
+    "correctIndex": 0,
+    "hint": "Each primary spermatocyte yields $4$ sperms, whereas each primary oocyte yields $1$ ovum and $2$ polar bodies (if the first polar body does not divide).",
+    "explanation": "One primary spermatocyte produces $4$ functional spermatozoa, so $200$ sperms require $\\frac{200}{4} = 50$ primary spermatocytes. One primary oocyte produces $1$ functional ovum along with $1$ first polar body and $1$ second polar body, so $200$ ova require $200$ primary oocytes and generate $200 \\times 2 = 400$ polar bodies.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-mhw-b640-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Microbes in Human Welfare",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A sewage treatment plant processes $4 \\times 10^6\\text{ L}$ of wastewater per day with an initial Biochemical Oxygen Demand (BOD) of $250\\text{ mg L}^{-1}$. Secondary biological treatment using aerobic flocs reduces the BOD by $88\\%$. What is the final BOD concentration and the total mass of oxygen demand removed per day?",
+    "options": [
+      "$30\\text{ mg L}^{-1}$ final BOD; $880\\text{ kg day}^{-1}$ removed",
+      "$220\\text{ mg L}^{-1}$ final BOD; $880\\text{ kg day}^{-1}$ removed",
+      "$30\\text{ mg L}^{-1}$ final BOD; $120\\text{ kg day}^{-1}$ removed",
+      "$25\\text{ mg L}^{-1}$ final BOD; $900\\text{ kg day}^{-1}$ removed"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate $12\\%$ of $250\\text{ mg L}^{-1}$ for the remaining BOD, and convert $\\text{mg}$ to $\\text{kg}$ ($1\\text{ kg} = 10^6\\text{ mg}$).",
+    "explanation": "An $88\\%$ reduction removes $0.88 \\times 250 = 220\\text{ mg L}^{-1}$, leaving a final BOD of $250 - 220 = 30\\text{ mg L}^{-1}$. Total oxygen demand removed per day $= 220\\text{ mg L}^{-1} \\times 4 \\times 10^6\\text{ L} = 880 \\times 10^6\\text{ mg} = 880\\text{ kg day}^{-1}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-mbi-b640-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding prokaryotic molecular genetics:\n\n**Statement-I:** In the *lac* operon of *E. coli*, allolactose acts as an inducer by binding to the repressor protein encoded by the *i* gene, preventing it from blocking the operator and allowing transcription of *lacZ*, *lacY*, and *lacA*.\n**Statement-II:** During DNA replication, both the leading strand and the lagging strand are polymerised in the $3' \\rightarrow 5'$ direction by DNA polymerase III so that Okazaki fragments fuse without DNA ligase.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check the direction of DNA synthesis by DNA polymerase and the enzyme that joins Okazaki fragments.",
+    "explanation": "Statement-I accurately describes *lac* operon induction by allolactose. Statement-II is incorrect because DNA polymerase catalyses polymerisation strictly in the $5' \\rightarrow 3'$ direction on both strands, and DNA ligase is required to join Okazaki fragments on the lagging strand.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-op-b640-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Organisms and Populations",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Population Interaction) with List-II (Classic Example) and choose the correct code:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Mutualism $(+, +)$ | 1. Orchid growing as an epiphyte on a mango branch |\n| B. Commensalism $(+, 0)$ | 2. Koel laying its eggs in a crow's nest |\n| C. Amensalism $(-, 0)$ | 3. *Rhizobium* in root nodules of leguminous plants |\n| D. Brood parasitism $(+, -)$ | 4. *Penicillium* secreting penicillin that inhibits nearby bacteria |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-2, C-4, D-1",
+      "A-4, B-1, C-2, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Epiphytic orchids benefit without harming the mango tree (commensalism), while penicillin harms bacteria without benefiting the fungus (amensalism).",
+    "explanation": "*Rhizobium* and legumes share mutualism (A-3); an epiphytic orchid on a mango branch shows commensalism (B-1); *Penicillium* inhibiting bacteria is amensalism (C-4); and the koel using a crow's nest is brood parasitism (D-2).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-piv-b640-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Principles of Inheritance and Variation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a Mendelian dihybrid cross between two heterozygous pea plants ($RrYy \\times RrYy$, where $R$ = round, $r$ = wrinkled; $Y$ = yellow, $y$ = green) with complete dominance and independent assortment, $1600$ seeds are obtained in the $F_2$ generation. How many seeds are expected to be **round and green**, and how many are expected to be **homozygous for both traits**?",
+    "options": [
+      "$300$ round and green; $400$ homozygous for both traits",
+      "$300$ round and green; $200$ homozygous for both traits",
+      "$900$ round and green; $400$ homozygous for both traits",
+      "$100$ round and green; $100$ homozygous for both traits"
+    ],
+    "correctIndex": 0,
+    "hint": "Use the $9:3:3:1$ phenotypic ratio and count the four double-homozygous genotypes ($RRYY, RRyy, rrYY, rryy$) out of $16$.",
+    "explanation": "In a $9:3:3:1$ dihybrid $F_2$ ratio, round and green ($R\\_yy$) accounts for $\\frac{3}{16} \\times 1600 = 300$ seeds. The four double-homozygous genotypes ($RRYY, RRyy, rrYY, rryy$) each occur with probability $\\frac{1}{16}$, giving $\\frac{4}{16} \\times 1600 = 400$ seeds.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-rh-b640-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Reproductive Health",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding intrauterine devices (IUDs):\n\n**Statement-I:** Copper-releasing IUDs such as CuT and Multiload 375 release $\\text{Cu}^{2+}$ ions that suppress sperm motility and reduce the fertilising capacity of sperms.\n**Statement-II:** Hormone-releasing IUDs such as Progestasert and LNG-20 make the uterus unsuitable for implantation and render the cervix hostile to sperms.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the mechanisms of copper-releasing versus hormone-releasing IUDs in NCERT Class 12 Biology.",
+    "explanation": "Both statements are correct and describe two distinct categories of medicated IUDs: copper-releasing IUDs (CuT, Multiload 375) inhibit sperm motility and fertilising capacity (Statement-I), while hormone-releasing IUDs (Progestasert, LNG-20) prevent implantation and make the cervix hostile to sperms (Statement-II). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-bio-srfp-b640-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Biology",
+    "chapter": "Sexual Reproduction in Flowering Plants",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding angiosperm female gametophyte development and fertilisation:\n\n**Statement-I:** A typical mature angiosperm embryo sac is $7$-celled and $8$-nucleate, consisting of a $3$-celled egg apparatus, $3$ antipodal cells, and a large central cell with $2$ polar nuclei.\n**Statement-II:** During double fertilisation, one male gamete fuses with the egg cell to form a triploid primary endosperm nucleus (PEN), while the other male gamete fuses with the two polar nuclei to form a diploid zygote.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check which fusion produces the diploid zygote and which produces the triploid PEN.",
+    "explanation": "A typical Polygonum-type mature embryo sac is indeed $7$-celled and $8$-nucleate (Statement-I is correct). Statement-II reverses the products of double fertilisation: syngamy (male gamete + egg cell) forms the diploid zygote ($2n$), whereas triple fusion (male gamete + two polar nuclei) forms the triploid primary endosperm nucleus ($3n$).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

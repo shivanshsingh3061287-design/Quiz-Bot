@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-gs1-st-b665-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements regarding satellite orbits:\n\n**Statement-I:** A geostationary satellite orbits Earth in the equatorial plane at an altitude of about $35,786\\text{ km}$ with an orbital period matching Earth's rotation, appearing stationary over a fixed longitude.\n**Statement-II:** Earth-observation (remote-sensing) satellites are commonly placed in lower-altitude Sun-synchronous polar orbits ($600$–$900\\text{ km}$) so that they pass over any given latitude at nearly the same local solar time.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Compare the purpose and orbital characteristics of geostationary orbits versus Sun-synchronous polar orbits.",
+    "explanation": "Both statements accurately describe two distinct satellite orbits: geostationary orbits at $\\approx 35,786\\text{ km}$ above the equator (used for communications/weather) and Sun-synchronous polar orbits at $600$–$900\\text{ km}$ (used for Earth observation). Statement-II does not explain Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-ied-b665-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements on India's post-independence economic development:\n\n**Statement-I:** The Green Revolution in India during the late 1960s relied on High-Yielding Variety (HYV) seeds, chemical fertilizers, and assured irrigation, substantially increasing wheat and rice production.\n**Statement-II:** The New Economic Policy of 1991 abolished the Reserve Bank of India (RBI) as the central bank and transferred monetary policy authority to the Securities and Exchange Board of India (SEBI).\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the distinct roles of RBI (central bank) and SEBI (capital market regulator).",
+    "explanation": "The Green Revolution used HYV seeds, fertilizers, and irrigation to boost food-grain output (Statement-I is correct). The 1991 reforms did not abolish the RBI; the RBI remained India's central bank, while SEBI was given statutory powers in 1992 to regulate securities markets (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b665-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements about consecutive integers:\n\n**Statement-I:** The sum of any five consecutive integers is always divisible by $5$.\n**Statement-II:** The sum of any four consecutive integers is always divisible by $4$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Test small examples such as $1 + 2 + 3 + 4$ for Statement-II.",
+    "explanation": "Five consecutive integers can be written as $(n-2)+(n-1)+n+(n+1)+(n+2) = 5n$, which is always divisible by $5$ (Statement-I is correct). Four consecutive integers sum to $n+(n+1)+(n+2)+(n+3) = 4n+6$, which leaves a remainder of $2$ when divided by $4$ (e.g., $1+2+3+4 = 10$), so it is never divisible by $4$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-im-b665-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Introductory Microeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 65,
+    "question": "**Case Study:** A bookstore sells a novel at ₹$200$ per copy and sells $100$ copies per week. When it reduces the price to ₹$160$ per copy, weekly sales increase to $150$ copies.\n\nUsing the percentage method, what is the magnitude of the price elasticity of demand ($|e_d|$), and how does weekly total revenue change?",
+    "options": [
+      "$|e_d| = 2.5$, and total revenue increases from ₹$20,000$ to ₹$24,000$",
+      "$|e_d| = 0.4$, and total revenue decreases from ₹$24,000$ to ₹$20,000$",
+      "$|e_d| = 2.5$, and total revenue remains unchanged at ₹$20,000$",
+      "$|e_d| = 1.5$, and total revenue increases from ₹$20,000$ to ₹$24,000$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\%\\Delta Q / \\%\\Delta P$ and compare $P_1 Q_1$ with $P_2 Q_2$.",
+    "explanation": "Step 1: $\\%\\Delta Q = \\frac{150 - 100}{100} \\times 100\\% = +50\\%$. Step 2: $\\%\\Delta P = \\frac{160 - 200}{200} \\times 100\\% = -20\\%$. Step 3: $|e_d| = \\left|\\frac{50\\%}{-20\\%}\\right| = 2.5$. Step 4: Total revenue rises from $200 \\times 100 = $₹$20,000$ to $160 \\times 150 = $₹$24,000$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-clr-b665-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "In a row of $40$ students facing north, Priya is $14\\text{th}$ from the left end and Rohan is $18\\text{th}$ from the right end. Evaluate the following two statements:\n\n**Statement-I:** Rohan is $23\\text{rd}$ from the left end of the row.\n**Statement-II:** There are exactly $9$ students standing between Priya and Rohan.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Position from left $= \\text{Total} - (\\text{Position from right}) + 1$, and students strictly between $14\\text{th}$ and $23\\text{rd}$ is $23 - 14 - 1$.",
+    "explanation": "Rohan's rank from the left end is $40 - 18 + 1 = 23\\text{rd}$ (Statement-I is correct). The number of students strictly between the $14\\text{th}$ and $23\\text{rd}$ positions is $23 - 14 - 1 = 8$, not $9$ (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cbse-11-math-stat-b665-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Statistics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "For the five observations $4, 8, 10, 12, 16$, calculate the arithmetic mean ($\\bar{x}$), variance ($\\sigma^2$), and standard deviation ($\\sigma$).",
+    "options": [
+      "$\\bar{x} = 10,\\; \\sigma^2 = 16,\\; \\sigma = 4$",
+      "$\\bar{x} = 10,\\; \\sigma^2 = 20,\\; \\sigma = 2\\sqrt{5}$",
+      "$\\bar{x} = 10,\\; \\sigma^2 = 12,\\; \\sigma = 2\\sqrt{3}$",
+      "$\\bar{x} = 12,\\; \\sigma^2 = 16,\\; \\sigma = 4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the mean first, then average the squared deviations $(x_i - \\bar{x})^2$.",
+    "explanation": "Step 1: $\\bar{x} = \\frac{4 + 8 + 10 + 12 + 16}{5} = \\frac{50}{5} = 10$. Step 2: Squared deviations are $(-6)^2 = 36$, $(-2)^2 = 4$, $0^2 = 0$, $2^2 = 4$, $6^2 = 36$, summing to $80$. Step 3: Variance $\\sigma^2 = \\frac{80}{5} = 16$, and standard deviation $\\sigma = \\sqrt{16} = 4$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-sl-b665-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Straight Lines",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding straight lines in the coordinate plane:\n\n**Statement-I:** Two non-vertical lines with slopes $m_1$ and $m_2$ are perpendicular to each other if and only if $m_1 m_2 = -1$.\n**Statement-II:** The perpendicular distance from the point $(3, 4)$ to the line $3x + 4y - 5 = 0$ is $4$ units.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $d = \\frac{|Ax_0 + By_0 + C|}{\\sqrt{A^2 + B^2}}$ to check Statement-II.",
+    "explanation": "Perpendicular non-vertical lines satisfy $m_1 m_2 = -1$ (Statement-I is correct). The distance from $(3, 4)$ to $3x + 4y - 5 = 0$ is $\\frac{|3(3) + 4(4) - 5|}{\\sqrt{3^2 + 4^2}} = \\frac{20}{5} = 4$ units (Statement-II is correct). Statement-II is an independent calculation and does not explain Statement-I.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-tf-b665-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Trigonometric Functions",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Given below are two statements: one labelled as **Assertion (A)** and the other labelled as **Reason (R)**.\n\n**Assertion (A):** $\\sin\\left(\\frac{31\\pi}{3}\\right) = \\frac{\\sqrt{3}}{2}$.\n**Reason (R):** The sine function is periodic with period $2\\pi$, so $\\sin(2n\\pi + \\theta) = \\sin\\theta$ for every integer $n$.\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Rewrite $\\frac{31\\pi}{3}$ as $10\\pi + \\frac{\\pi}{3}$.",
+    "explanation": "Since $\\frac{31\\pi}{3} = 5(2\\pi) + \\frac{\\pi}{3}$, the $2\\pi$-periodicity of $\\sin x$ in Reason (R) directly gives $\\sin\\left(\\frac{31\\pi}{3}\\right) = \\sin\\left(\\frac{\\pi}{3}\\right) = \\frac{\\sqrt{3}}{2}$. Thus both (A) and (R) are true, and (R) is the correct explanation of (A).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phys-grav-b665-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Gravitation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Taking Earth's radius as $R = 6400\\text{ km}$ and the surface acceleration due to gravity as $g = 10\\text{ m s}^{-2}$, find the height $h$ above Earth's surface at which the acceleration due to gravity drops to $2.5\\text{ m s}^{-2}$, and calculate the gravitational potential energy $U$ of a $2\\text{ kg}$ satellite at that height (using $U = -\\frac{mgR^2}{R+h}$).",
+    "options": [
+      "$h = 6400\\text{ km}$ and $U = -6.4 \\times 10^7\\text{ J}$",
+      "$h = 3200\\text{ km}$ and $U = -6.4 \\times 10^7\\text{ J}$",
+      "$h = 6400\\text{ km}$ and $U = -1.28 \\times 10^8\\text{ J}$",
+      "$h = 12800\\text{ km}$ and $U = -3.2 \\times 10^7\\text{ J}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $g' = g\\left(\\frac{R}{R+h}\\right)^2$ to find $R + h$ in terms of $R$.",
+    "explanation": "Step 1: $g' = g\\left(\\frac{R}{R+h}\\right)^2 \\Rightarrow 2.5 = 10\\left(\\frac{R}{R+h}\\right)^2 \\Rightarrow \\frac{R}{R+h} = \\frac{1}{2} \\Rightarrow h = R = 6400\\text{ km}$. Step 2: $U = -\\frac{mgR^2}{2R} = -\\frac{1}{2}mgR = -\\frac{1}{2}(2)(10)(6.4 \\times 10^6) = -6.4 \\times 10^7\\text{ J}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phys-kt-b665-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Kinetic Theory",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "The table below lists thermodynamic properties of three rigid ideal gases using the equipartition theorem ($R$ is the universal gas constant):\n\n| Gas Type | Degrees of Freedom ($f$) | Molar Specific Heat $C_V$ | Adiabatic Index $\\gamma = C_P / C_V$ |\n|---|---|---|---|\n| Monatomic (e.g., $\\text{He}$) | $3$ | $\\frac{3}{2}R$ | **$X$** |\n| Diatomic rigid (e.g., $\\text{N}_2$) | $5$ | **$Y$** | $\\frac{7}{5}$ |\n| Non-linear polyatomic rigid (e.g., $\\text{CH}_4$) | $6$ | $3R$ | **$Z$** |\n\nIdentify the correct values of $X$, $Y$, and $Z$:",
+    "options": [
+      "$X = \\frac{5}{3},\\; Y = \\frac{5}{2}R,\\; Z = \\frac{4}{3}$",
+      "$X = \\frac{7}{5},\\; Y = \\frac{7}{2}R,\\; Z = \\frac{4}{3}$",
+      "$X = \\frac{5}{3},\\; Y = \\frac{3}{2}R,\\; Z = \\frac{7}{5}$",
+      "$X = \\frac{4}{3},\\; Y = \\frac{5}{2}R,\\; Z = \\frac{5}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $C_V = \\frac{f}{2}R$, $C_P = C_V + R$, and $\\gamma = 1 + \\frac{2}{f}$.",
+    "explanation": "From $\\gamma = 1 + \\frac{2}{f}$ and $C_V = \\frac{f}{2}R$: for $f = 3$, $X = 1 + \\frac{2}{3} = \\frac{5}{3}$; for $f = 5$, $Y = \\frac{5}{2}R$; for $f = 6$, $Z = 1 + \\frac{2}{6} = \\frac{4}{3}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phys-lom-b665-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Laws of Motion",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 50,
+    "question": "Consider the following two statements regarding Newton's Third Law of Motion:\n\n**Statement-I:** Action and reaction forces never cancel each other out when determining the net force acting on a single object.\n**Statement-II:** Action and reaction forces are equal in magnitude and opposite in direction, and they always act on two different interacting bodies.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Forces can only cancel out when they act on the same free body.",
+    "explanation": "Both statements are correct, and Statement-II directly explains Statement-I: because the action force acts on one body and the reaction force acts on the other body, they do not act on the same object and therefore cannot cancel each other in a single body's free-body diagram.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phys-mpf-b665-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Fluids",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding ideal fluid flow:\n\n**Statement-I:** In steady, incompressible, non-viscous streamline flow through a horizontal pipe of varying cross-section, the fluid pressure is lower in narrower sections where the flow speed is higher.\n**Statement-II:** By Bernoulli's equation along a horizontal streamline ($P + \\frac{1}{2}\\rho v^2 = \\text{constant}$), an increase in kinetic energy per unit volume ($\\frac{1}{2}\\rho v^2$) must be balanced by a decrease in static pressure $P$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $P + \\frac{1}{2}\\rho v^2 = \\text{constant}$ at constant height.",
+    "explanation": "Both statements are correct, and Statement-II directly explains Statement-I via conservation of energy along a horizontal streamline (Bernoulli's principle).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phys-mps-b665-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Mechanical Properties of Solids",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements on elasticity of materials:\n\n**Statement-I:** Within the elastic limit, Young's modulus ($Y$) is defined as the ratio of longitudinal stress to longitudinal strain and has the SI unit $\\text{N m}^{-2}$ (or $\\text{Pa}$).\n**Statement-II:** Steel has a smaller Young's modulus than rubber because rubber stretches much more easily under a small applied load.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Since $Y = \\frac{\\text{stress}}{\\text{strain}}$, a smaller strain for a given stress means a LARGER Young's modulus.",
+    "explanation": "Young's modulus is longitudinal stress divided by dimensionless strain, so its SI unit is $\\text{Pa}$ (Statement-I is correct). Because steel produces a much smaller strain than rubber for the same stress, steel has a much *larger* Young's modulus than rubber (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phys-mip-b665-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Plane",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 65,
+    "question": "**Case Study:** A ball is projected from level ground with an initial speed $u = 40\\text{ m s}^{-1}$ at an angle $\\theta = 30^\\circ$ above the horizontal (take $g = 10\\text{ m s}^{-2}$ and neglect air resistance).\n\nWhat are the total time of flight ($T$) and the maximum height ($H$) reached by the ball?",
+    "options": [
+      "$T = 4\\text{ s}$ and $H = 20\\text{ m}$",
+      "$T = 8\\text{ s}$ and $H = 80\\text{ m}$",
+      "$T = 4\\text{ s}$ and $H = 40\\text{ m}$",
+      "$T = 2\\text{ s}$ and $H = 20\\text{ m}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $u_y = u\\sin 30^\\circ = 20\\text{ m s}^{-1}$ in $T = \\frac{2u_y}{g}$ and $H = \\frac{u_y^2}{2g}$.",
+    "explanation": "Step 1: Vertical component $u_y = 40\\sin 30^\\circ = 20\\text{ m s}^{-1}$. Step 2: Time of flight $T = \\frac{2u_y}{g} = \\frac{2 \\times 20}{10} = 4\\text{ s}$. Step 3: Maximum height $H = \\frac{u_y^2}{2g} = \\frac{20^2}{2 \\times 10} = \\frac{400}{20} = 20\\text{ m}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-phys-misl-b665-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Physics",
+    "chapter": "Motion in a Straight Line",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 55,
+    "question": "Consider the following two statements regarding one-dimensional kinematics:\n\n**Statement-I:** The signed area under a velocity–time ($v$–$t$) graph over a given time interval equals the displacement of the particle during that interval.\n**Statement-II:** If a particle's instantaneous velocity is zero at a given instant (such as at the highest point of a ball thrown vertically upward), its instantaneous acceleration must also be zero at that instant.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "What is the acceleration of a ball at the top of its vertical flight?",
+    "explanation": "Integrating $v = \\frac{dx}{dt}$ shows that the area under the $v$–$t$ curve gives displacement (Statement-I is correct). At the highest point of vertical motion under gravity, velocity is instantaneously zero, yet acceleration remains $g \\approx 9.8\\text{ m s}^{-2}$ downward (Statement-II is incorrect).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pol-mac-b588-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 90,
+    "question": "In a two-sector Keynesian economy, the Marginal Propensity to Consume (MPC) is $0.75$. If autonomous investment increases by $₹400\\text{ crore}$, calculate the investment multiplier ($k$), the total increase in equilibrium national income ($\\Delta Y$), and the induced increase in consumption ($\\Delta C$).",
+    "options": [
+      "$k = 4$; $\\Delta Y = ₹1{,}600\\text{ crore}$; $\\Delta C = ₹1{,}200\\text{ crore}$",
+      "$k = 4$; $\\Delta Y = ₹1{,}600\\text{ crore}$; $\\Delta C = ₹400\\text{ crore}$",
+      "$k = 1.33$; $\\Delta Y = ₹533.33\\text{ crore}$; $\\Delta C = ₹400\\text{ crore}$",
+      "$k = 5$; $\\Delta Y = ₹2{,}000\\text{ crore}$; $\\Delta C = ₹1{,}500\\text{ crore}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $k = \\frac{1}{1 - \\text{MPC}}$, then $\\Delta Y = k \\times \\Delta I$, and finally $\\Delta C = \\text{MPC} \\times \\Delta Y$.",
+    "explanation": "The investment multiplier is $k = \\frac{1}{1 - \\text{MPC}} = \\frac{1}{1 - 0.75} = \\frac{1}{0.25} = 4$. Therefore, the total increase in national income is $\\Delta Y = k \\times \\Delta I = 4 \\times 400 = ₹1{,}600\\text{ crore}$, and the induced consumption increase is $\\Delta C = \\text{MPC} \\times \\Delta Y = 0.75 \\times 1{,}600 = ₹1{,}200\\text{ crore}$.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-iesd-b588-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Study the following table of Reserve Bank of India (RBI) monetary policy instruments and identify the correct entries for **(X)**, **(Y)**, and **(Z)**:\n\n| Monetary Policy Instrument | Operational Meaning | Impact of an Increase on Money Supply |\n| :--- | :--- | :--- |\n| Repo Rate | **(X)** | Contracts money supply |\n| Cash Reserve Ratio (CRR) | Percentage of Net Demand and Time Liabilities (NDTL) banks must hold with RBI as cash | **(Y)** |\n| Statutory Liquidity Ratio (SLR) | **(Z)** | Contracts money supply |",
+    "options": [
+      "(X): Rate at which RBI lends short-term funds to commercial banks against government securities; (Y): Contracts money supply; (Z): Percentage of NDTL banks must maintain in liquid assets (cash, gold, or approved securities)",
+      "(X): Rate at which RBI borrows funds from commercial banks; (Y): Expands money supply; (Z): Percentage of total deposits lent to priority sectors",
+      "(X): Rate at which RBI lends long-term funds without collateral; (Y): Contracts money supply; (Z): Minimum capital-to-risk-weighted-assets ratio",
+      "(X): Rate at which RBI lends short-term funds to commercial banks against government securities; (Y): Expands money supply; (Z): Percentage of NDTL banks must hold abroad"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish Repo Rate (RBI lending to banks) from Reverse Repo Rate, and remember that raising CRR locks up more lendable reserves.",
+    "explanation": "Repo Rate is the interest rate at which the RBI provides short-term liquidity to commercial banks against eligible government securities. Raising CRR requires banks to park a higher share of NDTL as cash with the RBI, reducing their credit-creation capacity and contracting money supply. SLR is the share of NDTL that banks must maintain in specified liquid assets such as cash, gold, or unencumbered approved securities.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-pisi-b588-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "In a hypothetical $543$-member Lok Sabha election, Party A wins $38\\%$ of the total seats (rounded to the nearest integer), Party B wins $24\\%$ of the total seats (rounded to the nearest integer), and regional allies of Party A win $14$ seats more than half of Party B's seats. What is the combined seat strength of the Party A-led coalition, and by how many seats does it exceed the simple majority mark of $272$?",
+    "options": [
+      "$285$ seats; exceeds majority mark by $13$ seats",
+      "$271$ seats; short of majority mark by $1$ seat",
+      "$285$ seats; exceeds majority mark by $14$ seats",
+      "$298$ seats; exceeds majority mark by $26$ seats"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $0.38 \\times 543$ and $0.24 \\times 543$ first, round each to the nearest whole number, then find the allies' seats as $\\frac{\\text{Party B}}{2} + 14$.",
+    "explanation": "Party A seats $= 0.38 \\times 543 = 206.34 \\approx 206$. Party B seats $= 0.24 \\times 543 = 130.32 \\approx 130$. Regional allies' seats $= \\frac{130}{2} + 14 = 65 + 14 = 79$. Combined strength of the Party A-led coalition $= 206 + 79 = 285$ seats, which exceeds the simple majority mark of $272$ by $285 - 272 = 13$ seats.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ip-b588-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Question: A Bill dealing exclusively with the imposition and abolition of a central tax and the appropriation of moneys out of the Consolidated Fund of India is passed by the Lok Sabha and transmitted to the Rajya Sabha. The Rajya Sabha holds the Bill for $10$ days and returns it to the Lok Sabha with three recommendations for amendment. Under the Constitution of India, which of the following statements accurately describes the constitutional position?",
+    "options": [
+      "The Lok Sabha may accept or reject all or any of the recommendations of the Rajya Sabha, and the President cannot return the Bill to Parliament for reconsideration",
+      "The Rajya Sabha's recommendations are binding on the Lok Sabha, and a joint sitting must be summoned if the Lok Sabha disagrees",
+      "The President must return the Bill to the Lok Sabha for reconsideration of the Rajya Sabha's amendments under Article 111",
+      "The Bill automatically lapses because the Rajya Sabha failed to pass it without amendments within $10$ days"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the Bill under Article 110 and apply the procedure laid down in Articles 109 and 111.",
+    "explanation": "A Bill containing only provisions listed in Article 110 (such as imposition/abolition of taxes and appropriation from the Consolidated Fund of India) is a Money Bill. Under Article 109, the Rajya Sabha must return it within $14$ days with or without recommendations, and the Lok Sabha is free to accept or reject any or all of them. Under Article 111, the President may give or withhold assent to a Money Bill, but cannot return it for reconsideration.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-eng-rci-b588-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Reading Comprehension & Inference",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Read the excerpt below and evaluate the two statements that follow:\n\n*\"While algorithmic recommendation engines lower search costs by surfacing content aligned with a user's past clicks, they simultaneously narrow serendipitous discovery—creating feedback loops in which novel perspectives are systematically filtered out before users even realize they exist.\"*\n\n**Statement-I:** The author implies that algorithmic recommendation engines involve a trade-off between user convenience and breadth of intellectual exposure.\n**Statement-II:** The author explicitly advocates banning algorithmic recommendation engines to restore serendipitous discovery.\n\nWhich of the following is correct?",
+    "options": [
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Both Statement-I and Statement-II are correct",
+      "Both Statement-I and Statement-II are incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Check whether the passage prescribes a policy ban or merely analyses a functional tension.",
+    "explanation": "Statement-I accurately captures the central contrast in the excerpt: lower search costs (convenience) versus narrowed serendipitous discovery and filtered-out novel perspectives (reduced breadth of exposure). Statement-II is incorrect because the excerpt analyses this feedback loop without advocating a ban.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-12-cs-dsn-b588-06",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Data Structures (Stacks) & Networking",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "Evaluate the postfix expression `5, 3, 2, *, +, 8, 4, /, -` using a stack. What is the final evaluated value, and what is the maximum number of elements present on the stack at any instant during evaluation?",
+    "options": [
+      "Final value $= 9$; maximum stack size $= 3$",
+      "Final value $= 9$; maximum stack size $= 4$",
+      "Final value $= 13$; maximum stack size $= 3$",
+      "Final value $= 7$; maximum stack size $= 2$"
+    ],
+    "correctIndex": 0,
+    "hint": "Trace each push and pop operation left to right; remember that for `a, b, /` the result is `a / b`.",
+    "explanation": "Tracing left to right: push `5` `[5]`, push `3` `[5,3]`, push `2` `[5,3,2]` (size $3$), `*` pops `2,3` and pushes `6` `[5,6]`, `+` pops `6,5` and pushes `11` `[11]`, push `8` `[11,8]`, push `4` `[11,8,4]` (size $3$), `/` pops `4,8` and pushes `2` `[11,2]`, `-` pops `2,11` and pushes `9` `[9]`. Thus the final value is $9$ and the maximum stack size reached is $3$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-cs-dms-b588-07",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Database Management & SQL",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A relation `STUDENT` has $5$ attributes and $10$ tuples, and a relation `COURSE` has $3$ attributes and $4$ tuples. If a SQL query computes the Cartesian product `STUDENT CROSS JOIN COURSE` and then applies a `WHERE` clause that filters out $60\\%$ of the resulting rows, what are the **degree** and **cardinality** of the final output relation?",
+    "options": [
+      "Degree $= 8$, Cardinality $= 16$",
+      "Degree $= 15$, Cardinality $= 16$",
+      "Degree $= 8$, Cardinality $= 40$",
+      "Degree $= 8$, Cardinality $= 24$"
+    ],
+    "correctIndex": 0,
+    "hint": "In a Cartesian product, degrees add and cardinalities multiply; a `WHERE` filter reduces cardinality without altering degree.",
+    "explanation": "The Cartesian product of two relations with degrees $5$ and $3$ has degree $5 + 3 = 8$, and its cardinality is $10 \\times 4 = 40$ tuples. Filtering out $60\\%$ of the rows via `WHERE` leaves $40 \\times (1 - 0.60) = 16$ tuples, while the degree remains $8$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-cs-efh-b588-08",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Computer Science",
+    "chapter": "Exception & File Handling in Python",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Python File/Exception Construct) with List-II (Runtime Behaviour) and select the correct option:\n\n**List-I**\nA. `'rb+'` mode\nB. `'ab'` mode\nC. `f.seek(10, 1)`\nD. `finally:` block\n\n**List-II**\n1. Executes unconditionally after `try`/`except`, whether an exception occurred or not\n2. Opens a binary file for both reading and writing with pointer at start; raises `FileNotFoundError` if absent\n3. Moves the binary file pointer $10$ bytes forward relative to the current position\n4. Opens a binary file for appending only; creates the file if absent",
+    "options": [
+      "A-2, B-4, C-3, D-1",
+      "A-4, B-2, C-3, D-1",
+      "A-2, B-4, C-1, D-3",
+      "A-3, B-4, C-2, D-1"
+    ],
+    "correctIndex": 0,
+    "hint": "In `seek(offset, whence)`, `whence=1` means relative to the current position, and `'r+'`/`'rb+'` require the file to already exist.",
+    "explanation": "`'rb+'` opens an existing binary file for reading and writing at the start (A-2). `'ab'` opens a binary file for appending and creates it if missing (B-4). `f.seek(10, 1)` advances the pointer $10$ bytes from the current position (`whence=1`) (C-3). A `finally:` block always executes regardless of whether an exception was raised (D-1).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-eng-flam-b588-09",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Flamingo — Prose & Poetry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Case-Based Extract: Read the lines from Pablo Neruda's *Keeping Quiet* and answer the question:\n\n*\"Now we will count to twelve / and we will all keep still. / For once on the face of the Earth / let's not speak in any language, / let's stop for one second, / and not move our arms so much.\"*\n\nIn the context of the poem, what do \"not speak in any language\" and \"not move our arms so much\" primarily symbolise?",
+    "options": [
+      "Suspending linguistic/national barriers and halting both frantic labour and armed violence for quiet introspection",
+      "Permanent abandonment of all human communication and industrial production across the globe",
+      "A literal physical paralysis caused by counting aloud to twelve",
+      "Refusing to learn foreign languages while continuing military preparations"
+    ],
+    "correctIndex": 0,
+    "hint": "Consider the pun on \"arms\" (human limbs and weapons) and how language differences divide people.",
+    "explanation": "Neruda uses \"not speak in any language\" to urge humanity to set aside linguistic and national divisions, and uses the pun \"not move our arms so much\" to call for a brief pause from both relentless mechanical work and armed conflict so that quiet introspection can foster universal brotherhood.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-eng-rcw-b588-10",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Creative Writing",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (CBSE Class 12 Writing Task) with List-II (Essential Format Convention) and select the correct code:\n\n**List-I**\nA. Notice Writing\nB. Job Application\nC. Formal Invitation (Card Format)\nD. Letter to the Editor\n\n**List-II**\n1. Accompanied by a structured Bio-data / Resume\n2. Enclosed in a box with issuing authority, date, heading, and ~50-word limit\n3. Highlights a public issue to raise awareness, closing with a formal subscription such as \"Yours truly\"\n4. Written in the third person without a personal signature at the end",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-4, B-1, C-2, D-3",
+      "A-2, B-3, C-4, D-1",
+      "A-1, B-2, C-4, D-3"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall which format requires a box and ~50 words, which requires a Bio-data, and which uses third-person card phrasing.",
+    "explanation": "A Notice must be enclosed in a box within ~50 words with issuing authority, date, and heading (A-2). A Job Application includes a cover letter and a Bio-data/Resume (B-1). A Formal Printed Card Invitation uses third-person phrasing without a personal signature (C-4). A Letter to the Editor raises public awareness and uses a formal complimentary close such as \"Yours truly\" (D-3).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-eng-vis-b588-11",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "English Core",
+    "chapter": "Vistas",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Study the following table of chapters from *Vistas* (NCERT Class 12) and identify the correct entries for **(X)**, **(Y)**, and **(Z)**:\n\n| Chapter | Author | Central Focus / Protagonist |\n| :--- | :--- | :--- |\n| The Third Level | Jack Finney | **(X)** |\n| The Tiger King | **(Y)** | Satire on royal arrogance and the irony of fate |\n| On the Face of It | Susan Hill | **(Z)** |",
+    "options": [
+      "(X): Charley's psychological escapism from modern insecurity into 1894 Galesburg; (Y): Kalki; (Z): Derry and Mr. Lamb overcoming alienation and physical disability",
+      "(X): Dr. Sadao's moral dilemma over treating an enemy soldier; (Y): Pearl S. Buck; (Z): Zitkala-Sa's resistance to cultural assimilation",
+      "(X): Charley's psychological escapism from modern insecurity into 1894 Galesburg; (Y): Tishani Doshi; (Z): Bama's awakening against caste discrimination",
+      "(X): Evans's prison escape plan; (Y): Kalki; (Z): Jo's disagreement with Jack's bedtime story ending"
+    ],
+    "correctIndex": 0,
+    "hint": "Match Jack Finney's protagonist Charley, the Tamil satirist pen-name Kalki, and Susan Hill's play featuring Derry and Mr. Lamb.",
+    "explanation": "In *The Third Level* by Jack Finney, Charley imagines a third level at Grand Central Station as an escape to peaceful 1894 Galesburg. *The Tiger King* is written by Kalki (Ramaswamy Aiyer Krishnamurthy). *On the Face of It* by Susan Hill portrays Derry and Mr. Lamb helping each other overcome isolation and prejudice.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-math-aod-b588-12",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Derivatives",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** The function $f(x) = x^3 - 3x^2 + 3x - 100$ is strictly increasing on $\\mathbb{R}$.\n**Reason (R):** Its derivative $f'(x) = 3(x - 1)^2 \\ge 0$ for all $x \\in \\mathbb{R}$, and $f'(x) = 0$ only at the isolated point $x = 1$.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Differentiate $f(x)$ and factor $3x^2 - 6x + 3$. Check if $f'(x) = 0$ on any interval of positive length.",
+    "explanation": "Differentiating gives $f'(x) = 3x^2 - 6x + 3 = 3(x^2 - 2x + 1) = 3(x - 1)^2 \\ge 0$ for all $x \\in \\mathbb{R}$. Since $f'(x) = 0$ only at the single isolated point $x = 1$ (and not on any open interval), $f(x)$ is strictly increasing on all of $\\mathbb{R}$. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-math-aoi-b588-13",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Application of Integrals",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Find the area (in square units) of the finite region bounded by the parabola $y = x^2$ and the horizontal line $y = 4$.",
+    "options": [
+      "$\\frac{32}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{8}{3}$",
+      "$\\frac{64}{3}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the points of intersection by setting $x^2 = 4$, then evaluate $2\\int_0^2 (4 - x^2)\\,dx$ using symmetry.",
+    "explanation": "Setting $x^2 = 4$ gives $x = -2$ and $x = 2$. By symmetry about the $y$-axis, the bounded area is $A = 2\\int_0^2 (4 - x^2)\\,dx = 2\\left[4x - \\frac{x^3}{3}\\right]_0^2 = 2\\left(8 - \\frac{8}{3}\\right) = 2\\left(\\frac{16}{3}\\right) = \\frac{32}{3}$ square units.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-math-cd-b588-14",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Continuity and Differentiability",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 120,
+    "question": "If $x = a(\\theta - \\sin\\theta)$ and $y = a(1 - \\cos\\theta)$ with $a > 0$, find the values of $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$ at $\\theta = \\frac{\\pi}{2}$.",
+    "options": [
+      "$\\frac{dy}{dx} = 1$ and $\\frac{d^2y}{dx^2} = -\\frac{1}{a}$",
+      "$\\frac{dy}{dx} = 1$ and $\\frac{d^2y}{dx^2} = \\frac{1}{a}$",
+      "$\\frac{dy}{dx} = -1$ and $\\frac{d^2y}{dx^2} = -\\frac{1}{2a}$",
+      "$\\frac{dy}{dx} = 0$ and $\\frac{d^2y}{dx^2} = -\\frac{1}{a}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\frac{dy}{dx} = \\frac{dy/d\\theta}{dx/d\\theta} = \\cot\\left(\\frac{\\theta}{2}\\right)$, then use $\\frac{d^2y}{dx^2} = \\frac{d}{d\\theta}\\left(\\frac{dy}{dx}\\right) \\cdot \\frac{1}{dx/d\\theta}$.",
+    "explanation": "We have $\\frac{dx}{d\\theta} = a(1 - \\cos\\theta)$ and $\\frac{dy}{d\\theta} = a\\sin\\theta$, so $\\frac{dy}{dx} = \\frac{\\sin\\theta}{1 - \\cos\\theta} = \\cot\\left(\\frac{\\theta}{2}\\right)$. At $\\theta = \\frac{\\pi}{2}$, $\\frac{dy}{dx} = \\cot\\left(\\frac{\\pi}{4}\\right) = 1$. Next, $\\frac{d^2y}{dx^2} = -\\frac{1}{2}\\csc^2\\left(\\frac{\\theta}{2}\\right) \\cdot \\frac{1}{a(1 - \\cos\\theta)}$. At $\\theta = \\frac{\\pi}{2}$, $\\csc^2\\left(\\frac{\\pi}{4}\\right) = 2$ and $1 - \\cos\\left(\\frac{\\pi}{2}\\right) = 1$, giving $\\frac{d^2y}{dx^2} = -\\frac{1}{2}(2)\\left(\\frac{1}{a}\\right) = -\\frac{1}{a}$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  },
+  {
+    "id": "cbse-12-math-det-b588-15",
+    "exam": "CBSE-12",
+    "classLevel": "Class 12",
+    "subject": "Mathematics",
+    "chapter": "Determinants",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Case-Based Question: Let $A$ be a $3 \\times 3$ non-singular square matrix with $|A| = 5$, and define a new matrix $B = 2\\,\\text{adj}(A)$. Using determinant properties for matrices of order $n = 3$, what are the values of $|\\text{adj}(A)|$ and $|B|$?",
+    "options": [
+      "$|\\text{adj}(A)| = 25$ and $|B| = 200$",
+      "$|\\text{adj}(A)| = 25$ and $|B| = 50$",
+      "$|\\text{adj}(A)| = 125$ and $|B| = 1{,}000$",
+      "$|\\text{adj}(A)| = 5$ and $|B| = 40$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $|\\text{adj}(A)| = |A|^{n-1}$ and $|kM| = k^n |M|$ for an $n \\times n$ matrix $M$.",
+    "explanation": "For a non-singular square matrix $A$ of order $n = 3$, $|\\text{adj}(A)| = |A|^{3-1} = 5^2 = 25$. Since $B = 2\\,\\text{adj}(A)$ and $|kM| = k^n |M|$ for a $3 \\times 3$ matrix $M$, we obtain $|B| = 2^3 |\\text{adj}(A)| = 8 \\times 25 = 200$.",
+    "source": "PYQ-Pattern (CBSE-12)"
+  }
+]

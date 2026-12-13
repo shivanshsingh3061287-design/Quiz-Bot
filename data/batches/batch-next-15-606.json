@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-gen-lr-b606-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Five students—A, B, C, D, and E—scored distinct marks in an examination. Use the clues below to identify **(X)**, **(Y)**, and **(Z)** in the ranking table ($1 = \\text{Highest}$):\n\n1. C scored more than E.\n2. A scored less than E.\n3. D scored the lowest.\n\n| Student | Rank |\n| :--- | :--- |\n| A | **(X)** |\n| B | $2$ |\n| C | **(Y)** |\n| D | $5$ |\n| E | **(Z)** |",
+    "options": [
+      "(X): $4$; (Y): $1$; (Z): $3$",
+      "(X): $3$; (Y): $1$; (Z): $4$",
+      "(X): $4$; (Y): $3$; (Z): $1$",
+      "(X): $1$; (Y): $3$; (Z): $4$"
+    ],
+    "correctIndex": 0,
+    "hint": "Ranks $2$ and $5$ are already assigned to B and D, leaving ranks $1, 3,$ and $4$ for C, E, and A.",
+    "explanation": "Since B is Rank $2$ and D is Rank $5$, the remaining ranks are $1, 3,$ and $4$. From clues 1 and 2, $\\text{C} > \\text{E} > \\text{A}$, so C must be Rank $1$ (Y), E must be Rank $3$ (Z), and A must be Rank $4$ (X).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-iesd-b606-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Economy & Social Development",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Monetary & External Sector Policy: Suppose a surge in Foreign Portfolio Investment (FPI) inflows causes the Indian Rupee (INR) to appreciate sharply against the US Dollar. To curb excessive appreciation and protect export competitiveness, the Reserve Bank of India (RBI) purchases US Dollars in the forex market (injecting INR liquidity) and simultaneously sells government securities via Open Market Operations (OMO) to absorb the excess INR liquidity. What is this combined central bank action called?",
+    "options": [
+      "Sterilised foreign exchange intervention",
+      "Quantitative easing",
+      "Currency devaluation by fiat",
+      "Monetisation of the fiscal deficit"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the term for offsetting the domestic money-supply impact of foreign exchange reserve purchases through OMO bond sales.",
+    "explanation": "When the RBI buys foreign currency to prevent Rupee appreciation, domestic money supply expands; by simultaneously selling government bonds via OMO to mop up that extra liquidity, the RBI keeps the monetary base unchanged—a policy known as **sterilised foreign exchange intervention**.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-nadi-b606-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding successive percentage changes:\n\n**Statement-I:** If a number is first increased by $20\\%$ and then decreased by $20\\%$, the net result is a $4\\%$ decrease from the original number.\n**Statement-II:** Taking the original number as $100$, a $20\\%$ increase gives $120$, and a subsequent $20\\%$ decrease gives $120 \\times 0.80 = 96$, which is $4\\%$ less than $100$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice that the $20\\%$ decrease applies to the larger base ($120$), not the original base ($100$).",
+    "explanation": "A $+20\\%$ change followed by a $-20\\%$ change gives a net multiplier of $1.20 \\times 0.80 = 0.96$, i.e., a $4\\%$ net decrease (or using $a + b + \\frac{ab}{100} = 20 - 20 - 4 = -4\\%$). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ip-b606-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Constitutional Procedure: Following a Governor's report that the constitutional machinery in a State has failed, the President issues a Proclamation of President's Rule under Article 356 while Parliament is in session. Within what maximum period must both Houses of Parliament approve the Proclamation by a simple majority for it to continue in force, and what is the maximum total duration it can normally remain in force (with periodic $6$-month approvals)?",
+    "options": [
+      "Must be approved within $2$ months; maximum duration $3$ years",
+      "Must be approved within $1$ month; maximum duration $6$ months",
+      "Must be approved within $2$ months; indefinite duration",
+      "Must be approved within $6$ months; maximum duration $2$ years"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish the approval window for Article 356 ($2$ months, simple majority) from Article 352 National Emergency ($1$ month, special majority).",
+    "explanation": "Under Article 356, a Proclamation imposing President's Rule must be approved by both Houses of Parliament by a simple majority within **$2$ months** of its issue. Once approved, it continues for $6$ months at a time and can be extended up to a maximum total period of **$3$ years** (with special conditions required beyond $1$ year under the 44th Amendment).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-qr-b606-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding arithmetic averages:\n\n**Statement-I:** The arithmetic mean of any five consecutive odd integers is always equal to the middle (third) integer.\n**Statement-II:** Representing five consecutive odd integers as $(x - 4), (x - 2), x, (x + 2), (x + 4)$, their sum equals $5x$, so their mean is $\\frac{5x}{5} = x$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Check how the symmetric offsets $-4, -2, +2, +4$ cancel when summed.",
+    "explanation": "In any symmetric arithmetic progression of odd count, deviations around the middle term cancel out: $(x-4)+(x-2)+x+(x+2)+(x+4) = 5x$, giving mean $\\frac{5x}{5} = x$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-10-sst-psf-b606-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Power Sharing & Federalism",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a State's three-tier Panchayati Raj structure, there are $20$ Zila Parishads, each Zila Parishad oversees $10$ Panchayat Samitis, and each Panchayat Samiti covers $15$ Gram Panchayats. If one-third ($\\frac{1}{3}$) of the Sarpanch (chairperson) positions across all Gram Panchayats are reserved for women, calculate the total number of Gram Panchayats and the number of Sarpanch posts reserved for women.",
+    "options": [
+      "$3{,}000$ Gram Panchayats; $1{,}000$ posts reserved for women",
+      "$300$ Gram Panchayats; $100$ posts reserved for women",
+      "$3{,}000$ Gram Panchayats; $1{,}500$ posts reserved for women",
+      "$2{,}000$ Gram Panchayats; $667$ posts reserved for women"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $20 \\times 10 \\times 15$ to find the total number of Gram Panchayats, then take $\\frac{1}{3}$ of that total.",
+    "explanation": "Total Panchayat Samitis $= 20 \\times 10 = 200$. Total Gram Panchayats $= 200 \\times 15 = 3{,}000$. With one-third reservation for women, the number of reserved Sarpanch posts is $\\frac{1}{3} \\times 3{,}000 = 1{,}000$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-pcmw-b606-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Print Culture and the Modern World",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Before Gutenberg's printing press, suppose a skilled scribe could hand-copy $4$ pages per hour working $10$ hours a day, whereas Gutenberg's mechanical press could print $250$ sheets per hour working $10$ hours a day. How many pages could the scribe copy in $30$ days, and how many times larger was the press's daily output compared to the scribe's daily output?",
+    "options": [
+      "$1{,}200$ pages in $30$ days; $62.5$ times larger daily output",
+      "$1{,}200$ pages in $30$ days; $25.0$ times larger daily output",
+      "$400$ pages in $30$ days; $62.5$ times larger daily output",
+      "$1{,}500$ pages in $30$ days; $50.0$ times larger daily output"
+    ],
+    "correctIndex": 0,
+    "hint": "Find the daily output of the scribe ($4 \\times 10 = 40$) and the press ($250 \\times 10 = 2{,}500$), then compute $40 \\times 30$ and $\\frac{2{,}500}{40}$.",
+    "explanation": "The scribe copies $4 \\times 10 = 40$ pages/day, or $40 \\times 30 = 1{,}200$ pages in $30$ days. Gutenberg's press prints $250 \\times 10 = 2{,}500$ sheets/day, which is $\\frac{2{,}500}{40} = 62.5$ times the scribe's daily output.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-ra-b606-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Resources & Agriculture",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Complete **(X)**, **(Y)**, and **(Z)** in the table of major Indian crops and cropping seasons:\n\n| Crop | Cropping Season | Climatic Requirement |\n| :--- | :--- | :--- |\n| Rice | **(X)** | High temperature ($> 25^\\circ\\text{C}$), high humidity, annual rainfall $> 100\\text{ cm}$ |\n| Wheat | Rabi | **(Y)** |\n| Watermelon & Cucumber | **(Z)** | Grown in the short summer season between Rabi and Kharif |",
+    "options": [
+      "(X): Kharif; (Y): Cool growing season, bright sunshine at ripening, $50\\text{–}75\\text{ cm}$ annual rainfall; (Z): Zaid",
+      "(X): Rabi; (Y): Heavy monsoon flooding $> 200\\text{ cm}$; (Z): Kharif",
+      "(X): Kharif; (Y): Frost-free tropical climate $> 30^\\circ\\text{C}$ year-round; (Z): Rabi",
+      "(X): Zaid; (Y): Cool growing season, bright sunshine at ripening, $50\\text{–}75\\text{ cm}$ annual rainfall; (Z): Kharif"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall India's three cropping seasons: Kharif (monsoon), Rabi (winter), and Zaid (short summer).",
+    "explanation": "Rice is the staple Kharif (monsoon) crop of India (X). Wheat is a Rabi (winter) crop needing a cool growing season, $50\\text{–}75\\text{ cm}$ evenly distributed rainfall, and bright sunshine at harvest (Y). Watermelon, muskmelon, and cucumber are grown during the summer Zaid season (Z).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-mgw-b606-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "The Making of a Global World",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Case-Based Global Economic History: At the United Nations Monetary and Financial Conference held in July $1944$ in New Hampshire, USA, two international financial institutions—often called the \"Bretton Woods twins\"—were established: one to manage external surpluses and deficits of member nations, and the other to finance post-war reconstruction and development. Which two institutions are these?",
+    "options": [
+      "International Monetary Fund (IMF) and the World Bank (IBRD)",
+      "World Trade Organization (WTO) and Asian Development Bank (ADB)",
+      "United Nations Development Programme (UNDP) and UNICEF",
+      "Bank for International Settlements (BIS) and European Central Bank (ECB)"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the two institutions created at the 1944 Bretton Woods Conference that began financial operations in 1947.",
+    "explanation": "The 1944 Bretton Woods Conference established the **International Monetary Fund (IMF)** (to deal with balance-of-payments surpluses and deficits) and the **International Bank for Reconstruction and Development (World Bank)** (to finance post-war reconstruction).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-wr-b606-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Water Resources",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A house has a flat rooftop of area $150\\text{ m}^2$. During a monsoon season with $600\\text{ mm}$ ($0.6\\text{ m}$) of rainfall, $80\\%$ of the rainwater falling on the roof is harvested into an underground *tanka*. Calculate the volume of water harvested in cubic metres and in litres ($1\\text{ m}^3 = 1{,}000\\text{ L}$).",
+    "options": [
+      "$72\\text{ m}^3$ ($72{,}000\\text{ L}$)",
+      "$90\\text{ m}^3$ ($90{,}000\\text{ L}$)",
+      "$60\\text{ m}^3$ ($60{,}000\\text{ L}$)",
+      "$7.2\\text{ m}^3$ ($7{,}200\\text{ L}$)"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute total rainwater volume $= \\text{Area} \\times \\text{Rainfall depth}$, then take $80\\%$ of that volume.",
+    "explanation": "Total rainwater falling on the roof $= 150\\text{ m}^2 \\times 0.6\\text{ m} = 90\\text{ m}^3$. With $80\\%$ collection efficiency, harvested volume $= 0.80 \\times 90 = 72\\text{ m}^3 = 72{,}000\\text{ litres}$.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-11-bio-afp-b606-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Anatomy of Flowering Plants",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In a microscopic field of view of a dicot leaf's lower epidermis, a student counts $40$ stomata ($S$) and $160$ ordinary epidermal cells ($E$). Using the formula $\\text{Stomatal Index (SI)} = \\frac{S}{S + E} \\times 100\\%$, calculate the Stomatal Index of the leaf.",
+    "options": [
+      "$20\\%$",
+      "$25\\%$",
+      "$16\\%$",
+      "$40\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Substitute $S = 40$ and $E = 160$ into $\\frac{S}{S + E} \\times 100\\%$.",
+    "explanation": "Using $\\text{SI} = \\frac{S}{S + E} \\times 100\\% = \\frac{40}{40 + 160} \\times 100\\% = \\frac{40}{200} \\times 100\\% = 20\\%$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-bio-ak-b606-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Animal Kingdom",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A vertebrate anatomy collection contains $6$ amphibians ($3$-chambered heart), $4$ bony fishes ($2$-chambered heart), and $5$ mammals ($4$-chambered heart). Calculate the total number of heart chambers across all $15$ specimens, and the difference between the total heart chambers of the mammals and the total heart chambers of the bony fishes.",
+    "options": [
+      "$46$ total chambers; difference $= 12$",
+      "$46$ total chambers; difference $= 10$",
+      "$48$ total chambers; difference $= 12$",
+      "$42$ total chambers; difference $= 8$"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply each class count by its number of heart chambers ($3, 2,$ and $4$ respectively) and sum.",
+    "explanation": "Total heart chambers: amphibians $= 6 \\times 3 = 18$; bony fishes $= 4 \\times 2 = 8$; mammals $= 5 \\times 4 = 20$. Total $= 18 + 8 + 20 = 46$ chambers. Difference between mammals and bony fishes $= 20 - 8 = 12$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-bio-bc-b606-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Biological Classification",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A lytic bacteriophage has a latent period of $30\\text{ minutes}$ and a burst size of $100$ new virions per infected *E. coli* cell. If $5$ phage particles initially infect $5$ separate *E. coli* cells in an excess bacterial culture and every released phage immediately infects a new host cell, how many phage particles will be present after $1\\text{ hour}$ ($2$ complete lytic cycles)?",
+    "options": [
+      "$5 \\times 10^4$ phages",
+      "$1 \\times 10^3$ phages",
+      "$5 \\times 10^2$ phages",
+      "$5 \\times 10^5$ phages"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply the phage count by $100$ at the end of Cycle $1$ ($30\\text{ min}$) and again at the end of Cycle $2$ ($60\\text{ min}$).",
+    "explanation": "After Cycle $1$ ($30\\text{ min}$), $5$ infected cells release $5 \\times 100 = 500$ phage particles. After Cycle $2$ ($60\\text{ min}$), those $500$ infected cells release $500 \\times 100 = 50{,}000 = 5 \\times 10^4$ phage particles.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-bio-bio-b606-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Biomolecules",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A linear double-stranded DNA molecule contains $500$ base pairs ($1{,}000$ nucleotides). Calculate the total number of $N$-glycosidic bonds (linking pentose sugars to nitrogenous bases) and the total number of phosphodiester bonds along both sugar–phosphate backbones combined.",
+    "options": [
+      "$1{,}000$ $N$-glycosidic bonds and $998$ phosphodiester bonds",
+      "$500$ $N$-glycosidic bonds and $998$ phosphodiester bonds",
+      "$1{,}000$ $N$-glycosidic bonds and $1{,}000$ phosphodiester bonds",
+      "$1{,}000$ $N$-glycosidic bonds and $499$ phosphodiester bonds"
+    ],
+    "correctIndex": 0,
+    "hint": "Each nucleotide contains one $N$-glycosidic bond, and a linear polynucleotide strand of $n$ nucleotides contains $(n - 1)$ phosphodiester bonds.",
+    "explanation": "Each of the $1{,}000$ nucleotides has $1$ $N$-glycosidic bond between deoxyribose and its nitrogenous base, giving $1{,}000$ $N$-glycosidic bonds. Each linear strand of $500$ nucleotides has $500 - 1 = 499$ phosphodiester bonds, so across both strands there are $2 \\times 499 = 998$ phosphodiester bonds.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-bio-bfc-b606-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Biology",
+    "chapter": "Body Fluids and Circulation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (ECG Component / Blood Element) with List-II (Physiological Event / Function) and select the correct code:\n\n**List-I**\nA. P-wave (ECG)\nB. QRS complex (ECG)\nC. T-wave (ECG)\nD. Platelets (Thrombocytes)\n\n**List-II**\n1. Depolarisation of ventricles, initiating ventricular systole\n2. Release clotting factors essential for blood coagulation\n3. Depolarisation (excitation) of the atria\n4. Repolarisation of ventricles, marking the end of systole",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-3, B-1, C-2, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Follow the cardiac cycle in order on an ECG: atrial depolarisation (P) $\\to$ ventricular depolarisation (QRS) $\\to$ ventricular repolarisation (T).",
+    "explanation": "The P-wave represents atrial depolarisation (A-3). The QRS complex represents ventricular depolarisation (B-1). The T-wave represents ventricular repolarisation (C-4). Platelets release coagulation factors for blood clotting (D-2).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]

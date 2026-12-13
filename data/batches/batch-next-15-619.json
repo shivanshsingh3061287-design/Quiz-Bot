@@ -1,0 +1,317 @@
+[
+  {
+    "id": "upsc-prelims-csat-clr-b619-01",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Comprehension & Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a person's movement:\n\n**Statement-I:** A person walks $8\\text{ m}$ due North, then turns right and walks $6\\text{ m}$ due East; his net straight-line displacement from the starting point is $10\\text{ m}$ towards the North-East.\n**Statement-II:** By the Pythagorean theorem, an $8\\text{ m}$ Northward displacement followed by a perpendicular $6\\text{ m}$ Eastward displacement yields a resultant magnitude of $\\sqrt{8^2 + 6^2} = \\sqrt{100} = 10\\text{ m}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Form a right-angled triangle with legs $8\\text{ m}$ (North) and $6\\text{ m}$ (East).",
+    "explanation": "Turning right from North faces East, so the two displacements ($8\\text{ m}$ North and $6\\text{ m}$ East) are perpendicular. The resultant displacement has magnitude $\\sqrt{8^2 + 6^2} = 10\\text{ m}$ in the North-East direction. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-mac-b619-02",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Macroeconomics",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** Net National Product at Factor Cost ($\\text{NNP}_{\\text{FC}}$) is defined as National Income.\n**Reason (R):** $\\text{NNP}_{\\text{FC}}$ is obtained from $\\text{GDP}_{\\text{MP}}$ by adding Net Factor Income from Abroad ($\\text{NFIA}$), subtracting depreciation, and subtracting Net Indirect Taxes ($\\text{NIT}$).\n\nChoose the correct option:",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)",
+      "Assertion (A) is true, but Reason (R) is false",
+      "Assertion (A) is false, but Reason (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the three standard national income conversions: Domestic $\\to$ National ($+\\text{NFIA}$), Gross $\\to$ Net ($-\\text{Depreciation}$), and Market Price $\\to$ Factor Cost ($-\\text{NIT}$).",
+    "explanation": "National Income is formally $\\text{NNP}_{\\text{FC}}$, which measures the factor incomes earned by normal residents of a country net of depreciation and indirect taxes. Starting from $\\text{GDP}_{\\text{MP}}$, adding $\\text{NFIA}$, subtracting depreciation, and subtracting $\\text{NIT}$ yields $\\text{NNP}_{\\text{FC}}$. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-amac-b619-03",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Ancient, Medieval & Art-Culture",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Indus Valley Civilization sites:\n\n**Statement-I:** The Great Bath, an oblong brick-lined tank waterproofed with gypsum mortar and natural bitumen, was excavated at Mohenjo-daro.\n**Statement-II:** Lothal, located in present-day Gujarat, is celebrated for its tidal dockyard and bead-making workshops rather than the Great Bath.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Evaluate both statements independently: is each historically accurate, and does Lothal's dockyard explain Mohenjo-daro's Great Bath?",
+    "explanation": "Both statements are factually correct: the Great Bath is a signature structure of Mohenjo-daro's citadel, while Lothal in Gujarat is famous for its brick-built tidal dockyard and bead-making industry. However, Statement-II describes a different site and does not explain Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-pisi-b619-04",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Politics in India Since Independence",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 75,
+    "question": "In India's first general election to the Lok Sabha (1951–52), the Indian National Congress won $364$ out of $489$ seats while securing approximately $45\\%$ of the total valid votes polled. Approximately how many percentage points **greater** was the Congress Party's **seat share** than its **vote share** (rounded to the nearest integer)?",
+    "options": [
+      "$15$ percentage points",
+      "$29$ percentage points",
+      "$45$ percentage points",
+      "$74$ percentage points"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $\\frac{364}{489} \\times 100\\%$ for the seat share, then subtract $45\\%$.",
+    "explanation": "The Congress Party's seat share was $\\frac{364}{489} \\times 100\\% \\approx 74.44\\%$. Subtracting its vote share of $45\\%$ gives $74.44\\% - 45\\% = 29.44\\% \\approx 29$ percentage points, illustrating the First-Past-the-Post multiplier effect.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ce-b619-05",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Current Events of National & International Importance",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the Ramsar Convention on Wetlands:\n\n**Statement-I:** India is a contracting party to the Ramsar Convention (1971), an intergovernmental treaty promoting the conservation and 'wise use' of wetlands of international importance.\n**Statement-II:** Once a wetland is designated on the Ramsar List, national sovereignty over that wetland is automatically transferred to the United Nations Environment Programme (UNEP).\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether designating a Ramsar site alters a country's territorial sovereignty.",
+    "explanation": "Statement-I is correct: India is a contracting party to the Ramsar Convention on Wetlands (1971), which emphasizes conservation and sustainable ('wise') use. Statement-II is incorrect because designating a Ramsar site does not transfer sovereignty or ownership to UNEP or any international body.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "jee-main-chem-eq-b619-06",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Equilibrium",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "**Case-Based:** The solubility product of sparingly soluble silver chromate ($\\text{Ag}_2\\text{CrO}_4$) in pure water at $298\\text{ K}$ is $K_{sp} = 4.0 \\times 10^{-12}\\text{ mol}^3\\text{ L}^{-3}$.\n\nWhat is the molar solubility $S$ of $\\text{Ag}_2\\text{CrO}_4$ in a $0.1\\text{ M}$ aqueous $\\text{AgNO}_3$ solution (assuming $2S \\ll 0.1\\text{ M}$)?",
+    "options": [
+      "$1.0 \\times 10^{-4}\\text{ M}$",
+      "$4.0 \\times 10^{-10}\\text{ M}$",
+      "$4.0 \\times 10^{-11}\\text{ M}$",
+      "$2.0 \\times 10^{-6}\\text{ M}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Write $K_{sp} = [\\text{Ag}^+]^2[\\text{CrO}_4^{2-}]$ with $[\\text{Ag}^+] \\approx 0.1\\text{ M}$ and $[\\text{CrO}_4^{2-}] = S$.",
+    "explanation": "For $\\text{Ag}_2\\text{CrO}_4(s) \\rightleftharpoons 2\\text{Ag}^+(aq) + \\text{CrO}_4^{2-}(aq)$ in $0.1\\text{ M}$ $\\text{AgNO}_3$, $[\\text{Ag}^+] = 0.1 + 2S \\approx 0.1\\text{ M}$ and $[\\text{CrO}_4^{2-}] = S$. Thus, $K_{sp} = (0.1)^2 S = 0.01\\,S \\implies S = \\frac{4.0 \\times 10^{-12}}{10^{-2}} = 4.0 \\times 10^{-10}\\text{ M}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-hc-b619-07",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Hydrocarbons",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** In the presence of organic peroxides, addition of $\\text{HBr}$ to propene yields $1$-bromopropane as the major product, whereas addition of $\\text{HCl}$ under the same conditions still yields $2$-chloropropane (Markovnikov product).\n**Reason (R):** For $\\text{HBr}$, both propagation steps of the free-radical chain mechanism are exothermic, whereas for $\\text{HCl}$, hydrogen abstraction by the carbon radical is endothermic due to the high $\\text{H}-\\text{Cl}$ bond dissociation energy.\n\nChoose the correct option:",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)",
+      "Assertion (A) is true, but Reason (R) is false",
+      "Assertion (A) is false, but Reason (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why the Kharasch peroxide effect is observed only with $\\text{HBr}$ and not with $\\text{HCl}$ or $\\text{HI}$.",
+    "explanation": "Free-radical addition in the presence of peroxides requires both propagation steps to be exothermic. This holds for $\\text{HBr}$, giving anti-Markovnikov $1$-bromopropane. For $\\text{HCl}$, the $\\text{H}-\\text{Cl}$ bond is too strong ($431\\text{ kJ mol}^{-1}$), making the second propagation step endothermic, so ionic Markovnikov addition dominates. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-och-b619-08",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Organic Compounds with Halogens",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding bridgehead halides:\n\n**Statement-I:** $1$-bromobicyclo$[2.2.2]$octane is virtually unreactive towards both $\\text{S}_\\text{N}1$ and $\\text{S}_\\text{N}2$ nucleophilic substitution reactions.\n**Statement-II:** Backside attack ($\\text{S}_\\text{N}2$) is sterically blocked by the bicyclic cage, while $\\text{S}_\\text{N}1$ ionization is disfavoured because the bridgehead carbon cannot flatten into a planar $sp^2$-hybridized carbocation without severe angle strain.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall the geometric requirements of $\\text{S}_\\text{N}2$ inversion and $\\text{S}_\\text{N}1$ planar carbocations.",
+    "explanation": "In $1$-bromobicyclo$[2.2.2]$octane, the nucleophile cannot approach from $180^\\circ$ opposite the $\\text{C}-\\text{Br}$ bond (inside the cage), blocking $\\text{S}_\\text{N}2$. Meanwhile, the rigid bicyclic framework prevents the bridgehead carbon from adopting a trigonal planar $sp^2$ geometry, making the bridgehead carbocation extremely unstable and suppressing $\\text{S}_\\text{N}1$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-onoc-b619-09",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Oxygen & Nitrogen Organic Compounds",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Ethylenediamine ($\\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{NH}_2$, molar mass $= 60\\text{ g mol}^{-1}$) reacts completely with excess acetic anhydride to form the fully acetylated diamide product $B$. If $12.0\\text{ g}$ of ethylenediamine is used and the reaction proceeds with $80\\%$ yield, what mass of $B$ is isolated?",
+    "options": [
+      "$28.80\\text{ g}$",
+      "$23.04\\text{ g}$",
+      "$16.32\\text{ g}$",
+      "$20.40\\text{ g}$"
+    ],
+    "correctIndex": 1,
+    "hint": "Each $-\\text{NH}_2$ group gains a $-\\text{COCH}_3$ group (replacing one $\\text{H}$), increasing the molar mass by $42\\text{ g mol}^{-1}$ per amino group.",
+    "explanation": "Each primary amino group ($-\\text{NH}_2 \\to -\\text{NHCOCH}_3$) adds $43 - 1 = 42\\text{ g mol}^{-1}$. With two amino groups, the molar mass of $B$ is $60 + 2(42) = 144\\text{ g mol}^{-1}$. Moles of ethylenediamine $= \\frac{12.0}{60} = 0.20\\text{ mol}$, giving a theoretical yield of $0.20 \\times 144 = 28.80\\text{ g}$. At $80\\%$ yield, the isolated mass is $28.80 \\times 0.80 = 23.04\\text{ g}$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-pblk-b619-10",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "p-Block Elements",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "**Case-Based:** Three oxoacids of phosphorus are hypophosphorous acid ($\\text{H}_3\\text{PO}_2$), phosphorous acid ($\\text{H}_3\\text{PO}_3$), and orthophosphoric acid ($\\text{H}_3\\text{PO}_4$). In each acid, phosphorus is $sp^3$-hybridized with one $\\text{P}=\\text{O}$ bond, and only hydrogen atoms bonded to oxygen ($-\\text{OH}$) are ionizable.\n\nWhat are the basicities of $\\text{H}_3\\text{PO}_2$, $\\text{H}_3\\text{PO}_3$, and $\\text{H}_3\\text{PO}_4$, respectively, and how many $\\text{P}-\\text{H}$ bonds are present in $\\text{H}_3\\text{PO}_2$?",
+    "options": [
+      "Basicities $3, 3, 3$; one $\\text{P}-\\text{H}$ bond in $\\text{H}_3\\text{PO}_2$",
+      "Basicities $2, 2, 3$; two $\\text{P}-\\text{H}$ bonds in $\\text{H}_3\\text{PO}_2$",
+      "Basicities $1, 2, 3$; two $\\text{P}-\\text{H}$ bonds in $\\text{H}_3\\text{PO}_2$",
+      "Basicities $1, 2, 3$; one $\\text{P}-\\text{H}$ bond in $\\text{H}_3\\text{PO}_2$"
+    ],
+    "correctIndex": 2,
+    "hint": "Draw the tetrahedral structures around $\\text{P}$ with one $\\text{P}=\\text{O}$ bond and count the $-\\text{OH}$ and $\\text{P}-\\text{H}$ groups.",
+    "explanation": "$\\text{H}_3\\text{PO}_2$ has one $-\\text{OH}$ and two $\\text{P}-\\text{H}$ bonds (monobasic, basicity $= 1$); $\\text{H}_3\\text{PO}_3$ has two $-\\text{OH}$ and one $\\text{P}-\\text{H}$ bond (dibasic, basicity $= 2$); and $\\text{H}_3\\text{PO}_4$ has three $-\\text{OH}$ and zero $\\text{P}-\\text{H}$ bonds (tribasic, basicity $= 3$).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-pboc-b619-11",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Purification & Basic Organic Chemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match each purification technique in Column I with its primary application in Column II:\n\n| Column I (Technique) | Column II (Application) |\n| :--- | :--- |\n| A. Steam distillation | 1. Separates liquids with close boiling points (e.g., acetone and methanol) |\n| B. Fractional distillation | 2. Separates steam-volatile, water-immiscible liquids (e.g., aniline) |\n| C. Distillation under reduced pressure | 3. Purifies liquids that decompose at their normal boiling points (e.g., glycerol) |\n| D. Sublimation | 4. Separates volatile solids from non-volatile impurities (e.g., camphor) |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-1, B-2, C-3, D-4",
+      "A-3, B-1, C-2, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Pair steam distillation with aniline-water mixtures and vacuum distillation with glycerol.",
+    "explanation": "Steam distillation separates aniline from water (A-2); fractional distillation separates miscible liquids with small boiling-point differences (B-1); distillation under reduced pressure lowers the boiling point to prevent decomposition of glycerol (C-3); and sublimation purifies camphor (D-4).",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-re-b619-12",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Redox & Electrochemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "The limiting molar conductivities ($\\Lambda_m^\\circ$) of three strong electrolytes in water at $298\\text{ K}$ are given below:\n\n| Electrolyte | $\\Lambda_m^\\circ\\text{ (S cm}^2\\text{ mol}^{-1})$ |\n| :--- | :--- |\n| $\\text{HCl}$ | $426$ |\n| $\\text{NaCl}$ | $126$ |\n| $\\text{CH}_3\\text{COONa}$ | $91$ |\n\nUsing Kohlrausch's law, find $\\Lambda_m^\\circ$ for acetic acid ($\\text{CH}_3\\text{COOH}$). If a $0.01\\text{ M}$ $\\text{CH}_3\\text{COOH}$ solution has molar conductivity $\\Lambda_m = 19.55\\text{ S cm}^2\\text{ mol}^{-1}$, what is its degree of dissociation ($\\alpha$)?",
+    "options": [
+      "$\\Lambda_m^\\circ = 461\\text{ S cm}^2\\text{ mol}^{-1}$, $\\alpha = 0.04$",
+      "$\\Lambda_m^\\circ = 391\\text{ S cm}^2\\text{ mol}^{-1}$, $\\alpha = 0.50$",
+      "$\\Lambda_m^\\circ = 391\\text{ S cm}^2\\text{ mol}^{-1}$, $\\alpha = 0.05$",
+      "$\\Lambda_m^\\circ = 209\\text{ S cm}^2\\text{ mol}^{-1}$, $\\alpha = 0.09$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\Lambda_m^\\circ(\\text{CH}_3\\text{COOH}) = \\Lambda_m^\\circ(\\text{CH}_3\\text{COONa}) + \\Lambda_m^\\circ(\\text{HCl}) - \\Lambda_m^\\circ(\\text{NaCl})$, then use $\\alpha = \\frac{\\Lambda_m}{\\Lambda_m^\\circ}$.",
+    "explanation": "By Kohlrausch's law, $\\Lambda_m^\\circ(\\text{CH}_3\\text{COOH}) = 91 + 426 - 126 = 391\\text{ S cm}^2\\text{ mol}^{-1}$. The degree of dissociation is $\\alpha = \\frac{\\Lambda_m}{\\Lambda_m^\\circ} = \\frac{19.55}{391} = 0.05$.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-sol-b619-13",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Solutions",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a binary liquid mixture of chloroform ($\\text{CHCl}_3$) and acetone ($\\text{CH}_3\\text{COCH}_3$):\n\n**Statement-I:** A mixture of chloroform and acetone exhibits negative deviation from Raoult's law and forms a maximum-boiling azeotrope at a specific composition.\n**Statement-II:** Intermolecular hydrogen bonding between the hydrogen atom of chloroform and the carbonyl oxygen of acetone makes $\\text{A}-\\text{B}$ interactions stronger than $\\text{A}-\\text{A}$ and $\\text{B}-\\text{B}$ interactions, lowering the vapour pressure of both components.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate stronger $\\text{A}-\\text{B}$ attractions to lower vapour pressure and higher boiling point.",
+    "explanation": "Chloroform and acetone form a $\\text{C}-\\text{H}\\cdots\\text{O}=\\text{C}$ hydrogen bond, making unlike interactions stronger than like interactions. This lowers the escaping tendency (vapour pressure) below Raoult's law predictions (negative deviation) and produces a maximum-boiling azeotrope. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-sbcc-b619-14",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts in Chemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding concentration units of an aqueous solution:\n\n**Statement-I:** Molality ($m$) of a solution is independent of temperature, whereas molarity ($M$) decreases slightly upon heating (assuming normal thermal expansion).\n**Statement-II:** Molality is defined as moles of solute per kilogram of solvent (a mass-based ratio invariant to temperature), whereas molarity is defined as moles of solute per litre of solution, and solution volume increases with temperature.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare how mass and volume behave when temperature changes.",
+    "explanation": "Mass is invariant with temperature, so molality ($\\text{mol solute} / \\text{kg solvent}$) does not change on heating. Volume expands with temperature, so molarity ($\\text{mol solute} / \\text{L solution}$) decreases slightly as temperature rises. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  },
+  {
+    "id": "jee-main-chem-td-b619-15",
+    "exam": "JEE-Main",
+    "classLevel": "Competitive",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** For the complete combustion of $1\\text{ mol}$ of solid benzoic acid at $298\\text{ K}$ ($\\text{C}_6\\text{H}_5\\text{COOH}(s) + \\frac{15}{2}\\text{O}_2(g) \\rightarrow 7\\text{CO}_2(g) + 3\\text{H}_2\\text{O}(l)$), $\\Delta H$ is more negative than $\\Delta U$ ($\\Delta H < \\Delta U$).\n**Reason (R):** For this reaction, $\\Delta n_g = 7 - \\frac{15}{2} = -\\frac{1}{2} < 0$, so in $\\Delta H = \\Delta U + \\Delta n_g RT$, the $\\Delta n_g RT$ term is negative.\n\nChoose the correct option:",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)",
+      "Assertion (A) is true, but Reason (R) is false",
+      "Assertion (A) is false, but Reason (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute $\\Delta n_g$ using only gaseous reactants and products.",
+    "explanation": "Counting only gaseous species, $\\Delta n_g = n_p(g) - n_r(g) = 7 - 7.5 = -0.5$. Since $\\Delta H = \\Delta U + \\Delta n_g RT = \\Delta U - 0.5RT$, $\\Delta H$ is more negative than $\\Delta U$. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (JEE-Main)"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-gen-nadi-b596-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** If the price of sugar increases by $25\\%$, a household must reduce its sugar consumption by $20\\%$ to keep its total expenditure on sugar unchanged.\n**Reason (R):** When the price rises from $P$ to $\\frac{5}{4}P$, keeping total expenditure $P \\times Q$ constant requires the new quantity $Q'$ to equal $\\frac{4}{5}Q = 0.80Q$, which corresponds to a $20\\%$ reduction.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Set $\\text{Expenditure} = P \\times Q = \\left(1.25P\\right) \\times Q'$ and solve for $\\frac{Q'}{Q}$.",
+    "explanation": "A $25\\%$ price increase multiplies price by $1.25 = \\frac{5}{4}$. To keep $P \\times Q$ invariant, quantity must be multiplied by $\\frac{4}{5} = 0.80$, which is a $(1 - 0.80) \\times 100\\% = 20\\%$ reduction. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-mih-b596-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Consider the following two statements regarding the Ilbert Bill Controversy (1883):\n\n**Statement-I:** The Ilbert Bill agitation exposed the racial prejudices of the European community in India and acted as a major catalyst for organised Indian nationalist mobilisation.\n**Statement-II:** The original Bill sought to empower senior Indian magistrates and sessions judges to try European British subjects in criminal cases, prompting fierce European opposition that forced a compromise allowing European defendants to claim a jury in which at least half the jurors were Europeans or Americans.\n\nWhich one of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall Viceroy Lord Ripon's 1883 judicial reform bill and how the organised European Defence Association's backlash influenced Indian leaders prior to 1885.",
+    "explanation": "Introduced under Lord Ripon in 1883, the Ilbert Bill aimed to remove judicial disqualification of Indian magistrates from trying European British subjects in mofussil courts. The vehement European backlash—and the resulting jury compromise—demonstrated to Indian leaders the power of organised agitation and racial double standards, accelerating the push for an all-India political organisation. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-qr-b596-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding a train-crossing problem:\n\n**Statement-I:** A train $150\\text{ m}$ long moving at a uniform speed of $54\\text{ km h}^{-1}$ takes $30\\text{ seconds}$ to completely cross a $300\\text{ m}$ long railway platform.\n**Statement-II:** Converting $54\\text{ km h}^{-1}$ gives $15\\text{ m s}^{-1}$, and the total distance covered to completely clear the platform is $150 + 300 = 450\\text{ m}$, so the required time is $\\frac{450}{15} = 30\\text{ s}$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $54\\text{ km h}^{-1}$ by $\\frac{5}{18}$ and remember to add both the train length and the platform length.",
+    "explanation": "Speed $= 54 \\times \\frac{5}{18} = 15\\text{ m s}^{-1}$. Total distance to completely clear the platform $= L_{\\text{train}} + L_{\\text{platform}} = 150 + 300 = 450\\text{ m}$. Time $= \\frac{450}{15} = 30\\text{ seconds}$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-st-b596-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Biotechnology: A research team uses a programmable RNA-guided endonuclease system derived from bacterial adaptive immunity (*Streptococcus pyogenes*) to create a targeted double-strand break at a specific $20$-nucleotide DNA locus adjacent to a $5'\\text{-NGG-}3'$ Protospacer Adjacent Motif (PAM), enabling either gene knockout via non-homologous end joining (NHEJ) or precise editing via homology-directed repair (HDR). Which genome-editing platform is being used, and what is the role of the single-guide RNA (sgRNA)?",
+    "options": [
+      "CRISPR–Cas9; sgRNA base-pairs with the target DNA sequence to direct Cas9 to the exact cleavage site next to the PAM",
+      "Zinc Finger Nucleases (ZFNs); sgRNA provides the FokI dimerisation domain",
+      "TALENs; sgRNA methylates cytosine residues to silence the target gene without cutting DNA",
+      "PCR amplification; sgRNA acts as a thermostable DNA polymerase"
+    ],
+    "correctIndex": 0,
+    "hint": "Identify the bacterial adaptive-immunity gene-editing system that uses a $5'\\text{-NGG-}3'$ PAM sequence and a guide RNA.",
+    "explanation": "The system described is **CRISPR–Cas9** (*Streptococcus pyogenes* Cas9 recognises the $5'\\text{-NGG-}3'$ PAM). The synthetic single-guide RNA (sgRNA) contains a $20$-nt spacer sequence complementary to the target DNA, guiding the Cas9 endonuclease to make a site-specific double-strand break.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pol-cwp-b596-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "Under a bilateral trade liberalisation agreement, Country A lowers its import tariff on a manufactured good from $20\\%$ to $8\\%$ *ad valorem*. Before the tariff reduction, the CIF import price was $\\$500$ per unit and $10{,}000$ units were imported annually. After the tariff cut, annual import volume rises by $40\\%$ while the CIF price stays at $\\$500$ per unit. What is the net change in Country A's annual tariff revenue?",
+    "options": [
+      "Decreases by $\\$440{,}000$",
+      "Increases by $\\$440{,}000$",
+      "Decreases by $\\$600{,}000$",
+      "Decreases by $\\$200{,}000$"
+    ],
+    "correctIndex": 0,
+    "hint": "Calculate initial tariff revenue ($0.20 \\times 500 \\times 10{,}000$) and new tariff revenue ($0.08 \\times 500 \\times 14{,}000$), then find the difference.",
+    "explanation": "Initial tariff per unit $= 20\\% \\times \\$500 = \\$100$, so initial annual tariff revenue $= 100 \\times 10{,}000 = \\$1{,}000{,}000$. After the $40\\%$ volume rise, new imports $= 14{,}000$ units, and new tariff per unit $= 8\\% \\times \\$500 = \\$40$, giving new revenue $= 40 \\times 14{,}000 = \\$560{,}000$. Net change $= \\$560{,}000 - \\$1{,}000{,}000 = -\\$440{,}000$ (decreases by $\\$440{,}000$).",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-csf-b596-06",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Cell Structure and Function",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A diploid cell in the $G_1$ phase of the cell cycle has $2n = 24$ chromosomes and a DNA content of $2C = 16\\text{ pg}$. What will be the chromosome number and DNA content in: (i) the same cell at the $G_2$ phase, and (ii) each daughter cell formed at the end of telophase II of meiosis (assuming a meiocyte with the same $G_1$ values)?",
+    "options": [
+      "(i) $24$ chromosomes, $32\\text{ pg}$; (ii) $12$ chromosomes, $8\\text{ pg}$",
+      "(i) $48$ chromosomes, $32\\text{ pg}$; (ii) $12$ chromosomes, $8\\text{ pg}$",
+      "(i) $24$ chromosomes, $32\\text{ pg}$; (ii) $24$ chromosomes, $16\\text{ pg}$",
+      "(i) $24$ chromosomes, $16\\text{ pg}$; (ii) $12$ chromosomes, $4\\text{ pg}$"
+    ],
+    "correctIndex": 0,
+    "hint": "During S phase, DNA content doubles ($2C \\to 4C$) while chromosome count (centromere count) remains $2n$. Meiosis reduces both to $n$ and $1C$.",
+    "explanation": "In S phase, DNA replicates so at $G_2$ the DNA content doubles from $16\\text{ pg}$ ($2C$) to $32\\text{ pg}$ ($4C$), while the chromosome number stays $2n = 24$ (each chromosome now has two sister chromatids). After Meiosis I and II, each haploid daughter cell has $n = 12$ chromosomes and $1C = 8\\text{ pg}$ of DNA.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-dlw-b596-07",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Diversity in Living World",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A bacterial population starts with $10^3$ cells in a nutrient broth and divides by binary fission with a generation time of $20\\text{ minutes}$. Calculate the number of generations in $3\\text{ hours}$ and the total number of bacterial cells present at the end of $3\\text{ hours}$.",
+    "options": [
+      "$9$ generations; $5.12 \\times 10^5$ cells",
+      "$9$ generations; $2.56 \\times 10^5$ cells",
+      "$6$ generations; $6.40 \\times 10^4$ cells",
+      "$9$ generations; $1.024 \\times 10^6$ cells"
+    ],
+    "correctIndex": 0,
+    "hint": "Convert $3\\text{ hours}$ to minutes ($180\\text{ min}$), divide by $20\\text{ min}$ to get $n$, and compute $N = N_0 \\times 2^n$.",
+    "explanation": "In $3\\text{ hours}$ ($180\\text{ minutes}$), the number of binary fission generations is $n = \\frac{180}{20} = 9$. Starting from $N_0 = 10^3$ cells, the final cell count is $N = 10^3 \\times 2^9 = 10^3 \\times 512 = 5.12 \\times 10^5$ cells.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-ee-b596-08",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Ecology and Environment",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Population Interaction) with List-II (Classical Example) and select the correct code:\n\n**List-I**\nA. Mutualism ($+, +$)\nB. Commensalism ($+, 0$)\nC. Amensalism ($-, 0$)\nD. Brood parasitism ($+, -$)\n\n**List-II**\n1. Orchid growing as an epiphyte on a mango branch\n2. Cuckoo (Koel) laying eggs in a crow's nest\n3. Mycorrhizal association between fungi and roots of higher plants\n4. *Penicillium* secreting penicillin that inhibits nearby bacteria",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-3, B-4, C-1, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-1, C-2, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "In commensalism, one species benefits without affecting the host; in amensalism, one species is harmed while the other is unaffected.",
+    "explanation": "Mycorrhizae represent mutualism ($+, +$, A-3). An orchid on a mango branch illustrates commensalism ($+, 0$, B-1). *Penicillium* inhibiting bacteria without gaining from their harm illustrates amensalism ($-, 0$, C-4). The cuckoo laying eggs in a crow's nest is brood parasitism ($+, -$, D-2).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-ep-b596-09",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Excretory Products",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "In a healthy adult human, the Glomerular Filtration Rate (GFR) is $125\\text{ mL/min}$. If $99\\%$ of the glomerular filtrate is reabsorbed by the renal tubules, calculate the total volume of filtrate formed in $24\\text{ hours}$ and the volume of urine excreted per day (in litres).",
+    "options": [
+      "$180\\text{ L}$ filtrate formed; $1.8\\text{ L}$ urine excreted",
+      "$180\\text{ L}$ filtrate formed; $18.0\\text{ L}$ urine excreted",
+      "$90\\text{ L}$ filtrate formed; $0.9\\text{ L}$ urine excreted",
+      "$180\\text{ L}$ filtrate formed; $0.18\\text{ L}$ urine excreted"
+    ],
+    "correctIndex": 0,
+    "hint": "Multiply $125\\text{ mL/min}$ by $1440\\text{ min/day}$ and convert to litres; then take $1\\%$ of that volume as urine.",
+    "explanation": "Total filtrate per day $= 125\\text{ mL/min} \\times 60\\text{ min/h} \\times 24\\text{ h} = 180{,}000\\text{ mL} = 180\\text{ L}$. Since $99\\%$ is reabsorbed, $1\\%$ is excreted as urine: $0.01 \\times 180\\text{ L} = 1.8\\text{ L/day}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-ge-b596-10",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Genetics and Evolution",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Assertion-Reason: Read the Assertion (A) and Reason (R) carefully and choose the correct option.\n\n**Assertion (A):** In T.H. Morgan's dihybrid crosses on *Drosophila melanogaster*, the genes for body colour ($y$) and eye colour ($w$) showed only $1.3\\%$ recombination, whereas the genes for eye colour ($w$) and wing size ($m$) showed $37.2\\%$ recombination.\n**Reason (R):** The genes $y$ and $w$ are very tightly linked on the X chromosome, whereas $w$ and $m$ are situated farther apart (loosely linked), allowing more frequent crossing over between them.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Relate recombination frequency between two linked genes on the same chromosome to the physical distance separating them.",
+    "explanation": "In Morgan's *Drosophila* crosses, $y$ (yellow body) and $w$ (white eye) are closely located on the X chromosome (tightly linked), yielding only $1.3\\%$ recombinants, whereas $w$ and $m$ (miniature wing) are farther apart (loosely linked), yielding $37.2\\%$ recombinants. Both (A) and (R) are true, and (R) explains (A).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-hp-b596-11",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Human Physiology",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "A healthy adult has a heart rate of $72\\text{ beats/min}$ and a stroke volume of $70\\text{ mL/beat}$. If the end-diastolic volume (EDV) of the left ventricle is $120\\text{ mL}$, calculate the cardiac output (in $\\text{L/min}$) and the ejection fraction (in $\\%$).",
+    "options": [
+      "Cardiac output $= 5.04\\text{ L/min}$; Ejection fraction $= 58.33\\%$",
+      "Cardiac output $= 5.04\\text{ L/min}$; Ejection fraction $= 41.67\\%$",
+      "Cardiac output $= 8.64\\text{ L/min}$; Ejection fraction $= 58.33\\%$",
+      "Cardiac output $= 5.04\\text{ L/min}$; Ejection fraction $= 70.00\\%$"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $\\text{Cardiac Output} = \\text{Heart Rate} \\times \\text{Stroke Volume}$ and $\\text{Ejection Fraction} = \\frac{\\text{SV}}{\\text{EDV}} \\times 100\\%$.",
+    "explanation": "Cardiac Output $= 72 \\times 70 = 5{,}040\\text{ mL/min} = 5.04\\text{ L/min}$. Ejection Fraction $= \\frac{\\text{Stroke Volume}}{\\text{EDV}} \\times 100\\% = \\frac{70}{120} \\times 100\\% \\approx 58.33\\%$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-mbi-b596-12",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Molecular Basis of Inheritance",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 90,
+    "question": "Case-Based Molecular Genetics: A mutant strain of *Escherichia coli* carries a loss-of-function mutation in the regulatory gene *lacI* (producing a defective repressor protein incapable of binding the operator *o*), while its structural genes (*lacZ, lacY, lacA*) and promoter/operator remain wild-type. How will the structural genes behave when this mutant is grown in a medium containing **only glucose** and no lactose?",
+    "options": [
+      "They will be constitutively expressed (transcribed continuously) even in the absence of lactose",
+      "They will remain completely switched OFF because lactose (the inducer) is absent",
+      "Only *lacZ* will be transcribed while *lacY* and *lacA* remain repressed",
+      "The repressor will bind irreversibly to the promoter and halt all transcription"
+    ],
+    "correctIndex": 0,
+    "hint": "In negative regulation of the *lac* operon, transcription is blocked only when an active repressor binds the operator.",
+    "explanation": "Because the mutant *lacI* gene produces a non-functional repressor that cannot bind the operator *o*, RNA polymerase is never sterically blocked from transcribing *lacZ, lacY,* and *lacA*. Consequently, the *lac* structural genes are expressed constitutively even without lactose.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-php-b596-13",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Photosynthesis in Higher Plants",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 120,
+    "question": "To synthesise $1$ molecule of sucrose ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$, requiring the fixation of $12\\text{ CO}_2$ molecules), calculate the total ATP and NADPH molecules consumed in a $\\text{C}_3$ plant, and the total ATP molecules consumed in a $\\text{C}_4$ plant (where each $\\text{CO}_2$ requires $2$ additional ATP for PEP regeneration).",
+    "options": [
+      "$\\text{C}_3$: $36\\text{ ATP}$ and $24\\text{ NADPH}$; $\\text{C}_4$: $60\\text{ ATP}$",
+      "$\\text{C}_3$: $18\\text{ ATP}$ and $12\\text{ NADPH}$; $\\text{C}_4$: $30\\text{ ATP}$",
+      "$\\text{C}_3$: $36\\text{ ATP}$ and $36\\text{ NADPH}$; $\\text{C}_4$: $60\\text{ ATP}$",
+      "$\\text{C}_3$: $24\\text{ ATP}$ and $36\\text{ NADPH}$; $\\text{C}_4$: $48\\text{ ATP}$"
+    ],
+    "correctIndex": 0,
+    "hint": "Each $\\text{CO}_2$ fixed in the Calvin cycle requires $3\\text{ ATP} + 2\\text{ NADPH}$; multiply by $12\\text{ CO}_2$ for sucrose, and use $5\\text{ ATP}$ per $\\text{CO}_2$ for $\\text{C}_4$.",
+    "explanation": "Fixing $1\\text{ CO}_2$ in the $\\text{C}_3$ cycle uses $3\\text{ ATP}$ and $2\\text{ NADPH}$, so fixing $12\\text{ CO}_2$ (for $1$ sucrose $= 2$ hexoses) requires $12 \\times 3 = 36\\text{ ATP}$ and $12 \\times 2 = 24\\text{ NADPH}$. In a $\\text{C}_4$ plant, $2$ extra ATP per $\\text{CO}_2$ are needed for PEP regeneration ($5\\text{ ATP}$ per $\\text{CO}_2$), totalling $12 \\times 5 = 60\\text{ ATP}$.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-ppg-b596-14",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Plant Physiology & Growth",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A meristematic plant cell undergoes geometric growth, with every cell dividing mitotically once every $12\\text{ hours}$ starting from a single initial cell. How many mitotic generations occur and how many total cells are present after $3\\text{ days}$ ($72\\text{ hours}$)?",
+    "options": [
+      "$6$ generations; $64$ cells",
+      "$6$ generations; $32$ cells",
+      "$12$ generations; $4096$ cells",
+      "$6$ generations; $12$ cells"
+    ],
+    "correctIndex": 0,
+    "hint": "Find $n = \\frac{72}{12}$ and use geometric growth $W_1 = W_0 e^{rt}$ in discrete form $N = N_0 \\cdot 2^n$.",
+    "explanation": "In $72\\text{ hours}$ with a doubling time of $12\\text{ hours}$, the number of mitotic generations is $n = \\frac{72}{12} = 6$. Starting from $N_0 = 1$ cell, the total number of cells after $6$ generations is $2^6 = 64$ cells.",
+    "source": "PYQ-Pattern (NEET-UG)"
+  },
+  {
+    "id": "neet-ug-bio-rep-b596-15",
+    "exam": "NEET-UG",
+    "classLevel": "Competitive",
+    "subject": "Biology",
+    "chapter": "Reproduction",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Human Reproductive Hormone) with List-II (Primary Source / Physiological Role) and select the correct code:\n\n**List-I**\nA. Human Chorionic Gonadotropin (hCG)\nB. Relaxin\nC. Oxytocin\nD. Luteinising Hormone (LH)\n\n**List-II**\n1. Surge triggers ovulation and formation of the corpus luteum\n2. Secreted by placenta; maintains the corpus luteum during early pregnancy\n3. Released from posterior pituitary; induces vigorous uterine contractions during parturition\n4. Secreted by ovary in late pregnancy; relaxes pelvic ligaments",
+    "options": [
+      "A-2, B-4, C-3, D-1",
+      "A-2, B-3, C-4, D-1",
+      "A-4, B-2, C-3, D-1",
+      "A-1, B-4, C-3, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Distinguish placental hCG (pregnancy test marker), ovarian relaxin (late pregnancy), pituitary oxytocin (parturition), and pituitary LH (ovulation).",
+    "explanation": "hCG is secreted by the placenta to sustain the corpus luteum in early pregnancy (A-2). Relaxin is secreted by the ovary during later pregnancy to soften pelvic ligaments (B-4). Oxytocin from the posterior pituitary drives uterine contractions in parturition (C-3). The mid-cycle LH surge induces ovulation (D-1).",
+    "source": "PYQ-Pattern (NEET-UG)"
+  }
+]

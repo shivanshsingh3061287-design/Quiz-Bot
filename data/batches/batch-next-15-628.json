@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-pe-cwp-b628-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Contemporary World Politics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Under the UN Charter, passing a substantive resolution in the $15$-member UN Security Council (UNSC) requires at least $9$ affirmative votes ($60\\%$ of the Council) with no veto from any of the $5$ permanent members. Meanwhile, passing a resolution on an 'important question' in the UN General Assembly (UNGA) requires a two-thirds majority of members present and voting. If $189$ UNGA members are present and voting ($12$ abstentions do not count as 'present and voting'), what are the minimum affirmative votes required in the UNGA and the UNSC, respectively?",
+    "options": [
+      "UNGA: $134$ votes; UNSC: $10$ votes",
+      "UNGA: $126$ votes; UNSC: $9$ votes",
+      "UNGA: $95$ votes; UNSC: $8$ votes",
+      "UNGA: $126$ votes; UNSC: $10$ votes"
+    ],
+    "correctIndex": 1,
+    "hint": "Compute $\\frac{2}{3} \\times 189$ for the UNGA and $60\\%$ of $15$ for the UNSC.",
+    "explanation": "In the UNGA, two-thirds of $189$ present and voting members is $\\frac{2}{3} \\times 189 = 126$ votes (abstentions are excluded from the denominator). In the $15$-member UNSC, $60\\%$ of $15 = 9$ affirmative votes (along with no P5 veto) are required.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-ip-b628-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Indian Polity",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding the Tenth Schedule (Anti-Defection Law) of the Constitution of India:\n\n**Statement-I:** Questions regarding disqualification on grounds of defection are decided by the Presiding Officer of the House (Speaker/Chairman), and this decision is subject to judicial review.\n**Statement-II:** In *Kihoto Hollohan vs. Zachillhu and Others* (1992), the Supreme Court held that the Presiding Officer functions as a tribunal while adjudicating defection petitions, so their order can be reviewed by High Courts and the Supreme Court on grounds such as *mala fides* or perversity.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall how the Supreme Court struck down the finality bar in Paragraph 7 of the Tenth Schedule in 1992.",
+    "explanation": "In *Kihoto Hollohan* (1992), a five-judge Constitution Bench upheld the Tenth Schedule while ruling that the Speaker/Chairman acts as a quasi-judicial tribunal whose decisions are subject to judicial review under Articles 136, 226, and 227. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-ic-b628-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Constitution",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Under the $91^{\\text{st}}$ Constitutional Amendment Act (2003), the total number of Ministers (including the Prime Minister or Chief Minister) cannot exceed $15\\%$ of the total strength of the Lok Sabha (for the Union) or the State Legislative Assembly (for a State). For a $543$-member Lok Sabha and a $240$-member State Legislative Assembly, what are the maximum permissible sizes of the Union Council of Ministers (rounded down to a whole number) and that State's Council of Ministers, respectively?",
+    "options": [
+      "Union: $82$; State: $36$",
+      "Union: $81$; State: $24$",
+      "Union: $81$; State: $36$",
+      "Union: $54$; State: $36$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $15\\%$ of $543$ (rounded down so it does not exceed $15\\%$) and $15\\%$ of $240$.",
+    "explanation": "For the Union, $15\\%$ of $543 = 0.15 \\times 543 = 81.45$, so the maximum whole number not exceeding $15\\%$ is $81$ ministers. For a $240$-member State Assembly, $15\\%$ of $240 = 0.15 \\times 240 = 36$ ministers.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-mih-b628-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding Lord Wellesley's Subsidiary Alliance system:\n\n**Statement-I:** An Indian ruler entering a Subsidiary Alliance had to disband their own independent army, accept the permanent stationing of a British subsidiary force in their territory, and pay for its maintenance (or cede territory).\n**Statement-II:** A ruler under a Subsidiary Alliance was free to employ European military officers of other powers (such as France) and conduct independent diplomatic negotiations with neighbouring Indian states.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the restrictions on foreign nationals and independent diplomacy under the Subsidiary Alliance.",
+    "explanation": "Statement-I is correct: the Subsidiary Alliance stationed British troops inside the allied state at the ruler's expense. Statement-II is incorrect because signatory rulers were strictly barred from employing non-British Europeans and from entering into alliances or negotiations with other states without the Company's approval.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-pe-ied-b628-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "Domain — Polity & Economics",
+    "chapter": "Indian Economic Development",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** A large majority of India's workforce is engaged in the informal (unorganized) sector, where workers generally lack social security coverage and regular written employment contracts.\n**Reason (R):** Rapidly expanding formal-sector manufacturing has absorbed over $80\\%$ of India's rural agricultural labour since 1991, leaving very few workers in casual or self-employed informal jobs.\n\nChoose the correct option:",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)",
+      "Assertion (A) is true, but Reason (R) is false",
+      "Assertion (A) is false, but Reason (R) is true"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether India's formal manufacturing sector has absorbed $80\\%$ of rural labour or whether informal employment still dominates.",
+    "explanation": "Assertion (A) is true: informalisation remains a defining challenge of India's labour market, with around $90\\%$ of workers in informal jobs lacking social security. Reason (R) is false because formal manufacturing has absorbed only a small fraction of rural agricultural workers.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "ssc-cgl-gi-nvsr-b628-06",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Non-Verbal & Spatial Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "A solid cube of side $3\\text{ cm}$ is painted red on all six outer faces and then cut into $27$ identical smaller cubes of side $1\\text{ cm}$. Match each category of smaller cube in Column I with its exact count in Column II:\n\n| Column I (Category) | Column II (Count) |\n| :--- | :--- |\n| A. Cubes with $3$ faces painted | 1. $6$ |\n| B. Cubes with $2$ faces painted | 2. $8$ |\n| C. Cubes with $1$ face painted | 3. $1$ |\n| D. Cubes with $0$ faces painted | 4. $12$ |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-3, D-1"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $n = 3$: corners $= 8$, edge-middles $= 12(n-2)$, face-centres $= 6(n-2)^2$, interior $= (n-2)^3$.",
+    "explanation": "For $n = 3$: $3$-face painted (corners) $= 8$ (A-2); $2$-face painted (edges) $= 12(3 - 2) = 12$ (B-4); $1$-face painted (faces) $= 6(3 - 2)^2 = 6$ (C-1); and $0$-face painted (interior) $= (3 - 2)^3 = 1$ (D-3). Total $= 8 + 12 + 6 + 1 = 27$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-gi-sc-b628-07",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Series & Classification",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the number series $3, 10, 29, 66, 127, ?$:\n\n**Statement-I:** The next term replacing `$?$` in the series is $218$.\n**Statement-II:** The $n^{\\text{th}}$ term of the series follows $n^3 + 2$ ($1^3 + 2 = 3,\\; 2^3 + 2 = 10,\\; 3^3 + 2 = 29,\\; 4^3 + 2 = 66,\\; 5^3 + 2 = 127$), so the $6^{\\text{th}}$ term is $6^3 + 2 = 218$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare each term to the nearest perfect cube $1, 8, 27, 64, 125$.",
+    "explanation": "Each term is $n^3 + 2$. For $n = 6$, $6^3 + 2 = 216 + 2 = 218$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-gi-svd-b628-08",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "General Intelligence",
+    "chapter": "Syllogism & Venn Diagrams",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the given premises:\n*Some pens are books. No book is a pencil. All pencils are erasers.*\n\nEvaluate the two statements below:\n**Statement-I:** The conclusion *'Some pens are not pencils'* necessarily follows from the given premises.\n**Statement-II:** Because some pens are books and no book is a pencil, the pens that are books cannot be pencils, making *'Some pens are not pencils'* definitely true.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Focus on the intersection of `pens` and `books`, which lies completely outside `pencils`.",
+    "explanation": "The non-empty overlap of `pens` and `books` is completely excluded from `pencils` because `No book is a pencil`. Therefore, at least those pens are definitely not pencils. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-as-b628-09",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Algebra & Surds",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Given $x + \\frac{1}{x} = 3$, determine the values of $A, B,$ and $C$ in the table below:\n\n| Symbol | Expression |\n| :--- | :--- |\n| $A$ | $x^2 + \\frac{1}{x^2}$ |\n| $B$ | $x^3 + \\frac{1}{x^3}$ |\n| $C$ | $x^4 + \\frac{1}{x^4}$ |\n\nWhat is the value of $A + B + C$?",
+    "options": [
+      "$68$",
+      "$72$",
+      "$74$",
+      "$76$"
+    ],
+    "correctIndex": 1,
+    "hint": "Use $x^2 + x^{-2} = k^2 - 2$, $x^3 + x^{-3} = k^3 - 3k$, and $x^4 + x^{-4} = (x^2 + x^{-2})^2 - 2$.",
+    "explanation": "With $k = 3$: $A = 3^2 - 2 = 7$; $B = 3^3 - 3(3) = 18$; and $C = 7^2 - 2 = 47$. Therefore, $A + B + C = 7 + 18 + 47 = 72$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-di-b628-10",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "The table below shows the annual revenue and expenditure (in $\\text{₹ crore}$) of a firm over four years:\n\n| Year | Revenue ($\\text{₹ crore}$) | Expenditure ($\\text{₹ crore}$) |\n| :--- | :--- | :--- |\n| 2021 | $400$ | $320$ |\n| 2022 | $500$ | $375$ |\n| 2023 | $600$ | $450$ |\n| 2024 | $750$ | $550$ |\n\nUsing $\\text{Profit}\\% = \\frac{\\text{Revenue} - \\text{Expenditure}}{\\text{Expenditure}} \\times 100\\%$, in which year was the percentage profit **highest**, and what is the average annual profit across all four years?",
+    "options": [
+      "2023; $\\text{₹}138.75\\text{ crore}$",
+      "2024; $\\text{₹}145.00\\text{ crore}$",
+      "2024; $\\text{₹}138.75\\text{ crore}$",
+      "2022; $\\text{₹}135.50\\text{ crore}$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\text{Profit} = \\text{Revenue} - \\text{Expenditure}$ for each year, then compare the profit-to-expenditure ratios.",
+    "explanation": "Annual profits are $80, 125, 150,$ and $200\\text{ crore}$. Percentage profits are: 2021 $= \\frac{80}{320} = 25\\%$, 2022 $= \\frac{125}{375} = 33.33\\%$, 2023 $= \\frac{150}{450} = 33.33\\%$, and 2024 $= \\frac{200}{550} \\approx 36.36\\%$ (highest). Average profit $= \\frac{80 + 125 + 150 + 200}{4} = \\frac{555}{4} = \\text{₹}138.75\\text{ crore}$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-gm-b628-11",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Geometry & Mensuration",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each $3\\text{D}$ solid (with radius $r$, height $h$, and slant height $l$) in Column I with its surface area formula in Column II:\n\n| Column I ($3\\text{D}$ Solid Surface Area) | Column II (Formula) |\n| :--- | :--- |\n| A. Curved surface area of a right circular cone | 1. $3\\pi r^2$ |\n| B. Total surface area of a solid hemisphere | 2. $\\pi r l$ |\n| C. Total surface area of a solid cylinder | 3. $4\\pi r^2$ |\n| D. Surface area of a sphere | 4. $2\\pi r(r + h)$ |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-4, C-1, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-3, D-4"
+    ],
+    "correctIndex": 1,
+    "hint": "Remember to include the circular base $\\pi r^2$ for the total surface area of a solid hemisphere ($2\\pi r^2 + \\pi r^2 = 3\\pi r^2$).",
+    "explanation": "Cone CSA $= \\pi rl$ (A-2); solid hemisphere TSA $= 2\\pi r^2 + \\pi r^2 = 3\\pi r^2$ (B-1); solid cylinder TSA $= 2\\pi rh + 2\\pi r^2 = 2\\pi r(r + h)$ (C-4); and sphere surface area $= 4\\pi r^2$ (D-3).",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-nss-b628-12",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Number System & Simplification",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "If the $9$-digit number $785x3678y$ is completely divisible by $72$ (where $x$ and $y$ are single digits from $0$ to $9$), what is the value of $3x + 2y$?",
+    "options": [
+      "$22$",
+      "$24$",
+      "$26$",
+      "$28$"
+    ],
+    "correctIndex": 2,
+    "hint": "Apply the divisibility rule of $8$ to the last three digits $78y$ to find $y$, then apply the divisibility rule of $9$ to the digit sum.",
+    "explanation": "Since $72 = 8 \\times 9$, the number must be divisible by both $8$ and $9$. For $78y$ to be divisible by $8$, $y$ must be $4$ ($784 / 8 = 98$). The sum of digits is $7 + 8 + 5 + x + 3 + 6 + 7 + 8 + 4 = 48 + x$. For $48 + x$ to be a multiple of $9$, $x = 6$ ($48 + 6 = 54$). Thus, $3x + 2y = 3(6) + 2(4) = 26$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-ppl-b628-13",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Percentage, Profit & Loss",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A trader sells two articles for $\\text{₹}2{,}400$ each. On the first article he gains $20\\%$, and on the second article he incurs a loss of $20\\%$. What is his net profit or loss (in rupees) across the two transactions?",
+    "options": [
+      "No profit, no loss",
+      "Loss of $\\text{₹}200$",
+      "Profit of $\\text{₹}200$",
+      "Loss of $\\text{₹}400$"
+    ],
+    "correctIndex": 1,
+    "hint": "Find each cost price separately using $\\text{CP}_1 = \\frac{2400}{1.20}$ and $\\text{CP}_2 = \\frac{2400}{0.80}$, then compare total CP with total SP ($\\text{₹}4{,}800$).",
+    "explanation": "Cost price of the first article $= \\frac{2{,}400}{1.20} = \\text{₹}2{,}000$; cost price of the second $= \\frac{2{,}400}{0.80} = \\text{₹}3{,}000$. Total $\\text{CP} = \\text{₹}5{,}000$ while total $\\text{SP} = \\text{₹}4{,}800$, resulting in a net loss of $\\text{₹}200$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-rmp-b628-14",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Ratio, Mixture & Partnership",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A and B start a business with initial investments of $\\text{₹}30{,}000$ and $\\text{₹}40{,}000$, respectively. After $4$ months, A withdraws $\\text{₹}10{,}000$ while B invests an additional $\\text{₹}10{,}000$. At the end of $1$ year ($12$ months), if the total profit is $\\text{₹}72{,}000$, what is B's share of the profit?",
+    "options": [
+      "$\\text{₹}24{,}000$",
+      "$\\text{₹}36{,}000$",
+      "$\\text{₹}48{,}000$",
+      "$\\text{₹}54{,}000$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute the time-weighted capital (investment $\\times$ months) for A and B over the $12$-month period.",
+    "explanation": "A's effective investment $= 30{,}000(4) + 20{,}000(8) = \\text{₹}2{,}80{,}000$ month-units. B's effective investment $= 40{,}000(4) + 50{,}000(8) = \\text{₹}5{,}60{,}000$ month-units. The profit ratio $A : B = 280 : 560 = 1 : 2$, so B's share is $\\frac{2}{3} \\times 72{,}000 = \\text{₹}48{,}000$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  },
+  {
+    "id": "ssc-cgl-qa-sci-b628-15",
+    "exam": "SSC-CGL",
+    "classLevel": "Competitive",
+    "subject": "Quantitative Aptitude",
+    "chapter": "Simple & Compound Interest",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A sum of $\\text{₹}10{,}000$ is invested at $10\\%$ per annum for $3$ years. What is the difference between the compound interest (compounded annually) and the simple interest earned over these $3$ years?",
+    "options": [
+      "$\\text{₹}100$",
+      "$\\text{₹}210$",
+      "$\\text{₹}310$",
+      "$\\text{₹}331$"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute $\\text{CI} = P(1.1)^3 - P$ and $\\text{SI} = \\frac{PRT}{100}$, then subtract.",
+    "explanation": "Simple interest is $\\text{SI} = \\frac{10{,}000 \\times 10 \\times 3}{100} = \\text{₹}3{,}000$. Compound interest is $\\text{CI} = 10{,}000(1.1)^3 - 10{,}000 = 13{,}310 - 10{,}000 = \\text{₹}3{,}310$. The difference is $3{,}310 - 3{,}000 = \\text{₹}310$.",
+    "source": "PYQ-Pattern (SSC-CGL)"
+  }
+]

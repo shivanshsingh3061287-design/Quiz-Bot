@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-gen-lr-b632-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Logical Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** In the Gregorian calendar, the year $1900$ was not a leap year, whereas the year $2000$ was a leap year.\n**Reason (R):** A century year (one divisible by $100$) is a leap year only if it is also divisible by $400$.\n\nChoose the correct option:",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)",
+      "Assertion (A) is true, but Reason (R) is false",
+      "Assertion (A) is false, but Reason (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Test divisibility of $1900$ and $2000$ by $400$.",
+    "explanation": "Although $1900$ is divisible by $4$ and $100$, it is not divisible by $400$, so it was a common year ($365$ days). By contrast, $2000$ is divisible by $400$, making it a leap year ($366$ days). Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-mih-b632-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Modern Indian History",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding the Partition of Bengal (1905):\n\n**Statement-I:** Lord Curzon justified the 1905 Partition of Bengal officially on grounds of administrative convenience, while Indian nationalists viewed it as a 'divide and rule' policy to weaken the hub of Indian nationalism.\n**Statement-II:** In response to the Partition of Bengal, the Swadeshi and Boycott movement was launched in 1905, promoting indigenous enterprises and the boycott of British cloth and institutions.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify both historical statements independently and note that Statement-II describes the nationalist reaction rather than Curzon's motive.",
+    "explanation": "Both statements are historically accurate: Curzon cited administrative efficiency for dividing Bengal while nationalists saw political motives, and the Swadeshi and Boycott movement erupted in 1905 in protest. However, Statement-II is the consequence, not the explanation of Statement-I.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-nadi-b632-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Numerical Ability & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding two positive integers $a$ and $b$:\n\n**Statement-I:** If $\\text{LCM}(a, b) = 180$, $\\text{HCF}(a, b) = 6$, and $a = 30$, then $b = 36$.\n**Statement-II:** For any two positive integers $a$ and $b$, $a \\times b = \\text{HCF}(a, b) \\times \\text{LCM}(a, b)$, which yields $b = \\frac{6 \\times 180}{30} = 36$ (and $\\gcd(30, 36) = 6$).\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Apply $a \\times b = \\text{HCF} \\times \\text{LCM}$ and verify $\\text{HCF}(30, 36) = 6$.",
+    "explanation": "Using $a \\times b = \\text{HCF}(a, b) \\times \\text{LCM}(a, b)$, we get $b = \\frac{6 \\times 180}{30} = 36$. Checking: $\\text{HCF}(30, 36) = 6$ and $\\text{LCM}(30, 36) = 180$. Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-st-b632-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 60,
+    "question": "Match each essential vitamin in Column I with the classic deficiency disorder it prevents in Column II:\n\n| Column I (Vitamin) | Column II (Deficiency Disorder) |\n| :--- | :--- |\n| A. Vitamin A (Retinol) | 1. Scurvy (bleeding gums) |\n| B. Vitamin $\\text{B}_1$ (Thiamine) | 2. Night blindness (nyctalopia) |\n| C. Vitamin C (Ascorbic acid) | 3. Rickets / Osteomalacia |\n| D. Vitamin D (Calciferol) | 4. Beriberi |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-4, C-3, D-1"
+    ],
+    "correctIndex": 1,
+    "hint": "Pair Vitamin A with night blindness and Vitamin C with scurvy.",
+    "explanation": "Vitamin A deficiency causes night blindness (A-2), Vitamin $\\text{B}_1$ deficiency causes beriberi (B-4), Vitamin C deficiency causes scurvy (C-1), and Vitamin D deficiency causes rickets in children and osteomalacia in adults (D-3).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gen-qr-b632-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "Quantitative Reasoning",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding a ratio-of-ages problem:\n\n**Statement-I:** The present ages of A and B are in the ratio $5 : 4$; if $6$ years from now the ratio of their ages becomes $6 : 5$, then A's present age is $30$ years.\n**Statement-II:** Representing their present ages as $5x$ and $4x$ gives $\\frac{5x + 6}{4x + 6} = \\frac{6}{5} \\implies 25x + 30 = 24x + 36 \\implies x = 6$, so A's present age is $5(6) = 30$ years.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 0,
+    "hint": "Notice that each ratio term increases by $1$ unit ($5 \\to 6$, $4 \\to 5$) over $6$ years, so $1$ unit $= 6$ years.",
+    "explanation": "Cross-multiplying $\\frac{5x + 6}{4x + 6} = \\frac{6}{5}$ gives $25x + 30 = 24x + 36 \\implies x = 6$, making A's present age $5 \\times 6 = 30$ years (and B's $24$ years; after $6$ years, $36:30 = 6:5$). Both statements are correct, and Statement-II explains Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-10-sst-fwr-b632-06",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Forest and Wildlife Resources",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A state forest division manages $1{,}200\\text{ km}^2$ of total forest land, divided into $55\\%$ Reserved Forests, $30\\%$ Protected Forests, and the remainder Unclassed Forests. Under a Joint Forest Management (JFM) programme, local village committees co-manage $180\\text{ km}^2$ of the division's Protected Forests. What is the area of **Unclassed Forests** (in $\\text{km}^2$), and what percentage of the division's **Protected Forests** is covered under JFM?",
+    "options": [
+      "$360\\text{ km}^2$ Unclassed Forests; $50\\%$ of Protected Forests under JFM",
+      "$180\\text{ km}^2$ Unclassed Forests; $50\\%$ of Protected Forests under JFM",
+      "$180\\text{ km}^2$ Unclassed Forests; $15\\%$ of Protected Forests under JFM",
+      "$240\\text{ km}^2$ Unclassed Forests; $60\\%$ of Protected Forests under JFM"
+    ],
+    "correctIndex": 1,
+    "hint": "Find the Unclassed percentage ($100\\% - 55\\% - 30\\%$), then compute $30\\%$ of $1{,}200$ to find Protected Forests area before taking $\\frac{180}{\\text{Protected area}} \\times 100\\%$.",
+    "explanation": "Unclassed Forests account for $100\\% - (55\\% + 30\\%) = 15\\%$ of $1{,}200\\text{ km}^2 = 180\\text{ km}^2$. Protected Forests total $30\\%$ of $1{,}200 = 360\\text{ km}^2$, so $180\\text{ km}^2$ under JFM represents $\\frac{180}{360} \\times 100\\% = 50\\%$ of the Protected Forests.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-grc-b632-07",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Gender, Religion and Caste",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding Indian constitutional provisions on gender and secularism:\n\n**Statement-I:** Under the $73^{\\text{rd}}$ and $74^{\\text{th}}$ Constitutional Amendments, at least one-third of all seats in rural Panchayats and urban Municipalities are reserved for women.\n**Statement-II:** Under India's constitutional model of secularism, the State has no official religion and is barred from intervening in any religious practice even if that practice violates Fundamental Rights such as equality or the abolition of untouchability.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Check whether the Indian Constitution permits the State to reform religious practices to uphold equality.",
+    "explanation": "Statement-I is correct: at least one-third of seats in local bodies (Panchayats and Municipalities) are reserved for women. Statement-II is incorrect because Indian secularism empowers the State to intervene in religious affairs to ensure equality and abolish discriminatory practices like untouchability (Article 17).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-gie-b632-08",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Globalisation and the Indian Economy",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "A domestic manufacturer produces a toy at $\\text{₹}160$ per unit, whereas an imported toy costs $\\text{₹}120$ before customs duty. To protect local producers, the government imposes a $50\\%$ import tariff on the imported toy. What is the tariff-inclusive price of the imported toy, and by what percentage is the domestic toy now **cheaper** than the tariff-inclusive imported toy (rounded to one decimal place)?",
+    "options": [
+      "$\\text{₹}180$; $12.5\\%$ cheaper",
+      "$\\text{₹}170$; $5.9\\%$ cheaper",
+      "$\\text{₹}180$; $11.1\\%$ cheaper",
+      "$\\text{₹}200$; $20.0\\%$ cheaper"
+    ],
+    "correctIndex": 2,
+    "hint": "Compute the post-tariff import price $120 \\times 1.50 = 180$, then calculate $\\frac{180 - 160}{180} \\times 100\\%$.",
+    "explanation": "With a $50\\%$ tariff, the imported toy costs $120 + 0.50(120) = \\text{₹}180$. The domestic toy ($\\text{₹}160$) is $\\text{₹}20$ cheaper than the imported toy, which is $\\frac{20}{180} \\times 100\\% \\approx 11.1\\%$ cheaper.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-mi-b632-09",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Manufacturing Industries",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 75,
+    "question": "In an integrated iron and steel plant, producing $1\\text{ tonne}$ of finished steel requires iron ore, coking coal, and limestone in the approximate ratio $4 : 2 : 1$ (in tonnes). If a plant has stockpiles of $1{,}000\\text{ tonnes}$ of iron ore, $400\\text{ tonnes}$ of coking coal, and $300\\text{ tonnes}$ of limestone, what is the maximum quantity of finished steel it can produce, and which raw material is the limiting input?",
+    "options": [
+      "$250\\text{ tonnes}$; iron ore",
+      "$200\\text{ tonnes}$; coking coal",
+      "$300\\text{ tonnes}$; limestone",
+      "$200\\text{ tonnes}$; iron ore"
+    ],
+    "correctIndex": 1,
+    "hint": "Divide each stockpile by its required tonnes per tonne of steel ($4, 2,$ and $1$) and take the minimum.",
+    "explanation": "Iron ore supports $\\frac{1{,}000}{4} = 250\\text{ tonnes}$, coking coal supports $\\frac{400}{2} = 200\\text{ tonnes}$, and limestone supports $\\frac{300}{1} = 300\\text{ tonnes}$ of steel. Thus, coking coal limits production to a maximum of $200\\text{ tonnes}$ of finished steel.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-mer-b632-10",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Minerals and Energy Resources",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each Indian mineral or energy site in Column I with its primary resource in Column II:\n\n| Column I (Site) | Column II (Resource) |\n| :--- | :--- |\n| A. Bailadila (Chhattisgarh) | 1. Bauxite |\n| B. Koraput / Panchpatmali (Odisha) | 2. High-grade haematite iron ore |\n| C. Khetri (Rajasthan) | 3. Nuclear power station |\n| D. Kakrapar (Gujarat) | 4. Copper |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-3, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair Bailadila with iron ore and Khetri with copper mines.",
+    "explanation": "Bailadila (Dantewada, Chhattisgarh) is famous for high-grade haematite iron ore (A-2); Panchpatmali in Koraput (Odisha) is a major bauxite deposit (B-1); Khetri (Rajasthan) is a historic copper belt (C-4); and Kakrapar (Gujarat) hosts a nuclear power station (D-3).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-mc-b632-11",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Money & Credit",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match each economic term in Column I with its correct description in Column II:\n\n| Column I (Term) | Column II (Description) |\n| :--- | :--- |\n| A. Double coincidence of wants | 1. Asset pledged by a borrower as a guarantee until a loan is repaid |\n| B. Collateral | 2. Both parties must agree to sell and buy each other's commodities in barter |\n| C. Self-Help Group (SHG) | 3. Issues currency notes on behalf of the Central Government and supervises formal banks |\n| D. Reserve Bank of India (RBI) | 4. Rural group pooling members' savings to provide low-interest loans without collateral |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-1, C-3, D-4",
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-4, C-1, D-3"
+    ],
+    "correctIndex": 2,
+    "hint": "Pair Collateral with a pledged asset and SHG with pooled rural savings.",
+    "explanation": "Double coincidence of wants is the core condition of barter (A-2); collateral is a borrower's pledged asset (B-1); SHGs pool savings to offer collateral-free credit (C-4); and the RBI issues currency and supervises banks (D-3).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-ne-b632-12",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in Europe",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Match each figure, treaty, or allegory in Column I with its historical significance in Column II:\n\n| Column I (Figure / Treaty / Allegory) | Column II (Historical Significance) |\n| :--- | :--- |\n| A. Otto von Bismarck | 1. Recognized Greece as an independent nation in 1832 |\n| B. Giuseppe Mazzini | 2. Chief architect of German unification |\n| C. Treaty of Constantinople | 3. Allegory of the German nation wearing an oak-leaf crown |\n| D. Germania | 4. Founded *Young Italy* and *Young Europe* |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-4, C-3, D-1",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-2, B-1, C-4, D-3"
+    ],
+    "correctIndex": 1,
+    "hint": "Pair Bismarck with German unification and Mazzini with *Young Italy*.",
+    "explanation": "Prussian Chief Minister Otto von Bismarck engineered German unification (A-2); Italian revolutionary Giuseppe Mazzini founded *Young Italy* and *Young Europe* (B-4); the Treaty of Constantinople (1832) recognized Greek independence (C-1); and *Germania* was the female allegory of Germany (D-3).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-ni-b632-13",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Nationalism in India",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match each landmark event of the Indian freedom struggle in Column I with its year and significance in Column II:\n\n| Column I (Event / Pact) | Column II (Year & Significance) |\n| :--- | :--- |\n| A. Champaran Satyagraha | 1. 1932 — Reserved seats for Depressed Classes in provincial and central councils |\n| B. Dandi March (Salt Satyagraha) | 2. 1917 — Against the oppressive indigo plantation system in Bihar |\n| C. Gandhi-Irwin Pact | 3. 1930 — Launched the Civil Disobedience Movement |\n| D. Poona Pact | 4. 1931 — Gandhi agreed to attend the Second Round Table Conference |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-3, C-4, D-1",
+      "A-2, B-4, C-3, D-1",
+      "A-3, B-2, C-4, D-1",
+      "A-2, B-3, C-1, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Place Champaran in 1917, Dandi March in 1930, Gandhi-Irwin Pact in 1931, and Poona Pact in 1932.",
+    "explanation": "Champaran Satyagraha took place in 1917 for indigo peasants (A-2); Dandi March in 1930 initiated Civil Disobedience (B-3); the Gandhi-Irwin Pact in March 1931 led to Congress participation in the Second Round Table Conference (C-4); and the Poona Pact in September 1932 provided reserved seats for Depressed Classes (D-1).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-od-b632-14",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Outcomes of Democracy",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "**Assertion (A):** Democratic governments are often slower in decision-making than non-democratic regimes, yet their decisions are more likely to be accepted and effective in the long run.\n**Reason (R):** Democracy relies on deliberation, negotiation, and transparent procedures, which take time but ensure legitimacy and public accountability.\n\nChoose the correct option:",
+    "options": [
+      "Both Assertion (A) and Reason (R) are true, and Reason (R) is the correct explanation of Assertion (A)",
+      "Both Assertion (A) and Reason (R) are true, but Reason (R) is not the correct explanation of Assertion (A)",
+      "Assertion (A) is true, but Reason (R) is false",
+      "Assertion (A) is false, but Reason (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Compare the speed of authoritarian decrees with the legitimacy of deliberative democratic decisions.",
+    "explanation": "While non-democratic rulers can issue quick orders without consultation, those decisions may face public resistance. Democracies follow procedures of debate and negotiation, yielding more acceptable, accountable, and legitimate outcomes. Both A and R are true, and R explains A.",
+    "source": "PYQ-Pattern (CBSE-10)"
+  },
+  {
+    "id": "cbse-10-sst-pp-b632-15",
+    "exam": "CBSE-10",
+    "classLevel": "Class 10",
+    "subject": "Social Science (SST)",
+    "chapter": "Political Parties",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match each political-party term in Column I with its definition in Column II:\n\n| Column I (Term) | Column II (Definition) |\n| :--- | :--- |\n| A. Partisan | 1. A party that critiques government policies and offers an alternative programme |\n| B. Ruling Party | 2. A person strongly committed to a party, group, or faction |\n| C. Opposition Party | 3. A signed document submitted by a candidate declaring assets and criminal cases |\n| D. Affidavit | 4. A party that wins a legislative majority or leads a coalition government |\n\nSelect the correct match:",
+    "options": [
+      "A-2, B-4, C-3, D-1",
+      "A-2, B-4, C-1, D-3",
+      "A-4, B-2, C-1, D-3",
+      "A-1, B-4, C-2, D-3"
+    ],
+    "correctIndex": 1,
+    "hint": "Pair Affidavit with the mandatory candidate declaration of assets and criminal cases.",
+    "explanation": "A partisan is strongly committed to a party (A-2); the ruling party runs the government (B-4); the opposition critiques government policies and voices alternative views (C-1); and an affidavit is a signed declaration of assets and criminal cases filed by election candidates (D-3).",
+    "source": "PYQ-Pattern (CBSE-10)"
+  }
+]

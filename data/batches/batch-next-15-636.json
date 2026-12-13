@@ -1,0 +1,317 @@
+[
+  {
+    "id": "cuet-ug-eng-var-b636-01",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Verbal Ability & Rearrangement",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding sentence rearrangement (para-jumbles):\n\n**Statement-I:** A sentence beginning with a demonstrative pronoun such as 'This' or 'Such' generally cannot serve as the opening sentence of a paragraph unless its antecedent has already been introduced.\n**Statement-II:** A sentence that introduces a broad theme or defines a key term without referring back to an unstated noun is usually a strong candidate for the opening sentence.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Check each rule independently: one deals with dependent pronouns and the other with independent topic-introducing sentences.",
+    "explanation": "Both statements are accurate guidelines for para-jumbles. Demonstratives like 'This' or 'Such' normally require a preceding referent (Statement-I), while standalone topic-introducing sentences make strong openers (Statement-II). However, Statement-II does not explain why demonstrative pronouns require an antecedent.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-gs1-st-b636-02",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "General Studies Paper I",
+    "chapter": "Science & Technology",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Match List-I (Indian Space / Navigation Initiative) with List-II (Primary Objective / Feature) and select the correct answer using the codes given below:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Aditya-L1 | 1. Regional satellite navigation system developed by ISRO |\n| B. Chandrayaan-3 | 2. Soft landing and rover operations near the lunar south pole |\n| C. Gaganyaan | 3. Solar corona and chromosphere observation from the Sun-Earth L1 point |\n| D. NavIC | 4. India's human spaceflight programme to low Earth orbit |",
+    "options": [
+      "A-3, B-2, C-4, D-1",
+      "A-2, B-3, C-4, D-1",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Aditya-L1 studies the Sun from L1, while NavIC is India's regional navigation constellation.",
+    "explanation": "Aditya-L1 is India's space-based solar observatory placed in a halo orbit around the Sun-Earth L1 point (A-3). Chandrayaan-3 achieved soft landing and rover operations near the lunar south pole (B-2). Gaganyaan is ISRO's human spaceflight mission to low Earth orbit (C-4). NavIC (Navigation with Indian Constellation) is ISRO's regional satellite navigation system (D-1).",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-eng-vsa-b636-03",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "English (Language)",
+    "chapter": "Vocabulary, Synonyms & Antonyms",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding English vocabulary:\n\n**Statement-I:** The verbs 'mitigate' and 'alleviate' are synonyms that mean to make something less severe, harmful, or painful.\n**Statement-II:** The verb 'aggravate' is an antonym of 'mitigate' because it means to make a problem, injury, or offence worse or more serious.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Check the meanings of 'mitigate', 'alleviate', and 'aggravate'.",
+    "explanation": "Both statements are correct. 'Mitigate' and 'alleviate' share the meaning of reducing severity or pain, whereas 'aggravate' means to worsen a situation and is therefore an antonym of 'mitigate'. Statement-II describes an antonymous pair and does not explain why 'mitigate' and 'alleviate' are synonyms.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "upsc-prelims-csat-bndi-b636-04",
+    "exam": "UPSC-Prelims",
+    "classLevel": "Competitive",
+    "subject": "CSAT (Paper II)",
+    "chapter": "Basic Numeracy & Data Interpretation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Let $N$ be a positive integer. Consider the following two statements:\n\n**Statement-I:** If $N^2$ is divisible by $12$, then $N$ must be divisible by $6$.\n**Statement-II:** If $N^2$ is divisible by $36$, then $N$ must be divisible by $12$.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Factorise $12 = 2^2 \\times 3$ and $36 = 6^2$, and test small values such as $N = 6$.",
+    "explanation": "Since $12 = 2^2 \\times 3$, if $12$ divides $N^2$, the prime factorisation of $N$ must contain at least one factor of $2$ and at least one factor of $3$ (because $3$ has an odd exponent in $12$, so $3^2$ must divide $N^2$). Thus $N$ is divisible by $2 \\times 3 = 6$, making Statement-I correct. For Statement-II, take $N = 6$: $N^2 = 36$ is divisible by $36$, but $N = 6$ is not divisible by $12$. Hence Statement-II is incorrect.",
+    "source": "PYQ-Pattern (UPSC-Prelims)"
+  },
+  {
+    "id": "cuet-ug-gt-gkca-b636-05",
+    "exam": "CUET-UG",
+    "classLevel": "Competitive",
+    "subject": "General Test",
+    "chapter": "General Knowledge & Current Affairs",
+    "syllabusVersion": "2026",
+    "difficulty": "Foundation",
+    "expectedTimeSec": 45,
+    "question": "Consider the following two statements regarding the Reserve Bank of India (RBI):\n\n**Statement-I:** The Reserve Bank of India was established on 1 April 1935 under the provisions of the Reserve Bank of India Act, 1934.\n**Statement-II:** The Central Office of the RBI was permanently moved from Calcutta to Mumbai in 1937, and the bank was nationalised in 1949.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Verify the establishment year (1935), headquarters shift (1937), and nationalisation year (1949).",
+    "explanation": "Both statements are historically accurate: the RBI began operations on 1 April 1935 under the RBI Act, 1934, shifted its Central Office permanently to Mumbai in 1937, and was nationalised on 1 January 1949. Statement-II records subsequent milestones and does not explain Statement-I.",
+    "source": "PYQ-Pattern (CUET-UG)"
+  },
+  {
+    "id": "cbse-11-chem-sbcc-b636-06",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Some Basic Concepts of Chemistry",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "$10.0\\text{ g}$ of $\\text{CaCO}_3$ (molar mass $= 100\\text{ g mol}^{-1}$) is treated with $100\\text{ mL}$ of $1.5\\text{ M}$ $\\text{HCl}$ according to the balanced equation:\n$$\\text{CaCO}_3(s) + 2\\text{HCl}(aq) \\rightarrow \\text{CaCl}_2(aq) + \\text{H}_2\\text{O}(l) + \\text{CO}_2(g)$$\nWhat volume of $\\text{CO}_2$ gas is liberated at STP ($22.4\\text{ L mol}^{-1}$), and which reactant is the limiting reagent?",
+    "options": [
+      "$1.68\\text{ L}$, with $\\text{HCl}$ as the limiting reagent",
+      "$2.24\\text{ L}$, with $\\text{CaCO}_3$ as the limiting reagent",
+      "$3.36\\text{ L}$, with $\\text{HCl}$ as the limiting reagent",
+      "$1.12\\text{ L}$, with $\\text{CaCO}_3$ as the limiting reagent"
+    ],
+    "correctIndex": 0,
+    "hint": "Compute moles of both reactants first, then compare with the $1:2$ stoichiometric ratio.",
+    "explanation": "Moles of $\\text{CaCO}_3 = \\frac{10.0}{100} = 0.10\\text{ mol}$. Moles of $\\text{HCl} = 1.5\\text{ mol L}^{-1} \\times 0.100\\text{ L} = 0.15\\text{ mol}$. Since $1\\text{ mol}$ $\\text{CaCO}_3$ requires $2\\text{ mol}$ $\\text{HCl}$, $0.10\\text{ mol}$ $\\text{CaCO}_3$ would need $0.20\\text{ mol}$ $\\text{HCl}$, which exceeds the available $0.15\\text{ mol}$. Thus $\\text{HCl}$ is the limiting reagent. Moles of $\\text{CO}_2$ formed $= \\frac{0.15}{2} = 0.075\\text{ mol}$, giving a volume at STP of $0.075 \\times 22.4 = 1.68\\text{ L}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-chem-soa-b636-07",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Structure of Atom",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Consider the following two statements regarding atomic orbital energies:\n\n**Statement-I:** For a hydrogen-like (single-electron) species, the energy of an orbital depends only on the principal quantum number $n$, whereas for a multi-electron atom, it depends on both $n$ and the azimuthal quantum number $l$.\n**Statement-II:** In a multi-electron atom, the $2s$ orbital has higher energy than the $2p$ orbital because $2s$ electrons experience greater shielding by the $1s$ core electrons.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 2,
+    "hint": "Recall the penetration effect of $s$-orbitals near the nucleus compared to $p$-orbitals.",
+    "explanation": "Statement-I is correct: in one-electron species, all subshells of a given $n$ are degenerate, whereas in multi-electron atoms inter-electronic repulsion lifts this degeneracy so energy depends on both $n$ and $l$. Statement-II is incorrect because the $2s$ orbital penetrates closer to the nucleus than the $2p$ orbital, experiences less net shielding (greater $Z_{\\text{eff}}$), and therefore has lower energy than $2p$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-chem-thermo-b636-08",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Chemistry",
+    "chapter": "Thermodynamics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "$2\\text{ mol}$ of an ideal gas expands isothermally and reversibly at $300\\text{ K}$ from a volume of $10\\text{ L}$ to $100\\text{ L}$. Given $R = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$ and $\\ln(10) = 2.303$, what are the work done ($w$) and the change in internal energy ($\\Delta U$) under the IUPAC sign convention?",
+    "options": [
+      "$w = -11.49\\text{ kJ}$, $\\Delta U = 0\\text{ kJ}$",
+      "$w = +11.49\\text{ kJ}$, $\\Delta U = 0\\text{ kJ}$",
+      "$w = -4.99\\text{ kJ}$, $\\Delta U = -4.99\\text{ kJ}$",
+      "$w = -11.49\\text{ kJ}$, $\\Delta U = +11.49\\text{ kJ}$"
+    ],
+    "correctIndex": 0,
+    "hint": "For an isothermal process of an ideal gas, $\\Delta U = 0$, and $w = -nRT\\ln(V_2/V_1)$.",
+    "explanation": "Because the expansion is isothermal for an ideal gas, $\\Delta T = 0$ and therefore $\\Delta U = 0\\text{ kJ}$. Using the IUPAC convention, $w = -nRT\\ln\\left(\\frac{V_2}{V_1}\\right) = -2 \\times 8.314 \\times 300 \\times \\ln(10) = -4988.4 \\times 2.303 = -11488.3\\text{ J} \\approx -11.49\\text{ kJ}$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-cs-ctpp-b636-09",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computational Thinking & Programming (Python)",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "A Python script executes the following statements sequentially:\n\n| Step | Python Statement |\n| :--- | :--- |\n| 1 | `data = [10, 20, 30, 40, 50]` |\n| 2 | `ref = data` |\n| 3 | `cp = data[:]` |\n| 4 | `ref[1:3] = [25, 35, 45]` |\n| 5 | `cp.append(60)` |\n\nWhat are the values of `len(data)`, `data[3]`, and `cp[3]` after Step 5?",
+    "options": [
+      "`len(data) = 6`, `data[3] = 45`, `cp[3] = 40`",
+      "`len(data) = 5`, `data[3] = 40`, `cp[3] = 40`",
+      "`len(data) = 6`, `data[3] = 40`, `cp[3] = 45`",
+      "`len(data) = 6`, `data[3] = 35`, `cp[3] = 40`"
+    ],
+    "correctIndex": 0,
+    "hint": "Remember that `ref = data` creates an alias to the same list, whereas `data[:]` creates a shallow copy, and slice assignment can change list length.",
+    "explanation": "In Step 2, `ref` refers to the same list object as `data`, while `cp` in Step 3 is a separate copy `[10, 20, 30, 40, 50]`. Step 4 replaces the two-element slice `ref[1:3]` (`[20, 30]`) with `[25, 35, 45]`, mutating `data` to `[10, 25, 35, 45, 40, 50]`. Step 5 appends `60` only to `cp`, making `cp = [10, 20, 30, 40, 50, 60]`. Thus `len(data) = 6`, `data[3] = 45`, and `cp[3] = 40`.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-cs-cso-b636-10",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Computer Systems & Organisation",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Convert the hexadecimal number $(\\text{2F.C})_{16}$ into its binary equivalent and find its exact decimal value.",
+    "options": [
+      "Binary: $(101111.11)_2$, Decimal: $47.75$",
+      "Binary: $(101110.11)_2$, Decimal: $46.75$",
+      "Binary: $(101111.101)_2$, Decimal: $47.625$",
+      "Binary: $(111111.11)_2$, Decimal: $63.75$"
+    ],
+    "correctIndex": 0,
+    "hint": "Replace each hex digit with its 4-bit binary group, and sum powers of $16$ (including $16^{-1}$) for decimal.",
+    "explanation": "Converting each hexadecimal digit to 4 bits: $2_{16} = 0010_2$, $\\text{F}_{16} = 1111_2$, and $\\text{C}_{16} = 1100_2$. Dropping leading and trailing insignificant zeros gives $(101111.11)_2$. In decimal: $2 \\times 16^1 + 15 \\times 16^0 + 12 \\times 16^{-1} = 32 + 15 + 0.75 = 47.75$.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-cs-sle-b636-11",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Computer Science",
+    "chapter": "Society, Law and Ethics",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 75,
+    "question": "Match List-I (Digital Ethics / Cyber Law Term) with List-II (Description) and choose the correct option:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Phishing | 1. Malware that encrypts user files and demands payment for decryption |\n| B. Ransomware | 2. Provision of the IT Act, 2000 penalising identity theft using another person's electronic password |\n| C. GNU GPL | 3. Deceptive attempt to steal sensitive credentials by impersonating a trusted entity |\n| D. Section 66C | 4. Copyleft open-source licence requiring derivative works to be distributed under the same licence |",
+    "options": [
+      "A-3, B-1, C-4, D-2",
+      "A-1, B-3, C-4, D-2",
+      "A-3, B-2, C-4, D-1",
+      "A-4, B-1, C-3, D-2"
+    ],
+    "correctIndex": 0,
+    "hint": "Pair 'GNU GPL' with copyleft licensing and 'Section 66C' with identity theft under the IT Act, 2000.",
+    "explanation": "Phishing involves impersonating a legitimate entity to steal credentials (A-3). Ransomware locks or encrypts data and demands a ransom (B-1). The GNU General Public License (GPL) is a copyleft open-source licence requiring derivative software to remain under the same licence (C-4). Section 66C of the Information Technology Act, 2000 addresses punishment for identity theft (D-2).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-eng-grm-b636-12",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Grammar — Tenses, Clauses & Transformation",
+    "syllabusVersion": "2026",
+    "difficulty": "Standard",
+    "expectedTimeSec": 60,
+    "question": "Consider the following two statements regarding English relative clauses:\n\n**Statement-I:** A non-defining (non-restrictive) relative clause provides extra, non-essential information about a noun, is set off by commas, and cannot be introduced by the relative pronoun 'that'.\n**Statement-II:** In the sentence \"The book that you lent me is fascinating,\" the clause \"that you lent me\" functions as a defining (restrictive) relative clause.\n\nWhich of the following is correct?",
+    "options": [
+      "Both Statement-I and Statement-II are correct, and Statement-II is the correct explanation for Statement-I",
+      "Both Statement-I and Statement-II are correct, and Statement-II is not the correct explanation for Statement-I",
+      "Statement-I is correct, but Statement-II is incorrect",
+      "Statement-I is incorrect, but Statement-II is correct"
+    ],
+    "correctIndex": 1,
+    "hint": "Check whether 'that you lent me' identifies which specific book is meant, and check the punctuation/pronoun rules for non-defining clauses.",
+    "explanation": "Both statements are grammatically correct. Non-defining relative clauses take commas and use 'who'/'which' rather than 'that' (Statement-I). In 'The book that you lent me is fascinating,' the clause specifies which book is meant without commas, making it a defining relative clause (Statement-II). Statement-II is an example of a defining clause, not an explanation of Statement-I.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-eng-hs-b636-13",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Hornbill & Snapshots",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 60,
+    "question": "Read the Assertion (A) and Reason (R) below based on Marga Minco's story *The Address* (Snapshots):\n\n**Assertion (A):** On her second visit to Marconi Street, the narrator resolves to leave Mrs. Dorling's house without reclaiming her mother's belongings.\n**Reason (R):** Seeing her mother's familiar silver, linen, and crockery arranged in tasteless, unfamiliar surroundings severed them from their lived memories and stripped them of emotional value.\n\nChoose the correct option:",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A)",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)",
+      "(A) is true, but (R) is false",
+      "(A) is false, but (R) is true"
+    ],
+    "correctIndex": 0,
+    "hint": "Recall why the narrator felt oppressed by the objects in the strange room at Number 46.",
+    "explanation": "Both (A) and (R) are true, and (R) explains (A). When the narrator sees her mother's possessions in Mrs. Dorling's muggy, unfamiliar room, the objects appear estranged and oppressive because the people and context that gave them meaning are gone, prompting her decision to forget the address and move on.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-eng-rcnm-b636-14",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "English Core",
+    "chapter": "Reading Comprehension & Note-Making",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Read the passage carefully and answer the question that follows:\n\n> Urban planners increasingly replace conventional impervious asphalt with permeable pavements to mitigate urban heat islands and stormwater runoff. By allowing rainwater to infiltrate into a gravel reservoir beneath the surface, permeable pavements reduce peak flood volumes and recharge local groundwater. However, field studies show that fine silt and leaf litter gradually clog surface pores, cutting infiltration rates by more than half within three years unless scheduled vacuum-sweeping is funded. Consequently, cities that budget only for initial installation often see permeable streets revert functionally to ordinary impermeable roads.\n\nWhich of the following inferences is best supported by the passage?",
+    "options": [
+      "The long-term hydrological effectiveness of permeable pavements depends on recurring maintenance funding rather than installation alone",
+      "Permeable pavements eliminate the need for any municipal stormwater drainage infrastructure during heavy rainfall",
+      "Once surface pores clog with silt, permeable pavements generate more heat than conventional asphalt",
+      "Vacuum-sweeping increases groundwater recharge only when performed before rainwater enters the gravel reservoir"
+    ],
+    "correctIndex": 0,
+    "hint": "Focus on the contrast between initial installation budgets and the requirement for scheduled vacuum-sweeping.",
+    "explanation": "The passage explicitly states that clogging cuts infiltration rates by more than half within three years unless scheduled vacuum-sweeping is funded, causing cities that budget only for installation to lose permeable function. Therefore, long-term effectiveness depends on recurring maintenance funding. The other options overclaim or contradict the passage.",
+    "source": "PYQ-Pattern (CBSE-11)"
+  },
+  {
+    "id": "cbse-11-math-bt-b636-15",
+    "exam": "CBSE-11",
+    "classLevel": "Class 11",
+    "subject": "Mathematics",
+    "chapter": "Binomial Theorem",
+    "syllabusVersion": "2026",
+    "difficulty": "Advanced",
+    "expectedTimeSec": 90,
+    "question": "Match List-I (Binomial Property / Expression) with List-II (Exact Value) and select the correct option:\n\n| List-I | List-II |\n| :--- | :--- |\n| A. Total number of terms in $(2x - 3y)^{12}$ | 1. $64$ |\n| B. Position (1-based index) of the middle term in $\\left(x + \\frac{1}{x}\\right)^{10}$ | 2. $0$ |\n| C. Sum of binomial coefficients $\\sum_{r=0}^{6} \\binom{6}{r}$ | 3. $13$ |\n| D. Alternating sum $\\sum_{r=0}^{8} (-1)^r \\binom{8}{r}$ | 4. $6\\text{th term}$ |",
+    "options": [
+      "A-3, B-4, C-1, D-2",
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-1, B-2, C-3, D-4"
+    ],
+    "correctIndex": 0,
+    "hint": "Use $n+1$ for the number of terms, $\\frac{n}{2}+1$ for the middle term when $n$ is even, and $(1 \\pm 1)^n$ for the coefficient sums.",
+    "explanation": "The expansion of $(a+b)^n$ has $n+1$ terms, so $(2x-3y)^{12}$ has $12+1 = 13$ terms (A-3). For even $n = 10$, the single middle term is the $\\left(\\frac{10}{2}+1\\right)\\text{th} = 6\\text{th term}$ (B-4). Setting $x=1$ in $(1+x)^6$ gives $\\sum_{r=0}^6 \\binom{6}{r} = 2^6 = 64$ (C-1), and setting $x=1$ in $(1-x)^8$ gives $\\sum_{r=0}^8 (-1)^r \\binom{8}{r} = 0$ (D-2).",
+    "source": "PYQ-Pattern (CBSE-11)"
+  }
+]
